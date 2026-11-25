@@ -30,6 +30,7 @@ R000 is the published reference. Later entries are locally verified project best
 | [E010: Test 8-2 cannon history and enemy availability](experiments/E010-cannon-history/README.md) | no_gain | R000 | 1,215 explicit entries found no earlier 8-3 arrival. One lower-cannon initialization was 25 frames earlier but pointed left and the candidate died. An extended earlier A hold tied the 17868-frame finish in FCEUX. |
 | [E011: Test 1-2 exit clip and warp activation together](experiments/E011-exit-warp-setup/README.md) | no_gain | R000 | 3245 screening entries found local X leads but no earlier 4-1. Repaired approach ties 3981 and FCEUX finish 17868; 17 entries reproduce world35/Minus World, confirmed in FCEUX. |
 | [E012: Probe unusual input-driven code effects](experiments/E012-weird-code-effects/README.md) | completed | R000 | 3,597 entries reproduced known Minus World (FCEUX world35 ready4014) and persistent direction-state pipe failures; no faster valid room arrival or run gain. Shared harness unchanged. |
+| [E013: Manipulate final Bullet Bill spawn timing and direction](experiments/E013-bill-direction/README.md) | planned | R000 | Extend E010 with post-cannon-load jump/steering setups, any-slot Bill event observations, and explicit left/right firing controls. Seek earlier usable shots and evaluate downstream timing. |
 
 See [the workflow](docs/WORKFLOW.md) for experiment setup, promotion, and commit conventions.
 Regenerate with `python3 scripts/update_progress.py`; verify with `python3 scripts/update_progress.py --check`.
