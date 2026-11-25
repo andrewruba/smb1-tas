@@ -1,0 +1,42 @@
+{
+  "status": "failed",
+  "movie": "/Users/andrewruba/code/smb1-tas/experiments/E009-grounded-turn/candidates/fastest-grounded-water.fm2",
+  "input_rows": 17868,
+  "last_active_row": 17849,
+  "hashes": {
+    "movie": "219716e35dc3d845ae63ae9db5f60543f78bcb038ed9ffdaa77b2a2a27c7312b",
+    "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+    "worker": "6d9871aaf122bff46c11a7533e473ab40eb470b2d04f9c08ab6a596bbf0adfc0",
+    "driver": "51d8271b7f94a5de58e4eee326cdee414dafa9850e140dfb92ce66ca5da9bb8d"
+  },
+  "source": {
+    "commit": "d7c35d8f2daee48b40b33148a7a9d92530e1afdb",
+    "dirty": true
+  },
+  "settings": {
+    "PAL": 0,
+    "NewPPU": 0
+  },
+  "command": [
+    "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+    "--sound",
+    "0",
+    "--pal",
+    "0",
+    "--newppu",
+    "0",
+    "--no-config",
+    "1",
+    "--playmov",
+    "/Users/andrewruba/code/smb1-tas/experiments/E009-grounded-turn/candidates/fastest-grounded-water.fm2",
+    "--loadlua",
+    "/Users/andrewruba/code/smb1-tas/scripts/measure_timing.lua",
+    "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+  ],
+  "error": "Command '['/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux', '--sound', '0', '--pal', '0', '--newppu', '0', '--no-config', '1', '--playmov', '/Users/andrewruba/code/smb1-tas/experiments/E009-grounded-turn/candidates/fastest-grounded-water.fm2', '--loadlua', '/Users/andrewruba/code/smb1-tas/scripts/measure_timing.lua', '/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes']' timed out after 54.999921 seconds",
+  "wall_seconds": 55.01,
+  "interpretation": "Startup/tool timeout before any trace rows; not a gameplay failure or timing result. Successful retry fceux-grounded-002 supplies outcome evidence.",
+  "trace_bytes": 0,
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
