@@ -1,0 +1,334 @@
+{
+  "explicit_entries": 2941,
+  "distinct_movie_hashes": 2936,
+  "runs": [
+    {
+      "name": "shell-create-001",
+      "entries": 505,
+      "branch": 12029,
+      "end": 12130,
+      "source": {
+        "commit": "cc82322ddb484b81c1c35291a957ae7d4da95bd0",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "81e30480d0006511349047ac7337e123c88fbee0883804681a859c4da33c3636",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "7ffc19a2b94e2fb2a0782c463054c1dd105482983cd5d2162a7b0efeec9144f3",
+      "results_sha256": "e71932f7ec3c31b51a82223df28e3ae49300811d29b4f752bc55cc33f39a5305",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E015/shell-create-001",
+        "source_run_sha256": "7ffc19a2b94e2fb2a0782c463054c1dd105482983cd5d2162a7b0efeec9144f3",
+        "job_sha256": "6cdd73fa41442980791e4c02fa8085a9821bac57f42bf5ec2f08f7c8269408bf",
+        "driver_sha256": "1f073cab4fd84af5936675ae7e3336d1ab27ebfaf475188b9ab37f89aee0ede7",
+        "worker_sha256": "6d2e948f3b05488995e4305f2c38c803bf7dc68f3b592bd8721ddb3c3674cf20",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "78981f5cc054011130eedcb509f025874adf7f7301e61042a553e6a67efdba6a",
+          "shell-events.csv": "6e2079ed2201fa04eba08fd493971a5952e1d506e2a92a4eb20f9fe61e0db0ee",
+          "events.csv": "594d1ac957486df3dbf94e64158f0e26838b34be7a01b26cdbbd612392e84f4f",
+          "checkpoints.csv": "b5e8f15400944193a7e8fd50074f23264231fb05d59768516a2e7c34ce50a876"
+        },
+        "note": "Read-only after-frame observations of unchanged source-run inputs; baseline summary/checkpoints/events/RAM restore controls passed. slot1_free_after12223 is after the whole frame, not immediately before ProcessCannons. slot1_flag_before_input12223 is before the whole input frame, also not the exact cannon-processing boundary. A newly allocated Bill can occupy a successfully freed slot. Final paratroopa birth means a new active ID14 near source X3248 (observed integer X3232..3264 in world8-2); recorded source X allows inspection. Blank death_frame does not prove survival."
+      },
+      "restore_controls": "passed"
+    },
+    {
+      "name": "shell-create-002",
+      "entries": 505,
+      "branch": 12029,
+      "end": 12130,
+      "source": {
+        "commit": "cc82322ddb484b81c1c35291a957ae7d4da95bd0",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "a4c3ea54a66b2067eec4fffaa8b52a9a53e4a807b0abb45070ddf9d37c4464dc",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "a1386980c774ebbef959ae1ae2ec1e245c184a239ec6918f5af4e5c561c9bb66",
+      "results_sha256": "a1cee640466162eed57afc63eafaec37fb00f0c6860a8276b52453f4c01f8f21",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E015/shell-create-002",
+        "source_run_sha256": "a1386980c774ebbef959ae1ae2ec1e245c184a239ec6918f5af4e5c561c9bb66",
+        "job_sha256": "d92fa4a90c26360dd2c93e19e4124129ed5a3e0d85b19cd4e51775f55bb9759c",
+        "driver_sha256": "1f073cab4fd84af5936675ae7e3336d1ab27ebfaf475188b9ab37f89aee0ede7",
+        "worker_sha256": "6d2e948f3b05488995e4305f2c38c803bf7dc68f3b592bd8721ddb3c3674cf20",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "b3d6c534d64dc80dd13ee3b5f28a289df51c651d4c37fe4b309e89358a15cbc8",
+          "shell-events.csv": "3f04ef8ca8adb6053bae105ef6830e5c8e80f0b56575261f0f0782bac356fe09",
+          "events.csv": "594d1ac957486df3dbf94e64158f0e26838b34be7a01b26cdbbd612392e84f4f",
+          "checkpoints.csv": "b07c2dd8237005a99b19c0d257f126476edf18ff578db114d06777f8015d19bc"
+        },
+        "note": "Read-only after-frame observations of unchanged source-run inputs; baseline summary/checkpoints/events/RAM restore controls passed. slot1_free_after12223 is after the whole frame, not immediately before ProcessCannons. slot1_flag_before_input12223 is before the whole input frame, also not the exact cannon-processing boundary. A newly allocated Bill can occupy a successfully freed slot. Final paratroopa birth means a new active ID14 near source X3248 (observed integer X3232..3264 in world8-2); recorded source X allows inspection. Blank death_frame does not prove survival."
+      },
+      "restore_controls": "passed"
+    },
+    {
+      "name": "shell-second-001",
+      "entries": 601,
+      "branch": 12029,
+      "end": 12150,
+      "source": {
+        "commit": "cc82322ddb484b81c1c35291a957ae7d4da95bd0",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "6c72be6ee95acaa4de79d85361dd971978b2873cd1f4b7d91cde24cb6778df2e",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "dd6f86b3e222aef995c153cc9276c697e8e2dd68e41d58a058c0a89693aa36a7",
+      "results_sha256": "850152f037efb213ef276466130cc557821ef320c06fd15a7eb83ddac33bd46f",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E015/shell-second-001",
+        "source_run_sha256": "dd6f86b3e222aef995c153cc9276c697e8e2dd68e41d58a058c0a89693aa36a7",
+        "job_sha256": "72ca6d711228fe9830f90d3a7899bc943bb8c27d7f1edae2922321df3a975a65",
+        "driver_sha256": "1f073cab4fd84af5936675ae7e3336d1ab27ebfaf475188b9ab37f89aee0ede7",
+        "worker_sha256": "6d2e948f3b05488995e4305f2c38c803bf7dc68f3b592bd8721ddb3c3674cf20",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "7e8826a25229ee9892605f6d319535cc99fa329ff3da772ede872d1b9e8b4592",
+          "shell-events.csv": "b4c62545d58623e54d2fd5cc00eef82e6cac62ace27d131f99cfd925fb43156b",
+          "events.csv": "594d1ac957486df3dbf94e64158f0e26838b34be7a01b26cdbbd612392e84f4f",
+          "checkpoints.csv": "eb159c094a1f44a88db698732481b0ed814ecfeedce6801109bc45fff5a68836"
+        },
+        "note": "Read-only after-frame observations of unchanged source-run inputs; baseline summary/checkpoints/events/RAM restore controls passed. slot1_free_after12223 is after the whole frame, not immediately before ProcessCannons. slot1_flag_before_input12223 is before the whole input frame, also not the exact cannon-processing boundary. A newly allocated Bill can occupy a successfully freed slot. Final paratroopa birth means a new active ID14 near source X3248 (observed integer X3232..3264 in world8-2); recorded source X allows inspection. Blank death_frame does not prove survival."
+      },
+      "restore_controls": "passed"
+    },
+    {
+      "name": "shell-second-002",
+      "entries": 601,
+      "branch": 12029,
+      "end": 12150,
+      "source": {
+        "commit": "cc82322ddb484b81c1c35291a957ae7d4da95bd0",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "d2140b2aecb9612b23eeafceb1c34595b96aa52e097e7ac3dbf141f73453c131",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "d3f52e3b7e2c1bc3e3c5b692df2f86b03444efe45e0a3d28a8b29489be5c7368",
+      "results_sha256": "72f3844ca2194f2cc2418237bd0c6c676f9d2055dcd82780f8cc7de37bc22ab3",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E015/shell-second-002",
+        "source_run_sha256": "d3f52e3b7e2c1bc3e3c5b692df2f86b03444efe45e0a3d28a8b29489be5c7368",
+        "job_sha256": "744a8508f7dd5054b57d9805756b12601473d336088d6f25fe1e0dbfd5398312",
+        "driver_sha256": "1f073cab4fd84af5936675ae7e3336d1ab27ebfaf475188b9ab37f89aee0ede7",
+        "worker_sha256": "6d2e948f3b05488995e4305f2c38c803bf7dc68f3b592bd8721ddb3c3674cf20",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "baf81eec1a789dc95a772cfa0c8bdf691fa6856f64053ca5bea7333199ddc7f4",
+          "shell-events.csv": "ef51a890864e01a28e904c19ea9c44a46cb7b16f28dbbcf817105568c970a618",
+          "events.csv": "594d1ac957486df3dbf94e64158f0e26838b34be7a01b26cdbbd612392e84f4f",
+          "checkpoints.csv": "dffd3d03d4b7a154ba53960e3536f0bf3f135d3d635fcb7dcbbf680b81f9340b"
+        },
+        "note": "Read-only after-frame observations of unchanged source-run inputs; baseline summary/checkpoints/events/RAM restore controls passed. slot1_free_after12223 is after the whole frame, not immediately before ProcessCannons. slot1_flag_before_input12223 is before the whole input frame, also not the exact cannon-processing boundary. A newly allocated Bill can occupy a successfully freed slot. Final paratroopa birth means a new active ID14 near source X3248 (observed integer X3232..3264 in world8-2); recorded source X allows inspection. Blank death_frame does not prove survival."
+      },
+      "restore_controls": "passed"
+    },
+    {
+      "name": "shell-second-003",
+      "entries": 601,
+      "branch": 12029,
+      "end": 12150,
+      "source": {
+        "commit": "cc82322ddb484b81c1c35291a957ae7d4da95bd0",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "5429ff4cd872fe2e99ab8fe40c26d9f3d38663cdcb32e1c434115eb3ccaac451",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "c746cf4738cd567eb333e5e93dc02337fe5fbe376d258c77852c077907fc829b",
+      "results_sha256": "68770af1d5f741489578d3cb6978fc1b223dcdad52b8b33e2c07d8cecc414472",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E015/shell-second-003",
+        "source_run_sha256": "c746cf4738cd567eb333e5e93dc02337fe5fbe376d258c77852c077907fc829b",
+        "job_sha256": "6afe9fee9894cb8282fd6bc81ff25d32e8aa36b66e0f1fbf1f738258b1a6ad39",
+        "driver_sha256": "1f073cab4fd84af5936675ae7e3336d1ab27ebfaf475188b9ab37f89aee0ede7",
+        "worker_sha256": "6d2e948f3b05488995e4305f2c38c803bf7dc68f3b592bd8721ddb3c3674cf20",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "9e40710dde5bad008b0e36fe2d5e27858e0851694c67edb9f20675437649c6e1",
+          "shell-events.csv": "b4c62545d58623e54d2fd5cc00eef82e6cac62ace27d131f99cfd925fb43156b",
+          "events.csv": "594d1ac957486df3dbf94e64158f0e26838b34be7a01b26cdbbd612392e84f4f",
+          "checkpoints.csv": "b04c2ccbccec1e7e5054f72dc9e62e596ceb7dd221cf0ec42cbfc04389574b64"
+        },
+        "note": "Read-only after-frame observations of unchanged source-run inputs; baseline summary/checkpoints/events/RAM restore controls passed. slot1_free_after12223 is after the whole frame, not immediately before ProcessCannons. slot1_flag_before_input12223 is before the whole input frame, also not the exact cannon-processing boundary. A newly allocated Bill can occupy a successfully freed slot. Final paratroopa birth means a new active ID14 near source X3248 (observed integer X3232..3264 in world8-2); recorded source X allows inspection. Blank death_frame does not prove survival."
+      },
+      "restore_controls": "passed"
+    },
+    {
+      "name": "shell-follow-001",
+      "entries": 128,
+      "branch": 12120,
+      "end": 12320,
+      "source": {
+        "commit": "cc82322ddb484b81c1c35291a957ae7d4da95bd0",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "6754ad7b15d6f29c063662dd0ecb93947243931afaccf4dd47964ade56aa9833",
+        "config": "0f94a47ab4c346df1fda20b9a58b15696dba470bf4cd83c758655fe1280cba5d",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "75584faac2248acab26b75130faef3221e56853a6a75f288c371f7cab4590422",
+      "results_sha256": "c4697e1ebddbaa9bd1bce3c7dc48b1e4ca30721bb49dcb484c125c4905f473d8",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E015/shell-follow-001",
+        "source_run_sha256": "75584faac2248acab26b75130faef3221e56853a6a75f288c371f7cab4590422",
+        "job_sha256": "ade0809d03585871b94febc5fab76ae2a4ffc8cd90d5305ba3ab517a6c8c4209",
+        "driver_sha256": "1f073cab4fd84af5936675ae7e3336d1ab27ebfaf475188b9ab37f89aee0ede7",
+        "worker_sha256": "6d2e948f3b05488995e4305f2c38c803bf7dc68f3b592bd8721ddb3c3674cf20",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "7fd8b09c7bd709fd6c542cd60ad14c25b678c20dadd34c3c26be75bc3a374cea",
+          "shell-events.csv": "f652f105e6cae7b696c07af93afb3f647d956888cd28d19051b42567affa8af6",
+          "events.csv": "d98013bcc936e668663aae096b0efe29dd3b6ebbfaa7713c1a65a1d5ef5fa0ba",
+          "checkpoints.csv": "c88f32e3365de6102a0e1a914a760f5b8c6e5d8a5d543d1634ef43a8366e0026"
+        },
+        "note": "Read-only after-frame observations of unchanged source-run inputs; baseline summary/checkpoints/events/RAM restore controls passed. slot1_free_after12223 is after the whole frame, not immediately before ProcessCannons. slot1_flag_before_input12223 is before the whole input frame, also not the exact cannon-processing boundary. A newly allocated Bill can occupy a successfully freed slot. Final paratroopa birth means a new active ID14 near source X3248 (observed integer X3232..3264 in world8-2); recorded source X allows inspection. Blank death_frame does not prove survival."
+      },
+      "restore_controls": "passed"
+    }
+  ],
+  "selected": {
+    "slot2-right-shell": {
+      "batch": "shell-second-002",
+      "trial_id": "second-j12039-h1-b12050-r12080-rb",
+      "sha256": "d73b7b691666ee6658d6fbbe42684e5d583b01a858793e11eebba367f7a71a03",
+      "row": {
+        "batch": "shell-second-002",
+        "trial_id": "second-j12039-h1-b12050-r12080-rb",
+        "movie_sha256": "d73b7b691666ee6658d6fbbe42684e5d583b01a858793e11eebba367f7a71a03",
+        "ram_sha256": "af3dc84f036d614a16520a2ef24d760d3a895e29ba48d6eaa5761b552e1194a3",
+        "shell_observed": 1,
+        "first_observed_right": "12095",
+        "first_right_slot": "2",
+        "first_right_x": "2696",
+        "first_right_y": "184",
+        "end_x": "2773.5",
+        "end_y": "176",
+        "end_y_high": "1",
+        "below_playfield_frame": "",
+        "death_frame": "12135",
+        "first_lower_right": ""
+      }
+    },
+    "slot3-right-shell": {
+      "batch": "shell-second-002",
+      "trial_id": "second-j12039-h8-b12066-r12096-rb",
+      "sha256": "6754ad7b15d6f29c063662dd0ecb93947243931afaccf4dd47964ade56aa9833",
+      "row": {
+        "batch": "shell-second-002",
+        "trial_id": "second-j12039-h8-b12066-r12096-rb",
+        "movie_sha256": "6754ad7b15d6f29c063662dd0ecb93947243931afaccf4dd47964ade56aa9833",
+        "ram_sha256": "0bda4575047b39e47041cd40545091fbbd978f395305981a302e9aee87d0de10",
+        "shell_observed": 1,
+        "first_observed_right": "12105",
+        "first_right_slot": "3",
+        "first_right_x": "2733",
+        "first_right_y": "184",
+        "end_x": "2786.6875",
+        "end_y": "182",
+        "end_y_high": "1",
+        "below_playfield_frame": "",
+        "death_frame": "",
+        "first_lower_right": ""
+      }
+    }
+  },
+  "terrain_probes": {
+    "baseline": {
+      "status": "complete",
+      "movie_sha256": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+      "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+      "script_sha256": "d31ffae8396382d758470329c05c945a5a2bfab7e0ef592ee069511aeccf8931",
+      "worker_sha256": "bdf13ea840d1199400aaae873c3d44468b7b0efbea493a1c3679d810efa24aa7",
+      "trace_sha256": "2f2587ef55bb40ed2e151da5d3870d619dcc4b8aa2dd12b88f18c420ac4c63ab",
+      "screenshots_sha256": {
+        "frame-12101.png": "a5a457438510ee1a63f064ac41680b7980b5a75a9c13c4f66c8d0f0acaec972d",
+        "frame-12141.png": "a2ecbb8c245187f9aad3f673e6e539779db7dc7de27d08018f8ac32c130b1707",
+        "frame-12121.png": "3c250c7b972834405767705766d0dd7376ccb126d186d3836c077e36b4db74ee",
+        "frame-12091.png": "687aba1e3fe1c270e90aa9274d6c83809e431922e13cfd4327af473d24d2c6d0"
+      },
+      "start_frame": 12075,
+      "end_frame": 12150,
+      "source": {
+        "commit": "cc82322ddb484b81c1c35291a957ae7d4da95bd0",
+        "dirty": true
+      },
+      "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+    },
+    "seed": {
+      "status": "complete",
+      "movie_sha256": "6754ad7b15d6f29c063662dd0ecb93947243931afaccf4dd47964ade56aa9833",
+      "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+      "script_sha256": "d31ffae8396382d758470329c05c945a5a2bfab7e0ef592ee069511aeccf8931",
+      "worker_sha256": "bdf13ea840d1199400aaae873c3d44468b7b0efbea493a1c3679d810efa24aa7",
+      "trace_sha256": "7be071a536e966eccfc4fca2d3e629be52fc3d659badc32e2f136c3cea2525bb",
+      "screenshots_sha256": {
+        "frame-12101.png": "0f074a6b13a3ec7ae16c6ada80f8132e86c8ace76f8d64770abf8e62925baa54",
+        "frame-12141.png": "c08513af2e1cee4a9f1da96b4aee4e505e9cb14033fc7a19bf1f67f6f9910f65",
+        "frame-12121.png": "644c4069584dc8ccf6e67b151c3079ac4ac98906aeb739f7157d78766c5db020",
+        "frame-12091.png": "a9a1700c813c0fbd7dbcb18e2cb7f32deaa789f37285dd9273056c82dd768c38"
+      },
+      "start_frame": 12075,
+      "end_frame": 12200,
+      "source": {
+        "commit": "ba9fe0022ac402fb8087d7fafdc076e03a59f0c7",
+        "dirty": true
+      },
+      "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+    }
+  },
+  "goomba_defeat_events": 0,
+  "promoted": false,
+  "conclusion": "Created rightward shells in slots2 and3. The selected slot3 shell falls into the pre-Goomba cannon gap; no tested shell hits either Goomba. No comparable next-level or full-run timing gain measured.",
+  "observation_limits": "Shell events are observed state changes, not CPU hooks. A shell present at the branch is recorded on the first observed frame; that is not a fresh kick. Baseline restore checks cover established summary/checkpoints/Bill events/RAM; shell events are read-only additions and hash-verified, not separately compared by the observer restore check.",
+  "scripts_sha256": {
+    "terrain_probe.lua": "bdf13ea840d1199400aaae873c3d44468b7b0efbea493a1c3679d810efa24aa7",
+    "follow.py": "59d9fcd304ca39d5923010e64a1b30a2cbbe62d9b1de359027c17c9c78b28748",
+    "second_koopa.py": "c82e15990f0fbae535ec582e2aef05f22dc2815d6bc7f0a70091d0b9291a07c2",
+    "generate.py": "af2cf6ec2ad6c1570b0e5564b6ac5fa3495058c1daf3d8a3172b1b2089bfd429",
+    "observe.lua": "6d2e948f3b05488995e4305f2c38c803bf7dc68f3b592bd8721ddb3c3674cf20",
+    "summarize.py": "88aa1f7fdaa2cc94fdc7f59833499c25e335c351613f1146c424762cb2db2837",
+    "observe.py": "1f073cab4fd84af5936675ae7e3336d1ab27ebfaf475188b9ab37f89aee0ede7",
+    "terrain_probe.py": "d31ffae8396382d758470329c05c945a5a2bfab7e0ef592ee069511aeccf8931"
+  }
+}

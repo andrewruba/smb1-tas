@@ -1,0 +1,4018 @@
+{
+  "explicit_entries": 4988,
+  "distinct_movies": 4586,
+  "runs": [
+    {
+      "name": "double-slot0-contact-001",
+      "entries": 506,
+      "source": {
+        "commit": "ba9fe0022ac402fb8087d7fafdc076e03a59f0c7",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "b84eeb69558684ba6458592afd97a6f677076a259c183b383396881bef2a66f9",
+        "config": "93e54140906d0d426a19151b7db19b535d0a4ddfe7c7356523608f4dd00b69a2",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "eaa9c1c4cf1cb7755c1695d94114e24d725ea2641e3e7cad9eda5ccd34c08460",
+      "results_sha256": "364193cff0cf91d5670b3ef39cebb1ea62a919ad394b768a9282c8ad7b63fb2c",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E015/double-slot0-contact-001",
+        "source_run_sha256": "eaa9c1c4cf1cb7755c1695d94114e24d725ea2641e3e7cad9eda5ccd34c08460",
+        "job_sha256": "67c3851a744792eb413ca4931376ae542272a050c53819a30b69609b08742292",
+        "driver_sha256": "380474a49b856ac4347761849a2579fc316fcacf21e942f684afa89de61f13db",
+        "worker_sha256": "039d49da23c9ff6fe0f75273a9cfc6fc6c961e59c7d0a4d4b04c8dfc78634ecd",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "88c9932eb86be5c589e9b4d3689eabf042b9b373c5dba6e8f9c6e029a5d94c33",
+          "events.csv": "2de969d4cd7ad1fa1098151a2930f63ee254794d8b24372c6a6ff4c5ed9de428",
+          "checkpoints.csv": "139369f363e6df484e1515471ca6101b2bf86866930f4596b040253e2a5a334b"
+        },
+        "note": "Read-only after-frame observations of unchanged source-run inputs; baseline summary/checkpoints/events/RAM restore controls passed. slot1_free_after12223 is after the whole frame, not immediately before ProcessCannons. slot1_flag_before_input12223 is before the whole input frame, also not the exact cannon-processing boundary. A newly allocated Bill can occupy a successfully freed slot. Final paratroopa birth means a new active ID14 near source X3248 (observed integer X3232..3264 in world8-2); recorded source X allows inspection. Blank death_frame does not prove survival."
+      },
+      "restoration": "passed",
+      "noncontrol_targets": {},
+      "noncontrol_lower_bill_defeats": 9
+    },
+    {
+      "name": "double-slot0-landing-001",
+      "entries": 386,
+      "source": {
+        "commit": "ba9fe0022ac402fb8087d7fafdc076e03a59f0c7",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "b84eeb69558684ba6458592afd97a6f677076a259c183b383396881bef2a66f9",
+        "config": "a4ea027d966cc639da990557ce121f5b182f1a24209bfbba5434aaea03cfc2f7",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "9223744b36bbd4d08f9fc9edc19bd98f41027a798d1a5d1f57f64556c99c9818",
+      "results_sha256": "ae60bbcdc2b41408683e5fc88730a25c5a877a8c35bdf816410bf6602596b23a",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E015/double-slot0-landing-001",
+        "source_run_sha256": "9223744b36bbd4d08f9fc9edc19bd98f41027a798d1a5d1f57f64556c99c9818",
+        "job_sha256": "7c22b496aaafb0b6ebcb1dd160f6b7ebb722a56549850baca5b0aa4b7ce5d8da",
+        "driver_sha256": "918e233f34906d2c618c510e81fdb93d6289b72510d1b3b71ddc232a5154f6d5",
+        "worker_sha256": "473bc7c86e40d4a06d96173350443123a6af9c00a051076f07d509a185130869",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "f2e0f737839863913b6d02f386196618bfc2d3a7bb44232527f21fb1c6f5310e",
+          "events.csv": "19c43a3a1e7d169a3152a435bfac279a4d269d6bc85dff9c435df45dbfe8c868",
+          "checkpoints.csv": "b36a62e5fab2e2e261271a763eeb1cb75983671bca4a49d1176e21053b42eefa"
+        },
+        "note": "Read-only after-frame observations of unchanged source-run inputs; baseline summary/checkpoints/events/RAM restore controls passed. slot1_free_after12223 is after the whole frame, not immediately before ProcessCannons. slot1_flag_before_input12223 is before the whole input frame, also not the exact cannon-processing boundary. A newly allocated Bill can occupy a successfully freed slot. Final paratroopa birth means a new active ID14 near source X3248 (observed integer X3232..3264 in world8-2); recorded source X allows inspection. Blank death_frame does not prove survival."
+      },
+      "restoration": "passed",
+      "noncontrol_targets": {},
+      "noncontrol_lower_bill_defeats": 0
+    },
+    {
+      "name": "double-slot0-stairs-001",
+      "entries": 296,
+      "source": {
+        "commit": "ba9fe0022ac402fb8087d7fafdc076e03a59f0c7",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "b84eeb69558684ba6458592afd97a6f677076a259c183b383396881bef2a66f9",
+        "config": "eaa4a120ad40936f9362a8368e516d75f956508c97aa03f3e88f019e51c68daf",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "24f36f143b3fb5cdf82874a46e19c74263ab38242706a573e3f2a4541b5c3a7d",
+      "results_sha256": "b33506ec8c6ce3c3c186dd06263c684f6c23b68ead707aa8da7786095c68dd07",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E015/double-slot0-stairs-001",
+        "source_run_sha256": "24f36f143b3fb5cdf82874a46e19c74263ab38242706a573e3f2a4541b5c3a7d",
+        "job_sha256": "22b21c3efe92063c1ea57a729cd9f9194ff22ed9f425864807cb25ee289899f2",
+        "driver_sha256": "918e233f34906d2c618c510e81fdb93d6289b72510d1b3b71ddc232a5154f6d5",
+        "worker_sha256": "473bc7c86e40d4a06d96173350443123a6af9c00a051076f07d509a185130869",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "69818e792490864fc707edf92b501980a7a5ce8b0a96515b75c2a829c6fc024a",
+          "events.csv": "a7edc23db6a39611e6cd65a09d4300d8ce4e139360eb305e75cff754d1512d52",
+          "checkpoints.csv": "b1f855daabe33822463a254c5a69dc97e85c95be44053bb70fb94da665c17926"
+        },
+        "note": "Read-only after-frame observations of unchanged source-run inputs; baseline summary/checkpoints/events/RAM restore controls passed. slot1_free_after12223 is after the whole frame, not immediately before ProcessCannons. slot1_flag_before_input12223 is before the whole input frame, also not the exact cannon-processing boundary. A newly allocated Bill can occupy a successfully freed slot. Final paratroopa birth means a new active ID14 near source X3248 (observed integer X3232..3264 in world8-2); recorded source X allows inspection. Blank death_frame does not prove survival."
+      },
+      "restoration": "passed",
+      "noncontrol_targets": {},
+      "noncontrol_lower_bill_defeats": 0
+    },
+    {
+      "name": "double-slot0-wall-001",
+      "entries": 542,
+      "source": {
+        "commit": "ba9fe0022ac402fb8087d7fafdc076e03a59f0c7",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "b84eeb69558684ba6458592afd97a6f677076a259c183b383396881bef2a66f9",
+        "config": "464123ea5bb5be278d63c23e9779a139c6350d06b5093654402423be52bf3cf2",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "3e62b7a4670a65e4ba991b4c59509d259854b837c3a74ad41862e7359baa0cdd",
+      "results_sha256": "759bedf59e153c8561ddf6c2551c7a578f998a3f867762043b84f305486c6351",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E015/double-slot0-wall-001",
+        "source_run_sha256": "3e62b7a4670a65e4ba991b4c59509d259854b837c3a74ad41862e7359baa0cdd",
+        "job_sha256": "2b63635636ef7b621f6819727aa53be19b7474f49a80a71ee58225a91dd0df6e",
+        "driver_sha256": "918e233f34906d2c618c510e81fdb93d6289b72510d1b3b71ddc232a5154f6d5",
+        "worker_sha256": "473bc7c86e40d4a06d96173350443123a6af9c00a051076f07d509a185130869",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "df8651b81c89fbcea9e6bb2af32dec2853362bbc6f7030fccf8f3e45a5255743",
+          "events.csv": "463f93f8eda4a728016a2c4a39581242cbf365301baa920a3e3bc414c69a840d",
+          "checkpoints.csv": "1d40c31e5d121c72d173bcdb7f030b92cf93172a4a34dc5a73d734a13da62f73"
+        },
+        "note": "Read-only after-frame observations of unchanged source-run inputs; baseline summary/checkpoints/events/RAM restore controls passed. slot1_free_after12223 is after the whole frame, not immediately before ProcessCannons. slot1_flag_before_input12223 is before the whole input frame, also not the exact cannon-processing boundary. A newly allocated Bill can occupy a successfully freed slot. Final paratroopa birth means a new active ID14 near source X3248 (observed integer X3232..3264 in world8-2); recorded source X allows inspection. Blank death_frame does not prove survival."
+      },
+      "restoration": "passed",
+      "noncontrol_targets": {},
+      "noncontrol_lower_bill_defeats": 2
+    },
+    {
+      "name": "double-slot0-wall3-001",
+      "entries": 686,
+      "source": {
+        "commit": "ba9fe0022ac402fb8087d7fafdc076e03a59f0c7",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "b84eeb69558684ba6458592afd97a6f677076a259c183b383396881bef2a66f9",
+        "config": "f37ce4ae1380c61e7a6d510cfc36008c677b4a14f9cd2395e68375defedcc073",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "0afe908d4de0caf66953055fdc0bffa540f88869fd80d9848d44842912e39a80",
+      "results_sha256": "6aac840e2930f55481dbc6e1c567cbbc7b37a379ba55281ff5247706876a27ad",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E015/double-slot0-wall3-001",
+        "source_run_sha256": "0afe908d4de0caf66953055fdc0bffa540f88869fd80d9848d44842912e39a80",
+        "job_sha256": "ae1807fad7b15f2d47e8684ee1690d0c6bc1946b279c7342336fbfa6f63d9abb",
+        "driver_sha256": "918e233f34906d2c618c510e81fdb93d6289b72510d1b3b71ddc232a5154f6d5",
+        "worker_sha256": "473bc7c86e40d4a06d96173350443123a6af9c00a051076f07d509a185130869",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "8c53ce26d6254219e866c6bf2d5c6f7369d742450d933d9d2f8377cf5b3a9d29",
+          "events.csv": "911703b12c3c33192c40d342e27a82caea5df4d0516c3de3480f077ae0ae0c3c",
+          "checkpoints.csv": "878f0ec764ecf03d1b456f4f9e95e84d0c8578632b99141202d1ee80fe7dd9c3"
+        },
+        "note": "Read-only after-frame observations of unchanged source-run inputs; baseline summary/checkpoints/events/RAM restore controls passed. slot1_free_after12223 is after the whole frame, not immediately before ProcessCannons. slot1_flag_before_input12223 is before the whole input frame, also not the exact cannon-processing boundary. A newly allocated Bill can occupy a successfully freed slot. Final paratroopa birth means a new active ID14 near source X3248 (observed integer X3232..3264 in world8-2); recorded source X allows inspection. Blank death_frame does not prove survival."
+      },
+      "restoration": "passed",
+      "noncontrol_targets": {},
+      "noncontrol_lower_bill_defeats": 622
+    },
+    {
+      "name": "double-slot0-wait-001",
+      "entries": 382,
+      "source": {
+        "commit": "79a699d30635e034d3d08b58f1fc82559aed7867",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "b84eeb69558684ba6458592afd97a6f677076a259c183b383396881bef2a66f9",
+        "config": "1dd8f88502001a6cdc4a352bb5c4178983eb7e5420c454efaadaf618365916d4",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "6b62c6254689dc555eabe48808dc0c6e79edfd1a12510b11aab4d5c255febeeb",
+      "results_sha256": "d9fd42e50ba5c484f01382e020ff16d9e2351852d0584fcc6fb5a76798d990a2",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E015/double-slot0-wait-001",
+        "source_run_sha256": "6b62c6254689dc555eabe48808dc0c6e79edfd1a12510b11aab4d5c255febeeb",
+        "job_sha256": "60f261bb109bf0e9930679a81b27c7ab91eedb404b13cd898612039764a1fcc1",
+        "driver_sha256": "918e233f34906d2c618c510e81fdb93d6289b72510d1b3b71ddc232a5154f6d5",
+        "worker_sha256": "473bc7c86e40d4a06d96173350443123a6af9c00a051076f07d509a185130869",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "8d4999d4fe9ae6cc6b8fb0b6b26713bad82e293e11f9bfe3ef1e575ff3a06a29",
+          "events.csv": "612f261b3b4ade6b4a22c52609aa597a7b8414b778b8c7a5ba3fc083bc14b961",
+          "checkpoints.csv": "dbd63eb7e01eaf10494396ee570ce7cfe89d924b3b07c9e988e237241112a942"
+        },
+        "note": "Read-only after-frame observations of unchanged source-run inputs; baseline summary/checkpoints/events/RAM restore controls passed. slot1_free_after12223 is after the whole frame, not immediately before ProcessCannons. slot1_flag_before_input12223 is before the whole input frame, also not the exact cannon-processing boundary. A newly allocated Bill can occupy a successfully freed slot. Final paratroopa birth means a new active ID14 near source X3248 (observed integer X3232..3264 in world8-2); recorded source X allows inspection. Blank death_frame does not prove survival."
+      },
+      "restoration": "passed",
+      "noncontrol_targets": {},
+      "noncontrol_lower_bill_defeats": 0
+    },
+    {
+      "name": "double-slot0-depart-001",
+      "entries": 366,
+      "source": {
+        "commit": "79a699d30635e034d3d08b58f1fc82559aed7867",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "b84eeb69558684ba6458592afd97a6f677076a259c183b383396881bef2a66f9",
+        "config": "f294b7cd6fa3eb680e0e9fb83e37659ea2b5e7a63a5c340027d5bfafaa4c610f",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "8b1b82e47b2819a139f5f747ae0c2e50c2f4a9f6cb1afe5478b2146878542890",
+      "results_sha256": "719797c8637ad0eebce174f91595415283bcdca05a2e5a7f2c5e0ed76c2097c6",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E015/double-slot0-depart-001",
+        "source_run_sha256": "8b1b82e47b2819a139f5f747ae0c2e50c2f4a9f6cb1afe5478b2146878542890",
+        "job_sha256": "f9cc1a7ee0fba95b84ba5eea446488abba86b297f692839326a2e54166b9a1ac",
+        "driver_sha256": "918e233f34906d2c618c510e81fdb93d6289b72510d1b3b71ddc232a5154f6d5",
+        "worker_sha256": "473bc7c86e40d4a06d96173350443123a6af9c00a051076f07d509a185130869",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "2da44ce430b6213caabeedc34a1921c5352a249b10ea97f3e1bf247c1501adad",
+          "events.csv": "500f2cbf572b085f21ca25a631e78ee4739770f06a23d65904e3327be08921fa",
+          "checkpoints.csv": "cbf0bd91882c1e5ef06082a9cd0080775e898b8e30aec8efa2ffe078e68e7b05"
+        },
+        "note": "Read-only after-frame observations of unchanged source-run inputs; baseline summary/checkpoints/events/RAM restore controls passed. slot1_free_after12223 is after the whole frame, not immediately before ProcessCannons. slot1_flag_before_input12223 is before the whole input frame, also not the exact cannon-processing boundary. A newly allocated Bill can occupy a successfully freed slot. Final paratroopa birth means a new active ID14 near source X3248 (observed integer X3232..3264 in world8-2); recorded source X allows inspection. Blank death_frame does not prove survival."
+      },
+      "restoration": "passed",
+      "noncontrol_targets": {},
+      "noncontrol_lower_bill_defeats": 5
+    },
+    {
+      "name": "double-slot0-bounce-001",
+      "entries": 422,
+      "source": {
+        "commit": "79a699d30635e034d3d08b58f1fc82559aed7867",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "b84eeb69558684ba6458592afd97a6f677076a259c183b383396881bef2a66f9",
+        "config": "c614ba37e8c0b0755a8c1325ac3c107cc58d571d9a1223f886a253af4ae80933",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "8ca8b71a4d124721a1196eb974ba45479b4db8f410c903e2d456c8891bdeab25",
+      "results_sha256": "d8362c590aa92803560f02bcb79daffbfd9e9dc8c7e0c1d2d71d151767a0a33b",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E015/double-slot0-bounce-001",
+        "source_run_sha256": "8ca8b71a4d124721a1196eb974ba45479b4db8f410c903e2d456c8891bdeab25",
+        "job_sha256": "7f9e46df9528e8ece41c3eeeab7f0b55eb2730b94f5aa5689947d0fc1cfd9d2c",
+        "driver_sha256": "918e233f34906d2c618c510e81fdb93d6289b72510d1b3b71ddc232a5154f6d5",
+        "worker_sha256": "473bc7c86e40d4a06d96173350443123a6af9c00a051076f07d509a185130869",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "c0857b667d538f9d7e01d4999fc51fd154b85969a5b770f2580bd323993eaae6",
+          "events.csv": "b7593b7b2fca075294dfcf3b74e4fd371184a592e0005ebd60e33e7da0aa7e1c",
+          "checkpoints.csv": "adc0132b56c4759ff748408d207569fbac40e025a2389fa211ffe232661dab72"
+        },
+        "note": "Read-only after-frame observations of unchanged source-run inputs; baseline summary/checkpoints/events/RAM restore controls passed. slot1_free_after12223 is after the whole frame, not immediately before ProcessCannons. slot1_flag_before_input12223 is before the whole input frame, also not the exact cannon-processing boundary. A newly allocated Bill can occupy a successfully freed slot. Final paratroopa birth means a new active ID14 near source X3248 (observed integer X3232..3264 in world8-2); recorded source X allows inspection. Blank death_frame does not prove survival."
+      },
+      "restoration": "passed",
+      "noncontrol_targets": {
+        "13332": 4,
+        "13353": 5
+      },
+      "noncontrol_lower_bill_defeats": 215
+    },
+    {
+      "name": "double-slot0-ascending-001",
+      "entries": 770,
+      "source": {
+        "commit": "79a699d30635e034d3d08b58f1fc82559aed7867",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "b84eeb69558684ba6458592afd97a6f677076a259c183b383396881bef2a66f9",
+        "config": "460d8825b72506b4b5c993e3c8831044838e30fc3d172758322f8ed30fc6efba",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "383d5a6ab88f24fea64bacef8a62985eac5539be5106bdf4e848fe18e7ecd728",
+      "results_sha256": "c2d280b34ab0f70db26edf4ed23f0deb489881895ecdc25177bbb41ddc4e38ec",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E015/double-slot0-ascending-001",
+        "source_run_sha256": "383d5a6ab88f24fea64bacef8a62985eac5539be5106bdf4e848fe18e7ecd728",
+        "job_sha256": "69304e75de9a62ef12d352c1218d7c47275f62fc2077cbe3edf9c3d1b642a472",
+        "driver_sha256": "918e233f34906d2c618c510e81fdb93d6289b72510d1b3b71ddc232a5154f6d5",
+        "worker_sha256": "473bc7c86e40d4a06d96173350443123a6af9c00a051076f07d509a185130869",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "02574702fe8c3e7b8d9b9f45037b505be91ac015735559a275fa0f4f76fc40e0",
+          "events.csv": "350620a40c6b509447c02542f1205454c3ffb472c5e11a2bc2b264d9592fd635",
+          "checkpoints.csv": "6a5303535b266780a09075ffa98992c116e536681b69b036c3aeadbde865511e"
+        },
+        "note": "Read-only after-frame observations of unchanged source-run inputs; baseline summary/checkpoints/events/RAM restore controls passed. slot1_free_after12223 is after the whole frame, not immediately before ProcessCannons. slot1_flag_before_input12223 is before the whole input frame, also not the exact cannon-processing boundary. A newly allocated Bill can occupy a successfully freed slot. Final paratroopa birth means a new active ID14 near source X3248 (observed integer X3232..3264 in world8-2); recorded source X allows inspection. Blank death_frame does not prove survival."
+      },
+      "restoration": "passed",
+      "noncontrol_targets": {
+        "13353": 233,
+        "13374": 14
+      },
+      "noncontrol_lower_bill_defeats": 130
+    },
+    {
+      "name": "double-slot0-micro-001",
+      "entries": 632,
+      "source": {
+        "commit": "79a699d30635e034d3d08b58f1fc82559aed7867",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "b84eeb69558684ba6458592afd97a6f677076a259c183b383396881bef2a66f9",
+        "config": "85909e7df433a73b55d0dba4f31320b7fd85e6bac33c50e892accb20b5b410a7",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "3762e463261894310e1bc2a7eaeb0e8fd308b902655fbf63ba0e9856eb62b929",
+      "results_sha256": "6f4399101e59a35a2863a8f4aed07ecdf3cb6853e0be7f29f1234edfe9078829",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E015/double-slot0-micro-001",
+        "source_run_sha256": "3762e463261894310e1bc2a7eaeb0e8fd308b902655fbf63ba0e9856eb62b929",
+        "job_sha256": "236f4a1f3d54ebcd15f8beefcb8d34eafb3e3ab589044b1908d50bd9e8c65240",
+        "driver_sha256": "32973b6375c1899297e1300284aa5e7dcdc62c96f321ee9c824c694172488bf5",
+        "worker_sha256": "907f2a91887b1d8faefd625f7f96be0aae0d6e7f5df2ef659d657539a46133b5",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "6184e97df83a3e03873e44911f8427ee9b388d8530c37cc8070df817ea108f18",
+          "events.csv": "154cee646891fecc9566cf4875989b91fd11d26a27d6b6be4f4ccaedd45480a6",
+          "checkpoints.csv": "bac1afa72961c244dcfff37f5a7f71fce53ebe12580502acdf6720ab4e73521f"
+        },
+        "note": "Read-only after-frame observations of unchanged source-run inputs; baseline summary/checkpoints/events/RAM restore controls passed. slot1_free_after12223 is after the whole frame, not immediately before ProcessCannons. slot1_flag_before_input12223 is before the whole input frame, also not the exact cannon-processing boundary. A newly allocated Bill can occupy a successfully freed slot. Final paratroopa birth means a new active ID14 near source X3248 (observed integer X3232..3264 in world8-2); recorded source X allows inspection. Blank death_frame does not prove survival."
+      },
+      "restoration": "passed",
+      "noncontrol_targets": {
+        "13353": 273,
+        "13374": 9
+      },
+      "noncontrol_lower_bill_defeats": 210
+    }
+  ],
+  "probes": [
+    {
+      "name": "double-slot0-ascending-probe-001",
+      "metadata": {
+        "status": "complete",
+        "movie_sha256": "bd041b65e915ee4d5e0a5e2299db3a8d58a9cf03c67328acbedae8be1b038d5d",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "5e5c1f64770ac977d942ec73ad98ea83ed6d0621aae8119a14d15deeee2d843a",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "b0a0367b8b346e2c67cdece02c9ea2123c684839e10f38bd479bcc2ac9bab236",
+        "start_frame": 12520,
+        "end_frame": 13400,
+        "source": {
+          "commit": "79a699d30635e034d3d08b58f1fc82559aed7867",
+          "dirty": true
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    },
+    {
+      "name": "double-slot0-ascending-probe-002",
+      "metadata": {
+        "status": "complete",
+        "movie_sha256": "aa9e3b3504468c340b1040f164f9515d2ef9e48c276a9989686a56d68206bb21",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "5e5c1f64770ac977d942ec73ad98ea83ed6d0621aae8119a14d15deeee2d843a",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "f0437f84f5143dc51cbc720f38a4d0c7171360d9ab74c6df2f1f487f3af82130",
+        "start_frame": 12523,
+        "end_frame": 13400,
+        "source": {
+          "commit": "79a699d30635e034d3d08b58f1fc82559aed7867",
+          "dirty": true
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    },
+    {
+      "name": "double-slot0-bounce-probe-001",
+      "metadata": {
+        "status": "complete",
+        "movie_sha256": "00977e1237a1f1690a14682bef382a4ea0c3778df4b38fa3d78a8967942fbb22",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "e97f00659ea410f3a52824238ce35772ff404530702d5dda3f5fef95a4c6437c",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "97e7457f5fc63fab5e2412c7f8fe355accbc85d686a56d69219ffdeb5df1c630",
+        "start_frame": 12450,
+        "end_frame": 12600,
+        "source": {
+          "commit": "79a699d30635e034d3d08b58f1fc82559aed7867",
+          "dirty": true
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    },
+    {
+      "name": "double-slot0-completed-probe-001",
+      "metadata": {
+        "status": "complete",
+        "movie_sha256": "9c742106b2cc283b8870dfc6af09e759819b25697f7a2ca4f8e20cbc7fd3590c",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "e97f00659ea410f3a52824238ce35772ff404530702d5dda3f5fef95a4c6437c",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "95cddf12c69336aaa71b40951525295899c70350deece5a6f96233793386adce",
+        "start_frame": 12450,
+        "end_frame": 13400,
+        "source": {
+          "commit": "79a699d30635e034d3d08b58f1fc82559aed7867",
+          "dirty": true
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    },
+    {
+      "name": "double-slot0-contact-probe-001",
+      "metadata": {
+        "status": "complete",
+        "movie_sha256": "5d1e5ee82a86e042121facc081c03f9215459cb5d4d9a4b68616772322b41e79",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "e97f00659ea410f3a52824238ce35772ff404530702d5dda3f5fef95a4c6437c",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "44b47e7bd989d56f7d59f7d7945e34e2ad6aa151de5611cb5491844852e8c52a",
+        "start_frame": 12250,
+        "end_frame": 12500,
+        "source": {
+          "commit": "ba9fe0022ac402fb8087d7fafdc076e03a59f0c7",
+          "dirty": true
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    },
+    {
+      "name": "double-slot0-contact-probe-002",
+      "metadata": {
+        "status": "complete",
+        "movie_sha256": "7887521194dca791bc78f4b7e811598fcd84c1daa316a60a6a5d7f862641f616",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "e97f00659ea410f3a52824238ce35772ff404530702d5dda3f5fef95a4c6437c",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "11d25444b467459a0841a5bc2f06ff68e0e027fdaa34956eaa0a68882613cc13",
+        "start_frame": 12280,
+        "end_frame": 12440,
+        "source": {
+          "commit": "ba9fe0022ac402fb8087d7fafdc076e03a59f0c7",
+          "dirty": true
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    },
+    {
+      "name": "double-slot0-contact-probe-003",
+      "metadata": {
+        "status": "complete",
+        "movie_sha256": "7fe2e4b8130478d31b2fa099671b60ab87f6c771eeb37ea888459c4793c84bf0",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "e97f00659ea410f3a52824238ce35772ff404530702d5dda3f5fef95a4c6437c",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "b0f7d389a50b618c298f1448c3dfa1be4274970b6ee28ad4ec933a606162af8c",
+        "start_frame": 12305,
+        "end_frame": 12440,
+        "source": {
+          "commit": "ba9fe0022ac402fb8087d7fafdc076e03a59f0c7",
+          "dirty": true
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    },
+    {
+      "name": "double-slot0-depart-probe-001",
+      "metadata": {
+        "status": "complete",
+        "movie_sha256": "f54651b2626e184dc16e42373e5a86a608294a7520396f5d7013932b85f95842",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "e97f00659ea410f3a52824238ce35772ff404530702d5dda3f5fef95a4c6437c",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "ab47cd9b5f75db39406b9fac1a3c99751d8983df25dea76ea17972dd8635551d",
+        "start_frame": 12435,
+        "end_frame": 12540,
+        "source": {
+          "commit": "79a699d30635e034d3d08b58f1fc82559aed7867",
+          "dirty": true
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    },
+    {
+      "name": "double-slot0-finish-timing-001",
+      "metadata": {
+        "status": "complete",
+        "movie_sha256": "9c742106b2cc283b8870dfc6af09e759819b25697f7a2ca4f8e20cbc7fd3590c",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "5e5c1f64770ac977d942ec73ad98ea83ed6d0621aae8119a14d15deeee2d843a",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "08d32ccb45612152800ba70c8cd9138efc3293317adb371c3981045530943d81",
+        "start_frame": 12450,
+        "end_frame": 13400,
+        "source": {
+          "commit": "79a699d30635e034d3d08b58f1fc82559aed7867",
+          "dirty": true
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    },
+    {
+      "name": "double-slot0-landing-probe-001",
+      "metadata": {
+        "status": "complete",
+        "movie_sha256": "9c72198e2471d201454715e68d340f3ffda5c6e37078c0f1178ea881cec2b398",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "e97f00659ea410f3a52824238ce35772ff404530702d5dda3f5fef95a4c6437c",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "386e91747d3ea4930ee93c843d30979f5f356146f9f734bf0acd88805c2ed1c7",
+        "start_frame": 12300,
+        "end_frame": 12480,
+        "source": {
+          "commit": "ba9fe0022ac402fb8087d7fafdc076e03a59f0c7",
+          "dirty": true
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    },
+    {
+      "name": "double-slot0-landing-probe-002",
+      "metadata": {
+        "status": "complete",
+        "movie_sha256": "d6d882534adf44bd3f3576ea1556b55fa563b8e72416459d009ced32d8e1bc98",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "e97f00659ea410f3a52824238ce35772ff404530702d5dda3f5fef95a4c6437c",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "d7669730f6b1e36faf5aa5fba978e42b91613e5418df381c182b1ccdb8a022cc",
+        "start_frame": 12335,
+        "end_frame": 12500,
+        "source": {
+          "commit": "ba9fe0022ac402fb8087d7fafdc076e03a59f0c7",
+          "dirty": true
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    },
+    {
+      "name": "double-slot0-tail-probe-001",
+      "metadata": {
+        "status": "complete",
+        "movie_sha256": "b84eeb69558684ba6458592afd97a6f677076a259c183b383396881bef2a66f9",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "e97f00659ea410f3a52824238ce35772ff404530702d5dda3f5fef95a4c6437c",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "bd72f7277d4c2f57389b06fce726317193481b52ccb90902412f90c9b92a2d9e",
+        "start_frame": 12230,
+        "end_frame": 13400,
+        "source": {
+          "commit": "ba9fe0022ac402fb8087d7fafdc076e03a59f0c7",
+          "dirty": true
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    },
+    {
+      "name": "double-slot0-top-probe-001",
+      "metadata": {
+        "status": "complete",
+        "movie_sha256": "8ba4d93f3405c14e578aa79b9a04c81c97952f6f03b964aec5543f2a6748b9ab",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "e97f00659ea410f3a52824238ce35772ff404530702d5dda3f5fef95a4c6437c",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "e8a2a9a7d71333d0cb7db67c588e301d21bdaa99bce1914ab47349fa5697e6d9",
+        "start_frame": 12408,
+        "end_frame": 12650,
+        "source": {
+          "commit": "ba9fe0022ac402fb8087d7fafdc076e03a59f0c7",
+          "dirty": true
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    },
+    {
+      "name": "double-slot0-wait-probe-001",
+      "metadata": {
+        "status": "complete",
+        "movie_sha256": "b32a11519191a0c8caf60b9da1d16e87c9ae2bef1bca438f55477389f8030182",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "e97f00659ea410f3a52824238ce35772ff404530702d5dda3f5fef95a4c6437c",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "2cf8d826dbf7ceb62536cda5e38167bdc7473091931c67bb4e8d7fd7a49092dd",
+        "start_frame": 12445,
+        "end_frame": 12580,
+        "source": {
+          "commit": "79a699d30635e034d3d08b58f1fc82559aed7867",
+          "dirty": true
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    },
+    {
+      "name": "double-slot0-wall-probe-001",
+      "metadata": {
+        "status": "complete",
+        "movie_sha256": "30c006d00128fe68e022b29593f718cc5f32ba35e3e15751d0061194e580fb2f",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "e97f00659ea410f3a52824238ce35772ff404530702d5dda3f5fef95a4c6437c",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "22789c0401374d3caf62f7f661ed494bece011e58c249d49fbcf7b4ec7033409",
+        "start_frame": 12340,
+        "end_frame": 12480,
+        "source": {
+          "commit": "ba9fe0022ac402fb8087d7fafdc076e03a59f0c7",
+          "dirty": true
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    },
+    {
+      "name": "double-slot0-wall-probe-002",
+      "metadata": {
+        "status": "complete",
+        "movie_sha256": "d24377d608fa880dcf2ebefc1b911cbfb5d7b37bf22eb5d43069794cc2b45f8c",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "e97f00659ea410f3a52824238ce35772ff404530702d5dda3f5fef95a4c6437c",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "9adc3a8c4ec92e5795e7eb2d9d69456a8cd0a2bffafceb9fc459444765f70687",
+        "start_frame": 12360,
+        "end_frame": 12520,
+        "source": {
+          "commit": "ba9fe0022ac402fb8087d7fafdc076e03a59f0c7",
+          "dirty": true
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    },
+    {
+      "name": "double-slot0-wall3-probe-001",
+      "metadata": {
+        "status": "complete",
+        "movie_sha256": "17ff122c65544ef58280c6af70e3226b410b018eb93512b9971fbc9a177e1c77",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "e97f00659ea410f3a52824238ce35772ff404530702d5dda3f5fef95a4c6437c",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "9c74ad900435c4bb8915ab65cf2e00934885f5bcd17b8c8ec28d40ce69b115cb",
+        "start_frame": 12386,
+        "end_frame": 12520,
+        "source": {
+          "commit": "ba9fe0022ac402fb8087d7fafdc076e03a59f0c7",
+          "dirty": true
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    }
+  ],
+  "targets": [
+    {
+      "batch": "double-slot0-bounce-001",
+      "trial_id": "depart-p13-r32-b0",
+      "target_frame": 13332,
+      "movie_sha256": "9c742106b2cc283b8870dfc6af09e759819b25697f7a2ca4f8e20cbc7fd3590c"
+    },
+    {
+      "batch": "double-slot0-bounce-001",
+      "trial_id": "depart-p15-r30-b1",
+      "target_frame": 13332,
+      "movie_sha256": "8078ac98224986dfa9db162609cecdb9d21dbab32ec1f1af29c30d01c50a8876"
+    },
+    {
+      "batch": "double-slot0-bounce-001",
+      "trial_id": "depart-p15-r32-b0",
+      "target_frame": 13332,
+      "movie_sha256": "99b19692ed9596323c1f85a9eeeda8021cbc5145b59001b6e5e5a8ce4c2d6dca"
+    },
+    {
+      "batch": "double-slot0-bounce-001",
+      "trial_id": "depart-p17-r30-b1",
+      "target_frame": 13332,
+      "movie_sha256": "cae0c18ac207fde50af64b38715907273312873b825b15ccdd85e142ab5c2353"
+    },
+    {
+      "batch": "double-slot0-bounce-001",
+      "trial_id": "depart-p17-r32-b0",
+      "target_frame": 13353,
+      "movie_sha256": "69120b412dcf4c2b7f040fb685e513081abfedd52b281b1525326c064c148235"
+    },
+    {
+      "batch": "double-slot0-bounce-001",
+      "trial_id": "depart-p19-r30-b1",
+      "target_frame": 13353,
+      "movie_sha256": "8a39d6d39a41ad8f5d032835e4cc83d4fdbbbd24cd9613c97abc5b2a2b170db4"
+    },
+    {
+      "batch": "double-slot0-bounce-001",
+      "trial_id": "depart-p19-r32-b0",
+      "target_frame": 13353,
+      "movie_sha256": "bc609c6967352047aa13c51d6f70f2e53cb1b8ba4a7b30162bc37589cd2d688b"
+    },
+    {
+      "batch": "double-slot0-bounce-001",
+      "trial_id": "depart-p21-r30-b1",
+      "target_frame": 13353,
+      "movie_sha256": "f6ba0d1cdd2189fd10aeb847030ce64b6591f30f56100875dbe465456ed616ef"
+    },
+    {
+      "batch": "double-slot0-bounce-001",
+      "trial_id": "depart-p21-r32-b0",
+      "target_frame": 13353,
+      "movie_sha256": "26d47abeedf45c56656e05d0000aea9308d388cb024b78a96683994140c106f0"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h2-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "6075ca5ee22261b962ad9af3a244805440ea09acfea0990f1eac9d84204b8cb9"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h2-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "94c2d821f04e7cba64e6a26aa890d947f6a949025e63e57b3a9111b1361d413f"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h2-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "99ea78bb9c90a61266b7aca65be0f18a259662c265d5ba44e14fb7121eb02126"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h3-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "6264c6930abd9bf5f79d573bbe215fa034ddaa6956e9af6029da429fa73d1925"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h3-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "fd0810550d0ca6aa2ea1fa7a42f1f83c535961ac526e067c157ce3d86ad94e0f"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h3-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "c283a08f5962c95e83b3094bc18385431364a97ae323d5b19f2f811c00149b2c"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h4-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "cecd26539f5fa26ce06a56547d28215aaacf5a0c0768027e415520179b4f1e68"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h4-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "d4d6f468d09cf2608653e17faf5fc61cd704298fe603f298f5fdc9064a1bf59a"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h4-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "2a7dc4a0be502f6d97c85ccc8cd6e88720826e8b7e8c3306726710f1819ef6e8"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h4-r12535",
+      "target_frame": 13353,
+      "movie_sha256": "16289ea590e7d9e49b103dbab5b77b621dcbc2063b3f2bb0f0f3523f718e0619"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h4-r12536",
+      "target_frame": 13353,
+      "movie_sha256": "d053322624cde0adf1847b009eb2643f9528565280686a1d7d5f26c94c8a48aa"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h5-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "613361244bbb78021612caaf6c60b0ee63dda8bd3aee2d16eee720d039a5858b"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h5-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "329220ffa68676d798a1c9aad636fd2d64d1eb231f408a0e7dfe4dd99227c041"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h5-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "77ba45ad997806ef573b054321d554f3e08d80bbfcf55251d4c5a0589a0e0b0e"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h5-r12535",
+      "target_frame": 13353,
+      "movie_sha256": "335bb62c6867152b6edda05a43abc341de1c01bd72042923ba2d8af71ebdb4b3"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h5-r12536",
+      "target_frame": 13353,
+      "movie_sha256": "1a1499000ba99324e6965259e41e7bd1c4885b9618e4110b0309177162d74345"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h5-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "6705400af839bc8f4d8b8f97c9998b3657f6e1be4e953b51923b87e6c3483d25"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h6-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "14be34864388014470557170f3263089797810dab54fb5470cc9bf4e3f12e33c"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h6-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "67d907bbf3d70b43ec679446f4247ca7d16e50de09116cececc76e11371d4bb9"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h6-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "23497292acd56d8f5193edc34a25fdd31c9618a3ae6551b6d366a394e13893a1"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h6-r12535",
+      "target_frame": 13353,
+      "movie_sha256": "4bb1d757df820a36901da4953cf7bb0a14d9984db02fdcc3c3fbe4209056d554"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h6-r12536",
+      "target_frame": 13353,
+      "movie_sha256": "a95347fcebb7df90c78a4375aebd7d9390bdfb2ac0f787fe18339fbae5156883"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h6-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "f858b29160982c96f7f9158c3ba7cf280571c8d3bfe1446c5eba5ad562e9a3b8"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h6-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "f9bcbb2b93515891f24c20fd458afd8bd73a40648ad90bd733135dd11cb769df"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h7-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "fe66e995e45e09d0e006d0164749fda38f3542d62c24a86a93dde37117b84e7b"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h7-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "570cb00e5fbc4adf53bb88b9d491cbc6ae378eead8438b91f507f32a4477b3e5"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h7-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "c626a7611a1fb53128c75738f7238f23ce869a8951bc80e351e71104190018e3"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h7-r12535",
+      "target_frame": 13353,
+      "movie_sha256": "4b95ec7330bc75ca582be7a9f0b94dea47f63b2e8f5c01fea9accfb0a21eeadc"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h7-r12536",
+      "target_frame": 13353,
+      "movie_sha256": "c8c668ff26aeb7caa1ae6cbd7ed5db8fe2b494d2e2f14f256bd20cb0a2f322e4"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h7-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "7a7b98ad6ddd0033b04aebb9b6f1d1ad0bdd6695cc565935d7e19c4742d1c904"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h7-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "fda1b8e3489af215d5c4f74ee5ecda7c35bdd7a824567f16f4be87b7c9e3864f"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h7-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "288079413607df67c880ef09dd8b08ff329d99f9698f88ba050dda1a50e58582"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h8-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "c962315ac3793b80fe90a94d60ce6e86a8b8919ebfccb84ccff16f64da7096ac"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h8-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "6beee225e4f45d318588f1464e6b7dc28f4a045335d67eb729f494908a30cf2b"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h8-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "8f56bf413094623d270ae580c4cd7e8ff740324939b306ddf476b1b94f74e201"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h8-r12535",
+      "target_frame": 13353,
+      "movie_sha256": "a6459668185d42f5ea926ce3f780c1adacff9367f71edac5b360994b84e608b3"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h8-r12536",
+      "target_frame": 13353,
+      "movie_sha256": "a276616e5b1923c690142a4f1a23f0a2fffb9c1f7d250970049ae1c0c3cb5f39"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h8-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "172447cbc0e6d6f26c9ce7bbf6c370cb147ef19bf4a646418f9bf3e00ac4d33c"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h8-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "501bc636ef8d29f16c203ae260599e2315660850c2e475eccd8f070b3855540f"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h8-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "8642924857a384b3c5742661065708153627ade7aa4bf86abc00d69fa8f5fcd4"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h8-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "bf976d28ab2f009cef9f3529222806aef6fccf4cd233b83213a6ba0e8100fac9"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12520-h8-r12541",
+      "target_frame": 13374,
+      "movie_sha256": "02464ec7877cf3b266eaa42b52fa8b266165a58e98fc591d7951772c92d8b508"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h1-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "e51a7bef3650dc40fd6a513cf55832c0baa714a1d2495dc3a75507ad75e25264"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h1-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "6a5eb3d4d5fe5f02a44cfce8e6b0c58c335b1b3c0b0099b32fd5001a1dcb4598"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h2-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "b10aa7c41cd79755f78969019b6275779f9c4ae1b10e073cf52fc0e16fbc38d9"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h2-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "fa4c71e241de4c27cb17a19265d695ebf1019336423cd64bf83f9e8ca46d56f5"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h2-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "c2a43cdbfc1d2eed46e36c417a0a57b4454e04e78730d17902521f8d48f9a64d"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h3-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "572be182068d987d67135d429a6a28a862b4550ec3fd065a9d07e888d4f041f3"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h3-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "35dc701aa48d63bcaf90c20ea46b4602fe3aea699eef9269ceb5052ea7b696b3"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h3-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "312975a1b89007130b0103a46e255fc1342d6f4f575b3ce8c566b4736726cf0f"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h3-r12535",
+      "target_frame": 13353,
+      "movie_sha256": "c1d14c2855f0790fecddcd029ae08e5b7437298507c46f98d431a5b4ef3c3f85"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h4-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "7ee1dbd8e63de1db85278bf9c8d903515862f1881e6e04e3bbc4c53da957cbd1"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h4-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "8ed83722a19b6caec25123b6288bee5d14329ecd7c0aa944e49d33cf606bc3c5"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h4-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "8ba62f3d7ca679981ca69f2a28514dc0f76f96857e474d7ffc638cae52817463"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h4-r12535",
+      "target_frame": 13353,
+      "movie_sha256": "cd3b44f6b4dc4ccc839b45dc7e50d1fb9d67a744357e88882a742cbf2154d7d6"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h4-r12536",
+      "target_frame": 13353,
+      "movie_sha256": "595cfb04ca6fa657646bd0f8d4e7d2803552eaff30b30aabdf6097f699948237"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h4-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "83e256b6ff6e75aef93c8e7ec396fe9f87e8e4b14c94f5b8fc7f727c586a1225"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h5-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "dc44ea315086aa83781e559bb39e89c9d48e9d0770d6c9f40464f28050141a34"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h5-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "2f413bee8d314ab332fd6334069d64f528a77e2ffc7080feed851c1d2dd30985"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h5-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "4a4167b488efbe4586ebf9f328ab30d050449e2790a3a818e5e59fe515cf4e27"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h5-r12535",
+      "target_frame": 13353,
+      "movie_sha256": "4f479c1d8a963732aaa525defe1654e612c5fb13aa3227c55ecea603b4c6bc31"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h5-r12536",
+      "target_frame": 13353,
+      "movie_sha256": "c62f9fddcebfbfebf5b476d64fcd8854f75b0419fc5df55690f08d215610a650"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h5-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "c7666ccdc76c693d6a496d3f4b400ce428edc22e1f8d4a81d80758fa687f7288"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h5-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "5ef417c67b8d28766a014f457c3afef141150f3059c9159d152ad0c758831b32"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h6-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "413a8244694a431e82b0fc29807f18d6287c0b007656f5d5e9f4844bc68044b3"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h6-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "9cf376d5ee18197c0ec98df5458b377d3127d794704b4084d68a3af744a47068"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h6-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "ffabe90a7b5fe5511978c85e8e7be4495ddb71d6eeb2b1b483f4a668dc2fef88"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h6-r12535",
+      "target_frame": 13353,
+      "movie_sha256": "77aa4d4fb0e910b8bcf84b72b6516abdc564fbf255e9f1b77f0450c60c743325"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h6-r12536",
+      "target_frame": 13353,
+      "movie_sha256": "e7b85d6e91165e9340b8887da0e091c0f0844ab22751b11b725e651a1873364e"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h6-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "c109de51d1a069059871963d5897dfb2199f566d991b39fe2a6079805964babf"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h6-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "5651d3a96bb6de8fa26be7d69b24b8bd09c776edca3b3a4c19f18a9b82cdf336"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h6-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "13495c9d5194c4b3477a83cc46450ee46b08f2bb9d6742e31bca9c63754d452e"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h7-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "695ff6e3b185da78634adc30e4409c08c3dad155517569470a3bd4666400b155"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h7-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "7c25316be49e92e25502d07f0fd85bfcf9134d5e237fe4b14b5c82eccb7b5c7b"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h7-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "62dabe8c39ec94399aa273f2a145a02fab792c21d5c90c3837dbde2d2c454ce7"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h7-r12535",
+      "target_frame": 13353,
+      "movie_sha256": "b2f54755b33f7553467b403bbf0ec015259a5a2e6800d7f335082a576d001a93"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h7-r12536",
+      "target_frame": 13353,
+      "movie_sha256": "55412505c60c41544b0d129dd570f72ce8093807c7ca4a5c00859153430bfa7b"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h7-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "37dce1677df17b7b43782fd9541a9aedfa0f8d01eeeabfafce48dd7f6358614b"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h7-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "854840e70ed1a4b71b70b924c2012a0995e1984e3316a841fea1d58339a9704f"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h7-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "04d38836954ef41d840ec0782f03f4ac8e57390373c11475f95235297b970908"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h7-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "c558c38160492069e1759427a57ee0136e2247a1af8690777d111866c957bda3"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h8-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "46b58912bd554ea518351c8cdb627435c55675ca50ab108cdbc4d15af0a2b55d"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h8-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "0e755eee6cf8e165ba171882d6a3552f3bb630e8e7aa20aac4631fe0a00f84a1"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h8-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "c9f514f008e05dc5a3900d72c60eefb046280a73877ad483e341570421b73c6e"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h8-r12535",
+      "target_frame": 13353,
+      "movie_sha256": "80475ae67bb7cebcb5c5ea48a045ff4e80896a43afdc883d23164434fe529ce1"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h8-r12536",
+      "target_frame": 13353,
+      "movie_sha256": "247da01c4f7c7fe13b07c929a16350024d720eda0847abdc9ad0cacdcc8dedff"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h8-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "c97e0f02190dbe79e995e3a6a53c2f277f284d7e78e7366dd861c270c7545671"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h8-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "2c27f9a9323b2cea81b041417071b7af691a5e7bafa553500a1cf4b367f95952"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h8-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "060bedf6aadb96ce4eacfb9168dd924799f8ab32062cdac50f88a5b45581a980"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h8-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "aaddf816ff7273acfdbb0b601735b8f4bc4476d15281bfe07820a70d73bb7f99"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h8-r12541",
+      "target_frame": 13374,
+      "movie_sha256": "2808fb1e1895ae6ef435fc4b5172f191f967b5a2237e8d6d8451c6e6bd6b35ba"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12521-h8-r12542",
+      "target_frame": 13374,
+      "movie_sha256": "903572888d684190bccdf3a199fc7e098212bec11cd2887e49bf3b25e66ca242"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h1-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "272b53dc62df3b66589b96c652be03701cd00d5d762e1071ddb336112cb40c47"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h1-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "b25925aa24dbfcc24a25f620da8a0a4046a9232d16595c1164795b8d07e17ab3"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h2-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "eaaea5a5bf1b850555f8aab0bdba609e24f9f51a856e52f24a843d903cabb2ab"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h2-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "27e626c3719ec927f206cbea21739fca6a8fc4ad99a11f856da7d848ec15e4f4"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h2-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "1fa460826d43173f8286e1135a1c37eaf580e3e2ba3952eb690071756fa530d1"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h2-r12535",
+      "target_frame": 13353,
+      "movie_sha256": "eb30f29e0ae418a38a47937a9e59b77468ad265fd29a1e540963d81a4e0f00e5"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h3-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "f1fd2e32a22035ed4e7943e2262f6ad056647d0c47ddc91a4f6fbaf8817dc4f5"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h3-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "0bbcd50d982d812ae5a43ebb4e6461511af6746e209d1f3c85bc5223bb3a5b63"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h3-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "f8db96b499187e788e371317634a35f1a2af58a3263927e484a01154549b07f2"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h3-r12535",
+      "target_frame": 13353,
+      "movie_sha256": "1f55e4b7d2af01d57f1804b4e6ba8262ac2edae6cc2152c8c4c659337d3170f6"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h3-r12536",
+      "target_frame": 13353,
+      "movie_sha256": "ef3b56e57955f528c6a0508201362d35dc083f7bda213805daf71009d666d627"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h4-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "f87492cdf54ae2317bbe6b6c3ef0d450e94d0257c3f646dafad56c0f22861df3"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h4-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "0407718ef84f036f3338512a1379fd6924a9bfb40b29574e8b40215b91f0853f"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h4-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "8da4e51f0ffaa333524f0c57d2196820d6ce51383fdc0c8d23556fdad50683c3"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h4-r12535",
+      "target_frame": 13353,
+      "movie_sha256": "a9e146861e9a85d0cfb5882d298b34ad1b8aeb6f17fa655fe204d48b6f297c10"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h4-r12536",
+      "target_frame": 13353,
+      "movie_sha256": "0e765825048c52ac002362d183cd7e6e405e6af69bc7ba46eccc8d37a0c5bf50"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h4-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "182c3d9fe5fba04c62ff2c8e9d581f576208f27e87d2723419fae85f19adfabd"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h4-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "b88dc13b16bbbd93063280fea2feb024e169f3cdb80a03c742bb169f56ee887e"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h5-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "d93a49fbb270870b873467efb9ce88202e93ad261cfae08471c0e2ecdcd68793"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h5-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "bcc3bd4337feb486486d13d81dbbcaf65ac8520db24f5059fcf6be5d693f4a2e"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h5-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "141accaa377b80a567713422105a7b1b984d6894022e02c58579e504ac5cdb78"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h5-r12535",
+      "target_frame": 13353,
+      "movie_sha256": "c3afe6d67c0ff970873a8190ecc250255de2a129c62d22bffa2218ef518d3391"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h5-r12536",
+      "target_frame": 13353,
+      "movie_sha256": "98602c8e751665a18ff91ffb0beb9d63f742c5a8b02cfe8e267540d32a3bb655"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h5-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "589ad0b818478e8405cb136643fef4681be79e57da05b7a1ee8d89107f5040e8"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h5-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "63506a24387be17b1c061278f3d5c8b110ff09e161ac20f9b61ac0865e1356fd"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h5-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "7bda4d77596622a520f9d66c3d8730e222813a07b7bffe1187d7272e5ff828d5"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h6-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "66c55d87fbe5192c9fce405fe2d1822a86a0919ec2a2811b603d9d80da49d93a"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h6-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "43950a5a5726320ce81819a8f5c94ddff2ebf4355ee8bcac7d6b159abe27a7ea"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h6-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "1d80d405b4695b01eeeb09eeb390c7a861fca2fbcef34c6c23e81dfa06396020"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h6-r12535",
+      "target_frame": 13353,
+      "movie_sha256": "d766bd41b199d071af9bc55b20d54bf2e0be3ae1d169b463287c7b39a755f7e3"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h6-r12536",
+      "target_frame": 13353,
+      "movie_sha256": "424ea3e70186e0f73670cb3ed651112dc562891693fbfdaea4fda0ff9ee29fb7"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h6-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "dc025fc8a7243eb3d4ba8d9ba8b87c47281a710bb620a675df661bef5d50ab44"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h6-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "8028ff3bf9d71bd4dd32bcc02f33ab5cac42ea8c0b5f9a49f1af3439ac2eb736"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h6-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "d588677ec9caaf5ff9a30ec017c73e753e73de3340a640bfae194cac6dc862b6"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h6-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "b6adcf5bf50a9e0c555731f5eac484b9454807efebf27ffcfe6a6b74260af1f7"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h7-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "cdd1a5c1f3b6d9b9a4516f1a70e601515091f2b5d907319612849786edf1206d"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h7-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "e6b62de896b2dde599eb2fc786ab5e13ddcaa582e161f0362f288fa1c9ce68a5"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h7-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "539ae1c2a6a2eed8ff390cf885b4b16bef3596f977411e24642b407aed414aa7"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h7-r12535",
+      "target_frame": 13353,
+      "movie_sha256": "2aa12c59100792613387d32827fff85d8156ea2106405af22421aff0a3539b92"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h7-r12536",
+      "target_frame": 13353,
+      "movie_sha256": "ff231d112432290178664cfcf2cc180f2862dac5a402dc33aefad3b90666133f"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h7-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "789b46827508fb481075824c7a64a3e7c64eadc7689640f5b98a96efd4730148"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h7-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "4afd200cdc791a48312a8fae4fafa57a383f450634570fc3302fcaac43da7831"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h7-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "09f8e7d2ee79845326cf7753e34b8e19d3b879af7fd95c4a8c797792689267d3"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h7-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "a2fbdcff785765520949448b99c94a40e04bd60e2102e0be727c612201a21776"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h7-r12541",
+      "target_frame": 13374,
+      "movie_sha256": "61be333c75a78fbf363b845c1e3689e1e8c20f73b71afe38d1b17afd4ab16a90"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h8-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "9b99e7359ed364125756084e27f98fe1ec30a59c8993b492add3ca8a0db12306"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h8-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "eda4d07c662ac7bf6c5c4bdf118888344c7a6179c794dc063226e9bd1e5c6031"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h8-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "2a63482c97d113f9715d10b8b6cecd24de696190f26c9d10d83ee0d7c12880c0"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h8-r12535",
+      "target_frame": 13353,
+      "movie_sha256": "bfbcfaf56347fbcacd716614d06149c9007119add417449f6f09ee0d68a13c41"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h8-r12536",
+      "target_frame": 13353,
+      "movie_sha256": "92ebafa9fcd73b3c8d95f9a30951ee4c460b36d33c93cdcb6e8331f8150ed52f"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h8-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "9afdeafc9c8da8b1bc2e02982dcc94b686a47ef7bfc586d1bae1d18f2b96c235"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h8-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "69f08e4a921876efd5e6b27bb90d91d8370b55a3cb6f5fa81bf21e02159d390c"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h8-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "5a0c9c850f58048988c5737058f9cb35675154c836d998065563f37ec5e4a591"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h8-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "ca1de6432d404acec1449d56ae1069136c97d7993edadab91d2172ebdba326c6"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h8-r12541",
+      "target_frame": 13374,
+      "movie_sha256": "cb9cdc05fc3bdaa4ecdc63082719985aed333fae07df8f322ec50a2a5d319356"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h8-r12542",
+      "target_frame": 13374,
+      "movie_sha256": "d8938f45c3e80b59edb847e3792a873c58853717d32cf2bab38adf6bb14d6119"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12522-h8-r12543",
+      "target_frame": 13374,
+      "movie_sha256": "f48295e832c7205bf078fa6b8f6d3586c7d0b829d5889c0a1f4123206e47b1a4"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h1-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "384d9114e86e97f4d97cdd598f7b1c010075ac0e44c84cfc03a8166638e9df7d"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h1-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "4d8edc118552e3a9239c5ffc63ea357c604b956db2e9e7af867bea585784350d"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h1-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "746fdd011b78cbce1043e380b768e9eaaa22023885d3e8ba1b7bd0a7ca4fcf12"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h2-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "6bfab3806fff567943b59a993a4c45240c7cfa1fa0ae0081e7e5408e1758c05f"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h2-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "012307a7a35ab3edc6bf3008ed9bb99ef502e5aa88700978ddd91959f75985d5"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h2-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "65225efd5b55b03c60dac0dcc1fd6b9c0ffa5222e507b66facf82d2549dfb3f4"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h2-r12535",
+      "target_frame": 13353,
+      "movie_sha256": "0e582ba81e9d546ede120683f3afac13ab82a66c3e05bb59cad93af5a1038cea"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h2-r12536",
+      "target_frame": 13353,
+      "movie_sha256": "32b2975960c0eacac94af6bbfb6ad8924872ef574a2aebf038baa9fcae29eb2e"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h3-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "4d1ce7499c9138535c45ed84f42c65aa1c079d8f9ca420be8e36c2dbf848e6a4"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h3-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "1fe3d61f07fa02bf8d00fb206c639b4f8c3fe7c33e5b43830a508042a0d665f5"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h3-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "1118a15ab65d4824d3a385e9b1df5d5fb035033f362412b63f1e60e85454d8e8"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h3-r12535",
+      "target_frame": 13353,
+      "movie_sha256": "29a1bdfe4cd8a88dba010bd3fea38ba92a57537f224c205ac01e57351215524a"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h3-r12536",
+      "target_frame": 13353,
+      "movie_sha256": "27a851557125a020dca0418e6f0e0f7e7a274fb4d50358ab14321269050232e3"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h3-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "17c6f67a031d7c0ffa5e5fecadd3396c16c7f2bf22d2a10dd010312e92e0673c"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h4-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "ef4a135a2acab5b50b45d2f0385cbc4795813d160d0479221f91414cd5f5226c"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h4-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "f19c9625697e449eef139f3a2b0065d4cb2bf50a86837276ac6e39803cff2619"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h4-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "c7bab61168dbe041e20e0c4545b4de3e65e5d2de3d14a9227f4bf4109bb559e7"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h4-r12535",
+      "target_frame": 13353,
+      "movie_sha256": "7eb02d86f780eb90cd9bf01f6b14836baab76f745682470984d0aede3ad9bfed"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h4-r12536",
+      "target_frame": 13353,
+      "movie_sha256": "c86c80232bf40a96cc3badb52a06d50cd920e6e2e639b57b63e029ccbffed73b"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h4-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "e8f575230304f6d5ac928c6ddf7f96d7c1f88c609462d69a656464b75fb6c3d6"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h4-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "9ecd8afa9942f5b0876af6e3a61885a9b1665ee4040d98e9ef2be62804c9baa9"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h4-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "e44e79fa729a3b52adc521fb3633b0e92e3ec657669c6a133c722411aff16123"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h5-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "1072ee83ffc7d58b08c745387c5882553c7f9736420f57cea49a73ccf3abba70"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h5-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "d06422455a20853c13efc9f32066f09b8b5deea0b93b64b4e648f50e4ce072f8"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h5-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "a0bbe0ca3f2e786d321628367d3f2c3a15d6e0695970e95287e4d58f350714e0"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h5-r12535",
+      "target_frame": 13353,
+      "movie_sha256": "4ff25322946701be471e8a9e107524477a84081865283ae967534528f2689940"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h5-r12536",
+      "target_frame": 13353,
+      "movie_sha256": "68ed2c855c247bb2e92a113463c6e899f2680761461c53cda1f2cb8de7172fcc"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h5-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "0e78fb4f4f732ac5029a2d786a99ed809e52b952fea3b1491209364e1e3b25e7"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h5-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "3c7a9f76be5b73cf8831297ed281c7da9ec7a482e36d8e115a5dc174887f3bae"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h5-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "0e45b3cf6f0a214471280c4cea2f05528066f43f0659b3647b94977f4643dbe2"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h5-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "cda02102297e3e2f3706b28eae6e794d4076b7e0489c643606dc9dc861f81f80"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h6-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "fd81545337c3ecc9d053bcf268de8a5bff55feaceda917eebaa6ba1099d3a0ae"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h6-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "c437c9388b93b8f5333b1babea5537e9a9994221a20e9d60d7a497c6538301f2"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h6-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "cb558379e9e95ee98fe036c6b5d0c5b7a64481ef958b5a816bb05aeec4e9d57c"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h6-r12535",
+      "target_frame": 13353,
+      "movie_sha256": "2365421c9e039b1abf4e67198a70bb49aefb880c2a3522d6e669f54695a9ba1e"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h6-r12536",
+      "target_frame": 13353,
+      "movie_sha256": "1be08daa2ee392c37645619998e42ff92051a0c13cb161210ee1962d0980b73d"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h6-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "24386379222a976bff70f97cfbff9fcb269aa8c22b660cd6d6f91343a3de3ba5"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h6-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "05df368b1cb09018e3c26a94f8d70aa53b155c0a95007f06021a12c702369a40"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h6-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "8a39d4484e6276a0e5fc71d61e7667bfb37eec89c98f2a183652a1ca10ee947b"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h6-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "0313254dd3d069e403cff540ae2e8df2a9acf8a23a9eb64f5470d1316b7bcf8c"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h6-r12541",
+      "target_frame": 13374,
+      "movie_sha256": "b4826e6e80b4e26c2804242db843de0c925c3a626394d93191ece1d88ac4b158"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h7-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "67e5fe729b2d1cb3cc515088022e12ec73036d7eee7dd907572a757706827482"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h7-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "0f37cd9be96b0030c9da56002cf77f7aaeb4602dc22575715be3d2a534d1bf99"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h7-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "2434fcb15ae853b596624fa6a75d88ae6858a4c6dd8a2b90be5e901742684f41"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h7-r12535",
+      "target_frame": 13353,
+      "movie_sha256": "078b75d4169e9394b0e4a6cf6f2546040ccbce8f60129b8c076027c9749624e5"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h7-r12536",
+      "target_frame": 13353,
+      "movie_sha256": "4f88334bcd5b80ba6d733600c240a14063f63bebefe86022c03449b5f242d383"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h7-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "ec0a46b4ddff10be59598b2878f652c22fdf26db35967e86ca2eab7787ec1241"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h7-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "3970e721a4f4782bb9dff7a8eb9b2af8755d4d62184a1694ecc5d875a5850700"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h7-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "29377eb23a2e82afc71766f413fec858a1fabeccc7e3614ea217d517bf277596"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h7-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "5cd5143d157b6cdd8dd41d932917e20d14341d899ae7112a378131c18755ea7a"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h7-r12541",
+      "target_frame": 13374,
+      "movie_sha256": "ab5d80300d6c796aef218be569a8cd7462328334bd5398e5c2fc97e26dd7b9b6"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h7-r12542",
+      "target_frame": 13374,
+      "movie_sha256": "42135f2ff680346af3e3aeda113e7a32e98442ed3948639860a2a89354de1452"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h8-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "0d25939db3a1dffb2d5edcbbc1c422e3ea25be31c5db419d9641c5db312f009e"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h8-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "25d9d379108b0186d57fc9bc001760ac5a36d83b2ae18b32ec3732f9c0cf7a3d"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h8-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "0947380d686c22e46d188a3abe864ee4ec88121c41a98c8de4d3980a55cd0076"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h8-r12535",
+      "target_frame": 13353,
+      "movie_sha256": "de93052362e26335bef7045287a51231e5b227b3c9ec73b46a0f8bea03730a31"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h8-r12536",
+      "target_frame": 13353,
+      "movie_sha256": "e5641890f4e1a5caf42831a4e81bd70ab6ca3e8cf706a1e3572a18c9b8c6dc59"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h8-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "8e940b50ba647913979e4149e74fda4c337caf67ef8f121ee154dc01e63c21bf"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h8-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "3c263a84ff0e4fb67af086363eaa511b3475883fe20e34b592a16673dbaa43b0"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h8-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "51df92aeabfb9d816063f51069f14612a443ad2c2e0c48665d2e8033a14487b6"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h8-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "68f8d3a8205f416c89facc75fe7f85b7e070f37257c3e8365f474a6b7ea038bf"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h8-r12541",
+      "target_frame": 13374,
+      "movie_sha256": "9a713637a8da599404b1c1ae26792104cf657a72d52824e1c9992d4c07a26496"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h8-r12542",
+      "target_frame": 13374,
+      "movie_sha256": "b9187fce7d618bfbc804cb5a5b198d7bddba0882b801ebb33cfd62ae937e7e24"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h8-r12543",
+      "target_frame": 13374,
+      "movie_sha256": "0dec255ca2c8b979bf7b3534ce0258a335b0a5baf103a7b46cfd2f6732d9838b"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12523-h8-r12544",
+      "target_frame": 13374,
+      "movie_sha256": "fc1c22e66581a96286a53efd3325d157b1d0eb4e43e3e987f40069e1d5636084"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h2-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "bb88bbf17d55f7bb9fedaf8f9bbdbe43302aa0298efdedfc5f8bceeab93a8278"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h3-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "7eee91de34747d56c8a978a2db61d0af053253357c1f2f2251f8f4216c5e9952"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h3-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "9ae1ace3fb3fc963f0c23f16d327ed5eb16a1cb32156bfeedd45fb14ecca9106"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h4-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "21cd876c9748263158829d0d70cfe11617c5038357002c3554131b8aa21b8b21"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h4-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "abfdaaf3b419278b7ae65cbc5b5244ca7125e10f498cd2cfdc9713222ad4f302"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h4-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "8f3b59f42a9f3bcc024231f41cae4db842e19ec38de6e716f6dba4e8d1d69c38"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h4-r12535",
+      "target_frame": 13353,
+      "movie_sha256": "aa9e3b3504468c340b1040f164f9515d2ef9e48c276a9989686a56d68206bb21"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h5-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "9f3233854b6c9bf5d9640e5a20b0ffb93bfc8307de8dd1b2a259cfa4616902fe"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h5-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "fc8dcff0af847922ad3a1d18dc27a3bffd077fd9596ebf7989dad101dd31f81c"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h5-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "889e8aa93a35990b64628ec1335a8b00283a94dee5a5d141a6f2c3cfef34b846"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h5-r12535",
+      "target_frame": 13353,
+      "movie_sha256": "bc65804e3b785ee45959fea156c5fce2da46128309192723fea8a4970371b63f"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h5-r12536",
+      "target_frame": 13353,
+      "movie_sha256": "a629b0ca734ed64015bde143ae95317842bc4d6294f4d70b71353095c5e64a56"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h6-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "f716728df50921dc87244a666070fbfa93fd1c51265f431de38010066e933d04"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h6-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "f4cae8979e498b3eaa5af7d6719964b6341478df367c119d38b06c77ebdd13c7"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h6-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "894b07364bee7b32c6fae8f9c8a9f177f627b818f991542fca636bfc0a8ef106"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h6-r12535",
+      "target_frame": 13353,
+      "movie_sha256": "4273ff3e5a4e2c70c8463b843780b288c3b51dbc6d03e135c5bb33c5144448e1"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h6-r12536",
+      "target_frame": 13353,
+      "movie_sha256": "09fd9439106f17657b1051ad2dd4391c7f78d3e901130572c294f4a4ccc24789"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h6-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "94bb0a30d313876dc132c2a8f20aabc8e81fcd7e8f705fe668263d057c5af5e7"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h7-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "b60e2af2882cde36ea0fd31aa76b7b033299c1980a6b3dae51c00bff3adb1ea0"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h7-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "de2650b365d552465de4468f39b9c0362cee95c0d3d340cafdbe8d7a15a006f2"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h7-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "fcf965ad58f7471943eadce74a778803d7f6de547ffa9985c03ffc8cd40cada9"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h7-r12535",
+      "target_frame": 13353,
+      "movie_sha256": "560f2255d500ccdb2675471db1cc409b00d3bc1eb3976b708c5039d466c68d96"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h7-r12536",
+      "target_frame": 13353,
+      "movie_sha256": "d973804820aa53975afa1d24653058b1b0072dbac582a8e6c601c4c713fa5f46"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h7-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "25c87a078b114c15c8af41b7d979a9e342f4c1dc27bc49cc81b4b080a4c3d6f4"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h7-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "bc12371c728a3b01c5504da3a7e4d6ae0f641e8b0673069dee5b94f73f294744"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h8-r12532",
+      "target_frame": 13353,
+      "movie_sha256": "c919652486797f866da247fcb829a67353843b5e3d9207c167bd3be48d9e5d86"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h8-r12533",
+      "target_frame": 13353,
+      "movie_sha256": "8face0e5e31cb73550fa144db8cc3ff672eb76145d3af5f127926f9d50cf3cb2"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h8-r12534",
+      "target_frame": 13353,
+      "movie_sha256": "7ebe271e22bec0081edc4b3f2c06605b98204378bee8564dd0a8ff09d157b3f7"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h8-r12535",
+      "target_frame": 13353,
+      "movie_sha256": "9447e1c777723a23c85c5fcdc64b9ba83fef5e3faa5a20576eed6c6dd5912e70"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h8-r12536",
+      "target_frame": 13353,
+      "movie_sha256": "b8e460b151766d52ca027fecece3a1cbe8b3eb28cd51eab7a8fb8e72dd472590"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h8-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "5d1ffc22f4440a3251bee1ac2a33b057268c905be3fdd290339d51b8f11f2669"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h8-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "fc802ed5711c51b44c27a8d6cd64587af326f08b52172e9fb1effb0c2a2246ac"
+    },
+    {
+      "batch": "double-slot0-ascending-001",
+      "trial_id": "rising-j12524-h8-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "68cdadf3eb71bbe475883696c8116ab811a45019319784105e7dc0b29f3387a1"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n1-n-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "d1b98beb6c1ab5b8beb420aa6743ffdd7a3ba251d1bd1db755afa68abb24d389"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n1-n-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "b0e974fd54f139078e2f64406a9a7ac77a6723afc7101eeac9f6eaec4def50fd"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n1-n-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "5d6a416f66bdd97ede80d949c9468f0a3e3a4b8b0fc82b0131071b112769be39"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n1-n-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "57a525d365ccedad2de3c6223598de6b2f6b6a4258606a33bfab9a84f9a8b32c"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n1-n-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "58ee37e1ee18afccec4935be5474acbe1265d4bd924c09977f03d2539a01bf7b"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n1-n-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "fdaada803b47360bf0fd23a5e27599ea1ad84ce10670ed8fb984fccc5f2e8d9f"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n1-l-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "78777474efcef4bd5fda696e5c708f29191deaa3009dedcf78316715e2a6ccb8"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n1-l-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "8a6b14d7f74904cec5c7dee83db62697dd218bdb7e18c744d16ab28a69d97aa4"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n1-l-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "b57777949a207e375f645d697473b4ae41f572e74a8234167723c8db6a0c4d49"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n2-n-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "60c14f58ae0cd677a97a37dd8259a0a2222b56d1dc559d153dca38a0bd318dd2"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n2-n-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "5fd478e30b56a19fe3b81780e429009bc0952f68f52440a77079cc9adb5f1bfc"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n2-n-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "c0fe2ca1e92667595117203d9eb8b7b52b44b65d98e8921eb0adc39842768f75"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n2-n-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "e24e84067af764f547ff30803c17b36ab4610a3fc3e38a3265ac699145670f2f"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n2-n-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "868b28e14bdf6d10752494da01b55540a6f27ec10c1e63c84b7562b7f94af79f"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n2-n-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "af8a574b54ae9021fd899ddd5e9095c241953b00eb946dd1aa0f1dc97500f731"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n2-n-r12543",
+      "target_frame": 13353,
+      "movie_sha256": "50cdb2e5388ea980a9fda44cdd6a0d0eb28ad69be478444a334d0234df3ff99e"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n2-l-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "9ece5a55b784543b1c9c8648b7d8de9728706b6c72a2b2e5105ba218c7805785"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n2-l-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "21b5be7b2065b4a6a29bf48ba731c1eb652c3be9d3d5583018bd8b5cdcd29b45"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n2-l-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "08bf8be586b707422ace1cd2e57b8c305fbd0ffd8b55ab93a2cc9a6e5484f440"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n2-l-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "b57ecb50b328391ffa196f3ea527c5def97b4b8965389a44764cc1b677a0dd66"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n2-l-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "e53f90c00541c14c454b5af31cdf8a66120e017c00ebf783bbf1ceb93d872ec9"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n2-l-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "0189ecdd642eaae9c9246ad10e142dd0ee7eb0c254f2c566d434deb2ed6c8867"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n3-n-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "0fd4672e1f3bdca762b80e1aea026adb3ef93048233bfa1c5e6ba12f1b3958dd"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n3-n-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "67db5f25390eaf04174c1d8167cfa7b7dd68669fa1f9e8e921d2c67d44f5cc5d"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n3-n-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "bc7044527ec0171c1b6dfc0684a27446024280a5e807a3a220f6eefdd64e3805"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n3-n-r12543",
+      "target_frame": 13353,
+      "movie_sha256": "dced1346ee0398c1d937546888102275ef03095de26c15fef9f6f827285ebb49"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n3-l-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "06bf6e31a9955d45c7c2d2202f8d0ceed72e6fa5e0ecf5211f7c5d420dd531d4"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n3-l-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "083ba16f9d9faa63d5473f9f3a0f62fc54eb9ebc8dfdb13150c6ce34da082510"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n3-l-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "06e5f637f9303a4ea7f519e277a38b9d07916d2d7c77c9ee4f28c56f1c12d88f"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n3-l-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "287534c32ee55337188c4eb6189ae82772192d45c1cb35ade496a04b92dae334"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n3-l-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "886126ab82793cdf24e0a290ab6e538d443db4a31077cbaf1228868f2b2f508c"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n3-l-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "e5faea2f1d18d852777f34bd69caa7726a6f16bdb8535b73de0f5dd21585dbaa"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12524-n3-l-r12543",
+      "target_frame": 13353,
+      "movie_sha256": "0f1ee8606d10fee8d77935550b862dfb46cfde9746eabbe93cd90c89bf218ffc"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n1-n-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "7940c4e86e47b69d9ed449deba3710ef805ef15f405c95027b5362a3b9462e17"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n1-n-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "bfb2fd23244608638987585e1f129f7581689d85aa91f868ab711f10ada0ae52"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n1-n-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "f8b1dfed822a6ef8837383a4fd4217870177a5269d56180a21feccf9a7485589"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n1-n-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "fb1e82661a486c4d7d4ae0ab59afdf0e30a21eee01f1db70881deabf8cc479c7"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n1-n-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "3eef46bbabe733048ef47fa037eca2979d5a35cfcdc4a9c32aaa4a658d79a83e"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n1-n-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "130d8eb993a4f81033ebf661610cfa64364c2c82ee58e87ed52c85528df781a0"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n1-l-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "04ae6e581f0884a06dd90674dba1588e9dd22fa4457a898884420cadaaed92f1"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n1-l-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "f0ca0b0282fd29184df6b8fbf18acd43777c3bf425a1b63632fa34f2eb4a20e2"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n1-l-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "8110431f1cb81e0231b987ab5adb349705ed07aae206ed2333e0918e36ce7e98"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n2-n-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "c9f5bd49f1bd95b657db14ba7226e8c7f9a96ffa77c2e9a0a932c19da687393c"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n2-n-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "054e03e5fdd1b57ef4c4f25fae3c5d41a80708bd0d2858ee51773d548317c3fd"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n2-n-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "717efc0038907b8b8eb2d9ced4e476d12051536f0eb1aacda5a638022d2ed007"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n2-n-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "42b02e21e5a835433089ea4260eab449bd6d8f4953c04bf6d5cee679f21db79b"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n2-n-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "cf4e4f865f94274db2ccbbd15f857ff347d5b6e1c7749252dab27a772c2c0855"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n2-n-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "bdd3f045b1837babeb372cb832b0dc0a8df0cdab66ce5a1048e81477ff632897"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n2-n-r12543",
+      "target_frame": 13353,
+      "movie_sha256": "f2063b827523d1dd87aab9f94486fba1285ab8dbc6b017f81b283df00e2ec389"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n2-l-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "35b4b7ab48459da46b89c509fd737de0f6db544f1ff7b1bada662f0bb7870390"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n2-l-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "57d23a8ea50476a43cc1b171d93625cb235eb8d6d1f6fe445247efb43f9ab25a"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n2-l-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "e5a9c8e3728f62bad468c21493c4068aca8696b1d92c08974100271c87aa9b0d"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n2-l-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "0bf844663eead6bc98440e046395547aad8a88f7dfe82ed4391745b3004098f4"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n2-l-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "d43bfaa63b1d8c803b6042428cb84bc3d19c39fbe7252a8b167c5a441661ab57"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n2-l-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "1006ef6819c62cde0268055b4b0170b3020781be9d7c42808c6ecd07c924848b"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n3-n-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "a69a858881ab96208327ab85426d32154cd134ecba007a856b3ebfee92a01fde"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n3-n-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "f3283b3b04d769354e1a21b4c31348a1d1928b83799c8cf19d66d53f3d600e9c"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n3-n-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "4557efa4461b9b79db12bf3433789c199f8cbdb7c04a26ed25cc7784991b3e47"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n3-n-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "d120117d0279ba74bbe9224ceb4f1949ce70c53bedc0809fed465d72e0f65c5a"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n3-n-r12543",
+      "target_frame": 13353,
+      "movie_sha256": "bd3fe3ee77f64cb6e39443806c89aade50d3b17aa5ad5f3c799ab664b14fb160"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n3-l-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "b8bfcbd5d5cb1a00c279629683286a567b79406d28f252d2445c418a3cdc21a2"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n3-l-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "bc9610e74256f190820968c1d81773a63767b76c3deb170f7e6e4e4da55bee3f"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n3-l-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "f46ca6809c536fcf42b625ff834c9f386be7e95dc60bb09056394d57dfcc1e35"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n3-l-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "3e359fe4e672aa06535fa8a74ec04efedc15155beaf1e5a153c36d7e9f432b32"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n3-l-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "7b760cb178d324e0afe61fd379ab076be5b059f16cbc64b39a9165578a8a08fc"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n3-l-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "44881daffe2af393de9063577ade9c1e82a51dff4883a5e23d2efe935404d478"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12525-n3-l-r12543",
+      "target_frame": 13353,
+      "movie_sha256": "827092ca55a7e823e862fc7faa342129ab6d8013606fe06629a003d758eb2714"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n1-n-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "f7f30c33c8d3eca73807edd55faffd371a1daf97bc4b1479a14c49e270c3a9e1"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n1-n-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "0fa5b0dce7123c6bf446f97768b74ba68ce645a57e59ce378ad9fc1673f218f2"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n1-n-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "90d6334672b70862d8e482a2f8c7b290b6068f331618f977c7947c7ad0152510"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n1-n-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "9aae3f472bf722a4dac68fd318915e01c76e228870f1889e796ea1ce3ee18636"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n1-n-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "b5afa88e9d30b699e0debc1b54820e5ec38898bbce462d2226f5cf9843c18290"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n1-n-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "6c3e49b328ea4101935d83e54c0672b4588acf5270f55a85a13aee3c2756295a"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n1-l-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "c9fa1fce47bfa1ac16a7292a9cee464cbaf27eed60e3e00ecd130fedf6ae68cc"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n1-l-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "728a26fba3c739c7ae512ca6da2d19ed22f2662d9569ff358da45cb110551c6b"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n1-l-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "b12d346aa71e32173aede74603ccebf0c0325f30476f95dbbf4d33bfe854f5af"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n2-n-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "7cc1393b4b06c3c184972e68eb0b024791b05720a6f38cf3031a030b240ecfa5"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n2-n-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "e839e71933e1a37282427eb955df4f1b86748aa644b9da4f6dabd091a8b7c0b4"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n2-n-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "1c876e5d599c691e90e602507ed08fc5d0cd7c22fd1aa53e6c772af959a0f30a"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n2-n-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "2a61307e8061062259e4e744ceae13a942d9f9a5898e307a01f87eb7a61967c2"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n2-n-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "8fca9e3557bc92c8869db8ae2f26bd2633ed04d27dcfc07bf8d173cf616cbd68"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n2-n-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "5839aff3fdec58afd95be469f312af648c2b038bf08b7991a7a71829cd34174d"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n2-n-r12543",
+      "target_frame": 13353,
+      "movie_sha256": "d2dcc06927640b4aae939d6a93d9f05447ba66c87056dae2c3712798f02a95c9"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n2-l-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "516ca0312ad4de2b726d39c9794f75e8ec49a6e06baaa75ed29480bee679bbde"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n2-l-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "411094a4830ca288b5ebf030643a94a3589ada1ac48f3634ab474ffc01693cc7"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n2-l-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "bee258d122077cf2df592134e6c9c2d948db0e194d02fbfcd1d13385ce9a408a"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n2-l-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "262d1360e30222c73b9197da6210aa792faf2366b43a2119f59af5c9b6e9d65a"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n2-l-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "097185fb2bb6e796ab30e072a2df261e0a968254f7a8f8866974754a65e1d549"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n2-l-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "3729f17c4392fca935ce790226ae4af38032cc6f87755c5136a3db5c09d0753b"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n3-n-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "d80f7ca704d862988b8bf2fd59b013ef19d8961b743d8b20f45f01da206aaaac"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n3-n-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "b7246753fba645d1c49bf3f9c12ce4fb89da5cc849592a7ac1ffe6f014008271"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n3-n-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "64a4e66c4b7fc16c860abce7f66544f5585b593bac2f2d266458ef766196bb9d"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n3-n-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "342e9db6c41722e7a5d7d28b3ab8189f16aca20c45749034cd3330ba53fbdbfb"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n3-n-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "1129c1e4dcc94b55cf401657dbb0985864a372ff43e0516f8067277aa227d085"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n3-n-r12543",
+      "target_frame": 13353,
+      "movie_sha256": "2edf0e360804d947fb4bfb6636b48985151c35d7dcd45dc7f4ecf7900f1c7059"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n3-l-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "ff15a5dcab86d0ecda577c3b0f32f139778a84d0c26c9501e8edb457738df0a1"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n3-l-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "3e4922753663814aa816fc10ae650a3a759986276a566c052bfe9fdc667d206e"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n3-l-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "ce5aba1aed3d20a94bebb6c1af2f2a27dcff161d4dff189c5c30633430ffa186"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n3-l-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "d5bf5f121fcae0ade5c0310e5fdf0f6fe1d82f63314103366aeca5d22e584495"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n3-l-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "eaad0356671b6b25cffaaf6df97c868f7d488b57ead019be748f461a05973c09"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n3-l-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "00c424541dfc847e4727192ee17ffc4f9963339ea602b2fb4d451b5840e97336"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12526-n3-l-r12543",
+      "target_frame": 13353,
+      "movie_sha256": "4420a1d9c70fc746d15a5d3681d856fa308e2cbe6a1905ebc6b69fa2d10a8d38"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n1-n-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "3e2224e26338dfe906c60235246adb2ebaabe8a36d6454c38b599fe57ed3d6f5"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n1-n-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "12bea503430624a46a76767e6bf1185b522c25a9deea82f3fc7438912919e7b7"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n1-n-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "104cae8a9fd8e822be57b598787b0e3cbe33577c2a5c44bddbbfa0195b07295c"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n1-n-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "76c86c4c2a4cfc5e2fe6bc285dfa309b34b9e081d75f60447d0d51c6c27e94f0"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n1-n-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "bf234682f9e8f70cc5bd111e2dfa7c914ed99f08d2ba31b204df6d9f70a1741c"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n1-l-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "4b3f52428e659cd1136e93715be12e959a39053a15cd40f89989c777dff5cf18"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n1-l-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "ec4371039809b052b32e2ca70d2df276aef9c55781926f82512ad483d901a57d"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n1-l-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "29b8e4084fa4ee0d4db20cd9d354211e2eb656fbbe77d2be33955ba7f25ca4a5"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n2-n-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "8917dba2b6b85d43753fefaf6355d2d59d95eb5e735bc0b2359bcdf611bd1637"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n2-n-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "352e5804847b911002809820944b4ee56268fb57baa37ae45d3d4668d761bbd7"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n2-n-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "85ac0a24a042b81d16366aea482101cf9c8ee5518ad01b641ac16c9962b437ed"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n2-n-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "a73a24f0db1b402dd7e2c0b562edbedef798ca242e6c9b0fda3860d964356d4b"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n2-n-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "66ebbf5ead183e32d110743d3fecfe2ce1cfb203e8e6c060eea122c34438178a"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n2-n-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "3341a8a10984dc1de3b319f465787110cd450e8efba77be717b5079748055e67"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n2-n-r12543",
+      "target_frame": 13353,
+      "movie_sha256": "4bb2f79d1057ea20946ce7e04d1361127ada50bafe32e0615286cc4b59849281"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n2-l-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "e2d809168173bd15304a1debbcccffe0b183becf8f74eba0d8023c5b0d5224e7"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n2-l-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "4f5999701d81230f70f36c86b69f84c4ab62a0943f253795065cdec66c17dba9"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n2-l-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "f2e745e78e72e9d677322121f9e2c9dee0c52aaa78da4bc3b96516e8d7895d74"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n2-l-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "6c73eb68ad8e204f9f222b366c9f071f1a2559fe2344c5944c2c64afd40ab8af"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n2-l-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "d192d18ce8d5c708c3d8b8aaa6b7101ac5d4259886d8874ac78910c1e21e3fdc"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n2-l-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "5a83db5f5ea7fd8d571968af844d4d1b24233b72cb2cf41805684d2f955a7561"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n3-n-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "53607cf8a079f31f86a89133705bf89583288ba8cb7852ef20e1c66e6df9283a"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n3-n-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "cd3c9273a4741981796601ae2d3b8b489b12a0237d9c1f230f5208e2d73f4ffd"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n3-n-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "232461885a472e2b7bb7fed879370507c21937066877282b840de1bbfad3976f"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n3-n-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "b991cb89403cd025d14d73e594b77ca2c87bf3959a9dcfd786eb66c67069dad1"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n3-n-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "ff48a1e35496804ff6829cf7875edde609e70d66cd0c27bf1ec9365812c1f87b"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n3-n-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "703a38756194d37c6867fe0dccd90de9da52fe26e9f4714ef5196283a763593e"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n3-n-r12543",
+      "target_frame": 13353,
+      "movie_sha256": "efb7fc61917fed232a83ba3bbdf8652722f5b4f9f9bf72791c07d32dd6fb529d"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n3-l-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "fa0bc15415ab8a45198958f02d6f54954f3c26bc538768e263147a4aaceebf15"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n3-l-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "83b7e62c2d4f10500b4ebefece32c81f7ddd4c9882ecdf9293aabbd80833d189"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n3-l-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "c84b0fe6806328b026c07a10e085edd34c32d2be8c9620642ba5bffcb9ea9751"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n3-l-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "17e8c6089eaee30a16cac7920daee192f3c97b3903aa8109a382bbba3111e051"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n3-l-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "b55659913b767d03629492a32db795b30957e90df4eb404d1f8476a10f7c5778"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n3-l-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "fa9386800b1d6bf59f1892f22ae2684f4584a0d9651081358fb61ca03f4b1cb1"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12527-n3-l-r12543",
+      "target_frame": 13353,
+      "movie_sha256": "ba6d2f2fb41ef50482d3445e2c69e0fc453ce291a13ce78e6d49eb9261218c00"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n1-n-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "78956489c6a511671896db17eacdcf5108bac2d0852561b4cd2db68b8e79ccdd"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n1-n-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "d276bdbb61235d5d309f543a6b493542448c232a38c1bce711b36f306ac94c5f"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n1-n-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "436b7632d3a633de007c86caac03f88f892df5a45822be60d1cced1415d1587c"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n1-n-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "b74797199fb5e7bc1172d7a4c6179004830a09692b5d73c3e3f3bd29e24c027b"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n1-n-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "d683f7362014d702941f91ac90914aa03823e9649b62b8265bc9b6bc18ab69c4"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n1-l-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "b41c3e4e6c87b060c7406a22e8fd2d60508838e7e0ba783cd0da03bed138655e"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n1-l-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "2dd5cd67ba673f5391d727c3b6c1c2d7e955b66c7cea971026d118ae4ba97e2e"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n1-l-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "f6f0c9d6fc46c51c60af37034fd5cd25dda6e33be25c3c418b8d5ffabe1de93b"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n2-n-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "1d8e876bedf50098bb9f583b27ebd8e751bec6285e251d4f4c15a187fa8004be"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n2-n-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "2adec8b3ef792dd86eb23356bf975342aeb39554a18453ccbcf4abff7248db6a"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n2-n-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "eda16ce4b8cf2453e03e280a81e385bbcf0c2ddfc6c2a90b85853e65d8bc7c3f"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n2-n-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "b793af064aae355f81c85b3d527e8b1d7a506a9f23681a7948d00357204d1e58"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n2-n-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "2aeb3c18a133cfc1d2ab0677abbfdcfc95b753f58f9b21613414cf7547d62cc9"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n2-n-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "e44fb7dce39b67ffc22a0140914f97a271b87b851ccba9a358d73dde02fa25f0"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n2-n-r12543",
+      "target_frame": 13353,
+      "movie_sha256": "d65d44e6583b979ead5fcf895b698d31a284a7a317f96be875dbd98e1f10590c"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n2-l-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "0a481ebcc635c77da835d3119860ff73837cbe5ae54610d77875d04802b85e30"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n2-l-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "915ae5130a227c89fdac446a705f027ea3dbcb62602e5bd27c3781c507c33cd7"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n2-l-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "dfe79b446f86082c1c0896b6e182d42cf1e5042094a9c0ececf9aa6064dc7cdc"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n2-l-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "40951a8dafbee7741f3ad5d04268b81b7034ec163c091d5343d5d65eaf074078"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n2-l-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "58ad3e55290c6e4c8959e94da1472a6fab473260172dbbeca5b8df17d172ea15"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n2-l-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "2fbbf8635574131e0ce77fefc5f00e583cff99b99ce8fcef4ff7dc7dcdcd841d"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n3-n-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "b569268bafc035e97ae43936eea5e7d1677b6c4807d752c2d4e6bd1c1f7bd0a7"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n3-n-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "c9380c9c18c50802d1c04221d460f91c63744cbae03ddfbd10f0d83dd920bf25"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n3-n-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "2e6e5ee82e6e9fa667848f8387c83773309ccb74ec447a5f5d6694884e122903"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n3-n-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "5cdbc8135febea594e2dca544b615229824584daa952a4035ba46fc343192f1f"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n3-n-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "2a31504f708874f5e120c0519e97bb9319d48e36ec64ffa9b5a5299afd53ff53"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n3-n-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "eadab038d138e92b9e9fe069ea3ebfaa890f7caba938067a2aa08f31c8b5e510"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n3-n-r12543",
+      "target_frame": 13353,
+      "movie_sha256": "9db978b386fed5cf6af52b7410cf11a6a869f6537171f660bd678c33f231d979"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n3-l-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "81bce8a203e5b8ac45c0076cdd3386e5f8629259f70d124c8caf31be29eddbeb"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n3-l-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "e6fc211740a95e06ce52e052010a7696647c8fd62eba33766c654d48e6e5134d"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n3-l-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "ae3bfff701e6689b1338eda3ecbc683b6dd7859767412bb4d0651261a09ac211"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n3-l-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "3243a8dab22bb96edcc814c38a08c1f044ac5ccc76f6d6f5c18f5adba23f4cf3"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n3-l-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "d2b2eb75cc95629443909fae19874b1c100950e445290dc81096f8631c65477a"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n3-l-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "d77d019e47354bbb469165b4b0dc99e65436e44815aeaa0441cb0e53a53cda77"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12523-p12528-n3-l-r12543",
+      "target_frame": 13353,
+      "movie_sha256": "fdd83611f0de995d99ce4b8a46fb2f233d8815f2f0c873cd4bafdbb7bc98c273"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12524-n1-n-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "f9f074c97cf8d4e40aaefdaa013d203919822276f9f7553682996b7b9c119e17"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12524-n2-n-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "eaf58aed164c4d656a2d479b5d65e187e7c526c94c1d6902a1df98a811dc5068"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12524-n2-n-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "71ef6f1595fa32b70c9d93a01f3cedd58a480cbc9aa9963704958090c10fe5a0"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12524-n2-n-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "ad3ad9f73e18a050c75e539adc8ab190c5d6e7e52482b351215613837d4f9199"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12524-n2-n-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "6f0953b2bb718b3a500906c26e41e777ce29aead7abc678720bc3bebcd62c5c0"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12524-n2-n-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "529ba12a99be0f28c6c2f32b25c9431a4da86a3260704899f2ab616e1b2ee983"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12524-n2-n-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "99549079c9a8307881e6e90889737e6edb49ed7caea8ca19f0096c1c8a8c79a9"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12524-n2-n-r12543",
+      "target_frame": 13353,
+      "movie_sha256": "ef4db3cb760392ac8d9eacf337c3d82737e49d4af49b31587764c8b6ad56bd2e"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12524-n2-l-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "3baae0cc4ae07feb0c18d2b8af29693eccebe9fe9445322c87b3fc0eac3c7442"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12524-n2-l-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "796aeae5f11826a93dfbfa0aadf7fe4f57a704e5d1b6107fccbecf964eac8b6a"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12524-n3-n-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "462a7205c2c2c97f271102b8bcf9b820e503e9df566fd784cd48ac27c33acb1d"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12524-n3-n-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "97d8dff98e229df686eeb1d2024adaded5645c784b0b6e0de1be5da50afd9b6a"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12524-n3-n-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "89bbf6b39e37c68f60a0bb2b0633db041579c50896b7b953f0d309624bcf9978"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12524-n3-n-r12543",
+      "target_frame": 13353,
+      "movie_sha256": "1676ec6dbbfe32779f9159ca45083d20c4b33896213c1c2bbc7f2f541370d1af"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12524-n3-l-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "b9e3c2251ebd6c275b8d5a0bbdb8ae5309facfc6ebf7656352069b96cfe4a0cf"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12524-n3-l-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "3b62c5faf78d616f6af03a83a13f485fb088b35ca1f895bfa744f7d610d9572a"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12524-n3-l-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "e36dfc2818535b3b75f9f395cee0039d30f1cf21e0431d60e6099c28f90103d0"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12524-n3-l-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "21c2c2dda31f300dbf822091b5bb455aac6f9eb63c544da3c389f3b522f2e231"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12524-n3-l-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "e4fd25ac47298449a3ef1b34a2b8928a42f9ec9bb041fae608515981199932eb"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12524-n3-l-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "097e05d10b2a7d5ebcceeb53cc97aca34cd07f0d10215de2b684450f4d6fa47d"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12524-n3-l-r12543",
+      "target_frame": 13353,
+      "movie_sha256": "7bf105cb62d56b0fe3aafcd736e2a8e37afd26107dd973b357c6f92ed8c98028"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12525-n1-n-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "4dc969e859e759ee449aae223a1b9029177eadb171a4c5556f8566ce4db0009f"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12525-n2-n-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "079899026e455526aedc129744e6cfdbe7c2cbf131aaf3e932c94d83ea0aa1bf"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12525-n2-n-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "eca3b4360dadf655c424461edfba6f7544d0e57494e05c06455c4b9865fb6ad2"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12525-n2-n-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "18b98c84d939a09ef8cb72a9bb1bbc19c80447fa026e20fdd9283761efa48953"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12525-n2-n-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "a2fa783a58aa31309595b4b68f2f4e4b9690af9fd2a4b7377b54074670854e99"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12525-n2-n-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "c51e2d9cda2aa5f4c864adfdf504042a02b5711b01b546368eef93d628f26056"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12525-n2-n-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "86f70796c6c637031567857683b61ada60fbed0d5bbc31040f4f211e8f920c1c"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12525-n2-n-r12543",
+      "target_frame": 13374,
+      "movie_sha256": "7e0e32133cabb81d7e62ad152068489bf7cdfdf215cfc59082c5d8830dbb0ed3"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12525-n2-l-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "532643a05393c932a3db8a4ae20da4090349fa0b2ca44cb9324015a94b7f1a57"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12525-n3-n-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "9408ccf4949e55b4aef207539d5c2b6fc50a625588861a9526c8a47f10bc23e8"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12525-n3-n-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "94219af1d4528bea7223315a76b62daa72d78a222e9a172818a3eab44feb8495"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12525-n3-n-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "9f7ae768c8b146bfbeff5a63567ec0342d81ac8a15e367200d134e84cfbeae24"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12525-n3-n-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "1f7e08b09db24d3804c5d83a41d618a15fdb78ce1762cf545f25d0c5262057a1"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12525-n3-n-r12543",
+      "target_frame": 13353,
+      "movie_sha256": "2aafbe58398a649c41a6c13f3a7eba8316178779bafc5c7ec2c67083cba731bc"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12525-n3-l-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "d81be77b3dfc77e2baba0789bf90b10fad97f52a13a49d7b046db7e80575c927"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12525-n3-l-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "4e24c478629d7400d6d192d063d5a0fe2c44e75e1c316ecad261930ab29c72e0"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12525-n3-l-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "767c25aed85d0d0f05edf2a6c92fedf7b06e20a01fd17f8d6f39c9d943a41371"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12525-n3-l-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "baf1e22e3fad0532ff5856512519673a6e6df4704dcfce57e60abd8a458608c4"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12525-n3-l-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "2cf832a9381f4b7668d329c2c5d56a4a800a810425ecd4e7c87af0f54ffeed04"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12525-n3-l-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "a6527a6b704a332747a59b81aa08d71f1db2e6764aaba87d3b4fcbc991423735"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12525-n3-l-r12543",
+      "target_frame": 13353,
+      "movie_sha256": "12e5083e2fcd7984670e8f7ec9da6d0e8774a7c1658fc05056dcc568f7d1551f"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12526-n1-n-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "9e9b181b7d0af4a3a12942deaee208fbf256b1abf31b6b32b1192d8cf2ac453d"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12526-n2-n-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "3cbd5c03e623b20ce7a119a2233957375fb08848e29a29842951d12d2be0d61b"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12526-n2-n-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "9f3f661bb15cab4310e44a3743f739fe20386f0a4468975cb88dec8653b43be1"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12526-n2-n-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "583fe69813f632212e6bba56de76eb0ba8ae4539822d25e794befc91d1f721ea"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12526-n2-n-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "7815f32b2b787d631673541d95c8884293cb1d9241411bfb048d16a3c9f858ed"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12526-n2-n-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "f10f2c60742b144042980a86e2676ee80da5090c4c98ca8931ccc548f65bf071"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12526-n2-n-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "9e96aeda650fb18b52a2219423ad34f611cccdcfdcf1e99fcb9f72076fe06403"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12526-n2-n-r12543",
+      "target_frame": 13374,
+      "movie_sha256": "9d13ed69a797f6caf5d5a3ef54ba3cdc1492146edee830d60cb93fb18986d2f6"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12526-n2-l-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "1f04513482c242201e50bf3065ebd20957ebf430aa5ff5baefd9da6cd0213f92"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12526-n3-n-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "7d4cc4b08b94ce23cf7a7c5ba1de8239a2646e096673a4769fc2dba349e73bde"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12526-n3-n-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "e28eb6bdb3e5028b0ade86a04579d80a6b15d0c4f0b9b9b92f3f854e327ff2bc"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12526-n3-n-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "1dc61ec716ad0451dd8b890473c03d18375d8404826cdeddb8a72227071aaf13"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12526-n3-n-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "d9d20ab837f7b051a5369975266b91b3a1ee1b6d054f67e0642c3e7199dad4cd"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12526-n3-n-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "d173ffeda014c49b53073ff485da3d0e0d7d421705ca770bcee0a2c0e88838c6"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12526-n3-n-r12543",
+      "target_frame": 13353,
+      "movie_sha256": "edf740731ace1f6c24a17600cfd027c6b0908bb90f3c65bc8d10a950f2f5f76f"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12526-n3-l-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "e09051ab026db6da4fd21a8952bfdc5c4ddd29764d039aac5d8806b343a4a7c6"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12526-n3-l-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "1e74ab7300b7af958b2592c012b803757c7ef948af23d519bb2c7dad93a12c8c"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12526-n3-l-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "a762349682c29668fc1baddbc42b8bb62328349f6d066291b76f93cad60a775b"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12526-n3-l-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "57b55e5997ea8570722905f6ac242a8aff895f3359998a2f033c772028594f9b"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12526-n3-l-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "6b7e2740fe926174a077bb9824f27c1958db5ec5ea3abdd652220510f636061c"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12526-n3-l-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "5877a34b120475ee97dd23d3482b721505d730be5a33c9db6f46ae0c40e09f45"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12526-n3-l-r12543",
+      "target_frame": 13374,
+      "movie_sha256": "cb2c24335da350e2a35d3c2aa56cd1f85a0a9761e1b484af34b2aaab37a41b17"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12527-n1-n-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "a9e0e56c935d320a1bbc565920f280704d19cd91701692b771ad2c52aa61382b"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12527-n2-n-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "9ffaf759330983f55252dd480cfff0d397ae3ff660433ae146b03a7fb719e6d4"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12527-n2-n-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "c127dcefaaaef7eb5d0741a83a195dc145d4c61b66f4a71e4a324649817d0a41"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12527-n2-n-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "8ee99fe18ba2ac6686255494bafaccaec385a706851974385948074bbb2c145f"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12527-n2-n-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "30a23d3088437b2a07ddccb5d940a2a2a4f7d66902fbd1532b2970448f61ce72"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12527-n2-n-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "cb603bcb9cf8cbfec13af54937bff52e4b826e9669926f40c80eae5d6e74ee3e"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12527-n2-n-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "6e906c55b7c8106fd7de81500e3bbb0af3f27367d6c2803349832403d569c812"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12527-n2-n-r12543",
+      "target_frame": 13374,
+      "movie_sha256": "f4272ccd2d0009c5a96b363f46a091761db9578aa56cfe77e7a05290f2538c33"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12527-n2-l-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "51e8fc74ccf3fb8225f84c464f07337c266a33857c3c24904e9290a27ea2001f"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12527-n3-n-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "df11440cfe1515a9e358e6375c90bf1ea5338e8cd357593b8781289fd92bb61d"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12527-n3-n-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "bf03c3cb7d1d06fb365521eec9b64a2c91206794ab5824266240426b1282eb82"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12527-n3-n-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "23b7d015e6585cad80dc0934bc99891bc706109f87787de6cd3a11f69c13995d"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12527-n3-n-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "2dc94029ff946d9f52bdb7bf1e4a1babc636e1640c5881b169e984f678e6bf02"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12527-n3-n-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "62f5e0c6c537af55001b5390a668531f2b6b5501ec34d1c18a0bfebed43bc6f9"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12527-n3-n-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "d5f0424e5da0e5f7c775eeea275e20364cc0c0ecedeb5403db050aa610284264"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12527-n3-n-r12543",
+      "target_frame": 13353,
+      "movie_sha256": "9da5e5cff3d4d63b79aa5f9d4779b8b955ba8da62c12ae2c4f53a48abbd947a1"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12527-n3-l-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "46196f0bc38a2fe1cd1c57a8d9dcf300f21ffe380e48d67145560688e3ed3fb0"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12527-n3-l-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "d21020608e7c064658f2cd877c1c402fc83a5033ebbd46db1b7eaf4568be9ef2"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12527-n3-l-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "97a822fb397d120e510394c8cf2e3cf3566828e0fc9e9fa685f55f47d846d1b2"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12527-n3-l-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "8816982e0329bee9a803ca2376c82b9c15bad2c1b9114152b67ca50aa923b4fd"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12527-n3-l-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "a6ddd317f1eb59bb5905cc0a8a526878f857c9290053cfee71b4b387df7a3ac7"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12527-n3-l-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "f849e89e203d7fb500fa80210e5a4cec442233421ac8411ea0a75a90331a5db1"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12527-n3-l-r12543",
+      "target_frame": 13374,
+      "movie_sha256": "14c71b9e52ebfe6b30423075ab5492c584fbc25e4f5ac28e9c103e459b57beb6"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12528-n1-n-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "b26438e48efccb589aa841113d550825da392929bac9e69b2de3b49f0396798d"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12528-n2-n-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "2963fd7a0162b380bc68dd69cd5e650036300dc73f93dc488ea7adbab46b50c0"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12528-n2-n-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "5b9df7bc3a5f93457f1c5c55f701b21f85e3d0da0d2b8af3a840b35ff217a00f"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12528-n2-n-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "20927f6eb4f1289ece05a894073df018950599d93e2c707c8289a92072f618cc"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12528-n2-n-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "6e25e4f7236dc2abd0d6150015238c2c29b466a0bdb610ec3a9b0170c839f7d9"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12528-n2-n-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "75f51e2e5c6f79f4262c801b3dbb0440cadf7af39dcd06b555adde9985004de4"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12528-n2-n-r12542",
+      "target_frame": 13374,
+      "movie_sha256": "92908a2b072c8429bd23e7a0a5446f1b6df149ede40371a21dd41bbd2a9637e0"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12528-n2-n-r12543",
+      "target_frame": 13374,
+      "movie_sha256": "aac423a02954056a85f19b0673cefa5ac2ff6bd4f24254dcc21dae52af57542e"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12528-n2-l-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "75923c20dafa1b3499ec1d94d22977e239e0035065b05181c3c8dbdbf127affa"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12528-n3-n-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "bd253bed5fd32d6edb6e7a65938cf5b6869ff3ae950c5849948880588175ce7d"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12528-n3-n-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "79f3c4052c0ab90b2dbdee66f4bc600316b9e938e776cf9cb5822959baff5efc"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12528-n3-n-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "7efe3c6ba17a3702301d5eade996e1e7e0a0f5f96aceccfde9832e5590270006"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12528-n3-n-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "81444932c2052a2aecedbde9cdb90361152810adf14d5e645537328fa659c370"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12528-n3-n-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "f0ceaa7c9cad35f23f8d279426e9e8e43b0d6052dc5a81d02f501978773f7b16"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12528-n3-n-r12542",
+      "target_frame": 13353,
+      "movie_sha256": "6528271ed5d083c0bc8c5c74ba28a00a9ddf5f90e2b6b4b63fd9979c5a7f7662"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12528-n3-n-r12543",
+      "target_frame": 13353,
+      "movie_sha256": "93150c5ec0eb415c94beae8121ac7031203fa8fd669652638174b735e98bc0cf"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12528-n3-l-r12537",
+      "target_frame": 13353,
+      "movie_sha256": "716527ee9bd20633f9d85271a4dd8b7962486d5f43da46a1fb48cfa6315b5196"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12528-n3-l-r12538",
+      "target_frame": 13353,
+      "movie_sha256": "4654616e6151eaf589f180414f5f562c4df70c83d3b8a822bd38c78cff97170e"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12528-n3-l-r12539",
+      "target_frame": 13353,
+      "movie_sha256": "4cbc9c2849db8de14caf1546c0dc2490b9344bf419f1f1b58071ab7d23333a74"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12528-n3-l-r12540",
+      "target_frame": 13353,
+      "movie_sha256": "266b1d7b5cb61174ca178e3b4858184d80e3e3192e93ea72916e5bc298bcfb2f"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12528-n3-l-r12541",
+      "target_frame": 13353,
+      "movie_sha256": "879d4f18c089827ac299c6ee351aa12a821e303ebc1a908427a50991c060e357"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12528-n3-l-r12542",
+      "target_frame": 13374,
+      "movie_sha256": "a11bc563b711539476ac11f7aac806490cbfd8b1374c4ab7f3d11dc26517c289"
+    },
+    {
+      "batch": "double-slot0-micro-001",
+      "trial_id": "micro-j12524-p12528-n3-l-r12543",
+      "target_frame": 13374,
+      "movie_sha256": "6f3a10a448742f6ebbf9008b80b24fbe785b3fcf19d4fe3d3ae5dc9639fe583c"
+    }
+  ],
+  "scripts_sha256": {
+    "early_chain.py": "39f1f8c5da40072d0266496ef40250034ab23ab6dfb56a9a6da9e85fdc0a1a54",
+    "finish_probe.py": "5e5c1f64770ac977d942ec73ad98ea83ed6d0621aae8119a14d15deeee2d843a",
+    "slot0_micro_entry.py": "7fc80eb9751e34325582b353f0bf63214ceee97d182a7159ba732af6a3ae96ad",
+    "tail_observe.lua": "039d49da23c9ff6fe0f75273a9cfc6fc6c961e59c7d0a4d4b04c8dfc78634ecd",
+    "micro_observe.lua": "907f2a91887b1d8faefd625f7f96be0aae0d6e7f5df2ef659d657539a46133b5",
+    "screens.lua": "bbe660ce6e9fbddd38894754a3212e0dc1b467ec8505d00ec72485fe12d8b6c3",
+    "generate.py": "7331ff1d08dec3dcaf9f3ca3e8d86af02e4da46c9e23cee6bb2bfce0e51cd26f",
+    "slot0_continue.py": "e806f805893bb483188a49fd6eb116917aaa0344764227b92845d04e606e7878",
+    "slot0_bounce.py": "ab2830bfc30d2ee083e2a1c96cd826c88d185a24d10010ee0ef17e411f8606d1",
+    "slot0_wait.py": "456271feee0579eaa9fc4cb252aecaba3ec54b875187f1e6f03501df46a40d6e",
+    "long_gravity.py": "0fbb409ae96e903bb68fea31ea4b00b449b7f2bbe4323737e5aa5e3be5591dec",
+    "landing_observe.lua": "473bc7c86e40d4a06d96173350443123a6af9c00a051076f07d509a185130869",
+    "observe.lua": "b5fec056aae1f3476374e23bbf1b1413898c57a19dbb5a76c7b11652904f06de",
+    "early_finish.py": "89940b6dad3cd4b74afc4a39d2f134a4a4b652a13fddbb8a171fb017300d885b",
+    "slot0_wall.py": "715e8460d79ac0228399615cb395d44d71b41e5fbe191e4afbd6ec0590ddb5f4",
+    "summarize.py": "4e0f3600e52edc058f9dfa411cbdd6defe95ce1dedd3817858678e30f1aa9adb",
+    "tail_screens.lua": "8f03610c62af568623f173dd03946c50c269ec682a40cfd8a8167a4111da570c",
+    "slot0_stairs.py": "97e4045e36d82c1ee73dbf3e876244edb13d1995216187345493334b4635ce48",
+    "gravity.py": "5e269b314bb833c91efe3fb32ce60c9f5376c298657aadb811e1af8d24beeb4b",
+    "observe.py": "7e98e27be5d6a1adf83684555c307bb77e75c5bc781d525bf827f898570171b6",
+    "micro_observe.py": "32973b6375c1899297e1300284aa5e7dcdc62c96f321ee9c824c694172488bf5",
+    "tail_observe.py": "380474a49b856ac4347761849a2579fc316fcacf21e942f684afa89de61f13db",
+    "slot0_wall3.py": "ce8a5bd1a9a6875873e8728320637583915a533e800ad17be9640e4613fce3b1",
+    "continue.py": "78b9eeaa97773a1f20a0a6af36959d30322406d320c982757ec402ebfeb81456",
+    "accelerate.py": "31b7eb9416a3262c72338929abb11f27406f9c743ecbe8ec13bd355ef2dccbb0",
+    "early_repair.py": "454cab7e34b42a4e4090729ad2ea197fa263b555de1229da76ec858780a6cd36",
+    "landing_observe.py": "918e233f34906d2c618c510e81fdb93d6289b72510d1b3b71ddc232a5154f6d5",
+    "slot0_depart.py": "a9a15518d553a4ff7daa968ab29d559e97517d325de9edc814b4c0481462247c",
+    "summarize_gravity.py": "152873f972b74cd5f6cf837c11de863e5ed4aad84281370a2680f387e0dc550e",
+    "gravity_observe.lua": "1a17611f5e3e8e78b07c47a9b4653110489450ccfaa2daaf9654830e000711f5",
+    "finish_probe.lua": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+    "slot0_ascending.py": "415fa840b79e7949b9a3801339ae7fb83e85a372f5188648440dad1c6a6ed269",
+    "summarize_early.py": "34df370878ae680d87cd07f26ca2a7e1b1923ec6a80d586ea0eaa9aa9697a56c",
+    "summarize_continuation.py": "d3d52a296071f475f2ac99929a1fce69f9a28807da4a601c438bbd19c8c64226",
+    "slot0_landing.py": "0f7e04333c505257c99fdcd720e4754471ab6ffe4640828a5a3846d44056535e",
+    "gravity_observe.py": "aa82a90bb3c4359c5cc541fae59e019915019eef3083fd0ff6d59480a96cce42"
+  },
+  "candidates_sha256": {
+    "slot0-stair-base-12298.fm2": "9c71b35540cf7a63c7773edb93f7d521af7c2b46e739354181a3a1e02dc82b18",
+    "slot0-ascending-ordinary.fm2": "aa9e3b3504468c340b1040f164f9515d2ef9e48c276a9989686a56d68206bb21",
+    "slot0-completed.fm2": "9c742106b2cc283b8870dfc6af09e759819b25697f7a2ca4f8e20cbc7fd3590c",
+    "slot0-column-top.fm2": "8ba4d93f3405c14e578aa79b9a04c81c97952f6f03b964aec5543f2a6748b9ab",
+    "slot0-stair-base-12297.fm2": "d6d882534adf44bd3f3576ea1556b55fa563b8e72416459d009ced32d8e1bc98",
+    "slot0-bill-stomp.fm2": "00977e1237a1f1690a14682bef382a4ea0c3778df4b38fa3d78a8967942fbb22"
+  },
+  "best": {
+    "movie": "candidates/slot0-completed.fm2",
+    "sha256": "9c742106b2cc283b8870dfc6af09e759819b25697f7a2ca4f8e20cbc7fd3590c",
+    "correct83_frame": 13332,
+    "frames_later_than_r000": 210,
+    "lower_bill_right": 12275,
+    "bill_stomp": 12521,
+    "pole_engine5": 12525,
+    "clock_at_pole": 336,
+    "fireworks_count": 6,
+    "classification": "Bullet Bill flagpole glitch with castle-walk skip; six fireworks; no death"
+  },
+  "alternate": {
+    "movie": "candidates/slot0-ascending-ordinary.fm2",
+    "correct83_frame": 13353,
+    "bill_stomp": 12525,
+    "pole_engine4": 12543,
+    "clock_at_pole": 335,
+    "classification": "Ascending Bill stomp followed by ordinary flag descent/castle walk; no fireworks"
+  },
+  "note": "Separate from9502 earlier short-screen entries. All ten runs score correct8-3 through13400 and match R00013122. Native observer replays/probes are not new input trials. Parent owns independent FCEUX validation; no record improvement claimed.",
+  "micro_entry_outcomes": [
+    {
+      "classification": "none",
+      "pole_clock": "",
+      "fireworks": "",
+      "count": 336
+    },
+    {
+      "classification": "ordinary",
+      "pole_clock": "335",
+      "fireworks": "255",
+      "count": 282
+    },
+    {
+      "classification": "ordinary",
+      "pole_clock": "336",
+      "fireworks": "6",
+      "count": 12
+    }
+  ],
+  "micro_pole_outcomes_sha256": "d38f69c0a827182b4a50fac6f8c3ad2360aba6d23be8c63c2e20c753fcba7bcf"
+}

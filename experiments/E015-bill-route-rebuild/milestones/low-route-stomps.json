@@ -1,0 +1,77 @@
+{
+  "note": "Read-only reobservation of existing speed-low-cross trial inputs, not additional search entries. Endpoint failures do not erase intermediate double-stomp discoveries. Earliest Goomba0 stomp12147 ties the existing double-stomp arm; different cannon histories remain unproven compositions.",
+  "runs": [
+    {
+      "local_run": "local/experiments/E015/low-cross-stomps-001",
+      "observation": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E015/speed-low-cross-001",
+        "source_run_sha256": "31bed3be0c49e54c03d188be27f0647412e80b872721202070a143df7fa27dd4",
+        "job_sha256": "dbd4081a0506fa960618764d47f8dd2f3d2e2b679452ba422a6cfbc28066f30b",
+        "driver_sha256": "aa82a90bb3c4359c5cc541fae59e019915019eef3083fd0ff6d59480a96cce42",
+        "worker_sha256": "1a17611f5e3e8e78b07c47a9b4653110489450ccfaa2daaf9654830e000711f5",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "4014ad23e71a2db52e28c324a1f8cf779f36ad907486ae03689af38322ce2505",
+          "checkpoints.csv": "8d3856dad5556f7719f5271d5f4d9e7d645ee6f72e5efc851e3cf4a274b35d7a"
+        },
+        "note": "Read-only controller-driven replay of the unchanged source run; baseline RAM, gravity/stomp summary and checkpoint restoration passed. Low fall gravity is sampled from RAM; no RAM writes or values forced. Pit failure must be assessed using y_high and engine, not death_frame alone."
+      },
+      "goomba0_stomp_counts": {
+        "none": 418,
+        "12147": 165,
+        "12149": 99,
+        "12151": 88
+      },
+      "earliest_goomba0": 12147
+    },
+    {
+      "local_run": "local/experiments/E015/low-cross-stomps-002",
+      "observation": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E015/speed-low-cross-002",
+        "source_run_sha256": "f76bfa58919b565239759927a6df511cc70d070de44c93bc7df925d5b7da5013",
+        "job_sha256": "53ba523b4589da590928ff60a8195c9b78401da6f146853e4c816beb677ce256",
+        "driver_sha256": "aa82a90bb3c4359c5cc541fae59e019915019eef3083fd0ff6d59480a96cce42",
+        "worker_sha256": "1a17611f5e3e8e78b07c47a9b4653110489450ccfaa2daaf9654830e000711f5",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "b9ea2737b389edcfecdfe55e6ecd702804bebb0c426bc4eca8f563b2cc5aa10d",
+          "checkpoints.csv": "a4c8c4e0f8f5290e1e185504077e29078b7fdb69ac04ed9122bdb85e852935e9"
+        },
+        "note": "Read-only controller-driven replay of the unchanged source run; baseline RAM, gravity/stomp summary and checkpoint restoration passed. Low fall gravity is sampled from RAM; no RAM writes or values forced. Pit failure must be assessed using y_high and engine, not death_frame alone."
+      },
+      "goomba0_stomp_counts": {
+        "12149": 77,
+        "none": 550,
+        "12151": 44,
+        "12147": 99
+      },
+      "earliest_goomba0": 12147
+    },
+    {
+      "local_run": "local/experiments/E015/low-cross-stomps-003",
+      "observation": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E015/speed-low-cross-003",
+        "source_run_sha256": "5e4cc8d7f223d491d5e399e2bc93f6f0e986ea20e61988521641fce81039af26",
+        "job_sha256": "da47b5d728ebca0af5d5a81fdeac9342b3a73b18bddc8dac09455a5915d1b778",
+        "driver_sha256": "aa82a90bb3c4359c5cc541fae59e019915019eef3083fd0ff6d59480a96cce42",
+        "worker_sha256": "1a17611f5e3e8e78b07c47a9b4653110489450ccfaa2daaf9654830e000711f5",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "caff3bb3df1ea42f6ea982db36518fa256b63d9b84019b22c2973bc144322e02",
+          "checkpoints.csv": "f7c3c9fbb578ea9b10c8b56993ce30e9ee760bc89c71660d57034baaf40ec65c"
+        },
+        "note": "Read-only controller-driven replay of the unchanged source run; baseline RAM, gravity/stomp summary and checkpoint restoration passed. Low fall gravity is sampled from RAM; no RAM writes or values forced. Pit failure must be assessed using y_high and engine, not death_frame alone."
+      },
+      "goomba0_stomp_counts": {
+        "12147": 66,
+        "12149": 44,
+        "12151": 66,
+        "none": 594
+      },
+      "earliest_goomba0": 12147
+    }
+  ]
+}

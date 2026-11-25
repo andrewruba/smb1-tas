@@ -1,0 +1,146 @@
+{
+  "explicit_entries": 1075,
+  "distinct_movies": 1073,
+  "initial_variants_with_fall_gravity96_at12108": 180,
+  "goomba0_stomps_with_gravity96": 0,
+  "runs": [
+    {
+      "name": "double-gravity-001",
+      "entries": 513,
+      "source": {
+        "commit": "cc82322ddb484b81c1c35291a957ae7d4da95bd0",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "6456bf8406d5d4face843291dccd4d5cf063af59d2d1004b9d5adb5b477599b8",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "edbeb9fc60b1a91f19e5f74498bb5de2140fcdfb6de5b50fbfa6938326fdab3d",
+      "results_sha256": "61786a8687c35405f3a073b4af3cf0b1cc7cdaacb33edf0cac6603fe157ecad5",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E015/double-gravity-001",
+        "source_run_sha256": "edbeb9fc60b1a91f19e5f74498bb5de2140fcdfb6de5b50fbfa6938326fdab3d",
+        "job_sha256": "0a363c5057784197b70eab587f51a73f8476b60640bf35f4e47fa48e9b8c5169",
+        "driver_sha256": "aa82a90bb3c4359c5cc541fae59e019915019eef3083fd0ff6d59480a96cce42",
+        "worker_sha256": "1a17611f5e3e8e78b07c47a9b4653110489450ccfaa2daaf9654830e000711f5",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "f02312170d775997c91b60f9e078f90d1780d062dfd9a49cb579bcfbaf536ec9",
+          "checkpoints.csv": "97cf8e078f34a6fca52fdf9189bf0eabca10b71a2c381013fdbdcfc35fa35313"
+        },
+        "note": "Read-only controller-driven replay of the unchanged source run; baseline RAM, gravity/stomp summary and checkpoint restoration passed. Low fall gravity is sampled from RAM; no RAM writes or values forced. Pit failure must be assessed using y_high and engine, not death_frame alone."
+      },
+      "restoration": "passed"
+    },
+    {
+      "name": "double-gravity-002",
+      "entries": 513,
+      "source": {
+        "commit": "cc82322ddb484b81c1c35291a957ae7d4da95bd0",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "06fbaa342f1f6ce5c52761a2973a31c726e75eb041c496f7f3d75484102ea941",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "cb7834bf545f89b3ec28125b3b112fd0bdac3be1c8954facadf11ca19b4aaae6",
+      "results_sha256": "59463e7e7813609651eb5c391bd6c7cc7dd53f21e0eea4929a7f0c6c185400d7",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E015/double-gravity-002",
+        "source_run_sha256": "cb7834bf545f89b3ec28125b3b112fd0bdac3be1c8954facadf11ca19b4aaae6",
+        "job_sha256": "d09f04dda1ad1d47063bc295271a1f026fcd073d566ba7053ba008b09ce16e0d",
+        "driver_sha256": "aa82a90bb3c4359c5cc541fae59e019915019eef3083fd0ff6d59480a96cce42",
+        "worker_sha256": "1a17611f5e3e8e78b07c47a9b4653110489450ccfaa2daaf9654830e000711f5",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "9b3f29ea352d777ee8e6ae69b7aeee10dbfd13a31be7af269de021cc098f8d44",
+          "checkpoints.csv": "1fd04bae13d7b25bb53d83dbc97959e34ec48b96b32921ecc048b8ca3d550e4f"
+        },
+        "note": "Read-only controller-driven replay of the unchanged source run; baseline RAM, gravity/stomp summary and checkpoint restoration passed. Low fall gravity is sampled from RAM; no RAM writes or values forced. Pit failure must be assessed using y_high and engine, not death_frame alone."
+      },
+      "restoration": "passed"
+    },
+    {
+      "name": "double-long-gravity-001",
+      "entries": 49,
+      "source": {
+        "commit": "cc82322ddb484b81c1c35291a957ae7d4da95bd0",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "6a84202f653bf801d6538e5520dc2635004ba743f84116ac8fa2dada90cd6183",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "a20ac5511304a0181b8fe8867c893c5cb957c0731057a76925caa61b4d36b7fa",
+      "results_sha256": "535fe479a792f66878dfdc36b1fff5024ca07db9e229c2a4d445bfaf3c632d33",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E015/double-long-gravity-001",
+        "source_run_sha256": "a20ac5511304a0181b8fe8867c893c5cb957c0731057a76925caa61b4d36b7fa",
+        "job_sha256": "13214f8887cb7b55217f7da055cea1c3885e19dea292f8e885a2061ba3b5181c",
+        "driver_sha256": "aa82a90bb3c4359c5cc541fae59e019915019eef3083fd0ff6d59480a96cce42",
+        "worker_sha256": "1a17611f5e3e8e78b07c47a9b4653110489450ccfaa2daaf9654830e000711f5",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "3a60d58d3c627aa2c785772862c0034f4a11f68803290e45210981fbce4cd623",
+          "checkpoints.csv": "05c3f7bb01dc2b24ce3781e8609de55fb17d6cb8b378ff7dedcb3c3e4277eafc"
+        },
+        "note": "Read-only controller-driven replay of the unchanged source run; baseline RAM, gravity/stomp summary and checkpoint restoration passed. Low fall gravity is sampled from RAM; no RAM writes or values forced. Pit failure must be assessed using y_high and engine, not death_frame alone."
+      },
+      "restoration": "passed"
+    }
+  ],
+  "scripts_sha256": {
+    "early_chain.py": "39f1f8c5da40072d0266496ef40250034ab23ab6dfb56a9a6da9e85fdc0a1a54",
+    "finish_probe.py": "5e5c1f64770ac977d942ec73ad98ea83ed6d0621aae8119a14d15deeee2d843a",
+    "slot0_micro_entry.py": "7fc80eb9751e34325582b353f0bf63214ceee97d182a7159ba732af6a3ae96ad",
+    "tail_observe.lua": "039d49da23c9ff6fe0f75273a9cfc6fc6c961e59c7d0a4d4b04c8dfc78634ecd",
+    "micro_observe.lua": "907f2a91887b1d8faefd625f7f96be0aae0d6e7f5df2ef659d657539a46133b5",
+    "screens.lua": "bbe660ce6e9fbddd38894754a3212e0dc1b467ec8505d00ec72485fe12d8b6c3",
+    "generate.py": "7331ff1d08dec3dcaf9f3ca3e8d86af02e4da46c9e23cee6bb2bfce0e51cd26f",
+    "slot0_continue.py": "e806f805893bb483188a49fd6eb116917aaa0344764227b92845d04e606e7878",
+    "slot0_bounce.py": "ab2830bfc30d2ee083e2a1c96cd826c88d185a24d10010ee0ef17e411f8606d1",
+    "slot0_wait.py": "456271feee0579eaa9fc4cb252aecaba3ec54b875187f1e6f03501df46a40d6e",
+    "long_gravity.py": "0fbb409ae96e903bb68fea31ea4b00b449b7f2bbe4323737e5aa5e3be5591dec",
+    "landing_observe.lua": "473bc7c86e40d4a06d96173350443123a6af9c00a051076f07d509a185130869",
+    "observe.lua": "b5fec056aae1f3476374e23bbf1b1413898c57a19dbb5a76c7b11652904f06de",
+    "early_finish.py": "89940b6dad3cd4b74afc4a39d2f134a4a4b652a13fddbb8a171fb017300d885b",
+    "slot0_wall.py": "715e8460d79ac0228399615cb395d44d71b41e5fbe191e4afbd6ec0590ddb5f4",
+    "summarize.py": "4e0f3600e52edc058f9dfa411cbdd6defe95ce1dedd3817858678e30f1aa9adb",
+    "tail_screens.lua": "8f03610c62af568623f173dd03946c50c269ec682a40cfd8a8167a4111da570c",
+    "slot0_stairs.py": "97e4045e36d82c1ee73dbf3e876244edb13d1995216187345493334b4635ce48",
+    "gravity.py": "5e269b314bb833c91efe3fb32ce60c9f5376c298657aadb811e1af8d24beeb4b",
+    "observe.py": "7e98e27be5d6a1adf83684555c307bb77e75c5bc781d525bf827f898570171b6",
+    "micro_observe.py": "32973b6375c1899297e1300284aa5e7dcdc62c96f321ee9c824c694172488bf5",
+    "tail_observe.py": "380474a49b856ac4347761849a2579fc316fcacf21e942f684afa89de61f13db",
+    "slot0_wall3.py": "ce8a5bd1a9a6875873e8728320637583915a533e800ad17be9640e4613fce3b1",
+    "continue.py": "78b9eeaa97773a1f20a0a6af36959d30322406d320c982757ec402ebfeb81456",
+    "accelerate.py": "31b7eb9416a3262c72338929abb11f27406f9c743ecbe8ec13bd355ef2dccbb0",
+    "early_repair.py": "454cab7e34b42a4e4090729ad2ea197fa263b555de1229da76ec858780a6cd36",
+    "landing_observe.py": "918e233f34906d2c618c510e81fdb93d6289b72510d1b3b71ddc232a5154f6d5",
+    "slot0_depart.py": "a9a15518d553a4ff7daa968ab29d559e97517d325de9edc814b4c0481462247c",
+    "summarize_gravity.py": "152873f972b74cd5f6cf837c11de863e5ed4aad84281370a2680f387e0dc550e",
+    "gravity_observe.lua": "1a17611f5e3e8e78b07c47a9b4653110489450ccfaa2daaf9654830e000711f5",
+    "finish_probe.lua": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+    "slot0_ascending.py": "415fa840b79e7949b9a3801339ae7fb83e85a372f5188648440dad1c6a6ed269",
+    "summarize_early.py": "34df370878ae680d87cd07f26ca2a7e1b1923ec6a80d586ea0eaa9aa9697a56c",
+    "summarize_continuation.py": "d3d52a296071f475f2ac99929a1fce69f9a28807da4a601c438bbd19c8c64226",
+    "slot0_landing.py": "0f7e04333c505257c99fdcd720e4754471ab6ffe4640828a5a3846d44056535e",
+    "gravity_observe.py": "aa82a90bb3c4359c5cc541fae59e019915019eef3083fd0ff6d59480a96cce42"
+  },
+  "note": "Initial low-gravity runs observed with corrected metadata-only driver under -observed-002; first observation versions are ignored history. No ROM/RAM modifications; no full-run saving claimed."
+}

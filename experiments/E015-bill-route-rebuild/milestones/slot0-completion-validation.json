@@ -1,0 +1,127 @@
+{
+  "canonical_movie": "experiments/E015-bill-route-rebuild/double-stomp/candidates/slot0-completed.fm2",
+  "movie_sha256": "9c742106b2cc283b8870dfc6af09e759819b25697f7a2ca4f8e20cbc7fd3590c",
+  "note": "Original replay commands retain the provisional filename slot0-completed-ordinary.fm2. The identical-byte canonical movie was renamed after traces confirmed the Bullet Bill flagpole glitch and six fireworks; it is not an ordinary ending. This is verified 8-3 readiness, not full-game completion.",
+  "runs": [
+    {
+      "local_run": "local/experiments/E015/fceux-slot0-completed-001",
+      "status": "complete",
+      "movie": "/Users/andrewruba/code/smb1-tas/experiments/E015-bill-route-rebuild/double-stomp/candidates/slot0-completed-ordinary.fm2",
+      "start_frame": 12020,
+      "end_frame": 13400,
+      "hashes": {
+        "movie": "9c742106b2cc283b8870dfc6af09e759819b25697f7a2ca4f8e20cbc7fd3590c",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "6983452f551ac614f20510240b74e9dc05b4ef6d7e47aa124beea4d2cd59480b",
+        "driver": "28af8e4d56d3c8f8fc1118f3545cb9d3151fddd2bde9a55760d5c825e777494d"
+      },
+      "command": [
+        "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+        "--sound",
+        "0",
+        "--pal",
+        "0",
+        "--newppu",
+        "0",
+        "--no-config",
+        "1",
+        "--playmov",
+        "/Users/andrewruba/code/smb1-tas/experiments/E015-bill-route-rebuild/double-stomp/candidates/slot0-completed-ordinary.fm2",
+        "--loadlua",
+        "/Users/andrewruba/code/smb1-tas/experiments/E013-bill-direction/inspect_fceux.lua",
+        "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+      ],
+      "settings": {
+        "PAL": 0,
+        "NewPPU": 0
+      },
+      "trace_sha256": "205674db53dbfb200d6a39986281529a27f00c57a2f849ea3d716f861b709894",
+      "world8_3_ready": 13332,
+      "screenshots_sha256": {
+        "first-lower-bill.png": "a20d40acca757037a0a86b63e758c14d1f7721e403280fb4a79a53a0a58a264a"
+      }
+    },
+    {
+      "local_run": "local/experiments/E015/fceux-timer-baseline-001",
+      "status": "complete",
+      "movie": "/Users/andrewruba/code/smb1-tas/movies/reference/happylee-smb-warps-1715M.fm2",
+      "start_frame": 12400,
+      "end_frame": 13400,
+      "hashes": {
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "94e5d8df8ffadfd4777320f10a14b05e641bf1902ad11dfcdcd4d1e9ff94fed6",
+        "driver": "9162932320899446fb896c1342670622c69f40445de59fda1373cb9e5c75530d"
+      },
+      "command": [
+        "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+        "--sound",
+        "0",
+        "--pal",
+        "0",
+        "--newppu",
+        "0",
+        "--no-config",
+        "1",
+        "--playmov",
+        "/Users/andrewruba/code/smb1-tas/movies/reference/happylee-smb-warps-1715M.fm2",
+        "--loadlua",
+        "/Users/andrewruba/code/smb1-tas/experiments/E015-bill-route-rebuild/milestones/timer_watch.lua",
+        "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+      ],
+      "settings": {
+        "PAL": 0,
+        "NewPPU": 0
+      },
+      "trace_sha256": "b84abe61e2d3f3db3037937aba215cd6e232547d3c1e3a0dffcab38443832e64",
+      "world8_3_ready": 13122,
+      "screenshots_sha256": {
+        "timer-12475.png": "a47859c1dda37d8cbfe70bd18ffa5b4b807a88c4ab8f01a622d5aa8a0a335786",
+        "timer-12525.png": "b2903aee4c90123fc8c4f6a9d6cb04af316e3a30ee5e376071fa3f41ea5c53cb"
+      }
+    },
+    {
+      "local_run": "local/experiments/E015/fceux-timer-slot0-001",
+      "status": "complete",
+      "movie": "/Users/andrewruba/code/smb1-tas/experiments/E015-bill-route-rebuild/double-stomp/candidates/slot0-completed-ordinary.fm2",
+      "start_frame": 12400,
+      "end_frame": 13400,
+      "hashes": {
+        "movie": "9c742106b2cc283b8870dfc6af09e759819b25697f7a2ca4f8e20cbc7fd3590c",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "94e5d8df8ffadfd4777320f10a14b05e641bf1902ad11dfcdcd4d1e9ff94fed6",
+        "driver": "9162932320899446fb896c1342670622c69f40445de59fda1373cb9e5c75530d"
+      },
+      "command": [
+        "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+        "--sound",
+        "0",
+        "--pal",
+        "0",
+        "--newppu",
+        "0",
+        "--no-config",
+        "1",
+        "--playmov",
+        "/Users/andrewruba/code/smb1-tas/experiments/E015-bill-route-rebuild/double-stomp/candidates/slot0-completed-ordinary.fm2",
+        "--loadlua",
+        "/Users/andrewruba/code/smb1-tas/experiments/E015-bill-route-rebuild/milestones/timer_watch.lua",
+        "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+      ],
+      "settings": {
+        "PAL": 0,
+        "NewPPU": 0
+      },
+      "trace_sha256": "5cf4776f0b7db877930d0f691fc8296f5e031836a1630a51e7cfca37be324bee",
+      "world8_3_ready": 13332,
+      "screenshots_sha256": {
+        "timer-12475.png": "7a41df542496a426ca7588384a21f5628a8d32c61d7385f66332cf5ec63fa21b",
+        "timer-12525.png": "53ac7538fbb2828d450f1e40031658ed3f309798b3aea1d5cd37a0bc6960e4c9",
+        "timer-12526.png": "69a25affa1b5c9d414b4cd284f9d428d5a6d74a50d2ff4a99bf74a3d15658e88"
+      }
+    }
+  ]
+}
