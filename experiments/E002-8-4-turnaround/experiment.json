@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "E002",
   "title": "Improve the 8-4 turn-back wrong warp",
-  "status": "active",
+  "status": "no_gain",
   "baseline_record": "R000",
   "created_at": "2026-11-25",
-  "summary": "First 421-trial batch found no gain; wider Down window delayed control by one frame. Testing paired original-Down batch to isolate that effect.",
+  "summary": "842 trial entries across two bounded turn/pipe-input batches found no gain. Fastest changed case arrived 1 frame later; FCEUX did not finish it by frame 22000.",
   "record_ids": []
 }

@@ -19,7 +19,7 @@ R000 is the published reference. Later entries are locally verified project best
 | Experiment | Status | Baseline | Findings / next step |
 | --- | --- | --- | --- |
 | [E001: Calibrate the baseline finish measurement](experiments/E001-timing-calibration/README.md) | completed | R000 | Calibrated published endpoint 17,868 (internal axe 17,867) and underwater readiness 16,719; repeat/neutral-tail controls passed, missing-jump control failed as expected. No improvement claimed. |
-| [E002: Improve the 8-4 turn-back wrong warp](experiments/E002-8-4-turnaround/README.md) | active | R000 | First 421-trial batch found no gain; wider Down window delayed control by one frame. Testing paired original-Down batch to isolate that effect. |
+| [E002: Improve the 8-4 turn-back wrong warp](experiments/E002-8-4-turnaround/README.md) | no_gain | R000 | 842 trial entries across two bounded turn/pipe-input batches found no gain. Fastest changed case arrived 1 frame later; FCEUX did not finish it by frame 22000. |
 
 See [the workflow](docs/WORKFLOW.md) for experiment setup, promotion, and commit conventions.
 Regenerate with `python3 scripts/update_progress.py`; verify with `python3 scripts/update_progress.py --check`.
