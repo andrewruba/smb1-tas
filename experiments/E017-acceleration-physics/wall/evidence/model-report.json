@@ -1,0 +1,19 @@
+{
+  "status": "validated",
+  "compared_frames": 6480,
+  "validation_sequences": 1296,
+  "model_cases": 59616,
+  "reachable_seeds": 46,
+  "source_hashes_sha256": {
+    "local/experiments/E017/wall-last-ground-001-observed/checkpoints.csv": "08dd96a7fc46078ddb3cc4ff0285005e6b4c2938467452d6826e3a4e6873b8cc",
+    "local/experiments/E017/wall-last-ground-002-observed/checkpoints.csv": "8e8c09e62d5723c77fa065574c5e5c6edb47be4b57a99e89ec4193a540de7970",
+    "local/experiments/E017/wall-force-residues-001-observed/checkpoints.csv": "a7b58623f25d75582860e0c853113582835dc10d4c988c05af390f2797a32f56"
+  },
+  "best_x": 2435.9375,
+  "generated_config_control_entries": 2,
+  "selected_new_candidates": 0,
+  "executed_emulator_entries": 0,
+  "not_executed_reason": "No predicted leader exceeded the existing near miss; generated config contains only the two controls and was not run.",
+  "model_sha256": "78e13ae2b1fd0b1108f485b89bd233c683c6520a1e327114ec024b2e6ce01db3",
+  "limitations": "Only flat grounded movement; no collision, pipe, scrolling, enemy or future-room simulation."
+}

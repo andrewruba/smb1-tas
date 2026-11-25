@@ -1,0 +1,663 @@
+{
+  "explicit_entries": 5393,
+  "distinct_movie_hashes": 4875,
+  "harness_runs": 11,
+  "model_cases": 59616,
+  "adaptive_state_expansions": 0,
+  "runs": [
+    {
+      "name": "wall-contact-001",
+      "entries": 268,
+      "branch": 16140,
+      "horizon": 16420,
+      "generator": "generate.py",
+      "generator_args": [],
+      "config_reproduction": "exact",
+      "source": {
+        "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "afc9481c6dcdd2a7aa3b542f42e097a0512fa1d96578e48589d39d81975af6f5",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "374528a008fbd3a6d2c03ac5886c25bd4d998dccd4e1f3a9273a234f96b651ef",
+      "results_sha256": "f9bd4b5642910fab81d27398f8f22be09b5a395a161f9a9fbd1527eb434c7f88",
+      "no_op_ram_control": "passed",
+      "target_distribution": {
+        "16354": 36,
+        "none": 232
+      },
+      "valid_target_predicate": true,
+      "observer_path": "local/experiments/E017/wall-contact-001-observed",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E017/wall-contact-001",
+        "source_run_sha256": "374528a008fbd3a6d2c03ac5886c25bd4d998dccd4e1f3a9273a234f96b651ef",
+        "job_sha256": "1c2dafc8b8a4aac4f1f5e1e7a6343a8f53f2231d27d04a0b2fd5a4477c291017",
+        "driver_sha256": "161d548a8fddc3abd459236ac6523f13b6425a2b598d15b48e10ca82fa126bc4",
+        "worker_sha256": "fb861214a935776bb92c9ec36709dd0581474038e7b4d605679bb4c11f65a4dd",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "7c9a92870fe12afd5bbf3364b83e6a37909ab88a7045d5701d44562e2637eeab",
+          "checkpoints.csv": "357547d2f5b5e9682a4acf32bbc83f25e26fd9ecfe948fc690d42374ae88c49b"
+        },
+        "note": "Read-only after-frame movement; baseline summary/checkpoints/RAM restore controls passed. Blank death does not establish all forms of survival."
+      },
+      "observer_script": "observe-raised.py"
+    },
+    {
+      "name": "wall-top-001",
+      "entries": 937,
+      "branch": 16140,
+      "horizon": 16420,
+      "generator": "run_top.py",
+      "generator_args": [],
+      "config_reproduction": "exact",
+      "source": {
+        "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "04e56dd815c5ad70a8446df07a1f81b87f8ce382b2d7a92bd07b0f87a27f1521",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "768a4e69298f08cde4dda7e23b997b70e2366a8c5d3ab156d939a85431adbda5",
+      "results_sha256": "b600175e09b743e65e8471deecccb0e0a06a18b5785877dc25f55fc74a27aca3",
+      "no_op_ram_control": "passed",
+      "target_distribution": {
+        "16354": 105,
+        "none": 688,
+        "16355": 144
+      },
+      "valid_target_predicate": true,
+      "observer_path": "local/experiments/E017/wall-top-001-observed",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E017/wall-top-001",
+        "source_run_sha256": "768a4e69298f08cde4dda7e23b997b70e2366a8c5d3ab156d939a85431adbda5",
+        "job_sha256": "ad5675b80f997ea97682b87845299fe0ed8fdcd7628dcf054be3d92b47989a5c",
+        "driver_sha256": "161d548a8fddc3abd459236ac6523f13b6425a2b598d15b48e10ca82fa126bc4",
+        "worker_sha256": "fb861214a935776bb92c9ec36709dd0581474038e7b4d605679bb4c11f65a4dd",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "45ece581ce484d35d8c119d3d28fefb42b6b890b02d192ec12e222f8e8b8d62d",
+          "checkpoints.csv": "236ed24abd1a07aa22c60f6b4c07009b2e98f86fdd9fceed6f7be64398a86c32"
+        },
+        "note": "Read-only after-frame movement; baseline summary/checkpoints/RAM restore controls passed. Blank death does not establish all forms of survival."
+      },
+      "observer_script": "observe-raised.py"
+    },
+    {
+      "name": "wall-exit-hop-001",
+      "entries": 481,
+      "branch": 3585,
+      "horizon": 4050,
+      "generator": "exit_hop.py",
+      "generator_args": [
+        true
+      ],
+      "config_reproduction": "exact",
+      "source": {
+        "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "9586cc3792fbc1fd3bddc3bd27a176d9011d021a98f73c9a75c5feaaa59e3a83",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "e3b2d0ee8d6ae0ae72d51d8465c8715e8fcd5d02cf1d3d91ccf680126aa09ff6",
+      "results_sha256": "4cb2b2ddf0ce2796663af89461c7b221f662a4de1e72c5b9797174a8328bcbf7",
+      "no_op_ram_control": "passed",
+      "target_distribution": {
+        "none": 481
+      },
+      "valid_target_predicate": false,
+      "observer_path": "local/experiments/E017/wall-exit-hop-001-observed-002",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E017/wall-exit-hop-001",
+        "source_run_sha256": "e3b2d0ee8d6ae0ae72d51d8465c8715e8fcd5d02cf1d3d91ccf680126aa09ff6",
+        "job_sha256": "64f3602c3c692a05363d4a3074a77af7c0eebf350925c111e1e7dd107aa4fc04",
+        "driver_sha256": "161d548a8fddc3abd459236ac6523f13b6425a2b598d15b48e10ca82fa126bc4",
+        "worker_sha256": "44a170b23af9784911232d365cd226a3c57e6ea81813e789b4edf77b6d726cb4",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "0a9add025e1116a6cf02a0f6d8207350a306c7c4621b20503dca75822e5d9ec9",
+          "checkpoints.csv": "ffe3456768d6b19b96871bd3d65a6974ff8c813b02f66f8f0be14680a1d04046"
+        },
+        "note": "Read-only after-frame movement; baseline summary/checkpoints/RAM restore controls passed. Blank death does not establish all forms of survival."
+      },
+      "observer_script": "observe.py"
+    },
+    {
+      "name": "wall-exit-hop-002",
+      "entries": 481,
+      "branch": 3585,
+      "horizon": 4050,
+      "generator": "exit_hop.py",
+      "generator_args": [],
+      "config_reproduction": "exact",
+      "source": {
+        "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "849c85efaeffdb2979917506d1a3b7a01a251e3d5d9ec759c9c617624c091d90",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "571bdf92d452cc37443c72b48ff21cab5d09b556a3da08003e7e9241fa116644",
+      "results_sha256": "565f26c5bf05a8c6802815b01be75636498572e3e3ef2b39f8f333d3fea55eec",
+      "no_op_ram_control": "passed",
+      "target_distribution": {
+        "3981": 1,
+        "none": 480
+      },
+      "valid_target_predicate": true,
+      "observer_path": "local/experiments/E017/wall-exit-hop-002-observed",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E017/wall-exit-hop-002",
+        "source_run_sha256": "571bdf92d452cc37443c72b48ff21cab5d09b556a3da08003e7e9241fa116644",
+        "job_sha256": "33cb19f2860b3898e773930e639706eb14bbf95105dca9d20e4c901961a40aa9",
+        "driver_sha256": "161d548a8fddc3abd459236ac6523f13b6425a2b598d15b48e10ca82fa126bc4",
+        "worker_sha256": "44a170b23af9784911232d365cd226a3c57e6ea81813e789b4edf77b6d726cb4",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "0a9add025e1116a6cf02a0f6d8207350a306c7c4621b20503dca75822e5d9ec9",
+          "checkpoints.csv": "ffe3456768d6b19b96871bd3d65a6974ff8c813b02f66f8f0be14680a1d04046"
+        },
+        "note": "Read-only after-frame movement; baseline summary/checkpoints/RAM restore controls passed. Blank death does not establish all forms of survival."
+      },
+      "observer_script": "observe.py"
+    },
+    {
+      "name": "wall-exit-ground-001",
+      "entries": 865,
+      "branch": 3585,
+      "horizon": 4050,
+      "generator": "exit_ground.py",
+      "generator_args": [
+        0
+      ],
+      "config_reproduction": "exact",
+      "source": {
+        "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "bdef2be7ddb040a65d4fe0fbb403d5cc87f00c74ef4f087679a4a4ffa21ba1da",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "5eef774ac6241e41223b1af0649bb21030b27c9ce1f751d10bd44b173a01aa84",
+      "results_sha256": "7058be458b3eb2eada837ddb6cea1ba9c8f036b468e457114f895a2c0d0d504e",
+      "no_op_ram_control": "passed",
+      "target_distribution": {
+        "3981": 1,
+        "none": 864
+      },
+      "valid_target_predicate": true,
+      "observer_path": "local/experiments/E017/wall-exit-ground-001-observed",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E017/wall-exit-ground-001",
+        "source_run_sha256": "5eef774ac6241e41223b1af0649bb21030b27c9ce1f751d10bd44b173a01aa84",
+        "job_sha256": "5ba4846951315852aa00f6335722ea086aaddfeb9fc6ffb0e7b15db4c66875ca",
+        "driver_sha256": "161d548a8fddc3abd459236ac6523f13b6425a2b598d15b48e10ca82fa126bc4",
+        "worker_sha256": "44a170b23af9784911232d365cd226a3c57e6ea81813e789b4edf77b6d726cb4",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "4db41b4a94f8e63b12cb2c93822ce1345200e4bde439eb1eb07ae269b5888166",
+          "checkpoints.csv": "8c7e1e4412e5892383d1bda187ebfb6de70b5b4057a384b0a59d97735aabeebd"
+        },
+        "note": "Read-only after-frame movement; baseline summary/checkpoints/RAM restore controls passed. Blank death does not establish all forms of survival."
+      },
+      "observer_script": "observe.py"
+    },
+    {
+      "name": "wall-exit-ground-002",
+      "entries": 865,
+      "branch": 3585,
+      "horizon": 4050,
+      "generator": "exit_ground.py",
+      "generator_args": [
+        1
+      ],
+      "config_reproduction": "exact",
+      "source": {
+        "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "d6e11171b6cd581a0bd10967366e5dd41c6b1c94a2224aabc8f79748c7f640a6",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "7ce3069dfff9d3abcee9bd92e05255646c2249cb1aa36ac92d6d1dd76f085efc",
+      "results_sha256": "5d0c869e0bfd6a349ac72777f3afa162a19466bb84c71380ca32433d7d3b6cdf",
+      "no_op_ram_control": "passed",
+      "target_distribution": {
+        "3981": 1,
+        "none": 864
+      },
+      "valid_target_predicate": true,
+      "observer_path": "local/experiments/E017/wall-exit-ground-002-observed",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E017/wall-exit-ground-002",
+        "source_run_sha256": "7ce3069dfff9d3abcee9bd92e05255646c2249cb1aa36ac92d6d1dd76f085efc",
+        "job_sha256": "fc48b98d1ba61c7fa06f9c3760ae3102e836160e89abf5bb621a87de44cc81e7",
+        "driver_sha256": "161d548a8fddc3abd459236ac6523f13b6425a2b598d15b48e10ca82fa126bc4",
+        "worker_sha256": "44a170b23af9784911232d365cd226a3c57e6ea81813e789b4edf77b6d726cb4",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "b0aeb2a85e6c045fec74e9ea81b34da7915a7a3477c1bcf7582163a7f3843be0",
+          "checkpoints.csv": "38d8dff27cdb94e070cbb2d3e0879135551f61c150d58a94aa196b3211e12381"
+        },
+        "note": "Read-only after-frame movement; baseline summary/checkpoints/RAM restore controls passed. Blank death does not establish all forms of survival."
+      },
+      "observer_script": "observe.py"
+    },
+    {
+      "name": "wall-late-restore-001",
+      "entries": 38,
+      "branch": 16140,
+      "horizon": 16420,
+      "generator": "late_restore.py",
+      "generator_args": [],
+      "config_reproduction": "exact",
+      "source": {
+        "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "b3b1277b614aad0402e1a9bcad12d795c645ae57b99148b19de80f26c9f86233",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "10123bbb922283f65d3e06d0701e6c0588c59f7a565ed2f141d1dd842bc6957b",
+      "results_sha256": "1338876de23d1f2f2cf4cfcf1509e6e1b5180ab4996723a7c152b76bca4d6f04",
+      "no_op_ram_control": "passed",
+      "target_distribution": {
+        "16354": 1,
+        "none": 37
+      },
+      "valid_target_predicate": true,
+      "observer_path": "local/experiments/E017/wall-late-restore-001-observed",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E017/wall-late-restore-001",
+        "source_run_sha256": "10123bbb922283f65d3e06d0701e6c0588c59f7a565ed2f141d1dd842bc6957b",
+        "job_sha256": "d26e09f8ba230018845c91d8cc357fc880cf3b33e2cc8e3b58fcdff1cfb3b32e",
+        "driver_sha256": "161d548a8fddc3abd459236ac6523f13b6425a2b598d15b48e10ca82fa126bc4",
+        "worker_sha256": "fb861214a935776bb92c9ec36709dd0581474038e7b4d605679bb4c11f65a4dd",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "dde2b6439a97d66354f1106da999166ea5467423f773eab4302903af5da3b017",
+          "checkpoints.csv": "14c865fb43cb4ea0ff9f3dae550a4e186521197d32c0f8a0783c80f749ac4a1a"
+        },
+        "note": "Read-only after-frame movement; baseline summary/checkpoints/RAM restore controls passed. Blank death does not establish all forms of survival."
+      },
+      "observer_script": "observe-raised.py"
+    },
+    {
+      "name": "wall-last-ground-001",
+      "entries": 650,
+      "branch": 16140,
+      "horizon": 16420,
+      "generator": "last_ground.py",
+      "generator_args": [
+        0
+      ],
+      "config_reproduction": "exact",
+      "source": {
+        "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "76d7a4633cf2b38e8392c47afafc935f9e0cd50127d3af22ceb5ff266b1e462d",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "f7844f626487f18b6c4414a711f343dcec35ed1a9e635d4d7ca586aee25fa61b",
+      "results_sha256": "cf110ee6970af05f3ec3d094375ba73885d9db203a91dad9f74d74db505d7543",
+      "no_op_ram_control": "passed",
+      "target_distribution": {
+        "16354": 1,
+        "none": 649
+      },
+      "valid_target_predicate": true,
+      "observer_path": "local/experiments/E017/wall-last-ground-001-observed",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E017/wall-last-ground-001",
+        "source_run_sha256": "f7844f626487f18b6c4414a711f343dcec35ed1a9e635d4d7ca586aee25fa61b",
+        "job_sha256": "31796d112a59071eba0244e7c298ee08170372c6cdb2a39f68637a0d129a4f71",
+        "driver_sha256": "161d548a8fddc3abd459236ac6523f13b6425a2b598d15b48e10ca82fa126bc4",
+        "worker_sha256": "fb861214a935776bb92c9ec36709dd0581474038e7b4d605679bb4c11f65a4dd",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "c98e8331a60b46db7d08dfce4a04e4e5849044b536251aaa5534c5aa35014891",
+          "checkpoints.csv": "08dd96a7fc46078ddb3cc4ff0285005e6b4c2938467452d6826e3a4e6873b8cc"
+        },
+        "note": "Read-only after-frame movement; baseline summary/checkpoints/RAM restore controls passed. Blank death does not establish all forms of survival."
+      },
+      "observer_script": "observe-raised.py"
+    },
+    {
+      "name": "wall-last-ground-002",
+      "entries": 650,
+      "branch": 16140,
+      "horizon": 16420,
+      "generator": "last_ground.py",
+      "generator_args": [
+        1
+      ],
+      "config_reproduction": "exact",
+      "source": {
+        "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "47c95ed6aec1dc299552a5898cef0dc50c4c59c102717ef261bbc6dca61f0d6e",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "1809d6b8835815c0075e406c9eec96c873abed574209e0d5cbca98fdf3d2e667",
+      "results_sha256": "dbbf2136d513958849c70bfe9adfc3fc9ef5b2cea08815a2055e091611111c12",
+      "no_op_ram_control": "passed",
+      "target_distribution": {
+        "16354": 1,
+        "none": 649
+      },
+      "valid_target_predicate": true,
+      "observer_path": "local/experiments/E017/wall-last-ground-002-observed",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E017/wall-last-ground-002",
+        "source_run_sha256": "1809d6b8835815c0075e406c9eec96c873abed574209e0d5cbca98fdf3d2e667",
+        "job_sha256": "8d08ebd29c9dfb66c70138cb9d2040f65feaf540f2acd2a8263db46b706c8ddd",
+        "driver_sha256": "161d548a8fddc3abd459236ac6523f13b6425a2b598d15b48e10ca82fa126bc4",
+        "worker_sha256": "fb861214a935776bb92c9ec36709dd0581474038e7b4d605679bb4c11f65a4dd",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "5a3204fddb0b9c2e0bc2767e79ee0922c268cd343fa8fbaa2fabecede2ad2591",
+          "checkpoints.csv": "8e8c09e62d5723c77fa065574c5e5c6edb47be4b57a99e89ec4193a540de7970"
+        },
+        "note": "Read-only after-frame movement; baseline summary/checkpoints/RAM restore controls passed. Blank death does not establish all forms of survival."
+      },
+      "observer_script": "observe-raised.py"
+    },
+    {
+      "name": "wall-facing-approach-001",
+      "entries": 110,
+      "branch": 16070,
+      "horizon": 16420,
+      "generator": "facing_approach.py",
+      "generator_args": [],
+      "config_reproduction": "exact",
+      "source": {
+        "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "546b361c0b6cc1ad0de42dea3ba365eadb2a0b80538b40d019859d2a34f56ef8",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "1cfa7cb817798414ca7e5548ab2702f5a61da30e3d2c4665715333b3575d4a66",
+      "results_sha256": "34f6a94af30b4783efb13ef6e19c34d9b54eb8d219c2dbf5f9fe7373da254bd1",
+      "no_op_ram_control": "passed",
+      "target_distribution": {
+        "16354": 1,
+        "none": 109
+      },
+      "valid_target_predicate": true,
+      "observer_path": "local/experiments/E017/wall-facing-approach-001-observed",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E017/wall-facing-approach-001",
+        "source_run_sha256": "1cfa7cb817798414ca7e5548ab2702f5a61da30e3d2c4665715333b3575d4a66",
+        "job_sha256": "37ead090b16af845a64723bd9cec32c6ec5ba754d2c5490b90b99d4b68166c55",
+        "driver_sha256": "161d548a8fddc3abd459236ac6523f13b6425a2b598d15b48e10ca82fa126bc4",
+        "worker_sha256": "fb861214a935776bb92c9ec36709dd0581474038e7b4d605679bb4c11f65a4dd",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "1ef4c03f053a5ef312a6f267ea447f51b634d17f09475c8324420d204fe12870",
+          "checkpoints.csv": "8680be5d50f4b42d6d91e74caf80be10aad915902194fa617e9721d4bbcc179d"
+        },
+        "note": "Read-only after-frame movement; baseline summary/checkpoints/RAM restore controls passed. Blank death does not establish all forms of survival."
+      },
+      "observer_script": "observe-raised.py"
+    },
+    {
+      "name": "wall-force-residues-001",
+      "entries": 48,
+      "branch": 16070,
+      "horizon": 16420,
+      "generator": "force_residues.py",
+      "generator_args": [],
+      "config_reproduction": "exact",
+      "source": {
+        "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "49cd49c0bd1b5786bc9d34e78202e6af5d5ee0417e5f36859f9086be544658b3",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "a8423008210685c3aea31e37e8a402e9ef2b5e09c18d3f07c244c13216b75b07",
+      "results_sha256": "367e2654db25c07270442ef9ea63435addc68f960d059d29a1e0767316cbaae0",
+      "no_op_ram_control": "passed",
+      "target_distribution": {
+        "16354": 1,
+        "none": 47
+      },
+      "valid_target_predicate": true,
+      "observer_path": "local/experiments/E017/wall-force-residues-001-observed",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E017/wall-force-residues-001",
+        "source_run_sha256": "a8423008210685c3aea31e37e8a402e9ef2b5e09c18d3f07c244c13216b75b07",
+        "job_sha256": "c1ddf7aa19478619e57ba11a7e5941ffa61c85170d111fadca4844da6b31d067",
+        "driver_sha256": "161d548a8fddc3abd459236ac6523f13b6425a2b598d15b48e10ca82fa126bc4",
+        "worker_sha256": "fb861214a935776bb92c9ec36709dd0581474038e7b4d605679bb4c11f65a4dd",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "f0062330e42c3c485953199f95a96976f4f1e38fe2c68a4e4e396981a99a501a",
+          "checkpoints.csv": "a7b58623f25d75582860e0c853113582835dc10d4c988c05af390f2797a32f56"
+        },
+        "note": "Read-only after-frame movement; baseline summary/checkpoints/RAM restore controls passed. Blank death does not establish all forms of survival."
+      },
+      "observer_script": "observe-raised.py"
+    }
+  ],
+  "model": {
+    "status": "validated",
+    "compared_frames": 6480,
+    "validation_sequences": 1296,
+    "model_cases": 59616,
+    "reachable_seeds": 46,
+    "source_hashes_sha256": {
+      "local/experiments/E017/wall-last-ground-001-observed/checkpoints.csv": "08dd96a7fc46078ddb3cc4ff0285005e6b4c2938467452d6826e3a4e6873b8cc",
+      "local/experiments/E017/wall-last-ground-002-observed/checkpoints.csv": "8e8c09e62d5723c77fa065574c5e5c6edb47be4b57a99e89ec4193a540de7970",
+      "local/experiments/E017/wall-force-residues-001-observed/checkpoints.csv": "a7b58623f25d75582860e0c853113582835dc10d4c988c05af390f2797a32f56"
+    },
+    "best_x": 2435.9375,
+    "generated_config_control_entries": 2,
+    "selected_new_candidates": 0,
+    "executed_emulator_entries": 0,
+    "not_executed_reason": "No predicted leader exceeded the existing near miss; generated config contains only the two controls and was not run.",
+    "model_sha256": "78e13ae2b1fd0b1108f485b89bd233c683c6520a1e327114ec024b2e6ce01db3",
+    "limitations": "Only flat grounded movement; no collision, pipe, scrolling, enemy or future-room simulation."
+  },
+  "retained_movies": {
+    "candidates/avoid-second-ejection.fm2": {
+      "sha256": "caca85a8b407c20eab85e2e636bc7728291ee036d61839dd4ebaba16000ced8d",
+      "provenance": [
+        {
+          "run": "wall-contact-001",
+          "trial_id": "contact-a2-b1-c1-h2"
+        }
+      ]
+    },
+    "candidates/ground-recovery-lead.fm2": {
+      "sha256": "f195130eb841b069d20d53ad0ed502dc25c7c0dca6a6e228d4b21843b2261398",
+      "provenance": [
+        {
+          "run": "wall-exit-ground-001",
+          "trial_id": "ground-5-5-5"
+        }
+      ]
+    },
+    "candidates/pipe-one-sixteenth-short.fm2": {
+      "sha256": "0d24eade017b1957a273c94f8c0c7e20fd8ccb439f06d2421016364c114d325a",
+      "provenance": [
+        {
+          "run": "wall-top-001",
+          "trial_id": "top-f0-c0-s16180-d16183"
+        },
+        {
+          "run": "wall-late-restore-001",
+          "trial_id": "near-miss"
+        },
+        {
+          "run": "wall-last-ground-001",
+          "trial_id": "near-miss"
+        },
+        {
+          "run": "wall-last-ground-001",
+          "trial_id": "last-2-4-4-4"
+        },
+        {
+          "run": "wall-last-ground-002",
+          "trial_id": "near-miss"
+        },
+        {
+          "run": "wall-facing-approach-001",
+          "trial_id": "near-miss"
+        },
+        {
+          "run": "wall-facing-approach-001",
+          "trial_id": "face-f16077-j16135-h25-L-b16157"
+        },
+        {
+          "run": "wall-force-residues-001",
+          "trial_id": "near-miss"
+        },
+        {
+          "run": "wall-force-residues-001",
+          "trial_id": "residue-o0-n11"
+        }
+      ]
+    },
+    "candidates/pipe-top-run-tie.fm2": {
+      "sha256": "91368006639bdb3149f778ffb64d42002843a19ffbdb465a89b0c5a12e74901d",
+      "provenance": [
+        {
+          "run": "wall-top-001",
+          "trial_id": "top-f0-c0-s16180-d16184"
+        }
+      ]
+    }
+  },
+  "probe": {
+    "path": "local/experiments/E017/wall-ground-lead-probe-001",
+    "manifest": {
+      "status": "complete",
+      "movie": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/wall/candidates/ground-recovery-lead.fm2",
+      "start": 3585,
+      "end": 3770,
+      "source": {
+        "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+        "dirty": true
+      },
+      "hashes": {
+        "movie": "f195130eb841b069d20d53ad0ed502dc25c7c0dca6a6e228d4b21843b2261398",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "driver": "04f3ccc56e808c3e2da14f445ffa494f6f0b8f1313f026b5e179e84fdbbbde56",
+        "worker": "72d02d588a5c1d9c06d56c01d86fdb8079e9f759f4959c95f7a549252b5f8b92",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "trace": "ee092fe34e24f7c7dd401c03536503a05a3945c47923a2422658cf261bb4ef8d"
+      }
+    }
+  },
+  "diagnostic_failures": [
+    {
+      "path": "local/experiments/E017/wall-exit-hop-001-observed",
+      "stage": "observer launch before observations",
+      "reason": "Lua token spacing syntax error; corrected worker reran same finished job in -observed-002.",
+      "log_sha256": "c046c95ce0d5b60456fe06dd9f2292b4d2381c05bf3c04908b82961939ec6434"
+    }
+  ],
+  "shared_harness_sha256": {
+    "try_inputs.py": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+    "try_inputs.lua": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+  },
+  "scripts_sha256": {
+    "catalog.py": "38c7704bc3aa88f0f544c47e9ca1d316e82c9631c93f46e824f9a6d3b10c5a52",
+    "exit_ground.py": "8135594b571ca6ae8d406c3d38d431fe88b36f8a8776a44ac4a67eea823a8336",
+    "exit_hop.py": "efad68a80e1886cae3aa4ff416b5222e3008640a0151e5399b5dadf7ba2805db",
+    "facing_approach.py": "40d919efa1d8653e988ed882caec94a12b9e414b8ffa94077dc44e1d812814c1",
+    "force_residues.py": "96a6ffe0d73436570510119655fde53a57bd07d41aebbff49d81d0f29e42d214",
+    "generate.py": "cf82e0323d55f5f92539843996c7906242c6bc52c9864954dc4561adeefa1129",
+    "ground_model.py": "78e13ae2b1fd0b1108f485b89bd233c683c6520a1e327114ec024b2e6ce01db3",
+    "last_ground.py": "def89a36ec280d576b4f1b048cb69336670715cc84845db58d55c116802542df",
+    "late_restore.py": "148c0f3d1df6bdc10cee32c6788b575324757d28075c2a212be9e5e752fb3f20",
+    "observe-raised.py": "161d548a8fddc3abd459236ac6523f13b6425a2b598d15b48e10ca82fa126bc4",
+    "observe.py": "161d548a8fddc3abd459236ac6523f13b6425a2b598d15b48e10ca82fa126bc4",
+    "run_top.py": "82434cf5a24778e05eea34540f462260ad650c2e7ab9b42c1cafcb4445d9d86d"
+  },
+  "observer_workers_sha256": {
+    "observe-raised.lua": "fb861214a935776bb92c9ec36709dd0581474038e7b4d605679bb4c11f65a4dd",
+    "observe.lua": "44a170b23af9784911232d365cd226a3c57e6ea81813e789b4edf77b6d726cb4"
+  },
+  "evidence_sha256": {
+    "evidence/ground-recovery-lead-trace.csv": "ee092fe34e24f7c7dd401c03536503a05a3945c47923a2422658cf261bb4ef8d",
+    "evidence/initial-observer-failure.log": "c046c95ce0d5b60456fe06dd9f2292b4d2381c05bf3c04908b82961939ec6434",
+    "evidence/model-report.json": "0bc50db0da8c2a932d6bf6da0fbbfa299eb541028290322d4e3522ae227be4d1",
+    "evidence/ranking.csv": "d4fbfd0124febf3a3d61c7c4efcf688850dbb15117f86c25715afbe2f0d430c9",
+    "evidence/selected-checkpoints.csv": "3c8b958461058208270c84afaaf538ba488bb688a481a67647ad43cecf30044f"
+  },
+  "screening_sha256": "b769c2945de966fdb008a5697c8eb0cb5feedf504227d63207a36494a9f0564f",
+  "note": "No room or record gain. Explicit controls and repeated invalid/corrected target horizons count; automatic baselines, restoration replays, read-only observers/probes, and arithmetic model cases do not count as new input trials. Initial exit-hop predicate was wrong and is excluded from arrival comparisons. Retained FM2s are local diagnostic candidates, not promoted records."
+}

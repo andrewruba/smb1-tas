@@ -1,20 +1,58 @@
 # E017 — Acceleration state and speed retention through collisions
 
-## Verified acceleration milestone
+## Result
 
-The new4-2 recovery hop reaches full speed six frames earlier than its E008
-parent. Combining the better recovery state, carefully prepared acceleration
-remainder and an earlier final landing advances the valid wrong warp to7238:
-nine frames earlier than R000 and two earlier than E008's retained best.
-Original-start pinned FCEUX confirms the full run still ties17,868;8-1 readiness
-remains7933. This is a reusable local improvement, not a crossed frame rule.
+Two acceleration-state techniques produced useful local improvements. Neither
+crossed a level boundary early enough to improve the full run.
 
-See [camera experiments](camera/README.md), [independent validation](verification/camera-validation.json),
-and the [acceleration reference](../../docs/ACCELERATION.md). The startup arm's
-8,339 entries found no faster final-room startup; its controls establish that
-holding Right at a speed cap can discard a useful fractional carry. Root1-2
-force preparation also creates a local lead, whose continuation remains under
-repair. The raised-pipe arm is pursuing a precise fractional-entry near miss.
+- **4-2:** briefly face backward while retaining the airborne running threshold,
+  then hop forward to preserve doubled acceleration. This reaches full speed
+  six frames earlier than the retained E008 recovery. Combining it with a faster
+  clip, fractional-force preparation and earlier landing enters the correct
+  wrong-warp area at **7238**, nine frames earlier than R000 and two earlier than
+  E008. The next level still starts at **7933**. Original-start pinned FCEUX
+  confirms a complete **17,868-frame tie**.
+- **1-2 transfer:** add nine Right frames during capped coasting to change the
+  hidden acceleration remainder without changing position or camera. Later
+  collision differences produce **1.9375 pixels** of local lead. Repairing the
+  rooftop jump, Piranha timing and return acceleration makes this a complete
+  route. Warp-zone activation is four frames earlier, but its pipe entry is six
+  frames later; 4-1 readiness remains **3981**, and FCEUX confirms another full
+  **17,868-frame tie**. A separate immediate-run clip recovery gained 2.5 pixels,
+  but its roof continuation remains unresolved.
+- **8-4 raised pipe:** avoiding a second wall ejection gains 0.9375 pixel briefly,
+  then loses more through weaker acceleration. A different pipe-top approach
+  gains one pixel but ties next-room readiness at **16354**. The tested earlier
+  Down pulse remains **1/16 pixel short** of alignment. A finite source model
+  matched all 6,480 observed states and checked 59,616 reachable-seed/input cases;
+  none closed that gap within its stated ground-movement bounds.
+- **Final-room startup:** 8,339 entries found no faster setup. Holding Right at
+  the walking cap can discard a useful fractional carry and make the next boost
+  slower. All 136 distinct measured end-RAM classes were continued; only the
+  baseline-identical representative reached the original axe endpoint.
+
+**24,586 explicit emulator entries**, **23,074 distinct exported movies**, and
+**52 harness runs** are cataloged. Counts include configured controls and repeated
+horizons; automatic baseline checks and read-only observations are separate.
+The 59,616 arithmetic-model cases are also separate. Shared harness, timing tools,
+ROM, emulators and promoted records remain unchanged. There is no record promotion.
+
+Read the [acceleration reference](../../docs/ACCELERATION.md) before searching
+similar setups. Detailed bounds and reproducible evidence:
+
+| Arm | Entries | Result / evidence |
+| --- | ---: | --- |
+| [4-2 camera recovery](camera/README.md) | 7,872 | [FCEUX route and full-run verification](verification/camera-validation.json) |
+| [Final-room startup](startup/README.md) | 8,339 | [Fractional-force effect verification](verification/physics-effects-validation.json) |
+| [Raised-pipe collision](wall/README.md) | 5,393 | [Finite model validation](wall/evidence/model-report.json) |
+| [Initial 1-2 transfer](transfer/README.md) | 1,224 | Includes the unsuccessful dead-prefix repair grid, retained transparently |
+| [Surviving transfer repair](transfer/repair/README.md) | 1,758 | [FCEUX continuation and full-run verification](verification/continuation-validation.json) |
+
+The original [plan](#plan-before-trials), individual generators and
+[aggregate catalog](run-summary.json) preserve the bounded search history.
+Promising follow-ups are earlier 8-4 contact/approach state to supply the missing
+1/16 pixel, and carrying the improved 4-2 recovery through a genuinely earlier
+level boundary. Neither is claimed achievable from these measurements alone.
 
 ## Plan before trials
 

@@ -66,12 +66,13 @@ future braking, boost and collision outcomes.
   boost then produces speed 25 instead of 26; the tested route loses 0.5 pixels.
 - In the 1-2 approach, nine extra Right frames during capped coasting change
   force 196 to 200 without changing X, Y or camera through frame 3548. Different
-  later collision ejections produce a 1.9375-pixel local lead, but its original
-  continuation misses a rooftop jump. Advancing that jump can expose a Piranha
-  Plant collision; the local lead is not a completed-route gain.
+  later collision ejections produce a 1.9375-pixel local lead. Repairing the roof
+  crossing, Piranha timing and return hop preserves a complete route: the
+  `coast-threshold-return` movie reaches 4-1 at frame 3981 and independently
+  completes in FCEUX at 17,868 displayed frames. Both remain baseline ties.
 - In 4-2, force preparation during the last airborne approach, combined with
   earlier landing and retuned braking, advances valid wrong-warp arrival beyond
-  E008's result. The next-level frame rule must still be measured separately.
+  E008's result. Measured 8-1 readiness remains 7933, so no frame rule was crossed.
 
 Do not assume that more directional input gives better acceleration. Select the
 remainder for the next cap change or collision, rather than maximizing it blindly.
@@ -89,6 +90,11 @@ The side-collision bits also mask the next friction input. Left+Right may apply
 only the unblocked direction. Avoiding a second ejection can save position while
 flipping moving direction and losing the later acceleration multiplier; E017
 observed precisely that tradeoff at the raised pipe.
+
+The tested raised-pipe setup comes within 1/16 pixel of entering one frame
+earlier. Its 59,616-case ground model reproduces the measured states but finds
+no better final alignment in that bounded family. This is a setup-specific
+limit, not proof that the missing frame is recoverable or globally impossible.
 
 Changing contact height can be more valuable than changing the final steering
 pulse. The grounded state must exist when the fresh A edge is processed, and a

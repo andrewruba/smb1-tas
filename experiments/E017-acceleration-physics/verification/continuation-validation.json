@@ -1,0 +1,207 @@
+{
+  "note": "Read-only independent FCEUX observations. The repaired 1-2 movie completes with a calibrated full-run tie. Wall candidates demonstrate bounded local effects, not a new room gain.",
+  "sections": [
+    {
+      "local_run": "local/experiments/E017/physics-wall-tie-001",
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/wall/candidates/pipe-top-run-tie.fm2",
+        "start_frame": 16160,
+        "end_frame": 16360,
+        "hashes": {
+          "movie": "91368006639bdb3149f778ffb64d42002843a19ffbdb465a89b0c5a12e74901d",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+          "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/wall/candidates/pipe-top-run-tie.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "641b0c01d6c21f147bf086755db3fb506972fb236f5da34b4f971995b67c0ac4",
+        "internal_victory": null,
+        "hooks_sha256": "c1fbf5c6ee38ebda8a7b89e91cf4ad9b999af669470e259153dbd3eb46c9aace",
+        "screenshots_sha256": {}
+      },
+      "measured": {
+        "x_after16183": 2436.0625,
+        "local_x_lead": 1,
+        "pipe_entry": 16184,
+        "next_room_ready": 16354,
+        "next_room_gain": 0
+      }
+    },
+    {
+      "local_run": "local/experiments/E017/physics-wall-ejection-001",
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/wall/candidates/avoid-second-ejection.fm2",
+        "start_frame": 16160,
+        "end_frame": 16185,
+        "hashes": {
+          "movie": "caca85a8b407c20eab85e2e636bc7728291ee036d61839dd4ebaba16000ced8d",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+          "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/wall/candidates/avoid-second-ejection.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "f04c03f73d53d27e341d1925c182d1b987255e8766ab223c98a46cdd83a6d294",
+        "internal_victory": null,
+        "hooks_sha256": "0624d82b897d0ee15dacadbb3ca85fcff32589ee731111a9d2210c85cf5c3172",
+        "screenshots_sha256": {}
+      },
+      "measured": {
+        "x_lead_after16164": 0.9375,
+        "raw_signed_speed_after16164": -1,
+        "moving_after16164": 2,
+        "x_delta_after16174": -2.375,
+        "completed_section": false
+      }
+    },
+    {
+      "local_run": "local/experiments/E017/physics-transfer-complete-001",
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/transfer/repair/candidates/coast-threshold-return-4-1.fm2",
+        "start_frame": 3508,
+        "end_frame": 3990,
+        "hashes": {
+          "movie": "c2e3ea603785e0c63280c913880ebe85bc58979bfaf73e0c78ae837501f7e3be",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+          "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/transfer/repair/candidates/coast-threshold-return-4-1.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "2782dfee9783e0517349bd911b5577c5ad26cda3d38162f8f21638decc830975",
+        "internal_victory": null,
+        "hooks_sha256": "b6979eb0c24f73788ec5791d5e4ecb113549e61339f4adc08fd96fbe018c6a27",
+        "screenshots_sha256": {}
+      },
+      "measured": {
+        "x_lead_after3609": 1.9375,
+        "pipe_entry": 3772,
+        "baseline_pipe_entry": 3766,
+        "world4_1_ready": 3981,
+        "next_level_gain": 0
+      }
+    }
+  ],
+  "full_run": {
+    "local_run": "local/experiments/E017/fceux-transfer-full-001",
+    "measurement": {
+      "status": "complete",
+      "movie": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/transfer/repair/candidates/coast-threshold-return-4-1.fm2",
+      "input_rows": 17868,
+      "last_active_row": 17849,
+      "hashes": {
+        "movie": "c2e3ea603785e0c63280c913880ebe85bc58979bfaf73e0c78ae837501f7e3be",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "6d9871aaf122bff46c11a7533e473ab40eb470b2d04f9c08ab6a596bbf0adfc0",
+        "driver": "51d8271b7f94a5de58e4eee326cdee414dafa9850e140dfb92ce66ca5da9bb8d"
+      },
+      "source": {
+        "commit": "79218b2bd97933e363541b87324be4cf51acb7d9",
+        "dirty": true
+      },
+      "settings": {
+        "PAL": 0,
+        "NewPPU": 0
+      },
+      "command": [
+        "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+        "--sound",
+        "0",
+        "--pal",
+        "0",
+        "--newppu",
+        "0",
+        "--no-config",
+        "1",
+        "--playmov",
+        "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/transfer/repair/candidates/coast-threshold-return-4-1.fm2",
+        "--loadlua",
+        "/Users/andrewruba/code/smb1-tas/scripts/measure_timing.lua",
+        "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+      ],
+      "events": {
+        "lua_start": 0,
+        "axe_handler": 17867,
+        "victory_transition": 17867,
+        "late_ending": 18757
+      },
+      "full_completion": true,
+      "underwater_ready_frame": 16719,
+      "published_convention_frame": 17868,
+      "note": "Published convention is the first display frame after the axe trigger. Check captured images; raw counters and input length are separate.",
+      "trace_sha256": "9ca42d6b68fe48e2a0d76a3f5681dc58a66b719e373125790f6de3e2a59583e7",
+      "wall_seconds": 9.966
+    },
+    "screenshots_sha256": {
+      "frame-17865.png": "250a2cddac7214572bb8654f2471df93ebbbb2b9bce11126631708ce6c49f5fd",
+      "frame-17866.png": "a3e169d4bc4aaa73fd05295f549b57dbfa4cbc709e7b159aa862ecf5ca4572ff",
+      "frame-17867.png": "5f5744260a964718a96a93ffdcadfdd012e6f436dd95183c8a121c9342955b47",
+      "frame-17868.png": "4732eb77d81fb2488eb63ab2d74c2b5822c0bca2650e32b1e8b276f070c77318",
+      "frame-17869.png": "fc080ba8664a490d1d6163f0d20a3edd9730bbd367777fea1c0cfaf93794f768",
+      "frame-17870.png": "fc080ba8664a490d1d6163f0d20a3edd9730bbd367777fea1c0cfaf93794f768"
+    },
+    "visual_check": "Viewed frames 17867, 17868 and 17869: sprites disappear at 17868 and return at 17869, matching the calibrated displayed finish."
+  }
+}
