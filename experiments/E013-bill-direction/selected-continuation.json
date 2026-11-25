@@ -1,0 +1,135 @@
+{
+  "branch_frame": 12080,
+  "end_frame": 13250,
+  "target": {
+    "0x075f": 7,
+    "0x075c": 2,
+    "0x0770": 1,
+    "0x0772": 3,
+    "0x000e": 8,
+    "0x074e": 1,
+    "0x0750": 33,
+    "0x0751": 8
+  },
+  "trials": [
+    {
+      "id": "noop",
+      "edits": []
+    },
+    {
+      "id": "upper-earlier",
+      "edits": [
+        {
+          "frame": 12149,
+          "length": 5,
+          "buttons": ".......A"
+        }
+      ]
+    },
+    {
+      "id": "lower-phase-lead",
+      "edits": [
+        {
+          "frame": 12168,
+          "length": 1,
+          "buttons": ".L.....A"
+        }
+      ]
+    },
+    {
+      "id": "early-left-survives",
+      "edits": [
+        {
+          "frame": 12102,
+          "length": 1,
+          "buttons": "........"
+        },
+        {
+          "frame": 12115,
+          "length": 8,
+          "buttons": ".......A"
+        },
+        {
+          "frame": 12145,
+          "length": 4,
+          "buttons": "........"
+        },
+        {
+          "frame": 12165,
+          "length": 2,
+          "buttons": "R......."
+        },
+        {
+          "frame": 12168,
+          "length": 1,
+          "buttons": "R......."
+        },
+        {
+          "frame": 12169,
+          "length": 24,
+          "buttons": "R......A"
+        },
+        {
+          "frame": 12193,
+          "length": 11,
+          "buttons": "R......."
+        },
+        {
+          "frame": 12212,
+          "length": 36,
+          "buttons": "R......."
+        }
+      ]
+    },
+    {
+      "id": "early-seed-right",
+      "edits": [
+        {
+          "frame": 12102,
+          "length": 1,
+          "buttons": "........"
+        },
+        {
+          "frame": 12110,
+          "length": 6,
+          "buttons": "R.....BA"
+        },
+        {
+          "frame": 12116,
+          "length": 29,
+          "buttons": "R.....B."
+        },
+        {
+          "frame": 12145,
+          "length": 4,
+          "buttons": "R.....BA"
+        },
+        {
+          "frame": 12149,
+          "length": 17,
+          "buttons": "R.....B."
+        },
+        {
+          "frame": 12167,
+          "length": 1,
+          "buttons": "R.....B."
+        },
+        {
+          "frame": 12168,
+          "length": 7,
+          "buttons": "R.....BA"
+        },
+        {
+          "frame": 12175,
+          "length": 28,
+          "buttons": "R.....B."
+        },
+        {
+          "frame": 12204,
+          "length": 25,
+          "buttons": "R.....B."
+        }
+      ]
+    }
+  ]
+}

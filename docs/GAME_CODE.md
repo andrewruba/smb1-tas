@@ -107,6 +107,14 @@ slots and only attempts a new spawn when a slot is free. Earlier enemy occupancy
 is therefore a concrete setup variable for the Bullet Bill flagpole trick.
 Changing the final bounce inputs alone does not explore that setup.
 
+[E013's firing experiments](../experiments/E013-bill-direction/README.md) confirm
+that direction comes from Mario's position when the Bill initializes, with a
+proximity rejection zone. A reused enemy slot also retains its horizontal
+fraction, producing a measured half-pixel projectile lead. An upper shot fired22
+frames earlier, but none of the changed continuations reached8-3 earlier. The
+remaining narrow lead is freeing slot1 for its lower-cannon selection at12223
+while preserving the required Mario position and zero cannon cooldown.
+
 ## Restore and verify
 
 From the repository root on a Mac with Clang, using absent clone destinations:

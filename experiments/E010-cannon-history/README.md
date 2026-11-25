@@ -156,3 +156,12 @@ python3 experiments/E010-cannon-history/probe.py --movie experiments/E010-cannon
 `summarize.py` rebuilds the compact catalog from the original local output paths.
 The custom probe remains inside this experiment because cannon/enemy-history
 observation is specific to this hypothesis; it does not change the shared harness.
+
+## Follow-up: E013
+
+[E013](../E013-bill-direction/README.md) extends this setup with3,575 input entries,
+all-slot firing observations and independent FCEUX checks. It confirms an upper
+shot22 frames earlier, a lower shot half a pixel ahead at unchanged timing, and a
+rightward continuation from this early-left seed at a later firing time. None
+reached8-3 earlier. Its retained movies and slot1-at12223 target provide the next
+starting point; do not repeat these bounded grids without a new setup variable.

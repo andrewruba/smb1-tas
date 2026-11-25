@@ -1,0 +1,269 @@
+{
+  "plan_commit": "dd34d4bcbe2a3ab786691da208fc008bc65413de",
+  "runs": [
+    {
+      "path": "local/experiments/E013/approach-jumps-001",
+      "entries": 495,
+      "horizon": 12280,
+      "target": null,
+      "explicit_target_histogram": {
+        "missing": 495
+      },
+      "run_sha256": "aeb01f5a690aa179ceb359db8235540864da297ae94757ada3e1d70b087a2d5c",
+      "results_sha256": "01f5da47961ebb0a0947d7244b8923bf9db3a5b917488da53db2e9fc657e4e3e",
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "ca6a0619ec93c82c09d5a24d161544e9d536e660cfdce34896da30d4fe642ec6",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "source": {
+        "commit": "dd34d4bcbe2a3ab786691da208fc008bc65413de",
+        "dirty": true
+      },
+      "baseline_restore": "passed"
+    },
+    {
+      "path": "local/experiments/E013/approach-steering-001",
+      "entries": 505,
+      "horizon": 12280,
+      "target": null,
+      "explicit_target_histogram": {
+        "missing": 505
+      },
+      "run_sha256": "736a249b1ab9f6a724127f7174fd826ceecfbef3f605743cd38a6c194be1da5c",
+      "results_sha256": "6ef8fc322a93b33b536d1b07da833bb7572549ca5b16108744d237bc023f8360",
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "8d8f4f5c421ad39a6fe827fee2dd621b7526994a64d3ef4067b59b987768dabe",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "source": {
+        "commit": "dd34d4bcbe2a3ab786691da208fc008bc65413de",
+        "dirty": true
+      },
+      "baseline_restore": "passed"
+    },
+    {
+      "path": "local/experiments/E013/approach-continuation-001",
+      "entries": 11,
+      "horizon": 13250,
+      "target": {
+        "0x075f": 7,
+        "0x075c": 2,
+        "0x0770": 1,
+        "0x0772": 3,
+        "0x000e": 8,
+        "0x074e": 1,
+        "0x0750": 33,
+        "0x0751": 8
+      },
+      "explicit_target_histogram": {
+        "13122": 1,
+        "missing": 10
+      },
+      "run_sha256": "5e7a11c501ed8d1585a18dc7e8b9f5395f1a83417ce97f30689bede62d2522c3",
+      "results_sha256": "2dddaceb2939b5bcaa8153f58e6b09c65406336e25791c88f03fc27b4a9fe986",
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "7fee5fbb357d1fe524580874efcb44b15deddca58af00df7e512a027e9fc5d8b",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "source": {
+        "commit": "dd34d4bcbe2a3ab786691da208fc008bc65413de",
+        "dirty": true
+      },
+      "baseline_restore": "passed"
+    },
+    {
+      "path": "local/experiments/E013/approach-adapt-001",
+      "entries": 591,
+      "horizon": 13250,
+      "target": {
+        "0x075f": 7,
+        "0x075c": 2,
+        "0x0770": 1,
+        "0x0772": 3,
+        "0x000e": 8,
+        "0x074e": 1,
+        "0x0750": 33,
+        "0x0751": 8
+      },
+      "explicit_target_histogram": {
+        "13122": 1,
+        "missing": 590
+      },
+      "run_sha256": "ff0a20e4e208d1dec8737a3f6e0ea8c483dd31188700e3f1f71db0a4533f8aff",
+      "results_sha256": "002f275357ae120a0033ab221cba1596a1d458c3bfe4c7a61bc96f4b7cf4a83a",
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "4722a07fb6acfe6188881d8f5e86835ad2ad34a4190a837514617070adbb5089",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "source": {
+        "commit": "dd34d4bcbe2a3ab786691da208fc008bc65413de",
+        "dirty": true
+      },
+      "baseline_restore": "passed"
+    },
+    {
+      "path": "local/experiments/E013/approach-contact-001",
+      "entries": 634,
+      "horizon": 13250,
+      "target": {
+        "0x075f": 7,
+        "0x075c": 2,
+        "0x0770": 1,
+        "0x0772": 3,
+        "0x000e": 8,
+        "0x074e": 1,
+        "0x0750": 33,
+        "0x0751": 8
+      },
+      "explicit_target_histogram": {
+        "13122": 1,
+        "missing": 633
+      },
+      "run_sha256": "4feb9cc08c085dabaaacc9d2f898cb4368d0359688c1e1cf2ff60e2030ca7b14",
+      "results_sha256": "42ca8b036d98936b44db407c6277a8f8819b8e257f14143ca81fd6cb2ee22662",
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "b96a06d782380941eb75d20167c60fbeca601a33e2fecf342f0c088d3aaef245",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "source": {
+        "commit": "dd34d4bcbe2a3ab786691da208fc008bc65413de",
+        "dirty": true
+      },
+      "baseline_restore": "passed"
+    },
+    {
+      "path": "local/experiments/E013/approach-contact-002",
+      "entries": 634,
+      "horizon": 13250,
+      "target": {
+        "0x075f": 7,
+        "0x075c": 2,
+        "0x0770": 1,
+        "0x0772": 3,
+        "0x000e": 8,
+        "0x074e": 1,
+        "0x0750": 33,
+        "0x0751": 8
+      },
+      "explicit_target_histogram": {
+        "13122": 1,
+        "missing": 633
+      },
+      "run_sha256": "2c1a3440426c589a7d808ab2ab2932e6fa67ff635e5b3caa5ba61db36dda8f33",
+      "results_sha256": "3b2b3857f166a4b48475518f5e127de8cce26b0a70937f1bbad055f03bd21964",
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "13a404101c66f251f4942de4ada94058aace49a710b5c21b4570cf9f171b2931",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "source": {
+        "commit": "dd34d4bcbe2a3ab786691da208fc008bc65413de",
+        "dirty": true
+      },
+      "baseline_restore": "passed"
+    }
+  ],
+  "explicit_entries": 2870,
+  "distinct_movie_hashes": 2717,
+  "script_sha256": {
+    "generate.py": "fd90648fd2c71be7f74eee1e3a0183f122600bc1c763d4e638949ed72456d41f",
+    "summarize.py": "469ce12a456cb0ac7228c780a7478fe2e521052d08a0c990f97d5fdd7e3ea9d7",
+    "continue.py": "28f9491d02ca0c2cccf078a04b00ca7b7e276859af8888c44cc9ce1503207e32",
+    "adapt.py": "002626e504032cbae0e5ff35fa607479818b53b5bdbb2a2628385db1a4d3dd0b",
+    "adapt_contact.py": "4fca4c8a07b645be63913eded39212c93389b92cbccca3ac8777129da0ffefb7"
+  },
+  "interpretation": "Initial runs have no target; missing there is intentional. Downstream grids require correct8-3 control-ready. No local Bill phase or wrong route is counted as saved completion time.",
+  "probes": [
+    {
+      "path": "local/experiments/E013/approach-fraction-probe-001",
+      "status": "complete",
+      "movie_sha256": "c2717ef15042b06cb8110b8d3f49e70f16cb250a7ac0f8057bdad803e68fd364",
+      "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+      "script_sha256": "e97f00659ea410f3a52824238ce35772ff404530702d5dda3f5fef95a4c6437c",
+      "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+      "trace_sha256": "e83cbaf920cad6a7d0c04486c88091818dfcddd29a96a2e72e2f0a8434f6663a",
+      "start_frame": 12240,
+      "end_frame": 12490,
+      "source": {
+        "commit": "dd34d4bcbe2a3ab786691da208fc008bc65413de",
+        "dirty": true
+      },
+      "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+    },
+    {
+      "path": "local/experiments/E013/approach-upper-probe-001",
+      "status": "complete",
+      "movie_sha256": "986f292403d121f634aad1fa06b731cacccc55d60bf50bd4161039ba3c7d22db",
+      "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+      "script_sha256": "e97f00659ea410f3a52824238ce35772ff404530702d5dda3f5fef95a4c6437c",
+      "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+      "trace_sha256": "cff067dace2375917ff02bd71866c2143dee6beb5b8824c68a7dd902da59bf15",
+      "start_frame": 12220,
+      "end_frame": 12490,
+      "source": {
+        "commit": "dd34d4bcbe2a3ab786691da208fc008bc65413de",
+        "dirty": true
+      },
+      "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+    }
+  ],
+  "event_observers": [
+    {
+      "path": "local/experiments/E013/approach-jumps-observed-002",
+      "manifest_sha256": "a6d0688b6945c931eb75e40cb0dcc7f41a4443387b6e1311eaee0539a1a7a651",
+      "status": "complete",
+      "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E013/approach-jumps-001",
+      "source_run_sha256": "aeb01f5a690aa179ceb359db8235540864da297ae94757ada3e1d70b087a2d5c",
+      "job_sha256": "20cd4c202425812369feb6216ec8ebe359e58caf0118296a61469b45dfeb2dbd",
+      "driver_sha256": "11ecfff3dbcb7d189ad5f7b298139781c3b9fab0ae4c56cedf2f5a3f074c01f9",
+      "worker_sha256": "5d9339cc35307956f0fdea1ccb60ecce32cb880da2ad3f30c246a3184df9e8f9",
+      "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+      "outputs_sha256": {
+        "summary.csv": "f644a93dad1c79a784666e463acd08255a0f8fe77ca4292c56af3dcac1eaa1cf",
+        "events.csv": "1d1e557da35a091feb438148e87ebaa29504a5b3a3b974c846c3be8d4a27a50d"
+      },
+      "note": "Read-only after-frame observations; acceptance requires observed flying state1 and direction1/2, not merely allocation. Same inputs as source run; restoration controls passed."
+    },
+    {
+      "path": "local/experiments/E013/approach-steering-observed-002",
+      "manifest_sha256": "9663d1f5bc1d3f9283896420b34552feb108399afb4c65e53e65d65625dd9cab",
+      "status": "complete",
+      "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E013/approach-steering-001",
+      "source_run_sha256": "736a249b1ab9f6a724127f7174fd826ceecfbef3f605743cd38a6c194be1da5c",
+      "job_sha256": "92db0f6a3fff0bdb296e669ac3dfdfd115d2bfef5862edbbcff7feb733f17099",
+      "driver_sha256": "11ecfff3dbcb7d189ad5f7b298139781c3b9fab0ae4c56cedf2f5a3f074c01f9",
+      "worker_sha256": "5d9339cc35307956f0fdea1ccb60ecce32cb880da2ad3f30c246a3184df9e8f9",
+      "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+      "outputs_sha256": {
+        "summary.csv": "0dc2bc227caf93cf9fa945bec153b1d7fe5f15c8e9f75c331094e28431c90b03",
+        "events.csv": "872c5223cca738538f77a0128c34330c3291dbf0910a618e38e5a92737981436"
+      },
+      "note": "Read-only after-frame observations; acceptance requires observed flying state1 and direction1/2, not merely allocation. Same inputs as source run; restoration controls passed."
+    }
+  ]
+}

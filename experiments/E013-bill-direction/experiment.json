@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "E013",
   "title": "Manipulate final Bullet Bill spawn timing and direction",
-  "status": "planned",
+  "status": "no_gain",
   "baseline_record": "R000",
   "created_at": "2026-11-25",
-  "summary": "Extend E010 with post-cannon-load jump/steering setups, any-slot Bill event observations, and explicit left/right firing controls. Seek earlier usable shots and evaluate downstream timing.",
+  "summary": "3,575 explicit entries: upper Bill fires 22 frames earlier; lower Bill gains half a pixel at unchanged spawn time; early-left setup can produce a later rightward shot. Pinned FCEUX confirms these effects, but no changed tested continuation reaches 8-3 by 13250 (R000: 13122).",
   "record_ids": []
 }
