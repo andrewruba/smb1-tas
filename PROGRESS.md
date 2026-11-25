@@ -20,7 +20,7 @@ R000 is the published reference. Later entries are locally verified project best
 | --- | --- | --- | --- |
 | [E001: Calibrate the baseline finish measurement](experiments/E001-timing-calibration/README.md) | completed | R000 | Calibrated published endpoint 17,868 (internal axe 17,867) and underwater readiness 16,719; repeat/neutral-tail controls passed, missing-jump control failed as expected. No improvement claimed. |
 | [E002: Improve the 8-4 turn-back wrong warp](experiments/E002-8-4-turnaround/README.md) | no_gain | R000 | 842 trial entries across two bounded turn/pipe-input batches found no gain. Fastest changed case arrived 1 frame later; FCEUX did not finish it by frame 22000. |
-| [E003: Optimize the 8-4 raised-pipe walljump](experiments/E003-8-4-walljump/README.md) | planned | R000 | Test a bounded grid of approach braking, walljump timing, and acceleration into the raised pipe; score next-room control readiness. |
+| [E003: Optimize the 8-4 raised-pipe walljump](experiments/E003-8-4-walljump/README.md) | no_gain | R000 | 897 trial entries found no earlier next-room arrival. Moving the brake one frame earlier tied the baseline; FCEUX verified the same 17868-frame finish. No record promoted. |
 
 See [the workflow](docs/WORKFLOW.md) for experiment setup, promotion, and commit conventions.
 Regenerate with `python3 scripts/update_progress.py`; verify with `python3 scripts/update_progress.py --check`.
