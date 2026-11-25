@@ -1,0 +1,59 @@
+{
+  "status": "complete",
+  "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E004/axe-001/candidates/lr-j17591-h1-b17611.fm2",
+  "input_rows": 17868,
+  "last_active_row": 17849,
+  "hashes": {
+    "movie": "f4d23d2e42d011415bb2274987d533df979a75fe2bbae7f1526212cfbe6dbe3f",
+    "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+    "worker": "6d9871aaf122bff46c11a7533e473ab40eb470b2d04f9c08ab6a596bbf0adfc0",
+    "driver": "51d8271b7f94a5de58e4eee326cdee414dafa9850e140dfb92ce66ca5da9bb8d"
+  },
+  "source": {
+    "commit": "bc71ea79ce661caa29a4d317915b11ab19d489fd",
+    "dirty": false
+  },
+  "settings": {
+    "PAL": 0,
+    "NewPPU": 0
+  },
+  "command": [
+    "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+    "--sound",
+    "0",
+    "--pal",
+    "0",
+    "--newppu",
+    "0",
+    "--no-config",
+    "1",
+    "--playmov",
+    "/Users/andrewruba/code/smb1-tas/local/experiments/E004/axe-001/candidates/lr-j17591-h1-b17611.fm2",
+    "--loadlua",
+    "/Users/andrewruba/code/smb1-tas/scripts/measure_timing.lua",
+    "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+  ],
+  "events": {
+    "lua_start": 0
+  },
+  "full_completion": false,
+  "underwater_ready_frame": 16719,
+  "published_convention_frame": null,
+  "note": "Published convention is the first display frame after the axe trigger. Check captured images; raw counters and input length are separate.",
+  "trace_sha256": "bf3a09ec1ec3682f81da567c0170826672fa34606f179f10d6e1f87d3552102c",
+  "wall_seconds": 10.036,
+  "purpose": "Validate a one-frame-early landing boost diagnostic, with fixed later inputs.",
+  "trial_id": "lr-j17591-h1-b17611",
+  "candidate_path": "candidates/one-frame-early-boost.fm2",
+  "evaluation_limit": 19000,
+  "baseline_record": "R000",
+  "baseline_movie_sha256": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+  "startup_frame": 17624,
+  "startup_lead_256px": -2096,
+  "startup_speed": 24,
+  "full_run_frames_saved": null,
+  "validation_checkpoints_sha256": "4d3a98d8144e27f4afce96a4790d9d47e7460eec6afdb3e362e78d66cb432e35",
+  "baseline_trace_sha256": "246a944d4053bf040c174ee5ddcfb4c272f45ea528cc734aa757b742b1097201",
+  "local_output": "../../local/experiments/E004/fceux-early-boost-001"
+}

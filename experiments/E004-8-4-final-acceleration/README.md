@@ -1,5 +1,8 @@
 # E004 — Optimize the 8-4 final-room fast acceleration
 
+**Result: no gain in the tested grid.** None of the 810 combinations improved
+early position or axe arrival. One changed movie tied the full baseline.
+
 ## Hypothesis and objective
 
 Baseline: [R000](../../records/R000-happylee-baseline/README.md). After the last
@@ -42,7 +45,8 @@ Simultaneous directions are allowed. There is no random search or frame insertio
 - Axe horizon **17,950**, target world `$075F=7`, level `$075C=3`, mode `$0770=2`,
   task `$0772=0`. All later inputs remain at their original rows.
 
-Commit the definition before trials. Run from the repository root with unused paths:
+Definition, both searches, and FCEUX validations used clean source commit
+`bc71ea7`. Run from the repository root with unused config/output paths:
 
 ```sh
 python3 experiments/E004-8-4-final-acceleration/generate.py \
@@ -64,4 +68,76 @@ improvements require original-start FCEUX completion and visual timing validatio
 
 ## Results and conclusion
 
-Planned; no trials yet. Record measured outcomes and limitations here.
+Each batch evaluated **811 explicit entries**, plus the harness's separate
+baseline row. The two batches are **1,622 trial evaluations of the same 811
+entries**, not 1,622 unique strategies. They export 810 distinct movies: two
+entries reproduce R000 byte for byte, and 809 movies change inputs.
+
+| Measurement | Tied baseline | Worse / missing by horizon | Better |
+| --- | ---: | ---: | ---: |
+| Position after 17,624 | 3 | 808 behind | 0 |
+| Axe by 17,950 | 3 at 17,867 | 808 missing | 0 |
+
+Startup evaluation took **2.92 s**; axe evaluation took **11.92 s**. The three
+ties are `noop`, `lr-j17591-h1-b17612` (original inputs), and
+`lrb-j17591-h1-b17612` (adds B to row 17,590). Only those entries have raw X
+speed **40** at 17,624. The closest non-ties are **8.125 pixels behind**, at
+speed 24. No early position gain was lost solely to the fixed later jumps.
+
+[screening.csv](screening.csv) joins both horizons by trial ID, preserving
+position, speed, RAM hashes, and axe observations. `startup_lead_256px` measures
+1/256-pixel units; it is **not frames saved**. Startup columns are observed at
+17,624, and the final RAM hash at 17,950. The two compact run manifests,
+[startup](startup-run.json) and [axe](axe-run.json), identify hashes, counts,
+source, and local output. [results.csv](results.csv) summarizes selected cases
+and separates unmeasured timing from zero saving.
+
+## FCEUX checks and what they show
+
+Both selected movies are derived from HappyLee's R000 input sequence and were
+replayed from the original start with the unchanged pinned FCEUX measurement tool.
+
+| Selected case | X lead at 17,624 | Raw X speed | Displayed finish | Ending |
+| --- | ---: | ---: | ---: | ---: |
+| [Extra initial B](candidates/initial-b-tie.fm2) | 0 pixels | 40 | 17,868 | 18,757 |
+| [Boost one frame early](candidates/one-frame-early-boost.fm2) | −8.1875 pixels | 24 | Not reached by 19,000 | Not reached by 19,000 |
+
+The extra-B movie changes only row **17,590**. Its logged FCEUX trace differs
+from baseline only in the saved controller byte on that frame; the two headless
+RAM snapshots also match baseline. The axe trigger is **17,867**, and the
+visually checked endpoint is **17,868**. The three finish PNGs match E001's
+baseline byte for byte. See [tie validation](validation-tie.json) and
+[frame 17,868](evidence/frame-17868.png). This is an equal-time diagnostic,
+not a record or proof of complete emulator-state identity.
+
+The early-boost diagnostic moves the neutral/RB/L sequence one frame earlier.
+It applies RB on the landing frame **17,611**, then L at 17,612. The trace
+shows speed 24 at 17,611, 23 at 17,612, and 24 at 17,613; it never achieves the
+baseline's speed 40 during the measured startup window. By 17,624 it trails
+by 8.1875 pixels. With the original later inputs it misses the remaining route
+and never reaches the axe within the 19,000-frame replay. See
+[negative validation](validation-early-boost.json) and
+[baseline/candidate checkpoints](validation-checkpoints.csv).
+
+```sh
+python3 scripts/measure_timing.py \
+  --movie experiments/E004-8-4-final-acceleration/candidates/initial-b-tie.fm2 \
+  --out local/experiments/E004/repro-tie-001 --limit 19000
+python3 scripts/measure_timing.py \
+  --movie experiments/E004-8-4-final-acceleration/candidates/one-frame-early-boost.fm2 \
+  --out local/experiments/E004/repro-early-boost-001 --limit 19000
+```
+
+Bulk evidence remains local-only in `local/experiments/E004/`, including both
+search batches and `fceux-tie-001/` / `fceux-early-boost-001/`. Shared harness
+and timing scripts were not changed. No record was promoted or graph point added.
+
+## Limits and next direction
+
+Keep the original startup as the benchmark and stop this grid. Its successful
+hop and boost timing is narrow, but the result only covers the listed masks and
+windows. It does not exclude a different sustained B/direction pattern, a changed
+pipe-exit state, another hop shape, or a coordinated later route. The 808 missed
+axe targets are failures by the stated horizon with fixed later inputs, not
+proof of death or impossibility. A future experiment should use a materially
+different setup or another trick instead of repeating these nearby timings.
