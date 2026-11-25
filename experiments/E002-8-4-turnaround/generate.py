@@ -21,7 +21,7 @@ def compress(masks):
     return edits
 
 
-def generate(movie):
+def generate(movie, down_window="wide"):
     raw = movie.read_bytes()
     if hashlib.sha256(raw).hexdigest() != BASELINE_SHA256:
         raise ValueError("E002's frame windows require the unchanged R000 reference movie")
@@ -43,7 +43,7 @@ def generate(movie):
                     masks[frame] = buttons
                 # Permit early entry while retaining the original return-hop
                 # movement. A correct underwater destination remains required.
-                for frame in range(16540, 16561):
+                for frame in (range(16540, 16561) if down_window == "wide" else []):
                     original = pads[frame - 1]
                     masks[frame] = original[:2] + "D" + original[3:]
                 trials.append({"id": f"b{brake}-p{pulse}-j{jump}",
@@ -65,9 +65,10 @@ def main():
     parser.add_argument("--movie", type=Path,
                         default=ROOT / "movies/reference/happylee-smb-warps-1715M.fm2")
     parser.add_argument("--out", type=Path, required=True)
+    parser.add_argument("--down-window", choices=("wide", "original"), default="wide")
     args = parser.parse_args()
     try:
-        config = generate(args.movie.expanduser())
+        config = generate(args.movie.expanduser(), args.down_window)
         args.out.parent.mkdir(parents=True, exist_ok=True)
         with args.out.open("x") as output:
             output.write(json.dumps(config, indent=2) + "\n")
