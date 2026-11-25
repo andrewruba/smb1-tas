@@ -1,0 +1,855 @@
+{
+  "status": "complete",
+  "entries": 4713,
+  "distinct_movie_hashes": 4619,
+  "run_count": 13,
+  "observer_count": 19,
+  "probe_count": 7,
+  "shared_hashes_sha256": {
+    "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+    "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+    "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+    "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+  },
+  "source_sha256": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+  "runs": [
+    {
+      "folder": "upstream-bill-001",
+      "entries": 337,
+      "distinct_movies": 336,
+      "branch_frame": 11540,
+      "end_frame": 11690,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "run_sha256": "8716aa48dbd257bf0c4b8f45871ee05fd4479965379ce1f84aaa87bb82b4a6b6",
+      "config_sha256": "3f9597d2c7c3a0267433170edef32801c2b43cefc8cfa58c3260236fcca6141e",
+      "results_sha256": "8a4e56a9436dc290dcdf635e502d467b6190b99a9476b0c29d15061852b91d90",
+      "observations_sha256": "1b7d911a0a6c1ed5fd1873267f224bac6f0b8944ddaa93d3fcb5cb2366f9be13"
+    },
+    {
+      "folder": "upstream-buzzy-001",
+      "entries": 481,
+      "distinct_movies": 480,
+      "branch_frame": 11540,
+      "end_frame": 12280,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "run_sha256": "9fc5336ffff002f60b21f0ac44d1c3af8c53a02953c88d0b2bd5cfc280d1f717",
+      "config_sha256": "7a5958c8ebc7dba2500ee9b716e3b43fa2129175a56e7932930115e0150c3729",
+      "results_sha256": "fe260ffb0b296fee3092bb371b58bfa23138cdd3466b88c6ac14b0da5259bf64",
+      "observations_sha256": "39ecf50117569cd19aaecb44e8fa57c47baeb57dbfe14d94e0d97949af73c69c"
+    },
+    {
+      "folder": "upstream-buzzy-continue-001",
+      "entries": 97,
+      "distinct_movies": 97,
+      "branch_frame": 11540,
+      "end_frame": 12280,
+      "source": {
+        "commit": "52fda31ce723a08d43dd28d6b9fd4f4df5a5ccb7",
+        "dirty": true
+      },
+      "run_sha256": "63a5e322b23e127ff34e784a5bb76e4eceff659eec650f0b4cfee56f28de9f58",
+      "config_sha256": "e1b294883f4c133d10f439364204cb047668f7df8c3eb490055543bb7c3d5427",
+      "results_sha256": "c699bdb2e9db2e26e18701cbe2509fda6cba5922588c46c56df376ce79319def",
+      "observations_sha256": "c410bf2c66a7a639672bfb36315c0bc444b5f98cac10854c8e4a55401eccb9e8"
+    },
+    {
+      "folder": "upstream-buzzy-repair-001",
+      "entries": 385,
+      "distinct_movies": 385,
+      "branch_frame": 11540,
+      "end_frame": 12280,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "run_sha256": "f21730e2710828e0da9b7f18d943c5c9a5c9341b19d70b8cc9da7333f53089fd",
+      "config_sha256": "3ef4eea3e2f5701bb829a8a4c61b067c5a42b1c91fefd7995b62ff2fd35f711b",
+      "results_sha256": "1ad98a8e63579633d4074f3b92512bb38c3d94ce5d24adc01ec0b5d3ba4453b6",
+      "observations_sha256": "0955f4d54166fa3a28fddca4ebbee39f5d4cca4a5f3d613e86be1f83e4a493b4"
+    },
+    {
+      "folder": "upstream-buzzy-space-001",
+      "entries": 433,
+      "distinct_movies": 433,
+      "branch_frame": 11540,
+      "end_frame": 12280,
+      "source": {
+        "commit": "52fda31ce723a08d43dd28d6b9fd4f4df5a5ccb7",
+        "dirty": true
+      },
+      "run_sha256": "9abc96084805853b7c449ac95c0c9549cbb74a74063e93965f9ca54b0d7a117b",
+      "config_sha256": "7a6a5ebdc419a5053f3e3d6cc596aa55fe69fe729cf86568fcbb962f1c4dcc4e",
+      "results_sha256": "5b4cfc0a43f28df57584288935b9bc99b6f1f7cfba304e8cc9acf2c8ab0e03ba",
+      "observations_sha256": "d4149b54563a505d3176d0de35bacba95ba75bd021d57f975092918b13e93b70"
+    },
+    {
+      "folder": "upstream-buzzy-strong-001",
+      "entries": 217,
+      "distinct_movies": 217,
+      "branch_frame": 11540,
+      "end_frame": 12280,
+      "source": {
+        "commit": "52fda31ce723a08d43dd28d6b9fd4f4df5a5ccb7",
+        "dirty": true
+      },
+      "run_sha256": "cf6786bd980f7d640eee98bed5bde340d53f0d4240bd2bccd8a2fdf800e981c2",
+      "config_sha256": "406063b847c3e529a953bb87c8b5b2500f59395c742097615afd22d7b9667bc5",
+      "results_sha256": "96a95723385fc486583ca0f7527bc6aa5cd4da4feb53739708e6395e3bfac8c7",
+      "observations_sha256": "a60ae49d573262568d5a7d76ee67df685577ea50b4b55d0c629940fdcc47927b"
+    },
+    {
+      "folder": "upstream-compose-001",
+      "entries": 529,
+      "distinct_movies": 529,
+      "branch_frame": 11540,
+      "end_frame": 12280,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "run_sha256": "2723e9e6d0d582884581edfcb5abbe359716bd7d9635d6ef7d856a59b391c64c",
+      "config_sha256": "b3d553d1ab966658619d6553daf2a95f6508d07d70ed42821c1e9bdb47e69f92",
+      "results_sha256": "2455149e0c880d95159362a5ebc27145e376448b044cea83209ab34b5938f72e",
+      "observations_sha256": "5c683950d72c1963170a371af170c63f5a0d1f6efdd00a03acffba2e2ff3abe3"
+    },
+    {
+      "folder": "upstream-fraction-001",
+      "entries": 261,
+      "distinct_movies": 185,
+      "branch_frame": 11540,
+      "end_frame": 12280,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "run_sha256": "d1aa4475d069bd961197298d0dde338e59df0780110b54462d6dc78fe6d43638",
+      "config_sha256": "50d96e622d3f2cc7efd68654f0c91897bc8b7d81e184a0a00d05299852286249",
+      "results_sha256": "1c1761b108b4c8afde0cf58c9432ec89563a64fc4a5a05201fa7d1a24806a140",
+      "observations_sha256": "1d5fef7879a7380b18a2e88d340385e42934b35293edbf9b03c63eab60a5f94c"
+    },
+    {
+      "folder": "upstream-fraction-fine-001",
+      "entries": 121,
+      "distinct_movies": 121,
+      "branch_frame": 11540,
+      "end_frame": 12280,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "run_sha256": "6aff114f881514b973a495f200fa228e2c7dc4d463e3c073a2dd040cfe8a4372",
+      "config_sha256": "d187c540cb29ff1127b66e35cfcfd557ff8ed16de8b352e71040223b69c3d3d4",
+      "results_sha256": "71b05ac9c8ba28b476259feb967e7c67065d7ff7ec6dcc2c746477406f9ef92d",
+      "observations_sha256": "e1cb4dff0fc627317bebb303dcfb625f266af146574fd5eb6a7f0ca21e1990ec"
+    },
+    {
+      "folder": "upstream-hold-001",
+      "entries": 289,
+      "distinct_movies": 289,
+      "branch_frame": 11540,
+      "end_frame": 12280,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "run_sha256": "32d57668e430c51de151ad0c2a7b86e396908695571f0d757e674991dff3131a",
+      "config_sha256": "f0a5441ad6b0883526342b3233943d5fa469bca58d041066334a10a100608f77",
+      "results_sha256": "f2317d4cb97e3c9e3b0f4ccfd78a6a858c0eaddaf9c1f19dafb10b0bf4d7a1b1",
+      "observations_sha256": "22e2b07f4c3bf31520ba8973e673fed7c285387d5651026aa98cb7ef04c83f84"
+    },
+    {
+      "folder": "upstream-repair-001",
+      "entries": 721,
+      "distinct_movies": 721,
+      "branch_frame": 11540,
+      "end_frame": 12030,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "run_sha256": "a63c16ef615e54dae2e3a069f51a17792e2a9d8172fd7ce2e2b60ff50aa63c43",
+      "config_sha256": "38f5b5295895a6eb54fceee066627b0e2d0da6b88f48af9e11c133d372c7ac30",
+      "results_sha256": "758907ee5918ac4aaa1d2a54097be6997c4a6b1af613f4f788ad776b6815a74a",
+      "observations_sha256": "f254d3cb2dd69c566ddee010f97e906a0afb6f9ea8b03e1074023bd4429e6d17"
+    },
+    {
+      "folder": "upstream-repair-002",
+      "entries": 721,
+      "distinct_movies": 721,
+      "branch_frame": 11540,
+      "end_frame": 12030,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "run_sha256": "115b134487741c2b603586a19a4243b8587cd52d6c51c1ffb393727b9beccc4c",
+      "config_sha256": "1025c17f1107e8892c239084af2a5649bdf82fc6616b3a2b02ca8e1f2dbeccef",
+      "results_sha256": "3d52b20e6f3d7b8bf66e421ead2bf90df3b76738ebe513398b67377765b91a56",
+      "observations_sha256": "0bd30bba61640c8bc584fa46c3b7dff53220160a02ae03ae9f220697cdc7878f"
+    },
+    {
+      "folder": "upstream-turn-001",
+      "entries": 121,
+      "distinct_movies": 121,
+      "branch_frame": 11540,
+      "end_frame": 12280,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "run_sha256": "bb4b1319ba30a0b2b536b508532616a105479acc65d5284babf2a0a2505b5924",
+      "config_sha256": "626d188aac89fb121f2305693d5ba9a4987748a73f9cfde7f1e06158e04959a2",
+      "results_sha256": "c44fb3a19cc0cccbcef9cfa9a5c18cc47ca85c0bdf3cbab32d62cf69c473bf84",
+      "observations_sha256": "1bf929e9f61d41759dcbbc7ee3d30901c3e18f9a30245d6240c95811e809a3bf"
+    }
+  ],
+  "observers": [
+    {
+      "folder": "upstream-bill-observed-001",
+      "manifest_sha256": "4c31167e8f2fd187f97c67041926ee609cacaf7d15e4b699ce6f4bf24e9cbc0e",
+      "manifest": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E016/upstream-bill-001",
+        "source_run_sha256": "8716aa48dbd257bf0c4b8f45871ee05fd4479965379ce1f84aaa87bb82b4a6b6",
+        "job_sha256": "3ab052b6f5fa0e5d7d54b7cf4dd6f5892c7fd6eca36508bd128b0d64fcd6e70d",
+        "driver_sha256": "ff7934e93f5c90af428312f077e91cd27000ea3a84b97aaca2e8a08e2c5be0bf",
+        "worker_sha256": "7677ad22a536ec47f3213dd32401b7bb9af0ea236c751ceead53159ed6898244",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "dc8f24b19bdfa7e7c6a5fb2866d1c587f47d975f72e3afc2944f9a33d3665f29",
+          "events.csv": "93eef94298b4484497eed04a6c6217fee4351f8bf845aaf42d441325d05db217",
+          "checkpoints.csv": "a093cbb88d8c077a3f6512a4aa2441ae0593aa7c69da498e3c3fd7f6075c10e9"
+        },
+        "note": "Read-only after-frame enemy transitions and checkpoints; baseline summary/RAM/events/checkpoints replay match. Blank death does not prove future survival. First-Bill diagnostics refer to original early slot2 Bill and do not identify final useful Bill."
+      }
+    },
+    {
+      "folder": "upstream-buzzy-cannons-001",
+      "manifest_sha256": "28a156cb7ec7104e8ed5824c731ddb16e186cacceae2bc24eb72bc2ec7019687",
+      "manifest": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E016/upstream-buzzy-001",
+        "source_run_sha256": "9fc5336ffff002f60b21f0ac44d1c3af8c53a02953c88d0b2bd5cfc280d1f717",
+        "job_sha256": "8acbd6313445e07797cdbacaa8b4924c9fd2f931a26ffc2db553763677fc055e",
+        "driver_sha256": "cc95b03b3cea3106c1af1d91b9172ea4e9feeef890265fd459c9b541ad52ae46",
+        "worker_sha256": "9eaa3ad5e5ec059b21754f8d97bd2a426b92fb596a79c0ff51da0ec199339db3",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "74cde1c6082536254a209dbd455ee3fe0262405247483046d856fc49a96b5624",
+          "events.csv": "096e1172f0046a1913bd0906007878bdbdd72caeebb9407f339983d74bd064a7",
+          "checkpoints.csv": "723d51befbd2bbc1c47e17c034499eca3157b95888da3b86697dc46be97fd350"
+        },
+        "note": "Read-only after-frame observations of unchanged source-run inputs; baseline summary/checkpoints/events/RAM restore controls passed. slot1_free_after12223 is after the whole frame, not immediately before ProcessCannons. slot1_flag_before_input12223 is before the whole input frame, also not the exact cannon-processing boundary. A newly allocated Bill can occupy a successfully freed slot. Final paratroopa birth means a new active ID14 near source X3248 (observed integer X3232..3264 in world8-2); recorded source X allows inspection. Blank death_frame does not prove survival."
+      }
+    },
+    {
+      "folder": "upstream-buzzy-continue-cannons-001",
+      "manifest_sha256": "7b3e5e579d9747673ac98b7ed854324743329163a88f5d34ea3c59e161e85870",
+      "manifest": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E016/upstream-buzzy-continue-001",
+        "source_run_sha256": "63a5e322b23e127ff34e784a5bb76e4eceff659eec650f0b4cfee56f28de9f58",
+        "job_sha256": "2102464e5f76a1da02aa356fc1ee09bdf5d1547a9e7b46b702530729dce2ea6a",
+        "driver_sha256": "cc95b03b3cea3106c1af1d91b9172ea4e9feeef890265fd459c9b541ad52ae46",
+        "worker_sha256": "9eaa3ad5e5ec059b21754f8d97bd2a426b92fb596a79c0ff51da0ec199339db3",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "eb2ea86275dc8f8641a0b58b231a8b84a45358f9af224569a68cb2afb0b27058",
+          "events.csv": "d5d29ca09c1c8739583136ebb2d7b338471b6743e1feb4bdd443cee09b43728d",
+          "checkpoints.csv": "54aa03f7c5bd184a02b0a0c1753c8a71baaf4373c94c9b6282d563ea0dae16a3"
+        },
+        "note": "Read-only after-frame observations of unchanged source-run inputs; baseline summary/checkpoints/events/RAM restore controls passed. slot1_free_after12223 is after the whole frame, not immediately before ProcessCannons. slot1_flag_before_input12223 is before the whole input frame, also not the exact cannon-processing boundary. A newly allocated Bill can occupy a successfully freed slot. Final paratroopa birth means a new active ID14 near source X3248 (observed integer X3232..3264 in world8-2); recorded source X allows inspection. Blank death_frame does not prove survival."
+      }
+    },
+    {
+      "folder": "upstream-buzzy-continue-observed-001",
+      "manifest_sha256": "15c87f61da5e585254f733cda598e177bd582c12e8658589c23c0205bddbcc47",
+      "manifest": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E016/upstream-buzzy-continue-001",
+        "source_run_sha256": "63a5e322b23e127ff34e784a5bb76e4eceff659eec650f0b4cfee56f28de9f58",
+        "job_sha256": "2102464e5f76a1da02aa356fc1ee09bdf5d1547a9e7b46b702530729dce2ea6a",
+        "driver_sha256": "ff7934e93f5c90af428312f077e91cd27000ea3a84b97aaca2e8a08e2c5be0bf",
+        "worker_sha256": "7677ad22a536ec47f3213dd32401b7bb9af0ea236c751ceead53159ed6898244",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "8e12027a173a68fb1ae5137007653f02506dbfa126ef970d92050168fbcc8828",
+          "events.csv": "950c5147f31449c14f773a25faa6593d034d6411a490492ba1233fcc1eb04826",
+          "checkpoints.csv": "50619eed310cc1db704e15608dd4f0497da71b6b86fd63dade6bbbfede2bf2b4"
+        },
+        "note": "Read-only after-frame enemy transitions and checkpoints; baseline summary/RAM/events/checkpoints replay match. Blank death does not prove future survival. First-Bill diagnostics refer to original early slot2 Bill and do not identify final useful Bill."
+      }
+    },
+    {
+      "folder": "upstream-buzzy-observed-001",
+      "manifest_sha256": "c4ba11859a60fb580ac7a5390a8f178652464552acc120e64c42e391644879a1",
+      "manifest": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E016/upstream-buzzy-001",
+        "source_run_sha256": "9fc5336ffff002f60b21f0ac44d1c3af8c53a02953c88d0b2bd5cfc280d1f717",
+        "job_sha256": "8acbd6313445e07797cdbacaa8b4924c9fd2f931a26ffc2db553763677fc055e",
+        "driver_sha256": "ff7934e93f5c90af428312f077e91cd27000ea3a84b97aaca2e8a08e2c5be0bf",
+        "worker_sha256": "7677ad22a536ec47f3213dd32401b7bb9af0ea236c751ceead53159ed6898244",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "e93b5cc34e0200f0865fcd7222acbfe5a8188cf2741971b9a91143ce4135effe",
+          "events.csv": "235724ba9fde5746ef722c3a59a3567e4d900bdad72e149fb90a3698366ef2fa",
+          "checkpoints.csv": "73acfea85907aaa683423a04d6d143bc34f641057b67c615d155949e18937551"
+        },
+        "note": "Read-only after-frame enemy transitions and checkpoints; baseline summary/RAM/events/checkpoints replay match. Blank death does not prove future survival. First-Bill diagnostics refer to original early slot2 Bill and do not identify final useful Bill."
+      }
+    },
+    {
+      "folder": "upstream-buzzy-repair-cannons-001",
+      "manifest_sha256": "e5df4adb7570303ccac27e0962425e83f285db23299848f11e6b2ef9764314c2",
+      "manifest": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E016/upstream-buzzy-repair-001",
+        "source_run_sha256": "f21730e2710828e0da9b7f18d943c5c9a5c9341b19d70b8cc9da7333f53089fd",
+        "job_sha256": "41cdb02fb6f411163d8f6967e4571493a6c7a3c24745c6711be1dec56a80140d",
+        "driver_sha256": "cc95b03b3cea3106c1af1d91b9172ea4e9feeef890265fd459c9b541ad52ae46",
+        "worker_sha256": "9eaa3ad5e5ec059b21754f8d97bd2a426b92fb596a79c0ff51da0ec199339db3",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "bed4bf1db99f4654be226da8a2c74667ab3710057fa3e1661b596933d9589707",
+          "events.csv": "d5d29ca09c1c8739583136ebb2d7b338471b6743e1feb4bdd443cee09b43728d",
+          "checkpoints.csv": "031033c9a913f48fdbfa7db01cee613959f5da0609dc209fd151ed71b2f71d88"
+        },
+        "note": "Read-only after-frame observations of unchanged source-run inputs; baseline summary/checkpoints/events/RAM restore controls passed. slot1_free_after12223 is after the whole frame, not immediately before ProcessCannons. slot1_flag_before_input12223 is before the whole input frame, also not the exact cannon-processing boundary. A newly allocated Bill can occupy a successfully freed slot. Final paratroopa birth means a new active ID14 near source X3248 (observed integer X3232..3264 in world8-2); recorded source X allows inspection. Blank death_frame does not prove survival."
+      }
+    },
+    {
+      "folder": "upstream-buzzy-repair-observed-001",
+      "manifest_sha256": "e3003ef1d1e68ba6de30ba7f8b06388645432ceb5a1f66b859b271dc40c4ce04",
+      "manifest": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E016/upstream-buzzy-repair-001",
+        "source_run_sha256": "f21730e2710828e0da9b7f18d943c5c9a5c9341b19d70b8cc9da7333f53089fd",
+        "job_sha256": "41cdb02fb6f411163d8f6967e4571493a6c7a3c24745c6711be1dec56a80140d",
+        "driver_sha256": "ff7934e93f5c90af428312f077e91cd27000ea3a84b97aaca2e8a08e2c5be0bf",
+        "worker_sha256": "7677ad22a536ec47f3213dd32401b7bb9af0ea236c751ceead53159ed6898244",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "c1ffddad55266c8ded963fd0b71405dfd90a51f8b570e74ebe979453ff3ec417",
+          "events.csv": "3e26c366ea95006e7308ecaa0fb224168478803a6e0c62438d358d99ce529bd1",
+          "checkpoints.csv": "971a1ed8c9f667e9ec990c2b107f49cd7d073042b78d09d34b4034ffdabfebbf"
+        },
+        "note": "Read-only after-frame enemy transitions and checkpoints; baseline summary/RAM/events/checkpoints replay match. Blank death does not prove future survival. First-Bill diagnostics refer to original early slot2 Bill and do not identify final useful Bill."
+      }
+    },
+    {
+      "folder": "upstream-buzzy-space-cannons-001",
+      "manifest_sha256": "4262cebd611eacb2c0fce7f87f7560cc348412f4962cfcfb248df90cf5f4c23a",
+      "manifest": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E016/upstream-buzzy-space-001",
+        "source_run_sha256": "9abc96084805853b7c449ac95c0c9549cbb74a74063e93965f9ca54b0d7a117b",
+        "job_sha256": "cfd1000bc11612f7f951b44a19959a3e2a16d451c3ecfd7ff99049432741e7a5",
+        "driver_sha256": "cc95b03b3cea3106c1af1d91b9172ea4e9feeef890265fd459c9b541ad52ae46",
+        "worker_sha256": "9eaa3ad5e5ec059b21754f8d97bd2a426b92fb596a79c0ff51da0ec199339db3",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "2c05fcc6dcd79e49ef04352ed1c6af2468254893becf3eacca2865c68840e1a7",
+          "events.csv": "d5d29ca09c1c8739583136ebb2d7b338471b6743e1feb4bdd443cee09b43728d",
+          "checkpoints.csv": "8d2e8b17462aa9050a16b7f6ba12a335abdc09ab3237c0586e8720b76ba88650"
+        },
+        "note": "Read-only after-frame observations of unchanged source-run inputs; baseline summary/checkpoints/events/RAM restore controls passed. slot1_free_after12223 is after the whole frame, not immediately before ProcessCannons. slot1_flag_before_input12223 is before the whole input frame, also not the exact cannon-processing boundary. A newly allocated Bill can occupy a successfully freed slot. Final paratroopa birth means a new active ID14 near source X3248 (observed integer X3232..3264 in world8-2); recorded source X allows inspection. Blank death_frame does not prove survival."
+      }
+    },
+    {
+      "folder": "upstream-buzzy-space-observed-001",
+      "manifest_sha256": "37e9e313aac699c6d18b0ca1aa4c25c82b8cd26594173e6f52afa9fb3434e882",
+      "manifest": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E016/upstream-buzzy-space-001",
+        "source_run_sha256": "9abc96084805853b7c449ac95c0c9549cbb74a74063e93965f9ca54b0d7a117b",
+        "job_sha256": "cfd1000bc11612f7f951b44a19959a3e2a16d451c3ecfd7ff99049432741e7a5",
+        "driver_sha256": "ff7934e93f5c90af428312f077e91cd27000ea3a84b97aaca2e8a08e2c5be0bf",
+        "worker_sha256": "7677ad22a536ec47f3213dd32401b7bb9af0ea236c751ceead53159ed6898244",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "7018ae7832160767451571384510dfddf91587dbbdfc8e67bcf0b15c14671fc4",
+          "events.csv": "ca9692acc7a8ea562c62fabb677d7717dcf8210aab9705903856c8eab44e6f1a",
+          "checkpoints.csv": "7d2e0662ea3ca03f9661031ad4afdcc02d3e85c30967aab8b3dffbead6917173"
+        },
+        "note": "Read-only after-frame enemy transitions and checkpoints; baseline summary/RAM/events/checkpoints replay match. Blank death does not prove future survival. First-Bill diagnostics refer to original early slot2 Bill and do not identify final useful Bill."
+      }
+    },
+    {
+      "folder": "upstream-buzzy-strong-cannons-001",
+      "manifest_sha256": "65c5b400a21d7dced5539b2d551ea8fa70c0c9f6c911e8344a3f82fabf42ceab",
+      "manifest": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E016/upstream-buzzy-strong-001",
+        "source_run_sha256": "cf6786bd980f7d640eee98bed5bde340d53f0d4240bd2bccd8a2fdf800e981c2",
+        "job_sha256": "b7bb0ad109777bef00383bfd38a51ff2881845fe2fc786fd2f0a055cb388fa78",
+        "driver_sha256": "cc95b03b3cea3106c1af1d91b9172ea4e9feeef890265fd459c9b541ad52ae46",
+        "worker_sha256": "9eaa3ad5e5ec059b21754f8d97bd2a426b92fb596a79c0ff51da0ec199339db3",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "ec85e8b098784f1fd02390b858c0c3549a99c72d81897f30436adfdc58032dd2",
+          "events.csv": "d5d29ca09c1c8739583136ebb2d7b338471b6743e1feb4bdd443cee09b43728d",
+          "checkpoints.csv": "028dcec3c9143c6d2a993400c9d6f393cdc5f53ea86b975ffe1bdbed5df2e045"
+        },
+        "note": "Read-only after-frame observations of unchanged source-run inputs; baseline summary/checkpoints/events/RAM restore controls passed. slot1_free_after12223 is after the whole frame, not immediately before ProcessCannons. slot1_flag_before_input12223 is before the whole input frame, also not the exact cannon-processing boundary. A newly allocated Bill can occupy a successfully freed slot. Final paratroopa birth means a new active ID14 near source X3248 (observed integer X3232..3264 in world8-2); recorded source X allows inspection. Blank death_frame does not prove survival."
+      }
+    },
+    {
+      "folder": "upstream-buzzy-strong-observed-001",
+      "manifest_sha256": "53e07adb4dddc6ceee796a6f474fc47b529c4115c92fd33ee7e83bf683a3f29e",
+      "manifest": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E016/upstream-buzzy-strong-001",
+        "source_run_sha256": "cf6786bd980f7d640eee98bed5bde340d53f0d4240bd2bccd8a2fdf800e981c2",
+        "job_sha256": "b7bb0ad109777bef00383bfd38a51ff2881845fe2fc786fd2f0a055cb388fa78",
+        "driver_sha256": "ff7934e93f5c90af428312f077e91cd27000ea3a84b97aaca2e8a08e2c5be0bf",
+        "worker_sha256": "7677ad22a536ec47f3213dd32401b7bb9af0ea236c751ceead53159ed6898244",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "8e1d644095d34a94321d64bf15ffa3cc5ebec43946bf7bfd77a5b6c746724b25",
+          "events.csv": "4df6789ce543671ce275a862cc4f3611435a0d91279f03d5db255473e1685445",
+          "checkpoints.csv": "a19c9500b249897a80f095746c552ee7fed618dfd6ebff1ef1fc8b870c4e9cb4"
+        },
+        "note": "Read-only after-frame enemy transitions and checkpoints; baseline summary/RAM/events/checkpoints replay match. Blank death does not prove future survival. First-Bill diagnostics refer to original early slot2 Bill and do not identify final useful Bill."
+      }
+    },
+    {
+      "folder": "upstream-compose-cannons-001",
+      "manifest_sha256": "f5a015d1bc8eea77fe1991cd102fae5ba5ef9e822466d689dffead30b1d4a613",
+      "manifest": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E016/upstream-compose-001",
+        "source_run_sha256": "2723e9e6d0d582884581edfcb5abbe359716bd7d9635d6ef7d856a59b391c64c",
+        "job_sha256": "864a3f0963e7eca7c44f3d7db126aa54bea5f33d64cb7b96a05959fe5347b976",
+        "driver_sha256": "cc95b03b3cea3106c1af1d91b9172ea4e9feeef890265fd459c9b541ad52ae46",
+        "worker_sha256": "9eaa3ad5e5ec059b21754f8d97bd2a426b92fb596a79c0ff51da0ec199339db3",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "49d7b3313563e91ea0e5198cf5d94d83a74f72f3eb9458185361f2fbd2365a53",
+          "events.csv": "55b2df3df45c05f806e348e9af2273ff41d277768daf6fb065389eddb65875b1",
+          "checkpoints.csv": "099c93f88a70857b994f75be3f8e4a4f93e8429d8162fa0623faa1bdab729329"
+        },
+        "note": "Read-only after-frame observations of unchanged source-run inputs; baseline summary/checkpoints/events/RAM restore controls passed. slot1_free_after12223 is after the whole frame, not immediately before ProcessCannons. slot1_flag_before_input12223 is before the whole input frame, also not the exact cannon-processing boundary. A newly allocated Bill can occupy a successfully freed slot. Final paratroopa birth means a new active ID14 near source X3248 (observed integer X3232..3264 in world8-2); recorded source X allows inspection. Blank death_frame does not prove survival."
+      }
+    },
+    {
+      "folder": "upstream-fraction-fine-observed-001",
+      "manifest_sha256": "3dd53452bd0f5047c92aee474ffcd2aea4380d2f2c993f97dc6fe696ff5e5742",
+      "manifest": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E016/upstream-fraction-fine-001",
+        "source_run_sha256": "6aff114f881514b973a495f200fa228e2c7dc4d463e3c073a2dd040cfe8a4372",
+        "job_sha256": "045d0447dc9fe4fea68b9987051aa5504e83800812745aa74bb2b67ab006657d",
+        "driver_sha256": "ff7934e93f5c90af428312f077e91cd27000ea3a84b97aaca2e8a08e2c5be0bf",
+        "worker_sha256": "7677ad22a536ec47f3213dd32401b7bb9af0ea236c751ceead53159ed6898244",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "ca7205e6df4e82d310d337d150227b2f73d87e5d5db16489ca944ea0a8a0c3aa",
+          "events.csv": "e66d9d377936c13cfa4fb974f5bdb0c0f8bc621a41ec4e5f9f03f53bbd6843a2",
+          "checkpoints.csv": "1bbc61558c1d4152cb76b5c4c132fe0ba49df962594c1ed1acb5277b57702424"
+        },
+        "note": "Read-only after-frame enemy transitions and checkpoints; baseline summary/RAM/events/checkpoints replay match. Blank death does not prove future survival. First-Bill diagnostics refer to original early slot2 Bill and do not identify final useful Bill."
+      }
+    },
+    {
+      "folder": "upstream-fraction-observed-001",
+      "manifest_sha256": "9fd9a479fc5ca02d93e90761e7b42588993b3e71c3a8d9567d1ed5831ec8395c",
+      "manifest": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E016/upstream-fraction-001",
+        "source_run_sha256": "d1aa4475d069bd961197298d0dde338e59df0780110b54462d6dc78fe6d43638",
+        "job_sha256": "7e5dfb2e562d88c8ea43fa1bffddb7442e4bb8a6b486460e3112e38b1e7eca4e",
+        "driver_sha256": "ff7934e93f5c90af428312f077e91cd27000ea3a84b97aaca2e8a08e2c5be0bf",
+        "worker_sha256": "7677ad22a536ec47f3213dd32401b7bb9af0ea236c751ceead53159ed6898244",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "720cbda039df200cfb609846d5e394dff8c2c16a8c243108f063f159f8e23056",
+          "events.csv": "9873d6ff8726d0af245e6ba735161333576411efab04146acbba1ced14b459ab",
+          "checkpoints.csv": "a3a40d1b9f1932998db69519aba6e2e6632bc766090f18f8280315fc15df1af2"
+        },
+        "note": "Read-only after-frame enemy transitions and checkpoints; baseline summary/RAM/events/checkpoints replay match. Blank death does not prove future survival. First-Bill diagnostics refer to original early slot2 Bill and do not identify final useful Bill."
+      }
+    },
+    {
+      "folder": "upstream-hold-observed-001",
+      "manifest_sha256": "1d080abc7125a3dea6317df70acf4c22138ff9472b875bb5e39f4ac6ead25527",
+      "manifest": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E016/upstream-hold-001",
+        "source_run_sha256": "32d57668e430c51de151ad0c2a7b86e396908695571f0d757e674991dff3131a",
+        "job_sha256": "e8390743753988a1c8475fc295305030736e8a6411da3a737953013647a29e3a",
+        "driver_sha256": "ff7934e93f5c90af428312f077e91cd27000ea3a84b97aaca2e8a08e2c5be0bf",
+        "worker_sha256": "7677ad22a536ec47f3213dd32401b7bb9af0ea236c751ceead53159ed6898244",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "651ed5f62fa6031902c8ffb061d9bec45b522678951cd831a43d3a52bb90d1c9",
+          "events.csv": "45f8a0338d4e312e3c9a4fba346bdd0b3b87734fd123d14fe053bbbb16150371",
+          "checkpoints.csv": "4b57dd905449a242a518943f4e1e1a9c024173474c0992e3308926c27642fc1a"
+        },
+        "note": "Read-only after-frame enemy transitions and checkpoints; baseline summary/RAM/events/checkpoints replay match. Blank death does not prove future survival. First-Bill diagnostics refer to original early slot2 Bill and do not identify final useful Bill."
+      }
+    },
+    {
+      "folder": "upstream-repair-observed-001",
+      "manifest_sha256": "3f914ca9b8a4d3d18271e488bbb7cf2cb59f0646f47eecbfdaf9dd545cfcd1b1",
+      "manifest": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E016/upstream-repair-001",
+        "source_run_sha256": "a63c16ef615e54dae2e3a069f51a17792e2a9d8172fd7ce2e2b60ff50aa63c43",
+        "job_sha256": "8b727fdaf832d520a229eed52d5c2635bae11d40065adc082dc277e739e0a206",
+        "driver_sha256": "ff7934e93f5c90af428312f077e91cd27000ea3a84b97aaca2e8a08e2c5be0bf",
+        "worker_sha256": "7677ad22a536ec47f3213dd32401b7bb9af0ea236c751ceead53159ed6898244",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "0e5b357db264d25874ca0c7d511d93c458c46a2e2f3ace2ea5d4c52ef25135ce",
+          "events.csv": "49c158bea38e56dede12a1a229a906fce416aab7634c324238304564c781ce9e",
+          "checkpoints.csv": "6287ccc12a9eae16995fd16b261be2cb3ead95fad6afbc8a8b2fe64f0fce399e"
+        },
+        "note": "Read-only after-frame enemy transitions and checkpoints; baseline summary/RAM/events/checkpoints replay match. Blank death does not prove future survival. First-Bill diagnostics refer to original early slot2 Bill and do not identify final useful Bill."
+      }
+    },
+    {
+      "folder": "upstream-repair-observed-002",
+      "manifest_sha256": "64165b662e46ba0d2e33aefb5498bcb3c6330d7f911173bafbc90272abe95e91",
+      "manifest": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E016/upstream-repair-002",
+        "source_run_sha256": "115b134487741c2b603586a19a4243b8587cd52d6c51c1ffb393727b9beccc4c",
+        "job_sha256": "76f2624bd67c48600ddd8c29938137d9638875905c1d7da2bd857155caa9e0ed",
+        "driver_sha256": "ff7934e93f5c90af428312f077e91cd27000ea3a84b97aaca2e8a08e2c5be0bf",
+        "worker_sha256": "7677ad22a536ec47f3213dd32401b7bb9af0ea236c751ceead53159ed6898244",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "164b5f47353db20410d5ec112ea1fa34934fa446bfc9730c5c29beaa61fd01dc",
+          "events.csv": "0287e477d26d1ce863bec76aad436aaf3652446047e9a11051c1b78ffca563e4",
+          "checkpoints.csv": "5d185d4290e3e77e51871158d39880341401062a72a84b75fe5ea3b56649e153"
+        },
+        "note": "Read-only after-frame enemy transitions and checkpoints; baseline summary/RAM/events/checkpoints replay match. Blank death does not prove future survival. First-Bill diagnostics refer to original early slot2 Bill and do not identify final useful Bill."
+      }
+    },
+    {
+      "folder": "upstream-turn-cannons-001",
+      "manifest_sha256": "aa3a49cbf95e4db4f79579d784a74441bf3a46177fd698f125dd947b1935458e",
+      "manifest": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E016/upstream-turn-001",
+        "source_run_sha256": "bb4b1319ba30a0b2b536b508532616a105479acc65d5284babf2a0a2505b5924",
+        "job_sha256": "d582eecc69091bb99013386c22d5f9e7385c673be049c501415af1487efacba4",
+        "driver_sha256": "cc95b03b3cea3106c1af1d91b9172ea4e9feeef890265fd459c9b541ad52ae46",
+        "worker_sha256": "9eaa3ad5e5ec059b21754f8d97bd2a426b92fb596a79c0ff51da0ec199339db3",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "8766a2fb819fc64cdd491a236c5cbf81f5e44db5cada58e28947b6183d0ae75d",
+          "events.csv": "3801f4b8c8beb5b86bc1564997e1d60f6d2eeeca960520aa0b38e5fb9f016fbb",
+          "checkpoints.csv": "9868af2967528eca956e03c8920322947ac8d49598016834b4ca57a7c1a9520c"
+        },
+        "note": "Read-only after-frame observations of unchanged source-run inputs; baseline summary/checkpoints/events/RAM restore controls passed. slot1_free_after12223 is after the whole frame, not immediately before ProcessCannons. slot1_flag_before_input12223 is before the whole input frame, also not the exact cannon-processing boundary. A newly allocated Bill can occupy a successfully freed slot. Final paratroopa birth means a new active ID14 near source X3248 (observed integer X3232..3264 in world8-2); recorded source X allows inspection. Blank death_frame does not prove survival."
+      }
+    },
+    {
+      "folder": "upstream-turn-observed-001",
+      "manifest_sha256": "e6b62c3b7f12b9bbdeff524763dc7df6d8029b4cf2fca76939d94c50c1f7b96d",
+      "manifest": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E016/upstream-turn-001",
+        "source_run_sha256": "bb4b1319ba30a0b2b536b508532616a105479acc65d5284babf2a0a2505b5924",
+        "job_sha256": "d582eecc69091bb99013386c22d5f9e7385c673be049c501415af1487efacba4",
+        "driver_sha256": "ff7934e93f5c90af428312f077e91cd27000ea3a84b97aaca2e8a08e2c5be0bf",
+        "worker_sha256": "7677ad22a536ec47f3213dd32401b7bb9af0ea236c751ceead53159ed6898244",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "657d5d74d680d1b6bad0c1ec391b496056d57ce421cefbc8fae4cc7fd58b9c61",
+          "events.csv": "0d2182e138cd1b58822ce802a261f1889b8ffb72f21bcec6e39aa46242d83942",
+          "checkpoints.csv": "ca4fa75e4c777529430098bb6bbc9ccd9260a7bfe9413f6386d0c852557b6e00"
+        },
+        "note": "Read-only after-frame enemy transitions and checkpoints; baseline summary/RAM/events/checkpoints replay match. Blank death does not prove future survival. First-Bill diagnostics refer to original early slot2 Bill and do not identify final useful Bill."
+      }
+    }
+  ],
+  "probes": [
+    {
+      "folder": "upstream-buzzy-probe-001",
+      "manifest_sha256": "becc162f752689787d54af36792020c69b1852a21d1e17a65f1f5598e148ed1f",
+      "manifest": {
+        "status": "complete",
+        "movie_sha256": "62fc2c53533c477915e9b1086e69f452aa683d5b61926056689f305b1d665d51",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "e97f00659ea410f3a52824238ce35772ff404530702d5dda3f5fef95a4c6437c",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "115ada24d0ed879421c0253fbda78020a90f96601a7b9dbb12f0fd631abcca32",
+        "start_frame": 11725,
+        "end_frame": 11760,
+        "source": {
+          "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+          "dirty": true
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    },
+    {
+      "folder": "upstream-buzzy-safe-probe-001",
+      "manifest_sha256": "dffc7362825dbd3ab0b4cbc03b9def1ed91db62787a25c15bcc249a0a7ff3cb1",
+      "manifest": {
+        "status": "complete",
+        "movie_sha256": "dfbfb46f9bb4e83baec8e2ce745018d2ea04200577d286e8e3015c168f66fc70",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "e97f00659ea410f3a52824238ce35772ff404530702d5dda3f5fef95a4c6437c",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "c573e49a5520cf6267bd546dc35b66f1b968188937bb991b0661d4045df7afdb",
+        "start_frame": 11735,
+        "end_frame": 11825,
+        "source": {
+          "commit": "52fda31ce723a08d43dd28d6b9fd4f4df5a5ccb7",
+          "dirty": true
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    },
+    {
+      "folder": "upstream-fraction-probe-001",
+      "manifest_sha256": "a56a5a33713f9f8e50e0c58379543715167e77b1c095305647b7e08da0f61591",
+      "manifest": {
+        "status": "complete",
+        "movie_sha256": "1af26fe4862cec5b3a4565f932f693bb53da5a1bf65b985306ed5c3f2913943f",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "e97f00659ea410f3a52824238ce35772ff404530702d5dda3f5fef95a4c6437c",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "8ac198974c02cbad5801f225d1c0b41e9b525f1220ee7c60fdca47fbd8e03d44",
+        "start_frame": 11884,
+        "end_frame": 11917,
+        "source": {
+          "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+          "dirty": true
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    },
+    {
+      "folder": "upstream-gap-probe-001",
+      "manifest_sha256": "cec6b4450c294597a07e27db0645e0e6606460a96470c4ac42e6fe33ff53fb76",
+      "manifest": {
+        "status": "complete",
+        "movie_sha256": "b6f33cb0d8d6d454f3d42f4da595d76242acc25fa756397f7e02e3f0eaed2001",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "e97f00659ea410f3a52824238ce35772ff404530702d5dda3f5fef95a4c6437c",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "19a11f650647a4ebaae6b6ae7beebb10767c63d5ef69fc5f0f07348491d78ef5",
+        "start_frame": 11910,
+        "end_frame": 12010,
+        "source": {
+          "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+          "dirty": true
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    },
+    {
+      "folder": "upstream-pipe-probe-001",
+      "manifest_sha256": "3d6bb5a1cd7975448ef3d5436f2096aa44e4da031eba51c8e27720e7790d809c",
+      "manifest": {
+        "status": "complete",
+        "movie_sha256": "8a54a7e5d4a7feb134d228c2ef483ec01d1d8047675fa1a4158a995ec45d6d1e",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "e97f00659ea410f3a52824238ce35772ff404530702d5dda3f5fef95a4c6437c",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "2c5525fb9a4bac1797b875df521d7618b545adde007ed790bbef012451cb0336",
+        "start_frame": 11840,
+        "end_frame": 11945,
+        "source": {
+          "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+          "dirty": true
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    },
+    {
+      "folder": "upstream-repaired-probe-001",
+      "manifest_sha256": "b02d97798277c9161cee5c411929466de5cc9501fa31b611d6c29ae32f6d171c",
+      "manifest": {
+        "status": "complete",
+        "movie_sha256": "8a54a7e5d4a7feb134d228c2ef483ec01d1d8047675fa1a4158a995ec45d6d1e",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "e97f00659ea410f3a52824238ce35772ff404530702d5dda3f5fef95a4c6437c",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "645fd5250452091a584bac8377d1647e0088a7785914c3d45e7e7a8aabe5bd73",
+        "start_frame": 11680,
+        "end_frame": 11860,
+        "source": {
+          "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+          "dirty": true
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    },
+    {
+      "folder": "upstream-skip-probe-001",
+      "manifest_sha256": "a248ebfbd34094d0267ef2359c6db79de659dce6a2012e31a0f2ba92e9908cbc",
+      "manifest": {
+        "status": "complete",
+        "movie_sha256": "c56dee07a44abe30cce16f303969b06e6624a02644ae071d7ef1738eb3812440",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "e97f00659ea410f3a52824238ce35772ff404530702d5dda3f5fef95a4c6437c",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "b37c6aee95c20c7a268bfae2b1a0265a1f367048e6c9e21313787b715b883fa9",
+        "start_frame": 11540,
+        "end_frame": 11645,
+        "source": {
+          "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+          "dirty": true
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    }
+  ],
+  "retained": [
+    {
+      "path": "experiments/E016-bill-synchronization/upstream/candidates/buzzy-continuation-base.fm2",
+      "sha256": "763f46c2e097e1fcdb02777c353b68ee5f17edf16f65ff48f77f0ea9c4fb576d",
+      "originals": [
+        {
+          "run": "upstream-buzzy-continue-001",
+          "trial": "base-j11783-h24"
+        }
+      ]
+    },
+    {
+      "path": "experiments/E016-bill-synchronization/upstream/candidates/buzzy-continuation-upstream.fm2",
+      "sha256": "028c9b64b39c6fca575d7ff5f889e7ac5926f294bb2fa346fd5abea2b743b3b9",
+      "originals": [
+        {
+          "run": "upstream-buzzy-continue-001",
+          "trial": "upstream-j11783-h24"
+        }
+      ]
+    },
+    {
+      "path": "experiments/E016-bill-synchronization/upstream/candidates/buzzy-skip-base.fm2",
+      "sha256": "4f52acc0fb3e3218037aac0a08a3e2fb3c62c4e9425665a5331a0e107475ebe5",
+      "originals": [
+        {
+          "run": "upstream-buzzy-strong-001",
+          "trial": "base-p11738-n14-l-s11752-h16"
+        }
+      ]
+    },
+    {
+      "path": "experiments/E016-bill-synchronization/upstream/candidates/buzzy-skip-upstream.fm2",
+      "sha256": "dfbfb46f9bb4e83baec8e2ce745018d2ea04200577d286e8e3015c168f66fc70",
+      "originals": [
+        {
+          "run": "upstream-buzzy-strong-001",
+          "trial": "upstream-p11738-n14-l-s11752-h16"
+        }
+      ]
+    },
+    {
+      "path": "experiments/E016-bill-synchronization/upstream/candidates/repaired-first-bill.fm2",
+      "sha256": "8a54a7e5d4a7feb134d228c2ef483ec01d1d8047675fa1a4158a995ec45d6d1e",
+      "originals": [
+        {
+          "run": "upstream-hold-001",
+          "trial": "h1-j11917-n18"
+        },
+        {
+          "run": "upstream-repair-001",
+          "trial": "skip-j11612-h1-s11637-n1"
+        }
+      ]
+    },
+    {
+      "path": "experiments/E016-bill-synchronization/upstream/candidates/repaired-gap.fm2",
+      "sha256": "b6f33cb0d8d6d454f3d42f4da595d76242acc25fa756397f7e02e3f0eaed2001",
+      "originals": [
+        {
+          "run": "upstream-fraction-fine-001",
+          "trial": "p11885-n3-l"
+        }
+      ]
+    },
+    {
+      "path": "experiments/E016-bill-synchronization/upstream/candidates/repaired-upstream-route.fm2",
+      "sha256": "56aa11ee2231c196afb22fb7cb754134f7e43c257082444b5ec7247c14ff3f01",
+      "originals": [
+        {
+          "run": "upstream-buzzy-001",
+          "trial": "upstream-j11727-h5"
+        },
+        {
+          "run": "upstream-compose-001",
+          "trial": "bill-j11542-h25-p11890-g4"
+        },
+        {
+          "run": "upstream-turn-001",
+          "trial": "p11890-n3-l"
+        }
+      ]
+    },
+    {
+      "path": "experiments/E016-bill-synchronization/upstream/candidates/skip-first-bill-late-koopa.fm2",
+      "sha256": "208f37f264485727f1fb85ad9749b7973b2ccfc6a81749a5c05c0d6698ca6f05",
+      "originals": [
+        {
+          "run": "upstream-bill-001",
+          "trial": "bill-j11549-h28"
+        }
+      ]
+    },
+    {
+      "path": "experiments/E016-bill-synchronization/upstream/candidates/skip-first-bill.fm2",
+      "sha256": "c56dee07a44abe30cce16f303969b06e6624a02644ae071d7ef1738eb3812440",
+      "originals": [
+        {
+          "run": "upstream-bill-001",
+          "trial": "bill-j11542-h25"
+        }
+      ]
+    },
+    {
+      "path": "experiments/E016-bill-synchronization/upstream/candidates/upstream-slot3-lower-tie.fm2",
+      "sha256": "76008de0b647fb1b23c07d26a7a4f0ccede98e51020b12abf34a977a1e13c93d",
+      "originals": [
+        {
+          "run": "upstream-compose-001",
+          "trial": "bill-j11542-h25-p11890-g9"
+        }
+      ]
+    }
+  ],
+  "scripts_sha256": {
+    "repair.py": "d1a0edca397745fc5544b6d4b42a00c1b91a4c6d1135948aeed3bfa4bbfdd34a",
+    "buzzy_continue.py": "7d712527f3e1f10e300ae6aefd06479c5b0cda639cd16594db987e93350ed6dc",
+    "audit.py": "cdcc19a8ce0fc79a09b8f32190be9bafe1051df1340a9e97690e22c4a64b4adc",
+    "compose.py": "f76ed9a8a88a0546fe7dc7e30e6da48dd3ebc984a46e2f6397b1991933ae7555",
+    "generate.py": "2977930892d8af9be94a63a6c7e9505dde78c25a822a9447397b34b5f11ff094",
+    "buzzy_repair.py": "5fd66c1c3913967beb638fbea3d1ec58669f1a39e4ff466cef85ae2ff7480a11",
+    "fraction_fine.py": "36882254f187bb6329178b42a704f387f6df90e89fe6323235352277441f0609",
+    "buzzy.py": "8ee82a30a433a5b2d11533cb092d07c153811a60c505710333f7375684aa618f",
+    "observe.py": "ff7934e93f5c90af428312f077e91cd27000ea3a84b97aaca2e8a08e2c5be0bf",
+    "buzzy_space.py": "98c7f897f811b9f6d9db3c58c4dc4e62054f360c68b03103f368a4c4fd32f846",
+    "fraction_repair.py": "a92ff0d9f3b88ddb1de89b86e7caa3b0679cc1c834864cecc872d0ac5c322cf9",
+    "restore_turn.py": "ca78ce30689ed1e4be9040dd8776e568cfd4dc0adcdbf9b15c4f6e8c29f34d8e",
+    "buzzy_space_strong.py": "db277addda9dac937e04f768d52a85bbc63734be80995b84134978a317463e89"
+  },
+  "observer_lua_sha256": "7677ad22a536ec47f3213dd32401b7bb9af0ea236c751ceead53159ed6898244",
+  "outputs_sha256": {
+    "cannon-screening.csv": "238b9d09e183e492c6ef266dc928f9554a915cf84035c9600910a03188d52d44",
+    "screening.csv": "426d15083444fa303ca06df34ddc620a23d7373d3b2fcb765045b4c59696f8c7"
+  },
+  "selected_checkpoints_sha256": "c2439880d166e2842714fb00ea501b0d3c865ca2aa5e1bce936361bc1f6bf925",
+  "generator_reproduction": "All13 generated configurations exactly match recorded configurations",
+  "result": "Input-only near-full-speed slot3 paratroopa achieved through transient lower Bill12207/rejection12208. Preserving Goomba1 produces accepted lower rightward flight12225, tying R000, and upper12243. No earlier useful lower Bill or full-run improvement claimed. Parent independently verified both final seeds in FCEUX through12300; see ../verification/upstream-validation.json."
+}

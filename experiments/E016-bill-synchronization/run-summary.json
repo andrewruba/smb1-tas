@@ -1,0 +1,767 @@
+{
+  "explicit_entries": 10140,
+  "distinct_movie_hashes": 9849,
+  "harness_runs": 33,
+  "adaptive_state_expansions": 0,
+  "note": "Explicit entries include configured no-ops and repeated horizon trials; automatic baseline/restoration and observer replays are excluded. Unique movies are SHA256 unions of the harness exports. Adaptive heuristic expansions are separate and are not proof of optimality.",
+  "excluded_incomplete_runs": [],
+  "runs": [
+    {
+      "run": "pace-direct-001",
+      "entries": 33,
+      "distinct_movie_hashes": 33,
+      "branch": 12286,
+      "horizon": 13400,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "6aac689e41ca266373b0ac71e43bac4f0f84472f7cbb8dcf6a8cc581fae4f0a6",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "e8eaf3d292f202b3cd1c88a979a75512d87645f88a05d843dc2f900749ef957f",
+      "results_sha256": "deab6e99b5289efe1e607bdbb628fb41b27639c1f100ea7c084a9370b327edbe",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "pace-finish-001",
+      "entries": 273,
+      "distinct_movie_hashes": 273,
+      "branch": 12286,
+      "horizon": 13400,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "4b2e9d6fd1a7e81fe0b06679e9a36b83903dec1a77806036400c2e1e32950da5",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "255b45876daa252e5785e515202b81c4c8acf47281a026a6fb49c456b5042255",
+      "results_sha256": "2d97f5406052e2b87d7625e376053798a9eea242a2f630d59be0863733c751cf",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "pace-phase-001",
+      "entries": 343,
+      "distinct_movie_hashes": 343,
+      "branch": 12030,
+      "horizon": 13400,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "9422626830ef4c6d66e8c284b08ce6103f7b2b740c1f5c3796ec4d01e69b3b9a",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "9aeca69719707d9427d1ce84f301179f3533a4f197ac34b4ad690c7816447ce2",
+      "results_sha256": "d47527e796cad5ccee2e7e4e9181f25368708d6bc3f854502e26da16f3ea0753",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "pace-phase-002",
+      "entries": 343,
+      "distinct_movie_hashes": 343,
+      "branch": 12030,
+      "horizon": 13400,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "ef11528c971823cd5f6f28920874bd624a437eab2b305d49402d9869aa0b6e59",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "5fb4cb437e7715361db03fb0b7c4eb452c62a890f27e5b950ac6b22b30029a34",
+      "results_sha256": "2715dcc8a47c9389c18f5fd5b63b2f107177c63d5a5af149cea8f3ea06e9fed5",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "pace-top-001",
+      "entries": 433,
+      "distinct_movie_hashes": 433,
+      "branch": 12286,
+      "horizon": 13400,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "180f39464abd337bd57b6e258dd2753f7f4feb96f34f052248c398b34c1f4a7f",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "0c030bb98ca995cfd1230ea1bc74bfaba54a34a3afb62bdabe90c9bb01c7ec10",
+      "results_sha256": "6d299925431a5cd3dfbe8ba6e29ddd1772536e53b8a8baee4ee97f4446ee78c2",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "phase-final-001",
+      "entries": 218,
+      "distinct_movie_hashes": 204,
+      "branch": 12385,
+      "horizon": 13400,
+      "source": {
+        "commit": "52fda31ce723a08d43dd28d6b9fd4f4df5a5ccb7",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "964574a86054eb7550d05fcd41224f9abecdd2a8db33b1915a40d1fc043ced53",
+        "config": "47361dfd79c5c5da0336b3542c2a3d967d13f313a9523f89c96d42808bb4fc2e",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "fe4195ca4e771499d790bf0a8f07d4d963640c2d745f23b400f7297e579ff97a",
+      "results_sha256": "fc1c1166468a46aa6da25ac2690d597f901de7f930df31396350552af08893e6",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "phase-fourth-001",
+      "entries": 145,
+      "distinct_movie_hashes": 145,
+      "branch": 12269,
+      "horizon": 13400,
+      "source": {
+        "commit": "52fda31ce723a08d43dd28d6b9fd4f4df5a5ccb7",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "c2717ef15042b06cb8110b8d3f49e70f16cb250a7ac0f8057bdad803e68fd364",
+        "config": "d185ba6f935d8c3dde363296c538cdb160aeb5a3128f5514ddae0fe7beb5085a",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "126cab86aca62614a2505740135efe505bfcf757a58348c261d451df77a7f20b",
+      "results_sha256": "1c6be6da28e7558e1bb20556acf0b331615cfd8676cde8d03d1333116e50d689",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "phase-ground-001",
+      "entries": 241,
+      "distinct_movie_hashes": 184,
+      "branch": 12269,
+      "horizon": 13400,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "c2717ef15042b06cb8110b8d3f49e70f16cb250a7ac0f8057bdad803e68fd364",
+        "config": "0999d0de004da54a606cb6b380b1942131f10b4dfa79578e535e89789db95cb2",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "a1139145fc8d319ef5e1e1943bcc1b21bf079dc23bb92c0a39365c31018cc1ef",
+      "results_sha256": "d43c5244d80bed2458b4270b2905f3fc2ba192c8d59d256a25a4032789947a64",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "phase-second-001",
+      "entries": 46,
+      "distinct_movie_hashes": 46,
+      "branch": 12340,
+      "horizon": 13400,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "de70a2f9898da1df92591b0d3d2a6ddbc0265def920478bf13654635473c5dd4",
+        "config": "2de4b06fba8939338af2e220b08d7f396aa4107839db8ac3bd3bced3cdd06eae",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "b6bdce2d6d2790cedcd5a102deb9621bc90650408cc75dc7db3ddfa8b2f79fcb",
+      "results_sha256": "4ccf8f766380caffbea8f06c473a9b4fc5e43c6907e83d7f159f0087320576e6",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "phase-tail-001",
+      "entries": 26,
+      "distinct_movie_hashes": 25,
+      "branch": 12319,
+      "horizon": 13400,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "b6314aacce44dd7aee119d97a72db668b57ce7508a0164b3c6be248ba2097ac9",
+        "config": "7d8defd9de9b09ad1a14afbeca508e9096770d8f975c278603ebff450d1c7e45",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "87a652ef3d666a645499ff7bfc7222051ac4e83206974a6179b5057f765fad1c",
+      "results_sha256": "0471e079860f194967af269977d898dadc0bfe4cfac60a6d35c40bf0d6c56bfa",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "phase-third-001",
+      "entries": 33,
+      "distinct_movie_hashes": 33,
+      "branch": 12269,
+      "horizon": 13400,
+      "source": {
+        "commit": "52fda31ce723a08d43dd28d6b9fd4f4df5a5ccb7",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "c2717ef15042b06cb8110b8d3f49e70f16cb250a7ac0f8057bdad803e68fd364",
+        "config": "12fdfcc7b149f1bd5e0455c034fdfcd52a8685ee5c743e38013d648c225e571a",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "f071e34593ff32e8f71be3203745c6bcf55c73d1c6ff3549fe209024454d7fb9",
+      "results_sha256": "ef29a7e871d5f2015a5807f967c32539d7b855498fcd46ed9fd18bfc58fc1068",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "phase-top-001",
+      "entries": 257,
+      "distinct_movie_hashes": 188,
+      "branch": 12385,
+      "horizon": 13400,
+      "source": {
+        "commit": "52fda31ce723a08d43dd28d6b9fd4f4df5a5ccb7",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "273f6a15b3de1ae56719b1ee1efd9e8e3249219bee22d45050143c1902bacda9",
+        "config": "121513e076a020ffe39f6b69a6a577db525724564f9014854a6dabe52da14556",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "9e3acde92ffe89ab3388123f8d1d21ad653cad18954c305c3d57a41732dd47cd",
+      "results_sha256": "a6c7bea6b40f9895ade84f046b281b9f0844c840572085a85b1c2af4d217c4a5",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "pole-window-001",
+      "entries": 625,
+      "distinct_movie_hashes": 624,
+      "branch": 12395,
+      "horizon": 13250,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "483496908246ae78a3b6bf6291675d93057f77f1e5373feac1c1c43c1e746483",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "c640fee7a628faba7c10e9fc423c9797ec091fde53b3a469cf91c65c40d29e19",
+      "results_sha256": "0a82f819149b9520376d79503df360421237e1be892cad056a96e45d8a03d207",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "pole-window-refine-001",
+      "entries": 219,
+      "distinct_movie_hashes": 199,
+      "branch": 12395,
+      "horizon": 13250,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "726a12f6fc18d817942b9620675a5bbeac5fdd45a7df09e4202854ba1a93e0a3",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "f28692f665ac72886d65673a80e60cb073912eca097122734345e571e38438f8",
+      "results_sha256": "48e749fa33700ee497fb1ccbb8c4f4e52f4595e685e100d551fbd337e8d5f5f5",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "sync-contact-001",
+      "entries": 802,
+      "distinct_movie_hashes": 802,
+      "branch": 12030,
+      "horizon": 12440,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "b84eeb69558684ba6458592afd97a6f677076a259c183b383396881bef2a66f9",
+        "config": "b5bf29e446d9f22ef3f544e58ca22d428ddf2296bed29d89ea87ecf068e6a2f4",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "1728a27ad4ae0cb09384635e446ae45a719e00605a44eba0ab73e0bf6f40fb2b",
+      "results_sha256": "7d7763fc7e77212156e2e8003bbf4fa54ef47dcc3fafd8de9a491c2c3ed0ec18",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "sync-direct-001",
+      "entries": 402,
+      "distinct_movie_hashes": 402,
+      "branch": 12030,
+      "horizon": 12560,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "b84eeb69558684ba6458592afd97a6f677076a259c183b383396881bef2a66f9",
+        "config": "ee90ddf34496a2f6e52b165a7f7099ffd9a04651dbec178582ba0b606efc9c4b",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "10acad5b7ea579f5d901ca7f99c83e92970c097b3a7a3efe4b5ea7108040d867",
+      "results_sha256": "1cb8a48a78dd38c0acc6332a48e29953ed8e4a2d319500bb89a5a2ab6cefc495",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "sync-launch-001",
+      "entries": 866,
+      "distinct_movie_hashes": 866,
+      "branch": 12030,
+      "horizon": 13430,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "b84eeb69558684ba6458592afd97a6f677076a259c183b383396881bef2a66f9",
+        "config": "547292fd959d75820136f533f56e2f20113e79e23ed3c436117b91c0cae5de1e",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "7b7498ddc6be0332af42c5eaaf18a51d246c65c741fd5637d561ab89451f6c94",
+      "results_sha256": "be549a511061c0585516396c8682cb1247941296d30e99eabe69148267a7a9ed",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "sync-ledge-001",
+      "entries": 50,
+      "distinct_movie_hashes": 50,
+      "branch": 12030,
+      "horizon": 12320,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "b84eeb69558684ba6458592afd97a6f677076a259c183b383396881bef2a66f9",
+        "config": "abb74186327ff444242f37f4bc963cef9fc2083380cb78a5957b8600ac3d54ed",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "3a9c2f682895f05e147339c26bcd40a40078db368feb6f8d774c4d50c3c6390e",
+      "results_sha256": "f2ee47c85dc1e8395902f58140bde2f6437c6cd77040f719e97d9c9997948fd4",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "sync-park-001",
+      "entries": 38,
+      "distinct_movie_hashes": 38,
+      "branch": 12030,
+      "horizon": 12450,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "b84eeb69558684ba6458592afd97a6f677076a259c183b383396881bef2a66f9",
+        "config": "e10e0067631eab13b9ad0da8f70e0b3d8c03381070778f0fa0590099e1310366",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "b650076c27d4eaf7d3fa72ab3682b793c7bf865ee8c842918382330bad1e2aa2",
+      "results_sha256": "31066e6be9e3ba14421d0848e78bd7ecb726ef664cbb181f6f7ce3cd7cf67f16",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "sync-wall-001",
+      "entries": 34,
+      "distinct_movie_hashes": 34,
+      "branch": 12030,
+      "horizon": 12480,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "b84eeb69558684ba6458592afd97a6f677076a259c183b383396881bef2a66f9",
+        "config": "da07442938f06671850c3da61c45ac4f8796593b0ea43411aa2f51f7e302f2aa",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "6551c5c035ee42127958cc8f1e6e9c98c9b85904acfc39ceccde60d2ec536773",
+      "results_sha256": "869a8349d7f8d4ef45af07ad5ffaaae48fbdee6a14c9dc6bc7184ceb1051b357",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "upstream-bill-001",
+      "entries": 337,
+      "distinct_movie_hashes": 336,
+      "branch": 11540,
+      "horizon": 11690,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "3f9597d2c7c3a0267433170edef32801c2b43cefc8cfa58c3260236fcca6141e",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "8716aa48dbd257bf0c4b8f45871ee05fd4479965379ce1f84aaa87bb82b4a6b6",
+      "results_sha256": "8a4e56a9436dc290dcdf635e502d467b6190b99a9476b0c29d15061852b91d90",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "upstream-buzzy-001",
+      "entries": 481,
+      "distinct_movie_hashes": 480,
+      "branch": 11540,
+      "horizon": 12280,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "7a5958c8ebc7dba2500ee9b716e3b43fa2129175a56e7932930115e0150c3729",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "9fc5336ffff002f60b21f0ac44d1c3af8c53a02953c88d0b2bd5cfc280d1f717",
+      "results_sha256": "fe260ffb0b296fee3092bb371b58bfa23138cdd3466b88c6ac14b0da5259bf64",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "upstream-buzzy-continue-001",
+      "entries": 97,
+      "distinct_movie_hashes": 97,
+      "branch": 11540,
+      "horizon": 12280,
+      "source": {
+        "commit": "52fda31ce723a08d43dd28d6b9fd4f4df5a5ccb7",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "e1b294883f4c133d10f439364204cb047668f7df8c3eb490055543bb7c3d5427",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "63a5e322b23e127ff34e784a5bb76e4eceff659eec650f0b4cfee56f28de9f58",
+      "results_sha256": "c699bdb2e9db2e26e18701cbe2509fda6cba5922588c46c56df376ce79319def",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "upstream-buzzy-repair-001",
+      "entries": 385,
+      "distinct_movie_hashes": 385,
+      "branch": 11540,
+      "horizon": 12280,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "3ef4eea3e2f5701bb829a8a4c61b067c5a42b1c91fefd7995b62ff2fd35f711b",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "f21730e2710828e0da9b7f18d943c5c9a5c9341b19d70b8cc9da7333f53089fd",
+      "results_sha256": "1ad98a8e63579633d4074f3b92512bb38c3d94ce5d24adc01ec0b5d3ba4453b6",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "upstream-buzzy-space-001",
+      "entries": 433,
+      "distinct_movie_hashes": 433,
+      "branch": 11540,
+      "horizon": 12280,
+      "source": {
+        "commit": "52fda31ce723a08d43dd28d6b9fd4f4df5a5ccb7",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "7a6a5ebdc419a5053f3e3d6cc596aa55fe69fe729cf86568fcbb962f1c4dcc4e",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "9abc96084805853b7c449ac95c0c9549cbb74a74063e93965f9ca54b0d7a117b",
+      "results_sha256": "5b4cfc0a43f28df57584288935b9bc99b6f1f7cfba304e8cc9acf2c8ab0e03ba",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "upstream-buzzy-strong-001",
+      "entries": 217,
+      "distinct_movie_hashes": 217,
+      "branch": 11540,
+      "horizon": 12280,
+      "source": {
+        "commit": "52fda31ce723a08d43dd28d6b9fd4f4df5a5ccb7",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "406063b847c3e529a953bb87c8b5b2500f59395c742097615afd22d7b9667bc5",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "cf6786bd980f7d640eee98bed5bde340d53f0d4240bd2bccd8a2fdf800e981c2",
+      "results_sha256": "96a95723385fc486583ca0f7527bc6aa5cd4da4feb53739708e6395e3bfac8c7",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "upstream-compose-001",
+      "entries": 529,
+      "distinct_movie_hashes": 529,
+      "branch": 11540,
+      "horizon": 12280,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "b3d553d1ab966658619d6553daf2a95f6508d07d70ed42821c1e9bdb47e69f92",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "2723e9e6d0d582884581edfcb5abbe359716bd7d9635d6ef7d856a59b391c64c",
+      "results_sha256": "2455149e0c880d95159362a5ebc27145e376448b044cea83209ab34b5938f72e",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "upstream-fraction-001",
+      "entries": 261,
+      "distinct_movie_hashes": 185,
+      "branch": 11540,
+      "horizon": 12280,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "50d96e622d3f2cc7efd68654f0c91897bc8b7d81e184a0a00d05299852286249",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "d1aa4475d069bd961197298d0dde338e59df0780110b54462d6dc78fe6d43638",
+      "results_sha256": "1c1761b108b4c8afde0cf58c9432ec89563a64fc4a5a05201fa7d1a24806a140",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "upstream-fraction-fine-001",
+      "entries": 121,
+      "distinct_movie_hashes": 121,
+      "branch": 11540,
+      "horizon": 12280,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "d187c540cb29ff1127b66e35cfcfd557ff8ed16de8b352e71040223b69c3d3d4",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "6aff114f881514b973a495f200fa228e2c7dc4d463e3c073a2dd040cfe8a4372",
+      "results_sha256": "71b05ac9c8ba28b476259feb967e7c67065d7ff7ec6dcc2c746477406f9ef92d",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "upstream-hold-001",
+      "entries": 289,
+      "distinct_movie_hashes": 289,
+      "branch": 11540,
+      "horizon": 12280,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "f0a5441ad6b0883526342b3233943d5fa469bca58d041066334a10a100608f77",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "32d57668e430c51de151ad0c2a7b86e396908695571f0d757e674991dff3131a",
+      "results_sha256": "f2317d4cb97e3c9e3b0f4ccfd78a6a858c0eaddaf9c1f19dafb10b0bf4d7a1b1",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "upstream-repair-001",
+      "entries": 721,
+      "distinct_movie_hashes": 721,
+      "branch": 11540,
+      "horizon": 12030,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "38f5b5295895a6eb54fceee066627b0e2d0da6b88f48af9e11c133d372c7ac30",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "a63c16ef615e54dae2e3a069f51a17792e2a9d8172fd7ce2e2b60ff50aa63c43",
+      "results_sha256": "758907ee5918ac4aaa1d2a54097be6997c4a6b1af613f4f788ad776b6815a74a",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "upstream-repair-002",
+      "entries": 721,
+      "distinct_movie_hashes": 721,
+      "branch": 11540,
+      "horizon": 12030,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "1025c17f1107e8892c239084af2a5649bdf82fc6616b3a2b02ca8e1f2dbeccef",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "115b134487741c2b603586a19a4243b8587cd52d6c51c1ffb393727b9beccc4c",
+      "results_sha256": "3d52b20e6f3d7b8bf66e421ead2bf90df3b76738ebe513398b67377765b91a56",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "upstream-turn-001",
+      "entries": 121,
+      "distinct_movie_hashes": 121,
+      "branch": 11540,
+      "horizon": 12280,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "626d188aac89fb121f2305693d5ba9a4987748a73f9cfde7f1e06158e04959a2",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "bb4b1319ba30a0b2b536b508532616a105479acc65d5284babf2a0a2505b5924",
+      "results_sha256": "c44fb3a19cc0cccbcef9cfa9a5c18cc47ca85c0bdf3cbab32d62cf69c473bf84",
+      "no_op_controls": "passed"
+    }
+  ],
+  "beams": [],
+  "retained_movie_sha256": {
+    "pace-control/candidates/direct-ordinary-no-fireworks.fm2": "f77e118c0e7719c1eea319a319cc66ef437b3ea4386b5e67d20aaf51d8191398",
+    "pace-control/candidates/early-pole-three-fireworks.fm2": "88f4e9f4bee4f6dd961ba255c65771e742589973306f1cea9e8d294d61b7812f",
+    "phase-lead/candidates/accelerated-top-parent.fm2": "dde553af0ddc3429444eca5fd2b68b96402c2ec1fdb33e4b9f213db7ff686bda",
+    "phase-lead/candidates/first-floor-repaired.fm2": "b6314aacce44dd7aee119d97a72db668b57ce7508a0164b3c6be248ba2097ac9",
+    "phase-lead/candidates/phase-lead-complete.fm2": "964574a86054eb7550d05fcd41224f9abecdd2a8db33b1915a40d1fc043ced53",
+    "phase-lead/candidates/second-floor-repaired.fm2": "de70a2f9898da1df92591b0d3d2a6ddbc0265def920478bf13654635473c5dd4",
+    "phase-lead/candidates/third-floor-a.fm2": "c567acd91cc0a6d5653308003b5830ac1bc3e897cb6c4f32a7f59a35f5aaca93",
+    "phase-lead/candidates/third-floor-b.fm2": "bab66a742dbe52d52e8a9911f45eed6a7e3073309f60185a71743af96d9e1684",
+    "phase-lead/candidates/top-floor-repaired.fm2": "273f6a15b3de1ae56719b1ee1efd9e8e3249219bee22d45050143c1902bacda9",
+    "pole-window/candidates/earlier-pole-with-castle-walk.fm2": "a207854962bb105ec9f74856dce75693b4f6edeb709e1c2a538381f05f53fe33",
+    "synchronized-ending/candidates/delayed-shot-wall-foot.fm2": "7a969f94bddb67152b8bf125216f1a1dc9ccaa28c267ba911430a7dc5dc9a202",
+    "synchronized-ending/candidates/fast-direct.fm2": "1dc481d8d665ac1e0d1b8056fb772be4d98e8f865f641888159a773af473601b",
+    "synchronized-ending/candidates/low-speed-top.fm2": "13145b21faeac79ec3373a4be186ab537feb8336288ab0dd18d8ff260361520e",
+    "synchronized-ending/candidates/parked-fast.fm2": "8071f5a030c7ff471a4c54d2bedba1ce22ac8d5743b364061bd18ad51256d9f3",
+    "synchronized-ending/candidates/parked-low.fm2": "b5abf58872a6c99de8201b04295be4cb9ca4302e8b90239c0a05eb3920e1c2a3",
+    "synchronized-ending/candidates/shot12290.fm2": "ccb80f597729bb364c91e5401c3484e36bad75c4cadf2086ec183b532cf482b7",
+    "synchronized-ending/candidates/shot12297.fm2": "30bb763d2182db9c61e97404ce9f62ae8626ef1bb822203c4b3f41573742f8de",
+    "synchronized-ending/candidates/synchronized-no-fireworks.fm2": "071cf71b30f0576fe64f855eeab300079d30e517bfcb02166520114750323a18",
+    "upstream/candidates/buzzy-continuation-base.fm2": "763f46c2e097e1fcdb02777c353b68ee5f17edf16f65ff48f77f0ea9c4fb576d",
+    "upstream/candidates/buzzy-continuation-upstream.fm2": "028c9b64b39c6fca575d7ff5f889e7ac5926f294bb2fa346fd5abea2b743b3b9",
+    "upstream/candidates/buzzy-skip-base.fm2": "4f52acc0fb3e3218037aac0a08a3e2fb3c62c4e9425665a5331a0e107475ebe5",
+    "upstream/candidates/buzzy-skip-upstream.fm2": "dfbfb46f9bb4e83baec8e2ce745018d2ea04200577d286e8e3015c168f66fc70",
+    "upstream/candidates/repaired-first-bill.fm2": "8a54a7e5d4a7feb134d228c2ef483ec01d1d8047675fa1a4158a995ec45d6d1e",
+    "upstream/candidates/repaired-gap.fm2": "b6f33cb0d8d6d454f3d42f4da595d76242acc25fa756397f7e02e3f0eaed2001",
+    "upstream/candidates/repaired-upstream-route.fm2": "56aa11ee2231c196afb22fb7cb754134f7e43c257082444b5ec7247c14ff3f01",
+    "upstream/candidates/skip-first-bill-late-koopa.fm2": "208f37f264485727f1fb85ad9749b7973b2ccfc6a81749a5c05c0d6698ca6f05",
+    "upstream/candidates/skip-first-bill.fm2": "c56dee07a44abe30cce16f303969b06e6624a02644ae071d7ef1738eb3812440",
+    "upstream/candidates/upstream-slot3-lower-tie.fm2": "76008de0b647fb1b23c07d26a7a4f0ccede98e51020b12abf34a977a1e13c93d"
+  }
+}

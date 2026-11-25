@@ -1,0 +1,103 @@
+{
+  "note": "Original-start pinned FCEUX validates changed cannon/slot histories and survival through12300 only. Neither is a completed section or full run; no timing gain claimed.",
+  "runs": [
+    {
+      "local_run": "local/experiments/E016/fceux-upstream-transient-001",
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E016-bill-synchronization/upstream/candidates/repaired-upstream-route.fm2",
+        "start_frame": 11500,
+        "end_frame": 12300,
+        "hashes": {
+          "movie": "56aa11ee2231c196afb22fb7cb754134f7e43c257082444b5ec7247c14ff3f01",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "94e5d8df8ffadfd4777320f10a14b05e641bf1902ad11dfcdcd4d1e9ff94fed6",
+          "driver": "9162932320899446fb896c1342670622c69f40445de59fda1373cb9e5c75530d"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E016-bill-synchronization/upstream/candidates/repaired-upstream-route.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E015-bill-route-rebuild/milestones/timer_watch.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "7a871df8fd88efd39f94e014cf0372107c6e8b3c3d0b857c4b8c40e980441ed0",
+        "world8_3_ready": null,
+        "screenshots_sha256": {}
+      },
+      "measured": {
+        "transient_lower_allocation": 12207,
+        "transient_rejected": 12208,
+        "final_paratroopa_slot": 3,
+        "paratroopa_load": 12208,
+        "slot1_free_after12223": true,
+        "lower_timer_after12223": 12,
+        "mario_x_after12280": 3240.9375,
+        "accepted_final_lower_by12280": false
+      }
+    },
+    {
+      "local_run": "local/experiments/E016/fceux-upstream-tie-001",
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E016-bill-synchronization/upstream/candidates/upstream-slot3-lower-tie.fm2",
+        "start_frame": 11500,
+        "end_frame": 12300,
+        "hashes": {
+          "movie": "76008de0b647fb1b23c07d26a7a4f0ccede98e51020b12abf34a977a1e13c93d",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "94e5d8df8ffadfd4777320f10a14b05e641bf1902ad11dfcdcd4d1e9ff94fed6",
+          "driver": "9162932320899446fb896c1342670622c69f40445de59fda1373cb9e5c75530d"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E016-bill-synchronization/upstream/candidates/upstream-slot3-lower-tie.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E015-bill-route-rebuild/milestones/timer_watch.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "2ca9a9af309155e6223a1128f1cc862b809f985d65f8d791bdef75679593b8b0",
+        "world8_3_ready": null,
+        "screenshots_sha256": {
+          "first-lower-bill.png": "9dd81ec95032b6a8352c6373f8cb18142634f19bceac07ae981f0fa53dbbe9fc"
+        }
+      },
+      "measured": {
+        "final_paratroopa_slot": 3,
+        "paratroopa_load": 12208,
+        "lower_allocated": 12224,
+        "lower_right": 12225,
+        "upper_right": 12243,
+        "mario_x_after12280": 3239.75
+      }
+    }
+  ]
+}
