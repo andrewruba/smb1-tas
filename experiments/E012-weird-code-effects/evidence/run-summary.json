@@ -1,0 +1,406 @@
+{
+  "status": "completed",
+  "baseline_record": "R000",
+  "input_policy": "unrestricted",
+  "plan_commit": "d7c35d8f2daee48b40b33148a7a9d92530e1afdb",
+  "runs": [
+    {
+      "name": "one-0",
+      "local_path": "local/experiments/E012/one-0",
+      "entries": 897,
+      "horizon": 1120,
+      "branch": 750,
+      "target": {
+        "0x075f": 0,
+        "0x075c": 0,
+        "0x0770": 1,
+        "0x0772": 3,
+        "0x000e": 8,
+        "0x074e": 1,
+        "0x006d": 10
+      },
+      "target_histogram": {
+        "1048": 513,
+        "missing": 376,
+        "1050": 8
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "c5dd5c0a3ba1132085f23e58afe5292d96d23b9a7826d3ae568cca6f6cfbb4dc",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "source": {
+        "commit": "d7c35d8f2daee48b40b33148a7a9d92530e1afdb",
+        "dirty": true
+      },
+      "run_sha256": "5b1744e573e611368806800a6c9422d14e4aacf946067d8ecab3c1060101bb62",
+      "results_sha256": "09422d29ca36dbb1ebe6eaa8c719a0207c76fba68ad3ca0a0f5402ec4b6860ac",
+      "baseline_restore": "passed"
+    },
+    {
+      "name": "one-1",
+      "local_path": "local/experiments/E012/one-1",
+      "entries": 897,
+      "horizon": 1120,
+      "branch": 750,
+      "target": {
+        "0x075f": 0,
+        "0x075c": 0,
+        "0x0770": 1,
+        "0x0772": 3,
+        "0x000e": 8,
+        "0x074e": 1,
+        "0x006d": 10
+      },
+      "target_histogram": {
+        "1048": 321,
+        "missing": 552,
+        "1054": 8,
+        "1053": 4,
+        "1051": 8,
+        "1055": 4
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "0cb3e684b7c5e8e7e1ccf3758947160316ae87be74a167d681008236590af30b",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "source": {
+        "commit": "d7c35d8f2daee48b40b33148a7a9d92530e1afdb",
+        "dirty": true
+      },
+      "run_sha256": "4107da016b879518c2a883e067be3c57445172179af0aea0049665ce8121b953",
+      "results_sha256": "4d4bc7b92bd07ea1707b31067a65536a0c6000b9fdd27755f4b0efffd62ad9d2",
+      "baseline_restore": "passed"
+    },
+    {
+      "name": "water-0",
+      "local_path": "local/experiments/E012/water-0",
+      "entries": 897,
+      "horizon": 17680,
+      "branch": 17400,
+      "target": {
+        "0x075f": 7,
+        "0x075c": 3,
+        "0x0770": 1,
+        "0x0772": 3,
+        "0x000e": 8,
+        "0x074e": 3,
+        "0x006d": 16
+      },
+      "target_histogram": {
+        "17589": 345,
+        "missing": 512,
+        "17590": 16,
+        "17591": 16,
+        "17597": 8
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "7509c7a73d09adac17eb7f37557ed913c1232426455716f7aa61aed9b26e6155",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "source": {
+        "commit": "d7c35d8f2daee48b40b33148a7a9d92530e1afdb",
+        "dirty": true
+      },
+      "run_sha256": "039770558d5a4ea457165c54f99af178740d48ec0398138d259488f1d9c96a10",
+      "results_sha256": "47fd8fed20366cd04f49b85c9e6143b7d2d4edbdf5fcb22a7efa2d7afa2e56ec",
+      "baseline_restore": "passed"
+    },
+    {
+      "name": "water-1",
+      "local_path": "local/experiments/E012/water-1",
+      "entries": 897,
+      "horizon": 17680,
+      "branch": 17400,
+      "target": {
+        "0x075f": 7,
+        "0x075c": 3,
+        "0x0770": 1,
+        "0x0772": 3,
+        "0x000e": 8,
+        "0x074e": 3,
+        "0x006d": 16
+      },
+      "target_histogram": {
+        "17589": 281,
+        "missing": 552,
+        "17590": 56,
+        "17597": 4,
+        "17598": 4
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "3031e05acc1bc3726a52292fb7c947ff02ad60dc32de7a53c4def9c8d649a740",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "source": {
+        "commit": "d7c35d8f2daee48b40b33148a7a9d92530e1afdb",
+        "dirty": true
+      },
+      "run_sha256": "8ae4ffd0ce09fb20218fedd28db435ed206fe91cb5015377a6cc76f5ecfa84e2",
+      "results_sha256": "9cd401ef08f48132b660194171687941931060404dff19032cf88b9c561ced5e",
+      "baseline_restore": "passed"
+    },
+    {
+      "name": "warp-minus",
+      "local_path": "local/experiments/E012/warp-minus",
+      "entries": 3,
+      "horizon": 4100,
+      "branch": 3500,
+      "target": {
+        "0x075f": 35,
+        "0x075c": 0,
+        "0x0770": 1,
+        "0x0772": 3,
+        "0x000e": 8
+      },
+      "target_histogram": {
+        "missing": 2,
+        "4014": 1
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "ae484496b4bdb9d3d9b09c254a70c90c6840c63852c12b45d0ced0dad4973f98",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "source": {
+        "commit": "d7c35d8f2daee48b40b33148a7a9d92530e1afdb",
+        "dirty": true
+      },
+      "run_sha256": "99bc5596ef4fa8b67d2b000359561434ac42abee92ff74496810fe0d5a1c36e0",
+      "results_sha256": "d330361c20effd3a97cf95e0bf983f25de203d193dbb0498042bc37d1385244c",
+      "baseline_restore": "passed"
+    },
+    {
+      "name": "warp-correct",
+      "local_path": "local/experiments/E012/warp-correct",
+      "entries": 3,
+      "horizon": 4100,
+      "branch": 3500,
+      "target": {
+        "0x075f": 3,
+        "0x075c": 0,
+        "0x0770": 1,
+        "0x0772": 3,
+        "0x000e": 8
+      },
+      "target_histogram": {
+        "3981": 2,
+        "missing": 1
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "dea2488ac9478f21948f1068216fbbbc16fcc4552d17b47d481daf49302c8cfe",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "source": {
+        "commit": "d7c35d8f2daee48b40b33148a7a9d92530e1afdb",
+        "dirty": true
+      },
+      "run_sha256": "72d3337c3d0e29e2ccb75219116fe8fac607b2278982290044ac8e19e98cf373",
+      "results_sha256": "882865083a4000f20efd1279113d6e1920891cff627bb5f89f3dc1cf41ea15a2",
+      "baseline_restore": "passed"
+    },
+    {
+      "name": "facing-recovery",
+      "local_path": "local/experiments/E012/facing-recovery",
+      "entries": 3,
+      "horizon": 18000,
+      "branch": 17400,
+      "target": {
+        "0x075f": 7,
+        "0x075c": 3,
+        "0x0770": 1,
+        "0x0772": 3,
+        "0x000e": 8,
+        "0x074e": 3,
+        "0x006d": 16
+      },
+      "target_histogram": {
+        "17589": 1,
+        "missing": 2
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "91b2b417be6367c39159530db788de6b8d8b260551ced43369cadc3774235b29",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "source": {
+        "commit": "d7c35d8f2daee48b40b33148a7a9d92530e1afdb",
+        "dirty": true
+      },
+      "run_sha256": "17d313dc5efaf81ff8db2410e4341382a9ed49a8b556578e354cabb6a844f181",
+      "results_sha256": "4bbd7a4a3906a8f4c85e64c6b17d8c0eae3eb07aab96bd269140ee689482dfbc",
+      "baseline_restore": "passed"
+    }
+  ],
+  "explicit_trial_entries": 3597,
+  "distinct_movie_hashes": 3542,
+  "note": "Counts include explicit no-op controls and repeated horizons. Effect probes are additional diagnostic replays of the same inputs, not new variations. Minus/repaired movies were first discovered in E011.",
+  "effects": [
+    {
+      "name": "one-0",
+      "measurement": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E012/one-0",
+        "source_run_sha256": "5b1744e573e611368806800a6c9422d14e4aacf946067d8ecab3c1060101bb62",
+        "worker_sha256": "2e03d8286a590e22afaa562e7210300993ef02110b3ca887ecf73ba01bb1a739",
+        "driver_sha256": "85ba972c1734ca87f14499806ac1f400b582cd5e001d28359335c06af0ff9247",
+        "effects_sha256": "5f6f208960c7c0f4d2882aba1ce5a33faf12d05d0a223b810f768cef28f99dac",
+        "horizon": "100 frames after branch; first-entry sample and observed states; not instruction-level execution trace"
+      },
+      "first_entry_nibbles": [
+        3,
+        4,
+        5
+      ],
+      "max_abs_speed": 40,
+      "facing3_observed_entries": 8,
+      "moving3_observed_entries": 0,
+      "baseline": {
+        "trial_id": "baseline",
+        "entry_frame": "766",
+        "entry_x": "196.75",
+        "entry_nibble": "4",
+        "entry_timer": "160",
+        "facing3_frames": "0",
+        "moving3_frames": "0",
+        "max_abs_speed": "40",
+        "min_x_before_entry": "163.375",
+        "max_x_before_entry": "196.75",
+        "end_x": "208.0625",
+        "end_engine": "2",
+        "end_facing": "1",
+        "end_moving": "1"
+      }
+    },
+    {
+      "name": "one-1",
+      "measurement": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E012/one-1",
+        "source_run_sha256": "4107da016b879518c2a883e067be3c57445172179af0aea0049665ce8121b953",
+        "worker_sha256": "2e03d8286a590e22afaa562e7210300993ef02110b3ca887ecf73ba01bb1a739",
+        "driver_sha256": "85ba972c1734ca87f14499806ac1f400b582cd5e001d28359335c06af0ff9247",
+        "effects_sha256": "4af247b168e0134f4b020391d902fd1f04d7bedcd5c03cd849ba6a474de6759e",
+        "horizon": "100 frames after branch; first-entry sample and observed states; not instruction-level execution trace"
+      },
+      "first_entry_nibbles": [
+        3,
+        4
+      ],
+      "max_abs_speed": 40,
+      "facing3_observed_entries": 32,
+      "moving3_observed_entries": 0,
+      "baseline": {
+        "trial_id": "baseline",
+        "entry_frame": "766",
+        "entry_x": "196.75",
+        "entry_nibble": "4",
+        "entry_timer": "160",
+        "facing3_frames": "0",
+        "moving3_frames": "0",
+        "max_abs_speed": "40",
+        "min_x_before_entry": "163.375",
+        "max_x_before_entry": "196.75",
+        "end_x": "208.0625",
+        "end_engine": "2",
+        "end_facing": "1",
+        "end_moving": "1"
+      }
+    },
+    {
+      "name": "water-0",
+      "measurement": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E012/water-0",
+        "source_run_sha256": "039770558d5a4ea457165c54f99af178740d48ec0398138d259488f1d9c96a10",
+        "worker_sha256": "2e03d8286a590e22afaa562e7210300993ef02110b3ca887ecf73ba01bb1a739",
+        "driver_sha256": "85ba972c1734ca87f14499806ac1f400b582cd5e001d28359335c06af0ff9247",
+        "effects_sha256": "3539189e5d8c1cc87cedd434922a48bfd1d187ac95cf136ea76aece1773a753d",
+        "horizon": "100 frames after branch; first-entry sample and observed states; not instruction-level execution trace"
+      },
+      "first_entry_nibbles": [
+        3,
+        4
+      ],
+      "max_abs_speed": 24,
+      "facing3_observed_entries": 897,
+      "moving3_observed_entries": 33,
+      "baseline": {
+        "trial_id": "baseline",
+        "entry_frame": "17415",
+        "entry_x": "1076.3125",
+        "entry_nibble": "4",
+        "entry_timer": "52",
+        "facing3_frames": "14",
+        "moving3_frames": "0",
+        "max_abs_speed": "24",
+        "min_x_before_entry": "1053.8125",
+        "max_x_before_entry": "1076.3125",
+        "end_x": "4152",
+        "end_engine": "7",
+        "end_facing": "1",
+        "end_moving": "0"
+      }
+    },
+    {
+      "name": "water-1",
+      "measurement": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E012/water-1",
+        "source_run_sha256": "8ae4ffd0ce09fb20218fedd28db435ed206fe91cb5015377a6cc76f5ecfa84e2",
+        "worker_sha256": "2e03d8286a590e22afaa562e7210300993ef02110b3ca887ecf73ba01bb1a739",
+        "driver_sha256": "85ba972c1734ca87f14499806ac1f400b582cd5e001d28359335c06af0ff9247",
+        "effects_sha256": "8d80e521625984204e5b12504bea51365b824925f1d3b9ba8c4f827236cca17d",
+        "horizon": "100 frames after branch; first-entry sample and observed states; not instruction-level execution trace"
+      },
+      "first_entry_nibbles": [
+        3,
+        4
+      ],
+      "max_abs_speed": 24,
+      "facing3_observed_entries": 897,
+      "moving3_observed_entries": 110,
+      "baseline": {
+        "trial_id": "baseline",
+        "entry_frame": "17415",
+        "entry_x": "1076.3125",
+        "entry_nibble": "4",
+        "entry_timer": "52",
+        "facing3_frames": "14",
+        "moving3_frames": "0",
+        "max_abs_speed": "24",
+        "min_x_before_entry": "1053.8125",
+        "max_x_before_entry": "1076.3125",
+        "end_x": "4152",
+        "end_engine": "7",
+        "end_facing": "1",
+        "end_moving": "0"
+      }
+    }
+  ]
+}

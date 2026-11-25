@@ -1,0 +1,44 @@
+{
+  "branch_frame": 17400,
+  "end_frame": 18000,
+  "target": {
+    "0x075f": 7,
+    "0x075c": 3,
+    "0x0770": 1,
+    "0x0772": 3,
+    "0x000e": 8,
+    "0x074e": 3,
+    "0x006d": 16
+  },
+  "trials": [
+    {
+      "id": "noop",
+      "edits": []
+    },
+    {
+      "id": "lr-stuck",
+      "edits": [
+        {
+          "frame": 17415,
+          "length": 16,
+          "buttons": "RL......"
+        }
+      ]
+    },
+    {
+      "id": "lr-then-right",
+      "edits": [
+        {
+          "frame": 17415,
+          "length": 16,
+          "buttons": "RL......"
+        },
+        {
+          "frame": 17431,
+          "length": 1,
+          "buttons": "R......."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "status": "complete",
+  "hashes": {
+    "movie": "2c9fde7a27aa10dee964d2dcb35032a82c6fa6b70e4f0c30a4ba3d240f4ac165",
+    "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+    "worker": "3b8e833ee1ede9e129a7aef9c825a72f446d4b6306bf0d37295f797eac4fef30",
+    "driver": "c4c44b0fbfe5429d1d36629296f4f29e523a8c1a8ef0e0d22a9ebf808531bf0a",
+    "trace": "bbc18d9cc748051570236f4f5a65e2d996acee360cdc9ebb0e36d8e5f4ca2347",
+    "screenshot": "3fd098406738b7e2ed1fa28696d7d09fb43bb0a712e4f96d9670f300cf355903"
+  },
+  "command": [
+    "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+    "--sound",
+    "0",
+    "--pal",
+    "0",
+    "--newppu",
+    "0",
+    "--no-config",
+    "1",
+    "--playmov",
+    "/Users/andrewruba/code/smb1-tas/experiments/E012-weird-code-effects/candidates/minus-world.fm2",
+    "--loadlua",
+    "/Users/andrewruba/code/smb1-tas/experiments/E012-weird-code-effects/inspect_fceux.lua",
+    "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+  ],
+  "world_35_ready_frame": 4014,
+  "settings": {
+    "PAL": 0,
+    "NewPPU": 0
+  },
+  "note": "Unexpected destination reproduction, not a valid completion or time saving.",
+  "candidate_path": "candidates/minus-world.fm2",
+  "local_output": "local/experiments/E012/fceux-minus-001",
+  "screenshot_review": "Viewed frame4100: underwater area with WORLD -1 displayed; confirms known Minus World representation."
+}

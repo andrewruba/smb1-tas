@@ -1,0 +1,123 @@
+{
+  "status": "complete",
+  "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E012/facing-recovery/candidates/lr-stuck.fm2",
+  "input_rows": 17868,
+  "last_active_row": 17849,
+  "hashes": {
+    "movie": "e9d7b9b640b96354f4b6decbd4cb7c9cf7451a6d8f9bddf955295ee87bfd4fbe",
+    "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+    "worker": "6d9871aaf122bff46c11a7533e473ab40eb470b2d04f9c08ab6a596bbf0adfc0",
+    "driver": "51d8271b7f94a5de58e4eee326cdee414dafa9850e140dfb92ce66ca5da9bb8d"
+  },
+  "source": {
+    "commit": "d7c35d8f2daee48b40b33148a7a9d92530e1afdb",
+    "dirty": true
+  },
+  "settings": {
+    "PAL": 0,
+    "NewPPU": 0
+  },
+  "command": [
+    "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+    "--sound",
+    "0",
+    "--pal",
+    "0",
+    "--newppu",
+    "0",
+    "--no-config",
+    "1",
+    "--playmov",
+    "/Users/andrewruba/code/smb1-tas/local/experiments/E012/facing-recovery/candidates/lr-stuck.fm2",
+    "--loadlua",
+    "/Users/andrewruba/code/smb1-tas/scripts/measure_timing.lua",
+    "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+  ],
+  "events": {
+    "lua_start": 0
+  },
+  "full_completion": false,
+  "underwater_ready_frame": 16719,
+  "published_convention_frame": null,
+  "note": "Published convention is the first display frame after the axe trigger. Check captured images; raw counters and input length are separate.",
+  "trace_sha256": "dfc6950f260cf6ba224809fed05623c130b357140fea8f32e6f902313f1ea2ce",
+  "wall_seconds": 10.033,
+  "candidate_path": "candidates/lr-stuck.fm2",
+  "local_output": "local/experiments/E012/fceux-lr-001",
+  "scope": "Full-start replay through19000; no axe or ending. Native probe supplies facing/moving fields; this timing trace checks position and engine.",
+  "checkpoint_summary": {
+    "17414": {
+      "engine": "8",
+      "x_page": "4",
+      "x": "50",
+      "x_sub": "208",
+      "y": "112",
+      "area_pointer": "101",
+      "entrance_page": "16"
+    },
+    "17415": {
+      "engine": "8",
+      "x_page": "4",
+      "x": "51",
+      "x_sub": "80",
+      "y": "112",
+      "area_pointer": "101",
+      "entrance_page": "16"
+    },
+    "17430": {
+      "engine": "8",
+      "x_page": "4",
+      "x": "50",
+      "x_sub": "96",
+      "y": "112",
+      "area_pointer": "101",
+      "entrance_page": "16"
+    },
+    "17589": {
+      "engine": "8",
+      "x_page": "4",
+      "x": "50",
+      "x_sub": "96",
+      "y": "112",
+      "area_pointer": "101",
+      "entrance_page": "16"
+    },
+    "17620": {
+      "engine": "8",
+      "x_page": "4",
+      "x": "50",
+      "x_sub": "240",
+      "y": "84",
+      "area_pointer": "101",
+      "entrance_page": "16"
+    },
+    "17868": {
+      "engine": "8",
+      "x_page": "4",
+      "x": "65",
+      "x_sub": "208",
+      "y": "80",
+      "area_pointer": "101",
+      "entrance_page": "16"
+    },
+    "18000": {
+      "engine": "8",
+      "x_page": "4",
+      "x": "65",
+      "x_sub": "208",
+      "y": "80",
+      "area_pointer": "101",
+      "entrance_page": "16"
+    },
+    "19000": {
+      "engine": "8",
+      "x_page": "4",
+      "x": "65",
+      "x_sub": "208",
+      "y": "80",
+      "area_pointer": "101",
+      "entrance_page": "16"
+    }
+  }
+}

@@ -1,9 +1,27 @@
 # E006 — Ranked setup hypotheses
 
-These are **untested hypotheses**, ranked by usefulness of the next bounded
+These were **untested hypotheses when E006 was completed**, ranked by usefulness of the next bounded
 experiment, not estimated probability of a world record. Measurements refer to
 R000's calibrated FCEUX after-frame trace. Code references pin our byte-identical
 disassembly revision; source comments alone are not runtime evidence.
+
+## Follow-up tests — 2026-11-25
+
+These original hypotheses have now had bounded tests; their larger state spaces
+remain open. Read the evidence before repeating the same grids.
+
+| Lead | Experiment | Observed result |
+| --- | --- | --- |
+| 1 | [E007 raised-pipe approach](../E007-raised-pipe-approach/README.md) | Changed contact states; earliest room still16354. Shorter hold ties17868 in FCEUX. |
+| 2 | [E008 top route](../E008-4-2-top-route/README.md) | **7 local frames gained**, warp-ready7240;8-1still7933; FCEUX finish17868. Preserve this partial gain. |
+| 3 | [E009 grounded turn](../E009-grounded-turn/README.md) | Destination/reversal5frames earlier, best valid water9frames later. |
+| 4 | [E010 cannon history](../E010-cannon-history/README.md) | Monitored Bill initializes25frames earlier but goesleft; candidate fails. No earlier8-3. |
+| 5 | [E011 clip+warp setup](../E011-exit-warp-setup/README.md) | LocalX/camera tradeoffs; repaired route ties3981/17868. Also produces Minus World. |
+| 6 | [E012 unusual effects](../E012-weird-code-effects/README.md) | Independently verified Minus World and persistent pipe-entry failures; no run gain. |
+
+The exact remaining margin to an earlier4-2 downstream boundary is still
+unmeasured. Do not subtract the7-frame local gain from the historical author's
+two-frame claim: these are different route/state observations.
 
 ## Recommended order
 
@@ -215,6 +233,6 @@ velocity and enemy/timer states. Do not merge or discard them merely because
 they have equal X, or because one is temporarily behind. Verify promising
 outcomes from the original start in pinned FCEUX and use the calibrated finish.
 
-The most useful next step is hypothesis 1: an earlier-hop/contact experiment in
+The original recommended next step was hypothesis 1: an earlier-hop/contact experiment in
 8-4. No input enumeration, candidate movie, new replay or record promotion was
 performed in E006. [Profile and provenance](README.md).
