@@ -1,0 +1,1971 @@
+{
+  "explicit_entries": 2192,
+  "distinct_movies": 2182,
+  "runs": [
+    {
+      "name": "sync-ledge-001",
+      "entries": 50,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "b84eeb69558684ba6458592afd97a6f677076a259c183b383396881bef2a66f9",
+        "config": "abb74186327ff444242f37f4bc963cef9fc2083380cb78a5957b8600ac3d54ed",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "3a9c2f682895f05e147339c26bcd40a40078db368feb6f8d774c4d50c3c6390e",
+      "results_sha256": "f2ee47c85dc1e8395902f58140bde2f6437c6cd77040f719e97d9c9997948fd4",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E016/sync-ledge-001",
+        "source_run_sha256": "3a9c2f682895f05e147339c26bcd40a40078db368feb6f8d774c4d50c3c6390e",
+        "job_sha256": "69a95508162f473cf7a45942cd402619a6f4aff8636ae1ec3c77429b11350dd8",
+        "driver_sha256": "6f353484ffb5e99f6951c4c0d272f7222b90544a3590ad68128f9bc1be442332",
+        "worker_sha256": "18d97396aa28f68047b5972075319f58ba6f6a4bbbb05602098ecacb7f05f181",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "1dca5fcb93ffb19187a191aae23383668e83b7f3a2641e9685a7413cfab78fbc",
+          "events.csv": "4631e20fc9cad64f07e35360a576fed36d1e7aa8b37abc25a1038d43ec3ba12d",
+          "checkpoints.csv": "5ca480b9f8b396252d70078b66cbcf2a10c401bac6d14578e6e7390542390406"
+        },
+        "note": "Read-only after-frame observations of unchanged source-run inputs; baseline summary/checkpoints/events/RAM restore controls passed. slot1_free_after12223 is after the whole frame, not immediately before ProcessCannons. slot1_flag_before_input12223 is before the whole input frame, also not the exact cannon-processing boundary. A newly allocated Bill can occupy a successfully freed slot. Final paratroopa birth means a new active ID14 near source X3248 (observed integer X3232..3264 in world8-2); recorded source X allows inspection. Blank death_frame does not prove survival."
+      },
+      "restoration": "passed"
+    },
+    {
+      "name": "sync-contact-001",
+      "entries": 802,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "b84eeb69558684ba6458592afd97a6f677076a259c183b383396881bef2a66f9",
+        "config": "b5bf29e446d9f22ef3f544e58ca22d428ddf2296bed29d89ea87ecf068e6a2f4",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "1728a27ad4ae0cb09384635e446ae45a719e00605a44eba0ab73e0bf6f40fb2b",
+      "results_sha256": "7d7763fc7e77212156e2e8003bbf4fa54ef47dcc3fafd8de9a491c2c3ed0ec18",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E016/sync-contact-001",
+        "source_run_sha256": "1728a27ad4ae0cb09384635e446ae45a719e00605a44eba0ab73e0bf6f40fb2b",
+        "job_sha256": "4fc04be88ff783e1a1dfce1304057d878960b23d089ec8d05bd433b2c9b6edeb",
+        "driver_sha256": "f0831972ebb2afa3fc4956db9df53a9536e926f96ae3ce87424b5d8777ec355e",
+        "worker_sha256": "974e9d70df25b170501cff63f9eadee1245f15dfee5436ab8a37742f95cf191e",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "4e7c94965890f36c3bae0c20afeb3b523516bbbe31c53a44200f02e3761eb3dd",
+          "events.csv": "3bffeef5fa09fa97d888cb4bf6fe5571bca6d995caeeb6e728ee3f3ab4b70160",
+          "checkpoints.csv": "50c0644d4eb228f7afd0fc87ecc9a2ef421b661e1b949e14e8dadf903401afa7"
+        },
+        "note": "Read-only after-frame observations of unchanged source-run inputs; baseline summary/checkpoints/events/RAM restore controls passed. slot1_free_after12223 is after the whole frame, not immediately before ProcessCannons. slot1_flag_before_input12223 is before the whole input frame, also not the exact cannon-processing boundary. A newly allocated Bill can occupy a successfully freed slot. Final paratroopa birth means a new active ID14 near source X3248 (observed integer X3232..3264 in world8-2); recorded source X allows inspection. Blank death_frame does not prove survival."
+      },
+      "restoration": "passed"
+    },
+    {
+      "name": "sync-wall-001",
+      "entries": 34,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "b84eeb69558684ba6458592afd97a6f677076a259c183b383396881bef2a66f9",
+        "config": "da07442938f06671850c3da61c45ac4f8796593b0ea43411aa2f51f7e302f2aa",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "6551c5c035ee42127958cc8f1e6e9c98c9b85904acfc39ceccde60d2ec536773",
+      "results_sha256": "869a8349d7f8d4ef45af07ad5ffaaae48fbdee6a14c9dc6bc7184ceb1051b357",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E016/sync-wall-001",
+        "source_run_sha256": "6551c5c035ee42127958cc8f1e6e9c98c9b85904acfc39ceccde60d2ec536773",
+        "job_sha256": "1163fb8fc6a65259f1ab8eb3b356e2bd77299eec07bdf889265d37b48349b83e",
+        "driver_sha256": "856bc88dc643a875431328f117ea3dd0b50998aa4d628c37c8110b531b715e75",
+        "worker_sha256": "845e0a7c04a233dfff2bfa00be2e3736dae922e342ebb6d4d097093410edf394",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "7b9e9d76d128ae4bcff615bff3eb9d60bbb2adc3a0187016532ccad4dbd6a303",
+          "events.csv": "a7153fdd53cfff4c53e26d5db0662e4997fb60271f7d2ba2a36c3b2866462077",
+          "checkpoints.csv": "be8a6ebd088543d8abe3dbbfa8f3fd599d345214f8a09e57b0fa23e31cd0068b"
+        },
+        "note": "Read-only after-frame observations of unchanged source-run inputs; baseline summary/checkpoints/events/RAM restore controls passed. slot1_free_after12223 is after the whole frame, not immediately before ProcessCannons. slot1_flag_before_input12223 is before the whole input frame, also not the exact cannon-processing boundary. A newly allocated Bill can occupy a successfully freed slot. Final paratroopa birth means a new active ID14 near source X3248 (observed integer X3232..3264 in world8-2); recorded source X allows inspection. Blank death_frame does not prove survival."
+      },
+      "restoration": "passed"
+    },
+    {
+      "name": "sync-direct-001",
+      "entries": 402,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "b84eeb69558684ba6458592afd97a6f677076a259c183b383396881bef2a66f9",
+        "config": "ee90ddf34496a2f6e52b165a7f7099ffd9a04651dbec178582ba0b606efc9c4b",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "10acad5b7ea579f5d901ca7f99c83e92970c097b3a7a3efe4b5ea7108040d867",
+      "results_sha256": "1cb8a48a78dd38c0acc6332a48e29953ed8e4a2d319500bb89a5a2ab6cefc495",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E016/sync-direct-001",
+        "source_run_sha256": "10acad5b7ea579f5d901ca7f99c83e92970c097b3a7a3efe4b5ea7108040d867",
+        "job_sha256": "3ac0c302229d1f5171dc19892e15cdf401a9a170d1433e5b8ffcd787935508aa",
+        "driver_sha256": "81f051f12126f2bf9bf1e59ba9f1a95664c22b10a51b69340cfffe9efbf391a2",
+        "worker_sha256": "9ac717cc79690e2cbd7f162a74ee36bc3c89ada8839c91d8f75508b1532acbd6",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "4c41cf777d020f5e9849cec34eb988a31048950ef8f50e39b3d387bb4b16a0f3",
+          "events.csv": "cb3e91ab349eb8920b9c95917766d4c53ecea928527df1a971b3a985024c7318",
+          "checkpoints.csv": "f6cb8d1d2a19e7ef336ebedc33484054632ad764089906c9aaecfa4ff45b827e"
+        },
+        "note": "Read-only after-frame observations of unchanged source-run inputs; baseline summary/checkpoints/events/RAM restore controls passed. slot1_free_after12223 is after the whole frame, not immediately before ProcessCannons. slot1_flag_before_input12223 is before the whole input frame, also not the exact cannon-processing boundary. A newly allocated Bill can occupy a successfully freed slot. Final paratroopa birth means a new active ID14 near source X3248 (observed integer X3232..3264 in world8-2); recorded source X allows inspection. Blank death_frame does not prove survival."
+      },
+      "restoration": "passed"
+    },
+    {
+      "name": "sync-park-001",
+      "entries": 38,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "b84eeb69558684ba6458592afd97a6f677076a259c183b383396881bef2a66f9",
+        "config": "e10e0067631eab13b9ad0da8f70e0b3d8c03381070778f0fa0590099e1310366",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "b650076c27d4eaf7d3fa72ab3682b793c7bf865ee8c842918382330bad1e2aa2",
+      "results_sha256": "31066e6be9e3ba14421d0848e78bd7ecb726ef664cbb181f6f7ce3cd7cf67f16",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E016/sync-park-001",
+        "source_run_sha256": "b650076c27d4eaf7d3fa72ab3682b793c7bf865ee8c842918382330bad1e2aa2",
+        "job_sha256": "7f6fdeb806cd742ab1d128be81c4585e3c28a802d7fc340f3f5929cc992ab32a",
+        "driver_sha256": "81f051f12126f2bf9bf1e59ba9f1a95664c22b10a51b69340cfffe9efbf391a2",
+        "worker_sha256": "9ac717cc79690e2cbd7f162a74ee36bc3c89ada8839c91d8f75508b1532acbd6",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "6e906cb9e85d87ff265a731bebe34ed1dd8241758e56f4c57e376a23bacd1eaf",
+          "events.csv": "84aebbcc4879ef00916d341c7e81335d36d561dfe6c017459c91b5e1d4688485",
+          "checkpoints.csv": "e2a3b28339475d8790bf7c0d867a85a61f755f02e1588fdf8890f02fa5fa9c9f"
+        },
+        "note": "Read-only after-frame observations of unchanged source-run inputs; baseline summary/checkpoints/events/RAM restore controls passed. slot1_free_after12223 is after the whole frame, not immediately before ProcessCannons. slot1_flag_before_input12223 is before the whole input frame, also not the exact cannon-processing boundary. A newly allocated Bill can occupy a successfully freed slot. Final paratroopa birth means a new active ID14 near source X3248 (observed integer X3232..3264 in world8-2); recorded source X allows inspection. Blank death_frame does not prove survival."
+      },
+      "restoration": "passed"
+    },
+    {
+      "name": "sync-launch-001",
+      "entries": 866,
+      "source": {
+        "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "b84eeb69558684ba6458592afd97a6f677076a259c183b383396881bef2a66f9",
+        "config": "547292fd959d75820136f533f56e2f20113e79e23ed3c436117b91c0cae5de1e",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "7b7498ddc6be0332af42c5eaaf18a51d246c65c741fd5637d561ab89451f6c94",
+      "results_sha256": "be549a511061c0585516396c8682cb1247941296d30e99eabe69148267a7a9ed",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E016/sync-launch-001",
+        "source_run_sha256": "7b7498ddc6be0332af42c5eaaf18a51d246c65c741fd5637d561ab89451f6c94",
+        "job_sha256": "f17172eb56daf2b4ed576a9fcd1649d30402b03dc0dd451266eda27b80b5f036",
+        "driver_sha256": "e908c43eaa2bf44f5d29191ef85b744ec9f5a102108b628e7d81d182ac8d1d17",
+        "worker_sha256": "ac90e39fee06768410d233ca379c5828abd233c056330a96f8fbf710b7a7f0f9",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "1e0ad96ee68266721b626efb092b6fd37a4d733eee33030aa3e09ea47443397e",
+          "events.csv": "38d9cc5c99e2f476d0c6106240992326b8dd225cfa5cd41ad87c01cb4b9e1cea",
+          "checkpoints.csv": "a6ceb42746fd835bcac95187c2f91be7203fe72bf1310b1db7815c53ef3034b9"
+        },
+        "note": "Read-only after-frame observations of unchanged source-run inputs; baseline summary/checkpoints/events/RAM restore controls passed. slot1_free_after12223 is after the whole frame, not immediately before ProcessCannons. slot1_flag_before_input12223 is before the whole input frame, also not the exact cannon-processing boundary. A newly allocated Bill can occupy a successfully freed slot. Final paratroopa birth means a new active ID14 near source X3248 (observed integer X3232..3264 in world8-2); recorded source X allows inspection. Blank death_frame does not prove survival."
+      },
+      "restoration": "passed"
+    }
+  ],
+  "targets": [
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12445-r33-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12540",
+      "pole_engine5": "12601",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "f4eb46e584c5a860a53c384986ca5b026323763345f0bbcfbabc5e6bea79b872"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12446-r33-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12541",
+      "pole_engine5": "12602",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "6f6d0f2996b4e44ed4b6a13cff4818442a9f0a48a0b8eb78c90a65d410517c03"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12446-r34-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12540",
+      "pole_engine5": "12601",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "bc75f5a00312e5a2d9d092f7a3dc9ba30a51d260d0705f26728527809ba44ede"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12447-r33-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12542",
+      "pole_engine5": "12603",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "ae86192afc4582c1dc93ddf9812b771a4386ecc07bb759a5625bc9c778e43931"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12447-r33-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12540",
+      "pole_engine5": "12601",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "ba2324c507a0afe01300840301ee2575bae85b422668a32ab8ed18d43e465168"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12447-r34-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12541",
+      "pole_engine5": "12602",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "57a1481fcb3a3c3568f024e28434d2f48145db9a9efce10b8feb9d24e0b88a0e"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12448-r31-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12540",
+      "pole_engine5": "12601",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "430bde3b15cdbf7256f6c250cdebfdfe00b117499a7ce33b430fde7d85bacc91"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12448-r33-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12543",
+      "pole_engine5": "12604",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "d677bbfcd2f3a98cea353c8012763241cbcd3817128a339203e22dcf16b196d9"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12448-r33-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12541",
+      "pole_engine5": "12602",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "fbcc369073f50cb370fce5d4bb1f9fc6d7a33aed385a3ba1e16bab748d4b6918"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12448-r34-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12542",
+      "pole_engine5": "12603",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "5461d4f3a337c09d56410126bc2249801737e2979979b502149935c92b3f8817"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12448-r34-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12540",
+      "pole_engine5": "12601",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "1cabc099ad6e83c5b4becff30670469b0a8b4dfbd7eede0a7332f5b10997d441"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12449-r31-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12541",
+      "pole_engine5": "12602",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "bb2d9ed725473206b4411cae51a34a4fefb0d4f8c2d2becb6356ce8cd595bcb9"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12449-r32-b1",
+      "target_frame": 13311,
+      "pole_engine4": "",
+      "pole_engine5": "12540",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "68909571e6dabb74821de3b9caa8a8eba3dc21ee6bcde1369db863a854e930b1"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12449-r33-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12544",
+      "pole_engine5": "12605",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "7ab1b95214f3de6b902303e6862f42d9eadabecc3b505f1b567a2f82d3487613"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12449-r33-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12542",
+      "pole_engine5": "12603",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "27ba5c3c3742f147ea43f10b7cae8d664e6ec7747e558ab7891594c0f5cf40fe"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12449-r34-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12543",
+      "pole_engine5": "12604",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "d00cc77d3a04dc86b12c292af717008d862acd8f448a46c6b5baec843a5896d6"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12449-r34-b2",
+      "target_frame": 13185,
+      "pole_engine4": "",
+      "pole_engine5": "12541",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "071cf71b30f0576fe64f855eeab300079d30e517bfcb02166520114750323a18"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12449-r35-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12541",
+      "pole_engine5": "12602",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "ae2cfbb8485ccdc94901c864f8b1e790e9cac6f2e6078b7c2062ab3832bd4a26"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12449-r35-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12541",
+      "pole_engine5": "12602",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "0945344b3bec18683344b5d70399d0ef851d2b746e6bb36c1866d0f723ebf744"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12450-r31-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12542",
+      "pole_engine5": "12603",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "ea27b3947ff966d5fe755105cb31cc3c01e3b263c72d0d9ab612cf269cdcc39e"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12450-r32-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12541",
+      "pole_engine5": "12602",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "a0c8bae9af22e424234ff0362e1332e4819c425b49ddba1daed6f3062c29f95b"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12450-r33-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12545",
+      "pole_engine5": "12606",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "0c78eaae2f78b30019ecc0b09336b9bd47228849b9b676644c2bca323d3f02af"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12450-r33-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12543",
+      "pole_engine5": "12604",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "2180466205aa31c2dde6a76d91a482b5fa086c2dcad9abcd8611ae5b6124b9df"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12450-r34-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12544",
+      "pole_engine5": "12605",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "30b807911dd3970022ec862c45f8f139fec87c1f5845454fa47cb9d488cc7243"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12450-r34-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12542",
+      "pole_engine5": "12603",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "890c05235206e584bf81041fd0fb0f5762a2983817c8194165ba4b63c1c8ccbb"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12450-r36-b0",
+      "target_frame": 13311,
+      "pole_engine4": "",
+      "pole_engine5": "12541",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "164934cac2f3117b9ece688b206482d49ca26ffbedafd90e778827353f8b5839"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12450-r36-b2",
+      "target_frame": 13311,
+      "pole_engine4": "",
+      "pole_engine5": "12541",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "221d5e92313c9ee7df1e4543cf62c9b2e3837f5b4f23e46076a4d4e58ee3788c"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12451-r31-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12543",
+      "pole_engine5": "12604",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "dc895a85ef717cc8c2d228be4f252377f538c30db9267f3cafdeaca8a3723963"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12451-r32-b1",
+      "target_frame": 13311,
+      "pole_engine4": "",
+      "pole_engine5": "12542",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "bf00e4b4dfa05ab314f4db0da49f3361f77913a6e765e50cbee770b330d84ae4"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12451-r33-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12546",
+      "pole_engine5": "12607",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "393a658c5d076d15a159029a8bd065c3a51fd54e5e95f314e11d5a5e8f8dfe0c"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12451-r33-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12541",
+      "pole_engine5": "12602",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "be2970d26e45651480a6d21dffe4028cc350ed89bf6947d95f570e1cb184806f"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12451-r33-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12544",
+      "pole_engine5": "12605",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "16af9d755c18ddd1e56f528a5dc278a04475134b5074920e36d058438f9321aa"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12451-r34-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12545",
+      "pole_engine5": "12606",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "2511a91d219ab67f592674bdf787b6ec88763329a36b1372a322155d4a818272"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12451-r34-b2",
+      "target_frame": 13185,
+      "pole_engine4": "",
+      "pole_engine5": "12543",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "43ead819f2d071f876dacb41662bb67845c4c899d747817512afd47ea232073a"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12451-r35-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12543",
+      "pole_engine5": "12604",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "3436114074521ec9d66e7258ce9fec41da44d5dd97c75f820de79f972c41d0cd"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12451-r35-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12543",
+      "pole_engine5": "12604",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "d120781cb0706a5815ab3ca0fee4675a81c3c70197bcf0e9f2afe17d033706d1"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12452-r31-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12544",
+      "pole_engine5": "12605",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "5b88bc03e17bf15f2ca3ea0d16a0e870d1f5e2805d4005c175de44a7887c3d42"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12452-r32-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12543",
+      "pole_engine5": "12604",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "6bfea23d861bca09a7e837a574ad13498db476d32fd159dcf701ac8ff7a547e0"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12452-r33-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12547",
+      "pole_engine5": "12608",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "ec0b5f686da50f39ee5f0f2ea09adb2191380f917c9a2d10ced739e237531461"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12452-r33-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12545",
+      "pole_engine5": "12606",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "676e0e5b9083f51c0e719103c9bd1726eb9207091e0806a0a6617a59d23e8a15"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12452-r34-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12546",
+      "pole_engine5": "12607",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "90ccd3dfb488e1141334d3a256dcc37d7ddc4c75e7901ffeb825954ca4bc021a"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12452-r34-b1",
+      "target_frame": 13311,
+      "pole_engine4": "",
+      "pole_engine5": "12542",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "72e8ab3b60a4ed23d78895e36068e9fc50bf386536f8dbe6f51f3b98778f6d8b"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12452-r34-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12544",
+      "pole_engine5": "12605",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "a495de9028e0cf133130c4c4cd3a941a79e0c9b8a820f87d811e056311180fb1"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12452-r36-b0",
+      "target_frame": 13311,
+      "pole_engine4": "",
+      "pole_engine5": "12543",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "6a10935426494fd18e0f75c6ab073ee0e4350d9e85a5f73d5b42daa145024fd2"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12452-r36-b2",
+      "target_frame": 13311,
+      "pole_engine4": "",
+      "pole_engine5": "12543",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "afe4de72aea31501b09794ce5a85332bab0462f02c9e86108e90a8f55b50acf7"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12453-r31-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12545",
+      "pole_engine5": "12606",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "32216a078b4cfe1ca4d20d051721513e203c1c577bdfae759b8fc43b0599daf9"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12453-r32-b1",
+      "target_frame": 13311,
+      "pole_engine4": "",
+      "pole_engine5": "12544",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "750559fd94bd49ed291ffc122572055e4a966c4246768a64792848159637591d"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12453-r33-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12548",
+      "pole_engine5": "12609",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "9d31ed0a13f90a16af46887b282dc0caf05e32918e8ba4ab29d9fe439afcb145"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12453-r33-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12543",
+      "pole_engine5": "12604",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "d19929deb1041107eb3c68c026e6d341f3c8f225fa1c63e1eed9aa4a1d08f24c"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12453-r33-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12546",
+      "pole_engine5": "12607",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "62aa4146a2425b0b8678b0f6812e70be89def80a2bc1792e0642efade39ba0d3"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12453-r34-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12547",
+      "pole_engine5": "12608",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "4445fbaf3630bc50c76500d42612447519729532406298b5a17749d7fb9bfdd9"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12453-r34-b2",
+      "target_frame": 13206,
+      "pole_engine4": "",
+      "pole_engine5": "12545",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "75a5ec7adee15ff3fa2bcdfe94528f330db1c01ae25cf919fd8c5cedc69a2a3f"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12453-r35-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12545",
+      "pole_engine5": "12606",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "09a456e52cb2aa8d56c8b80d0f4b63fd384c97cf86300f0d9c45eda324d754f9"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12453-r35-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12545",
+      "pole_engine5": "12606",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "1da02033c0b11f4d72de351e8f4ef0fa96a85c0ba3377b80f75be8ab5e674e9e"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12454-r31-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12546",
+      "pole_engine5": "12607",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "5a30bd969ea6a90b9ab498d855fd90df763e7801535a24f69c59f94e5af3c6fa"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12454-r32-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12545",
+      "pole_engine5": "12606",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "0b0b1fc04de616fdb189eb1f641535c752c2d8c66df2d653645163bde53aca21"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12454-r33-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12549",
+      "pole_engine5": "12610",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "4affa088b6f547e3efaef36bd161b99f0f0b6ecb6f84af6d42b4f3795295a2a3"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12454-r33-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12547",
+      "pole_engine5": "12608",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "9de1fb56c90f92c073f2340f3ce13190e48a47000e18fddbbc02e961740d7c55"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12454-r34-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12548",
+      "pole_engine5": "12609",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "aa302592e4da650bd37c6adf01fd52cf4e130a743f6a73fe03fce2c69ccf945d"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12454-r34-b1",
+      "target_frame": 13311,
+      "pole_engine4": "",
+      "pole_engine5": "12544",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "df02416aae3fc0612a994221d3b899cd77dd3373460bdb3fa42983f58b06018f"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12454-r34-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12546",
+      "pole_engine5": "12607",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "2a28ef063d0e50066fa534c2c9528af2a08701df40560d9f1cc82c3dc4e4c380"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12454-r36-b0",
+      "target_frame": 13311,
+      "pole_engine4": "",
+      "pole_engine5": "12545",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "cfab9866d701b3055481ec2665c0236e32e6640af989077295a14e1a594d6419"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12454-r36-b2",
+      "target_frame": 13311,
+      "pole_engine4": "",
+      "pole_engine5": "12545",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "7ed877bf4841210dd908ab7eefe7d66bda386aed88a023a2ffc20d284244c531"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12455-r31-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12547",
+      "pole_engine5": "12608",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "f8418b4974b9fbf09bd467fddb9dbde56fb8d30d3af8e950a9609c70397c9d56"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12455-r32-b1",
+      "target_frame": 13332,
+      "pole_engine4": "",
+      "pole_engine5": "12546",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "8211c59abcac6535115c47ce9947d9d167bfb836ae9e16a6531592733565230c"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12455-r33-b0",
+      "target_frame": 13374,
+      "pole_engine4": "12550",
+      "pole_engine5": "12611",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "c274666b952d8d70c53f0ab40e8aff2c6db2e3e78f3a6ad3e84db0acb73370bd"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12455-r33-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12545",
+      "pole_engine5": "12606",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "1acade1fcf081a40005fdb4ed6d8df1a55764e2ecdfc4229c305ee6a298a04e6"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12455-r33-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12548",
+      "pole_engine5": "12609",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "fe6663f76e656fa9241a4acd4ece50e4ded2a384b3c5ac885a91172796535899"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12455-r34-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12549",
+      "pole_engine5": "12610",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "c52f392a0d1eafbd086eb97d6dd69047403059d2dc29667b4fe675775668ada5"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12455-r34-b2",
+      "target_frame": 13206,
+      "pole_engine4": "",
+      "pole_engine5": "12547",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "a4228dc6e2f66ffac2cde8a67aba42f411aacd13d5c709e7bbee723c2c4bdee1"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12455-r35-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12547",
+      "pole_engine5": "12608",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "887bc510e3bb1cdc43683690e5e030320c0cdbd9b87839b66612a4f0bdc832f5"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12455-r35-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12547",
+      "pole_engine5": "12608",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "e6b0e80cbf754b1d2d3e7401e0bc6d4a5c33df0066bd550fee9c5c95bad4e59b"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12456-r31-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12548",
+      "pole_engine5": "12609",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "cbad18090ab172face60c0717b65b8182073173908b829378c8b5f7908fb59ee"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12456-r32-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12547",
+      "pole_engine5": "12608",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "79b683511a1de8dce4c7ab6cb3599c3273aa22771bb11f4a57aa26f148a4a641"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12456-r33-b0",
+      "target_frame": 13374,
+      "pole_engine4": "12551",
+      "pole_engine5": "12612",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "b1ec9542a4ff7c6011f1708978c66d31daed4a19627fe9550f0981accb4e9cf6"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12456-r33-b2",
+      "target_frame": 13374,
+      "pole_engine4": "12549",
+      "pole_engine5": "12610",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "c59f4fb715f42ec5aabdcff689b159ed2ef271f19de412ce3a0d033d50fe8650"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12456-r34-b0",
+      "target_frame": 13374,
+      "pole_engine4": "12550",
+      "pole_engine5": "12611",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "e17e1fefb32d83cca715e3003e52580dfe123ed2e08a2031b9dc5295badf1753"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12456-r34-b1",
+      "target_frame": 13332,
+      "pole_engine4": "",
+      "pole_engine5": "12546",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "d49f5fb3945febf3576e6ac0451159942e3c7a91922813590f4576efb005f70f"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12456-r34-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12548",
+      "pole_engine5": "12609",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "526434068c801c8cd833c2fb7f61be230dda887111219d0b5444bd68ee212ed8"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12456-r36-b0",
+      "target_frame": 13332,
+      "pole_engine4": "",
+      "pole_engine5": "12547",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "126fd9e2b4ac1b5a59749bde4bfcee9a7bb49fe510474939e488870a9a9c103c"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-fast-s12456-r36-b2",
+      "target_frame": 13332,
+      "pole_engine4": "",
+      "pole_engine5": "12547",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "6f97bd0ffd5d93f0a64016bcbe346cf79c561cc2d467f9e8612c8154a41f31f3"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12445-r33-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12540",
+      "pole_engine5": "12601",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "2bb5ee45e5fc130eff86d1de8223863e925e7b2fc896cc3e7b7e9a1598c26240"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12446-r33-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12541",
+      "pole_engine5": "12602",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "9bfe042c28c5aab5dc26500fbc0d09b8a144e27d5c61b8028e4f366daab5a6e9"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12446-r34-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12540",
+      "pole_engine5": "12601",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "0fd8e7a174eb69d27b734a89b1034be5cb51faad873e7f2a918bd6e013e26967"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12447-r33-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12542",
+      "pole_engine5": "12603",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "4e43950793e0c285b4b455bb46085bde4f65324760a95bb24f4df11197fc392b"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12447-r33-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12540",
+      "pole_engine5": "12601",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "7466ca1a283baed709df552f1b5c94070874d7c87d63bbf4d959a32e8f7957da"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12447-r34-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12541",
+      "pole_engine5": "12602",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "e3d3ab2301c41b102ad9ef869fab966de15e71880eb7d6cc76fe1381a0e2d7e2"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12448-r31-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12540",
+      "pole_engine5": "12601",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "88232db17401daea4891cbf39aaf58d7fcee37b991d12f733502f0dbd3398d11"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12448-r33-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12543",
+      "pole_engine5": "12604",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "3a8fe2362a338af472f1a7149066fecf616cf2291ad0da734ef0b2a6f6b8dcc6"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12448-r33-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12541",
+      "pole_engine5": "12602",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "dc4d48eebd3e08afc4dbca31e46965cb8af4b2ed7d61d33afe9219dbc740cc2c"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12448-r34-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12542",
+      "pole_engine5": "12603",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "562b2d93819bc64fc80fb223d6fbe03f530f260575c5e875c8a3a140f5c38dd3"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12448-r34-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12540",
+      "pole_engine5": "12601",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "418784495f0bb7fa7e005396d7554b1c344ffa4599dd56d62980a7fca6735e2a"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12449-r31-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12541",
+      "pole_engine5": "12602",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "869f02c81f227d39f7879cf7f2ffd629b45f881a8cb01ddaae28546cbad60c6a"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12449-r32-b1",
+      "target_frame": 13311,
+      "pole_engine4": "",
+      "pole_engine5": "12540",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "f9ebc2878df88cf610deebfa1ee692f8705182c4a51d4524e52f4a5a1eb1defa"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12449-r33-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12544",
+      "pole_engine5": "12605",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "ed0dc30132e61d12da207525c4c66acd33cd6accb0ba9f9eaae50fb56d64b626"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12449-r33-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12540",
+      "pole_engine5": "12601",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "c78c46db3357c2eab104b87de146a72f27e161c6a782741eb33650b61ae745c2"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12449-r33-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12542",
+      "pole_engine5": "12603",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "ea93e88615470aa9ad6b9be6d36adb0dbcd52f228d79ca1816afe9758136ee89"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12449-r34-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12543",
+      "pole_engine5": "12604",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "556e7383b8942adb7ff51169cc0c6441c50bad629ed3568e413083026602f964"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12449-r34-b2",
+      "target_frame": 13185,
+      "pole_engine4": "",
+      "pole_engine5": "12541",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "e0873320fcc7b3130050da65c966072c55d2cd36fc39c4e06a1a6796af9c198d"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12449-r35-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12542",
+      "pole_engine5": "12603",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "c9c6f15a5176721de4b95fadf46093212d3281960bce9c0f99f9ba09d3b751b2"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12449-r35-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12541",
+      "pole_engine5": "12602",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "4ff3d8d1ac21f6910cce74f636220ed31f4828d3d5ca2ef128889ccc7218d804"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12450-r31-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12542",
+      "pole_engine5": "12603",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "e3fdaa837b028f3693584b0094ed0853cbb12655e0388d2c9198b9ccffb1e491"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12450-r32-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12541",
+      "pole_engine5": "12602",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "72c1e5c979f9c25bb9eb817b1de4314532a3d37341d2a65be2f3d75f76b59277"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12450-r33-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12545",
+      "pole_engine5": "12606",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "942f9b8617fc4980ee3dcf27b2b01b7e7663deccb8b7753a8f91a8ad50b8cf70"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12450-r33-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12543",
+      "pole_engine5": "12604",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "1a35190e568729530c889adf79eece80b4a69c09945e00dd7306bbe93d166249"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12450-r34-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12544",
+      "pole_engine5": "12605",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "38144aaf3eedc0a8265b4c844ffe2fbbe328252a8e150ea1d2cb1ccdf769f153"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12450-r34-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12542",
+      "pole_engine5": "12603",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "9a96c47614f6459bdf93e517e9354c9cd940a8d6608d41e73a48decb8f2af4d0"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12450-r36-b0",
+      "target_frame": 13311,
+      "pole_engine4": "",
+      "pole_engine5": "12541",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "514436007b679f628fdd80c4a4bd552478950c839e3a6f16a8789aeb6ed1d4a2"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12450-r36-b2",
+      "target_frame": 13311,
+      "pole_engine4": "",
+      "pole_engine5": "12542",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "16a1d29c0db350244d37cf60cf3dd50095cbb890ab2e91b76d1cd4d6bfb34b27"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12451-r31-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12543",
+      "pole_engine5": "12604",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "c3bf9535b547c9e1e93eaf685aaea70844ff0522346e50e6cd5414955955f636"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12451-r32-b1",
+      "target_frame": 13311,
+      "pole_engine4": "",
+      "pole_engine5": "12542",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "fca568a2b422af0645965232cf12852e5e2737d0253fa42a1221b49b77bd1f38"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12451-r33-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12546",
+      "pole_engine5": "12607",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "c9c1607e95b4ba163ebde71722993236e70617a858a7950b314f27fba8f5c413"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12451-r33-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12542",
+      "pole_engine5": "12603",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "2217a5b41e9dd56d444c1c979b5ea14b18dd84c247a6ef0d1aa90436e891d525"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12451-r33-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12544",
+      "pole_engine5": "12605",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "382e16657365d745c47f8371e3043694697c9168bde7e0bf313e7a1f39dd4a55"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12451-r34-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12545",
+      "pole_engine5": "12606",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "795e09fdae071fb789ce8cd4894b01c459b879942adc5e9c03612357d81f66da"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12451-r34-b2",
+      "target_frame": 13185,
+      "pole_engine4": "",
+      "pole_engine5": "12543",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "e8d784cb89c1e4973e71a8503f7dd94992b8360b81835c15cc96235a9f161731"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12451-r35-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12544",
+      "pole_engine5": "12605",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "dcbc9fd8462536877eab49090389d0f5a32b1f79a1332955c1c23840884c9e62"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12451-r35-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12543",
+      "pole_engine5": "12604",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "bc14875803435c43061dee1f00b934b31f87d1738c19f65aceaa076083ea7ca6"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12452-r31-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12544",
+      "pole_engine5": "12605",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "81b1ed81273ea165182c570cc186ae735a260cd636fd50cf439bd1fc7350fc43"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12452-r32-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12543",
+      "pole_engine5": "12604",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "9eb3164fdc4a0c4ffc0f96a569f7210b04c3480409b6a09e4fdd6e07187f6365"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12452-r33-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12547",
+      "pole_engine5": "12608",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "ac23155081eaff3a5f4e1f1714fe906a4c2b32f5e87a354e09119cff88c62fbc"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12452-r33-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12545",
+      "pole_engine5": "12606",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "7a1ae192319f8a9af0eb76ef07ac01c35c6c4c1ebc438e67c93795182d30dbdd"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12452-r34-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12546",
+      "pole_engine5": "12607",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "7bf602da310a409f24d0b1c4243830d4ca49c576dffa7d58b099eb965f46ef7e"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12452-r34-b1",
+      "target_frame": 13311,
+      "pole_engine4": "",
+      "pole_engine5": "12542",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "82a982393b2ce1d6bb9e93d6d540f6c779ae1c329a54896d081f195075e64d19"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12452-r34-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12544",
+      "pole_engine5": "12605",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "7a208f0137a92821752ba660f5369bc91ce06b2c1481ce64ddfef4a4c43620d5"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12452-r36-b0",
+      "target_frame": 13311,
+      "pole_engine4": "",
+      "pole_engine5": "12543",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "e3644cd361ec6ba352c02a48b6f406212b46ec38d744d7ae5b1ced108349e12b"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12452-r36-b2",
+      "target_frame": 13311,
+      "pole_engine4": "",
+      "pole_engine5": "12544",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "07ba5b02adc307606f313894fff953ac1863ec551787a749bee055fb5363fac6"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12453-r31-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12545",
+      "pole_engine5": "12606",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "e90667fa9cde1def39a718ab4cae0b26f5ef759f908c5813b38795d23694dd7c"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12453-r32-b1",
+      "target_frame": 13311,
+      "pole_engine4": "",
+      "pole_engine5": "12544",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "47b6b7200b25756cf56af5d99427621567ac60f1643ff9841711e2341f15ee93"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12453-r33-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12548",
+      "pole_engine5": "12609",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "0e4ee6e9a3f96c3ba147c8b60045e2812aeeabd96200e0819ba9f0dc25f45c20"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12453-r33-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12544",
+      "pole_engine5": "12605",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "199f9a39fdd5285dc00bf4b6b1eed033c461c16b53a0943821d9e671ad439267"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12453-r33-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12546",
+      "pole_engine5": "12607",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "5a2ddacf2c9692265970a9895db77455f35dfbd45c2d32bfad05ca4297572612"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12453-r34-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12547",
+      "pole_engine5": "12608",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "ee479a522b806a5e77ea23490b94398a648d6444b16cfd521a7b54c41ade7a4b"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12453-r34-b2",
+      "target_frame": 13206,
+      "pole_engine4": "",
+      "pole_engine5": "12545",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "6ad2d3e9f7060235c5bef13d4621dea419453acb6b1195136c981d4f8b55fc50"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12453-r35-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12546",
+      "pole_engine5": "12607",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "3c438abe9afa0d5a141cc738db6c289d84e93b47ba57a049a0d3c77f31c48f28"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12453-r35-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12545",
+      "pole_engine5": "12606",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "c1328006569414944c178ee642cdc3aff9082a1247017a341f6410f9edb52749"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12454-r31-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12546",
+      "pole_engine5": "12607",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "3d76d062e6ada77b0a2554fc74d0d145fe9bca24412f75669c343013d5ab47dd"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12454-r32-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12545",
+      "pole_engine5": "12606",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "c2152382611a15836f268a11869755f2e115ffa6fac2592232a639b33d335cea"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12454-r33-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12549",
+      "pole_engine5": "12610",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "68d7666e5f25f544eba3a62844f9560ad40285e088d5fc9df4445d7c8cce45db"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12454-r33-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12547",
+      "pole_engine5": "12608",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "6e833ace2b360b083ea5892f4dd3decfcc80b431b53ab1b63bf09f9dddbc8da8"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12454-r34-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12548",
+      "pole_engine5": "12609",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "416433829fa141fee6754c105fde5d8e3dfe0341ec36da74ad697cea4f8f21bc"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12454-r34-b1",
+      "target_frame": 13311,
+      "pole_engine4": "",
+      "pole_engine5": "12544",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "915f2ea5d9abde7f59b49b021e385191f390b2e28f115f07f4016436f0e04e6c"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12454-r34-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12546",
+      "pole_engine5": "12607",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "582df4ed15675b0e29ccf8b483e3ffee8e8582de4a5c7a051c45c8f46c37789d"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12454-r36-b0",
+      "target_frame": 13332,
+      "pole_engine4": "",
+      "pole_engine5": "12545",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "8b204c32130a938a15eea3c33c3d357d32c2bf091aa41e8296da5263b7d167ad"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12454-r36-b2",
+      "target_frame": 13332,
+      "pole_engine4": "",
+      "pole_engine5": "12546",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "dd52cd73242f7a1928eed47d1de3fd9cec6a5128b91937a4180fbb22f890ff2d"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12455-r31-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12547",
+      "pole_engine5": "12608",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "ffd11904d8a18a970900690e81c366ff1f86eca17d8f5c1cc6c0d84ec894cd46"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12455-r32-b1",
+      "target_frame": 13332,
+      "pole_engine4": "",
+      "pole_engine5": "12546",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "fd100024936cdf1675b0459ec0bcb6794ccf6a674327a192b817342870289ef8"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12455-r33-b0",
+      "target_frame": 13374,
+      "pole_engine4": "12550",
+      "pole_engine5": "12611",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "74be27aa473cb24fa7e5a75b15d2e3fa77b1bf987cb2f6bac312460185c58aad"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12455-r33-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12546",
+      "pole_engine5": "12607",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "c407d6f8c28b3072835b01e4eb87c9eaabd9c4018e974cc4507b8903c49f2187"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12455-r33-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12548",
+      "pole_engine5": "12609",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "0b030fbeb8695d743fe9d41a7dca379cce7abb9d1cd8c3e824a585a2b412c464"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12455-r34-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12549",
+      "pole_engine5": "12610",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "ec76c8b112618d9aafbaa1b53c54f79e9ea546deb54c3b1cc460a993aad20d5b"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12455-r34-b2",
+      "target_frame": 13206,
+      "pole_engine4": "",
+      "pole_engine5": "12547",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "426bd83de95cf9fcad7349505a880a9a3b0bd854d51ce0d49a0d0c11d4c7b6b4"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12455-r35-b0",
+      "target_frame": 13353,
+      "pole_engine4": "12548",
+      "pole_engine5": "12609",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "d159d73480f120481e1a34736e53728ed9fc801cd989704e538bcdf087c72f75"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12455-r35-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12547",
+      "pole_engine5": "12608",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "888fcb5e5203698f1927c44fd52be01985693a8f7c90bde0693aec0132dff8aa"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12456-r31-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12548",
+      "pole_engine5": "12609",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "328c5ccaae06b227b6c5ba3fa1b9ef3d6b9776056f5396f86653cdbbdb362671"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12456-r32-b1",
+      "target_frame": 13353,
+      "pole_engine4": "12547",
+      "pole_engine5": "12608",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "b8597bb8806e4787c417b2f0c55d6b23124798fcd39a9142f35cc8adc00268b7"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12456-r33-b0",
+      "target_frame": 13374,
+      "pole_engine4": "12551",
+      "pole_engine5": "12612",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "17ead5f6add7f3f1b4a9940986a44a127df07823dde0cf528e51642718f0ebb9"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12456-r33-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12549",
+      "pole_engine5": "12610",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "1f1cea2b1fe82091742f1d0e484eba791ad6e14cff88c0c5768b077c84c7ce6c"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12456-r34-b0",
+      "target_frame": 13374,
+      "pole_engine4": "12550",
+      "pole_engine5": "12611",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "d34cba705d4ac5ff6f96294d5fd746ba65a068cb92fb18cf3eb9f06aa7ac411e"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12456-r34-b1",
+      "target_frame": 13332,
+      "pole_engine4": "",
+      "pole_engine5": "12546",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "330bacc78368de56d735431aab22782daad7781c5989858a2f8098d2aa6d8f29"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12456-r34-b2",
+      "target_frame": 13353,
+      "pole_engine4": "12548",
+      "pole_engine5": "12609",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "8929294056b56987f09b7f196912526241aee0562e1f2a37f17981a1fb7fe0aa"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12456-r36-b0",
+      "target_frame": 13332,
+      "pole_engine4": "",
+      "pole_engine5": "12547",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "381e0ff390aa2a23bfcb1440765e3f50680707f3011411e21576089e597e0261"
+    },
+    {
+      "batch": "sync-launch-001",
+      "trial_id": "launch-parked-low-s12456-r36-b2",
+      "target_frame": 13332,
+      "pole_engine4": "",
+      "pole_engine5": "12548",
+      "pole_clock5": "335",
+      "fireworks": "255",
+      "movie_sha256": "def1f011cad4b6d6e479475480798cb1c165127b034ddd0702080a10bd9d801a"
+    }
+  ],
+  "native_full_start_probe": {
+    "status": "complete",
+    "movie_sha256": "071cf71b30f0576fe64f855eeab300079d30e517bfcb02166520114750323a18",
+    "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+    "script_sha256": "5e5c1f64770ac977d942ec73ad98ea83ed6d0621aae8119a14d15deeee2d843a",
+    "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+    "trace_sha256": "9342e123b1d70a2a1f64e33813d8533984822e4a81fb17edc529fcebc3dbbe64",
+    "start_frame": 12220,
+    "end_frame": 13430,
+    "source": {
+      "commit": "2f86eb779c04782d1b022c0a942b9b80befdd20c",
+      "dirty": true
+    },
+    "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+  },
+  "scripts_sha256": {
+    "contact_observe.py": "f0831972ebb2afa3fc4956db9df53a9536e926f96ae3ce87424b5d8777ec355e",
+    "park.py": "bd1f3503b2df2bb4cd5961d89d6618f492ecd23808da48b54d99d84c6f76d5d3",
+    "ledge_wait.py": "c228a4576362929ae4271b8a4c2d3b8c1c4e75d908e5efb44eb219a157780a6f",
+    "finish_observe.lua": "ac90e39fee06768410d233ca379c5828abd233c056330a96f8fbf710b7a7f0f9",
+    "observe.lua": "18d97396aa28f68047b5972075319f58ba6f6a4bbbb05602098ecacb7f05f181",
+    "direct_observe.lua": "9ac717cc79690e2cbd7f162a74ee36bc3c89ada8839c91d8f75508b1532acbd6",
+    "finish_observe.py": "e908c43eaa2bf44f5d29191ef85b744ec9f5a102108b628e7d81d182ac8d1d17",
+    "summarize.py": "184d930b6cfdc43b61dde96c6169ea3d9ce50fcc628a6f571fc5c7efe467d3c0",
+    "wall_repair.py": "aa18180b53246b48503c8c59bc11e52c8763875e3c0c8448d09650789b139d81",
+    "wall_observe.lua": "845e0a7c04a233dfff2bfa00be2e3736dae922e342ebb6d4d097093410edf394",
+    "wall_observe.py": "856bc88dc643a875431328f117ea3dd0b50998aa4d628c37c8110b531b715e75",
+    "observe.py": "6f353484ffb5e99f6951c4c0d272f7222b90544a3590ad68128f9bc1be442332",
+    "launch.py": "283128286bdc850e4fca6efc4be12fc042af8eb2b7cedfd0904079d960b91d51",
+    "direct_observe.py": "81f051f12126f2bf9bf1e59ba9f1a95664c22b10a51b69340cfffe9efbf391a2",
+    "direct.py": "a66dd08db67f17b84211d814741bdd333bde40b5c7ff7ab9965f2d42bfd15850",
+    "contact_observe.lua": "974e9d70df25b170501cff63f9eadee1245f15dfee5436ab8a37742f95cf191e",
+    "contact.py": "fef92147a837e731ec4d47fc235ca696ecd6137f6c5239479e3898652b00d205"
+  },
+  "candidates_sha256": {
+    "delayed-shot-wall-foot.fm2": "7a969f94bddb67152b8bf125216f1a1dc9ccaa28c267ba911430a7dc5dc9a202",
+    "shot12290.fm2": "ccb80f597729bb364c91e5401c3484e36bad75c4cadf2086ec183b532cf482b7",
+    "shot12297.fm2": "30bb763d2182db9c61e97404ce9f62ae8626ef1bb822203c4b3f41573742f8de",
+    "parked-fast.fm2": "8071f5a030c7ff471a4c54d2bedba1ce22ac8d5743b364061bd18ad51256d9f3",
+    "parked-low.fm2": "b5abf58872a6c99de8201b04295be4cb9ca4302e8b90239c0a05eb3920e1c2a3",
+    "fast-direct.fm2": "1dc481d8d665ac1e0d1b8056fb772be4d98e8f865f641888159a773af473601b",
+    "low-speed-top.fm2": "13145b21faeac79ec3373a4be186ab537feb8336288ab0dd18d8ff260361520e",
+    "synchronized-no-fireworks.fm2": "071cf71b30f0576fe64f855eeab300079d30e517bfcb02166520114750323a18"
+  },
+  "best": {
+    "movie": "candidates/synchronized-no-fireworks.fm2",
+    "sha256": "071cf71b30f0576fe64f855eeab300079d30e517bfcb02166520114750323a18",
+    "correct83_frame": 13185,
+    "frames_later_than_r000": 63,
+    "frames_earlier_than_e015_diagnostic": 147,
+    "lower_bill_right": 12290,
+    "bill_stomp": 12537,
+    "pole_engine5": 12541,
+    "clock_at_pole": 335,
+    "fireworks_counter": 255,
+    "classification": "Actual delayed shot plus Bullet Bill flagpole glitch, castle-walk skip and no fireworks; no death before8-3 readiness",
+    "inherited_suffix_first_death": 13285
+  },
+  "waiting": {
+    "same_prefix_direct_base_arrival": 12452,
+    "first_column_top": 12361,
+    "taller_column_top": 12393,
+    "ledge_left_frames": 12,
+    "ledge_neutral_frames": 8,
+    "post_taller_top_lr_frames": 1,
+    "post_taller_top_left_reposition_frames": 28,
+    "post_taller_top_neutral_frames": 26,
+    "final_ground_run_frames": 32,
+    "final_left_brake_frames": 2,
+    "pole_entry_minus_direct_base_arrival": 89,
+    "note": "Different endpoints: the direct control reaches the base without flag entry. This is intentionally timed diagnostic synchronization, not natural-pace synchronization or an R000 gain."
+  },
+  "note": "2192 explicit input entries, including configured controls. Observers and full-start native probes do not add trials. Shared harness unchanged. Independent FCEUX confirms the section. The inherited 8-3 suffix later dies; no full-run finish or record promotion claimed.",
+  "independent_fceux": {
+    "evidence": "../verification/validation.json",
+    "evidence_sha256": "169e94252613c7d0df281ffc8223020acbd76bf56e3635ad8ff5526b63bc2251",
+    "local_run": "local/experiments/E016/fceux-synchronized-001",
+    "validation": {
+      "status": "complete",
+      "movie": "/Users/andrewruba/code/smb1-tas/experiments/E016-bill-synchronization/synchronized-ending/candidates/synchronized-no-fireworks.fm2",
+      "start_frame": 12180,
+      "end_frame": 13400,
+      "hashes": {
+        "movie": "071cf71b30f0576fe64f855eeab300079d30e517bfcb02166520114750323a18",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "94e5d8df8ffadfd4777320f10a14b05e641bf1902ad11dfcdcd4d1e9ff94fed6",
+        "driver": "9162932320899446fb896c1342670622c69f40445de59fda1373cb9e5c75530d"
+      },
+      "command": [
+        "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+        "--sound",
+        "0",
+        "--pal",
+        "0",
+        "--newppu",
+        "0",
+        "--no-config",
+        "1",
+        "--playmov",
+        "/Users/andrewruba/code/smb1-tas/experiments/E016-bill-synchronization/synchronized-ending/candidates/synchronized-no-fireworks.fm2",
+        "--loadlua",
+        "/Users/andrewruba/code/smb1-tas/experiments/E015-bill-route-rebuild/milestones/timer_watch.lua",
+        "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+      ],
+      "settings": {
+        "PAL": 0,
+        "NewPPU": 0
+      },
+      "trace_sha256": "97eafae80b5d86247e33d710bcafb1162f8fda9915d02bcedd759319edb29e86",
+      "world8_3_ready": 13185,
+      "screenshots_sha256": {
+        "timer-12475.png": "c1d5b96fa71e1b508f778cc2e0da01eb7cc043e689ceeaab82a3b3e91a9eac4b",
+        "first-lower-bill.png": "b3b981cf133341c5346b3e9e298bff7a43b08a7ce8d31d70bd8a6004aad073af",
+        "timer-12525.png": "7342073f01d46edadfd5996fc0437c05303cf6145a629bfe4e97160e384c260b"
+      }
+    },
+    "measured": {
+      "run": "fceux-synchronized-001",
+      "first_engine4": null,
+      "first_engine5": 12541,
+      "pole_clock": 335,
+      "fireworks": 255,
+      "finish_max_x": 3449.3125,
+      "world8_3_ready": 13185,
+      "bill1_defeat": 12537
+    }
+  }
+}

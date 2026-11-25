@@ -1,0 +1,21 @@
+# Independent FCEUX checks
+
+Both selected movies reach correct8-3 readiness at13185,63 frames later than
+R00013122. They have different routes and ending costs:
+
+- `pace-control/candidates/direct-ordinary-no-fireworks.fm2` reaches ordinary
+  pole control12374 with clock342, lowers the flag and walks to the castle.
+  This is101 frames earlier at the pole than R000, but the next level is later.
+- `synchronized-ending/candidates/synchronized-no-fireworks.fm2` fires the lower
+  Bill right12290, stomps it12537, and goes directly to ending engine5 at12541.
+  Clock335 selects no fireworks; Mario stays near the pole and skips the castle
+  walk. It improves E015's alternate route by147 frames, while remaining63 later
+  than R000. Its deliberate delays are quantified in the arm report; this is
+  not a natural-pace or record improvement.
+
+The reused E015 `milestones/timer_watch.py/.lua` is read-only and pins FCEUX,
+ROM and settings. `validation.json` preserves commands/hashes and computed
+outcomes; `checkpoints.csv` and `events.csv` retain decisive states. No death is
+observed before the target in either replay. These are section validations;
+the inherited later input suffix is not certified to finish the whole game.
+Full traces and screenshots remain in ignored `local/experiments/E016/`.

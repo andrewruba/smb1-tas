@@ -57,3 +57,22 @@ separate research arms; root owns integration, independent verification and the
 final catalog. Full dumps remain in ignored `local/experiments/E016/`. Commit
 meaningful milestones and final outcomes, regenerate progress, and publish the
 completed work to main under the established workflow.
+
+## Verified synchronization milestone
+
+The alternate lower rightward shot now fires at12290. A repaired route stomps
+it at12537 and enters the Bill-assisted ending at12541 with clock335: no
+fireworks and the castle walk is skipped. Original-start pinned FCEUX confirms
+correct8-3 readiness at13185. This is147 frames earlier than E015's six-firework
+alternate, but63 later than R000. It includes deliberate waiting and is not a
+record improvement or a rendezvous at Mario's fastest measured pace.
+
+The direct approach control reaches an ordinary no-fireworks pole at12374,
+101 frames before R000, but also starts8-3 at13185 because it pays the ordinary
+ending costs. Earlier flag contact alone does not win this comparison.
+
+See [synchronized route](synchronized-ending/README.md),
+[direct pace control](pace-control/README.md),
+[independent verification](verification/README.md), and
+[timing constraints](TARGETS.md). Earlier-history and half-pixel projectile
+phase repairs remain active; their final catalogs will follow.

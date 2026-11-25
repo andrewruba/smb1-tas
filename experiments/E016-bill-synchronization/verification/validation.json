@@ -1,0 +1,110 @@
+{
+  "note": "Both movies independently replay from original start to the correct8-3 readiness. No full-game improvement is claimed. Observations after readiness may expose failures in inherited later inputs.",
+  "runs": [
+    {
+      "local_run": "local/experiments/E016/fceux-direct-001",
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E016-bill-synchronization/pace-control/candidates/direct-ordinary-no-fireworks.fm2",
+        "start_frame": 12280,
+        "end_frame": 13400,
+        "hashes": {
+          "movie": "f77e118c0e7719c1eea319a319cc66ef437b3ea4386b5e67d20aaf51d8191398",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "94e5d8df8ffadfd4777320f10a14b05e641bf1902ad11dfcdcd4d1e9ff94fed6",
+          "driver": "9162932320899446fb896c1342670622c69f40445de59fda1373cb9e5c75530d"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E016-bill-synchronization/pace-control/candidates/direct-ordinary-no-fireworks.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E015-bill-route-rebuild/milestones/timer_watch.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "5e514cad73eb55ce27900b0a7633c89f42823dac72ec493704612fdc1e9bcd34",
+        "world8_3_ready": 13185,
+        "screenshots_sha256": {
+          "timer-12475.png": "bf488da45d150769624c0361935ed1169b3851795b4c549a253cf93a5e96428f",
+          "timer-12525.png": "14f6e68a9dad0fba3bffdffd28a647a5e2af37f7aeed6f010a1533a547b979fb"
+        }
+      },
+      "measured": {
+        "run": "fceux-direct-001",
+        "first_engine4": 12374,
+        "first_engine5": 12435,
+        "pole_clock": 342,
+        "fireworks": 255,
+        "finish_max_x": 3555.1875,
+        "world8_3_ready": 13185,
+        "bill1_defeat": null
+      }
+    },
+    {
+      "local_run": "local/experiments/E016/fceux-synchronized-001",
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E016-bill-synchronization/synchronized-ending/candidates/synchronized-no-fireworks.fm2",
+        "start_frame": 12180,
+        "end_frame": 13400,
+        "hashes": {
+          "movie": "071cf71b30f0576fe64f855eeab300079d30e517bfcb02166520114750323a18",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "94e5d8df8ffadfd4777320f10a14b05e641bf1902ad11dfcdcd4d1e9ff94fed6",
+          "driver": "9162932320899446fb896c1342670622c69f40445de59fda1373cb9e5c75530d"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E016-bill-synchronization/synchronized-ending/candidates/synchronized-no-fireworks.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E015-bill-route-rebuild/milestones/timer_watch.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "97eafae80b5d86247e33d710bcafb1162f8fda9915d02bcedd759319edb29e86",
+        "world8_3_ready": 13185,
+        "screenshots_sha256": {
+          "timer-12475.png": "c1d5b96fa71e1b508f778cc2e0da01eb7cc043e689ceeaab82a3b3e91a9eac4b",
+          "first-lower-bill.png": "b3b981cf133341c5346b3e9e298bff7a43b08a7ce8d31d70bd8a6004aad073af",
+          "timer-12525.png": "7342073f01d46edadfd5996fc0437c05303cf6145a629bfe4e97160e384c260b"
+        }
+      },
+      "measured": {
+        "run": "fceux-synchronized-001",
+        "first_engine4": null,
+        "first_engine5": 12541,
+        "pole_clock": 335,
+        "fireworks": 255,
+        "finish_max_x": 3449.3125,
+        "world8_3_ready": 13185,
+        "bill1_defeat": 12537
+      }
+    }
+  ]
+}
