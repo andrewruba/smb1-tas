@@ -1,0 +1,38 @@
+{
+  "status": "complete",
+  "movie": "/Users/andrewruba/code/smb1-tas/experiments/E015-bill-route-rebuild/fast-continuation/candidates/fast-prefix-repaired.fm2",
+  "start_frame": 12020,
+  "end_frame": 13250,
+  "hashes": {
+    "movie": "242b05f969eda0eacd350bfe9eb2bcb4aef54fa87166ccbfdbb8c835d6e83ad9",
+    "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+    "worker": "6983452f551ac614f20510240b74e9dc05b4ef6d7e47aa124beea4d2cd59480b",
+    "driver": "28af8e4d56d3c8f8fc1118f3545cb9d3151fddd2bde9a55760d5c825e777494d"
+  },
+  "command": [
+    "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+    "--sound",
+    "0",
+    "--pal",
+    "0",
+    "--newppu",
+    "0",
+    "--no-config",
+    "1",
+    "--playmov",
+    "/Users/andrewruba/code/smb1-tas/experiments/E015-bill-route-rebuild/fast-continuation/candidates/fast-prefix-repaired.fm2",
+    "--loadlua",
+    "/Users/andrewruba/code/smb1-tas/experiments/E013-bill-direction/inspect_fceux.lua",
+    "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+  ],
+  "settings": {
+    "PAL": 0,
+    "NewPPU": 0
+  },
+  "trace_sha256": "4bd60fe85ce4904353be80ff55a4d121c92bce8fc6b311159f32dcfaa6d8230a",
+  "world8_3_ready": 13122,
+  "screenshots_sha256": {
+    "first-lower-bill.png": "10c2270bb2b239d6c72c9174bdd8e30276ae5445e3b94a1a52fd0098631b43dc"
+  }
+}

@@ -1,0 +1,400 @@
+{
+  "explicit_entries": 257,
+  "distinct_movie_hashes": 217,
+  "runs": [
+    {
+      "name": "fast-continuation-brake-001",
+      "entries": 113,
+      "branch": 12271,
+      "end": 13250,
+      "target": {
+        "0x075f": 7,
+        "0x075c": 2,
+        "0x0770": 1,
+        "0x0772": 3,
+        "0x000e": 8,
+        "0x074e": 1,
+        "0x0750": 33,
+        "0x0751": 8
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "d6a4fc5e22d8dca8dce9c9eb9447b2316a3a0f499031b0a6b0945af1292bba37",
+        "config": "6c98b3f527b9a763ee0f81e273c8edf6b436579164164b462c0bb5dc1bcb0bc6",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "source": {
+        "commit": "ba9fe0022ac402fb8087d7fafdc076e03a59f0c7",
+        "dirty": true
+      },
+      "run_sha256": "7a1d19006861dae46caaa9e78f28114133a9a6003c49d9247678bb8a1170772b",
+      "results_sha256": "9a27ce3c47accfdf69d0524e11d407898d2edd5a046aaf20ce99539f5a5c5c5c",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E015/fast-continuation-brake-001",
+        "source_run_sha256": "7a1d19006861dae46caaa9e78f28114133a9a6003c49d9247678bb8a1170772b",
+        "job_sha256": "ae344afb48484e082945b29556c1390dc0bff4aa79963237fe5da02bfe8fb577",
+        "driver_sha256": "2b34104f25b6c02e91499403d4894aff1ceb82e7be7882b0d7c1a89155fa78b6",
+        "worker_sha256": "8b3587e7badd1e472e98804f361ab69337247a88c516be9738e235f0cee914cc",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "54a58260e436c9e46ca80c2e0d9ac1dcd5525f27acabf9d6f3c91a62c09629bf",
+          "events.csv": "d92f9cb357f66ff01209347928dff21b9ffe92c19c5393ae1f2d4b38e963a424",
+          "checkpoints.csv": "8f6fe40985e470129b09cc86498f364f981d1b892b63d0c6426ad60fd825ceaf"
+        },
+        "note": "Read-only after-frame observations of unchanged source-run inputs; baseline summary/checkpoints/events/RAM restore controls passed. slot1_free_after12223 is after the whole frame, not immediately before ProcessCannons. slot1_flag_before_input12223 is before the whole input frame, also not the exact cannon-processing boundary. A newly allocated Bill can occupy a successfully freed slot. Final paratroopa birth means a new active ID14 near source X3248 (observed integer X3232..3264 in world8-2); recorded source X allows inspection. Blank death_frame does not prove survival."
+      },
+      "restore_controls": "passed"
+    },
+    {
+      "name": "fast-continuation-late-001",
+      "entries": 133,
+      "branch": 12289,
+      "end": 13250,
+      "target": {
+        "0x075f": 7,
+        "0x075c": 2,
+        "0x0770": 1,
+        "0x0772": 3,
+        "0x000e": 8,
+        "0x074e": 1,
+        "0x0750": 33,
+        "0x0751": 8
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "d6a4fc5e22d8dca8dce9c9eb9447b2316a3a0f499031b0a6b0945af1292bba37",
+        "config": "9a06d0ea6eb18a79c8b89ffce92abde79fbdf8fc1bbfc351c9f9c40f01e83441",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "source": {
+        "commit": "ba9fe0022ac402fb8087d7fafdc076e03a59f0c7",
+        "dirty": true
+      },
+      "run_sha256": "6c46a978ea762f042a3430b48716a462ada166a458fc071c52fa762c3ffa9915",
+      "results_sha256": "57d327aa234508a4396a201bc0d02be4d9499a4014e4ec024a2df72015593527",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E015/fast-continuation-late-001",
+        "source_run_sha256": "6c46a978ea762f042a3430b48716a462ada166a458fc071c52fa762c3ffa9915",
+        "job_sha256": "ec15c9f0a3e4ecc98605c1ce182576c2ad2fc2378ae24a82364875dde846a82d",
+        "driver_sha256": "2b34104f25b6c02e91499403d4894aff1ceb82e7be7882b0d7c1a89155fa78b6",
+        "worker_sha256": "8b3587e7badd1e472e98804f361ab69337247a88c516be9738e235f0cee914cc",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "ebd7fc36480b3c404bac78cc34d2047e609b53a246cbbb491f88848d06f45881",
+          "events.csv": "e2adb6f5cae8af5e9f3ce666639543f9ef79c0c9ad570e94425cc49a107a24a9",
+          "checkpoints.csv": "2708f6d9a421b413840befdc0e4874c788e470d00d02d25d15c1086dadb8c106"
+        },
+        "note": "Read-only after-frame observations of unchanged source-run inputs; baseline summary/checkpoints/events/RAM restore controls passed. slot1_free_after12223 is after the whole frame, not immediately before ProcessCannons. slot1_flag_before_input12223 is before the whole input frame, also not the exact cannon-processing boundary. A newly allocated Bill can occupy a successfully freed slot. Final paratroopa birth means a new active ID14 near source X3248 (observed integer X3232..3264 in world8-2); recorded source X allows inspection. Blank death_frame does not prove survival."
+      },
+      "restore_controls": "passed"
+    },
+    {
+      "name": "fast-continuation-fraction-001",
+      "entries": 11,
+      "branch": 12269,
+      "end": 13250,
+      "target": {
+        "0x075f": 7,
+        "0x075c": 2,
+        "0x0770": 1,
+        "0x0772": 3,
+        "0x000e": 8,
+        "0x074e": 1,
+        "0x0750": 33,
+        "0x0751": 8
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "d6a4fc5e22d8dca8dce9c9eb9447b2316a3a0f499031b0a6b0945af1292bba37",
+        "config": "bde36476fda57d2fc99b97db351e4508c02c9e0c46bcf3bde9e0861334bdf5c7",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "source": {
+        "commit": "ba9fe0022ac402fb8087d7fafdc076e03a59f0c7",
+        "dirty": true
+      },
+      "run_sha256": "bc6d5848b8cd4f23d7b7162a29b5690bafdd382a6eba2db84322612963fba812",
+      "results_sha256": "8d842886e85e503741b409773c485c29757dff431b37018800902b80afcd9f42",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E015/fast-continuation-fraction-001",
+        "source_run_sha256": "bc6d5848b8cd4f23d7b7162a29b5690bafdd382a6eba2db84322612963fba812",
+        "job_sha256": "1480ab8fc614a7e4475643265180dedc0c2d0b5b8032fbe2d4b0b23d0c3e9b84",
+        "driver_sha256": "2b34104f25b6c02e91499403d4894aff1ceb82e7be7882b0d7c1a89155fa78b6",
+        "worker_sha256": "8b3587e7badd1e472e98804f361ab69337247a88c516be9738e235f0cee914cc",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "fba68a54b7e7ce9651fe95824ed4381d954af534f44e5870e6951e95bc1cb9df",
+          "events.csv": "44dd030ed14c980696cce0e649d716193a4f01e8ac361da11d7b354fb278f890",
+          "checkpoints.csv": "c697561374432cff3a5c714eafd9c2a7ac826ee2c1157f559604f3697ead5613"
+        },
+        "note": "Read-only after-frame observations of unchanged source-run inputs; baseline summary/checkpoints/events/RAM restore controls passed. slot1_free_after12223 is after the whole frame, not immediately before ProcessCannons. slot1_flag_before_input12223 is before the whole input frame, also not the exact cannon-processing boundary. A newly allocated Bill can occupy a successfully freed slot. Final paratroopa birth means a new active ID14 near source X3248 (observed integer X3232..3264 in world8-2); recorded source X allows inspection. Blank death_frame does not prove survival."
+      },
+      "restore_controls": "passed"
+    }
+  ],
+  "successful_entries": [
+    {
+      "batch": "fast-continuation-fraction-001",
+      "trial_id": "fraction-f12270-r",
+      "ready_frame": 13122,
+      "movie_sha256": "fc1e753110f2ecc97d4e2b1ef8b30b2c8e55630f817588bd2ad35109747ce1c1"
+    },
+    {
+      "batch": "fast-continuation-fraction-001",
+      "trial_id": "fraction-f12270-rb",
+      "ready_frame": 13122,
+      "movie_sha256": "c79c2537a9ae704a81a8eb3c9f9f75b46c1a4f43606a2bec8fc042cef3fefb2f"
+    },
+    {
+      "batch": "fast-continuation-fraction-001",
+      "trial_id": "fraction-f12271-r",
+      "ready_frame": 13122,
+      "movie_sha256": "fa9812824f6c098252313aa8297e286bdb5fac3b9b543c455ccacee1798a9d85"
+    },
+    {
+      "batch": "fast-continuation-fraction-001",
+      "trial_id": "fraction-f12271-rb",
+      "ready_frame": 13122,
+      "movie_sha256": "655724da086669aa327c8ab42a201fdda06a35e5a4ce62c8c8d39c326d9cb78b"
+    },
+    {
+      "batch": "fast-continuation-fraction-001",
+      "trial_id": "fraction-f12272-r",
+      "ready_frame": 13122,
+      "movie_sha256": "1c3b8b03f1dc24611fcd211abb1a78a3add50c75795a13fab10cee12ee751655"
+    },
+    {
+      "batch": "fast-continuation-fraction-001",
+      "trial_id": "fraction-f12272-rb",
+      "ready_frame": 13122,
+      "movie_sha256": "7ed3f85d066e8a1fafce916f9ec9e4b4cd5f582b770a8a4b54e7eb297de0498e"
+    },
+    {
+      "batch": "fast-continuation-fraction-001",
+      "trial_id": "fraction-f12273-r",
+      "ready_frame": 13122,
+      "movie_sha256": "949211285e1b197822fe5bba042fee209b0304254ac4fa97dedc5d1a4a17285b"
+    },
+    {
+      "batch": "fast-continuation-fraction-001",
+      "trial_id": "fraction-f12273-rb",
+      "ready_frame": 13122,
+      "movie_sha256": "cc27a10c345bdefe9c30bfed70e1d977aa1cfc35ffbd31219c2e549b0c324970"
+    },
+    {
+      "batch": "fast-continuation-fraction-001",
+      "trial_id": "fraction-f12274-r",
+      "ready_frame": 13122,
+      "movie_sha256": "242b05f969eda0eacd350bfe9eb2bcb4aef54fa87166ccbfdbb8c835d6e83ad9"
+    },
+    {
+      "batch": "fast-continuation-fraction-001",
+      "trial_id": "fraction-f12274-rb",
+      "ready_frame": 13122,
+      "movie_sha256": "312b40e042eccdfdc2fe97b9a6fc021492f7ed8a7db49fb01cc54cdc3d0fdeb3"
+    }
+  ],
+  "selected_movie": "experiments/E015-bill-route-rebuild/fast-continuation/candidates/fast-prefix-repaired.fm2",
+  "selected_movie_sha256": "242b05f969eda0eacd350bfe9eb2bcb4aef54fa87166ccbfdbb8c835d6e83ad9",
+  "added_inputs": [
+    [
+      12274,
+      "|0|........|........||",
+      "|0|R.......|........||"
+    ]
+  ],
+  "probes": {
+    "fast-continuation-baseline-probe-001": {
+      "status": "complete",
+      "movie_sha256": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+      "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+      "script_sha256": "67f53cf45fd77cf957ec13a7b9040cd79bbf966300eee2a954c097315c50b837",
+      "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+      "trace_sha256": "3c75d3e1b79ddc2305ef75ae009b084210a3add2b2033b861d7651b6561d2f59",
+      "start_frame": 12220,
+      "end_frame": 13250,
+      "source": {
+        "commit": "ba9fe0022ac402fb8087d7fafdc076e03a59f0c7",
+        "dirty": true
+      },
+      "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing.",
+      "observed_ready": 13122
+    },
+    "fast-continuation-seed-probe-002": {
+      "status": "complete",
+      "movie_sha256": "d6a4fc5e22d8dca8dce9c9eb9447b2316a3a0f499031b0a6b0945af1292bba37",
+      "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+      "script_sha256": "67f53cf45fd77cf957ec13a7b9040cd79bbf966300eee2a954c097315c50b837",
+      "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+      "trace_sha256": "a5638bb12169d6672c0b0c508b469bc9804b95b1dafa8d23d8aae80de494b27d",
+      "start_frame": 12220,
+      "end_frame": 13250,
+      "source": {
+        "commit": "ba9fe0022ac402fb8087d7fafdc076e03a59f0c7",
+        "dirty": true
+      },
+      "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing.",
+      "observed_ready": null
+    },
+    "fast-continuation-filled-brake-probe-001": {
+      "status": "complete",
+      "movie_sha256": "f831e7246203f2eda4d44585456d464ac495223b30dab322cec8cefe9d0e59f5",
+      "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+      "script_sha256": "67f53cf45fd77cf957ec13a7b9040cd79bbf966300eee2a954c097315c50b837",
+      "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+      "trace_sha256": "6661bf154eb526d169e7916494321924f9fb2c49b1780574ffd5097e82a9078e",
+      "start_frame": 12270,
+      "end_frame": 13250,
+      "source": {
+        "commit": "ba9fe0022ac402fb8087d7fafdc076e03a59f0c7",
+        "dirty": true
+      },
+      "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing.",
+      "observed_ready": null
+    },
+    "fast-continuation-repaired-probe-001": {
+      "status": "complete",
+      "movie_sha256": "242b05f969eda0eacd350bfe9eb2bcb4aef54fa87166ccbfdbb8c835d6e83ad9",
+      "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+      "script_sha256": "67f53cf45fd77cf957ec13a7b9040cd79bbf966300eee2a954c097315c50b837",
+      "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+      "trace_sha256": "d68a217d4849bed19139cde8f9a5232ebdd3d94c0c41788349c984fd777f7560",
+      "start_frame": 12220,
+      "end_frame": 13250,
+      "source": {
+        "commit": "ba9fe0022ac402fb8087d7fafdc076e03a59f0c7",
+        "dirty": true
+      },
+      "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing.",
+      "observed_ready": 13122
+    }
+  },
+  "observed_8_3_ready": 13122,
+  "baseline_8_3_ready": 13122,
+  "native_movement_matches_baseline_from": 12274,
+  "all_watched_native_state_matches_baseline_from": 13122,
+  "measured_level_frames_saved": 0,
+  "promoted": false,
+  "independent_root_validation": {
+    "fceux-fast-repaired-001": {
+      "manifest": "local/experiments/E015/fceux-fast-repaired-001/validation.json",
+      "manifest_sha256": "7742bfe1102353580d24710e632ad1c274547a078b69709ed7ddc36bf5081bb7",
+      "result": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E015-bill-route-rebuild/fast-continuation/candidates/fast-prefix-repaired.fm2",
+        "start_frame": 12020,
+        "end_frame": 13250,
+        "hashes": {
+          "movie": "242b05f969eda0eacd350bfe9eb2bcb4aef54fa87166ccbfdbb8c835d6e83ad9",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "6983452f551ac614f20510240b74e9dc05b4ef6d7e47aa124beea4d2cd59480b",
+          "driver": "28af8e4d56d3c8f8fc1118f3545cb9d3151fddd2bde9a55760d5c825e777494d"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E015-bill-route-rebuild/fast-continuation/candidates/fast-prefix-repaired.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E013-bill-direction/inspect_fceux.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "4bd60fe85ce4904353be80ff55a4d121c92bce8fc6b311159f32dcfaa6d8230a",
+        "world8_3_ready": 13122,
+        "screenshots_sha256": {
+          "first-lower-bill.png": "10c2270bb2b239d6c72c9174bdd8e30276ae5445e3b94a1a52fd0098631b43dc"
+        }
+      }
+    },
+    "timing-fast-repaired-001": {
+      "manifest": "local/experiments/E015/timing-fast-repaired-001/measurement.json",
+      "manifest_sha256": "a5a6dfba802bd21a70e0b39f6901ee1dc681e677156892d0c2e4c7653c4773b3",
+      "result": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E015-bill-route-rebuild/fast-continuation/candidates/fast-prefix-repaired.fm2",
+        "input_rows": 17868,
+        "last_active_row": 17849,
+        "hashes": {
+          "movie": "242b05f969eda0eacd350bfe9eb2bcb4aef54fa87166ccbfdbb8c835d6e83ad9",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "6d9871aaf122bff46c11a7533e473ab40eb470b2d04f9c08ab6a596bbf0adfc0",
+          "driver": "51d8271b7f94a5de58e4eee326cdee414dafa9850e140dfb92ce66ca5da9bb8d"
+        },
+        "source": {
+          "commit": "ba9fe0022ac402fb8087d7fafdc076e03a59f0c7",
+          "dirty": true
+        },
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E015-bill-route-rebuild/fast-continuation/candidates/fast-prefix-repaired.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/scripts/measure_timing.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "events": {
+          "lua_start": 0,
+          "axe_handler": 17867,
+          "victory_transition": 17867,
+          "late_ending": 18757
+        },
+        "full_completion": true,
+        "underwater_ready_frame": 16719,
+        "published_convention_frame": 17868,
+        "note": "Published convention is the first display frame after the axe trigger. Check captured images; raw counters and input length are separate.",
+        "trace_sha256": "7556f21c6d51240299d077f4fda08e06186330ef936de60135b3d3fda95d3281",
+        "wall_seconds": 9.911
+      }
+    }
+  },
+  "note": "Input-only continuation repair. Full-horizon native controls and read-only replay pass. Root independently verified FCEUX8-3 ready13122 and full completion at calibrated17868, tying R000; no record claim.",
+  "superseded_probe": "fast-continuation-seed-probe-001 had a mislabeled extra watch at$0405 (enemy4 X fraction, not player velocity fraction). Replaced by seed-probe-002; no inputs or emulation changed.",
+  "scripts_sha256": {
+    "fraction.py": "fe5484087fd06a9638657e2e41ddedec75ed3baf7af278380569e2847146dd99",
+    "generate.py": "4bebbf0d8bcb52ae6ac43443b13ed0970b4f1db12def6ea83fd5c25b5e8737ba",
+    "observe.lua": "8b3587e7badd1e472e98804f361ab69337247a88c516be9738e235f0cee914cc",
+    "summarize.py": "9afc57fa67dd527bb76d38cf6a159ca2bd8af7043c093749020e141c3ff19bcd",
+    "probe.lua": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+    "observe.py": "2b34104f25b6c02e91499403d4894aff1ceb82e7be7882b0d7c1a89155fa78b6",
+    "late_brake.py": "1f5ef515a49a01b8b1a0925ec787befd4ff9960b041e8d1189c4162dcac6802a",
+    "probe.py": "67f53cf45fd77cf957ec13a7b9040cd79bbf966300eee2a954c097315c50b837"
+  }
+}

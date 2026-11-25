@@ -1,0 +1,49 @@
+{
+  "status": "complete",
+  "movie": "/Users/andrewruba/code/smb1-tas/experiments/E015-bill-route-rebuild/fast-continuation/candidates/fast-prefix-repaired.fm2",
+  "input_rows": 17868,
+  "last_active_row": 17849,
+  "hashes": {
+    "movie": "242b05f969eda0eacd350bfe9eb2bcb4aef54fa87166ccbfdbb8c835d6e83ad9",
+    "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+    "worker": "6d9871aaf122bff46c11a7533e473ab40eb470b2d04f9c08ab6a596bbf0adfc0",
+    "driver": "51d8271b7f94a5de58e4eee326cdee414dafa9850e140dfb92ce66ca5da9bb8d"
+  },
+  "source": {
+    "commit": "ba9fe0022ac402fb8087d7fafdc076e03a59f0c7",
+    "dirty": true
+  },
+  "settings": {
+    "PAL": 0,
+    "NewPPU": 0
+  },
+  "command": [
+    "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+    "--sound",
+    "0",
+    "--pal",
+    "0",
+    "--newppu",
+    "0",
+    "--no-config",
+    "1",
+    "--playmov",
+    "/Users/andrewruba/code/smb1-tas/experiments/E015-bill-route-rebuild/fast-continuation/candidates/fast-prefix-repaired.fm2",
+    "--loadlua",
+    "/Users/andrewruba/code/smb1-tas/scripts/measure_timing.lua",
+    "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+  ],
+  "events": {
+    "lua_start": 0,
+    "axe_handler": 17867,
+    "victory_transition": 17867,
+    "late_ending": 18757
+  },
+  "full_completion": true,
+  "underwater_ready_frame": 16719,
+  "published_convention_frame": 17868,
+  "note": "Published convention is the first display frame after the axe trigger. Check captured images; raw counters and input length are separate.",
+  "trace_sha256": "7556f21c6d51240299d077f4fda08e06186330ef936de60135b3d3fda95d3281",
+  "wall_seconds": 9.911
+}
