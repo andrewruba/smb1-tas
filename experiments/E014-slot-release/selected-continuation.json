@@ -1,0 +1,60 @@
+{
+  "branch_frame": 12120,
+  "end_frame": 13250,
+  "target": {
+    "0x075f": 7,
+    "0x075c": 2,
+    "0x0770": 1,
+    "0x0772": 3,
+    "0x000e": 8,
+    "0x074e": 1,
+    "0x0750": 33,
+    "0x0751": 8
+  },
+  "trials": [
+    {
+      "id": "noop",
+      "edits": []
+    },
+    {
+      "id": "redirect-paratroopa",
+      "edits": [
+        {
+          "frame": 12149,
+          "length": 4,
+          "buttons": ".......A"
+        },
+        {
+          "frame": 12161,
+          "length": 5,
+          "buttons": "R.....B."
+        }
+      ]
+    },
+    {
+      "id": "free-slot-stalled",
+      "edits": [
+        {
+          "frame": 12174,
+          "length": 1,
+          "buttons": "........"
+        },
+        {
+          "frame": 12210,
+          "length": 2,
+          "buttons": ".L......"
+        }
+      ]
+    },
+    {
+      "id": "delayed-paratroopa",
+      "edits": [
+        {
+          "frame": 12203,
+          "length": 1,
+          "buttons": "R......."
+        }
+      ]
+    }
+  ]
+}

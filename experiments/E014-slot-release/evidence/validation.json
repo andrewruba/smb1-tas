@@ -1,0 +1,462 @@
+{
+  "redirect-paratroopa": {
+    "measurement": {
+      "status": "complete",
+      "movie": "/Users/andrewruba/code/smb1-tas/experiments/E014-slot-release/candidates/redirect-paratroopa.fm2",
+      "start_frame": 12080,
+      "end_frame": 13250,
+      "hashes": {
+        "movie": "52d10a57ee8835496e25a0011def9443296013ae920eb84193ca58eab5c5c0ea",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "6983452f551ac614f20510240b74e9dc05b4ef6d7e47aa124beea4d2cd59480b",
+        "driver": "28af8e4d56d3c8f8fc1118f3545cb9d3151fddd2bde9a55760d5c825e777494d"
+      },
+      "command": [
+        "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+        "--sound",
+        "0",
+        "--pal",
+        "0",
+        "--newppu",
+        "0",
+        "--no-config",
+        "1",
+        "--playmov",
+        "/Users/andrewruba/code/smb1-tas/experiments/E014-slot-release/candidates/redirect-paratroopa.fm2",
+        "--loadlua",
+        "/Users/andrewruba/code/smb1-tas/experiments/E013-bill-direction/inspect_fceux.lua",
+        "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+      ],
+      "settings": {
+        "PAL": 0,
+        "NewPPU": 0
+      },
+      "trace_sha256": "0ffa45974c219680f0372baab7df79fd5cd94edef14bea435cf61e5d675f4c61",
+      "world8_3_ready": null,
+      "screenshots_sha256": {
+        "first-lower-bill.png": "946a2442f3a18705e96aaf6718f6bce71e58718e28b3d4d0d10be624eb0c5012"
+      }
+    },
+    "final_cannon_allocations": [
+      {
+        "slot": 2,
+        "source_y": 152,
+        "initialization": 12228,
+        "accepted_flight": 12229,
+        "direction": 1
+      },
+      {
+        "slot": 0,
+        "source_y": 184,
+        "initialization": 12232,
+        "accepted_flight": 12233,
+        "direction": 1
+      },
+      {
+        "slot": 1,
+        "source_y": 152,
+        "initialization": 12359,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 1,
+        "source_y": 184,
+        "initialization": 12374,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 1,
+        "source_y": 152,
+        "initialization": 12472,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 1,
+        "source_y": 184,
+        "initialization": 12499,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 2,
+        "source_y": 184,
+        "initialization": 12549,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 1,
+        "source_y": 152,
+        "initialization": 12572,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 0,
+        "source_y": 184,
+        "initialization": 12591,
+        "accepted_flight": null,
+        "direction": null
+      }
+    ],
+    "first_below_playfield": 12340,
+    "first_death_animation": null,
+    "first_lose_life": 12596
+  },
+  "free-slot-stalled": {
+    "measurement": {
+      "status": "complete",
+      "movie": "/Users/andrewruba/code/smb1-tas/experiments/E014-slot-release/candidates/free-slot-stalled.fm2",
+      "start_frame": 12080,
+      "end_frame": 13250,
+      "hashes": {
+        "movie": "a2b8df2bb5275b52db28c65cef891007390c108ee258ced2ed26c6660d9ce7a0",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "6983452f551ac614f20510240b74e9dc05b4ef6d7e47aa124beea4d2cd59480b",
+        "driver": "28af8e4d56d3c8f8fc1118f3545cb9d3151fddd2bde9a55760d5c825e777494d"
+      },
+      "command": [
+        "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+        "--sound",
+        "0",
+        "--pal",
+        "0",
+        "--newppu",
+        "0",
+        "--no-config",
+        "1",
+        "--playmov",
+        "/Users/andrewruba/code/smb1-tas/experiments/E014-slot-release/candidates/free-slot-stalled.fm2",
+        "--loadlua",
+        "/Users/andrewruba/code/smb1-tas/experiments/E013-bill-direction/inspect_fceux.lua",
+        "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+      ],
+      "settings": {
+        "PAL": 0,
+        "NewPPU": 0
+      },
+      "trace_sha256": "23ff14108e3db1cd028e9e880de2c82116860ba26c4fff370d6ddd3afe2f1986",
+      "world8_3_ready": null,
+      "screenshots_sha256": {}
+    },
+    "final_cannon_allocations": [
+      {
+        "slot": 1,
+        "source_y": 184,
+        "initialization": 12232,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 1,
+        "source_y": 152,
+        "initialization": 12235,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 1,
+        "source_y": 184,
+        "initialization": 12296,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 1,
+        "source_y": 152,
+        "initialization": 12317,
+        "accepted_flight": 12318,
+        "direction": 2
+      },
+      {
+        "slot": 0,
+        "source_y": 152,
+        "initialization": 12378,
+        "accepted_flight": 12379,
+        "direction": 2
+      },
+      {
+        "slot": 2,
+        "source_y": 184,
+        "initialization": 12402,
+        "accepted_flight": null,
+        "direction": null
+      }
+    ],
+    "first_below_playfield": 12529,
+    "first_death_animation": 12443,
+    "first_lose_life": 12650
+  },
+  "delayed-paratroopa": {
+    "measurement": {
+      "status": "complete",
+      "movie": "/Users/andrewruba/code/smb1-tas/experiments/E014-slot-release/candidates/delayed-paratroopa.fm2",
+      "start_frame": 12080,
+      "end_frame": 13250,
+      "hashes": {
+        "movie": "f73d5ed000fcbafb755fffb8f5c05e124dd9699eae0513267fecf60c5ce24d74",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "6983452f551ac614f20510240b74e9dc05b4ef6d7e47aa124beea4d2cd59480b",
+        "driver": "28af8e4d56d3c8f8fc1118f3545cb9d3151fddd2bde9a55760d5c825e777494d"
+      },
+      "command": [
+        "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+        "--sound",
+        "0",
+        "--pal",
+        "0",
+        "--newppu",
+        "0",
+        "--no-config",
+        "1",
+        "--playmov",
+        "/Users/andrewruba/code/smb1-tas/experiments/E014-slot-release/candidates/delayed-paratroopa.fm2",
+        "--loadlua",
+        "/Users/andrewruba/code/smb1-tas/experiments/E013-bill-direction/inspect_fceux.lua",
+        "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+      ],
+      "settings": {
+        "PAL": 0,
+        "NewPPU": 0
+      },
+      "trace_sha256": "07ed7d26db9786e484b287bc89eb773f0daae1c410151114eded65a32218c3b6",
+      "world8_3_ready": null,
+      "screenshots_sha256": {}
+    },
+    "final_cannon_allocations": [
+      {
+        "slot": 0,
+        "source_y": 184,
+        "initialization": 12224,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 0,
+        "source_y": 152,
+        "initialization": 12291,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 2,
+        "source_y": 184,
+        "initialization": 12304,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 2,
+        "source_y": 152,
+        "initialization": 12344,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 2,
+        "source_y": 184,
+        "initialization": 12388,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 2,
+        "source_y": 152,
+        "initialization": 12408,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 2,
+        "source_y": 152,
+        "initialization": 12452,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 2,
+        "source_y": 184,
+        "initialization": 12461,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 0,
+        "source_y": 184,
+        "initialization": 12513,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 0,
+        "source_y": 152,
+        "initialization": 12527,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 2,
+        "source_y": 184,
+        "initialization": 12566,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 2,
+        "source_y": 184,
+        "initialization": 12621,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 0,
+        "source_y": 152,
+        "initialization": 12626,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 0,
+        "source_y": 184,
+        "initialization": 12670,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 2,
+        "source_y": 184,
+        "initialization": 12722,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 0,
+        "source_y": 152,
+        "initialization": 12724,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 0,
+        "source_y": 184,
+        "initialization": 12784,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 0,
+        "source_y": 152,
+        "initialization": 12793,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 2,
+        "source_y": 184,
+        "initialization": 12840,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 2,
+        "source_y": 152,
+        "initialization": 12854,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 2,
+        "source_y": 152,
+        "initialization": 12901,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 2,
+        "source_y": 184,
+        "initialization": 12913,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 0,
+        "source_y": 152,
+        "initialization": 12958,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 2,
+        "source_y": 184,
+        "initialization": 12989,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 0,
+        "source_y": 152,
+        "initialization": 12997,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 0,
+        "source_y": 152,
+        "initialization": 13056,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 0,
+        "source_y": 184,
+        "initialization": 13061,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 2,
+        "source_y": 184,
+        "initialization": 13119,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 0,
+        "source_y": 152,
+        "initialization": 13141,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 0,
+        "source_y": 184,
+        "initialization": 13170,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 0,
+        "source_y": 152,
+        "initialization": 13208,
+        "accepted_flight": null,
+        "direction": null
+      },
+      {
+        "slot": 2,
+        "source_y": 184,
+        "initialization": 13212,
+        "accepted_flight": null,
+        "direction": null
+      }
+    ],
+    "first_below_playfield": null,
+    "first_death_animation": null,
+    "first_lose_life": null
+  }
+}

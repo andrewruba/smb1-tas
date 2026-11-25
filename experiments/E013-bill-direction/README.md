@@ -176,3 +176,12 @@ The authoritative observer passes are `controls-observed-003`,
 `approach-jumps-observed-002`, `approach-steering-observed-002`,
 `rescue-observe-002` and `rescue-release-observed-002`; earlier passes lacked the
 pit-failure fields and are not the committed evidence source.
+
+## Follow-up: E014
+
+[E014](../E014-slot-release/README.md) tested8,767 entries specifically targeting
+slot1. Avoiding the Goomba stomp redirects the paratroopa toslot3, but the Goomba
+clears12224 and cooldown remains2 at12223. Empty-slot setups stall Mario too far
+left; no earlier accepted rightward lower Bill was found. Three FCEUX checks confirm the
+constraints and failed next-level targets. See its source notes before repeating
+these input families.
