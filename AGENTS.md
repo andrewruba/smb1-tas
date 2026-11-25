@@ -9,8 +9,10 @@ Before designing, implementing, or running a TAS search, read:
 
 ## Organize each problem
 
-Use the [bounded input harness](docs/HARNESS.md) for small trial batches before
-adding new tooling. This project permits simultaneous Left+Right and Up+Down;
+Prefer the [bounded input harness](docs/HARNESS.md) for most bounded input
+experiments: generate a config, run `scripts/try_inputs.py`, and inspect its
+results and exported movies. It is a starting point, not a requirement; use a
+custom script when the experiment needs features it lacks and document why. This project permits simultaneous Left+Right and Up+Down;
 keep those masks intact in search, export, and replay.
 
 - Allocate a stable `E###` ID under `experiments/E###-problem/` using the experiment

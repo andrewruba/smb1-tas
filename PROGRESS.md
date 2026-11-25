@@ -18,7 +18,8 @@ R000 is the published reference. Later entries are locally verified project best
 
 | Experiment | Status | Baseline | Findings / next step |
 | --- | --- | --- | --- |
-| [E001: Calibrate the baseline finish measurement](experiments/E001-timing-calibration/README.md) | planned | R000 | Define and validate the timing endpoint before promoting any faster candidate; no calibration result yet. |
+| [E001: Calibrate the baseline finish measurement](experiments/E001-timing-calibration/README.md) | active | R000 | Measuring CPU axe trigger, displayed endpoint, and underwater control readiness in pinned FCEUX; checking neutral-tail controls. |
+| [E002: Improve the 8-4 turn-back wrong warp](experiments/E002-8-4-turnaround/README.md) | planned | R000 | Test 420 braking/jump setups plus a no-op control through underwater control-ready arrival; no trials run yet. |
 
 See [the workflow](docs/WORKFLOW.md) for experiment setup, promotion, and commit conventions.
 Regenerate with `python3 scripts/update_progress.py`; verify with `python3 scripts/update_progress.py --check`.

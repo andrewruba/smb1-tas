@@ -8,7 +8,7 @@ local watches = {
     {"x_page", 0x006d}, {"x_pixel", 0x0086},
     {"x_subpixel", 0x0400}, {"x_speed", 0x0057},
     {"camera_page", 0x071a}, {"camera_pixel", 0x071c},
-    {"destination", 0x0750}, {"area_pointer", 0x0751},
+    {"area_pointer", 0x0750}, {"entrance_page", 0x0751},
     {"interval_phase", 0x077f}
 }
 

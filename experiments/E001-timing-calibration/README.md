@@ -1,7 +1,8 @@
 # E001 — Calibrate the baseline finish measurement
 
-**Status:** planned. **Baseline:** [R000](../../records/R000-happylee-baseline/README.md).
-This is measurement work; no improved TAS or calibrated finish detector is claimed.
+**Status:** active. **Baseline:** [R000](../../records/R000-happylee-baseline/README.md).
+This is measurement work; no improved TAS is claimed. See the measured event
+conventions in [TIMING.md](../../docs/TIMING.md); repeat and tail controls are in progress.
 
 ## Question and success criterion
 
@@ -38,8 +39,9 @@ timing and RTA timing. Do not choose an arbitrary offset merely to match 17,868.
 
 ## Results and limitations
 
-No calibration trials have been run as part of this repository organization.
-`results.csv` is intentionally header-only. Put large traces and video under
+The first FCEUX trace observed the internal axe event at 17,867 and the
+published sprite-disappearance endpoint at 17,868. Repetition and neutral-tail
+controls remain to be recorded in `results.csv`. Put large traces and video under
 `local/experiments/E001/`; commit the compact evidence and eventual report.
 
 Read [frame rules](../../docs/FRAME_RULES.md) and the
