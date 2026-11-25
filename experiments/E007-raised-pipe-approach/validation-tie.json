@@ -1,0 +1,59 @@
+{
+  "status": "complete",
+  "movie": "/Users/andrewruba/code/smb1-tas/experiments/E007-raised-pipe-approach/candidates/approach-hold24-tie.fm2",
+  "input_rows": 17868,
+  "last_active_row": 17849,
+  "hashes": {
+    "movie": "6ca39466be1562063bcc1a0b9a15b23ad99eb4cdb0ad91398a30d2054043f054",
+    "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+    "worker": "6d9871aaf122bff46c11a7533e473ab40eb470b2d04f9c08ab6a596bbf0adfc0",
+    "driver": "51d8271b7f94a5de58e4eee326cdee414dafa9850e140dfb92ce66ca5da9bb8d"
+  },
+  "source": {
+    "commit": "d7c35d8f2daee48b40b33148a7a9d92530e1afdb",
+    "dirty": true
+  },
+  "settings": {
+    "PAL": 0,
+    "NewPPU": 0
+  },
+  "command": [
+    "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+    "--sound",
+    "0",
+    "--pal",
+    "0",
+    "--newppu",
+    "0",
+    "--no-config",
+    "1",
+    "--playmov",
+    "/Users/andrewruba/code/smb1-tas/experiments/E007-raised-pipe-approach/candidates/approach-hold24-tie.fm2",
+    "--loadlua",
+    "/Users/andrewruba/code/smb1-tas/scripts/measure_timing.lua",
+    "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+  ],
+  "events": {
+    "lua_start": 0,
+    "axe_handler": 17867,
+    "victory_transition": 17867,
+    "late_ending": 18757
+  },
+  "full_completion": true,
+  "underwater_ready_frame": 16719,
+  "published_convention_frame": 17868,
+  "note": "Published convention is the first display frame after the axe trigger. Check captured images; raw counters and input length are separate.",
+  "trace_sha256": "94b43afd0ec5bc05b05a0709480a58f4a59fb78a635f785d79777a76a1768d4d",
+  "wall_seconds": 10.278,
+  "validation": {
+    "raised_pipe_next_room_ready": 16354,
+    "evaluation_horizon": 19000,
+    "finish_images_byte_identical_to_E001": true,
+    "image_sha256": {
+      "frame-17867.png": "5f5744260a964718a96a93ffdcadfdd012e6f436dd95183c8a121c9342955b47",
+      "frame-17868.png": "4732eb77d81fb2488eb63ab2d74c2b5822c0bca2650e32b1e8b276f070c77318",
+      "frame-17869.png": "fc080ba8664a490d1d6163f0d20a3edd9730bbd367777fea1c0cfaf93794f768"
+    }
+  }
+}
