@@ -1,0 +1,125 @@
+{
+  "status": "complete",
+  "explicit_trial_entries": 1215,
+  "distinct_candidate_movies": 900,
+  "baseline_rows": 3,
+  "baseline_record": "R000",
+  "shared_harness_changed": false,
+  "batches": [
+    {
+      "batch": "bill-001",
+      "explicit_entries": 307,
+      "source": {
+        "commit": "d7c35d8f2daee48b40b33148a7a9d92530e1afdb",
+        "dirty": true
+      },
+      "hashes_sha256": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "bb9b73ea8c1d6a2728a01ffc9581087b9bff4105d58bc6136fe507f0337d44c1",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "wall_seconds": 3.949603,
+      "target_counts": {
+        "12224": 4,
+        "missing": 302,
+        "12199": 1
+      },
+      "results_sha256": "21ee0feb6d09232dac8aff1c51656b385fc75c8d65e53b057e5498aa45797762",
+      "observations_sha256": "9428d61aaa6d5897d3b6db526b1a82e0f6136735091b68b1d817a42d752fdc11"
+    },
+    {
+      "batch": "level-001",
+      "explicit_entries": 307,
+      "source": {
+        "commit": "d7c35d8f2daee48b40b33148a7a9d92530e1afdb",
+        "dirty": true
+      },
+      "hashes_sha256": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "42c0cf3d24098003f86e666f0ed33a5e3b4f8ea8d1e07eadaaeb7426c487b4be",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "wall_seconds": 13.225975,
+      "target_counts": {
+        "13122": 4,
+        "missing": 303
+      },
+      "results_sha256": "db0653b97012637713131ec5c95508d1cfd959bab62d05d766b7e5c5dfafb787",
+      "observations_sha256": "e082f705d047be152a2f62809918eb3042bedfdaddbbd5d74214cead1204051b"
+    },
+    {
+      "batch": "earlier-001",
+      "explicit_entries": 601,
+      "source": {
+        "commit": "d7c35d8f2daee48b40b33148a7a9d92530e1afdb",
+        "dirty": true
+      },
+      "hashes_sha256": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "69156f3c043a85c3d944377099a3e87d8bd701b6756586ff0300c275ff6611d0",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "wall_seconds": 29.008747,
+      "target_counts": {
+        "13122": 6,
+        "missing": 595
+      },
+      "results_sha256": "9a5709fdea551a3f7fddd0b62694948faeaddc71e605c7ae928a3db5d41c236b",
+      "observations_sha256": "2534ff524913ecb1d2099f045e24acfc503efd0c317ec88bc242be94adafad4f"
+    }
+  ],
+  "probes": {
+    "baseline-probe-001": {
+      "status": "complete",
+      "movie_sha256": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+      "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+      "script_sha256": "e97f00659ea410f3a52824238ce35772ff404530702d5dda3f5fef95a4c6437c",
+      "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+      "trace_sha256": "37cafdccdb9e076f83434abfdba71e366139919a23b7d484f27287e9a5c7ecf8",
+      "start_frame": 10900,
+      "end_frame": 13250,
+      "source": {
+        "commit": "d7c35d8f2daee48b40b33148a7a9d92530e1afdb",
+        "dirty": true
+      },
+      "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+    },
+    "early-bill-probe-001": {
+      "status": "complete",
+      "movie_sha256": "fa53280f240339c0a4e6663d490bf10a0707ea7837374089ee58ba89244c658c",
+      "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+      "script_sha256": "e97f00659ea410f3a52824238ce35772ff404530702d5dda3f5fef95a4c6437c",
+      "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+      "trace_sha256": "6f03e4ced462b269be148c129404c2582aca79be2fbf47ab0256af889fa97850",
+      "start_frame": 12090,
+      "end_frame": 12500,
+      "source": {
+        "commit": "d7c35d8f2daee48b40b33148a7a9d92530e1afdb",
+        "dirty": true
+      },
+      "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+    }
+  },
+  "script_sha256": {
+    "generate.py": "425307ba17a0d7e5469effcfea389b4e8413da6d7a796c1ae4faae3c52379566",
+    "summarize.py": "62a0d6d1798c798eb081339bcdd2c564b425b48420e4ce5d24815bb3c00f792d",
+    "probe.lua": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+    "probe.py": "e97f00659ea410f3a52824238ce35772ff404530702d5dda3f5fef95a4c6437c"
+  },
+  "candidate_sha256": {
+    "hold19-tie.fm2": "3bb96574ae08e1bfb7a97915d0a73c6459120dabcbdbf4dfaaa707ff92dd4dfc",
+    "early-bill-left.fm2": "fa53280f240339c0a4e6663d490bf10a0707ea7837374089ee58ba89244c658c"
+  },
+  "note": "Headless screening and read-only probes; exact configuration hashes retained; parallel work made source tree dirty. Full-run evidence recorded separately."
+}
