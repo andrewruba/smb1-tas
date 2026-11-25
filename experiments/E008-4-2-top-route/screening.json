@@ -1,0 +1,371 @@
+{
+  "explicit_trial_entries": 3839,
+  "baseline_observations": 10,
+  "distinct_exported_movie_sha256_count": 3442,
+  "all_noop_ram_matches": true,
+  "batches": [
+    {
+      "name": "transplant-001",
+      "status": "complete",
+      "explicit_trial_entries": 6,
+      "baseline_observations": 1,
+      "branch_frame": 6584,
+      "end_frame": 8000,
+      "target": {
+        "0x075f": 7,
+        "0x075c": 0,
+        "0x0770": 1,
+        "0x0772": 3,
+        "0x000e": 8,
+        "0x074e": 1,
+        "0x0750": 48,
+        "0x0751": 0
+      },
+      "target_frame_counts": {
+        "7933": 3,
+        "not_reached": 4
+      },
+      "baseline_target_frame": "7933",
+      "noop_matches_baseline_ram": true,
+      "hashes_sha256": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "8f7213143decbf09647f25585eca0b7e17de86bc4d53dfa89f30762fdd99c4ce",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "results_sha256": "e194cb152dc903adc9640ebd80cf08c9d31f3ba0fb0babe3dc008cfa56fcafda",
+      "manifest_sha256": "bce87a0dee78b6bb81dded621cec9cedc489832d20c1ff9fa2f39fff0fc4ca21",
+      "source": {
+        "commit": "d7c35d8f2daee48b40b33148a7a9d92530e1afdb",
+        "dirty": true
+      },
+      "wall_seconds": 0.596907
+    },
+    {
+      "name": "pipe-001",
+      "status": "complete",
+      "explicit_trial_entries": 771,
+      "baseline_observations": 1,
+      "branch_frame": 7140,
+      "end_frame": 7300,
+      "target": {
+        "0x075f": 3,
+        "0x075c": 1,
+        "0x0770": 1,
+        "0x0772": 3,
+        "0x000e": 8,
+        "0x074e": 1,
+        "0x0750": 47,
+        "0x0751": 0
+      },
+      "target_frame_counts": {
+        "7243": 2,
+        "not_reached": 762,
+        "7244": 4,
+        "7242": 2,
+        "7240": 2
+      },
+      "baseline_target_frame": "7243",
+      "noop_matches_baseline_ram": true,
+      "hashes_sha256": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "91759d1953d31c95ca926d92b253f58acf94a827df6b63f4dd88fce1cc887166",
+        "config": "3a985041ff690fa69ed658a633f539ad8601beeeb5b49446731194926a9d7081",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "results_sha256": "e36c0e80f90f4c4a7135cee82d0a6e3bbc698f335b3ba49f45da0b04117a71fc",
+      "manifest_sha256": "7cb3de3931d699c11229a68036cfd4e17cdaa4ee2a3052e4707ea0755a66a665",
+      "source": {
+        "commit": "d7c35d8f2daee48b40b33148a7a9d92530e1afdb",
+        "dirty": true
+      },
+      "wall_seconds": 5.29348
+    },
+    {
+      "name": "retime-001",
+      "status": "complete",
+      "explicit_trial_entries": 9,
+      "baseline_observations": 1,
+      "branch_frame": 7238,
+      "end_frame": 8000,
+      "target": {
+        "0x075f": 7,
+        "0x075c": 0,
+        "0x0770": 1,
+        "0x0772": 3,
+        "0x000e": 8,
+        "0x074e": 1,
+        "0x0750": 48,
+        "0x0751": 0
+      },
+      "target_frame_counts": {
+        "7933": 6,
+        "not_reached": 4
+      },
+      "baseline_target_frame": "7933",
+      "noop_matches_baseline_ram": true,
+      "hashes_sha256": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "91759d1953d31c95ca926d92b253f58acf94a827df6b63f4dd88fce1cc887166",
+        "config": "f33689d5f2fd1bebceec92cbde20b4218ed1dbc293016f2a715c7632cbb63530",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "results_sha256": "0d8257e46750aad675f4f0c9be2505f1d8891554c2cd826276022f02c5a86872",
+      "manifest_sha256": "9c171a017e54908a68e13f87c238bc2cf9494a935ecddea02bec0358c60f39af",
+      "source": {
+        "commit": "d7c35d8f2daee48b40b33148a7a9d92530e1afdb",
+        "dirty": true
+      },
+      "wall_seconds": 0.542016
+    },
+    {
+      "name": "retime-best-001",
+      "status": "complete",
+      "explicit_trial_entries": 9,
+      "baseline_observations": 1,
+      "branch_frame": 7238,
+      "end_frame": 8000,
+      "target": {
+        "0x075f": 7,
+        "0x075c": 0,
+        "0x0770": 1,
+        "0x0772": 3,
+        "0x000e": 8,
+        "0x074e": 1,
+        "0x0750": 48,
+        "0x0751": 0
+      },
+      "target_frame_counts": {
+        "7933": 9,
+        "not_reached": 1
+      },
+      "baseline_target_frame": "7933",
+      "noop_matches_baseline_ram": true,
+      "hashes_sha256": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "aed5180ce71abff6821f486e744a179df40cc44e9b6365571597132d685e81ef",
+        "config": "f33689d5f2fd1bebceec92cbde20b4218ed1dbc293016f2a715c7632cbb63530",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "results_sha256": "1ce636e2bc9cdabdf8e18075c87c62c620786b1f9f26f641c39a270bf2bc5f6c",
+      "manifest_sha256": "5f3c6aa84ead244d6d403b36480bc6795ab7fdc316223582871d6b36a5b6d987",
+      "source": {
+        "commit": "d7c35d8f2daee48b40b33148a7a9d92530e1afdb",
+        "dirty": true
+      },
+      "wall_seconds": 0.542233
+    },
+    {
+      "name": "clip-001",
+      "status": "complete",
+      "explicit_trial_entries": 751,
+      "baseline_observations": 1,
+      "branch_frame": 6768,
+      "end_frame": 6843,
+      "target": {},
+      "target_frame_counts": {
+        "not_reached": 752
+      },
+      "baseline_target_frame": null,
+      "noop_matches_baseline_ram": true,
+      "hashes_sha256": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "aed5180ce71abff6821f486e744a179df40cc44e9b6365571597132d685e81ef",
+        "config": "58f88b79e459e39f479e3249514a94f7edb4668fbbf4fd7262e18f96ac3bf116",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "results_sha256": "fc27ce4976992f7ec4eb0fe1f16fa3dc753d7dca65dc56243c9158199a0f1587",
+      "manifest_sha256": "f200b109d081538a172479b229655800b8b84e1215fe0a16698318096e3034a1",
+      "source": {
+        "commit": "d7c35d8f2daee48b40b33148a7a9d92530e1afdb",
+        "dirty": true
+      },
+      "wall_seconds": 3.14776
+    },
+    {
+      "name": "clip-002",
+      "status": "complete",
+      "explicit_trial_entries": 376,
+      "baseline_observations": 1,
+      "branch_frame": 6768,
+      "end_frame": 6843,
+      "target": {},
+      "target_frame_counts": {
+        "not_reached": 377
+      },
+      "baseline_target_frame": null,
+      "noop_matches_baseline_ram": true,
+      "hashes_sha256": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "aed5180ce71abff6821f486e744a179df40cc44e9b6365571597132d685e81ef",
+        "config": "e0485d3a27d7e8425449128ae825c57f5a398d68d8bfe7c8e66823fa6362227f",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "results_sha256": "2a6995305cd4ed018f343d4ad7c0b7e363c8affb17cd8e5f880e48f1b9aba7f3",
+      "manifest_sha256": "41cce4856dd756e9eda1524adc330326b8abe1b6a4ae716b1fc31b2afd252f7f",
+      "source": {
+        "commit": "d7c35d8f2daee48b40b33148a7a9d92530e1afdb",
+        "dirty": true
+      },
+      "wall_seconds": 1.690711
+    },
+    {
+      "name": "clip-003",
+      "status": "complete",
+      "explicit_trial_entries": 751,
+      "baseline_observations": 1,
+      "branch_frame": 6768,
+      "end_frame": 6843,
+      "target": {},
+      "target_frame_counts": {
+        "not_reached": 752
+      },
+      "baseline_target_frame": null,
+      "noop_matches_baseline_ram": true,
+      "hashes_sha256": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "aed5180ce71abff6821f486e744a179df40cc44e9b6365571597132d685e81ef",
+        "config": "2751be26f70c2cbcbbe9ed2ba732bf6ec92187ee4427f11e331b07e55a894ee0",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "results_sha256": "844742bf2ea30f0c09208074d147bfc26f42001a46e28bc443603073ed0371a6",
+      "manifest_sha256": "fb7234bc917b34f6d55a7fe14bb7c45bdc88e39ec7461749c2fc0f65494786e6",
+      "source": {
+        "commit": "d7c35d8f2daee48b40b33148a7a9d92530e1afdb",
+        "dirty": true
+      },
+      "wall_seconds": 3.178869
+    },
+    {
+      "name": "clip-004",
+      "status": "complete",
+      "explicit_trial_entries": 376,
+      "baseline_observations": 1,
+      "branch_frame": 6768,
+      "end_frame": 6843,
+      "target": {},
+      "target_frame_counts": {
+        "not_reached": 377
+      },
+      "baseline_target_frame": null,
+      "noop_matches_baseline_ram": true,
+      "hashes_sha256": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "aed5180ce71abff6821f486e744a179df40cc44e9b6365571597132d685e81ef",
+        "config": "6e508cf628af9fc94f587b650326e93c9b0e64c53aee3b5bd58982c47a3bc4e7",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "results_sha256": "a1fd680adcf1603935d123b3cc655cd0094bc94ccafad7258e55085b9410a843",
+      "manifest_sha256": "2010639940d6389fa20f953f0eac3175c174cb7da8ecf1bfd8a5dabe69e31abc",
+      "source": {
+        "commit": "d7c35d8f2daee48b40b33148a7a9d92530e1afdb",
+        "dirty": true
+      },
+      "wall_seconds": 1.724055
+    },
+    {
+      "name": "continue-clip-001",
+      "status": "complete",
+      "explicit_trial_entries": 19,
+      "baseline_observations": 1,
+      "branch_frame": 6768,
+      "end_frame": 7300,
+      "target": {
+        "0x075f": 3,
+        "0x075c": 1,
+        "0x0770": 1,
+        "0x0772": 3,
+        "0x000e": 8,
+        "0x074e": 1,
+        "0x0750": 47,
+        "0x0751": 0
+      },
+      "target_frame_counts": {
+        "7240": 2,
+        "7241": 1,
+        "not_reached": 17
+      },
+      "baseline_target_frame": "7240",
+      "noop_matches_baseline_ram": true,
+      "hashes_sha256": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "aed5180ce71abff6821f486e744a179df40cc44e9b6365571597132d685e81ef",
+        "config": "33b947a56f20a204afd9bef6b229091ab79f7ec34fff3a1858d7bd2d3ed15b10",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "results_sha256": "fa31ca23afd8815eaff7a4be3156f02c085d5576bc8867e17d0d13f4fe33a3ad",
+      "manifest_sha256": "fa694a229134c0e88b0cd097cb331062c15eb6e096940018dc9dc807fcbe6dae",
+      "source": {
+        "commit": "d7c35d8f2daee48b40b33148a7a9d92530e1afdb",
+        "dirty": true
+      },
+      "wall_seconds": 0.654243
+    },
+    {
+      "name": "pipe-fast-clip-001",
+      "status": "complete",
+      "explicit_trial_entries": 771,
+      "baseline_observations": 1,
+      "branch_frame": 7140,
+      "end_frame": 7300,
+      "target": {
+        "0x075f": 3,
+        "0x075c": 1,
+        "0x0770": 1,
+        "0x0772": 3,
+        "0x000e": 8,
+        "0x074e": 1,
+        "0x0750": 47,
+        "0x0751": 0
+      },
+      "target_frame_counts": {
+        "not_reached": 772
+      },
+      "baseline_target_frame": null,
+      "noop_matches_baseline_ram": true,
+      "hashes_sha256": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "ebbef30667f3dee81bdfa7e1f12edac39b5fcd39c318b6d4468b9b00ea2ce218",
+        "config": "3a985041ff690fa69ed658a633f539ad8601beeeb5b49446731194926a9d7081",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "results_sha256": "156f97058de7a9248a4c16e06dbc2558caa86782ee342be1dafc5639513835b5",
+      "manifest_sha256": "9a21c53b0d16cb858072f62e86499f93c39e3da66f8d4c6de314df5b645eb08a",
+      "source": {
+        "commit": "d7c35d8f2daee48b40b33148a7a9d92530e1afdb",
+        "dirty": true
+      },
+      "wall_seconds": 5.592289
+    }
+  ],
+  "generator_sha256": {
+    "generate.py": "0bebf3d8faf182440b273db1b9c0e8755fbcf4c02a37b4372d10b49344eaef2e",
+    "clip_sweep.py": "42e11871112bbcde8ea07b77fc615f335775dcb39ed241c80c7373923ff62bb2",
+    "inspect.py": "3b98aebc5cf6384ee68a68abb94135f015644c2a6e7da785513636c99f38bde4",
+    "sweep.py": "34d7e188773631e8a414cd3817dd109f08b452ff8f0f214941d11fda4c8f8870",
+    "continue_clip.py": "c90960467c74ba308cfc08357179334893c1514f2503150d8b6cd9f6c25ed689"
+  },
+  "worker_sha256": "c4b4a26e8e466d7c77bb8c486d531a63a419f2a763bb76d1cfbb908771f04e6a",
+  "interpretation": "All target deltas are first-match headless observations; selected best-local candidate has independent full FCEUX verification in validation.json.",
+  "generator_reproduction": "All eight generated config files byte-match the original executed configs, including initial withheld-Right arm."
+}
