@@ -1,0 +1,76 @@
+{
+  "prepared_date": "2026-11-25",
+  "platform": "macOS arm64",
+  "fceux": {
+    "version": "2.8.0",
+    "installation": "Homebrew native arm64 package",
+    "formula": "https://formulae.brew.sh/formula/fceux",
+    "upstream": "https://github.com/TASEmulators/fceux",
+    "upstream_commit": "c40fcf6319cf5e03cf39e4295e553045e695c22c",
+    "launcher_path": "/opt/homebrew/Cellar/fceux/2.8.0/bin/fceux",
+    "binary_path": "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+    "binary_sha256": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+    "host_macos": "15.7.3",
+    "help_and_lua_support_verified": true,
+    "baseline_reached_ending": true,
+    "ending_checkpoint_emulator_frame": 18757,
+    "ending_screenshot": "local/fceux-baseline-ending.png",
+    "result": "local/fceux-baseline-result.txt",
+    "notes": "Homebrew build supports this OS; upstream disk image requires macOS 26.",
+    "baseline_core_settings": {
+      "SDL.PAL": 0,
+      "SDL.NewPPU": 0
+    }
+  },
+  "nesl": {
+    "repository": "https://github.com/threecreepio/nesl",
+    "commit": "e6c483f7a803894bcbeb21e1bc4904617959fae6",
+    "source_path": "external/nesl",
+    "executable_path": "external/nesl/build/nesl",
+    "build_type": "Release",
+    "architecture": "arm64",
+    "cmake_version": "3.31.10",
+    "smoke_test": "passed original test ROM: Lua, CPU, frames, memory, savestate replay",
+    "baseline_reached_ending": true,
+    "ending_checkpoint_input_frame": 18757,
+    "ending_screenshot": "local/nesl-baseline-ending.png",
+    "baseline_log": "local/nesl-baseline.csv"
+  },
+  "baseline": {
+    "author": "HappyLee",
+    "category": "NES Super Mario Bros. NTSC warps",
+    "publication": "https://tasvideos.org/1715M",
+    "submission_notes": "https://tasvideos.org/2964S",
+    "movie_path": "movies/reference/happylee-smb-warps-1715M.fm2",
+    "movie_sha256": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+    "archive_path": "movies/reference/happylee-smb-warps-1715M.zip",
+    "archive_sha256": "3dd7f374c67cfc44f5b98745573233b894744c7095203ce53da401436f242dd4",
+    "input_frames_verified": 17868,
+    "tas_time": "04:57.310",
+    "rta_time": "04:54.032",
+    "publication_replay_emulator": "FCEUX 2.2.3",
+    "original_movie_emuVersion": 9828,
+    "palFlag": 0,
+    "original_rom_filename": "Super Mario Bros. (JU) [!]",
+    "original_romChecksum": "base64:jjYwGG411HcjG/j9UOVM3Q==",
+    "decoded_movie_rom_md5": "8e3630186e35d477231bf8fd50e54cdd",
+    "playback_verified": true,
+    "rom_included_in_git": false,
+    "local_rom_path": "roms/Super Mario Bros. (Japan, USA).nes",
+    "rom_source": "user-supplied attachment",
+    "rom_file_md5": "811b027eaf99c2def7b933c5208636de",
+    "rom_file_sha1": "ea343f4e445a9050d4b4fbac2c77d0693b1d0922",
+    "rom_file_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "verification_scope": "Both emulators reached the final ending. Ending checkpoints are not TAS timing endpoints; frame-by-frame cross-emulator identity has not been established."
+  },
+  "references": [
+    {
+      "source": "https://tasvideos.org/2964S",
+      "local_path": "local/reference/happylee-submission-2964S.html"
+    },
+    {
+      "source": "https://tasvideos.org/GameResources/NES/SuperMarioBros",
+      "local_path": "local/reference/smb-mechanics.html"
+    }
+  ]
+}

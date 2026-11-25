@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "kind": "source_video",
+      "url": "https://tasvideos.org/1715M",
+      "sha256": null,
+      "description": "Publication links to the original encode. No local video was produced for this archive."
+    },
+    {
+      "kind": "result",
+      "path": "../../local/fceux-baseline-result.txt",
+      "sha256": "3ee555eed1a0d45873510d80cec3565db8c8a0dc62e869ab271917b8947d3615",
+      "description": "FCEUX completion result; checkpoint is not the TAS timing endpoint."
+    },
+    {
+      "kind": "trace",
+      "path": "../../local/fceux-baseline.csv",
+      "sha256": "2bcdcbe03d75a589c0f308d6f9f3b7fd1cad49b599b485704ac87c95a52c43fa",
+      "description": "FCEUX ending-state trace."
+    },
+    {
+      "kind": "screenshot",
+      "path": "../../local/fceux-baseline-ending.png",
+      "sha256": "fdf40550aa4c35feb46dc2a8a898ae507556139a16183b6d8dc5a1f29ced03cc",
+      "description": "FCEUX final ending screenshot."
+    },
+    {
+      "kind": "log",
+      "path": "../../local/fceux-baseline-run.log",
+      "sha256": "88429cdfd7489b166897fcbc7e047af72109a2ae2a2a522f1371257b44a41234",
+      "description": "FCEUX startup, ROM identification, and replay log."
+    },
+    {
+      "kind": "trace",
+      "path": "../../local/nesl-baseline.csv",
+      "sha256": "3180c54ccac729cf1b50009b1bd2c7b8c40bae7d265caee60525baddfafc16ba",
+      "description": "nesl/QuickNES ending-state trace."
+    },
+    {
+      "kind": "screenshot",
+      "path": "../../local/nesl-baseline-ending.png",
+      "sha256": "20031d2f6299d2c5858b10ff2a36ac6469498ad16904aae53f243118aff0839f",
+      "description": "nesl/QuickNES final ending screenshot."
+    }
+  ]
+}

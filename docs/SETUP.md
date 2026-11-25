@@ -82,22 +82,26 @@ cat local/fceux-baseline-result.txt
 
 ## Iterate
 
-1. Preserve `movies/reference/` unchanged. Copy the FM2 to a new path under
-   `movies/` when starting an experiment.
+1. Follow the [iteration workflow](WORKFLOW.md): allocate an `E###` folder from
+   `templates/experiment/`, define the hypothesis and evaluation horizon, and
+   preserve `movies/reference/` unchanged. Keep selected edited FM2s under
+   `experiments/E###-problem/candidates/`.
 2. Open the movie in FCEUX's TAS Editor, branch at a known frame, and edit inputs.
 3. Use Lua for memory watches, savestate branches, and short input searches.
    FCEUX includes sample scripts in
    `/opt/homebrew/Cellar/fceux/2.8.0/share/fceux/luaScripts/`, including
    `SMB-HitBoxes.lua`. Inspect samples before use; some modify game state.
-4. Record the exact version, settings, start state, inputs, and result in
-   `experiments/`. Replay promising movies from the beginning to establish a gain.
+4. Record the exact version, settings, start state, inputs, and result in that
+   experiment. Measure the next-section start and calibrated finish; replay
+   promising movies from the beginning before promoting a record bundle.
+   Regenerate `PROGRESS.md` and the README graph after catalog changes.
 
 Launch a movie with your own Lua script:
 
 ```sh
 ./scripts/fceux.sh \
   --playmov "$PWD/movies/reference/happylee-smb-warps-1715M.fm2" \
-  --loadlua "$PWD/scripts/your-experiment.lua" \
+  --loadlua "$PWD/experiments/E###-problem/search.lua" \
   '/absolute/path/to/Super Mario Bros.nes'
 ```
 
@@ -118,7 +122,7 @@ searches and verify resulting movies in FCEUX.
 ```sh
 python3 scripts/smoke_nesl.py
 SMB1_TAS_ROOT="$PWD" ./external/nesl/build/nesl "$PWD/scripts/replay_nesl.lua"
-./external/nesl/build/nesl "$PWD/scripts/your-search.lua" '/absolute/path/to/game.nes'
+./external/nesl/build/nesl "$PWD/experiments/E###-problem/search.lua" '/absolute/path/to/game.nes'
 ```
 
 The smoke check generates an original tiny test ROM, verifies CPU execution,

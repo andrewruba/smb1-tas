@@ -1,72 +1,84 @@
 # smb1-tas
 
-Scripts and experiments to improve the Super Mario Bros. NES tool-assisted speedrun.
-Initial target: **NTSC (Japan/USA), any% with warps**.
+Scripts and experiments to improve **Super Mario Bros. NES, NTSC any% with warps**.
+Original project code is MIT licensed; this repository is private.
 
-**Local tools and the reference movie are downloaded.** See [setup and launch
-commands](docs/SETUP.md) and [pinned sources/checksums](toolchain.json).
+## TAS improvement history
 
-Before designing searches, read [frame rules and scoring](docs/FRAME_RULES.md) and the [current WR trick reference](docs/WR_TRICKS.md). Together they cover timing boundaries, setup, delayed payoff, and evaluation horizons.
+![Frames saved against the published baseline over project checkpoint dates](docs/assets/tas-history.svg)
 
-## Baseline
+The graph tracks the adopted baseline and verified project improvements. Dates
+mean adoption or promotion in this project, not the original publication date.
+Candidates and local-only gains stay in the experiment catalog until verified.
 
-As checked on 2026-11-25, the current published TASVideos baseline is
-[HappyLee's warps run (#1715M)](https://tasvideos.org/1715M):
-**17,868 frames / 4:57.310 TAS timing**, or **4:54.032 RTA timing**.
-[Submission notes](https://tasvideos.org/2964S) list FCEUX 2.2.3 and the
-Japan/USA PRG0 ROM, now catalogued as `Super Mario Bros. (W) [!].nes`.
-PAL, warpless, and arbitrary-code-execution runs are separate targets.
+**[Progress and record lineage](PROGRESS.md)** · **[Iteration workflow](docs/WORKFLOW.md)**
 
-Get the original `.fm2` input movie from the publication page's download link.
-Check the [game listings](https://tasvideos.org/Games/1) for newer publications
-and submissions before beginning a new round of research. Record the source,
-movie checksum, ROM checksum, emulator version, and settings for every baseline.
+The starting benchmark is [R000: HappyLee's published run](records/R000-happylee-baseline/README.md):
+**17,868 frames / 4:57.310 TAS timing** (4:54.032 RTA). Its
+[TASVideos publication](https://tasvideos.org/1715M) dates to 2011-01-06; this
+project adopted it on 2026-11-25. Local replay reached the ending; precise finish
+measurement is the planned [E001 task](experiments/E001-timing-calibration/README.md).
 
-## Recommended tools
+## Repository structure
 
-- **[FCEUX](https://github.com/TASEmulators/fceux) + TAS Editor +
-  [Lua](https://fceux.com/web/help/LuaFunctionsList.html)**: start here for
-  frame-by-frame input editing, savestates, memory inspection, and scripted trials.
-  **2.8.0 is installed through Homebrew**, using its native Apple Silicon build
-  compatible with this Mac. The original baseline replays through the ending with
-  the supplied matching ROM. The publication's listed replay version is 2.2.3.
-- **Python 3 standard library**: add small FM2 inspection/mutation and CSV analysis
-  scripts as needed. Run the actual game trials inside the emulator with Lua.
-- **[nesl](https://github.com/threecreepio/nesl)**: use for headless Lua
-  searches. Its QuickNES core and API differ from FCEUX, so validate every candidate
-  in the pinned replay emulator. A native Apple Silicon build is available locally
-  at `external/nesl/build/nesl`.
-- **[BizHawk](https://github.com/TASEmulators/BizHawk) / NesHawk / TAStudio**:
-  optional second editor and verifier on Windows or Linux; upstream EmuHawk does
-  not currently support native macOS.
+```text
+PROGRESS.md                   generated record and experiment index
+experiments/E###-problem/      hypotheses, search code, results, candidates
+records/R###/                 verified improvement bundles and provenance
+records/R000-happylee-baseline/ published reference and existing evidence
+templates/experiment/         starting files for a new research question
+templates/record/             promotion bundle template
+docs/                         workflow, mechanics, timing, setup, history graph
+scripts/                      shared replay, verification, and catalog tools
+movies/reference/             ignored downloaded reference inputs
+local/                        ignored traces, video, savestates, scratch output
+roms/, external/, .venv/       ignored ROMs, third-party tools, build environment
+```
 
-FCEUX is installed through Homebrew; clone its source only when emulator changes
-are needed. Local source clones live under ignored `external/` with their exact
-upstream commit recorded. nesl and the baseline movie are downloaded for this
-checkout; third-party downloads and the supplied ROM are not included in Git.
+## Begin an iteration
 
-## First experiment
+Read [frame rules and scoring](docs/FRAME_RULES.md), the
+[WR trick reference](docs/WR_TRICKS.md), and [agent instructions](AGENTS.md).
+Allocate an experiment ID, copy `templates/experiment/`, and define its baseline,
+setup horizon, success criterion, and search bounds before running trials.
 
-1. Put your own ROM in ignored `roms/` and the downloaded baseline movie in
-   ignored `movies/reference/`; retain HappyLee's attribution and source URL.
-2. Replay the complete baseline from power-on and record the working environment.
-3. Use Lua to log frame, position/subpixel position, speed, and transition state.
-4. Branch from a reproducible state, try short input changes, and compare results.
-5. Replay promising inputs from power-on and compare complete-run frame counts.
+Commit meaningful hypotheses, tooling changes, and bounded findings. Promote a
+verified full-run gain into a new record bundle with its canonical `movie.fm2`,
+plain-language explanation, validation, and media references. The
+[workflow](docs/WORKFLOW.md) defines promotion checks and `record/R###` tags.
 
-Read the [SMB mechanics notes](https://tasvideos.org/GameResources/NES/SuperMarioBros)
-before searching: 21-frame transition boundaries can absorb local savings.
-[MrWint's smb-opt](https://github.com/MrWint/smb-opt) is useful historical search
-research; review its licensing before incorporating code.
+After catalog changes, regenerate the index and graph in the same commit:
 
-## Layout
+```sh
+python3 scripts/update_progress.py
+python3 scripts/update_progress.py --check
+```
 
-- `scripts/`: original Lua/Python tools.
-- `movies/`: input movies created by this project; downloaded references stay local.
-- `experiments/`: hypotheses, settings, results, and reproducibility notes.
-- `roms/`, `external/`, `local/`, `movies/reference/`: ignored local assets.
+The generator validates catalog consistency and movie integrity; it does not perform a
+TAS replay or independently establish the truth of a timing claim.
 
-## License
+## Local tools
+
+FCEUX **2.8.0** is installed through Homebrew; the native **nesl** headless runner
+is built under `external/nesl/`. See the [setup guide](docs/SETUP.md) and
+[toolchain metadata](toolchain.json) for exact versions and checksums.
+
+```sh
+./scripts/fceux.sh
+./scripts/replay_baseline.sh "$PWD/roms/Super Mario Bros. (Japan, USA).nes"
+python3 scripts/smoke_nesl.py
+```
+
+Use nesl for candidate searches and FCEUX for complete-run verification. Earlier
+flag contact alone does not establish a gain; measure the next section and the
+calibrated finish. Keep useful negative results and partial setups cataloged.
+
+## Assets and license
+
+Commit original scripts, selected FM2 inputs, small evidence, and manifests.
+Keep videos under ignored `local/` while working, then attach them to the record's
+GitHub release and store links/checksums in `artifacts.json`. ROMs, downloaded
+reference inputs, emulator binaries, and exhaustive trial output stay local.
 
 Original project code is [MIT licensed](LICENSE). External tools, reference movies,
-and game assets retain their own terms. Game ROMs stay local and are not committed.
+and game assets retain their own terms and attribution.

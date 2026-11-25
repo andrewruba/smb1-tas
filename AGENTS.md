@@ -1,14 +1,54 @@
-# TAS search guidance
+# TAS research workflow
 
 Before designing, implementing, or running a TAS search, read:
 
+- [Iteration workflow](docs/WORKFLOW.md) and [current progress](PROGRESS.md)
 - [Frame rules and scoring](docs/FRAME_RULES.md)
 - [Current WR trick setups](docs/WR_TRICKS.md)
 - [Verified toolchain and playback](docs/SETUP.md)
 
-Use comparable next-section start times as the primary objective for pre-final
-levels. Earlier flag contact alone is not a run-time gain. Track interval phase
-and the distance to an earlier boundary; retain partial gains and useful setup
-states. In final 8-4, use the baseline's actual finish convention, not the later
-ending-screen verification checkpoint. Validate claimed improvements through a
-complete replay in the pinned FCEUX setup.
+## Organize each problem
+
+- Allocate a stable `E###` ID under `experiments/E###-problem/` using the experiment
+  template. Define the parent record, hypothesis, setup horizon, objective,
+  starting state, and search bounds before trials.
+- Keep experiment-specific scripts/configuration, selected candidate FM2s, compact
+  results, and bounded conclusions together. Keep reusable tools in `scripts/`.
+- Update `experiment.json` and the experiment README after meaningful findings,
+  including negative results and partial gains. Keep trial dumps and video in
+  ignored `local/experiments/E###/`. Do not claim an untested strategy is impossible.
+- Commit meaningful milestones with the experiment ID; separate shared tooling
+  changes from findings. Use an experiment branch for search work.
+
+## Score and promote honestly
+
+Use comparable next-section start times for pre-final levels. Earlier flag
+contact alone is not a run-time gain. Track interval phase and the distance to
+an earlier boundary; retain useful partial gains and setup states. For final 8-4,
+use the calibrated baseline finish convention, not the later ending-screen check.
+
+- Keep unverified candidates in their experiments. Only promote a new full-run
+  project best after replay from the original start in pinned FCEUX and timing
+  verification against the same category and calibrated finish event.
+- Before the first promotion, finish [E001 timing calibration](experiments/E001-timing-calibration/README.md).
+- Create `records/R###/` from the record template: canonical `movie.fm2`, explanation,
+  parent and experiment IDs, independent timing, hashes, toolchain, validation,
+  and artifact references. Keep external publication status separate from local
+  verification; a locally verified improvement is not automatically an accepted WR.
+- Preserve promoted movie/timing/parent/original evidence. Append later media or
+  external decisions in explicit commits rather than silently replacing evidence.
+- Commit the promotion and updated progress together, then tag that commit
+  `record/R###`. Never invent future record points or successful results.
+
+## Keep history current
+
+The source of truth is `records/*/manifest.json` and
+`experiments/*/experiment.json`. Do not hand-edit `PROGRESS.md` or
+`docs/assets/tas-history.svg`. Run `python3 scripts/update_progress.py` after
+catalog changes and `python3 scripts/update_progress.py --check` before committing.
+When changing the generator, run `python3 -m unittest discover -s tests`.
+Metadata checks do not replace replay and timing evidence.
+
+Commit selected FM2s and small evidence, not ROMs, emulator binaries, videos,
+savestates, or exhaustive logs. Link release-hosted video with checksums from the
+record bundle; keep local-only evidence clearly labeled.
