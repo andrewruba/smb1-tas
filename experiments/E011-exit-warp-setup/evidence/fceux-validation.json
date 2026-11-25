@@ -1,0 +1,85 @@
+{
+  "status": "verified_tie",
+  "candidate": "candidates/repaired-world4-tie.fm2",
+  "measurement": "fceux-repaired-measurement.json",
+  "measurement_sha256": "026e175088f51df174244947fade5fc1fb5cbc45b9fbffaaaf034d801ee5fab8",
+  "trace_local_path": "local/experiments/E011/fceux-repaired-001/trace.csv",
+  "trace_sha256": "71548855e15f8ec0f93892f00b004881c4b6e71410a1a888c7efaf7df017711c",
+  "checkpoints_sha256": "35100a2b8184c15001a700d08940d95c47d8211896f26ce4a23a36175a0a258e",
+  "world4_ready_frame": 3981,
+  "underwater_ready_frame": 16719,
+  "internal_axe_frame": 17867,
+  "displayed_finish_frame": 17868,
+  "late_ending_frame": 18757,
+  "full_completion": true,
+  "full_run_frames_saved": 0,
+  "post_world4_trace_equal_to_E001": false,
+  "compared_suffix_samples": 15020,
+  "images": [
+    {
+      "frame": 17865,
+      "candidate_path": "local/experiments/E011/fceux-repaired-001/frame-17865.png",
+      "candidate_sha256": "250a2cddac7214572bb8654f2471df93ebbbb2b9bce11126631708ce6c49f5fd",
+      "baseline_path": "local/experiments/E001/calibration-001/baseline-a/frame-17865.png",
+      "baseline_sha256": "250a2cddac7214572bb8654f2471df93ebbbb2b9bce11126631708ce6c49f5fd",
+      "byte_identical": true
+    },
+    {
+      "frame": 17866,
+      "candidate_path": "local/experiments/E011/fceux-repaired-001/frame-17866.png",
+      "candidate_sha256": "a3e169d4bc4aaa73fd05295f549b57dbfa4cbc709e7b159aa862ecf5ca4572ff",
+      "baseline_path": "local/experiments/E001/calibration-001/baseline-a/frame-17866.png",
+      "baseline_sha256": "a3e169d4bc4aaa73fd05295f549b57dbfa4cbc709e7b159aa862ecf5ca4572ff",
+      "byte_identical": true
+    },
+    {
+      "frame": 17867,
+      "candidate_path": "local/experiments/E011/fceux-repaired-001/frame-17867.png",
+      "candidate_sha256": "5f5744260a964718a96a93ffdcadfdd012e6f436dd95183c8a121c9342955b47",
+      "baseline_path": "local/experiments/E001/calibration-001/baseline-a/frame-17867.png",
+      "baseline_sha256": "5f5744260a964718a96a93ffdcadfdd012e6f436dd95183c8a121c9342955b47",
+      "byte_identical": true
+    },
+    {
+      "frame": 17868,
+      "candidate_path": "local/experiments/E011/fceux-repaired-001/frame-17868.png",
+      "candidate_sha256": "4732eb77d81fb2488eb63ab2d74c2b5822c0bca2650e32b1e8b276f070c77318",
+      "baseline_path": "local/experiments/E001/calibration-001/baseline-a/frame-17868.png",
+      "baseline_sha256": "4732eb77d81fb2488eb63ab2d74c2b5822c0bca2650e32b1e8b276f070c77318",
+      "byte_identical": true
+    },
+    {
+      "frame": 17869,
+      "candidate_path": "local/experiments/E011/fceux-repaired-001/frame-17869.png",
+      "candidate_sha256": "fc080ba8664a490d1d6163f0d20a3edd9730bbd367777fea1c0cfaf93794f768",
+      "baseline_path": "local/experiments/E001/calibration-001/baseline-a/frame-17869.png",
+      "baseline_sha256": "fc080ba8664a490d1d6163f0d20a3edd9730bbd367777fea1c0cfaf93794f768",
+      "byte_identical": true
+    },
+    {
+      "frame": 17870,
+      "candidate_path": "local/experiments/E011/fceux-repaired-001/frame-17870.png",
+      "candidate_sha256": "fc080ba8664a490d1d6163f0d20a3edd9730bbd367777fea1c0cfaf93794f768",
+      "baseline_path": "local/experiments/E001/calibration-001/baseline-a/frame-17870.png",
+      "baseline_sha256": "fc080ba8664a490d1d6163f0d20a3edd9730bbd367777fea1c0cfaf93794f768",
+      "byte_identical": true
+    }
+  ],
+  "minus_world_validation": {
+    "reference": "../E012-weird-code-effects/README.md",
+    "local_validation": "local/experiments/E012/fceux-minus-001/validation.json",
+    "validation_sha256": "af220d5fd591dfca9e18e94e32493a1a1ec8bafe31e2a810e4f6da137caf3f9d",
+    "world35_ready_frame": 4014
+  },
+  "note": "Pinned FCEUX 2.8.0 NTSC original PPU replay from original start. All six captured finish PNGs are byte-identical to E001 baseline. No record improvement.",
+  "post_world4_trace_difference": {
+    "rows": 35,
+    "first_frame": 4584,
+    "last_frame": 5336,
+    "fields": [
+      "oam_visible"
+    ],
+    "all_other_recorded_fields_equal": true,
+    "interpretation": "Tracked gameplay/timing fields agree; this is not proof of identical complete emulator states."
+  }
+}
