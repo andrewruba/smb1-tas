@@ -39,8 +39,11 @@ pin the exact revision rather than following upstream changes.
 
 ## What this changes about the next search
 
-These are code observations and **untested experiment ideas**, not new speedups.
-Allocate an experiment before trying them, and score the downstream outcome.
+These are code observations and experiment directions, not new speedups.
+The [E006 movement profile and ranked hypotheses](../experiments/E006-baseline-profile/HYPOTHESES.md)
+refine them using baseline evidence, including precise camera thresholds and
+longer-range cannon cooldown history. Allocate an experiment before trying a
+new direction, and score the downstream outcome.
 
 **Independent Down-only pipe pulses.** `PlayerCtrlRoutine` clears both effective
 horizontal and vertical direction bits when Down and a horizontal direction are
@@ -58,6 +61,10 @@ scratch bytes there, not stable end-of-frame foot-tile fields. E002 did overlay
 Down on some movement inputs; this code identifies a possible confound, but
 its existing trace does **not** establish when that ground-state branch ran.
 Do not rewrite its measured result as proof of this explanation.
+
+E005 has now [tested independent Down-only pulses](../experiments/E005-down-only-pulses/README.md)
+with the approach/steering fixed: no earlier water arrival in its bounded grid.
+This resolves that narrow proposed search, not all approach/contact states.
 
 **Create a different walljump contact state.** Outside water, a fresh A edge
 must find the grounded state to start a jump. The foot-collision path can create
