@@ -1,0 +1,30 @@
+# Local ROMs, emulator installs/clones, references, and scratch output
+/roms/
+/external/
+/local/
+/movies/reference/
+/output/
+*.nes
+*.fds
+*.unf
+*.unif
+
+# Emulator state and backup files (input movies remain trackable)
+*.fcs
+*.fc[0-9]
+*.State
+*.sav
+*.bak
+
+# Python and operating-system artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+# Local configuration
+.env
+.env.*
+!.env.example
