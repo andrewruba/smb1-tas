@@ -9,6 +9,10 @@ Before designing, implementing, or running a TAS search, read:
 
 ## Organize each problem
 
+Use the [bounded input harness](docs/HARNESS.md) for small trial batches before
+adding new tooling. This project permits simultaneous Left+Right and Up+Down;
+keep those masks intact in search, export, and replay.
+
 - Allocate a stable `E###` ID under `experiments/E###-problem/` using the experiment
   template. Define the parent record, hypothesis, setup horizon, objective,
   starting state, and search bounds before trials.

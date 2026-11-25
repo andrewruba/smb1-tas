@@ -113,6 +113,9 @@ References: [Lua API](https://fceux.com/web/help/LuaFunctionsList.html),
 
 ## Headless experiments
 
+For bounded input batches and candidate exports, use the [small harness](HARNESS.md).
+The scripts below remain the original toolchain compatibility checks.
+
 nesl was built locally from upstream commit
 `e6c483f7a803894bcbeb21e1bc4904617959fae6`. Its Lua API resembles FCEUX but is
 incomplete, and it uses QuickNES. The included `replay_nesl.lua` implements the

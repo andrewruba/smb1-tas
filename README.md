@@ -57,6 +57,19 @@ python3 scripts/update_progress.py --check
 The generator validates catalog consistency and movie integrity; it does not perform a
 TAS replay or independently establish the truth of a timing claim.
 
+## Try an input idea
+
+The [small headless harness](docs/HARNESS.md) reuses a branch savestate, tries
+explicit input edits, logs RAM and optional target-event observations, and exports
+full candidate FM2s. Opposite directions are allowed. Run its demonstration with:
+
+```sh
+python3 scripts/try_inputs.py --config templates/experiment/search.json --out local/harness-smoke-001
+```
+
+Use a new output directory each time. Results are exploratory; timing calibration
+and full FCEUX verification are still required before claiming a record gain.
+
 ## Local tools
 
 FCEUX **2.8.0** is installed through Homebrew; the native **nesl** headless runner

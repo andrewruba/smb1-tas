@@ -11,6 +11,10 @@ Replace every `TODO` and fill `experiment.json` before starting. Dates use ISO f
 
 ## Reproduction and search bounds
 
+`search.json` contains a harness demonstration. Replace its frame window and
+trials with this experiment's hypothesis before searching; see
+[the harness guide](../../docs/HARNESS.md).
+
 - Starting state: TODO — reproducible movie prefix/frame and full-state checksum if applicable.
 - Emulator/core/settings and ROM checksum: TODO
 - Search code/configuration commit: TODO
