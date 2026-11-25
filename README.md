@@ -6,7 +6,7 @@ Initial target: **NTSC (Japan/USA), any% with warps**.
 **Local tools and the reference movie are downloaded.** See [setup and launch
 commands](docs/SETUP.md) and [pinned sources/checksums](toolchain.json).
 
-Read the [current WR trick reference](docs/WR_TRICKS.md) before designing searches: it summarizes each setup, delayed payoff, and evaluation horizon.
+Before designing searches, read [frame rules and scoring](docs/FRAME_RULES.md) and the [current WR trick reference](docs/WR_TRICKS.md). Together they cover timing boundaries, setup, delayed payoff, and evaluation horizons.
 
 ## Baseline
 

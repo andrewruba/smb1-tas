@@ -17,6 +17,8 @@ Baseline: [HappyLee, TASVideos #1715M](https://tasvideos.org/1715M), **17,868 in
 
 **Timing rule:** pre-final level transitions are gated by the game's 21-frame interval; compare actual next-level start frames. A small saving matters if it crosses the boundary; a larger one can be absorbed by remaining slack. Final 8-4 can yield individual-frame gains. [Mechanics][mechanics]
 
+See [frame rules and scoring](FRAME_RULES.md) for boundary examples and search objectives.
+
 **Search policy (our inference):** start branches before setup; keep candidates with distinct camera offsets, destination/parser state, subpixels, facing, enemy state, and timer phase. Score the intended destination or next playable section, then replay the complete movie. Preserve full savestates. Treat the ending-screen checkpoint in our verification scripts separately from the TAS timing endpoint.
 
 Useful [RAM watches][disassembly]: world X `$006D:$0086`; camera X `$071A:$071C`; X fraction `$0400`; speed `$0057` and fractional speed `$0705`; destination `$0750/$0751`; collision/scroll timer `$0785`; interval phase `$077F`. These watches explain setup; they are not a complete state representation.
