@@ -22,7 +22,7 @@ R000 is the published reference. Later entries are locally verified project best
 | [E002: Improve the 8-4 turn-back wrong warp](experiments/E002-8-4-turnaround/README.md) | no_gain | R000 | 842 trial entries across two bounded turn/pipe-input batches found no gain. Fastest changed case arrived 1 frame later; FCEUX did not finish it by frame 22000. |
 | [E003: Optimize the 8-4 raised-pipe walljump](experiments/E003-8-4-walljump/README.md) | no_gain | R000 | 897 trial entries found no earlier next-room arrival. Moving the brake one frame earlier tied the baseline; FCEUX verified the same 17868-frame finish. No record promoted. |
 | [E004: Optimize the 8-4 final-room fast acceleration](experiments/E004-8-4-final-acceleration/README.md) | no_gain | R000 | 811 trial entries evaluated at startup and axe horizons found no local or finish gain. Extra initial B tied 17868 in FCEUX; a one-frame-early boost lost speed and did not finish by 19000. |
-| [E005: Test Down-only pipe-entry pulses independently of steering](experiments/E005-down-only-pulses/README.md) | planned | R000 | Compare independently timed Down-only and Down-overlay pulses at the 8-4 wrong-warp pipe; measure correct underwater arrival. |
+| [E005: Test Down-only pipe-entry pulses independently of steering](experiments/E005-down-only-pulses/README.md) | no_gain | R000 | 886 paired pulse trial entries found no earlier water arrival. Two-frame Down at original entry tied 17868 in FCEUX; wide Down-only arrived 2 frames late versus overlay 1 late. |
 
 See [the workflow](docs/WORKFLOW.md) for experiment setup, promotion, and commit conventions.
 Regenerate with `python3 scripts/update_progress.py`; verify with `python3 scripts/update_progress.py --check`.
