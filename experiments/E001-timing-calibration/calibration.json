@@ -1,0 +1,399 @@
+{
+  "schema_version": 1,
+  "experiment_id": "E001",
+  "status": "verified",
+  "verified_at": "2026-11-25",
+  "scope": "Pinned SMB Japan/USA PRG0 ROM, FCEUX 2.8.0 NTSC original PPU, original reset/start sequence: displayed axe endpoint and the 8-4 underwater control-ready predicate. Other section predicates and cross-emulator frame-by-frame equivalence are not established.",
+  "source_provenance": {
+    "commit": "f8ebd40a377dc1f1ac71802b3ff613ce0cc9468f",
+    "dirty": true,
+    "note": "Measurements ran after the experiment plan commit with an uncommitted control-runner script. The embedded worker/driver hashes, run-controls hash, and exact per-run command identify the measured implementation; the source commit alone is insufficient.",
+    "run_controls_sha256": "b09d0fae6df78529932aebf12283bb4bdee813503155c0ec74a7086da3e567a9"
+  },
+  "finish": {
+    "definition": "First displayed frame after final axe contact, when playfield sprites disappear.",
+    "raw_axe_frame": 17867,
+    "published_convention_frame": 17868,
+    "display_offset_frames": 1,
+    "offset_basis": "Direct baseline screenshots at 17867, 17868, and 17869; verify this relationship again for prospective records.",
+    "last_active_input_row": 17849,
+    "late_ending_frame": 18757
+  },
+  "underwater": {
+    "predicate": {
+      "0x075f": 7,
+      "0x075c": 3,
+      "0x0770": 1,
+      "0x0772": 3,
+      "0x000e": 8,
+      "0x074e": 0,
+      "0x0750": 2,
+      "0x0751": 0
+    },
+    "ready_after_frame": 16719,
+    "first_normal_control_input_frame": 16720,
+    "headless_results": [
+      {
+        "trial_id": "baseline",
+        "target_frame": "16719",
+        "emulator_frame": "16800",
+        "world_index": "7",
+        "level_index": "3",
+        "mode": "1",
+        "mode_task": "3",
+        "x_page": "0",
+        "x_pixel": "153",
+        "x_subpixel": "208",
+        "x_speed": "24",
+        "camera_page": "0",
+        "camera_pixel": "49",
+        "area_pointer": "2",
+        "entrance_page": "0",
+        "interval_phase": "2",
+        "ram_sha256": "dd6446cc73930c72f98fd985f27f18548c492212c23cf1e64e22ec3478baac6a",
+        "target_frames_earlier": "0",
+        "candidate_path": ""
+      },
+      {
+        "trial_id": "noop",
+        "target_frame": "16719",
+        "emulator_frame": "16800",
+        "world_index": "7",
+        "level_index": "3",
+        "mode": "1",
+        "mode_task": "3",
+        "x_page": "0",
+        "x_pixel": "153",
+        "x_subpixel": "208",
+        "x_speed": "24",
+        "camera_page": "0",
+        "camera_pixel": "49",
+        "area_pointer": "2",
+        "entrance_page": "0",
+        "interval_phase": "2",
+        "ram_sha256": "dd6446cc73930c72f98fd985f27f18548c492212c23cf1e64e22ec3478baac6a",
+        "target_frames_earlier": "0",
+        "candidate_path": "candidates/noop.fm2"
+      }
+    ],
+    "headless_provenance": {
+      "status": "complete",
+      "started_at": "2026-11-25T17:40:21.828697+00:00",
+      "input_policy": "unrestricted_opposite_directions_allowed",
+      "hashes_sha256": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "bd04fabc61df30bcb4cdc43e16cfa69ea687525574f4eb13182ab869aa1e827c",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "source": {
+        "commit": "f8ebd40a377dc1f1ac71802b3ff613ce0cc9468f",
+        "dirty": true
+      },
+      "config": {
+        "branch_frame": 16460,
+        "end_frame": 16800,
+        "target": {
+          "0x075f": 7,
+          "0x075c": 3,
+          "0x0770": 1,
+          "0x0772": 3,
+          "0x000e": 8,
+          "0x074e": 0,
+          "0x0750": 2,
+          "0x0751": 0
+        },
+        "trials": [
+          {
+            "id": "noop",
+            "edits": []
+          }
+        ]
+      },
+      "movie": "/Users/andrewruba/code/smb1-tas/movies/reference/happylee-smb-warps-1715M.fm2",
+      "rom": "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes",
+      "runner": "/Users/andrewruba/code/smb1-tas/external/nesl/build/nesl",
+      "note": "Uncalibrated headless observations and candidates, not verified timing improvements.",
+      "candidate_sha256": {
+        "noop.fm2": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b"
+      },
+      "finished_at": "2026-11-25T17:40:22.439249+00:00",
+      "wall_seconds": 0.58772
+    },
+    "scope_note": "The headless baseline/no-op share this target frame and end-RAM hash; this is not proof of full state equality with FCEUX."
+  },
+  "first_level_connection": {
+    "ready_after_frame": 196,
+    "first_normal_control_input_frame": 197,
+    "published_endpoint_minus_first_control": 17671,
+    "note": "Matches the publication's RTA frame total; a useful connection, not a separate calibration of every RTA timing rule."
+  },
+  "controls_passed": {
+    "baseline_repeat": true,
+    "neutral_tail_truncation_invariant": true,
+    "neutral_padding_invariant": true,
+    "missing_final_jump_does_not_complete": true,
+    "positive_logged_traces_identical": true
+  },
+  "trace_scope": "trace.csv logs named RAM fields and an OAM-visible count, not all CPU RAM or full emulator state.",
+  "measurements": {
+    "baseline-a": {
+      "status": "complete",
+      "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E001/calibration-001/movies/baseline-a.fm2",
+      "input_rows": 17868,
+      "last_active_row": 17849,
+      "hashes": {
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "6d9871aaf122bff46c11a7533e473ab40eb470b2d04f9c08ab6a596bbf0adfc0",
+        "driver": "51d8271b7f94a5de58e4eee326cdee414dafa9850e140dfb92ce66ca5da9bb8d"
+      },
+      "source": {
+        "commit": "f8ebd40a377dc1f1ac71802b3ff613ce0cc9468f",
+        "dirty": true
+      },
+      "settings": {
+        "PAL": 0,
+        "NewPPU": 0
+      },
+      "command": [
+        "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+        "--sound",
+        "0",
+        "--pal",
+        "0",
+        "--newppu",
+        "0",
+        "--no-config",
+        "1",
+        "--playmov",
+        "/Users/andrewruba/code/smb1-tas/local/experiments/E001/calibration-001/movies/baseline-a.fm2",
+        "--loadlua",
+        "/Users/andrewruba/code/smb1-tas/scripts/measure_timing.lua",
+        "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+      ],
+      "events": {
+        "lua_start": 0,
+        "axe_handler": 17867,
+        "victory_transition": 17867,
+        "late_ending": 18757
+      },
+      "full_completion": true,
+      "underwater_ready_frame": 16719,
+      "published_convention_frame": 17868,
+      "note": "Published convention is the first display frame after the axe trigger. Check captured images; raw counters and input length are separate.",
+      "trace_sha256": "246a944d4053bf040c174ee5ddcfb4c272f45ea528cc734aa757b742b1097201",
+      "wall_seconds": 10.029
+    },
+    "baseline-b": {
+      "status": "complete",
+      "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E001/calibration-001/movies/baseline-b.fm2",
+      "input_rows": 17868,
+      "last_active_row": 17849,
+      "hashes": {
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "6d9871aaf122bff46c11a7533e473ab40eb470b2d04f9c08ab6a596bbf0adfc0",
+        "driver": "51d8271b7f94a5de58e4eee326cdee414dafa9850e140dfb92ce66ca5da9bb8d"
+      },
+      "source": {
+        "commit": "f8ebd40a377dc1f1ac71802b3ff613ce0cc9468f",
+        "dirty": true
+      },
+      "settings": {
+        "PAL": 0,
+        "NewPPU": 0
+      },
+      "command": [
+        "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+        "--sound",
+        "0",
+        "--pal",
+        "0",
+        "--newppu",
+        "0",
+        "--no-config",
+        "1",
+        "--playmov",
+        "/Users/andrewruba/code/smb1-tas/local/experiments/E001/calibration-001/movies/baseline-b.fm2",
+        "--loadlua",
+        "/Users/andrewruba/code/smb1-tas/scripts/measure_timing.lua",
+        "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+      ],
+      "events": {
+        "lua_start": 0,
+        "axe_handler": 17867,
+        "victory_transition": 17867,
+        "late_ending": 18757
+      },
+      "full_completion": true,
+      "underwater_ready_frame": 16719,
+      "published_convention_frame": 17868,
+      "note": "Published convention is the first display frame after the axe trigger. Check captured images; raw counters and input length are separate.",
+      "trace_sha256": "246a944d4053bf040c174ee5ddcfb4c272f45ea528cc734aa757b742b1097201",
+      "wall_seconds": 9.96
+    },
+    "trim-neutral": {
+      "status": "complete",
+      "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E001/calibration-001/movies/trim-neutral.fm2",
+      "input_rows": 17849,
+      "last_active_row": 17849,
+      "hashes": {
+        "movie": "d7cedaea03e2eff2ed176b1963d7a7eea8e5b1f1487e4fc32d4092af9e3c6a5b",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "6d9871aaf122bff46c11a7533e473ab40eb470b2d04f9c08ab6a596bbf0adfc0",
+        "driver": "51d8271b7f94a5de58e4eee326cdee414dafa9850e140dfb92ce66ca5da9bb8d"
+      },
+      "source": {
+        "commit": "f8ebd40a377dc1f1ac71802b3ff613ce0cc9468f",
+        "dirty": true
+      },
+      "settings": {
+        "PAL": 0,
+        "NewPPU": 0
+      },
+      "command": [
+        "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+        "--sound",
+        "0",
+        "--pal",
+        "0",
+        "--newppu",
+        "0",
+        "--no-config",
+        "1",
+        "--playmov",
+        "/Users/andrewruba/code/smb1-tas/local/experiments/E001/calibration-001/movies/trim-neutral.fm2",
+        "--loadlua",
+        "/Users/andrewruba/code/smb1-tas/scripts/measure_timing.lua",
+        "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+      ],
+      "events": {
+        "lua_start": 0,
+        "axe_handler": 17867,
+        "victory_transition": 17867,
+        "late_ending": 18757
+      },
+      "full_completion": true,
+      "underwater_ready_frame": 16719,
+      "published_convention_frame": 17868,
+      "note": "Published convention is the first display frame after the axe trigger. Check captured images; raw counters and input length are separate.",
+      "trace_sha256": "246a944d4053bf040c174ee5ddcfb4c272f45ea528cc734aa757b742b1097201",
+      "wall_seconds": 10.032
+    },
+    "pad-neutral": {
+      "status": "complete",
+      "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E001/calibration-001/movies/pad-neutral.fm2",
+      "input_rows": 17889,
+      "last_active_row": 17849,
+      "hashes": {
+        "movie": "7c2df47d3cba851c5a7724dc5fd3d8c2736f9c7032c2c5643e1a973d48d45f0e",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "6d9871aaf122bff46c11a7533e473ab40eb470b2d04f9c08ab6a596bbf0adfc0",
+        "driver": "51d8271b7f94a5de58e4eee326cdee414dafa9850e140dfb92ce66ca5da9bb8d"
+      },
+      "source": {
+        "commit": "f8ebd40a377dc1f1ac71802b3ff613ce0cc9468f",
+        "dirty": true
+      },
+      "settings": {
+        "PAL": 0,
+        "NewPPU": 0
+      },
+      "command": [
+        "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+        "--sound",
+        "0",
+        "--pal",
+        "0",
+        "--newppu",
+        "0",
+        "--no-config",
+        "1",
+        "--playmov",
+        "/Users/andrewruba/code/smb1-tas/local/experiments/E001/calibration-001/movies/pad-neutral.fm2",
+        "--loadlua",
+        "/Users/andrewruba/code/smb1-tas/scripts/measure_timing.lua",
+        "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+      ],
+      "events": {
+        "lua_start": 0,
+        "axe_handler": 17867,
+        "victory_transition": 17867,
+        "late_ending": 18757
+      },
+      "full_completion": true,
+      "underwater_ready_frame": 16719,
+      "published_convention_frame": 17868,
+      "note": "Published convention is the first display frame after the axe trigger. Check captured images; raw counters and input length are separate.",
+      "trace_sha256": "246a944d4053bf040c174ee5ddcfb4c272f45ea528cc734aa757b742b1097201",
+      "wall_seconds": 9.971
+    },
+    "remove-final-jump": {
+      "status": "complete",
+      "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E001/calibration-001/movies/remove-final-jump.fm2",
+      "input_rows": 17843,
+      "last_active_row": 17843,
+      "hashes": {
+        "movie": "71a5e62ee285cff99eb1a567a908e8383f3a2610485d94cae1a5b8747d3f6668",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "6d9871aaf122bff46c11a7533e473ab40eb470b2d04f9c08ab6a596bbf0adfc0",
+        "driver": "51d8271b7f94a5de58e4eee326cdee414dafa9850e140dfb92ce66ca5da9bb8d"
+      },
+      "source": {
+        "commit": "f8ebd40a377dc1f1ac71802b3ff613ce0cc9468f",
+        "dirty": true
+      },
+      "settings": {
+        "PAL": 0,
+        "NewPPU": 0
+      },
+      "command": [
+        "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+        "--sound",
+        "0",
+        "--pal",
+        "0",
+        "--newppu",
+        "0",
+        "--no-config",
+        "1",
+        "--playmov",
+        "/Users/andrewruba/code/smb1-tas/local/experiments/E001/calibration-001/movies/remove-final-jump.fm2",
+        "--loadlua",
+        "/Users/andrewruba/code/smb1-tas/scripts/measure_timing.lua",
+        "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+      ],
+      "events": {
+        "lua_start": 0
+      },
+      "full_completion": false,
+      "underwater_ready_frame": 16719,
+      "published_convention_frame": null,
+      "note": "Published convention is the first display frame after the axe trigger. Check captured images; raw counters and input length are separate.",
+      "trace_sha256": "bb1b54223bfab2adc0b1491e172231ce83a9adb6770074f39c7f180ea5f70dea",
+      "wall_seconds": 10.035
+    }
+  },
+  "tracked_evidence_sha256": {
+    "measurement-summary.csv": "cbc40ed1b60bb7a658ddb21350f498bf5a0da5c5d182da055af1f6b5af1a751d",
+    "baseline-checkpoints.csv": "e2a04a9b8139ec6a7c5bad4e84d203d7def43134cb23a1cc844e7eebc3ff79d0",
+    "evidence/frame-17867.png": "5f5744260a964718a96a93ffdcadfdd012e6f436dd95183c8a121c9342955b47",
+    "evidence/frame-17869.png": "fc080ba8664a490d1d6163f0d20a3edd9730bbd367777fea1c0cfaf93794f768",
+    "evidence/frame-17868.png": "4732eb77d81fb2488eb63ab2d74c2b5822c0bca2650e32b1e8b276f070c77318"
+  },
+  "local_evidence_root": "../../local/experiments/E001/calibration-001",
+  "sources": [
+    "https://tasvideos.org/1715M",
+    "https://tasvideos.org/Forum/Topics/10535?CurrentPage=3&Highlight=426859",
+    "https://tasvideos.org/Forum/Topics/1337?CurrentPage=59&Highlight=486725",
+    "https://6502disassembly.com/nes-smb/SuperMarioBros.html"
+  ]
+}

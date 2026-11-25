@@ -1,6 +1,8 @@
 # Frame rules: objectives for SMB1 searches
 
 Scope: the original NES **NTSC warps** baseline in [WR_TRICKS.md](WR_TRICKS.md).
+The measured finish convention and first underwater control-ready predicate are
+in [TIMING.md](TIMING.md).
 
 **Optimize arrival in the intended next playable section. Earlier flagpole contact is an intermediate result, not proof of saved run time.**
 

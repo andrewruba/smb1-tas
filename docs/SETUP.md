@@ -63,6 +63,8 @@ The saved screenshots show "YOUR QUEST IS OVER." The ending checkpoint is later
 than the TAS timing endpoint; it is not a new speedrun time or proof that every
 intermediate frame is identical between emulators.
 FCEUX used NTSC timing and its original PPU (`SDL.PAL=0`, `SDL.NewPPU=0`).
+[E001 subsequently calibrated](TIMING.md) the internal axe event (17,867),
+published display endpoint (17,868), and 8-4 underwater readiness (16,719).
 The completion check reads the final victory state described in the
 [SMB disassembly](https://6502disassembly.com/nes-smb/SuperMarioBros.html).
 

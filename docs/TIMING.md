@@ -50,8 +50,9 @@ the visual relationship still holds when validating a prospective record; do not
 assume it for other emulator configurations or substantially different endings.
 
 FCEUX loads a zero-indexed movie row and increments its movie counter before
-emulating that row. During movie playback, counter N in an after-frame callback means N rows have
-been consumed; the counter continues advancing after the input file ends. Lua code also runs once at script load: counting returns from
+emulating that row. During movie playback, counter N in an after-frame callback
+means N rows have been consumed; the counter continues after the input file ends.
+Lua code also runs once at script load: counting returns from
 `emu.frameadvance()` can include an initial frame-0 sample. Use the callback
 counter instead of a Lua loop index. See the pinned
 [movie implementation](https://github.com/TASEmulators/fceux/blob/c40fcf6319cf5e03cf39e4295e553045e695c22c/src/movie.cpp#L1259),
@@ -88,13 +89,23 @@ state and replay through the finish before claiming a full-run gain. Other level
 transitions need their own destination/control predicates; never replace the
 actual [frame-rule behavior](FRAME_RULES.md) with `frame % 21`.
 
-## Controls required for a timing claim
+## Verified controls and candidate checks
 
-E001 records the outcomes of baseline repetition, neutral-tail truncation, and
-neutral padding. Do not mark a control as passed merely because a shorter movie
-file was produced. Repeated baseline events should agree; removing or appending
-irrelevant neutral rows should leave the internal and displayed endpoints
-unchanged. Ensure controllers are neutral after movie input ends.
+[E001](../experiments/E001-timing-calibration/README.md) completed five controls:
+two baseline replays, removal of the 19 neutral tail rows, addition of 21 neutral
+rows, and truncation before the final jump. The four completing controls share
+the same axe, displayed finish, underwater readiness, and ending frames. The
+missing-jump control reaches neither axe nor ending by frame 19,000. Controllers
+are explicitly neutral after movie input ends.
+
+Measure a full movie from the repository root, using a new output directory:
+
+```sh
+python3 scripts/measure_timing.py --movie path/to/candidate.fm2 --out local/timing-NEW
+```
+
+A completed measurement process is not proof of successful gameplay completion:
+require its `full_completion` flag, finish events, and visual evidence.
 
 For improvements, retain the original start/reset sequence, replay the complete
 candidate in pinned FCEUX, measure the same endpoint, and reach the ending.

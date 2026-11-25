@@ -3,8 +3,8 @@
 `scripts/try_inputs.py` runs a small batch in the native headless nesl emulator.
 It replays a movie prefix once, saves the branch state, checks baseline replay
 after restoring it, then evaluates each explicit input variation to the same
-horizon. This is an exploration tool; E001 timing calibration and full FCEUX
-verification remain necessary before claiming a record improvement.
+horizon. This is an exploration tool; use the completed [E001 calibration](TIMING.md)
+and full FCEUX verification before claiming a record improvement.
 
 ## Quick check
 
@@ -56,7 +56,8 @@ not a calibrated next-playable-section event.
 means no comparison is available. It is a diagnostic, **not certified frames
 saved**. Earlier flag contact can still wait for the same frame-rule boundary.
 Keep the horizon long enough for wrong-warp setup, transitions, and later payoff.
-See [frame rules and scoring](FRAME_RULES.md).
+See [frame rules and scoring](FRAME_RULES.md). The [timing reference](TIMING.md)
+provides a calibrated target for the 8-4 underwater arrival.
 
 ## Inspect and keep useful results
 

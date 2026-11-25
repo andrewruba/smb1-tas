@@ -16,8 +16,9 @@ Candidates and local-only gains stay in the experiment catalog until verified.
 The starting benchmark is [R000: HappyLee's published run](records/R000-happylee-baseline/README.md):
 **17,868 frames / 4:57.310 TAS timing** (4:54.032 RTA). Its
 [TASVideos publication](https://tasvideos.org/1715M) dates to 2011-01-06; this
-project adopted it on 2026-11-25. Local replay reached the ending; precise finish
-measurement is the planned [E001 task](experiments/E001-timing-calibration/README.md).
+project adopted it on 2026-11-25. [E001](experiments/E001-timing-calibration/README.md)
+calibrates the displayed axe endpoint and the 8-4 underwater arrival; see the
+[timing reference](docs/TIMING.md).
 
 ## Repository structure
 
@@ -67,8 +68,8 @@ full candidate FM2s. Opposite directions are allowed. Run its demonstration with
 python3 scripts/try_inputs.py --config templates/experiment/search.json --out local/harness-smoke-001
 ```
 
-Use a new output directory each time. Results are exploratory; timing calibration
-and full FCEUX verification are still required before claiming a record gain.
+Use a new output directory each time. Results are exploratory; calibrated finish
+measurement and full FCEUX verification are required before claiming a record gain.
 
 ## Local tools
 

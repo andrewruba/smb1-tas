@@ -12,7 +12,7 @@ CATEGORY = "nes-smb1-ntsc-warps"
 METRIC = "tasvideos_ntsc_warps_frames"
 EXPERIMENT_STATUSES = {
     "planned", "active", "paused", "no_gain", "partial_gain",
-    "candidate", "promoted", "inconclusive",
+    "candidate", "promoted", "completed", "inconclusive",
 }
 
 

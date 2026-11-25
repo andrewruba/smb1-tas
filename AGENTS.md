@@ -36,7 +36,9 @@ use the calibrated baseline finish convention, not the later ending-screen check
 - Keep unverified candidates in their experiments. Only promote a new full-run
   project best after replay from the original start in pinned FCEUX and timing
   verification against the same category and calibrated finish event.
-- Before the first promotion, finish [E001 timing calibration](experiments/E001-timing-calibration/README.md).
+- Use the completed [E001 timing calibration](experiments/E001-timing-calibration/README.md)
+  and [timing reference](docs/TIMING.md). The published finish is the displayed
+  axe endpoint, not last active input or the earlier internal victory trigger.
 - Create `records/R###/` from the record template: canonical `movie.fm2`, explanation,
   parent and experiment IDs, independent timing, hashes, toolchain, validation,
   and artifact references. Keep external publication status separate from local

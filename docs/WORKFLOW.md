@@ -15,7 +15,7 @@ An earlier flag touch is a diagnostic. Measure the intended next-section start a
 
 Keep search code/configuration and compact useful results in the experiment. `results.csv` separates local, next-section, and full-run savings; leave unmeasured values empty. Keep only selected input movies under `candidates/`. Put exhaustive trial output, generated binaries, large logs, savestates, and videos under ignored `local/experiments/E###/`.
 
-Update the README with the tested bounds and conclusion. “No gain within these inputs and this horizon” is a useful result; it does not prove the strategy impossible. Set the metadata status to `planned`, `active`, `paused`, `no_gain`, `partial_gain`, `candidate`, `promoted`, or `inconclusive`, and regenerate progress.
+Update the README with the tested bounds and conclusion. “No gain within these inputs and this horizon” is a useful result; it does not prove the strategy impossible. Set the metadata status to `planned`, `active`, `paused`, `no_gain`, `partial_gain`, `candidate`, `promoted`, `completed`, or `inconclusive`, and regenerate progress.
 
 Commit meaningful research steps, for example:
 
@@ -35,7 +35,7 @@ E002: document local gains without crossing the boundary
 
 Keep promoted evidence immutable: preserve the canonical movie, measured timing, parent, and original validation/toolchain. Append follow-up reports or media transparently in later commits, retaining the original evidence. External `publication_status` may be updated with a cited decision and an explicit commit; regenerate progress afterward. Never silently rewrite a result or invent a record directory for an unverified candidate. A project best is a WR candidate until independently recognized.
 
-`R000` is the adopted published reference. Its successful local completion replay does not calibrate the finish detector; finish timing must be established before the first new record is promoted.
+`R000` is the frozen adoption snapshot. [E001](../experiments/E001-timing-calibration/README.md) subsequently calibrated the pinned setup's finish convention and the 8-4 underwater arrival. Follow [TIMING.md](TIMING.md) when verifying candidates. Use `completed` for finished measurement tasks such as E001; use `no_gain` for bounded searches that found no improvement.
 
 ## Evidence and progress
 
