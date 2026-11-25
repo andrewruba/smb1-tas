@@ -113,6 +113,14 @@ References: [Lua API](https://fceux.com/web/help/LuaFunctionsList.html),
 [SMB mechanics](https://tasvideos.org/GameResources/NES/SuperMarioBros),
 [FCEUX configuration](https://github.com/TASEmulators/fceux/blob/v2.8.0/src/drivers/Qt/readme.md).
 
+## Local game-code reference
+
+A pinned, commented SMB1 disassembly is cloned at `external/smb1-disassembly/`.
+It was assembled and verified byte for byte against the supplied ROM. See the
+[game-code guide](GAME_CODE.md) for source locations, generated symbols, restoration,
+and concrete input-search ideas. The assembler is local at `external/asm6f/`;
+these references do not change the emulator harness.
+
 ## Headless experiments
 
 For bounded input batches and candidate exports, use the [small harness](HARNESS.md).

@@ -39,7 +39,8 @@ roms/, external/, .venv/       ignored ROMs, third-party tools, build environmen
 ## Begin an iteration
 
 Read [frame rules and scoring](docs/FRAME_RULES.md), the
-[WR trick reference](docs/WR_TRICKS.md), and [agent instructions](AGENTS.md).
+[WR trick reference](docs/WR_TRICKS.md), [verified game-code guide](docs/GAME_CODE.md),
+and [agent instructions](AGENTS.md).
 Allocate an experiment ID, copy `templates/experiment/`, and define its baseline,
 setup horizon, success criterion, and search bounds before running trials.
 

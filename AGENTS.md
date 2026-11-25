@@ -6,8 +6,13 @@ Before designing, implementing, or running a TAS search, read:
 - [Frame rules and scoring](docs/FRAME_RULES.md)
 - [Current WR trick setups](docs/WR_TRICKS.md)
 - [Verified toolchain and playback](docs/SETUP.md)
+- [Verified local game code and search ideas](docs/GAME_CODE.md)
 
 ## Organize each problem
+
+Use the verified disassembly to inspect relevant input filtering, collision,
+physics, and timing branches when forming a hypothesis. Separate code facts
+from untested ideas; confirm the decisive state in emulator evidence.
 
 Prefer the [bounded input harness](docs/HARNESS.md) for most bounded input
 experiments: generate a config, run `scripts/try_inputs.py`, and inspect its

@@ -72,5 +72,44 @@
       "source": "https://tasvideos.org/GameResources/NES/SuperMarioBros",
       "local_path": "local/reference/smb-mechanics.html"
     }
-  ]
+  ],
+  "game_disassembly": {
+    "repository": "https://github.com/Xkeeper0/smb1",
+    "commit": "1cc3c92cbbe8cda44903657f3da332688e806a89",
+    "source_path": "external/smb1-disassembly",
+    "kind": "Community disassembly by doppelganger, reorganized for asm6f by Xkeeper0; not original Nintendo development sources.",
+    "upstream_origin": "https://gist.github.com/1wErt3r/4048722",
+    "license_scope": "External reference; no LICENSE file in this checkout. Original game and third-party material are not covered by this project MIT license.",
+    "assembler": {
+      "repository": "https://github.com/freem/asm6f",
+      "commit": "fd03633e7bf2612d7485280b291f9089197ae74b",
+      "source_path": "external/asm6f",
+      "license_path": "external/asm6f/LICENSE.txt",
+      "compiler": "Apple clang version 17.0.0 (clang-1700.6.4.2)",
+      "build_command": "clang -O2 -o external/asm6f/asm6f external/asm6f/asm6f.c",
+      "binary_sha256": "c2b5b80f91046f22283142a675d1bc0633f9ba58812735ccb8629c1d43dbd7bb"
+    },
+    "verification": {
+      "date": "2026-11-25",
+      "status": "byte_identical",
+      "size_bytes": 40976,
+      "assembly_workdir": "external/smb1-disassembly",
+      "assembly_command": "../asm6f/asm6f -n -f -L smb1.asm ../../local/reference/smb1-disassembly/smb1.nes ../../local/reference/smb1-disassembly/smb1.lst",
+      "generated_rom_path": "local/reference/smb1-disassembly/smb1.nes",
+      "generated_rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "reference_rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "lua_symbols_path": "local/reference/smb1-disassembly/smb1.lua",
+      "lua_symbols_sha256": "3799f39399f56c33c8ffe58f84b3cfecbf504f769f7f238bab305cb6d005a604",
+      "assembly_listing_path": "local/reference/smb1-disassembly/smb1.lst",
+      "assembly_listing_sha256": "7632fbed440361dad1e447dbbdc9bd3896b1540e541504e7de195b6a1084eee3",
+      "source_files_sha256": {
+        "smb1.asm": "74ae7bd8250ac9f27c0648f987f23acd5219156f3dbc032a1ceb301b13bbf5a6",
+        "src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+        "src/ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164",
+        "smb1.chr": "6ae7ffd9795d670954b76c19706d4f355b53f49c38a1da14027faee2c9266f10"
+      },
+      "scope": "Rebuilt entire 40976-byte iNES file equals supplied PRG0 ROM. This verifies executable/data identity, not accuracy of explanatory comments or any speedup."
+    },
+    "guide": "docs/GAME_CODE.md"
+  }
 }
