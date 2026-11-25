@@ -1,5 +1,21 @@
 # E017 — Acceleration state and speed retention through collisions
 
+## Verified acceleration milestone
+
+The new4-2 recovery hop reaches full speed six frames earlier than its E008
+parent. Combining the better recovery state, carefully prepared acceleration
+remainder and an earlier final landing advances the valid wrong warp to7238:
+nine frames earlier than R000 and two earlier than E008's retained best.
+Original-start pinned FCEUX confirms the full run still ties17,868;8-1 readiness
+remains7933. This is a reusable local improvement, not a crossed frame rule.
+
+See [camera experiments](camera/README.md), [independent validation](verification/camera-validation.json),
+and the [acceleration reference](../../docs/ACCELERATION.md). The startup arm's
+8,339 entries found no faster final-room startup; its controls establish that
+holding Right at a speed cap can discard a useful fractional carry. Root1-2
+force preparation also creates a local lead, whose continuation remains under
+repair. The raised-pipe arm is pursuing a precise fractional-entry near miss.
+
 ## Plan before trials
 
 The user asks for a deep search for general acceleration changes: reach running
@@ -61,3 +77,13 @@ A full-run improvement requires calibrated completion and visual endpoint checks
 before record promotion. Catalog negative results and limits as well as gains;
 commit meaningful milestones, regenerate progress, and publish the completed
 work under the established repository workflow.
+
+### Model follow-up scope
+
+After the raised-pipe grids, the wall arm may build an experiment-local finite
+arithmetic model of the short grounded approach, validate it against existing
+emulator traces, and replay predicted leaders as real input movies. Record its
+exact finite enumeration separately from emulator trial entries. Only reachable
+input-derived seeds support gameplay claims; no RAM changes or adaptive beam
+engine are authorized by this model addendum. The episode entry ceiling remains
+32,000 and the shared harness remains unchanged.

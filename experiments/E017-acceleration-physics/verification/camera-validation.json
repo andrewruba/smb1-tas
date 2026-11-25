@@ -1,0 +1,314 @@
+{
+  "note": "Original-start FCEUX confirms faster4-2 recovery and nine-frame earlier wrong-warp readiness, but8-1/full finish remain tied. No record promotion.",
+  "baseline_control": {
+    "local_run": "local/experiments/E017/physics-baseline-001",
+    "validation": {
+      "status": "complete",
+      "movie": "/Users/andrewruba/code/smb1-tas/movies/reference/happylee-smb-warps-1715M.fm2",
+      "start_frame": 1,
+      "end_frame": 17868,
+      "hashes": {
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+        "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+      },
+      "command": [
+        "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+        "--sound",
+        "0",
+        "--pal",
+        "0",
+        "--newppu",
+        "0",
+        "--no-config",
+        "1",
+        "--playmov",
+        "/Users/andrewruba/code/smb1-tas/movies/reference/happylee-smb-warps-1715M.fm2",
+        "--loadlua",
+        "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.lua",
+        "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+      ],
+      "settings": {
+        "PAL": 0,
+        "NewPPU": 0
+      },
+      "trace_sha256": "551204508b9b531f15a69e2222653daab85caa1a2b6a32d34d6af648e37aced1",
+      "internal_victory": 17867,
+      "hooks_sha256": "ca1d35ec0c66cce70d42dbd114f91f3306e37881fc01371a4e7a42616bb105f2",
+      "screenshots_sha256": {}
+    },
+    "compared_frames": 17868,
+    "compared_fields": [
+      "area_pointer",
+      "area_type",
+      "camera_page",
+      "camera_x",
+      "end_timer",
+      "engine",
+      "entrance_page",
+      "frame",
+      "interval",
+      "level",
+      "mode",
+      "saved_pad",
+      "task",
+      "world",
+      "x",
+      "x_force",
+      "x_page",
+      "x_speed",
+      "x_sub",
+      "y"
+    ],
+    "differences": 0
+  },
+  "sections": [
+    {
+      "local_run": "local/experiments/E017/physics-camera-recovery-001",
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/camera/candidates/recovery-hop-top.fm2",
+        "start_frame": 6700,
+        "end_frame": 6860,
+        "hashes": {
+          "movie": "c71812bafcd5e79428c1da5ef6f301c6374dc77555b6d99aac7d2accf1d649f4",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+          "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/camera/candidates/recovery-hop-top.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "442d162710affb47c349b0b1a04cb7741c9133c5b6791ee9da97f3bfaa872fd1",
+        "internal_victory": null,
+        "hooks_sha256": "e666721aee093debc18f703616cde70d9ab9f2c335b5c6e33ea6a3b5df112a3f",
+        "screenshots_sha256": {}
+      },
+      "measured": {
+        "warp_ready": null,
+        "world8_1_ready": null,
+        "first_speed40_after6817": 6827,
+        "x_at6843": 557.25
+      }
+    },
+    {
+      "local_run": "local/experiments/E017/physics-camera-complete-001",
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/camera/candidates/recovery-hop-complete.fm2",
+        "start_frame": 6700,
+        "end_frame": 8000,
+        "hashes": {
+          "movie": "da9ac7fcc2d3f6d5a3917269474d6104bf0405338efe66bc8fdef7e329c3b09e",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+          "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/camera/candidates/recovery-hop-complete.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "f75610a74e55aaf177e53832e3d0b71fc2514e7bbb136bf0c6df0d62c8ecde8f",
+        "internal_victory": null,
+        "hooks_sha256": "b67f0a1ce719d7ee5b0f6fc8871108dfac3781168bc4e7044ec1746ff617d3a7",
+        "screenshots_sha256": {}
+      },
+      "measured": {
+        "warp_ready": 7240,
+        "world8_1_ready": 7933,
+        "first_speed40_after6817": 6826,
+        "x_at6843": 558.9375
+      }
+    },
+    {
+      "local_run": "local/experiments/E017/physics-camera-coast-001",
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/camera/candidates/coast-eight-frame-local.fm2",
+        "start_frame": 6700,
+        "end_frame": 8000,
+        "hashes": {
+          "movie": "d3e405c87347c47e5e7990ac8bdb62998afc6c591395a5d1b4cd68a536de4bc8",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+          "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/camera/candidates/coast-eight-frame-local.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "d7c021b984fcc33cafcf81a272e3b7a7c27f1a60c870bf4c51bb973eac2f3953",
+        "internal_victory": null,
+        "hooks_sha256": "b67f0a1ce719d7ee5b0f6fc8871108dfac3781168bc4e7044ec1746ff617d3a7",
+        "screenshots_sha256": {}
+      },
+      "measured": {
+        "warp_ready": 7239,
+        "world8_1_ready": 7933,
+        "first_speed40_after6817": 6826,
+        "x_at6843": 558.9375
+      }
+    },
+    {
+      "local_run": "local/experiments/E017/physics-camera-nine-001",
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-local.fm2",
+        "start_frame": 6700,
+        "end_frame": 8000,
+        "hashes": {
+          "movie": "6550aed18e37b3edd61326edebd36cd5212c7ce662443a80a0624e4690020695",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+          "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-local.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "d421d47cc89321e156abde1366e535e8573a5f32b6ef391ea6dea97b5a4f4b2d",
+        "internal_victory": null,
+        "hooks_sha256": "b67f0a1ce719d7ee5b0f6fc8871108dfac3781168bc4e7044ec1746ff617d3a7",
+        "screenshots_sha256": {}
+      },
+      "measured": {
+        "warp_ready": 7238,
+        "world8_1_ready": 7933,
+        "first_speed40_after6817": 6826,
+        "x_at6843": 558.9375
+      }
+    }
+  ],
+  "full_run": {
+    "local_run": "local/experiments/E017/fceux-camera-full-001",
+    "measurement": {
+      "status": "complete",
+      "movie": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-local.fm2",
+      "input_rows": 17868,
+      "last_active_row": 17849,
+      "hashes": {
+        "movie": "6550aed18e37b3edd61326edebd36cd5212c7ce662443a80a0624e4690020695",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "6d9871aaf122bff46c11a7533e473ab40eb470b2d04f9c08ab6a596bbf0adfc0",
+        "driver": "51d8271b7f94a5de58e4eee326cdee414dafa9850e140dfb92ce66ca5da9bb8d"
+      },
+      "source": {
+        "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+        "dirty": true
+      },
+      "settings": {
+        "PAL": 0,
+        "NewPPU": 0
+      },
+      "command": [
+        "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+        "--sound",
+        "0",
+        "--pal",
+        "0",
+        "--newppu",
+        "0",
+        "--no-config",
+        "1",
+        "--playmov",
+        "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-local.fm2",
+        "--loadlua",
+        "/Users/andrewruba/code/smb1-tas/scripts/measure_timing.lua",
+        "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+      ],
+      "events": {
+        "lua_start": 0,
+        "axe_handler": 17867,
+        "victory_transition": 17867,
+        "late_ending": 18757
+      },
+      "full_completion": true,
+      "underwater_ready_frame": 16719,
+      "published_convention_frame": 17868,
+      "note": "Published convention is the first display frame after the axe trigger. Check captured images; raw counters and input length are separate.",
+      "trace_sha256": "5121aba3072d5e326afa2443ae20b356ee6f1d23d388459f9ef9313e2dc01a5e",
+      "wall_seconds": 9.807
+    },
+    "screenshots_sha256": {
+      "frame-17865.png": "0cc0820771392c8e2622613895876302c55893f6358c286a7a89a1f1b9d2a1c3",
+      "frame-17866.png": "993fcb8f888b05b0c7f1627dbbc05ecf59ed0eef5af2bae2470f40d58bac47bd",
+      "frame-17867.png": "838caf5463949eb4fb9b48f98bc37a5b76634d4c2ba43dafe3ddf044e214d62c",
+      "frame-17868.png": "fa7e9dad33e305aa9fafd4735830eaf7bfe9034d9d97b2ee04de4f3cf0ff40dc",
+      "frame-17869.png": "e34857dba95bfd72dc310c8887392b2c7c5c31fa4115d38454a5f8b606078f1a",
+      "frame-17870.png": "e34857dba95bfd72dc310c8887392b2c7c5c31fa4115d38454a5f8b606078f1a"
+    },
+    "visual_check": "Viewed17867/17868/17869: sprites disappear17868 and return17869, matching E001 timing convention."
+  }
+}

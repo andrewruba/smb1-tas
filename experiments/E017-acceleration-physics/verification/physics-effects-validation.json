@@ -1,0 +1,103 @@
+{
+  "note": "Original-start read-only FCEUX physics checks. These are local state/position effects, not completed route or record gains.",
+  "runs": [
+    {
+      "local_run": "local/experiments/E017/physics-transfer-coast-001",
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/transfer/candidates/coast-force-lead.fm2",
+        "start_frame": 3508,
+        "end_frame": 3643,
+        "hashes": {
+          "movie": "9c2ddfd485f8c63e7b006cc9b78d3772e8d2244318e927bae23e9c5f1c5015d2",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+          "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/transfer/candidates/coast-force-lead.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "eb4b1bac77a5f7e26bad05f47014ac68daea81b3da7df46b67307ef8b3bdc13b",
+        "internal_victory": null,
+        "hooks_sha256": "b6979eb0c24f73788ec5791d5e4ecb113549e61339f4adc08fd96fbe018c6a27",
+        "screenshots_sha256": {}
+      },
+      "measured": {
+        "identical_position_and_camera_through": 3548,
+        "force_after3517": 200,
+        "baseline_force_after3517": 196,
+        "x_lead_after3609": 1.9375,
+        "camera_delta_after3609": -2,
+        "completed_section": false
+      }
+    },
+    {
+      "local_run": "local/experiments/E017/physics-startup-force-001",
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/startup/candidates/landing-right-half-pixel-loss.fm2",
+        "start_frame": 17589,
+        "end_frame": 17626,
+        "hashes": {
+          "movie": "75b1bcca935d8e43fa657b0a9c404c175ef26cbb7c36dab0f29d994d9ac3ecb1",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+          "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/startup/candidates/landing-right-half-pixel-loss.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "af92e662a7b33503e740a5e112cda78facd270335379dbb19473400e83396fec",
+        "internal_victory": null,
+        "hooks_sha256": "a80c080ee31ffba67648d5f8a56f42edb6855d84fff67a8b729fed7235485983",
+        "screenshots_sha256": {}
+      },
+      "measured": {
+        "force_after17611": 32,
+        "baseline_force_after17611": 240,
+        "boost_speed_after17612": 25,
+        "baseline_boost_speed": 26,
+        "x_delta_after17626": -0.5,
+        "first_speed40": 17622,
+        "baseline_first_speed40": 17621,
+        "completed_section": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,1274 @@
+{
+  "root_independent_fceux": {
+    "local_run": "local/experiments/E017/fceux-camera-full-001",
+    "measurement_sha256": "b0e8ffc6fb371f899c23b9dc32c4712a97fdf37934803fc1f79cc816fe040dae",
+    "measurement": {
+      "status": "complete",
+      "movie": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-local.fm2",
+      "input_rows": 17868,
+      "last_active_row": 17849,
+      "hashes": {
+        "movie": "6550aed18e37b3edd61326edebd36cd5212c7ce662443a80a0624e4690020695",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "6d9871aaf122bff46c11a7533e473ab40eb470b2d04f9c08ab6a596bbf0adfc0",
+        "driver": "51d8271b7f94a5de58e4eee326cdee414dafa9850e140dfb92ce66ca5da9bb8d"
+      },
+      "source": {
+        "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+        "dirty": true
+      },
+      "settings": {
+        "PAL": 0,
+        "NewPPU": 0
+      },
+      "command": [
+        "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+        "--sound",
+        "0",
+        "--pal",
+        "0",
+        "--newppu",
+        "0",
+        "--no-config",
+        "1",
+        "--playmov",
+        "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-local.fm2",
+        "--loadlua",
+        "/Users/andrewruba/code/smb1-tas/scripts/measure_timing.lua",
+        "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+      ],
+      "events": {
+        "lua_start": 0,
+        "axe_handler": 17867,
+        "victory_transition": 17867,
+        "late_ending": 18757
+      },
+      "full_completion": true,
+      "underwater_ready_frame": 16719,
+      "published_convention_frame": 17868,
+      "note": "Published convention is the first display frame after the axe trigger. Check captured images; raw counters and input length are separate.",
+      "trace_sha256": "5121aba3072d5e326afa2443ae20b356ee6f1d23d388459f9ef9313e2dc01a5e",
+      "wall_seconds": 9.807
+    },
+    "observed_events": {
+      "warp_area_ready": 7238,
+      "world8_1_ready": 7933
+    },
+    "verification_files_sha256": {
+      "experiments/E017-acceleration-physics/verification/camera-validation.json": "9495a07b55900e7f6278f7421a4dd9a7f38d21a2f8493282d121176dd45f04b0",
+      "experiments/E017-acceleration-physics/verification/camera-checkpoints.csv": "d94adb22d3446da85721629cd63d3a830b9714ba109f86310b653811498af8dc",
+      "experiments/E017-acceleration-physics/verification/camera_archive.py": "13f692f2337dad8edecc9df0679c2d2b6069e2279381f0e8ccc181203837e864"
+    },
+    "visual_check": "Viewed17867/17868/17869: sprites disappear17868 and return17869, matching E001 timing convention.",
+    "note": "Root original-start pinned FCEUX full replay; measured local improvement and calibrated full-run tie."
+  },
+  "explicit_entries": 7872,
+  "distinct_movie_hashes": 7754,
+  "harness_runs": 17,
+  "runs": [
+    {
+      "name": "camera-coast-001",
+      "entries": 801,
+      "source": {
+        "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "f1cc0b4e37077b2bcd62cbf2a2627e7e0052f433b8d4582f01aad2f1b6f4d4ce",
+        "config": "c6fe4413bab0de4ddd671a1e0b920391bbccb34eefd852eab7e0207de0ea0589",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "b0346d0fe5ba0aa47a66c02df96edaba532a11f83a048b415fdb8a7f10a4d0c4",
+      "results_sha256": "4a312098e8ab4d81cdf4fd929f61e661003dd7a0d51f71101fbffb9bffc9961b",
+      "config_reproduction": "exact",
+      "no_op_control": "passed",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E017/camera-coast-001",
+        "source_run_sha256": "b0346d0fe5ba0aa47a66c02df96edaba532a11f83a048b415fdb8a7f10a4d0c4",
+        "job_sha256": "30186ca8c01790f33ca79277abf0fb8163070fad2ae21b21d8381227ff4d6c7f",
+        "driver_sha256": "51a300a1e097ed0762581c97d28e6728dd97044a1051142da3b86ab74362e9b1",
+        "worker_sha256": "b39b5ef9a6c3bd6f49cdb93bf9a5fc66d21d1ccd2f82f57ee069e5b15633561e",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "end_frame": 7300,
+        "outputs_sha256": {
+          "summary.csv": "a6adedefbff23a55ea51c6cb87732e05249ad1bff3eec5df6d007f32ee088532",
+          "checkpoints.csv": "007416432c915481bbc06253b1dccff770e10debbb19229cdb1cac76b1553c34"
+        },
+        "note": "Read-only exact input replay to diagnostic horizon; initial RAM/counter restoration and full baseline trace/RAM repeat pass. No new trials or memory writes."
+      }
+    },
+    {
+      "name": "camera-coast-002",
+      "entries": 801,
+      "source": {
+        "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "f1cc0b4e37077b2bcd62cbf2a2627e7e0052f433b8d4582f01aad2f1b6f4d4ce",
+        "config": "73ce109a1676f82bb8002d3abc7913e62933a54cddb6a2d0dafb68f6704a7bd3",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "967d39c641922d3f46e65ef66719d1f1e72bb60d3dc1e1b38a01f24b54bb43ea",
+      "results_sha256": "911b244230f848d8a38022cb369c28acf03175c6c5edef929b0e20d86f5de5b0",
+      "config_reproduction": "exact",
+      "no_op_control": "passed",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E017/camera-coast-002",
+        "source_run_sha256": "967d39c641922d3f46e65ef66719d1f1e72bb60d3dc1e1b38a01f24b54bb43ea",
+        "job_sha256": "0ff8229e46579764e14b8c6edfe975f730796b1186a14996122c83160c194a97",
+        "driver_sha256": "51a300a1e097ed0762581c97d28e6728dd97044a1051142da3b86ab74362e9b1",
+        "worker_sha256": "b39b5ef9a6c3bd6f49cdb93bf9a5fc66d21d1ccd2f82f57ee069e5b15633561e",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "end_frame": 7300,
+        "outputs_sha256": {
+          "summary.csv": "bf48e2603480f3c130e110e78c73eb6d495d657b128b218b390d8e84f8c6d965",
+          "checkpoints.csv": "9f9066cae1de57f92b0744cf9d41a259b603f6ca7dd552efc8bd57908cc6512b"
+        },
+        "note": "Read-only exact input replay to diagnostic horizon; initial RAM/counter restoration and full baseline trace/RAM repeat pass. No new trials or memory writes."
+      }
+    },
+    {
+      "name": "camera-coast-003",
+      "entries": 801,
+      "source": {
+        "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "f1cc0b4e37077b2bcd62cbf2a2627e7e0052f433b8d4582f01aad2f1b6f4d4ce",
+        "config": "4adea30c970e61730abbb6b6f0e76c45b3a6231e3db84f0a637c34a6b5025cfb",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "34313eb34450c4ef8fd1915187c638f005258014b49d5e7af8a5e3f0fea6af94",
+      "results_sha256": "ec7760fc12f90bd7154d50b508c13d27ee1bfa6be9c81fdcdc4766d10c30e08e",
+      "config_reproduction": "exact",
+      "no_op_control": "passed",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E017/camera-coast-003",
+        "source_run_sha256": "34313eb34450c4ef8fd1915187c638f005258014b49d5e7af8a5e3f0fea6af94",
+        "job_sha256": "87b399746f8520119790e513b12a471640c1b9bd45ef17c4289b847d42c09b74",
+        "driver_sha256": "51a300a1e097ed0762581c97d28e6728dd97044a1051142da3b86ab74362e9b1",
+        "worker_sha256": "b39b5ef9a6c3bd6f49cdb93bf9a5fc66d21d1ccd2f82f57ee069e5b15633561e",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "end_frame": 7300,
+        "outputs_sha256": {
+          "summary.csv": "0ce0918ed2fc154fa97e25a58d5e31482cdde07669fa880ec9069c5c7c31ac99",
+          "checkpoints.csv": "8a003d1d8abf7160b35c4531525282cc26d2cad8cbeb14b9a0896ba1b2a3d114"
+        },
+        "note": "Read-only exact input replay to diagnostic horizon; initial RAM/counter restoration and full baseline trace/RAM repeat pass. No new trials or memory writes."
+      }
+    },
+    {
+      "name": "camera-coast-004",
+      "entries": 801,
+      "source": {
+        "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "f1cc0b4e37077b2bcd62cbf2a2627e7e0052f433b8d4582f01aad2f1b6f4d4ce",
+        "config": "211eed4e560dfbb75acd89cdc0610f32a7e86ed6cb365ca2bf3ddca336507c6a",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "7a489e9a9d187e31b71c42c84318fd3bcb613896fc70203f49cdd33bb92eae46",
+      "results_sha256": "6656e1d002b00445d44fb4fc316774fd091b915757beafe9e092efb98fc91d18",
+      "config_reproduction": "exact",
+      "no_op_control": "passed",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E017/camera-coast-004",
+        "source_run_sha256": "7a489e9a9d187e31b71c42c84318fd3bcb613896fc70203f49cdd33bb92eae46",
+        "job_sha256": "a2aa091f83ee275c3995c79e14bb70577631a65733c29750ef3bf2cd823584c2",
+        "driver_sha256": "51a300a1e097ed0762581c97d28e6728dd97044a1051142da3b86ab74362e9b1",
+        "worker_sha256": "b39b5ef9a6c3bd6f49cdb93bf9a5fc66d21d1ccd2f82f57ee069e5b15633561e",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "end_frame": 7300,
+        "outputs_sha256": {
+          "summary.csv": "745d30fcf854bc31f2486b4cf43cf0bdcffc69d3cb2f4a997e94b4f90131c78c",
+          "checkpoints.csv": "72d49f18f9967bad81ab6d513298200d1d96f9cd476f0c256a7ac363a670b750"
+        },
+        "note": "Read-only exact input replay to diagnostic horizon; initial RAM/counter restoration and full baseline trace/RAM repeat pass. No new trials or memory writes."
+      }
+    },
+    {
+      "name": "camera-continue-fast-001",
+      "entries": 6,
+      "source": {
+        "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "515fd8c3a2e54d98acc071031e758d4d6f8721da35d6414c63d265fdc8aa1474",
+        "config": "cff4f41bf45c1e268b7cc844b69b33207791d5db262be41d2385375b18797866",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "91135ca860a202edf9212ee1ec817ba8eec39dcdffc7464f7db4971c349c9f68",
+      "results_sha256": "4457b86e531e50d2148be92842689bd2ad9d3e6fa79d1431cef2717c4962b532",
+      "config_reproduction": "exact",
+      "no_op_control": "passed",
+      "observer": null
+    },
+    {
+      "name": "camera-continue-top-001",
+      "entries": 6,
+      "source": {
+        "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "c71812bafcd5e79428c1da5ef6f301c6374dc77555b6d99aac7d2accf1d649f4",
+        "config": "cff4f41bf45c1e268b7cc844b69b33207791d5db262be41d2385375b18797866",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "0b7f9fdf065536d058a12d1323f254c2b1a89f18e2fa0ab1fc0ba327bde9c477",
+      "results_sha256": "d4206feff8db83c050d3577caf9a45ea05de985d8a931726f3870ebb2e8597d9",
+      "config_reproduction": "exact",
+      "no_op_control": "passed",
+      "observer": null
+    },
+    {
+      "name": "camera-fast-001",
+      "entries": 217,
+      "source": {
+        "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "ebbef30667f3dee81bdfa7e1f12edac39b5fcd39c318b6d4468b9b00ea2ce218",
+        "config": "b81151e3e5e8ea5b831ba8ebee59b95d0a47f3bbae66ebf25745fb564ecdfae8",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "3e61012baac3b1cdb50530607e0b6e5caf3d7cd6301ba26993823b4fda33425b",
+      "results_sha256": "fcaacb337dfbfc02703043bafc7023069354deff33fcf82fce785b4a6f184ce6",
+      "config_reproduction": "exact",
+      "no_op_control": "passed",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E017/camera-fast-001",
+        "source_run_sha256": "3e61012baac3b1cdb50530607e0b6e5caf3d7cd6301ba26993823b4fda33425b",
+        "job_sha256": "6b183450fbde1075cc766fc382ff98540b8c46a99a025fbceabe0eaaadb1df2e",
+        "driver_sha256": "51a300a1e097ed0762581c97d28e6728dd97044a1051142da3b86ab74362e9b1",
+        "worker_sha256": "b39b5ef9a6c3bd6f49cdb93bf9a5fc66d21d1ccd2f82f57ee069e5b15633561e",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "end_frame": 6843,
+        "outputs_sha256": {
+          "summary.csv": "3262e49f9b038a05b73e041b3bd1265d9295dfed8f57af3db127e6580d3fcfeb",
+          "checkpoints.csv": "58110fa3b8f4c3dbafc8b8e6d46b0fe7d5f0f3221c10d024a886d16f36d75020"
+        },
+        "note": "Read-only exact input replay to diagnostic horizon; initial RAM/counter restoration and full baseline trace/RAM repeat pass. No new trials or memory writes."
+      }
+    },
+    {
+      "name": "camera-final-warp-001",
+      "entries": 13,
+      "source": {
+        "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "6550aed18e37b3edd61326edebd36cd5212c7ce662443a80a0624e4690020695",
+        "config": "ae108c9a00ad2318658ed4a72a55c0f0d795f6cf4f09c4e4cf5ad64ec3e25e52",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "c12cc1c431a5e339d28db9cc39c733ff12fe36e62136e7415ecbf3d03654a616",
+      "results_sha256": "1895836b254091706f9fe5e8bb2da37c9a845fab1c0494525c0e4c350987546b",
+      "config_reproduction": "exact",
+      "no_op_control": "passed",
+      "observer": null
+    },
+    {
+      "name": "camera-jump-001",
+      "entries": 12,
+      "source": {
+        "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "d3e405c87347c47e5e7990ac8bdb62998afc6c591395a5d1b4cd68a536de4bc8",
+        "config": "91244f25493cfc6dcf80e7693e6f05131b1bd6c079f01ea11ce17ffdfc7c0b78",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "b3d5c6f30e370b5a20928b9319c8a1aa53e99b28da49b10da60beb5b2b39ebf5",
+      "results_sha256": "d4fe19c3a0e68eaba1aa36c9f30d8748fb85d998859841690a91714e18b9cb42",
+      "config_reproduction": "exact",
+      "no_op_control": "passed",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E017/camera-jump-001",
+        "source_run_sha256": "b3d5c6f30e370b5a20928b9319c8a1aa53e99b28da49b10da60beb5b2b39ebf5",
+        "job_sha256": "0a827d2354c5ad25bf42bc545955963697458fcd159532a8a4789abb90bfa511",
+        "driver_sha256": "51a300a1e097ed0762581c97d28e6728dd97044a1051142da3b86ab74362e9b1",
+        "worker_sha256": "b39b5ef9a6c3bd6f49cdb93bf9a5fc66d21d1ccd2f82f57ee069e5b15633561e",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "end_frame": 7300,
+        "outputs_sha256": {
+          "summary.csv": "6bced0496c8a5b678c0521615088d8196306c98f2a9a1648891d85dc530fc6f7",
+          "checkpoints.csv": "192638ea9f7a550b630a459bd07b5f4b81fad1ea61b2f716b731af69b96d43b7"
+        },
+        "note": "Read-only exact input replay to diagnostic horizon; initial RAM/counter restoration and full baseline trace/RAM repeat pass. No new trials or memory writes."
+      }
+    },
+    {
+      "name": "camera-low-001",
+      "entries": 801,
+      "source": {
+        "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "d3e405c87347c47e5e7990ac8bdb62998afc6c591395a5d1b4cd68a536de4bc8",
+        "config": "0ea6cfa60e88c721953a5238ed1c7af0a5a387aaaa598dfa6663ebb883f272c0",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "79ed74f9fafc8f478e3ac41fec749bfdc0f82e4cd9c4d40fd11428d0f0f55c17",
+      "results_sha256": "4f2653d6b43cff5f5f1b77449113d5418d9848ac5ab854f4aa59a86d6ad440d0",
+      "config_reproduction": "exact",
+      "no_op_control": "passed",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E017/camera-low-001",
+        "source_run_sha256": "79ed74f9fafc8f478e3ac41fec749bfdc0f82e4cd9c4d40fd11428d0f0f55c17",
+        "job_sha256": "a45a0cdb83175b3a7054419b25c5958dfcdba1f1a3552fbf22d48966dd72def0",
+        "driver_sha256": "51a300a1e097ed0762581c97d28e6728dd97044a1051142da3b86ab74362e9b1",
+        "worker_sha256": "b39b5ef9a6c3bd6f49cdb93bf9a5fc66d21d1ccd2f82f57ee069e5b15633561e",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "end_frame": 7300,
+        "outputs_sha256": {
+          "summary.csv": "0bc5b2a52229975a1552e5224132ba6a9c06d19a5d3edf28863c680df8b9cd01",
+          "checkpoints.csv": "f8943835af7632af31f6a15d06907407f16e1f55e67cd1985fa0247ea95e13de"
+        },
+        "note": "Read-only exact input replay to diagnostic horizon; initial RAM/counter restoration and full baseline trace/RAM repeat pass. No new trials or memory writes."
+      }
+    },
+    {
+      "name": "camera-low-002",
+      "entries": 801,
+      "source": {
+        "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "d3e405c87347c47e5e7990ac8bdb62998afc6c591395a5d1b4cd68a536de4bc8",
+        "config": "4fd8712b68880886e9233933072fd2cf4478cc61675d924464f474e54acbf2de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "07f4b11bb5c1d2810216fa2a562c1fc934b0a192e92ce819ca29404d3e0fb929",
+      "results_sha256": "1336406af24c1b91d55c331ab20c2569c34cf79ebdd19269ab892a6148355056",
+      "config_reproduction": "exact",
+      "no_op_control": "passed",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E017/camera-low-002",
+        "source_run_sha256": "07f4b11bb5c1d2810216fa2a562c1fc934b0a192e92ce819ca29404d3e0fb929",
+        "job_sha256": "eb0483c8eb0b728bf63d1575f69437d0074c4d08a50d21a57fdb8ae989bb2cbe",
+        "driver_sha256": "51a300a1e097ed0762581c97d28e6728dd97044a1051142da3b86ab74362e9b1",
+        "worker_sha256": "b39b5ef9a6c3bd6f49cdb93bf9a5fc66d21d1ccd2f82f57ee069e5b15633561e",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "end_frame": 7300,
+        "outputs_sha256": {
+          "summary.csv": "1f136165b3bbfdfee6936f82d00c47b4b109daf73e8c0eeca0b8d629dad8ad52",
+          "checkpoints.csv": "2bd790e3838d8818b07bb81d571caa54ac891af805c97aef12cf498346d139f1"
+        },
+        "note": "Read-only exact input replay to diagnostic horizon; initial RAM/counter restoration and full baseline trace/RAM repeat pass. No new trials or memory writes."
+      }
+    },
+    {
+      "name": "camera-low-003",
+      "entries": 801,
+      "source": {
+        "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "d3e405c87347c47e5e7990ac8bdb62998afc6c591395a5d1b4cd68a536de4bc8",
+        "config": "8e19bc27e14c438e229098c7a73129f9449401770ae4bce2449529ec785f5864",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "f600b1762125ca75c955729db2fef192f26a9182b6ee48833b9875e5f25819b8",
+      "results_sha256": "33a5e83d7716bfef5f3968d1d6f4749e6a435f0675f39f4d085d5189966f44bc",
+      "config_reproduction": "exact",
+      "no_op_control": "passed",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E017/camera-low-003",
+        "source_run_sha256": "f600b1762125ca75c955729db2fef192f26a9182b6ee48833b9875e5f25819b8",
+        "job_sha256": "3bbd4ab57a4bd1be72e75f138d1a0aafcc3e546e24708e10bc2dcf576a740890",
+        "driver_sha256": "51a300a1e097ed0762581c97d28e6728dd97044a1051142da3b86ab74362e9b1",
+        "worker_sha256": "b39b5ef9a6c3bd6f49cdb93bf9a5fc66d21d1ccd2f82f57ee069e5b15633561e",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "end_frame": 7300,
+        "outputs_sha256": {
+          "summary.csv": "d575746b171b82081a928da245278c5e30c80875076d3142dfcd17080a99cd40",
+          "checkpoints.csv": "50fca1cf17b127edc3acc66c9d1157f4f58a5c8f1adc2b95d500bb9f95e5c1a3"
+        },
+        "note": "Read-only exact input replay to diagnostic horizon; initial RAM/counter restoration and full baseline trace/RAM repeat pass. No new trials or memory writes."
+      }
+    },
+    {
+      "name": "camera-low-004",
+      "entries": 801,
+      "source": {
+        "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "d3e405c87347c47e5e7990ac8bdb62998afc6c591395a5d1b4cd68a536de4bc8",
+        "config": "f9a273d3560d926eff7a9c3acdaed47af4940a9371ae7d2effea1e4817d1ac62",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "fdfc6fb27949966ed70a126fa1f58b13f2d0f2f06410e10df9da891ff601cea8",
+      "results_sha256": "6917c7b40ddcb4a1520205155c934d9f593e71d718208ebdba9b91f505421ac9",
+      "config_reproduction": "exact",
+      "no_op_control": "passed",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E017/camera-low-004",
+        "source_run_sha256": "fdfc6fb27949966ed70a126fa1f58b13f2d0f2f06410e10df9da891ff601cea8",
+        "job_sha256": "87e8c1670b56581bf0e0b21a3ebf7cce67658828d62de64ae822ce5c3900cff7",
+        "driver_sha256": "51a300a1e097ed0762581c97d28e6728dd97044a1051142da3b86ab74362e9b1",
+        "worker_sha256": "b39b5ef9a6c3bd6f49cdb93bf9a5fc66d21d1ccd2f82f57ee069e5b15633561e",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "end_frame": 7300,
+        "outputs_sha256": {
+          "summary.csv": "3e27e22c7537d71e4b338f3387de94fcdfb86390a8d7d50e6335b20f13247fa1",
+          "checkpoints.csv": "c7bb90a000e1ba471356e2365255e21feaa18216510b6017f581c3ee0f4e4df6"
+        },
+        "note": "Read-only exact input replay to diagnostic horizon; initial RAM/counter restoration and full baseline trace/RAM repeat pass. No new trials or memory writes."
+      }
+    },
+    {
+      "name": "camera-pipe-fast-001",
+      "entries": 491,
+      "source": {
+        "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "f1cc0b4e37077b2bcd62cbf2a2627e7e0052f433b8d4582f01aad2f1b6f4d4ce",
+        "config": "49548313b980a91372fe3f3f7e9c4261c345155ee7af2f65829b0108ab7af3cd",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "f5d0f5be0ba947a76e4436e3bba3c06e6217055c61ef07bc198bbd7a33bd0bcf",
+      "results_sha256": "f2d2f2e23e19e7ed869c7297037e22df5f511d9196721a7d79ee5feccb0ce5b9",
+      "config_reproduction": "exact",
+      "no_op_control": "passed",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E017/camera-pipe-fast-001",
+        "source_run_sha256": "f5d0f5be0ba947a76e4436e3bba3c06e6217055c61ef07bc198bbd7a33bd0bcf",
+        "job_sha256": "17265b52d55de30ad965c36485f0173769cabf40fc6bbbb8a179c8ed0ccf56e9",
+        "driver_sha256": "51a300a1e097ed0762581c97d28e6728dd97044a1051142da3b86ab74362e9b1",
+        "worker_sha256": "b39b5ef9a6c3bd6f49cdb93bf9a5fc66d21d1ccd2f82f57ee069e5b15633561e",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "end_frame": 7300,
+        "outputs_sha256": {
+          "summary.csv": "851998121b0c0e5c863fe148ce56191306ecbac81457eb705e7b6152dbae9737",
+          "checkpoints.csv": "ca01671c23b0439c2d95ab76f6860b06515b81149b604ff439812abd42d8c83f"
+        },
+        "note": "Read-only exact input replay to diagnostic horizon; initial RAM/counter restoration and full baseline trace/RAM repeat pass. No new trials or memory writes."
+      }
+    },
+    {
+      "name": "camera-pipe-top-001",
+      "entries": 491,
+      "source": {
+        "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "7aa8bd2a6ac14d4007dd9daea4a31890c97c6242de89af492622132084e32a93",
+        "config": "49548313b980a91372fe3f3f7e9c4261c345155ee7af2f65829b0108ab7af3cd",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "66081f4580a7c50cfca0769faa69efac34e85f617fe5bb4b1c2fbe43ae67bf35",
+      "results_sha256": "cd23108d2997ede0b7e19f806518cb0cb8f6ced9d69faddd57f3d4a01f9b1172",
+      "config_reproduction": "exact",
+      "no_op_control": "passed",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E017/camera-pipe-top-001",
+        "source_run_sha256": "66081f4580a7c50cfca0769faa69efac34e85f617fe5bb4b1c2fbe43ae67bf35",
+        "job_sha256": "4667960d63643ddbcc90809dd02fa1b67ff07aeb056fa7a5df502040450e2073",
+        "driver_sha256": "51a300a1e097ed0762581c97d28e6728dd97044a1051142da3b86ab74362e9b1",
+        "worker_sha256": "b39b5ef9a6c3bd6f49cdb93bf9a5fc66d21d1ccd2f82f57ee069e5b15633561e",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "end_frame": 7300,
+        "outputs_sha256": {
+          "summary.csv": "851998121b0c0e5c863fe148ce56191306ecbac81457eb705e7b6152dbae9737",
+          "checkpoints.csv": "6cbc900dc6ee2265fee31ee047de3c27189e7bbff4244540bbae23b4b3c2aae4"
+        },
+        "note": "Read-only exact input replay to diagnostic horizon; initial RAM/counter restoration and full baseline trace/RAM repeat pass. No new trials or memory writes."
+      }
+    },
+    {
+      "name": "camera-top-001",
+      "entries": 217,
+      "source": {
+        "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "aed5180ce71abff6821f486e744a179df40cc44e9b6365571597132d685e81ef",
+        "config": "b81151e3e5e8ea5b831ba8ebee59b95d0a47f3bbae66ebf25745fb564ecdfae8",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "bb43a16153896d368b3dea4ea23d9f34ec7fa38cd8a4a958a1091b16e90dc46e",
+      "results_sha256": "d8c969fe44bf068407be68d73725ca91436f8670c861ef0992ed8371f5655804",
+      "config_reproduction": "exact",
+      "no_op_control": "passed",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E017/camera-top-001",
+        "source_run_sha256": "bb43a16153896d368b3dea4ea23d9f34ec7fa38cd8a4a958a1091b16e90dc46e",
+        "job_sha256": "7ef9746314dc888705a2f55758877bca7cd4c9896ff46754c96f4686e6f25ff0",
+        "driver_sha256": "51a300a1e097ed0762581c97d28e6728dd97044a1051142da3b86ab74362e9b1",
+        "worker_sha256": "b39b5ef9a6c3bd6f49cdb93bf9a5fc66d21d1ccd2f82f57ee069e5b15633561e",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "end_frame": 6843,
+        "outputs_sha256": {
+          "summary.csv": "82f7090bb9535a064874be43db9e25ffc420b233dbf17688598ac392979cdd39",
+          "checkpoints.csv": "5a18c1e46a9f84fd7d1bbf9e9ed2dc5677b82b58e6303b00cd179b9654a653ca"
+        },
+        "note": "Read-only exact input replay to diagnostic horizon; initial RAM/counter restoration and full baseline trace/RAM repeat pass. No new trials or memory writes."
+      }
+    },
+    {
+      "name": "camera-warp-001",
+      "entries": 11,
+      "source": {
+        "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "d3e405c87347c47e5e7990ac8bdb62998afc6c591395a5d1b4cd68a536de4bc8",
+        "config": "3492ba2f2ee08cb5f5138fe9c498ce2beedcb85ac0fa129c2ea107ff0f65eff8",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "6f7ee89c0e5ba77f1ab844e33a6708c46a709c74ff93a373fe4d3cb3c7f41073",
+      "results_sha256": "510cfdbea4ae5e597c933988f3ce06cb26206ebb97f5ed111b6abc6bfebd26ca",
+      "config_reproduction": "exact",
+      "no_op_control": "passed",
+      "observer": null
+    }
+  ],
+  "selected": {
+    "candidates/middle-repaired-fast.fm2": [
+      {
+        "batch": "camera-coast-001",
+        "trial_id": "noop",
+        "row": {
+          "batch": "camera-coast-001",
+          "trial_id": "noop",
+          "movie_sha256": "f1cc0b4e37077b2bcd62cbf2a2627e7e0052f433b8d4582f01aad2f1b6f4d4ce",
+          "target_frame": "",
+          "first40": "7110",
+          "warp_ready": "",
+          "pipe_entry": 7164,
+          "pipe_x": 1350.5625,
+          "pipe_camera": 1218,
+          "pipe_scroll": "1",
+          "pipe_pointer": "66",
+          "x6843": "",
+          "y6843": "",
+          "offset6843": ""
+        }
+      },
+      {
+        "batch": "camera-coast-002",
+        "trial_id": "noop",
+        "row": {
+          "batch": "camera-coast-002",
+          "trial_id": "noop",
+          "movie_sha256": "f1cc0b4e37077b2bcd62cbf2a2627e7e0052f433b8d4582f01aad2f1b6f4d4ce",
+          "target_frame": "",
+          "first40": "7110",
+          "warp_ready": "",
+          "pipe_entry": 7164,
+          "pipe_x": 1350.5625,
+          "pipe_camera": 1218,
+          "pipe_scroll": "1",
+          "pipe_pointer": "66",
+          "x6843": "",
+          "y6843": "",
+          "offset6843": ""
+        }
+      },
+      {
+        "batch": "camera-coast-003",
+        "trial_id": "noop",
+        "row": {
+          "batch": "camera-coast-003",
+          "trial_id": "noop",
+          "movie_sha256": "f1cc0b4e37077b2bcd62cbf2a2627e7e0052f433b8d4582f01aad2f1b6f4d4ce",
+          "target_frame": "",
+          "first40": "7110",
+          "warp_ready": "",
+          "pipe_entry": 7164,
+          "pipe_x": 1350.5625,
+          "pipe_camera": 1218,
+          "pipe_scroll": "1",
+          "pipe_pointer": "66",
+          "x6843": "",
+          "y6843": "",
+          "offset6843": ""
+        }
+      },
+      {
+        "batch": "camera-coast-004",
+        "trial_id": "noop",
+        "row": {
+          "batch": "camera-coast-004",
+          "trial_id": "noop",
+          "movie_sha256": "f1cc0b4e37077b2bcd62cbf2a2627e7e0052f433b8d4582f01aad2f1b6f4d4ce",
+          "target_frame": "",
+          "first40": "7110",
+          "warp_ready": "",
+          "pipe_entry": 7164,
+          "pipe_x": 1350.5625,
+          "pipe_camera": 1218,
+          "pipe_scroll": "1",
+          "pipe_pointer": "66",
+          "x6843": "",
+          "y6843": "",
+          "offset6843": ""
+        }
+      },
+      {
+        "batch": "camera-continue-fast-001",
+        "trial_id": "shift1",
+        "row": {
+          "batch": "camera-continue-fast-001",
+          "trial_id": "shift1",
+          "movie_sha256": "f1cc0b4e37077b2bcd62cbf2a2627e7e0052f433b8d4582f01aad2f1b6f4d4ce",
+          "target_frame": "",
+          "first40": "",
+          "warp_ready": "",
+          "pipe_entry": "",
+          "pipe_x": "",
+          "pipe_camera": "",
+          "pipe_scroll": "",
+          "pipe_pointer": "",
+          "x6843": "",
+          "y6843": "",
+          "offset6843": ""
+        }
+      },
+      {
+        "batch": "camera-pipe-fast-001",
+        "trial_id": "noop",
+        "row": {
+          "batch": "camera-pipe-fast-001",
+          "trial_id": "noop",
+          "movie_sha256": "f1cc0b4e37077b2bcd62cbf2a2627e7e0052f433b8d4582f01aad2f1b6f4d4ce",
+          "target_frame": "",
+          "first40": "7146",
+          "warp_ready": "",
+          "pipe_entry": 7164,
+          "pipe_x": 1350.5625,
+          "pipe_camera": 1218,
+          "pipe_scroll": "1",
+          "pipe_pointer": "66",
+          "x6843": "",
+          "y6843": "",
+          "offset6843": ""
+        }
+      }
+    ],
+    "candidates/recovery-hop-complete.fm2": [
+      {
+        "batch": "camera-coast-001",
+        "trial_id": "c0-b7149-lr7159-d7165",
+        "row": {
+          "batch": "camera-coast-001",
+          "trial_id": "c0-b7149-lr7159-d7165",
+          "movie_sha256": "da9ac7fcc2d3f6d5a3917269474d6104bf0405338efe66bc8fdef7e329c3b09e",
+          "target_frame": "7933",
+          "first40": "7110",
+          "warp_ready": 7240,
+          "pipe_entry": 7165,
+          "pipe_x": 1348.875,
+          "pipe_camera": 1216,
+          "pipe_scroll": "0",
+          "pipe_pointer": "47",
+          "x6843": "",
+          "y6843": "",
+          "offset6843": ""
+        }
+      },
+      {
+        "batch": "camera-pipe-fast-001",
+        "trial_id": "b7149-lr7159-d7165-n0",
+        "row": {
+          "batch": "camera-pipe-fast-001",
+          "trial_id": "b7149-lr7159-d7165-n0",
+          "movie_sha256": "da9ac7fcc2d3f6d5a3917269474d6104bf0405338efe66bc8fdef7e329c3b09e",
+          "target_frame": "7933",
+          "first40": "7146",
+          "warp_ready": 7240,
+          "pipe_entry": 7165,
+          "pipe_x": 1348.875,
+          "pipe_camera": 1216,
+          "pipe_scroll": "0",
+          "pipe_pointer": "47",
+          "x6843": "",
+          "y6843": "",
+          "offset6843": ""
+        }
+      }
+    ],
+    "candidates/coast-eight-frame-local.fm2": [
+      {
+        "batch": "camera-coast-001",
+        "trial_id": "c2-b7151-lr7158-d7164",
+        "row": {
+          "batch": "camera-coast-001",
+          "trial_id": "c2-b7151-lr7158-d7164",
+          "movie_sha256": "d3e405c87347c47e5e7990ac8bdb62998afc6c591395a5d1b4cd68a536de4bc8",
+          "target_frame": "7933",
+          "first40": "7110",
+          "warp_ready": 7239,
+          "pipe_entry": 7164,
+          "pipe_x": 1348.9375,
+          "pipe_camera": 1216,
+          "pipe_scroll": "0",
+          "pipe_pointer": "47",
+          "x6843": "",
+          "y6843": "",
+          "offset6843": ""
+        }
+      },
+      {
+        "batch": "camera-jump-001",
+        "trial_id": "noop",
+        "row": {
+          "batch": "camera-jump-001",
+          "trial_id": "noop",
+          "movie_sha256": "d3e405c87347c47e5e7990ac8bdb62998afc6c591395a5d1b4cd68a536de4bc8",
+          "target_frame": "7933",
+          "first40": "7105",
+          "warp_ready": 7239,
+          "pipe_entry": 7164,
+          "pipe_x": 1348.9375,
+          "pipe_camera": 1216,
+          "pipe_scroll": "0",
+          "pipe_pointer": "47",
+          "x6843": "",
+          "y6843": "",
+          "offset6843": ""
+        }
+      },
+      {
+        "batch": "camera-jump-001",
+        "trial_id": "hold23",
+        "row": {
+          "batch": "camera-jump-001",
+          "trial_id": "hold23",
+          "movie_sha256": "d3e405c87347c47e5e7990ac8bdb62998afc6c591395a5d1b4cd68a536de4bc8",
+          "target_frame": "7933",
+          "first40": "7105",
+          "warp_ready": 7239,
+          "pipe_entry": 7164,
+          "pipe_x": 1348.9375,
+          "pipe_camera": 1216,
+          "pipe_scroll": "0",
+          "pipe_pointer": "47",
+          "x6843": "",
+          "y6843": "",
+          "offset6843": ""
+        }
+      },
+      {
+        "batch": "camera-low-001",
+        "trial_id": "noop",
+        "row": {
+          "batch": "camera-low-001",
+          "trial_id": "noop",
+          "movie_sha256": "d3e405c87347c47e5e7990ac8bdb62998afc6c591395a5d1b4cd68a536de4bc8",
+          "target_frame": "7933",
+          "first40": "7105",
+          "warp_ready": 7239,
+          "pipe_entry": 7164,
+          "pipe_x": 1348.9375,
+          "pipe_camera": 1216,
+          "pipe_scroll": "0",
+          "pipe_pointer": "47",
+          "x6843": "",
+          "y6843": "",
+          "offset6843": ""
+        }
+      },
+      {
+        "batch": "camera-low-002",
+        "trial_id": "noop",
+        "row": {
+          "batch": "camera-low-002",
+          "trial_id": "noop",
+          "movie_sha256": "d3e405c87347c47e5e7990ac8bdb62998afc6c591395a5d1b4cd68a536de4bc8",
+          "target_frame": "7933",
+          "first40": "7105",
+          "warp_ready": 7239,
+          "pipe_entry": 7164,
+          "pipe_x": 1348.9375,
+          "pipe_camera": 1216,
+          "pipe_scroll": "0",
+          "pipe_pointer": "47",
+          "x6843": "",
+          "y6843": "",
+          "offset6843": ""
+        }
+      },
+      {
+        "batch": "camera-low-003",
+        "trial_id": "noop",
+        "row": {
+          "batch": "camera-low-003",
+          "trial_id": "noop",
+          "movie_sha256": "d3e405c87347c47e5e7990ac8bdb62998afc6c591395a5d1b4cd68a536de4bc8",
+          "target_frame": "7933",
+          "first40": "7105",
+          "warp_ready": 7239,
+          "pipe_entry": 7164,
+          "pipe_x": 1348.9375,
+          "pipe_camera": 1216,
+          "pipe_scroll": "0",
+          "pipe_pointer": "47",
+          "x6843": "",
+          "y6843": "",
+          "offset6843": ""
+        }
+      },
+      {
+        "batch": "camera-low-004",
+        "trial_id": "noop",
+        "row": {
+          "batch": "camera-low-004",
+          "trial_id": "noop",
+          "movie_sha256": "d3e405c87347c47e5e7990ac8bdb62998afc6c591395a5d1b4cd68a536de4bc8",
+          "target_frame": "7933",
+          "first40": "7105",
+          "warp_ready": 7239,
+          "pipe_entry": 7164,
+          "pipe_x": 1348.9375,
+          "pipe_camera": 1216,
+          "pipe_scroll": "0",
+          "pipe_pointer": "47",
+          "x6843": "",
+          "y6843": "",
+          "offset6843": ""
+        }
+      },
+      {
+        "batch": "camera-warp-001",
+        "trial_id": "noop",
+        "row": {
+          "batch": "camera-warp-001",
+          "trial_id": "noop",
+          "movie_sha256": "d3e405c87347c47e5e7990ac8bdb62998afc6c591395a5d1b4cd68a536de4bc8",
+          "target_frame": "7933",
+          "first40": "",
+          "warp_ready": "",
+          "pipe_entry": "",
+          "pipe_x": "",
+          "pipe_camera": "",
+          "pipe_scroll": "",
+          "pipe_pointer": "",
+          "x6843": "",
+          "y6843": "",
+          "offset6843": ""
+        }
+      }
+    ],
+    "candidates/recovery-hop-fast.fm2": [
+      {
+        "batch": "camera-continue-fast-001",
+        "trial_id": "noop",
+        "row": {
+          "batch": "camera-continue-fast-001",
+          "trial_id": "noop",
+          "movie_sha256": "515fd8c3a2e54d98acc071031e758d4d6f8721da35d6414c63d265fdc8aa1474",
+          "target_frame": "",
+          "first40": "",
+          "warp_ready": "",
+          "pipe_entry": "",
+          "pipe_x": "",
+          "pipe_camera": "",
+          "pipe_scroll": "",
+          "pipe_pointer": "",
+          "x6843": "",
+          "y6843": "",
+          "offset6843": ""
+        }
+      },
+      {
+        "batch": "camera-continue-fast-001",
+        "trial_id": "shift0",
+        "row": {
+          "batch": "camera-continue-fast-001",
+          "trial_id": "shift0",
+          "movie_sha256": "515fd8c3a2e54d98acc071031e758d4d6f8721da35d6414c63d265fdc8aa1474",
+          "target_frame": "",
+          "first40": "",
+          "warp_ready": "",
+          "pipe_entry": "",
+          "pipe_x": "",
+          "pipe_camera": "",
+          "pipe_scroll": "",
+          "pipe_pointer": "",
+          "x6843": "",
+          "y6843": "",
+          "offset6843": ""
+        }
+      },
+      {
+        "batch": "camera-fast-001",
+        "trial_id": "p6817-n1-L-h1",
+        "row": {
+          "batch": "camera-fast-001",
+          "trial_id": "p6817-n1-L-h1",
+          "movie_sha256": "515fd8c3a2e54d98acc071031e758d4d6f8721da35d6414c63d265fdc8aa1474",
+          "target_frame": "",
+          "first40": "6826",
+          "warp_ready": 6815,
+          "pipe_entry": "",
+          "pipe_x": "",
+          "pipe_camera": "",
+          "pipe_scroll": "",
+          "pipe_pointer": "",
+          "x6843": 558.9375,
+          "y6843": "112",
+          "offset6843": 132.9375
+        }
+      }
+    ],
+    "candidates/recovery-hop-top.fm2": [
+      {
+        "batch": "camera-continue-top-001",
+        "trial_id": "noop",
+        "row": {
+          "batch": "camera-continue-top-001",
+          "trial_id": "noop",
+          "movie_sha256": "c71812bafcd5e79428c1da5ef6f301c6374dc77555b6d99aac7d2accf1d649f4",
+          "target_frame": "",
+          "first40": "",
+          "warp_ready": "",
+          "pipe_entry": "",
+          "pipe_x": "",
+          "pipe_camera": "",
+          "pipe_scroll": "",
+          "pipe_pointer": "",
+          "x6843": "",
+          "y6843": "",
+          "offset6843": ""
+        }
+      },
+      {
+        "batch": "camera-continue-top-001",
+        "trial_id": "shift0",
+        "row": {
+          "batch": "camera-continue-top-001",
+          "trial_id": "shift0",
+          "movie_sha256": "c71812bafcd5e79428c1da5ef6f301c6374dc77555b6d99aac7d2accf1d649f4",
+          "target_frame": "",
+          "first40": "",
+          "warp_ready": "",
+          "pipe_entry": "",
+          "pipe_x": "",
+          "pipe_camera": "",
+          "pipe_scroll": "",
+          "pipe_pointer": "",
+          "x6843": "",
+          "y6843": "",
+          "offset6843": ""
+        }
+      },
+      {
+        "batch": "camera-top-001",
+        "trial_id": "p6818-n1-L-h1",
+        "row": {
+          "batch": "camera-top-001",
+          "trial_id": "p6818-n1-L-h1",
+          "movie_sha256": "c71812bafcd5e79428c1da5ef6f301c6374dc77555b6d99aac7d2accf1d649f4",
+          "target_frame": "",
+          "first40": "6827",
+          "warp_ready": 6815,
+          "pipe_entry": "",
+          "pipe_x": "",
+          "pipe_camera": "",
+          "pipe_scroll": "",
+          "pipe_pointer": "",
+          "x6843": 557.25,
+          "y6843": "112",
+          "offset6843": 132.25
+        }
+      }
+    ],
+    "candidates/middle-repaired-top.fm2": [
+      {
+        "batch": "camera-continue-top-001",
+        "trial_id": "shift1",
+        "row": {
+          "batch": "camera-continue-top-001",
+          "trial_id": "shift1",
+          "movie_sha256": "7aa8bd2a6ac14d4007dd9daea4a31890c97c6242de89af492622132084e32a93",
+          "target_frame": "",
+          "first40": "",
+          "warp_ready": "",
+          "pipe_entry": "",
+          "pipe_x": "",
+          "pipe_camera": "",
+          "pipe_scroll": "",
+          "pipe_pointer": "",
+          "x6843": "",
+          "y6843": "",
+          "offset6843": ""
+        }
+      },
+      {
+        "batch": "camera-pipe-top-001",
+        "trial_id": "noop",
+        "row": {
+          "batch": "camera-pipe-top-001",
+          "trial_id": "noop",
+          "movie_sha256": "7aa8bd2a6ac14d4007dd9daea4a31890c97c6242de89af492622132084e32a93",
+          "target_frame": "",
+          "first40": "7146",
+          "warp_ready": "",
+          "pipe_entry": 7164,
+          "pipe_x": 1349.0,
+          "pipe_camera": 1217,
+          "pipe_scroll": "1",
+          "pipe_pointer": "47",
+          "x6843": "",
+          "y6843": "",
+          "offset6843": ""
+        }
+      }
+    ],
+    "candidates/coast-nine-frame-local.fm2": [
+      {
+        "batch": "camera-final-warp-001",
+        "trial_id": "noop",
+        "row": {
+          "batch": "camera-final-warp-001",
+          "trial_id": "noop",
+          "movie_sha256": "6550aed18e37b3edd61326edebd36cd5212c7ce662443a80a0624e4690020695",
+          "target_frame": "7933",
+          "first40": "",
+          "warp_ready": "",
+          "pipe_entry": "",
+          "pipe_x": "",
+          "pipe_camera": "",
+          "pipe_scroll": "",
+          "pipe_pointer": "",
+          "x6843": "",
+          "y6843": "",
+          "offset6843": ""
+        }
+      },
+      {
+        "batch": "camera-low-001",
+        "trial_id": "h18-c5-b7153-lr7157-d7163",
+        "row": {
+          "batch": "camera-low-001",
+          "trial_id": "h18-c5-b7153-lr7157-d7163",
+          "movie_sha256": "6550aed18e37b3edd61326edebd36cd5212c7ce662443a80a0624e4690020695",
+          "target_frame": "7933",
+          "first40": "7105",
+          "warp_ready": 7238,
+          "pipe_entry": 7163,
+          "pipe_x": 1348.9375,
+          "pipe_camera": 1216,
+          "pipe_scroll": "0",
+          "pipe_pointer": "47",
+          "x6843": "",
+          "y6843": "",
+          "offset6843": ""
+        }
+      }
+    ],
+    "candidates/coast-nine-frame-retimed.fm2": [
+      {
+        "batch": "camera-final-warp-001",
+        "trial_id": "earlier9",
+        "row": {
+          "batch": "camera-final-warp-001",
+          "trial_id": "earlier9",
+          "movie_sha256": "d813704d3a11cb7390bf602802cd8e031aa4c0f646188796a4c1d7f54eb1215d",
+          "target_frame": "7933",
+          "first40": "",
+          "warp_ready": "",
+          "pipe_entry": "",
+          "pipe_x": "",
+          "pipe_camera": "",
+          "pipe_scroll": "",
+          "pipe_pointer": "",
+          "x6843": "",
+          "y6843": "",
+          "offset6843": ""
+        }
+      }
+    ]
+  },
+  "retained_movie_sha256": {
+    "candidates/coast-nine-frame-retimed.fm2": "d813704d3a11cb7390bf602802cd8e031aa4c0f646188796a4c1d7f54eb1215d",
+    "candidates/middle-repaired-fast.fm2": "f1cc0b4e37077b2bcd62cbf2a2627e7e0052f433b8d4582f01aad2f1b6f4d4ce",
+    "candidates/recovery-hop-complete.fm2": "da9ac7fcc2d3f6d5a3917269474d6104bf0405338efe66bc8fdef7e329c3b09e",
+    "candidates/coast-nine-frame-local.fm2": "6550aed18e37b3edd61326edebd36cd5212c7ce662443a80a0624e4690020695",
+    "candidates/middle-repaired-top.fm2": "7aa8bd2a6ac14d4007dd9daea4a31890c97c6242de89af492622132084e32a93",
+    "candidates/recovery-hop-fast.fm2": "515fd8c3a2e54d98acc071031e758d4d6f8721da35d6414c63d265fdc8aa1474",
+    "candidates/recovery-hop-top.fm2": "c71812bafcd5e79428c1da5ef6f301c6374dc77555b6d99aac7d2accf1d649f4",
+    "candidates/coast-eight-frame-local.fm2": "d3e405c87347c47e5e7990ac8bdb62998afc6c591395a5d1b4cd68a536de4bc8"
+  },
+  "probes": [
+    {
+      "local_run": "local/experiments/E017/camera-best-probe-001",
+      "manifest": {
+        "status": "complete",
+        "movie_sha256": "6550aed18e37b3edd61326edebd36cd5212c7ce662443a80a0624e4690020695",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "67f53cf45fd77cf957ec13a7b9040cd79bbf966300eee2a954c097315c50b837",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "60efe6a6e1f20015103cafbf81f18827ba68102bc80190d7aa21d4559678ea39",
+        "start_frame": 6810,
+        "end_frame": 8000,
+        "source": {
+          "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+          "dirty": true
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    },
+    {
+      "local_run": "local/experiments/E017/camera-fast-continue-probe-001",
+      "manifest": {
+        "status": "complete",
+        "movie_sha256": "f1cc0b4e37077b2bcd62cbf2a2627e7e0052f433b8d4582f01aad2f1b6f4d4ce",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "67f53cf45fd77cf957ec13a7b9040cd79bbf966300eee2a954c097315c50b837",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "5571cb6106cc4ee44434cbbd4147aa058037e801d8af70f076d86009092b03ca",
+        "start_frame": 6840,
+        "end_frame": 7300,
+        "source": {
+          "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+          "dirty": true
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    },
+    {
+      "local_run": "local/experiments/E017/camera-recovery-probe-001",
+      "manifest": {
+        "status": "complete",
+        "movie_sha256": "c71812bafcd5e79428c1da5ef6f301c6374dc77555b6d99aac7d2accf1d649f4",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "67f53cf45fd77cf957ec13a7b9040cd79bbf966300eee2a954c097315c50b837",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "8fc7dde055fae92bb2410ae4d4f786e6afaa43c863ab8eba292ef31b0b41d9e0",
+        "start_frame": 6810,
+        "end_frame": 7200,
+        "source": {
+          "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+          "dirty": true
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    },
+    {
+      "local_run": "local/experiments/E017/camera-retimed-probe-001",
+      "manifest": {
+        "status": "complete",
+        "movie_sha256": "d813704d3a11cb7390bf602802cd8e031aa4c0f646188796a4c1d7f54eb1215d",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "67f53cf45fd77cf957ec13a7b9040cd79bbf966300eee2a954c097315c50b837",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "9f20f9ae9c50a7aa8f31ac79679089ae3245c71aae55503783d7222ace532172",
+        "start_frame": 7230,
+        "end_frame": 8000,
+        "source": {
+          "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+          "dirty": true
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    }
+  ],
+  "shared_harness_sha256": {
+    "try_inputs.py": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+    "try_inputs.lua": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+  },
+  "scripts_sha256": {
+    "catalog.py": "a91589d6e5fcdd56595a8a25e919fd17cd5a63119a4dce7a56a74747502bafca",
+    "coast.py": "b3e8da560f616ace54ebb5a584e6cd4b21e01a6d67e532150db7a0a980aba9c3",
+    "generate.py": "ffa055df305a19d90e9e8ab723838e8fb57dbf07d6c1449e662ae7ea68d1fadb",
+    "jump.py": "49d9249f6aeb728228b3721e17996412521c859bab915e050bee459652b02685",
+    "final_warp.py": "8c0709a710d971c00c18c0d163f717e093fecfdfea5b88ed585b5f6d98f4155f",
+    "low_jump.py": "59d123e26ca960479e293ca2aa7cb088add848c5c04a72b58c23d9f1d1c7fe5a",
+    "observe.py": "51a300a1e097ed0762581c97d28e6728dd97044a1051142da3b86ab74362e9b1",
+    "continue.py": "9d48a7655809c8f49df02a0e0338176c016b94bac9dd4fd0462189b903488a2b",
+    "warp.py": "cb6fcbeddecc5d6fc8489c208917bea06463d3153dea09f37606e9749ad4afa6",
+    "pipe.py": "a715ebc188c711ebd1f62185afff8352c67d2aff74bfdb616aba8bfa38504434"
+  },
+  "observer_worker_sha256": "b39b5ef9a6c3bd6f49cdb93bf9a5fc66d21d1ccd2f82f57ee069e5b15633561e",
+  "note": "Configured controls and repeated horizons counted; read-only observers/probes excluded. Position-invariant force preparation confirmed. Canonical nine-frame movie independently completes in pinned FCEUX at the calibrated baseline endpoint; retimed suffix is section-validated only."
+}

@@ -37,6 +37,10 @@ pin the exact revision rather than following upstream changes.
 | Cannon spawning | `ProcessCannons $B9BC`, `BulletBillHandler $BA33` | [prg.asm:5665](https://github.com/Xkeeper0/smb1/blob/1cc3c92cbbe8cda44903657f3da332688e806a89/src/prg.asm#L5665) |
 | Calibrated internal finish | `HandleAxeMetatile $DE0E` | [prg.asm:11344](https://github.com/Xkeeper0/smb1/blob/1cc3c92cbbe8cda44903657f3da332688e806a89/src/prg.asm#L11344) |
 
+For the tested update-order, fractional-force and collision interactions, read
+[the acceleration reference](ACCELERATION.md). It distinguishes reusable local
+mechanisms from verified room and full-run savings.
+
 ## What this changes about the next search
 
 These are code observations and experiment directions, not new speedups.

@@ -7,6 +7,7 @@ Before designing, implementing, or running a TAS search, read:
 - [Current WR trick setups](docs/WR_TRICKS.md)
 - [Verified toolchain and playback](docs/SETUP.md)
 - [Verified local game code and search ideas](docs/GAME_CODE.md)
+- [Acceleration and collision state reference](docs/ACCELERATION.md)
 - [Baseline movement profile and ranked setup hypotheses](experiments/E006-baseline-profile/HYPOTHESES.md)
 
 ## Organize each problem
