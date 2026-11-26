@@ -66,3 +66,12 @@ uses Left or LR. There are320 combinations plus noop. Objective: leave the
 foothold near its left edge with enough leftward speed to clear the ceiling
 corner, while retaining facing2 or3 through airborne contact. This is bounded
 setup work; attachment and page displacement remain unconfirmed.
+
+## Right roof approach, defined before execution
+
+The321 corner entries also produce no attachment. Test the opposite ceiling
+edge: from the same X1058/Y112 foothold, hold Right from7301, jump at7305..7320
+inclusive, hold A24/40, reverse to Left at jump+8/16/24/32 for20 frames, then
+neutral. Horizon7460 and branch7300 are unchanged. 128 combinations plus noop.
+The head probe is X+8,Y+18; clearing the right roof edge1072 before rising
+into it may allow landing on the roof at playerY48. This is a setup hypothesis.
