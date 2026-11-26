@@ -51,12 +51,26 @@ The source predicates are `SetupPowerUp`, `PowerUpObjHandler`, `PlayerChangeSize
 Two other read-only prerequisite checks supplied no new trial. Earlier title
 Start is predicted to catch the same loading tick and first-control frame196;
 Start41 instead of42 can change the separate game-frame counter, but no useful
-contact was identified. In the 1-1 bonus room, E028's faster falling entrance
+contact was identified. A follow-up source audit finds that this counter phase
+resets at the first room initialization614. Before it, ordinary capped movement
+cannot reach the pipe's required integerX916 before564, already R000's entry.
+Pause freezes interval and gameplay timers together; its minimum45-frame cost
+does not advance the same route's ending gate. RNG and sound can differ, so this
+does not exclude a different demonstrated gameplay route. In the 1-1 bonus room, E028's faster falling entrance
 cannot jump before690 and hits the first wall693. The omitted nine-frame jump
 hold needs to surrender its lead to clear the wall. The same-path earlier ending
 timer threshold is1816 instead of1817, predicting1-2 readiness2465 instead of2486
 only if the remaining route/loading and music gates are satisfied. These are
 source/evidence audits with zero new emulator trials, not global exclusions.
+
+A one-frame earlier1-1 final-stair jump was also checked against source before
+defining a trial. One-frame A1232 advances the descent, but the first flag-base
+foot contact remains1282: the earlier right foot ends at3167, before the base.
+The useful+1 correction1283 clears Left, so an attempted Left pulse on landing
+1284 is filtered out. The ensuing−1 ejection leaves integerX3157, short of the
+shaft alignment3158. Keeping A1233 instead makes a two-frame hold and predicts
+a Y160 grab with the ordinary flag-slide wait. This closes that exact approach;
+no E044 definition or input trial was created for it.
 
 ## Goal-mode pass: underwater limits and broader entrance inputs
 
@@ -72,6 +86,13 @@ finish. The following results narrow the next search; they do not complete it.
   speed and Down-filter cases. Normal water speed is capped at 24 afterward,
   so a collision-free acceleration retiming cannot recover the missing 3/16px
   at the exit. A different position update or route remains outside this bound.
+  A later source/geometry audit confirms integerX1075 is necessary at the
+  ordinary side-pipe test: small Mario's furthest side probe isX+13, and column1072
+  contains only empty/solid tiles while the pipe begins at1088. Collision ignores
+  subpixels. Earlier entry also requires nonnegative vertical speed, facing1 and
+  a compatible landing; a foot correction returns before the side-pipe handler.
+  Height or opposite-direction masks alone therefore do not recover the missing
+  3/16px. No additional input trial ran for this predicate audit.
 - [E033 position audit](../experiments/E033-position-geometry-audit/README.md)
   records the explicit position/camera writers and existing 4-2 roof evidence.
   It found no new affordable setup and ran no input trials. Its conclusions are
