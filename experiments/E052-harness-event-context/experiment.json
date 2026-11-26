@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "id": "E052",
+  "title": "Regress bounded event context and failure history",
+  "status": "planned",
+  "baseline_record": "R000",
+  "created_at": "2026-11-26",
+  "summary": "Defined V3 replay of unchanged E051 failure and selected E045 parent/child histories. Six episodes, four replay controls, at most29,864 updates and476 context snapshots; zero new controller histories. Recover failure context without changing inputs, milestones or scoring.",
+  "record_ids": []
+}

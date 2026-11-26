@@ -1,0 +1,192 @@
+{
+  "schema_version": 3,
+  "branch_frame": 16036,
+  "end_frame": 16420,
+  "trials": [
+    {
+      "id": "hold-5",
+      "edits": [
+        {
+          "frame": 16041,
+          "length": 1,
+          "buttons": ".......A"
+        }
+      ]
+    }
+  ],
+  "milestones": [
+    {
+      "id": "checkpoint",
+      "kind": "diagnostic",
+      "start_frame": 16085,
+      "end_frame": 16085,
+      "when": {
+        "0x000e": 8
+      }
+    },
+    {
+      "id": "slot0_stomp",
+      "kind": "diagnostic",
+      "start_frame": 16069,
+      "end_frame": 16069,
+      "previous": {
+        "0x0016": 14,
+        "0x000f": 1
+      },
+      "when": {
+        "0x075f": 7,
+        "0x075c": 3,
+        "0x0770": 1,
+        "0x0772": 3,
+        "0x000e": 8,
+        "0x074e": 3,
+        "0x000f": 1,
+        "0x0016": 0,
+        "0x009f": 252
+      }
+    },
+    {
+      "id": "useful_ground",
+      "kind": "diagnostic",
+      "start_frame": 16086,
+      "end_frame": 16133,
+      "when": {
+        "0x075f": 7,
+        "0x075c": 3,
+        "0x0770": 1,
+        "0x0772": 3,
+        "0x000e": 8,
+        "0x074e": 3,
+        "0x001d": 0,
+        "0x0057": 40
+      }
+    },
+    {
+      "id": "correct_room",
+      "kind": "section",
+      "start_frame": 16037,
+      "end_frame": 16420,
+      "when": {
+        "0x075f": 7,
+        "0x075c": 3,
+        "0x0770": 1,
+        "0x0772": 3,
+        "0x000e": 8,
+        "0x074e": 3,
+        "0x0750": 101,
+        "0x0751": 12,
+        "0x006d": 12
+      }
+    }
+  ],
+  "references": {
+    "correct_room": {
+      "label": "R000 correct room from existing E044 observation",
+      "frame": 16354,
+      "kind": "section",
+      "movie_sha256": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+      "evidence_path": "local/experiments/E044/pilot-001/results.csv",
+      "evidence_sha256": "8066c3f82d135be4a01a319d74d469f53d5e99c7d99af2a2d3bc7b242373bc04"
+    }
+  },
+  "continuations": [
+    {
+      "id": "recovery",
+      "from_trial": "hold-5",
+      "at_milestone": "checkpoint",
+      "end_frame": 16420,
+      "trials": [
+        {
+          "id": "jump-16087-h6",
+          "edits": [
+            {
+              "frame": 16086,
+              "length": 1,
+              "buttons": "R.....B."
+            },
+            {
+              "frame": 16087,
+              "length": 6,
+              "buttons": "R.....BA"
+            },
+            {
+              "frame": 16093,
+              "length": 41,
+              "buttons": "R.....B."
+            }
+          ]
+        },
+        {
+          "id": "jump-16090-h6",
+          "edits": [
+            {
+              "frame": 16086,
+              "length": 4,
+              "buttons": "R.....B."
+            },
+            {
+              "frame": 16090,
+              "length": 6,
+              "buttons": "R.....BA"
+            },
+            {
+              "frame": 16096,
+              "length": 38,
+              "buttons": "R.....B."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "limits": {
+    "max_episodes": 4,
+    "max_emulated_frames": 18626
+  },
+  "watches": {
+    "stomp_enemy_flag0": "0x000f",
+    "stomp_enemy_id0": "0x0016",
+    "stomp_enemy_collision0": "0x0491",
+    "stomp_gravity": "0x0709",
+    "stomp_gravity_down": "0x070a",
+    "stomp_chain": "0x0484"
+  },
+  "trace_windows": [
+    {
+      "start_frame": 16069,
+      "end_frame": 16069
+    },
+    {
+      "start_frame": 16085,
+      "end_frame": 16086
+    },
+    {
+      "start_frame": 16103,
+      "end_frame": 16103
+    },
+    {
+      "start_frame": 16131,
+      "end_frame": 16131
+    },
+    {
+      "start_frame": 16354,
+      "end_frame": 16354
+    },
+    {
+      "start_frame": 16420,
+      "end_frame": 16420
+    }
+  ],
+  "event_context": {
+    "before_frames": 8,
+    "after_frames": 8,
+    "first_failure": true,
+    "milestones": [
+      "checkpoint",
+      "slot0_stomp",
+      "useful_ground",
+      "correct_room"
+    ],
+    "max_snapshots": 340
+  }
+}
