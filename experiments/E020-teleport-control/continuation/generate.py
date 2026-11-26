@@ -1,0 +1,54 @@
+#!/usr/bin/env python3
+"""Define walking pilots and first-stair jumps for two controller-created routes."""
+import argparse
+import csv
+import hashlib
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[3]
+BRANCHES = {'normal': 7885, 'teleport': 7895}
+END = 8300
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('family', choices=['walk', 'stair'])
+    parser.add_argument('route', choices=BRANCHES)
+    parser.add_argument('--out', required=True, type=Path)
+    args = parser.parse_args()
+    branch = BRANCHES[args.route]
+    trials = [{'id': 'noop', 'edits': []}]
+    anchor = None
+    if args.family == 'walk':
+        trials.append({'id': 'right-b', 'edits': [
+            {'frame': branch + 1, 'length': END - branch, 'buttons': 'R.....B.'}]})
+    else:
+        directory = ROOT / f'local/experiments/E020/continuation-walk-{args.route}-001'
+        manifest = json.loads((directory/'run.json').read_text())
+        trace_path = directory/'trace.csv'
+        assert manifest['status'] == 'complete'
+        assert hashlib.sha256(trace_path.read_bytes()).hexdigest() == manifest['trace_sha256']
+        with trace_path.open(newline='') as source:
+            rows = [row for row in csv.DictReader(source) if row['id'] == 'right-b']
+        anchor = next((int(row['frame']) for row in rows
+                       if int(row['x_page'])*256 + int(row['x']) >= 600
+                       and row['mode'] == '1' and row['task'] == '3'
+                       and row['engine'] == '8'), None)
+        assert anchor is not None, 'Pilot did not reach X600; a new committed plan is needed'
+        for offset in range(-12, 31, 3):
+            for hold in [24, 40]:
+                start = anchor + offset
+                assert branch < start and start + hold - 1 <= END
+                trials.append({'id': f'stair-o{offset:+03d}-h{hold}', 'edits': [
+                    {'frame': start, 'length': hold, 'buttons': 'R.....BA'}]})
+    config = {'branch_frame': branch, 'end_frame': END, 'trials': trials}
+    args.out.parent.mkdir(parents=True, exist_ok=True)
+    with args.out.open('x') as output:
+        output.write(json.dumps(config, indent=2)+'\n')
+    print(json.dumps({'family': args.family, 'route': args.route,
+                      'explicit_entries': len(trials), 'X600_anchor': anchor}))
+
+
+if __name__ == '__main__':
+    main()
