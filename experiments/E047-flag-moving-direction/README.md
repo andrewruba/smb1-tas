@@ -51,6 +51,14 @@ fraction. A half-pixel loss misses the shaft's integer-position gate. The
 horizontal alignment. These are conditional source results, with no additional
 controller trials; other jump schedules and contact heights remain outside them.
 
+The [one-wait clock check](delayed-wait-audit.md) extends the source analysis to
+a fresh jump one frame later. It validates 1,000 existing values; all 36 surviving
+modeled grabs retain moving direction 2 and reach the castle one frame late, so
+the lower clock only cancels that delay. A separate
+[big-Mario contact check](big-mario-contact-audit.md) rejects a proposed upper
+shaft contact: the upper probe skips climbable tiles, leaving the lower probe
+blocked by the base. Neither check adds gameplay trials.
+
 Immutable plan/config/input manifest, checker, source evidence and runtime are
 pinned in `definition.json`. This README and experiment metadata remain mutable
 outcome documents outside the pins. Raw logs and RAM stay under ignored local/.

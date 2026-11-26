@@ -89,6 +89,20 @@ The [earlier-launch repair](../experiments/E047-flag-moving-direction/contact-re
 also leaves the proposed grab too far left. These checks add no emulator trials
 and leave changed jump schedules, grounded waits and other contact heights open.
 
+The [one-grounded-wait extension](../experiments/E047-flag-moving-direction/delayed-wait-audit.md)
+also misses the earlier ending gate. Its 36 modeled late grabs all keep moving
+direction 2; the lower clock cancels a later castle arrival. The separate
+[big-Mario upper-probe idea](../experiments/E047-flag-moving-direction/big-mario-contact-audit.md)
+fails because that probe deliberately skips the shaft and defers to the lower
+probe against the base. Both are source-only checks, not new emulator trials.
+
+The new [continuation-state audit](CONTACT_STATE_AUDIT.md) confirms that E045
+and E047's useful ties have already converged to baseline RAM at their scored
+section entries. E042 remains a concrete exception to investigate: its earlier
+final warp entry changes the internal frame-counter phase despite tied 8-1
+readiness and identical later inputs. Existing logs omit the decisive collision
+state, so an unchanged-movie observation is the next check before new inputs.
+
 ## New upstream stomp and higher pipe support
 
 [E044](../experiments/E044-upstream-paratroopa/README.md) tests a contact before

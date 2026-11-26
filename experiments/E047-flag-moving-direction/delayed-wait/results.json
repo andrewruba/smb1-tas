@@ -1,0 +1,323 @@
+{
+  "scope": "One ground wait1286, freshA1287, fixed originalY through1285, firstY164grab1289; no gameplay.",
+  "source_sha256": {
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164",
+    "local/reference/smb1-disassembly/smb1.lst": "7632fbed440361dad1e447dbbdc9bd3896b1540e541504e7de195b6a1084eee3",
+    "movies/reference/happylee-smb-warps-1715M.fm2": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+    "local/experiments/E017/physics-baseline-001/trace.csv": "551204508b9b531f15a69e2222653daab85caa1a2b6a32d34d6af648e37aced1",
+    "local/experiments/E025/fresh-r000-001/columns.csv": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "local/experiments/E047/pilot-001/run.json": "0a844b4606c134de4f6036f8e022650df38e843a191baafa1d09a15f338fdfac",
+    "local/experiments/E047/pilot-001/trace.csv": "3739690499ffdfdc513bd529de413a60f6be39a1b70c7c645f4f0383eba5db75"
+  },
+  "domain": {
+    "start_forces": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28,
+      32,
+      36,
+      40,
+      44,
+      48,
+      52,
+      56,
+      60,
+      64,
+      68,
+      72,
+      76,
+      80,
+      84,
+      88,
+      92,
+      96,
+      100,
+      104,
+      108,
+      112,
+      116,
+      120,
+      124,
+      128,
+      132,
+      136,
+      140,
+      144,
+      148,
+      152,
+      156,
+      160,
+      164,
+      168,
+      172,
+      176,
+      180,
+      184,
+      188,
+      192,
+      196,
+      200,
+      204,
+      208,
+      212,
+      216,
+      220,
+      224,
+      228,
+      232,
+      236,
+      240,
+      244,
+      248,
+      252
+    ],
+    "start_x": 3155.9375,
+    "frames": [
+      1282,
+      1283,
+      1284,
+      1285,
+      1286,
+      1287,
+      1288,
+      1289
+    ],
+    "wait_frame": 1286,
+    "wait_masks": [
+      0,
+      4,
+      8,
+      12,
+      64,
+      68,
+      72,
+      76,
+      1,
+      5,
+      9,
+      13,
+      65,
+      69,
+      73,
+      77,
+      2,
+      6,
+      10,
+      14,
+      66,
+      70,
+      74,
+      78,
+      3,
+      7,
+      11,
+      15,
+      67,
+      71,
+      75,
+      79
+    ],
+    "fresh_A_frame": 1287,
+    "other_horizontal_masks": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "possible_sequences_before_pruning": 33554432
+  },
+  "validations": {
+    "air_values": 280,
+    "ground_values": 48,
+    "walk_values": 672
+  },
+  "layers": [
+    {
+      "frame": 1282,
+      "input_states": 64,
+      "evaluations": 256,
+      "accepted": 256,
+      "output_states": 121
+    },
+    {
+      "frame": 1283,
+      "input_states": 121,
+      "evaluations": 484,
+      "accepted": 484,
+      "output_states": 356
+    },
+    {
+      "frame": 1284,
+      "input_states": 356,
+      "evaluations": 1424,
+      "accepted": 1424,
+      "output_states": 679
+    },
+    {
+      "frame": 1285,
+      "input_states": 679,
+      "evaluations": 2716,
+      "accepted": 2716,
+      "output_states": 1208
+    },
+    {
+      "frame": 1286,
+      "input_states": 1208,
+      "evaluations": 38656,
+      "accepted": 38656,
+      "output_states": 3152
+    },
+    {
+      "frame": 1287,
+      "input_states": 3152,
+      "evaluations": 12608,
+      "accepted": 12608,
+      "output_states": 7152
+    },
+    {
+      "frame": 1288,
+      "input_states": 7152,
+      "evaluations": 28608,
+      "accepted": 28608,
+      "output_states": 14979
+    },
+    {
+      "frame": 1289,
+      "input_states": 14979,
+      "evaluations": 59916,
+      "accepted": 1373,
+      "output_states": 36
+    }
+  ],
+  "enumeration": {
+    "input_states": 27711,
+    "evaluations": 144668,
+    "accepted": 86125,
+    "output_states": 27683
+  },
+  "survivors": 36,
+  "moving1_survivors": 0,
+  "passing": 0,
+  "best": [
+    {
+      "grab": {
+        "x16": 50581,
+        "speed": 0,
+        "force": 0,
+        "cache": 0,
+        "moving": 2,
+        "facing": 1,
+        "collision": 255,
+        "state": 3,
+        "running": 40,
+        "timer": 0
+      },
+      "force1281": 68,
+      "masks": [
+        0,
+        2,
+        0,
+        1,
+        2,
+        128,
+        0,
+        1
+      ],
+      "castle_x1414": 3265.625,
+      "gate_passes": false
+    },
+    {
+      "grab": {
+        "x16": 50580,
+        "speed": 0,
+        "force": 0,
+        "cache": 0,
+        "moving": 2,
+        "facing": 1,
+        "collision": 255,
+        "state": 3,
+        "running": 40,
+        "timer": 0
+      },
+      "force1281": 0,
+      "masks": [
+        0,
+        2,
+        0,
+        1,
+        2,
+        128,
+        0,
+        1
+      ],
+      "castle_x1414": 3265.5625,
+      "gate_passes": false
+    },
+    {
+      "grab": {
+        "x16": 50580,
+        "speed": 0,
+        "force": 0,
+        "cache": 1,
+        "moving": 2,
+        "facing": 1,
+        "collision": 255,
+        "state": 3,
+        "running": 40,
+        "timer": 0
+      },
+      "force1281": 68,
+      "masks": [
+        0,
+        2,
+        0,
+        1,
+        2,
+        128,
+        0,
+        0
+      ],
+      "castle_x1414": 3265.5625,
+      "gate_passes": false
+    }
+  ],
+  "maximum_surviving_cached_speed": 3,
+  "by_running_moving": {
+    "(0, 2)": 3263.875,
+    "(40, 2)": 3265.625
+  },
+  "simple_source_witness": {
+    "force1281": 80,
+    "masks1282_through1289": [
+      0,
+      3,
+      0,
+      1,
+      2,
+      128,
+      0,
+      1
+    ],
+    "grab": {
+      "x16": 50581,
+      "speed": 0,
+      "force": 0,
+      "cache": 0,
+      "moving": 2,
+      "facing": 1,
+      "collision": 255,
+      "state": 3,
+      "running": 40,
+      "timer": 0
+    },
+    "x1414": 3265.625,
+    "x1415_before_collision": 3267.125
+  },
+  "script_sha256": "456b95d9e6abc79e2dde568ec716f363a022a454de3d52c673d001b74d83b7e8"
+}
