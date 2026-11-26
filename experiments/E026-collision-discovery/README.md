@@ -1,5 +1,36 @@
 # E026 — Collision-order discovery across two underground contacts
 
+## Completed result
+
+**No verified next-section or full-run timing gain.** Completed 407 explicit
+entries: 183 initial discovery entries and 224 conditional followups. These
+contain 392 distinct full movies and 11 explicit inherited controls. The 11
+native jobs also ran 22 automatic restoration controls. Unchanged per-frame
+observation repeated all 407 entries with another 22 automatic controls.
+
+Three original-start pinned-FCEUX replays reproduce the retained mechanisms:
+
+| Retained behavior | Independently matched native window | Result |
+| --- | --- | --- |
+| `priornone-j6767-h2-inherit.fm2` | 79 frames × 27 common fields | Coin collection at6785 skips remaining foot/side checks and keeps speed40; the collision occurs6786. Instruction counters independently confirm the omission. |
+| `clip-surviving-release.fm2` | 76 frames × 27 common fields | Repaired1-2 passage, with camera separation4.375px greater but endpointX1.625px behind R000. |
+| `foothold-top-passage.fm2` | 79 frames × 27 common fields | A new Y160 foothold accepts a high-profile jump and reaches the upper Y112 passage. |
+
+The final native-only improvement, `foothold-early-right.fm2`, uses earlier Right
+and ends at6843 with X555.9375/Y112/speed40, camera436, separation119.9375.
+That is21.3125px ahead of R000 locally, but3px behind E017 and13px below E017's
+camera separation132.9375. It also falls below E008's retained132px setup gate.
+The best speed and offset now occur in the same candidate, but neither closes
+that gap. This candidate is distinct from the FCEUX-replayed passage above.
+No complete4-2 continuation or promotion is claimed for either one.
+
+The useful finding is a repeatable route to a higher contact state. The measured
+limit is the remaining camera-separation deficit. Retain this mechanism and the
+slower camera states for a future setup change; do not expand this tested family
+without a new source- or observation-supported reason.
+
+The definitions below preserve the before-trial scope and staged decisions.
+
 ## Defined before input trials
 
 Parent record R000, original movie
@@ -298,3 +329,51 @@ The surviving1-2 clip also completed original-start FCEUX replay through3635:
 movie/output hashes and that match, archiving `evidence/clip-fceux-summary.json`.
 Its endpoint is1.625px behind R000, with camera separation4.375px greater; no
 next-section or full-run timing is established.
+
+
+## Final gate outcome and frozen audit
+
+The earlier-Right50 definition was committed at `9240d9c` before execution.
+Both25-entry jobs and unchanged observers completed with exact controls.47 of48
+changed entries reached the upper structure. The best, second seed `h8-r4`, also
+has the greatest surviving camera separation among all100 foothold entries:
+X555.9375, camera436, separation119.9375 at6843. Right delays0..3 converge to the
+same later state within each seed/hold, showing that those early wall contacts
+erase their acceleration differences. Delaying Right until jump+4 avoids that
+loss; subsequent delays cost progress or camera separation. This is a bounded
+result for the defined trajectories, not proof that all foothold routes fail.
+
+`candidates/foothold-early-right.fm2` is the final native-only best; its SHA256 is
+`1bf1e91397203bd158dbce04097dd596fe462e9e91085be745127dfe1d67e3a9`.
+The distinct FCEUX-selected `foothold-top-passage.fm2` reproduces79 native frames
+×27 common fields. The complete FCEUX movie begins at frame1 and runs to6843;
+accepted jump is identified by the before/after RAM and movement, not a jump-entry
+instruction hook. No memory edits, altered ROM, or artificial gameplay states
+were used. Native trial savestates only restore original-movie-derived branches.
+
+Final counts:407 explicit entries,392 distinct full movies,11 explicit no-ops,
+22 automatic native controls,407 unchanged observation entries and22 automatic
+observer controls. Three original-start FCEUX replays cover the selected windows
+with79/76/79 matching frames, respectively, each across27 common fields. Counts
+include every repeated movie and control entry; local full logs remain ignored.
+
+Run the frozen checks from the repository root:
+
+```sh
+python3 experiments/E026-collision-discovery/generate.py
+python3 experiments/E026-collision-discovery/followup.py
+python3 experiments/E026-collision-discovery/phase.py
+python3 experiments/E026-collision-discovery/ledge.py
+python3 experiments/E026-collision-discovery/early.py
+python3 experiments/E026-collision-discovery/catalog_initial.py
+python3 experiments/E026-collision-discovery/catalog_recovery.py
+python3 experiments/E026-collision-discovery/catalog_clip.py
+python3 experiments/E026-collision-discovery/catalog_foothold.py
+```
+
+Generators validate exact pretrial configs and FM2 identities. Catalogs verify
+output hashes, full terminal RAM against harness output, repeated controls,
+selected checkpoints and independent replay comparisons. Their small evidence
+is committed under `evidence/`; exhaustive logs are under `local/experiments/E026/`.
+No new timing record is created. Experiment status is `no_gain` while preserving
+verified collision-order, higher-contact and camera-offset mechanics.

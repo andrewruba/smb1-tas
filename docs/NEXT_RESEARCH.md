@@ -1,5 +1,49 @@
 # Next TAS research plan
 
+## Latest discovery pass: E026–E029
+
+The broad controller-only pass tested **1,123 explicit entries** across four
+experiments:407 collision,286 object,250 transition and180 projectile entries.
+Counts include configured controls and repeated histories; they are not counts
+of unique movies. Automatic restoration controls and read-only replays are
+separate. Opposite directions remain intact. No earlier comparable section or
+new full-run record was established; R000 remains17,868 displayed frames.
+
+| Experiment | Confirmed capability | Why it is not currently a route gain |
+| --- | --- | --- |
+|[E026 collision ordering](../experiments/E026-collision-discovery/README.md)|Coin collection skips that frame's later collision checks; a higher Y160 foothold accepts a fresh jump onto the upper structure|Best final native state at6843 is X555.9375 with119.9375 camera separation, still3px behind E017 and13px short of its separation. No wrong-warp continuation qualified|
+|[E027 object interactions](../experiments/E027-object-discovery/README.md)|Partial above-screen lift support permits a fresh jump and safe roof traversal; long horizontal-platform rides also work|Cheapest tested roof crossing is116frames later than R000. Carry is ordinary platform displacement; no faster Mario motion measured|
+|[E028 flag and transition mechanics](../experiments/E028-transition-discovery/README.md)|An actual8-3 flag-base clip skips the slide; changing retained fractional force prevents the extra side ejection|Clock243 triggers three fireworks; correct8-4 begins42frames later. Waiting for242 loses base alignment or consumes the real ending advantage|
+|[E029 projectile mechanics](../experiments/E029-projectile-discovery/README.md)|Facing0/3 produces leftward shots at5.4375/7.625px per frame; exact speed-table reads and movement verified|Projectile speed is not Mario speed. No one-shot double Bowser damage appeared in the bounded tests; Fire Mario research prefixes are not competitive R000 routes|
+
+Selected decisive states have independent original-start pinned FCEUX replay.
+The experiments retain complete movies, exact pretrial definitions, compact
+state/instruction evidence, bounds and native/FCEUX provenance. Bulk dumps remain
+local and ignored. Faster local position, earlier flag contact and graphic changes
+are not treated as faster section starts.
+
+Reopen these lines when a specific starting state changes the measured limit:
+
+- **4-2:** obtain progress and camera separation together, rather than extending
+  the same early-Right grid. The new higher foothold is available as a parent;
+  compare against E017's useful setup, not only against R000's local X.
+- **8-3:** reach the deep-contact sequence earlier or improve the post-clip walk.
+  From the tested14437 state, maximum ordinary speed cannot complete the same
+  sequence before the clock244→243 boundary. The55-frame slide skip becomes only
+  a19-frame advantage by castle timer conversion; an approximately20-frame delay
+  to clock242 does not by itself establish a saving. These are fixed-setup limits,
+  not impossibility results for all flag clips.
+- **Lifts:** use the retained high support/roof route only if another mechanic or
+  geometry makes its setup cost worthwhile. Repeating the same long lift wait
+  does not improve the measured route.
+- **Fire Mario:** first supply an affordable route or actual useful overlap with
+  an enemy. Further shot-timing breadth without either has a weak payoff.
+
+The earlier vine results remain available under the reopening conditions below.
+No unfinished search or record promotion is implied by these future gates.
+
+## Archived E025 pretrial plan
+
 Executed as [E025](../experiments/E025-next-route-tests/README.md): 63 controller-input
 entries (14 wall, 32 roof, 17 coin), plus unchanged castle observations. No
 qualifying route gain or record promotion resulted; no conditional repair search

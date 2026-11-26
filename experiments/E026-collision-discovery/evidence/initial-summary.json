@@ -1,0 +1,101 @@
+{
+  "experiment": "E026",
+  "scope": "Initial73 coin +91 clip entries; later recoveries separate.",
+  "explicit_entries": 164,
+  "changed_entries": 162,
+  "explicit_controls": 2,
+  "automatic_harness_controls": 4,
+  "unchanged_observer_entries": 164,
+  "automatic_observer_controls": 4,
+  "pilots": {
+    "coin": {
+      "explicit_entries": 73,
+      "distinct_movies": 73,
+      "branch_frame": 6764,
+      "end_frame": 6843,
+      "search_commit": "e44c978806d1116441930fe147cdbe2fe6f53f02",
+      "harness_manifest_sha256": "ae7d2e820a883949e21a16ff14e044b34a181fdff8069d3c5b9addd54cdecf66",
+      "observer_manifest_sha256": "d32b035df3b5a3217260df7c2acdd60ad396df1fef808fdaa6728252dde55a5d",
+      "exact_harness_tool_hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "5a38180e89517066bff65c7c2af14c4c1a12d4a8487f9294548aa7b6c18eb3f3",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "observer_tool_hashes": {
+        "source_run_sha256": "ae7d2e820a883949e21a16ff14e044b34a181fdff8069d3c5b9addd54cdecf66",
+        "job_sha256": "611c61189d68a07ee4a371aefc1c5beece14094426767e6186bc69a958066bec",
+        "driver_sha256": "7d06bd116efbb251da2d0159975011c08f1f5a157c5cec2fd2a639f8f4adf142",
+        "worker_sha256": "3240b24d9826618e7891933f5fa6aa04369cf52ee3a72385bd165b9bec54e030",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "9e532b676967feb8188169551d06033037c80fb6417ac9545f6bf5cd11edb08f",
+          "terminal.csv": "1cf61da628a821d09bb5706792eb74cddc05ee8507f1f31a078fb913350e8fbd",
+          "checkpoints.csv": "d2335bb0d30af73383fc2319bede80f99c42ae21c246299f64401449d0b39c7f"
+        },
+        "branch_ram_sha256": "603451d47130f0308c7f9f8bd27f2f060b4c02d8df5fd6a6a9612de8d60db4d5"
+      },
+      "baseline_exit": {
+        "x": 534.625,
+        "y": 176,
+        "speed": 40,
+        "camera": 402
+      },
+      "changed_exit_x_best": 466.8125,
+      "selected": [
+        "priornone-j6767-h2-inherit",
+        "priornone-j6768-h4-inherit",
+        "priornone-j6769-h1-inherit"
+      ]
+    },
+    "clip": {
+      "explicit_entries": 91,
+      "distinct_movies": 91,
+      "branch_frame": 3559,
+      "end_frame": 3635,
+      "search_commit": "e44c978806d1116441930fe147cdbe2fe6f53f02",
+      "harness_manifest_sha256": "cfc8d0746c5f1f6976285a2c19d39f914cea35a3c3e164c3415d559513f3496b",
+      "observer_manifest_sha256": "584ce7122e6394d7cd45e673c44242a6b00feca9ed11ed7597a9dd624e4d2a84",
+      "exact_harness_tool_hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "adc15f66ea579fc1642892322502826a1c829d5a0d0bec91ca15ae7ad065db5f",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "observer_tool_hashes": {
+        "source_run_sha256": "cfc8d0746c5f1f6976285a2c19d39f914cea35a3c3e164c3415d559513f3496b",
+        "job_sha256": "33538c3484ba330ba77dc63cf31436c4aee0ff29fb3460b7803c42006a0025e0",
+        "driver_sha256": "7d06bd116efbb251da2d0159975011c08f1f5a157c5cec2fd2a639f8f4adf142",
+        "worker_sha256": "3240b24d9826618e7891933f5fa6aa04369cf52ee3a72385bd165b9bec54e030",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "dc4d08e1d768e1781bd1942eddb978bbba1c1aa411398afee8fecb211aaa0511",
+          "terminal.csv": "420851df64500e41af04fe472362a84194ff3082b6db727cb80da61e5114fdfe",
+          "checkpoints.csv": "6581602a09985350be5943796ca08b401c3816528e36d4710d9ca796f4883766"
+        },
+        "branch_ram_sha256": "c0a92e0b6bcfe96d000403681cfaffe769defa9ae754194dc0a5b82427eec0c7"
+      },
+      "baseline_exit": {
+        "x": 2757.4375,
+        "y": 64,
+        "speed": 40,
+        "camera": 2629
+      },
+      "changed_exit_x_best": 2674.875,
+      "selected": [
+        "j3560-h4-p4-phase0"
+      ]
+    }
+  },
+  "source_sha256": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+  "catalog_sha256": "3d6fe2f4e8f1ebd119db934ce833b90a99cce84285b56397eba35922c8a14367",
+  "findings": [
+    "Coin seed priornone-j6767-h2-inherit collects6785 at speed40 and no side timer; first reset moves6786. The inherited reversal then fails to flip moving direction, losing the later clip.",
+    "Clip seed j3560-h4-p4-phase0 grounds3577/3581/3585. Its old LR release changes moving direction during the final head-bonk cycle and loses the route.",
+    "These are contact states; all changed inherited continuations trail at the local horizons. No new section or full-run timing is measured."
+  ]
+}
