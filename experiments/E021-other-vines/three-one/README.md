@@ -74,3 +74,13 @@ delay0..32 step2, then A held32/48 frames; during that jump use Left+B for
 0/8/16/24 frames and Right+B for the rest, then neutral through18850.
 136 variants plus noop=137, cumulative216. This tests running jump height
 and midair braking without scrolling the vine away. Score actual attachment.
+
+## Raised-brick foothold and attachment plan
+
+The137 grounded-jump entries do not attach, but four land on the brick roof
+atY96. Select `ground-d28-h32-t00.fm2` SHA256 `c6447bb9240d664bd55878f50f1bc1d053ddd5231ba1f505caf4592d14ffafa6`,
+from `three-one-ground-001/candidates/`, at18564 X2107/Y96, speed-6, A released,
+camera2021. This is beside the used vine block, with enough height for a new
+jump. Commit before execution: branch18564/end18900; neutral0/4/8/12frames,
+then A, Left+A, Right+A, or Left+Right+A for8/16/24/40frames, neutral afterward.
+64variants+noop=65; cumulative281. Measure actual attachment and cloud mode.

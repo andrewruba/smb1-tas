@@ -7,10 +7,34 @@ from pathlib import Path
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument('family', choices=['return', 'placement', 'bridge', 'refine', 'reset'])
+    parser.add_argument('family', choices=['return', 'placement', 'bridge', 'refine', 'reset', 'final'])
     parser.add_argument('--setup', choices=['near', 'far'])
     parser.add_argument('--out', type=Path, required=True)
     args = parser.parse_args()
+    if args.family == 'final':
+        branch, end = 8718, 9500
+        trials = [dict(id='noop', edits=[])]
+        for route,pulse in [('normal','R.......'),('teleport','RL......')]:
+            prefix = [dict(frame=8719,length=1,buttons='........'),
+                      dict(frame=8720,length=1,buttons='.L......'),
+                      dict(frame=8721,length=1,buttons='........'),
+                      dict(frame=8722,length=1,buttons=pulse),
+                      dict(frame=8723,length=1,buttons='........')]
+            trials.append(dict(id=f'{route}-run',edits=prefix+[
+                dict(frame=8724,length=end-8723,buttons='R.....B.')]))
+            for delay in [0,24,32,40,48,56,72]:
+                for hold in [12,24,40]:
+                    edits = list(prefix)
+                    start = 8724+delay
+                    if delay:edits.append(dict(frame=8724,length=delay,buttons='R.....B.'))
+                    edits.append(dict(frame=start,length=hold,buttons='R.....BA'))
+                    edits.append(dict(frame=start+hold,length=end-start-hold+1,buttons='R.....B.'))
+                    trials.append(dict(id=f'{route}-d{delay:02d}-h{hold}',edits=edits))
+        config = dict(branch_frame=branch,end_frame=end,trials=trials)
+        args.out.parent.mkdir(parents=True,exist_ok=True)
+        with args.out.open('x') as output:output.write(json.dumps(config,indent=2)+'\n')
+        print(json.dumps(dict(family=args.family,explicit_entries=len(trials))))
+        return
     if args.family in ('refine', 'reset'):
         trials = [dict(id='noop', edits=[])]
         if args.family == 'refine':

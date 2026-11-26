@@ -66,3 +66,13 @@ Commit before running `attach`: branch35600/end36000, Right+B delay0..16step2,
 then A, Right+A, or Left+Right+A for8/16/24/40 frames, neutral afterward.
 108 variants plus noop=109; cumulative281. The wait in the fixed prefix lets
 the vine grow. Score measured contact, facing/timer and any cloud transition.
+
+## Side approach around the used vine block
+
+The109 attachment jumps hit the used block atY80 and never attach. The
+branch collision map confirms vine tiles48/64 above solid$c4 at80. Jumping
+straight underneath cannot pass this block. Commit a side-approach family:
+same parent/branch35600/end36000, Left+B4/8/12/16/20frames, then jump24/40
+frames, Left+A for0/4/8/12/16 of those frames and Right+A for the rest,
+neutral afterward.50 variants plus noop=51, cumulative332. Aim to rise left
+of the used block, then move into the vine at a real climbable tile.

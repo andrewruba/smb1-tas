@@ -147,3 +147,29 @@ any selected earlier attachment needs another committed pulse family. Root
 commits this plan before either run. Config/output names are `two-one-reset`
 and `two-one-refine` with the usual `.json`/`-001` suffixes. No earlier ending
 or next-level improvement has been found in the completed horizon.
+
+## Refined setup and final bounded continuation
+
+The5 reset entries confirm neutral/Left/neutral/LR changes the placement from
+8752 to8729,23 frames earlier than the first retained setup. LR and LDR land
+atX1466/Y48; LRUD initially givesY47 then lands atY48. The normal Right control
+stays on the vine. The199 refinement entries produce69 attachments; earliest
+is8718 for `refine-r10-j12-h20` and `refine-r10-j12-h24`, atX1335/Y48,
+facing2/timer24, camera1240. No assumption of global optimality follows.
+
+One final family is defined before execution. Parent is
+`local/experiments/E021/two-one-refine-001/candidates/refine-r10-j12-h20.fm2`,
+SHA256 `016dbc130e6b33c5fd19d9341ae0bdb34e6f2b9837d300bcd178be4343a44597`.
+Branch8718/end9500. Neutral8719, Left8720,
+neutral8721, then either Right (ordinary) or LR (teleport) on8722, neutral8723.
+For each route, hold Right+B from8724 onward, either continuously or with one
+Right+B+A jump beginning8724+delay, delay0/24/32/40/48/56/72, held12/24/40.
+That is22 variants per route plus inherited noop:45 entries, final arm
+ceiling815 explicit entries for this defined scope. All inputs are ordinary
+controller masks; the early side-timer reset is an input sequence.
+
+Score persistent relocation, bridge crossing, first far-side grounded state,
+subsequent obstacles, and any ending event through9500. Compare against both
+the common attached state and the unchanged original-start research route.
+The selected earliest valid live continuation will be retained for independent
+FCEUX replay. No R000/full-run gain is claimed without a valid complete route.
