@@ -115,6 +115,31 @@ R000 remains **17,868 displayed frames**, with no verified saving. The active
 goal is an earlier pre-final transition or at least one frame at the final 8-4
 finish. The following results narrow the next search; they do not complete it.
 
+The latest read-only checks also retain three specific reopening gates:
+
+- The [water exit timer audit](../experiments/E032-water-prefix-bound/exit-timer-audit.md)
+  confirms that skipping the initial timer write at integerX1088 leaves zero,
+  which decrements to255 and takes256 updates instead of52. The hypothetical
+  inside pose is geometrically compatible but unverified; it needs a separate
+  timer prerequisite to offer any saving. All730 successful existing E012 water
+  entries take174 frames from entry to final-room control.
+- The [1-1 bonus shelf audit](../experiments/E028-transition-discovery/bonus-shelf-audit.md)
+  checks earlier fresh jumps with retained right-facing movement. An earlier
+  floor landing requires clearing the raised shelf by753 at integerX173;
+  even the original faster horizontal prefix without late braking reaches only
+  170.875. The apparent1/16px exit deficit alone is insufficient because Mario
+  is still airborne. No changed movie was run for these exact alternatives.
+- The [1-2 camera prerequisite audit](../experiments/E011-exit-warp-setup/camera-prerequisite-audit.md)
+  shows that the first warp lock already clears on its first possible enemy
+  update. Existing full-speed clip seeds do not improve the optimistic combined
+  outward-and-return distance. A new contact state is needed before another
+  activation/return grid.
+
+These checks add no controller histories. At the user's requested breakpoint,
+review the testing/search harness before allocating another broad family:
+contact-event diagnostics, complete-state retention, continuation repair and
+coverage accounting are the current infrastructure questions.
+
 - [E032 underwater bound](../experiments/E032-water-prefix-bound/README.md)
   explores 120,897 finite horizontal-model transitions through frame 16760,
   freely allowing ground/swim and input-filter states. Its best position equals
