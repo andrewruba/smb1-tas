@@ -1,0 +1,33 @@
+{
+  "id": "E044",
+  "kind": "defined original-start selected diagnostic; no new input histories",
+  "movie": "experiments/E044-upstream-paratroopa/candidates/hold-5.fm2",
+  "movie_sha256": "a926a2d945e45865c9a21b77a3f1bbae2264c98d866dc644a48e902cd40421c8",
+  "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+  "first": 16036,
+  "last": 16120,
+  "full_ram_pairs": 85,
+  "hooks": {
+    "stomp_entry": "d969",
+    "demote_before": "d9b9",
+    "demote_after": "d9bb",
+    "bounce_before": "d9f1",
+    "bounce_after": "d9f5"
+  },
+  "expected_decisive_frame": 16069,
+  "expected_slot": 0,
+  "landing_frame": 16086,
+  "stop": "Any mismatch fails; preserve all output. No input injection, repair, promotion or full timing claim.",
+  "files_sha256": {
+    "experiments/E044-upstream-paratroopa/verify.py": "8ae66d7aba5c1bc0d36e68a6d562174de8deeb069ace7a358cf0623878bb219d",
+    "experiments/E044-upstream-paratroopa/verify.lua": "ca0cb781f2ad04ffbb9ce5f1883a9e42b658fa3f5f3da129fc95f9d85eaaa39c",
+    "experiments/E044-upstream-paratroopa/inputs.json": "ff346126a323e32f2ba902ec91311ace23e25db62899713012722b5367151e5a",
+    "toolchain.json": "29d7fd852e82462351de2fa673e058bc508b8175da29da53c16485e1321dff83",
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "local/reference/smb1-disassembly/smb1.lst": "7632fbed440361dad1e447dbbdc9bd3896b1540e541504e7de195b6a1084eee3",
+    "local/experiments/E044/pilot-001/run.json": "d21641e120d9d4f50ce115f59ed29a28701d52d6ee1257c55a32969d4ac4d578",
+    "local/experiments/E044/observed-001/observation.json": "9f729fc39b11987ddba13722d4c03aed0218e989a04fae70ddf4005aa0f8f4cc",
+    "local/experiments/E044/observed-001/geometry-ram.csv": "47a62926b6b91462d2e2a8b57b1e6ec7b3e345660f37e8485371fcc67bc02554",
+    "local/experiments/E044/observed-001/branch-ram.hex": "a325ff78d22dee9e69bd17e7aece98b98e3f94f8a17725f8a19622eedbdcfd6f"
+  }
+}
