@@ -1,10 +1,63 @@
 # E037 — Arbitrary controller prefixes at both 8-4 entrances
 
+## Beam result and exact continuation gate
+
+After definition commit `24d649d`, both native windows completed: 328,736
+first-room expansions and 144,416 final-room expansions, 473,152 total. All
+baseline protection and repeated per-frame RAM/counter checks passed. Terminal
+X ties R000: 195.0625 at 15305 and 4202.5625 at 17626. Neither window generated
+an ineligible state with a leading X position.
+
+Both generated frontiers briefly lead R000 by 1/16, 1/8, 1/8 and 1/16 px over
+four frames: 15255–15258 in the first room and 17613–17616 in the final room.
+The useful archives retain 1,178 and 256 prefixes respectively. The earliest
+1/8-pixel peaks occur at 15256 and 17614, both with speed 28 rather than R000's
+27. No terminal exported history has a positive-prefix ancestor in these saved
+archives; the leading paths were eventually pruned. A frontier is not a single
+trajectory, so the exact retained peak movies require longer playback before
+describing their individual loss of the lead or later outcome.
+
+The next gate is defined before execution in `continuation-plan.json`,
+`continue-first.json` and `continue-final.json`. Run exactly four fixed entries:
+
+- First-room inherited no-op, branch 15223, through 17950.
+- Earliest first-room 1/8-pixel peak prefix through 15256, then the unchanged
+  original suffix through 17950.
+- Final-room inherited no-op, branch 17589, through 17950.
+- Earliest final-room 1/8-pixel peak prefix through 17614, then the unchanged
+  original suffix through 17950.
+
+These are two full movies already exported by the beam plus two original
+controls, replayed to a longer horizon. They add four explicit continuation
+entries, zero adaptive expansions and no repair grid. Each shared-harness job
+also performs its two automatic baseline controls. The target is world 7,
+level 3, mode 2, task 0: the internal axe transition, a diagnostic distinct from
+the calibrated displayed finish. Use the unchanged E028 observer on the same
+four histories to inspect exact startup lead loss, correct first-room destination
+and final internal axe. Re-observation introduces no new input histories.
+
+No additional repair is earned unless a lead survives startup or the exact
+continuation reveals a relevant new contact state. Any further family must be
+written and committed before trials. Root will independently replay the final
+peak from original start in FCEUX and record 17589–17626, including the branch
+and the post-peak startup frames. No longer continuation or FCEUX result is
+claimed at this definition stage.
+
+```sh
+python3 experiments/E037-startup-input-beam/generate_continuations.py
+# After continuation-definition commit and root GO only:
+python3 scripts/try_inputs.py --config experiments/E037-startup-input-beam/continue-first.json --out local/experiments/E037/continue-first-001 --timeout 180
+python3 scripts/try_inputs.py --config experiments/E037-startup-input-beam/continue-final.json --out local/experiments/E037/continue-final-001 --timeout 180
+python3 experiments/E028-transition-discovery/observe.py --run local/experiments/E037/continue-first-001 --out local/experiments/E037/observed-first-001 --end 17950
+python3 experiments/E028-transition-discovery/observe.py --run local/experiments/E037/continue-final-001 --out local/experiments/E037/observed-final-001 --end 17950
+python3 experiments/E037-startup-input-beam/verify.py --movie experiments/E037-startup-input-beam/candidates/final-peak.fm2 --out local/experiments/E037/fceux-final-001 --start 17589 --end 17626
+```
+
 ## Definition before execution
 
 Parent: R000, the original-start HappyLee warps movie, SHA256
 `66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b`.
-No trial has run. Root must commit this definition before giving GO. Root owns
+At definition time no trial had run; root committed it before GO. Root owns
 git, generated progress and any original-start FCEUX verification. This local
 experiment changes only controller inputs; it does not edit RAM, ROM, emulator
 or shared harness code.

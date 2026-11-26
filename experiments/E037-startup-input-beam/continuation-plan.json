@@ -1,0 +1,34 @@
+{
+  "source_run": "local/experiments/E037/startups-001",
+  "source_run_sha256": "43a1e9f53fc881a6aef98458f752a61a3869c0e0a388c3ae9927c64997d178ac",
+  "parent_sha256": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+  "entries": 4,
+  "changed_movies": 2,
+  "new_adaptive_expansions": 0,
+  "horizon": 17950,
+  "selections": [
+    {
+      "window": "first",
+      "branch_frame": 15223,
+      "peak_frame": 15256,
+      "peak_x": 75.0625,
+      "peak_delta": 0.125,
+      "source_movie": "local/experiments/E037/startups-001/first/candidates/layer_x-15256-1.fm2",
+      "movie_sha256": "7f323f56c63822572b5818cf6f980bf854b23a7a3fc9987448ee233bff6b2ecd",
+      "config_sha256": "cd4f657c37acccc225565f735456b27bb100c244611407204b98c10c59c11e86",
+      "masks_hex": "c08180808080808080808080808080808080808080000000000000000000828080"
+    },
+    {
+      "window": "final",
+      "branch_frame": 17589,
+      "peak_frame": 17614,
+      "peak_x": 4175.0625,
+      "peak_delta": 0.125,
+      "source_movie": "local/experiments/E037/startups-001/final/candidates/layer_x-17614-1.fm2",
+      "movie_sha256": "156e81c877574ac4d0998de836ecc00f8749fb69e944e258b35107f64bd0f1f2",
+      "config_sha256": "e8453d998ac762916c2e6ca1df60ca4d4b121a41e61e50b2ad1c309d63c2d9c1",
+      "masks_hex": "c0818080808080808080808080808080808080808000828080"
+    }
+  ],
+  "note": "Two existing exported peak movies plus two inherited no-op entries; longer fixed continuations, no repair grid."
+}
