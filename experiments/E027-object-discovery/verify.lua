@@ -10,7 +10,7 @@ local function ramhex()
 end
 local trace=assert(io.open(out..'/trace.csv','w'));trace:write('frame,ram_hex\n')
 local hooks=assert(io.open(out..'/hooks.csv','w'));hooks:write('frame,site,cpu_a,cpu_x,cpu_y,cpu_p,ram_hex\n')
-local sites={{0xd65b,'MoveLiftPlatforms'},{0xd614,'PositionPlayerOnHPlat'},{0xdc21,'PositionPlayerOnVPlat'},{0xdbbc,'ProcLPlatCollisions'},{0xdbeb,'SetCollisionFlag'},{0xdbf5,'PlatformSideCollisions'},{0xd969,'EnemyStomped'},{0xdc64,'PlayerBGCollision'}}
+local sites={{0xd65b,'MoveLiftPlatforms'},{0xd614,'PositionPlayerOnHPlat'},{0xdc21,'PositionPlayerOnVPlat'},{0xdbbc,'ProcLPlatCollisions'},{0xdbeb,'SetCollisionFlag'},{0xdbf5,'PlatformSideCollisions'},{0xd969,'EnemyStomped'},{0xdc64,'PlayerBGCollision'},{0xdc41,'CheckPlayerVertical'},{0xdc51,'ExCPV'}}
 for _,site in ipairs(sites) do
  local name=site[2]
  memory.registerexec(site[1],function()

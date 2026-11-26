@@ -126,3 +126,108 @@ at8227 changes, and grounded input at8228 can clamp speed to24 instead of retain
 40. This is a measured state sensitivity and a loss, not a newly faster stomp.
 The [boundary supplement](BOUNDARIES.md) uses42 remaining initial entries for
 long support and moving-platform phase, before any conditional continuation.
+
+## Completed discovery and push
+
+The experiment executed **286 explicit entries**: 189 initial discovery entries
+and 97 separately approved continuations. These include six explicit no-ops;
+12 additional automatic controls check direct/restored baseline agreement.
+This is a count of tested entries, not a claim that every full movie is unique
+across families. Definitions were committed before execution: initial147 at
+`e44c978`, boundary42 at `a102b31`, roof97 at `4c7c919`.
+
+| Family | Entries | Observed result |
+| --- | ---: | --- |
+| Initial lift departure |49|Changed support and jump timing; closest changed endpoint at3540 remains1.3125px behind R000.|
+| Initial horizontal carry |49|Actual negative carry, but support lasts at most12 observed frames. No repaired next-room gain.|
+| Paired Koopa stomps |49|Contact/force/landing sensitivity, with all changed endpoints behind R000.|
+| Lift support boundary |21|13 of20 changed histories maintain supported, grounded Mario above the screen.|
+| Long horizontal ride |21|18 of20 changed approaches remain on the moving platform through15860.|
+| Roof departure continuation |97|33 changed histories cross the obstruction at worldX2688 grounded on the Y=0 roof;17 first use above-screen lift support.|
+
+### Confirmed unusual state: grounded support above the screen
+
+[lift-brake12-l.fm2](candidates/lift-brake12-l.fm2) brakes on the ascending1-2
+lift and waits. Mario crosses to signed worldY−1 at3667, with Y-high0, state0,
+zero vertical speed and a live platform support flag. Support persists through
+3700 at worldY−32. At3701 he becomes fully offscreen and loses support. The
+lift's own Y byte wraps at3702; Mario falls back, returns to Y-high1 at3714,
+and is supported by the other lift by3740. This is not an X teleport.
+
+The initial source reading in [BOUNDARIES.md](BOUNDARIES.md) was incomplete.
+`CheckPlayerVertical` does **not** always reject Y-high other than1. Its early
+return leaves carry from the preceding offscreen comparison unchanged. Pinned
+FCEUX instruction hooks at `ExCPV $DC51` confirm C=0 with Y-high0 and offscreen
+bits0,128,192,224. C becomes1 when the fully offscreen value240 is reached.
+The caller's `BCS` therefore rejects full offscreen contact, while partial
+above-screen contact still reaches positioning. This result is specific to
+these tested inputs and states; it does not imply arbitrary vertical pages work.
+
+The extra grounded state accepts a fresh jump and leads to a usable roof route.
+The independently replayed [roof-f3649-l24-a08.fm2](candidates/roof-f3649-l24-a08.fm2)
+remains supported at worldY−5 through3672, accepts its A press at3673, lands on
+the roof at3706, then crosses X2688 at3759 and continues safely through3820.
+It is165 frames later at that X threshold than R000's3594 crossing. The cheapest
+roof crossing in this finite family is [roof-f3598-l24-a24.fm2](candidates/roof-f3598-l24-a24.fm2):
+it starts its approach at liftY64, jumps at3622 from the previous frame'sY43,
+lands on the roof at3660, crosses X2688 at3710, and reaches warp-control4 at3807.
+That crossing is116 frames later than R000, including all braking and waiting.
+This cheaper case does not require Y-high0 support. It is native-screened, while
+the above-screen jump case has independent FCEUX confirmation.
+
+No tested normal active horizontal step exceeds2.5px. The retained high-support
+state broadens possible setups and can bypass the obstruction via the roof,
+but this approach does not establish faster Mario/camera speed or a route saving.
+Neither roof movie has a repaired, timed4-1 entry; rows after3820 are inherited
+and unvalidated. Raw endpoint advantages against the stationary parent in the
+screening CSV are diagnostic only, not improvements over R000.
+
+### Confirmed long platform ride, and bounded negative stomp result
+
+[carry-brake15647-h08.fm2](candidates/carry-brake15647-h08.fm2) brakes before the
+8-4 platform, then remains supported for195 observed frames,15666–15860. It
+receives24 negative and53 positive integer carry updates while the platform
+cycles left and right. At15860 it is grounded atX1122.5625,Y176 with zero own
+horizontal speed. The carry is the platform's ordinary integer displacement;
+there is no measured faster-than2.5px combined step. R000 is already loading the
+next room at the original carry pilot's horizon, so comparing their raw X values
+would confuse different gameplay states. Waiting for this ride has no timed
+next-room or full-run advantage in this experiment.
+
+The paired-Koopa pulse `stomp-f8193-m0` retains the baseline stomps at8197/8211
+but changes fractional force. At8227 it lands while R000 is still falling;
+at8228 its grounded Right input clamps speed to24 while R000 retains40.
+By8250 it is22px behind. This is useful evidence about setup sensitivity, not a
+new speed gain or proof that all alternate stomp setups are exhausted.
+
+### Verification and retained evidence
+
+Three selected movies replayed from original reset in pinned FCEUX2.8.0,
+PAL0/NewPPU0, with no interventions. All2048 CPU RAM bytes match the native trial
+on **465 captured frames**:83 lift,219 carry including its branch,163 roof.
+The CPU carry-flag result also matches the source explanation. Native no-op and
+restored controls agree in every frame of all six families. This validates these
+local states and the replay prefix, not a complete improved run.
+
+- [Summary and provenance](evidence/summary.json) includes exact configs, movie,
+  ROM/emulator/observer hashes, run commits and local artifact hashes.
+- [Screening](evidence/screening.csv) retains one compact row per explicit entry.
+  End deltas are against that family's inherited parent only; they are blank
+  when gameplay states are not comparable.
+- [Selected checkpoints](evidence/checkpoints.csv), [vertical guard CPU evidence](evidence/vertical-guard.csv)
+  and [R000 reference checkpoints](evidence/r000-checkpoints.csv) retain the
+  decisive states. Full dumps and screenshots stay ignored under`local/experiments/E027/`.
+- [results.csv](results.csv) records the six bounded families. Local/section/full
+  savings remain blank because the work measures mechanics, not an improved run.
+
+Rebuild/verify compact evidence with:
+
+```sh
+python3 experiments/E027-object-discovery/catalog.py --write
+python3 experiments/E027-object-discovery/catalog.py
+```
+
+The exact definitions and original observers remain frozen. Remaining followup
+allocation is deliberately unused: another expansion needs a new concrete route
+or mechanic that could benefit from the retained support state. There is no
+record promotion from E027.

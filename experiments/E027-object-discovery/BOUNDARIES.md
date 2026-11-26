@@ -7,6 +7,10 @@ the discovery allocation to189. It tests different support boundaries rather
 than expanding the first families' endpoint-X grid. No conditional512-entry
 followup allocation is consumed or automatically authorized.
 
+> This is the preserved pretrial plan. The high-byte rejection prediction below
+> was corrected by full-RAM and CPU evidence; see the completed findings in
+> [README.md](README.md#confirmed-unusual-state-grounded-support-above-the-screen).
+
 ## Source and observed reason
 
 The1-2 ascending lift continuously changes its Y byte without changing its
