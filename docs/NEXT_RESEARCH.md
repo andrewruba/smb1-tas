@@ -147,6 +147,13 @@ L+R does not accelerate past raw1 while cached speed is below11 because skid
 handling clears speed and force. The ordinary first-pipe control also retains a
 useful faster approach to the next pipe, pending a separate finite definition.
 
+The two-entry ordinary continuation now clears that taller pipe and its plant:
+7111 landingX1276.75/Y64/raw40 retains47.8125px of forward gain, but separation
+is112.75. Camera passes1216 on7132 and the pointer changes47→66 before the later
+pipe collision. Preserve this native passage state for a concrete future offset
+idea; it is not a correct shortcut or completed gain. The independent interior
+recovery search evaluates the measured offset mechanism under fixed bounds.
+
 Read-only leads outside4-2 remain hypotheses. At8-1 frame10216, R000 has
 X5703.4375/Y144, speed40 and force248. Right instead of neutral10217 predicts
 force220 without moving farther that frame, so neutral10218 would retain40

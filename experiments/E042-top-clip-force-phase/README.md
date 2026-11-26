@@ -146,6 +146,14 @@ for faster acceleration from the actual7065 state. The ordinary passage control
 retains speed40 through the first pipe and next hits the taller pipe7095; its
 useful approach is also retained. Total executed entries are1796.
 
+The two-entry `ordinary-second-pipe/` continuation clears the taller pipe and
+its plant, landing7111 atX1276.75/Y64/raw40. This retains47.8125px of the faster
+ordinary route. Its remaining camera separation is only112.75. On7132 the
+camera crosses1216 and the destination pointer changes47→66; the later drop
+then hits the destination pipe7134 and the inherited route dies. The complete
+movie and exact7111 state are retained as native evidence. The two entries add
+no correct transition or finish; fixed executed entries now total1798.
+
 ## Definition before execution
 
 The original plan below defined nine fixed controller histories, branch after
