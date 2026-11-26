@@ -6,8 +6,8 @@ ROOT=Path(__file__).resolve().parents[3]
 spec=importlib.util.spec_from_file_location('h',ROOT/'scripts/try_inputs.py');h=importlib.util.module_from_spec(spec);spec.loader.exec_module(h)
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def main():
- p=argparse.ArgumentParser();p.add_argument('level',choices=['three-one','five-two']);p.add_argument('--out',type=Path,required=True);a=p.parse_args()
- branch,world,level,layers,name={'three-one':(18665,2,0,96,'staircase-placement'),'five-two':(35672,4,1,128,'gap-landing')}[a.level]
+ p=argparse.ArgumentParser();p.add_argument('level',choices=['two-one','three-one','five-two']);p.add_argument('--out',type=Path,required=True);a=p.parse_args()
+ branch,world,level,layers,name={'two-one':(8852,1,0,128,'fast-obstacle-jump'),'three-one':(18665,2,0,96,'staircase-placement'),'five-two':(35672,4,1,128,'gap-landing')}[a.level]
  movie=ROOT/f'experiments/E021-other-vines/{a.level}/candidates/{name}.fm2';rom=ROOT/'roms/Super Mario Bros. (Japan, USA).nes';runner=ROOT/'external/nesl/build/nesl';worker=Path(__file__).with_suffix('.lua')
  _,lines,indices,inputs=h.read_movie(movie);assert sha(rom)==h.ROM_SHA256
  out=a.out.resolve();out.mkdir(parents=True,exist_ok=False)

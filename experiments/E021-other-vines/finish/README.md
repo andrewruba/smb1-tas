@@ -47,3 +47,22 @@ Only independent original-start FCEUX replay can verify any selected completion.
 No local or full-run saving is assumed; both setups include substantial detours.
 The pinned R000 benchmark remains17868 until an actual complete faster movie is
 verified under its calibrated finish convention.
+
+## Completion results and extension to 2-1
+
+Both first beams reached real endings and next-level readiness in native
+screening: 3-1 ending19043/3-2ready19855 after10776expansions; 5-2
+ending36336/5-3ready37157 after18360expansions. Original-start FCEUX checking
+is separate and underway. These are slower than reference starts19212/36926.
+
+Apply the same already-defined action/scoring/control policy to the remaining
+2-1 live continuation before stopping. Parent
+`two-one/candidates/fast-obstacle-jump.fm2`, SHA256
+`2e544085126d48a6a0f574b4f9192efad73aa4aa0bd0d919a8f9972d4320f277`.
+Branch8852 atX1734/Y176, after the successful later obstacle jump and before
+injury. Target world1/level1 (2-2) readiness, including its actual entry area.
+128layers, at most32768expansions and1024search frames plus1600neutral ending
+frames. The overall declared ceiling becomes90112expansions. Commit before
+running `search.py two-one --out local/experiments/E021/finish-two-one-001`.
+This extends a bounded route repair; it does not change earlier search inputs
+or claim optimality, and no R000 saving is inferred from this different route.

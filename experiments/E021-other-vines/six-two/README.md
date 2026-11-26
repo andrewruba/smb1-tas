@@ -91,7 +91,7 @@ wrong predicate were an analysis error, not a failure of the reference movie.
 The205 height entries completed.127 explicit entries produce facing0/X1434;
 37 enter engine1. Active-engine placements range Y32..48 and land beyond the
 pipes. The high boundary `height-u14-lrud` places atY31 on42826, starts forced
-auto-climb, and later loads ordinary cloud area35. An Up16 ordinary-Right
+auto-climb, and later follows the ordinary cloud transition. An Up16 ordinary-Right
 control starts auto-climb at the same frame. Cloud travel is distinct from an
 ending. Most held-Right+B continuations eventually die without repair;
 the verified section comparison remains the preserved reference suffix.
@@ -283,3 +283,18 @@ in these finite families. Other approach histories and route combinations are
 not ruled out. R000 does not visit6-2, and this research parent's long prefix
 must not be treated as a competitive R000 route. Root separately evaluates
 route relevance and performs original-start FCEUX validation.
+
+
+## Destination-byte interpretation correction
+
+The earlier description "cloud area35" confused the destination byte with the
+active area. The high-contact trace retains destination180 ($b4) through the
+area initialization, then the parser changes it to35 ($23), entrance10, at42922
+before control becomes ready at43238. `GetAreaDataAddrs` consumes AreaPointer
+when initializing an area (`prg.asm`:3974 onward), while `ParseRow0e` can replace
+AreaPointer/EntrancePage with a future exit (`prg.asm`:6996–7014). The cloud
+stream used by3-1/6-2 contains world-specific return commands
+(`levels/enemies.asm`:191–195). Thus35 is the later return destination, not an
+active-cloud identifier. The conclusion is an ordinary cloud transition; raw
+trace bytes and original manifests are preserved unchanged. The cumulative
+summary's `destination` fields are raw future-pointer observations throughout.
