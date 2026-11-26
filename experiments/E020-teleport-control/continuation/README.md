@@ -81,3 +81,38 @@ as its explicit parent, with output `continuation-stair-ROUTE-001`.
 All output paths must be fresh. No emulator trials have run at this plan stage;
 root commits this definition before either family. Selected effects require
 independent original-start FCEUX replay; this arm runs native screening only.
+
+## Walking and first-jump results; second-jump plan
+
+The four prescribed walking entries and62 first-jump entries completed with
+matching restored baselines. Normal movement reaches X600 at8123; teleport
+movement reaches it at8073: a50-frame local lead including the teleport setup.
+Both walking controls stop atX626/Y176 against the first stair. Their cameras
+differ (normal515 versus teleport426 at8300), so equal world position alone is
+not treated as an equivalent continuation state.
+
+Single jumps reach at mostX706/Y96, below the top. The paired
+`stair-op09-h24` inputs make their first Y96 stair landing at8159 (normal,
+X692) and8110 (teleport, X693), preserving49 frames of local lead. They are the
+fixed parents for the next family, under each
+`local/experiments/E020/continuation-stair-ROUTE-001/candidates/` directory.
+The normal parent SHA256 is
+`666ed1850c92546dc8233d5aa8f53fcf20c6f7352644f255177d88acab76c40b`;
+the teleport parent SHA256 is
+`82a35a799b930b06547a4d8404e1de1b579969e51446378b6fff78fe462825c9`.
+
+Before running this family, commit this plan. Branch immediately after each
+observed landing: normal8159, teleport8110. Horizon8500. Two controls per route:
+inherited no-op and continuous Right+B through8500. Add one second Right+B+A
+jump after delay0,3,6,9,12,15,18,21,24,27,30,33,36 frames from branch+1, for
+12,24 or40 frames. All other suffix rows through8500 use Right+B. This is39
+jump variants plus two controls,41 per route; cumulative explicit budget148/800.
+No Down or pipe selection is tested yet. Record actual stair clearing, first
+X784/X800/X864 crossings, and grounded states for a later pipe-entry family.
+
+Generate `second ROUTE`, then run the native observer against that route's
+`stair-op09-h24.fm2`, writing `continuation-second-ROUTE-001`. No second-jump
+trials have run at this plan stage. First-jump generator identifiers were fixed
+from literal plus/minus to filename-safe p/m before trials; input windows did
+not change. A mistaken config-as-movie invocation was rejected by header
+validation before emulator launch and did not consume a trial.

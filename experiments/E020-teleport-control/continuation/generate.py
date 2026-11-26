@@ -13,14 +13,29 @@ END = 8300
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument('family', choices=['walk', 'stair'])
+    parser.add_argument('family', choices=['walk', 'stair', 'second'])
     parser.add_argument('route', choices=BRANCHES)
     parser.add_argument('--out', required=True, type=Path)
     args = parser.parse_args()
     branch = BRANCHES[args.route]
+    end = END
     trials = [{'id': 'noop', 'edits': []}]
     anchor = None
-    if args.family == 'walk':
+    if args.family == 'second':
+        branch = {'normal': 8159, 'teleport': 8110}[args.route]
+        end = 8500
+        trials.append({'id': 'right-b', 'edits': [
+            {'frame': branch + 1, 'length': end - branch, 'buttons': 'R.....B.'}]})
+        for delay in range(0, 37, 3):
+            for hold in [12, 24, 40]:
+                start = branch + 1 + delay
+                edits = []
+                if delay:
+                    edits.append({'frame': branch + 1, 'length': delay, 'buttons': 'R.....B.'})
+                edits.append({'frame': start, 'length': hold, 'buttons': 'R.....BA'})
+                edits.append({'frame': start + hold, 'length': end - start - hold + 1, 'buttons': 'R.....B.'})
+                trials.append({'id': f'second-d{delay:02d}-h{hold}', 'edits': edits})
+    elif args.family == 'walk':
         trials.append({'id': 'right-b', 'edits': [
             {'frame': branch + 1, 'length': END - branch, 'buttons': 'R.....B.'}]})
     else:
@@ -43,7 +58,7 @@ def main():
                 sign = 'm' if offset < 0 else 'p'
                 trials.append({'id': f'stair-o{sign}{abs(offset):02d}-h{hold}', 'edits': [
                     {'frame': start, 'length': hold, 'buttons': 'R.....BA'}]})
-    config = {'branch_frame': branch, 'end_frame': END, 'trials': trials}
+    config = {'branch_frame': branch, 'end_frame': end, 'trials': trials}
     args.out.parent.mkdir(parents=True, exist_ok=True)
     with args.out.open('x') as output:
         output.write(json.dumps(config, indent=2)+'\n')
