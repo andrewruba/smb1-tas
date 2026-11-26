@@ -214,3 +214,63 @@ untouched when speed is zero. The assertion and prose were corrected to match
 that original RAM; the start state, frame bounds and inputs were not changed.
 The failed `model-001` output directory is preserved; the completed search uses
 a fresh directory. This is an implementation correction, not a gameplay result.
+
+## Post-search audit: later water collisions and position writers
+
+After E038 closed, a separate **read-only audit** inspected the later water
+route. It added no controller trials, model cases or emulator replays and does
+not extend the finite model to collisions. Existing source and trace evidence
+gave no new supported mechanism worth another bounded search.
+
+The original-start R000 FCEUX trace at
+`local/experiments/E025/fresh-r000-001/trace.csv` shows **666 consecutive updates,
+16749–17414 inclusive**, each advancing exactly 1.5 px from its preceding frame.
+All those samples retain raw speed24, collision bits255 and side timer0. The
+ground contacts at 16801 and 17054 do not lose horizontal distance. At 17414,
+X1074.8125 remains 3/16 px below the integer X1075 side-probe threshold; first
+pipe engine2 is 17415. These are observations of R000, not bounds on every route.
+
+The source provides a separate displacement argument. `ImpedePlayerMove`
+(11547–11589) adds +1 X only when post-physics signed speed is at most zero,
+then clears speed. Including ordinary horizontal movement, that branch advances
+at most 1 px in a frame without another position writer. Positive speed either
+skips the positive push or receives a negative ejection. One background pass
+returns after its first ejection; it does not chain several pushes. Floor
+alignment and the ceiling response change vertical state rather than adding X
+(11153–11235). These branches cannot improve a capped 1.5 px baseline update
+from the same starting position. This is a source argument, not a collision
+extension of `model.py` or evidence that an earlier setup can never matter.
+
+The matching route triggers are also absent in the existing evidence:
+
+- Visit17 logs all 80 loaded columns0–79. Their complete metatile set is
+  `00,12,13,14,15,62,6b,6c`: no coin, climbable or spring tile. Coin-contact early
+  returns at 11153–11199 therefore have no coin to consume on this loaded route.
+- The actual `L_WaterArea3` stream has no row-$0c hole object. The existing
+  frame16719 FCEUX RAM has zero in all whirlpool/cannon bytes `$046a–$047d`.
+  `Hole_Empty` installs those records (3804–3831), and `ProcessWhirlpools` skips
+  zero-page records (5375–5456). Its alternating-frame horizontal pull has no
+  matching trigger here. The RAM comes from the retained `sustained-l` replay
+  **before its first edited input**; its complete input prefix through16719 is
+  checked against R000, not its whole movie.
+- The trace's active enemy IDs are7,13,27,29 (squid, piranha and firebars), with
+  small Mario throughout. Ordinary water contact reaches injury before the
+  land-stomp branch, then `KillPlayer` (10505–10619). No carrying platform or
+  useful horizontal contact boost was identified on this route.
+
+[downstream-audit.json](evidence/downstream-audit.json) records exact source and
+trace paths/SHA256 hashes, compact checkpoints, source-range hashes, tile data,
+initial whirlpool bytes and explicit exclusions. `downstream_audit.py` rebuilds
+those observations from existing files; the main catalog now checks it too:
+
+```sh
+python3 experiments/E032-water-prefix-bound/downstream_audit.py
+python3 experiments/E032-water-prefix-bound/catalog.py
+```
+
+E012 covered late pipe input families, E030 startup stroke policies, and E032
+the defined noncolliding horizontal relaxation. This later audit inspected
+other source branches without relabeling any of those searches as exhaustive.
+A different entrance, earlier collision/input coupling, power-up route or
+unshown object-state mechanism remains outside the conclusion. No global
+optimality or additional finish result is claimed.

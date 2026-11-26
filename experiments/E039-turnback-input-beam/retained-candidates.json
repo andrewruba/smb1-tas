@@ -1,0 +1,37 @@
+[
+  {
+    "path": "experiments/E039-turnback-input-beam/candidates/early-destination.fm2",
+    "source_movie": "layer_goal-16507-1.fm2",
+    "sha256": "1884c0414244a0f23430539d24f21f54702a456ff533cd0a1b4ab815a266cfcc",
+    "note": "Measured destination2/0 at16507, eight frames earlier; still rightward speed27. Exported prefix only, inherited full continuation unmeasured.",
+    "classification": "changed_input_prefix",
+    "changed_rows": 17,
+    "first_changed_frame": 16491,
+    "last_changed_frame": 16507
+  },
+  {
+    "path": "experiments/E039-turnback-input-beam/candidates/loaded-left-setup.fm2",
+    "source_archive": "useful.csv",
+    "source_frame": 16512,
+    "masks_hex": "828282828282828282828240810101010101010101010101010100000000000000000000000000808080404000404040404040400000000000000000000040",
+    "masks_sha256": "7065bee36a4af0dab3019695a33c033b77990e4c7329daedb673da5d5a4f19b6",
+    "sha256": "70229e23a247de60d7eeebae9b38618b504032b63b46bac999bf55877d83f58b",
+    "observation": {
+      "x": "3456.9375",
+      "y": "128",
+      "state": "0",
+      "signed_speed": "-2",
+      "force": "96",
+      "facing": "2",
+      "moving": "2",
+      "camera": "3345",
+      "pointer": "2",
+      "entrance": "0"
+    },
+    "note": "Changed loaded grounded leftward setup on16512; X3456.9375, speed-2. Exact archived prefix followed by R000; no new continuation or full-run gain tested.",
+    "classification": "changed_input_prefix",
+    "changed_rows": 14,
+    "first_changed_frame": 16489,
+    "last_changed_frame": 16511
+  }
+]

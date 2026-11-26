@@ -1,0 +1,110 @@
+{
+  "status": "no_gain",
+  "adaptive_expansions": 893984,
+  "generated_entry_states": 848,
+  "terminal_continuations": 64,
+  "continuation_frames": 15968,
+  "baseline_room_ready": 16719,
+  "best_room_ready": 16719,
+  "observed_room_frames_saved": 0,
+  "automatic_anchor_continuations": 6,
+  "source_run": "local/experiments/E039/joint-001",
+  "source_run_sha256": "22e3261e452e196d2985d7f06054ded1843f640eba90dfc2590635f9b61aa196",
+  "complete_marker_sha256": "3749546f974bb72d5810a95382935461509f1aeb8b771ce3ed4fd85ef5487de0",
+  "run_log_sha256": "ae919d2d6a92a8da215ec00980e2e12bb127d65f6552cd405fa805be64bc0880",
+  "pinned_files_verified": 17,
+  "job_reconstructed": true,
+  "exported_movies_reconstructed": 206,
+  "layers": 111,
+  "useful_rows": 48664,
+  "entry_groups": 11,
+  "selected_group_representatives": 11,
+  "selected_fill_entries": 53,
+  "excluded_entry_states": 784,
+  "earliest_entry_frame": 16549,
+  "entry_frame_distribution": {
+    "16549": 16,
+    "16550": 150,
+    "16551": 70,
+    "16552": 74,
+    "16553": 86,
+    "16554": 106,
+    "16555": 78,
+    "16556": 68,
+    "16558": 4,
+    "16559": 48,
+    "16560": 148
+  },
+  "entry_destination_distribution": {
+    "2:0": 848
+  },
+  "selected_terminal_full_ram_equal_r000": 16,
+  "selected_terminal_full_ram_different_r000": 48,
+  "retained_candidates": [
+    {
+      "path": "experiments/E039-turnback-input-beam/candidates/early-destination.fm2",
+      "source_movie": "layer_goal-16507-1.fm2",
+      "sha256": "1884c0414244a0f23430539d24f21f54702a456ff533cd0a1b4ab815a266cfcc",
+      "note": "Measured destination2/0 at16507, eight frames earlier; still rightward speed27. Exported prefix only, inherited full continuation unmeasured.",
+      "classification": "changed_input_prefix",
+      "changed_rows": 17,
+      "first_changed_frame": 16491,
+      "last_changed_frame": 16507
+    },
+    {
+      "path": "experiments/E039-turnback-input-beam/candidates/loaded-left-setup.fm2",
+      "source_archive": "useful.csv",
+      "source_frame": 16512,
+      "masks_hex": "828282828282828282828240810101010101010101010101010100000000000000000000000000808080404000404040404040400000000000000000000040",
+      "masks_sha256": "7065bee36a4af0dab3019695a33c033b77990e4c7329daedb673da5d5a4f19b6",
+      "sha256": "70229e23a247de60d7eeebae9b38618b504032b63b46bac999bf55877d83f58b",
+      "observation": {
+        "x": "3456.9375",
+        "y": "128",
+        "state": "0",
+        "signed_speed": "-2",
+        "force": "96",
+        "facing": "2",
+        "moving": "2",
+        "camera": "3345",
+        "pointer": "2",
+        "entrance": "0"
+      },
+      "note": "Changed loaded grounded leftward setup on16512; X3456.9375, speed-2. Exact archived prefix followed by R000; no new continuation or full-run gain tested.",
+      "classification": "changed_input_prefix",
+      "changed_rows": 14,
+      "first_changed_frame": 16489,
+      "last_changed_frame": 16511
+    }
+  ],
+  "room_observation_distribution": {
+    "16719": 16,
+    "16720": 39,
+    "16721": 1,
+    "16722": 1,
+    "16723": 1,
+    "16724": 1,
+    "16725": 1,
+    "16726": 1,
+    "16728": 1,
+    "16729": 1,
+    "16730": 1
+  },
+  "archive_hashes": {
+    "continuations.csv": "3541138d0b482a8016f9ea9a112b021a9bb3a22b9498ff3d886ad870b657b697",
+    "controls.csv": "7a6c0aa493848fbf1553c85706604415ec01715571f8bf92b65472eb1589e6bb",
+    "entries.csv": "149366a3dc3a681923e06f665bcb70fb41f5ee5c47811fe8ef540a556ead748d",
+    "layers.csv": "4437f2cab42abfdbae10465236a0fa229d28c2cd6f48b0d7036fb9ca3c5f81ec",
+    "paths.csv": "972725135cbae5d85fba7211ad0927565c1219d3cb94e808c8af05b6340e31e9",
+    "useful.csv": "0cdff32edb3f36d5d78bd78e4ddb4eb8540ef01e16dfec3d4917652b7c802e94"
+  },
+  "outputs_sha256": {
+    "source-run.json": "22e3261e452e196d2985d7f06054ded1843f640eba90dfc2590635f9b61aa196",
+    "definition-verification.json": "6f9633ff99170694c17eb287e1f3bc73fee49d2e43ccbb5a26cdb68cf474dc84",
+    "controls.csv": "7a6c0aa493848fbf1553c85706604415ec01715571f8bf92b65472eb1589e6bb",
+    "layer-screening.csv": "2d40c3dd64073b97d8a085c9b59f8c082e9a2b2037934c57db33eb0674acb2e0",
+    "useful-examples.json": "5bf5d23a777fd3deec017e16104d7b9c2b66cab4ac9cc5658d18eafe9f3d3970",
+    "entry-selection.csv": "986330fdbbb09402525bf2ab611358956d088dea357dff823aa2395a30174b82"
+  },
+  "scope": "Offline consistency and exact input reconstruction for the declared heuristic beam. All entry rows are checked; compact evidence retains only selected entry fields and full source hashes. Water-ready frames are recorded native observations, not independently inferable from terminal RAM. Protected repeats and full-savestate assertions are evidenced by completion of the pinned worker, not a second replay by this catalog. Useful baseline-relative labels cannot be independently recomputed without the unlogged baseline trajectory. No global optimality or calibrated full-run gain is claimed."
+}

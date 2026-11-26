@@ -1,11 +1,97 @@
 # E039 — Joint approach, destination loading and return to water
 
+## Completed result: no earlier water arrival in this bounded search
+
+Definition commit `0488972` ran **893,984 adaptive expansions** over all 111
+layers. It generated **848 distinct pipe-entry states**, all with destination
+2/0. The earliest entry remains **16549**. The defined reservoir selected 64
+entries: 11 frame/destination group representatives and 53 additional entries.
+Their fixed continuations consumed 15,968 frames and all reached correct water
+readiness by 16800. The best remains **16719**, tying R000; no repair or record
+promotion followed.
+
+| Selected water readiness | Entries | Difference from R000 |
+| --- | ---: | --- |
+| 16719 | 16 | Tie |
+| 16720 | 39 | 1 frame later |
+| 16721–16730 | 9 | 2–11 frames later |
+
+All 16 generated earliest-entry states were included and tied. Their full 2 KiB
+RAM at 16800 equals the R000 control; this is RAM evidence, not proof of complete
+emulator-state identity. The other 48 selected continuations are later and have
+different terminal RAM. The 784 excluded entry states remain recoverable but
+were not individually continued. Earlier entry alone was never the score.
+
+All three direct anchor controls and their three repeated continuations passed
+per-frame full-RAM/counter checks. They reproduce water at 16719 for R000,
+16728 for E009 and 16740 for E018. The E018 full-anchor control includes its
+later original changes through 16600; a beam prefix truncated at 16560 resumes
+R000 afterward and is not validated by that full-anchor outcome.
+
+## Useful intermediate observations retained
+
+Actual destination 2/0 first appears among the generated states on **16507**,
+eight frames before R000 and three before the retained E009 route. Those states
+are still moving right at speed 27 at X3457/camera3345. Both grounded Y128 and
+newly jumping Y123 versions occur. The retained best-scored example is
+`candidates/early-destination.fm2`, ending its changed prefix at the Y123 state.
+Its later inherited continuation was not separately run.
+
+Among archived useful rows, the first loaded leftward states occur on **16512**,
+the same frame as E009. The changed prefix retained as
+`candidates/loaded-left-setup.fm2` reaches grounded X3456.9375/Y128, speed −2,
+force96: 0.875px farther left than E009's measured X3457.8125. It changes 14
+controller rows, from 16489 through 16511. The recorded 16532 X3443.25/speed−26
+state belongs to R000 itself; useful-state labels can include the baseline, and
+that unchanged movie is not retained as a changed witness. The two retained
+prefixes are distinct histories, not a trajectory joining their best observations.
+The first recorded loaded pipe-top support
+still occurs on 16547, matching R000. The defined search did not convert these
+earlier or farther-left intermediate states into earlier checked water readiness.
+
+The two retained movies are exact input-prefix witnesses followed by R000's
+suffix. Their full-run finish is unmeasured. Recovering the second movie from
+the archived prefix added no emulator trial. `retained-candidates.json` records
+their source, hashes and changed-row counts. The catalog rejects a retained
+changed witness with the parent hash and labels recorded examples that reproduce
+an anchor prefix. No unsupported claim of a completed changed run is made.
+
+## Evidence and verification limits
+
+This result is **native-only**. No new FCEUX replay or calibrated finish check
+was performed for E039. The native controls verify restoration and deterministic
+replay, not cross-emulator timing. There is no demonstrated full-run saving.
+
+`catalog.py` checks the 17 definition pins against the clean source commit and
+current executable/data files, reconstructs the complete job and all 206 exported
+movies, checks every entry's fields against its recorded RAM, independently
+recomputes the reservoir selection, and verifies counts and continuation outcomes.
+It also checks the two retained witnesses. Compact evidence includes:
+
+- `evidence/summary.json`, `source-run.json` and `definition-verification.json`.
+- `evidence/entry-selection.csv`: all 64 measured transition outcomes.
+- `evidence/layer-screening.csv`: every layer and useful-state counts.
+- `evidence/useful-examples.json`: exact masks for selected intermediate states.
+- `evidence/controls.csv`: the three direct anchor outcomes; completion of the
+  pinned worker evidences their unchanged repeat checks.
+
+All 48,664 useful rows, 848 entries, excluded prefixes and bulk logs remain under
+ignored `local/experiments/E039/joint-001/`. The catalog does not replay them.
+These finite beam, bucket, phase and reservoir limits do not prove that every
+possible controller route is optimal. This definition is closed without a wider
+search or another repair family.
+
+```sh
+python3 experiments/E039-turnback-input-beam/catalog.py --write
+python3 experiments/E039-turnback-input-beam/catalog.py
+```
+
 ## Definition before execution
 
 Parent R000, original-start movie SHA256
 `66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b`.
-No emulator search or new gameplay trial has run. Root reviews and commits this
-definition before GO; any E038 gain takes priority over starting this search.
+At definition time no emulator search or new gameplay trial had run. Root
+reviewed and committed the definition before GO; any E038 gain had priority.
 Root owns git, generated progress, independent FCEUX and record promotion.
 
 The required workflow, timing, toolchain, verified game code, acceleration and

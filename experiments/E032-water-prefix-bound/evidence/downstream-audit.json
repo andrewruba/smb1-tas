@@ -1,0 +1,247 @@
+{
+  "kind": "Post-search read-only source and existing-evidence audit",
+  "new_input_trials": 0,
+  "new_emulator_replays": 0,
+  "model_scope_unchanged": true,
+  "provenance": {
+    "local/experiments/E025/fresh-r000-001/trace.csv": "558082d7de5a2e64159893bd3df96615c9a5f66593e85c964a45489f894a919c",
+    "local/experiments/E025/fresh-r000-001/columns.csv": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "local/experiments/E025/fresh-r000-001/validation.json": "c1640dd1167cf3b9618a069221c5e461d2d3c123d053abb819388dca00aa861c",
+    "local/experiments/E032/fceux-left-001/trace.csv": "d3ecb8b72ee7f2105cced3e891cc11cdc205ee7621b1139ff32faab7b201b8aa",
+    "local/experiments/E032/fceux-left-001/validation.json": "edaa21ecf726155420e9480ea931fe249a88fe1b635bc797785ec467edbe75f1",
+    "experiments/E032-water-prefix-bound/candidates/sustained-l.fm2": "33bed8e2e0ecf4da74d0dff1b93e54e9a8ff39f7ed8968d529094b9dd5e9c845",
+    "movies/reference/happylee-smb-warps-1715M.fm2": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/levels/objects.asm": "b9fbea0d03404a66977e3f4f400db56e48ece23f104da5e5d383683573b3198b",
+    "external/smb1-disassembly/src/ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164",
+    "external/smb1-disassembly/src/levels/enemies.asm": "6757f4541c62467555302e26135faad42ef2ecc4ae6a267b29ad20c52615efe2"
+  },
+  "trace_observation": {
+    "preceding_frame": 16748,
+    "first_update": 16749,
+    "last_update": 17414,
+    "updates": 666,
+    "delta_x_ticks": 384,
+    "ticks_per_pixel": 256,
+    "raw_speed": 24,
+    "collision_bits": 255,
+    "side_timer": 0,
+    "small_mario": true,
+    "checkpoints": [
+      {
+        "frame": 16748,
+        "x_page": 0,
+        "x": 75,
+        "x_sub": 208,
+        "y": 134,
+        "state": 1,
+        "speed": 24,
+        "force": 240,
+        "facing": 3,
+        "collision": 255,
+        "side_timer": 0,
+        "engine": 8,
+        "camera_page": 0,
+        "camera_x": 0
+      },
+      {
+        "frame": 16801,
+        "x_page": 0,
+        "x": 155,
+        "x_sub": 80,
+        "y": 128,
+        "state": 0,
+        "speed": 24,
+        "force": 240,
+        "facing": 3,
+        "collision": 255,
+        "side_timer": 0,
+        "engine": 8,
+        "camera_page": 0,
+        "camera_x": 50
+      },
+      {
+        "frame": 16802,
+        "x_page": 0,
+        "x": 156,
+        "x_sub": 208,
+        "y": 126,
+        "state": 1,
+        "speed": 24,
+        "force": 32,
+        "facing": 1,
+        "collision": 255,
+        "side_timer": 0,
+        "engine": 8,
+        "camera_page": 0,
+        "camera_x": 51
+      },
+      {
+        "frame": 17054,
+        "x_page": 2,
+        "x": 22,
+        "x_sub": 208,
+        "y": 176,
+        "state": 0,
+        "speed": 24,
+        "force": 232,
+        "facing": 1,
+        "collision": 255,
+        "side_timer": 0,
+        "engine": 8,
+        "camera_page": 1,
+        "camera_x": 166
+      },
+      {
+        "frame": 17055,
+        "x_page": 2,
+        "x": 24,
+        "x_sub": 80,
+        "y": 174,
+        "state": 1,
+        "speed": 24,
+        "force": 128,
+        "facing": 3,
+        "collision": 255,
+        "side_timer": 0,
+        "engine": 8,
+        "camera_page": 1,
+        "camera_x": 168
+      },
+      {
+        "frame": 17414,
+        "x_page": 4,
+        "x": 50,
+        "x_sub": 208,
+        "y": 112,
+        "state": 1,
+        "speed": 24,
+        "force": 136,
+        "facing": 3,
+        "collision": 255,
+        "side_timer": 0,
+        "engine": 8,
+        "camera_page": 3,
+        "camera_x": 128
+      },
+      {
+        "frame": 17415,
+        "x_page": 4,
+        "x": 52,
+        "x_sub": 80,
+        "y": 112,
+        "state": 0,
+        "speed": 24,
+        "force": 184,
+        "facing": 1,
+        "collision": 255,
+        "side_timer": 0,
+        "engine": 2,
+        "camera_page": 3,
+        "camera_x": 128
+      }
+    ],
+    "first_pipe_engine2": 17415,
+    "prior_x": 1074.8125,
+    "side_probe_x_adder": 13,
+    "required_player_integer_x": 1075,
+    "shortfall_ticks": 48,
+    "active_enemy_ids": [
+      7,
+      13,
+      27,
+      29
+    ]
+  },
+  "route_geometry": {
+    "visit": 17,
+    "loaded_columns": 80,
+    "world_columns": [
+      0,
+      79
+    ],
+    "tile_values_hex": [
+      "00",
+      "12",
+      "13",
+      "14",
+      "15",
+      "62",
+      "6b",
+      "6c"
+    ],
+    "coin_tiles_present": false,
+    "climb_or_spring_tiles_present": false,
+    "water_area3_bytes": "490f1e0139735e07ae0b1e826e889e020d042e0b45094e0fed47fd",
+    "row_0c_object_records": 0,
+    "original_start_frame": 16719,
+    "whirlpool_addresses": "0x046a..0x047d inclusive",
+    "whirlpool_bytes": "0000000000000000000000000000000000000000",
+    "original_start_ram_sha256": "0cb6be0f5baf672340923e031d5c98dc04895387390fa5acefe914973a9fd30d"
+  },
+  "source_facts": [
+    {
+      "name": "single background ejection",
+      "source": {
+        "path": "external/smb1-disassembly/src/prg.asm",
+        "first_line": 11547,
+        "last_line": 11589,
+        "sha256": "fda36c9570d3fab741665fce894e0aeff0989296030978704c2cb608ca8a1e06"
+      },
+      "conclusion": "RImpd permits +1 X only at post-physics signed speed <=0, then clears speed. Positive speed skips that push or takes -1. With no additional position writer, the +1 branch advances at most 1 pixel including horizontal motion, below the observed 1.5-pixel update."
+    },
+    {
+      "name": "vertical collision responses",
+      "source": {
+        "path": "external/smb1-disassembly/src/prg.asm",
+        "first_line": 11153,
+        "last_line": 11235,
+        "sha256": "62e604f555e4cb68d7d67a3fdefeeba3c6124c65b64599fa552a6f5aed9c3eaf"
+      },
+      "conclusion": "NYSpd sets vertical speed1; LandPlyr aligns Y and clears vertical speed/force. These writes do not add X. Foot ejection returns directly through ImpedePlayerMove; side handling likewise stops at its first collision."
+    },
+    {
+      "name": "coin early return",
+      "source": {
+        "path": "external/smb1-disassembly/src/prg.asm",
+        "first_line": 11153,
+        "last_line": 11199,
+        "sha256": "f2e3da08dc8299231cdf9c59cd9a1681151a8b49624d520165be3389808a67d6"
+      },
+      "conclusion": "Head or feet coin contact skips remaining background checks, but no c2/c3 coin metatile occurs in these 80 loaded columns."
+    },
+    {
+      "name": "whirlpool creation and displacement",
+      "source": {
+        "path": "external/smb1-disassembly/src/prg.asm",
+        "first_line": 3804,
+        "last_line": 3831,
+        "sha256": "3d5cb6233c8d0c3ff7ec5e3efd967e67ca8b2e8e7b0646b8d4962935dbcff667"
+      },
+      "displacement_source": {
+        "path": "external/smb1-disassembly/src/prg.asm",
+        "first_line": 5375,
+        "last_line": 5456,
+        "sha256": "30fb51338b1011d8f9fe6d5ca7a726617bf9c2586b9eaed4ed477bf494735817"
+      },
+      "conclusion": "Hole_Empty installs whirlpool records; the actual water-area3 stream has no row0c object. Records begin zero. ProcessWhirlpools skips zero-page records, so the +/-1 alternating-frame pull lacks a route trigger."
+    },
+    {
+      "name": "water enemy contact",
+      "source": {
+        "path": "external/smb1-disassembly/src/prg.asm",
+        "first_line": 10505,
+        "last_line": 10619,
+        "sha256": "14b79f447cc0e30b9a0ee20dd93f733a3278ddf873353ed4aec77c47d1bc768e"
+      },
+      "conclusion": "The observed enemies are squid, piranha and firebars, not carrying platforms. Ordinary underwater contact reaches injury before the land-stomp branch; small Mario reaches KillPlayer. No useful player horizontal boost is identified."
+    }
+  ],
+  "exclusions": [
+    "The E032 finite model still covers only its declared noncolliding horizontal startup relaxation.",
+    "The trace proves the stated R000 observations, not that every controller history has the same geometry.",
+    "The ejection inequality is a source argument for one background update without another position writer; it is not a new exhaustive collision model.",
+    "A different entrance, earlier collision/input coupling, power-up route, unshown object-state mechanism, or a different actual position writer is not globally excluded."
+  ],
+  "conclusion": "No new supported middle/late-water trial gate emerged: there is no observed horizontal loss to recover and no matching affordable source trigger for an extra positive displacement. No global optimality or new finish result is claimed."
+}

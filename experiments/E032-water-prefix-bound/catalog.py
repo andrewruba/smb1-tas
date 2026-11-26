@@ -11,6 +11,7 @@ from pathlib import Path
 
 import generate
 import model
+import downstream_audit
 
 HERE, ROOT = model.HERE, model.ROOT
 LOCAL = ROOT/'local/experiments/E032'
@@ -132,7 +133,8 @@ def main():
         path=HERE/name
         if a.write:path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(data)
         else:assert path.read_bytes()==data,name
-    print('E032: 17 exact movies, 41 matching upper bounds, 731 native update checks; no gain.')
+    downstream_audit.check(a.write)
+    print('E032: 17 exact movies, 41 matching upper bounds, 731 native update checks; no gain. Later-water audit checks 666 existing capped updates.')
 
 
 if __name__=='__main__':main()

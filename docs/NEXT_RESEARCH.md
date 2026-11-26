@@ -39,18 +39,33 @@ finish. The following results narrow the next search; they do not complete it.
   Down alone still leaves Mario 1/16px short. Combining Down with horizontal
   input clears the effective pipe request. A selected later entry has more X
   but the same room time. No new FCEUX or full-run verification is claimed.
+- [E039 joint turn-back inputs](../experiments/E039-turnback-input-beam/README.md)
+  explores 893,984 full-savestate branches and finds 848 pipe-entry states.
+  Destination 2/0 can load eight frames early, but no generated entry precedes
+  16549. The 64 selected continuations reach water at 16719 or later; all 16
+  tied arrivals converge to R000's terminal RAM. Earlier loading alone did not
+  pay back the return geometry. This result has native validation only.
 
 Counts above distinguish model transitions, adaptive emulator branches, fixed
 input entries and observational replays. No new record was promoted. Repeating
 first-stroke grids or the tested grounded schedules is lower priority than a
-different contact route. [E039](../experiments/E039-turnback-input-beam/README.md)
-next joins the earlier turn-back approach jump, camera loading and return-pipe
-contact. Prior turn searches kept the approach jump fixed. Its independently
-reviewed bound is 909,312 adaptive branches and 64 entry continuations, with
-success requiring the correct underwater room before 16719. Anchor controls
-with later edits do not validate truncated search exports; each selected entry
-must pass its own continuation. Commit the definition before execution, then
-carry any earlier correct room through the finish.
+different contact route. A read-only third-entrance review found no new trial
+gate in the simple final-room-startup transfer. R000 sacrifices 5/16px during
+its first hop to remain supported for the next jump. Under the ordinary foot
+geometry, adding that distance would leave the pipe before the fresh jump.
+At frame16378, R000 is X3148.9375 and support requires X<3149. Moving Left a
+frame earlier instead loses the cached-speed25 gate; jumping with Left skips
+the grounded facing update. These source/trace comparisons are not a replay
+of a new route or an exhaustive third-entrance search.
+
+The next review returns to the retained 4-2 nine-frame local gain and the early
+offset-building contact, before allocating another search. It must identify a
+way to improve progress and preserve the camera separation together; repeating
+the tested foothold recovery or late-brake grids is insufficient. The later
+roof-route arm remains parked. Any new family must be defined and committed
+before execution; carry any earlier correct section through the finish.
+Anchor controls with later edits do not validate truncated exports, which must
+pass their own continuations.
 
 ## Latest directed pass: E030–E031
 
