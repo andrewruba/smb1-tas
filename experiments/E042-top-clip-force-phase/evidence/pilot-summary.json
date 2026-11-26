@@ -1,0 +1,73 @@
+{
+  "status": "pilot_complete_positive_prefix",
+  "source_commit": "623ffb12d1b24b365e08a32dd4dc7fdb8b536fab",
+  "source_dirty": false,
+  "definition_sha256": "71b74e43402092c2ad0d37eb410862180182bc5f06e0f7c744cc7cdd3e4f7a0d",
+  "definition_pins": 23,
+  "explicit_entries": 9,
+  "changed_entries": 8,
+  "harness_automatic_controls": 2,
+  "unchanged_reobservations": 9,
+  "observer_automatic_controls": 2,
+  "movement_gate": {
+    "frames_each": 14,
+    "fields_each": 30,
+    "histories": 9,
+    "comparisons": 3780,
+    "mismatches": 0
+  },
+  "integer_speed_gate": [
+    "k6",
+    "k7"
+  ],
+  "historical_prefix_values": 592,
+  "historical_prefix_mismatches": 0,
+  "full_terminal_ram_pairs": 10,
+  "terminal_bytes_each": 2048,
+  "target_frame_pairs": 10,
+  "first_target_frames": {
+    "baseline": 7933,
+    "k0": 7933,
+    "k1": null,
+    "k2": null,
+    "k3": null,
+    "k4": null,
+    "k5": null,
+    "k6": null,
+    "k7": null,
+    "k8": null
+  },
+  "selected": [
+    {
+      "trial_id": "k1",
+      "path": "candidates/k1.fm2",
+      "sha256": "a62137b05baf428b6d53974312eed95eec0d6964a846fb83d4117d9ae2c0c513"
+    },
+    {
+      "trial_id": "k2",
+      "path": "candidates/k2.fm2",
+      "sha256": "a97811768f4aadf82853b3242191d481136126906bc102764d7121e9d4f51a92"
+    },
+    {
+      "trial_id": "k6",
+      "path": "candidates/k6.fm2",
+      "sha256": "93d64cddc2bc6adcf902221eb646a0af5070dde650f9488402099ca2a77b00ab"
+    }
+  ],
+  "source_files_sha256": {
+    "local/experiments/E042/pilot-001/run.json": "d287f8572860062eaf31b6bc4b00e9aa20060c87891854f109019ae27d455cdd",
+    "local/experiments/E042/pilot-001/job.lua": "bdab190c20da83637ae18fd7e8cfc3cbee3f86330e8eec20feab49953070a466",
+    "local/experiments/E042/pilot-001/results.csv": "069fe8633aace6bee4e43621da8be5cc05331133d27556d6628963ab41076da8",
+    "local/experiments/E042/pilot-001/observations.csv": "0bb0d3152eb1116582f1d314615783cd165aa43696e723cb90cd3c3d475da4cd",
+    "local/experiments/E042/pilot-001/complete.txt": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+    "local/experiments/E042/pilot-observed-001/observation.json": "e188b8d4f6672867078ae0c6830c895be26562c24a6e2d36fc6a4b03f9a03667",
+    "local/experiments/E042/pilot-observed-001/checkpoints.csv": "19669b15fe18c45226db0a3ffd4d94350cf0325811f915c6af58da4336a89c8f",
+    "local/experiments/E042/pilot-observed-001/terminal.csv": "4226363601be2558e3c35d24fcb4e01588c33c006c0c0e2afc0f8d4de4ff3b35",
+    "local/experiments/E042/pilot-observed-001/summary.csv": "c5c22e30b1f74238c18a05397ca7d169fb2f7b6126abf98bea10c74cee242371",
+    "local/experiments/E042/pilot-observed-001/branch-ram.hex": "8224a8d70b979dc9747ba78e74ce554d380a157aa1f6d5c68af5bac0bc230c70",
+    "local/experiments/E042/pilot-observed-001/complete.txt": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22"
+  },
+  "new_fceux_replays_by_pilot": 0,
+  "followup_input_trials": 0,
+  "conclusion": "Early free-force and k6/k7 integer-speed gate verified. k1/k2 preserve fractional forward gains but lose separation and leave the ledge at6951, missing inherited A6952. No changed correct8-1 by8000. Positive prefixes retained for separately defined finite repair; no full-run gain or global optimality claim."
+}

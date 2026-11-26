@@ -1,0 +1,30 @@
+{
+  "experiment": "E042",
+  "kind": "Original-start read-only verification of unchanged completed pilot movies",
+  "new_input_trials": 0,
+  "settings": {
+    "PAL": 0,
+    "NewPPU": 0
+  },
+  "replays": [
+    {
+      "movie": "experiments/E042-top-clip-force-phase/candidates/k6.fm2",
+      "sha256": "93d64cddc2bc6adcf902221eb646a0af5070dde650f9488402099ca2a77b00ab",
+      "first": 6758,
+      "last": 6791
+    },
+    {
+      "movie": "experiments/E042-top-clip-force-phase/candidates/k2.fm2",
+      "sha256": "a97811768f4aadf82853b3242191d481136126906bc102764d7121e9d4f51a92",
+      "first": 6758,
+      "last": 6843
+    }
+  ],
+  "checks": [
+    "Original branch full2048-byteRAM equals native branch",
+    "All51 watched native values match FCEUX at each replayed update",
+    "k6 fullspeed40 on6773/6774 and firstsideimpede6787",
+    "k2 successful topclip and6843 position559.25,camera427,speed40,groundY112"
+  ],
+  "scope": "Diagnostic contact/force verification only; no full-run saving or successful later suffix claimed."
+}

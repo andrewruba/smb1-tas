@@ -1,13 +1,73 @@
 # E042 — Prepare early top-clip force without changing approach motion
 
+## Pilot result: verified force gate and useful fractional leads
+
+The nine entries and unchanged observer completed from clean commit `623ffb1`.
+All nine preserve the 30 declared movement fields through6772 (3,780 matching
+comparisons). **k6 and k7 retain raw speed40 on6773–6774**, exactly as predicted;
+the inherited route has39. Their force after the Left is8 and36 respectively.
+They then reach the wall too early: first side reset6787/Y121, versus6790/Y118
+for the inherited route. The fixed later contact inputs fail to recover them.
+
+Two smaller changes preserve the top passage and its acceleration recovery:
+
+| Case | X at6843 | X change | Camera separation | Separation change | Speed / Y |
+| --- | ---: | ---: | ---: | ---: | --- |
+| k0 | 558.9375 | 0 | 132.9375 | 0 | 40 / 112 |
+| k1 | 559.0625 | +0.125 | 132.0625 | −0.875 | 40 / 112 |
+| k2 | 559.25 | +0.3125 | 132.25 | −0.6875 | 40 / 112 |
+| k3–k5 | 466.4375 | −92.5 | 111.4375 | −21.5 | 3 / 176 |
+| k6 | 466.1875 | −92.75 | 111.1875 | −21.75 | 2 / 176 |
+| k7 | 466.25 | −92.6875 | 111.25 | −21.6875 | 0 / 176 |
+| k8 | 558.8125 | −0.125 | 131.8125 | −1.125 | 40 / 112 |
+
+The k1/k2 forward gains have a camera-separation cost; they are not strict
+Pareto improvements or timing gains. They are retained as useful changed states.
+Their inherited suffix fails at a precise ledge: at6951 the parent is grounded
+atX828.9375, while k1 at829.0625 and k2 at829.25 are already falling. Their A6952
+cannot start a land jump. Both hit the next wall at6960, die at7135 and later
+restart. They have not reached the source pipe, so this failure does not establish
+a pipe-entry or saved-scroll limit.
+
+Only k0 reaches correct playable8-1 by8000, tying7933. All592 historical prefix
+values, ten full terminal RAM pairs and ten independently derived target frames
+match. No pilot-generated movie is a verified run improvement.
+
+Root's independent original-start FCEUX replays now confirm the local k6 and k2
+results: 6,018 watched values and two complete branch RAM snapshots match. The
+k6 blocking speed reset is6787; earlier calls to the same collision routine
+only mask directions. The surviving k2 endpoint at6843 is independently
+X559.25/camera427, raw40, groundedY112. Root-owned `verification.py` and
+`evidence/verification.json` preserve this verified local mechanism separately
+from the pilot catalog. This confirmation does not establish a faster transition
+or full run.
+
+`candidates/k1.fm2`, `k2.fm2` and `k6.fm2` retain the two progress states and
+integer-speed mechanism witness. `evidence/pilot-entries.csv` records all nine
+endpoints/movie hashes/full terminal RAM hashes; `pilot-checkpoints.csv` retains
+the decisive state samples; `pilot-summary.json` pins all source output hashes.
+All other dumps and complete movies remain under ignored `local/experiments/E042/`.
+
+```sh
+python3 experiments/E042-top-clip-force-phase/catalog_pilot.py
+```
+
+This checker preserves all23 original definition pins against commit `623ffb1`.
+Only this README, outcome metadata and results table may change from those
+historical pins; executable definitions and inputs remain unchanged. The original
+`check_definition.py` is intentionally a pre-execution check for that checkout.
+E042 remains active for separately defined repairs; no further trial is implied
+by the pilot outcome. The minimal k1/k2 ledge repair is defined in `ledge/`.
+
 ## Definition before execution
 
-Nine fixed controller histories, branch after 6758 and observe through 8000.
+The original plan below defined nine fixed controller histories, branch after
+6758 and observe through8000.
 The parent is E017's complete `coast-nine-frame-retimed.fm2`, SHA256
 `d813704d3a11cb7390bf602802cd8e031aa4c0f646188796a4c1d7f54eb1215d`.
 Its measured wrong-warp readiness is 7238 and playable 8-1 is 7933. This retimed
 suffix is section-validated; it is not represented as an independently verified
-full-run record. No E042 gameplay has run. Root reviews and commits before GO.
+full-run record. Root reviewed and committed this plan before its pilot GO.
 
 The required workflow, progress, scoring, trick setups, toolchain, verified game
 code, acceleration reference and E006 hypotheses were read. The existing bounded

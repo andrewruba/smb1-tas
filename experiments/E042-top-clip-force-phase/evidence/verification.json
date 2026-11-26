@@ -1,0 +1,232 @@
+{
+  "experiment": "E042",
+  "status": "verified_local_mechanisms",
+  "original_start": true,
+  "new_input_trials": 0,
+  "total_matching_values": 6018,
+  "full_branch_ram_comparisons": 2,
+  "mismatches": 0,
+  "replays": [
+    {
+      "trial_id": "k6",
+      "first": 6758,
+      "last": 6791,
+      "matching_updates": 33,
+      "matching_values": 1683,
+      "matching_full_branch_ram_bytes": 2048,
+      "hooks": [
+        {
+          "frame": 6773,
+          "site": "friction",
+          "cpu_a": 2,
+          "x": 436.75,
+          "y": 176,
+          "speed": 40,
+          "force": 216,
+          "cached_speed": 40,
+          "friction_high": 0,
+          "friction_low": 208,
+          "facing": 2,
+          "moving": 1,
+          "ram_sha256": "0c288b8bb4ce134347398de3c09a5bde1994de4605fec88df35c92f0dfccf64c"
+        },
+        {
+          "frame": 6773,
+          "site": "horizontal_return",
+          "cpu_a": 3,
+          "x": 439.25,
+          "y": 176,
+          "speed": 40,
+          "force": 8,
+          "cached_speed": 40,
+          "friction_high": 0,
+          "friction_low": 208,
+          "facing": 2,
+          "moving": 1,
+          "ram_sha256": "82bb584b0643578bb48fdfaf31fca49186e3696745047147ccde161e0ad6094e"
+        },
+        {
+          "frame": 6787,
+          "site": "impede",
+          "cpu_a": 82,
+          "x": 467.4375,
+          "y": 121,
+          "speed": 32,
+          "force": 232,
+          "cached_speed": 32,
+          "friction_high": 1,
+          "friction_low": 200,
+          "facing": 2,
+          "moving": 1,
+          "ram_sha256": "d28706ec8cb460a25902277f1653e7011271e580e7a10ece90948688f2e76f2a"
+        }
+      ],
+      "provenance": {
+        "status": "complete",
+        "movie": "experiments/E042-top-clip-force-phase/candidates/k6.fm2",
+        "first": 6758,
+        "last": 6791,
+        "original_start": true,
+        "new_input_trials": 0,
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E042-top-clip-force-phase/candidates/k6.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E042-top-clip-force-phase/verify.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "source": {
+          "commit": "623ffb12d1b24b365e08a32dd4dc7fdb8b536fab",
+          "dirty": true
+        },
+        "hashes": {
+          "movie": "93d64cddc2bc6adcf902221eb646a0af5070dde650f9488402099ca2a77b00ab",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "driver": "a5d3ed611d630361fae8edcd5b3390e1cf5443cdb6251b81954073c196ecb255",
+          "worker": "129519ca52909d4161c89876ace80dd2a8c07da52e9b09abe6b8b52b908167c4",
+          "game_source": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+          "game_listing": "7632fbed440361dad1e447dbbdc9bd3896b1540e541504e7de195b6a1084eee3",
+          "toolchain": "29d7fd852e82462351de2fa673e058bc508b8175da29da53c16485e1321dff83",
+          "harness": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+        },
+        "outputs": {
+          "trace.csv": "5a7246c3b294b924bbd8e91021dbc3c1a3b1f7637149c33710ca2f06d768e368",
+          "hooks.csv": "3f04a708fd1840ab9f01bf192a225d1305e3b21019905c472dc7e00df0e30ed3"
+        }
+      },
+      "evidence_sha256": {
+        "local/experiments/E042/fceux-k6-001/validation.json": "afbb6aaba081bb1a04fe4c5c5cf2b0af27612d428cc52a2444ee321edadcc62f",
+        "local/experiments/E042/fceux-k6-001/trace.csv": "5a7246c3b294b924bbd8e91021dbc3c1a3b1f7637149c33710ca2f06d768e368",
+        "local/experiments/E042/fceux-k6-001/hooks.csv": "3f04a708fd1840ab9f01bf192a225d1305e3b21019905c472dc7e00df0e30ed3"
+      }
+    },
+    {
+      "trial_id": "k2",
+      "first": 6758,
+      "last": 6843,
+      "matching_updates": 85,
+      "matching_values": 4335,
+      "matching_full_branch_ram_bytes": 2048,
+      "hooks": [
+        {
+          "frame": 6790,
+          "site": "impede",
+          "cpu_a": 1,
+          "x": 473.625,
+          "y": 118,
+          "speed": 37,
+          "force": 208,
+          "cached_speed": 37,
+          "friction_high": 1,
+          "friction_low": 200,
+          "facing": 2,
+          "moving": 1,
+          "ram_sha256": "faa6ccb6899e54a66c58d6cbb95e1270972da981a1e565446c892f08f70a9efa"
+        },
+        {
+          "frame": 6791,
+          "site": "impede",
+          "cpu_a": 2,
+          "x": 472.5625,
+          "y": 118,
+          "speed": 255,
+          "force": 8,
+          "cached_speed": 1,
+          "friction_high": 1,
+          "friction_low": 200,
+          "facing": 2,
+          "moving": 2,
+          "ram_sha256": "20838892a19b44c5aa3a987b177051c41f533624019852255e8ab40a16d4097f"
+        },
+        {
+          "frame": 6817,
+          "site": "friction",
+          "cpu_a": 2,
+          "x": 496.375,
+          "y": 112,
+          "speed": 25,
+          "force": 200,
+          "cached_speed": 25,
+          "friction_high": 0,
+          "friction_low": 152,
+          "facing": 2,
+          "moving": 1,
+          "ram_sha256": "9995859880e1dd09ca3719c843fe7d0124205a261a9465f5f87db7ec996f062a"
+        }
+      ],
+      "provenance": {
+        "status": "complete",
+        "movie": "experiments/E042-top-clip-force-phase/candidates/k2.fm2",
+        "first": 6758,
+        "last": 6843,
+        "original_start": true,
+        "new_input_trials": 0,
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E042-top-clip-force-phase/candidates/k2.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E042-top-clip-force-phase/verify.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "source": {
+          "commit": "623ffb12d1b24b365e08a32dd4dc7fdb8b536fab",
+          "dirty": true
+        },
+        "hashes": {
+          "movie": "a97811768f4aadf82853b3242191d481136126906bc102764d7121e9d4f51a92",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "driver": "a5d3ed611d630361fae8edcd5b3390e1cf5443cdb6251b81954073c196ecb255",
+          "worker": "129519ca52909d4161c89876ace80dd2a8c07da52e9b09abe6b8b52b908167c4",
+          "game_source": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+          "game_listing": "7632fbed440361dad1e447dbbdc9bd3896b1540e541504e7de195b6a1084eee3",
+          "toolchain": "29d7fd852e82462351de2fa673e058bc508b8175da29da53c16485e1321dff83",
+          "harness": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+        },
+        "outputs": {
+          "trace.csv": "bee3830aed4b415cf4b9043c8cd0f99883b60fe0eb86f29d099eca232a8cdcc7",
+          "hooks.csv": "d12b0c522df9523bfbc7bd2a43b50ecc17e370df145c0653fafd7b22e827c7e3"
+        }
+      },
+      "evidence_sha256": {
+        "local/experiments/E042/fceux-k2-001/validation.json": "6e8f6944a9b32cc9312e87a41b91d0490518c8fe5e8b3c0362c64bc23224ae5c",
+        "local/experiments/E042/fceux-k2-001/trace.csv": "bee3830aed4b415cf4b9043c8cd0f99883b60fe0eb86f29d099eca232a8cdcc7",
+        "local/experiments/E042/fceux-k2-001/hooks.csv": "d12b0c522df9523bfbc7bd2a43b50ecc17e370df145c0653fafd7b22e827c7e3"
+      }
+    }
+  ],
+  "evidence_sha256": {
+    "experiments/E042-top-clip-force-phase/verification-plan.json": "4251a4f639a6dbd167f5ac7f1187de66b0aa27a2defff7aacc07ba18338681dc",
+    "local/experiments/E042/pilot-observed-001/observation.json": "e188b8d4f6672867078ae0c6830c895be26562c24a6e2d36fc6a4b03f9a03667",
+    "local/experiments/E042/pilot-observed-001/checkpoints.csv": "19669b15fe18c45226db0a3ffd4d94350cf0325811f915c6af58da4336a89c8f",
+    "local/experiments/E042/pilot-observed-001/branch-ram.hex": "8224a8d70b979dc9747ba78e74ce554d380a157aa1f6d5c68af5bac0bc230c70"
+  },
+  "scope": "k6 retains speed40 through the turn but hits the wall early; k2 retains a fractional X lead through the top clip with camera one pixel farther forward. These unchanged diagnostic replays do not establish a successful later route or a time saving."
+}

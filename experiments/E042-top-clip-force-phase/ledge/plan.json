@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "id": "E042",
+  "stage": "ledge",
+  "status": "defined_not_run",
+  "branch_frame": 6950,
+  "end_frame": 8000,
+  "explicit_entries": 4,
+  "maximum_explicit_entries": 4,
+  "changed_entries": 2,
+  "conditional_entries": 0,
+  "automatic_harness_controls": 4,
+  "automatic_observer_controls": 4,
+  "parents": [
+    {
+      "id": "k1",
+      "path": "experiments/E042-top-clip-force-phase/candidates/k1.fm2",
+      "sha256": "a62137b05baf428b6d53974312eed95eec0d6964a846fb83d4117d9ae2c0c513"
+    },
+    {
+      "id": "k2",
+      "path": "experiments/E042-top-clip-force-phase/candidates/k2.fm2",
+      "sha256": "a97811768f4aadf82853b3242191d481136126906bc102764d7121e9d4f51a92"
+    }
+  ],
+  "policy": "Each complete parent provides a separate original-start state after6950. Two entries each: inherited noop; set ONLY A6951 and clear ONLY A6952. Preserve Right/B/otherbits, all other rows, both controller histories, commands and headers.",
+  "target": {
+    "0x075f": 7,
+    "0x075c": 0,
+    "0x0770": 1,
+    "0x0772": 3,
+    "0x000e": 8,
+    "0x074e": 1,
+    "0x0750": 48,
+    "0x0751": 0
+  },
+  "reference_target_frame": 7933,
+  "observed_trigger": {
+    "frame": 6951,
+    "baseline": {
+      "x": 828.9375,
+      "state": 0
+    },
+    "k1": {
+      "x": 829.0625,
+      "state": 2
+    },
+    "k2": {
+      "x": 829.25,
+      "state": 2
+    },
+    "result": "The inherited A6952 is rejected after the ledge; both changed parents hit side collision6960 and die7135 before reaching the source pipe."
+  },
+  "local_gate": {
+    "first_jump_frame": 6951,
+    "observe_acceptance": true,
+    "later_comparison_frame": 7141,
+    "e017_x7141": 1303.875,
+    "reference_pipe_entry": 7163,
+    "reference_correct_warp_ready": 7238,
+    "policy": "Report exact X/fraction, speed, Y/state, camera separation and saved scroll. Compare useful repaired route states with E017, not only the failing parent; retain distinct positive states even if a later brake needs repair."
+  },
+  "observer": {
+    "worker": "experiments/E026-collision-discovery/observe.lua",
+    "fields": 51,
+    "replays_exact_jobs": true,
+    "historical_frames_per_parent": [
+      6951,
+      6952,
+      6960,
+      8000
+    ],
+    "historical_values_per_parent": 204,
+    "terminal_ram_pairs_per_parent": 3,
+    "new_inputs": 0
+  },
+  "source_evidence": {
+    "path": "local/experiments/E042/pilot-observed-001/checkpoints.csv",
+    "sha256": "19669b15fe18c45226db0a3ffd4d94350cf0325811f915c6af58da4336a89c8f",
+    "pilot_manifest": "local/experiments/E042/pilot-001/run.json",
+    "pilot_manifest_sha256": "d287f8572860062eaf31b6bc4b00e9aa20060c87891854f109019ae27d455cdd",
+    "source_commit": "623ffb12d1b24b365e08a32dd4dc7fdb8b536fab",
+    "source_dirty": false
+  },
+  "source_anchors": {
+    "path": "external/smb1-disassembly/src/prg.asm",
+    "ranges": [
+      [
+        4910,
+        4933
+      ],
+      [
+        11197,
+        11235
+      ]
+    ]
+  },
+  "stop": "Stop after exactly4 entries and unchanged observations. An earlier correct8-1 earns full finish and independent original-start timing. A useful repaired prefix requiring pipe braking earns a separately committed finite definition; no extra trial is included.",
+  "constraints": [
+    "No emulation before root review, commit and GO.",
+    "Root owns git, generated progress and FCEUX.",
+    "No changes to frozen pilot or root verification files."
+  ]
+}

@@ -82,15 +82,22 @@ full speed after each such state leaves the best bound22.3125px behind E017 at
 different earlier inputs or new displacement contacts. E041 retains its verified
 contact and lower-passage witness as a bounded negative result.
 
-[E042](../experiments/E042-top-clip-force-phase/README.md) instead prepares force
-on the competitive early top-route prefix. Nine fixed histories remove only
-Right from zero through eight already airborne, capped-speed frames6759–6766,
-preserving B/A. The source-backed k6 prediction keeps earlier motion unchanged
-but avoids the speed40→39 borrow on Left6773. Observe that gate, compare the
-6843 position/separation/speed combination, and score the inherited continuation
-through correct8-1 by8000. A useful changed prefix earns a separately defined
-repair even if its old suffix fails. An earlier correct8-1 must continue through
-the calibrated finish before promotion. This family is defined, not yet run.
+[E042](../experiments/E042-top-clip-force-phase/README.md) prepares force on the
+competitive early top-route prefix. Its nine fixed histories remove only Right
+from zero through eight airborne, capped-speed frames6759–6766, preserving B/A.
+All nine keep the declared movement fields unchanged through6772. The k6/k7
+cases avoid the speed40→39 borrow on Left6773, but hit the wall too early for the
+old clip. The k1/k2 cases survive the clip with1/8px and5/16px more X at6843,
+while their camera is one pixel farther forward. Original-start FCEUX verifies
+k6's force/speed gate and k2's surviving contact:6,018 watched values and both
+full branch RAM snapshots match. No changed case reaches correct8-1 by8000.
+
+The k1/k2 fractional leads cause a specific later failure: Mario leaves the ledge
+on6951 and cannot accept the inherited jump6952. Define a two-parent, one-frame
+jump repair before judging their pipe viability. A separate source calculation
+shows that longer A alone cannot raise k6 enough to clear its6787 side contact;
+an earlier launch needs its own finite definition. An earlier correct8-1 must
+continue through the calibrated finish before promotion.
 
 The later roof-route arm remains parked. Any new family must be defined and
 committed before execution; carry any earlier correct section through the finish.
