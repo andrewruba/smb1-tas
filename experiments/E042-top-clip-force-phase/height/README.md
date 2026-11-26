@@ -1,7 +1,7 @@
 # E042 earlier-launch arm — definition before execution
 
 Eight fixed histories, from the same full E017 parent, branch after6758 through
-6843. No earlier-launch trials have run. This arm changes the early jump/contact
+6843. The eight entries were committed at `2dd3b9d` and have completed. This arm changes the early jump/contact
 phase after the nine-entry force pilot; it is separate from the ledge repair.
 Root reviews and commits these files before GO. Bounds are in [plan.json](plan.json).
 
@@ -67,3 +67,30 @@ python3 experiments/E042-top-clip-force-phase/height/observe.py --run local/expe
 
 Root owns git, global progress and FCEUX. This arm stays within `height/`; the
 other author owns E042's top-level catalog and ledge repair.
+
+## Result: earlier overhead interruption
+
+All eight entries and exact observations completed; all13005 historical control
+values and nine full terminal RAM pairs match. The six changed launches confirm
+raw40 after the earlier prep, but their rise is interrupted on6780 at Y140:
+k5 is X454.25 and k6 is X454.3125. Vertical speed becomes0 while A remains held.
+The inherited launch reaches Y140 one frame later at X456.3125. This is consistent
+with an earlier overhead head contact; no new instruction-hook replay was run
+for this height arm.
+
+That interruption invalidates the free-flight prediction before the intended
+side-clearance gate. All six then reset horizontal speed on6787 at Y153 and
+ground on6793 at Y176. Within each force phase, holds11/12/13 end with identical
+full RAM. No new useful foothold or upper passage survives. The best changed
+endpoint is k6 at X466.4375, camera355, separation111.4375, speed2 and groundedY176.
+No section or run timing gain was established.
+
+`catalog.py` checks all eight exact movies, the historical definition pins, saved
+control values and terminal snapshots. `evidence/summary.json`, `screening.csv`
+and `selected-checkpoints.csv` retain this bounded native negative. Use the
+definition checkout at `2dd3b9d` for its original frozen checker; the current
+catalog handles the later README/results update.
+
+A separate delayed-braking definition may test the precise earlier overhead
+alignment. It is not included in these eight entries or their result. No wider
+hold, delay, exit or recovery search was executed here.

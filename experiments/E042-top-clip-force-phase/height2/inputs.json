@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "id": "E042",
+  "arm": "height2",
+  "status": "defined_not_run",
+  "parent": {
+    "path": "experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-retimed.fm2",
+    "sha256": "d813704d3a11cb7390bf602802cd8e031aa4c0f646188796a4c1d7f54eb1215d"
+  },
+  "branch_frame": 6758,
+  "end_frame": 6843,
+  "explicit_entries": 8,
+  "unique_histories": 8,
+  "matched_controls": 2,
+  "changed_launch_entries": 6,
+  "automatic_harness_controls": 2,
+  "automatic_observer_controls": 2,
+  "conditional_entries": 0,
+  "parameters": [
+    {
+      "trial_id": "k5-j6773-h11-control",
+      "k": 5,
+      "jump_start": 6773,
+      "a_hold": 11,
+      "brake_delay": 0,
+      "left_start": 6775,
+      "left_length": 8,
+      "right_resumes": 6783,
+      "matched_height_control": true
+    },
+    {
+      "trial_id": "k5-j6773-d3-h11",
+      "k": 5,
+      "jump_start": 6773,
+      "a_hold": 11,
+      "brake_delay": 3,
+      "left_start": 6778,
+      "left_length": 8,
+      "right_resumes": 6786,
+      "matched_height_control": false
+    },
+    {
+      "trial_id": "k5-j6773-d3-h12",
+      "k": 5,
+      "jump_start": 6773,
+      "a_hold": 12,
+      "brake_delay": 3,
+      "left_start": 6778,
+      "left_length": 8,
+      "right_resumes": 6786,
+      "matched_height_control": false
+    },
+    {
+      "trial_id": "k5-j6773-d3-h13",
+      "k": 5,
+      "jump_start": 6773,
+      "a_hold": 13,
+      "brake_delay": 3,
+      "left_start": 6778,
+      "left_length": 8,
+      "right_resumes": 6786,
+      "matched_height_control": false
+    },
+    {
+      "trial_id": "k6-j6773-h11-control",
+      "k": 6,
+      "jump_start": 6773,
+      "a_hold": 11,
+      "brake_delay": 0,
+      "left_start": 6775,
+      "left_length": 8,
+      "right_resumes": 6783,
+      "matched_height_control": true
+    },
+    {
+      "trial_id": "k6-j6773-d3-h11",
+      "k": 6,
+      "jump_start": 6773,
+      "a_hold": 11,
+      "brake_delay": 3,
+      "left_start": 6778,
+      "left_length": 8,
+      "right_resumes": 6786,
+      "matched_height_control": false
+    },
+    {
+      "trial_id": "k6-j6773-d3-h12",
+      "k": 6,
+      "jump_start": 6773,
+      "a_hold": 12,
+      "brake_delay": 3,
+      "left_start": 6778,
+      "left_length": 8,
+      "right_resumes": 6786,
+      "matched_height_control": false
+    },
+    {
+      "trial_id": "k6-j6773-d3-h13",
+      "k": 6,
+      "jump_start": 6773,
+      "a_hold": 13,
+      "brake_delay": 3,
+      "left_start": 6778,
+      "left_length": 8,
+      "right_resumes": 6786,
+      "matched_height_control": false
+    }
+  ],
+  "movies": [
+    {
+      "trial_id": "k5-j6773-h11-control",
+      "sha256": "4cfa3aa5c1483c3f6df158b28649eb3fa0bda1e015b1b98e95736e703df855b3",
+      "changed_frames": [
+        6759,
+        6760,
+        6761,
+        6762,
+        6763,
+        6772,
+        6773,
+        6775,
+        6783,
+        6784
+      ]
+    },
+    {
+      "trial_id": "k5-j6773-d3-h11",
+      "sha256": "091137b46dffc8a312fd6557d538b70aad29cc32d7d968bb2ab591dec745e10f",
+      "changed_frames": [
+        6759,
+        6760,
+        6761,
+        6762,
+        6763,
+        6772,
+        6773,
+        6776,
+        6777,
+        6784,
+        6785
+      ]
+    },
+    {
+      "trial_id": "k5-j6773-d3-h12",
+      "sha256": "256726b3b7d5abdb8348fc3a794d6e061b2c2f096514d78210649c603f647bd0",
+      "changed_frames": [
+        6759,
+        6760,
+        6761,
+        6762,
+        6763,
+        6772,
+        6773,
+        6776,
+        6777,
+        6784,
+        6785
+      ]
+    },
+    {
+      "trial_id": "k5-j6773-d3-h13",
+      "sha256": "c9daec52616e4aa28b65ce5d99cb04bccea276c3f73173afcc983725128afd85",
+      "changed_frames": [
+        6759,
+        6760,
+        6761,
+        6762,
+        6763,
+        6772,
+        6773,
+        6776,
+        6777,
+        6784,
+        6785
+      ]
+    },
+    {
+      "trial_id": "k6-j6773-h11-control",
+      "sha256": "a2acd59e8dc5e2eeefb081289e6476359f5f27475e3c1553ac51b870135eebd9",
+      "changed_frames": [
+        6759,
+        6760,
+        6761,
+        6762,
+        6763,
+        6764,
+        6772,
+        6773,
+        6775,
+        6783,
+        6784
+      ]
+    },
+    {
+      "trial_id": "k6-j6773-d3-h11",
+      "sha256": "f037f06f898328c0ca465c0a59cb9a85e75e807762268c588f42c764aa0232a9",
+      "changed_frames": [
+        6759,
+        6760,
+        6761,
+        6762,
+        6763,
+        6764,
+        6772,
+        6773,
+        6776,
+        6777,
+        6784,
+        6785
+      ]
+    },
+    {
+      "trial_id": "k6-j6773-d3-h12",
+      "sha256": "ead9b1a03e103543d3534cda1fa529630d53476b50cfa8d267f196feb79b1c1f",
+      "changed_frames": [
+        6759,
+        6760,
+        6761,
+        6762,
+        6763,
+        6764,
+        6772,
+        6773,
+        6776,
+        6777,
+        6784,
+        6785
+      ]
+    },
+    {
+      "trial_id": "k6-j6773-d3-h13",
+      "sha256": "5cd1cbfc574957479e851dbbefa451cea4d0ddfca0ae83db6d2e4eee3116e344",
+      "changed_frames": [
+        6759,
+        6760,
+        6761,
+        6762,
+        6763,
+        6764,
+        6772,
+        6773,
+        6776,
+        6777,
+        6784,
+        6785
+      ]
+    }
+  ],
+  "generator_sha256": "4e9dc053cf307c275566eac6158e51181d072a62013abb95f36e58275bce100e",
+  "harness_sha256": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+  "prior_inputs_sha256": "964fe6fe780e3a1bb010ead990a44dbef65649181bce9f1cf2bacc41e672aa97",
+  "config_sha256": "970697bca88297f95fda605c8cd7705134ec4942323ca0311f70ab0a3940586c",
+  "policy": "Remove only Right on the k5/k6 phase rows. All entries use prepL6772 and freshA6773. Six new launches coast with no horizontal direction through6777, use Left6778\u20136785, Right from6786 and A hold11/12/13. Two controls reproduce prior j6773-h11 exactly. Only L/R/A may differ on6772\u20136785; all other bits/rows, tap6791\u201392, exit6799, recovery, headers, commands, controller2 and suffix remain unchanged."
+}

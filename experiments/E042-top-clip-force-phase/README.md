@@ -67,6 +67,16 @@ the source pipe. All408 historical values and six full RAM/target pairs match.
 repair. The separate `height/` family investigates the earlier k6 contact height;
 its inputs are not combined with either ledge repair.
 
+The second four-entry repair also starts both jumps and preserves the forward
+leads all the way to source-pipe entry7163. At7141 k1/k2 are X1304.0/1304.1875,
+Y84/raw40. Entry at X1349.0625/1349.25 instead of E0171348.9375 sets saved
+scroll1 rather than0. The repeated scroll on7164 changes pointer to66/entrance8;
+both go to the wrong area, with no correct8-1 by8000. `ledge2/catalog.py`
+verifies the surviving leads and failure, with408 historical values and six full
+RAM/target pairs. Its source manifests retain dirty=true despite all18 committed
+definition pins matching. The exact repaired movies remain available for a
+separately defined pipe-brake test; no such extra trial is included here.
+
 ## Definition before execution
 
 The original plan below defined nine fixed controller histories, branch after
@@ -170,3 +180,15 @@ python3 experiments/E042-top-clip-force-phase/observe.py --run local/experiments
 
 Full trial dumps and movies stay under ignored `local/experiments/E042/`.
 Root owns git, generated progress, independent FCEUX and promotion.
+
+## Completed native entry count
+
+The completed families contain **25 explicit entries**: nine force-pilot entries,
+four first-ledge repairs, four second-ledge repairs and eight earlier-launch
+entries. The height arm reports an upward interruption on6780/Y140 for all six
+changed launches, followed by the side collision6787/Y153 and ground6793/Y176.
+No useful new foothold survives that arm. Its unchanged observer matches13,005
+historical values and nine full terminal RAM pairs; this bounded native result
+is retained in [height/evidence/summary.json](height/evidence/summary.json).
+The experiment remains active on the retained k1/k2 route states. No new
+full-run or next-section improvement is claimed.

@@ -1,0 +1,22 @@
+{
+  "kind": "Completed E042 height evidence; no delayed-brake launch trials",
+  "source_commit": "2dd3b9ddd439c26dda5a38ec42508192dc21c5f3",
+  "source_dirty": false,
+  "files_sha256": {
+    "local/experiments/E042/height-001/run.json": "20957f9b37ea60eb7d5b51a0bb3225f05b8e7351bfc762055f9f547f446e7337",
+    "local/experiments/E042/height-observed-001/observation.json": "096e968ca013447cdefe18bf83eb0ea51869e95c3a3cbf05863bb69da8940a78",
+    "local/experiments/E042/height-observed-001/checkpoints.csv": "25ea7ddebf80fbceb758ceed6c3c0057f8b291819d07289060f8aca47df6a27f"
+  },
+  "control_extract": {
+    "first": 6759,
+    "last": 6843,
+    "source_trials": {
+      "baseline": "baseline",
+      "k5-j6773-h11": "k5-j6773-h11-control",
+      "k6-j6773-h11": "k6-j6773-h11-control"
+    },
+    "samples": 255,
+    "fields": 51
+  },
+  "qualification": "The two controls are full movies identical to completed height j6773-h11 histories. The baseline is the same full E017 parent. These are native observations; changed delay3 launch predictions remain unmeasured."
+}

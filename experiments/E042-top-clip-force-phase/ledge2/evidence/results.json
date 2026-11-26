@@ -1,0 +1,59 @@
+{
+  "status": "ledges_fixed_pipe_scroll_unrepaired",
+  "source_commit": "722304ccb15c5e5e35b30a07b9702037bb9ca07a",
+  "source_dirty": true,
+  "definition_pins": 18,
+  "explicit_entries": 4,
+  "changed_entries": 2,
+  "unchanged_reobservations": 4,
+  "harness_controls": 4,
+  "observer_controls": 4,
+  "historical_values": 408,
+  "historical_mismatches": 0,
+  "full_terminal_ram_pairs": 6,
+  "target_frame_pairs": 6,
+  "source_reference_trace_sha256": "19669b15fe18c45226db0a3ffd4d94350cf0325811f915c6af58da4336a89c8f",
+  "sources": [
+    {
+      "family": "k1",
+      "source": {
+        "commit": "722304ccb15c5e5e35b30a07b9702037bb9ca07a",
+        "dirty": true
+      },
+      "files_sha256": {
+        "local/experiments/E042/ledge2-k1-001/run.json": "b7b8b384e631aad4b204652ae7a1d16ae18f2b65c21f312ea75c7b165213588b",
+        "local/experiments/E042/ledge2-k1-001/job.lua": "f9681d1dec11ea21bd34545ce6b8862a509a55f6062e03194da4d17649adc844",
+        "local/experiments/E042/ledge2-k1-001/results.csv": "55ee230ce9ca4c5bf54646455b197b26a4c2f3d20e6c67f79f0b19b1bbe5e8b2",
+        "local/experiments/E042/ledge2-k1-001/observations.csv": "b8fbde6b70f33794579ec95bd5adcfa41ef8d97b5c817cfa17f7d0976c7e51aa",
+        "local/experiments/E042/ledge2-k1-001/complete.txt": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+        "local/experiments/E042/ledge2-k1-observed-001/observation.json": "f32882059b54f6770554a61c7d345b87b4ad09ae928568bbf3dfeabf92867b69",
+        "local/experiments/E042/ledge2-k1-observed-001/checkpoints.csv": "9d454ad38862752dbb144781636ecb2d7bb201a82b7b73c73ca4373661c21450",
+        "local/experiments/E042/ledge2-k1-observed-001/terminal.csv": "4b17939af3e707361df75ba1fc459c600252952703b94a81b975e6f4910967d5",
+        "local/experiments/E042/ledge2-k1-observed-001/summary.csv": "37935a8e150dd39966a7fcbf48296a1c2d39de07a577eaf49719be0493466599",
+        "local/experiments/E042/ledge2-k1-observed-001/branch-ram.hex": "7d0c6fcc43e73320fe58fddb3e8a727e4389c36cabfd012a274070574e95fc4c",
+        "local/experiments/E042/ledge2-k1-observed-001/complete.txt": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22"
+      }
+    },
+    {
+      "family": "k2",
+      "source": {
+        "commit": "722304ccb15c5e5e35b30a07b9702037bb9ca07a",
+        "dirty": true
+      },
+      "files_sha256": {
+        "local/experiments/E042/ledge2-k2-001/run.json": "cf1b258f0674e9908671ecce693bf72a01570af04dc6311629631a798b4efd3c",
+        "local/experiments/E042/ledge2-k2-001/job.lua": "0c2f8842bbc13ac8c3c3c1e43204580225756bd12591dec3fb2e363de393c343",
+        "local/experiments/E042/ledge2-k2-001/results.csv": "55ee230ce9ca4c5bf54646455b197b26a4c2f3d20e6c67f79f0b19b1bbe5e8b2",
+        "local/experiments/E042/ledge2-k2-001/observations.csv": "b8fbde6b70f33794579ec95bd5adcfa41ef8d97b5c817cfa17f7d0976c7e51aa",
+        "local/experiments/E042/ledge2-k2-001/complete.txt": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+        "local/experiments/E042/ledge2-k2-observed-001/observation.json": "34617e3cd0d25ca4caefb1aae53cba5e3831f7b6c7d392caf6e016ccaa6ed16a",
+        "local/experiments/E042/ledge2-k2-observed-001/checkpoints.csv": "3e10c6e86d3441cab14c5541fd0e2ab707219e9dbb3036cca8ce6c433278b244",
+        "local/experiments/E042/ledge2-k2-observed-001/terminal.csv": "4b17939af3e707361df75ba1fc459c600252952703b94a81b975e6f4910967d5",
+        "local/experiments/E042/ledge2-k2-observed-001/summary.csv": "37935a8e150dd39966a7fcbf48296a1c2d39de07a577eaf49719be0493466599",
+        "local/experiments/E042/ledge2-k2-observed-001/branch-ram.hex": "987bb017070c6d2321027a9517f3d53f09463885b78559dd715cea977f9fc206",
+        "local/experiments/E042/ledge2-k2-observed-001/complete.txt": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22"
+      }
+    }
+  ],
+  "conclusion": "A6983 starts both second jumps; the0.125/0.3125px leads survive through source-pipe entry7163. Entry saved scroll1 instead of0 changes the following destination to pointer66/entrance8, so neither reaches correct8-1. Exact committed definition pins match despite dirty source provenance; no additional trial or runtime gain."
+}

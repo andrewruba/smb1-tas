@@ -92,12 +92,19 @@ while their camera is one pixel farther forward. Original-start FCEUX verifies
 k6's force/speed gate and k2's surviving contact:6,018 watched values and both
 full branch RAM snapshots match. No changed case reaches correct8-1 by8000.
 
-The k1/k2 fractional leads cause a specific later failure: Mario leaves the ledge
-on6951 and cannot accept the inherited jump6952. Define a two-parent, one-frame
-jump repair before judging their pipe viability. A separate source calculation
-shows that longer A alone cannot raise k6 enough to clear its6787 side contact;
-an earlier launch needs its own finite definition. An earlier correct8-1 must
-continue through the calibrated finish before promotion.
+The k1/k2 leads move Mario off two ledges one frame earlier. Separate four-entry
+repairs move the fresh A presses6952→6951 and6984→6983. Both jumps are accepted,
+and the full fractional X leads survive through the source pipe. Both still
+enter7163, but cross the integer boundary to X1349.0625/1349.25. Saved scroll1
+then advances the camera during entry and loads the wrong destination. This is
+now a measured pipe-brake repair problem, not a lost approach gain.
+
+A separate eight-entry earlier-launch test retains speed40 but encounters an
+overhead brick on6780 before reaching the side-clearance gate. Longer A cannot
+fix that earlier interruption. A proposed later brake train must clear the
+actual overhead X boundary and still avoid the side wall; its own finite
+definition precedes any trial. An earlier correct8-1 must continue through the
+calibrated finish before promotion.
 
 The later roof-route arm remains parked. Any new family must be defined and
 committed before execution; carry any earlier correct section through the finish.
