@@ -1,9 +1,41 @@
 # E045 — Regress milestone and continuation tooling against E044
 
+## Completed historical regression
+
+The committed definition was executed from clean launch commit
+`c5dc4943c5be443428383fce9219683fbbd72cec`. All 36 logical episodes, 32 replay
+controls and 40,629 updates completed within the declared bounds. Every full
+movie export matched its historical hash: 34 distinct movies, zero new input
+histories. [Compact verification evidence](evidence/regression.json) records
+the local output hashes, tool hashes and launch provenance.
+
+All 306 historical RAM pairs match: 49 event snapshots, 221 selected trace
+samples and 36 terminal states. All 3,400 watched values match those RAM bytes.
+The live-state child replay controls additionally compare 10,769 post-checkpoint
+or baseline frames, plus each child's checkpoint. These are native regression
+checks; no new FCEUX run or displayed-finish validation is implied.
+
+The new tooling retains hold5's useful full-speed landing at 16086 despite its
+missing room target. It then evaluates the exact 31 recorded recovery histories.
+Five changed children reach the correct room at 16354: each has reference delta
+zero and a blank parent delta because hold5 misses. Together with automatic
+baseline and root noop, seven episodes reach that same target. Hold5's missed
+horizon remains distinct from hold6/7's observed engine11 failure at 16115.
+
+The broad useful-ground predicate matches different positions in the baseline
+and changed parent. Its 47-frame first-match delta is a contact diagnostic,
+not a route-time gain. The correctly scoped room milestone remains the score.
+
+This completes the defined harness regression, not the active TAS improvement
+goal. R000 remains 17,868 displayed frames with zero verified saving. The next
+gameplay family must be separately defined before it uses the new runner.
+
+## Frozen definition before execution
+
 This experiment defines a tooling regression using **only existing E044 input
 histories**. It does not select a new controller input, search for a new route,
-or claim a timing improvement. Gameplay is not authorized until the complete
-definition is reviewed, committed and explicitly released for execution.
+or claim a timing improvement. The following scope was reviewed and committed
+before execution; its runtime pins remain immutable.
 
 The baseline is R000, HappyLee's original 17,868-row NTSC warps movie. The
 initial fixture consists of E044's four fixed entries from consumed input row

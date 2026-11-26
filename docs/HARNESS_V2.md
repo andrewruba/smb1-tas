@@ -91,6 +91,10 @@ Root parent deltas compare the automatic baseline; child parent deltas compare
 the selected root. A parent event at or before the child's checkpoint is not a
 comparable later event and gives a blank parent delta. Independent references
 remain available even when the selected parent misses its milestone entirely.
+An event label alone does not establish comparability: a broad ground/contact
+predicate may match different terrain in two histories. Such diagnostic deltas
+must not be reported as route savings. Define destination and control-state
+conditions precisely for a scored section milestone.
 
 ## Development API
 
@@ -103,3 +107,14 @@ Reference files are verified during execution, not by the pure config validator.
 
 New gameplay families must still be defined and committed before execution.
 E045 initially exercises only already retained E044 histories and evidence.
+
+For a read-only validation of that example configuration:
+
+```sh
+python3 scripts/try_inputs_v2.py --config experiments/E045-harness-milestones/config.json --check
+```
+
+For a defined family, use `--out` with a fresh local directory instead of
+`--check`; optional `--movie`, `--rom`, `--runner` and `--timeout` select the
+input and pinned runtime. See [E045](../experiments/E045-harness-milestones/README.md)
+for the exact historical replay and independent verification commands.

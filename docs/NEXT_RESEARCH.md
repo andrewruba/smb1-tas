@@ -1,5 +1,28 @@
 # Next TAS research plan
 
+## Harness upgrade verified before new gameplay
+
+[E045](../experiments/E045-harness-milestones/README.md) completes the first
+infrastructure improvement from the requested review. The separate
+[v2 runner](HARNESS_V2.md) records named contacts during the original screen,
+scores against an independently pinned reference, and evaluates predeclared
+children from complete live checkpoints. Original v1 tools and emulator builds
+are unchanged. It uses neither RAM-based state merging nor unvalidated native
+instruction hooks.
+
+Its first regression replays only the existing E044 histories: 36 logical
+episodes, 34 distinct full movies, 32 replay controls, and 40,629 total updates.
+All 306 historical RAM snapshots and 3,400 watched fields match. In particular,
+the useful 16086 landing survives its parent's missed room target, and the five
+successful recoveries score as ties against R000's 16354 reference. This is a
+tooling result with zero new input histories and no run-time saving.
+
+Use this runner for the next separately defined contact/recovery family. Broader
+search work still needs better contact diversity and coverage accounting; full
+machine fingerprints, persistent checkpoints, instruction-hook conformance and
+the geometry prerequisite checker remain future work. Native milestones do not
+replace original-start FCEUX or the displayed-finish promotion gate.
+
 ## New upstream stomp and higher pipe support
 
 [E044](../experiments/E044-upstream-paratroopa/README.md) tests a contact before
