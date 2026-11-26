@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 
 p=argparse.ArgumentParser()
-p.add_argument('family', choices=['contact', 'height', 'earlier', 'fall', 'continue', 'repair', 'align'])
+p.add_argument('family', choices=['contact', 'height', 'earlier', 'fall', 'continue', 'repair', 'align', 'brake'])
 p.add_argument('--out',type=Path,required=True)
 p.add_argument('--part',type=int,choices=[0,1])
 p.add_argument('--seed',type=int,choices=[7,11,12])
@@ -73,6 +73,14 @@ elif a.family == 'align':
         sign='m' if offset<0 else 'p'
         trials.append({'id':f'align-h{a.seed:02d}-{sign}{abs(offset)}','edits':edits})
     c={'branch_frame':43080,'end_frame':44400,'trials':trials}
+elif a.family == 'brake':
+    for start in range(43032,43046):
+        for hold in range(1,4):
+            if start+hold>43046:continue
+            trials.append({'id':f'brake-f{start}-r{hold}','edits':[
+                {'frame':start,'length':1,'buttons':'.L....B.'},
+                {'frame':start+1,'length':hold,'buttons':'R.....B.'}]})
+    c={'branch_frame':43030,'end_frame':44400,'trials':trials}
 else:
     if a.part is None:p.error('fall requires --part 0 or 1')
     choices=[('r','R.......'),('rb','R.....B.'),('n','........'),

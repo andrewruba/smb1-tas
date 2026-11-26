@@ -216,3 +216,25 @@ Alignment parent SHA256 values:
 | h07 | `ff547d1019838518bf0db5100a4ae193500f25c010283cd17080b9314295c51c` |
 | h11 | `2668cf49b86f47801d54e1e378ef32442dc0fa3871acab326e5f920186f613ea` |
 | h12 | `556c2a738b2418f962016b1906b6da447a1d205c07d95b7c343c51e82dae6d61` |
+
+## Alignment result and fractional braking repair
+
+All30 alignment entries fail to reach6-3 by44400. Zero shift remains furthest,
+atX2482.875; shifting the entire later schedule does not repair its later
+obstacles in these bounds.
+
+A simpler final repair returns to the original leading `fall-r-r-r-n.fm2`
+parent, SHA256 `9eca0ef0f85d8e61c5f912dac5b137ab0b79fba7d31ef72f02be87d3da0ff8ed`.
+It matches the reference vertically until43046 and is only1/8 pixel ahead.
+Rather than retime the jumps, test whether a brief backward input can shed that
+fraction and regain full speed before the edge, preserving the original jumps.
+This may restore completion while surrendering the local lead; that is not
+scored as a time improvement.
+
+Commit `brake` before trials: branch43030/end44400. At each start43032..43045,
+hold Left+B for one frame, then Right+B for1,2 or3 frames, accepting only pairs
+whose last edited row is<=43046. Preserve the inherited suffix otherwise.
+There are39 variants plus noop=40 entries; cumulative2585/4096. The fixed
+43047 jump and all prior jump heights remain unchanged. Score actual6-3
+readiness against44322 and retain any valid repaired continuation. No memory
+state is synthesized; the complete original-start leading movie is replayed.
