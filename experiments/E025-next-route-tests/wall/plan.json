@@ -1,0 +1,39 @@
+{
+  "status": "prepared_not_executed",
+  "explicit_entries": 14,
+  "modified_entries": 12,
+  "configured_controls": 2,
+  "branch_frame": 16070,
+  "end_frame": 16420,
+  "parent": "movies/reference/happylee-smb-warps-1715M.fm2",
+  "parent_sha256": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+  "higher_arc_control": "experiments/E018-transition-gains/wall/candidates/higher-arc-near-miss.fm2",
+  "higher_arc_control_sha256": "be832ddd28086a5444d3cbd5ebaf65b611d9ceedaffb9ced78929644ee4d0640",
+  "config_sha256": "71cf221b535b3d71bd88b51555c8f95bfd4e5761a2b9485ac48ad4b29afc6b9b",
+  "candidate_sha256": {
+    "r000-noop": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+    "higher-arc-control": "be832ddd28086a5444d3cbd5ebaf65b611d9ceedaffb9ced78929644ee4d0640",
+    "f16073-j16131-h24-L": "adcce30a284fa31f4d5a0834c644d2beb43d0acfb6cb0370d5c48bca45bb233f",
+    "f16073-j16131-h24-LR": "3c5c5d261ee2b2b00cfd57beb1d600a34c8a9d874e5121b76908d2cc7eb7fd93",
+    "f16073-j16131-h26-L": "732b9a0fb62dabfc5886fab54f3b6ac4edf71e8306153a0f630b3b1e028270c2",
+    "f16073-j16131-h26-LR": "b80543fb37459425d44a755d18f2439dc3a2ba9c9cfaa818ed4f994f054cf2ce",
+    "f16074-j16132-h24-L": "3960b3bcedb75e996898d01c85e3b619ee1f1234d53efcb801fd723f0d499f00",
+    "f16074-j16132-h24-LR": "3b91b8b825013d34399ad823c61892983d4e2bed739166b440efa01158d160b6",
+    "f16074-j16132-h26-L": "4d4f23178c62f8d6ee0365017382423543371aa7c961ee1f342e7c688082c448",
+    "f16074-j16132-h26-LR": "4e30641e0eb9b592ec540393663223bd8d4a6770fe2529a0f7d7f03973923dc4",
+    "f16075-j16133-h24-L": "330f39e1f10b4db6094f48a983e5f653515b6e430521591d7db32f288f295f7d",
+    "f16075-j16133-h24-LR": "d98aa64bae8b2d6dd9e1a089e89df3023de89e1a97ceb6f62e00e29f6f059d23",
+    "f16075-j16133-h26-L": "99acfdfb5b32c50ab549e2952e8c822d3a361e7b12dea374b5e1d1a6723950e1",
+    "f16075-j16133-h26-LR": "204b86015e8faf122862a6675e5d998eda49463d6eea5902fbbd6b6b6d23c8fa"
+  },
+  "gate": "grounded at raised wall by16162; fresh accepted jump16163; Y<=71 on16168 without extra side ejection",
+  "target": "correct next-room readiness<16354; water<16719 and calibrated finish<17868 require later verification",
+  "source_sha256": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+  "tools_sha256": {
+    "experiments/E025-next-route-tests/wall/generate.py": "ed83507d8b33074e29509f2a6cbc8c4264527f7684a444b30195d25e0bdbf98d",
+    "scripts/try_inputs.py": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+    "scripts/try_inputs.lua": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5",
+    "experiments/E018-transition-gains/wall/observe.py": "07a87963b68aa7d9d1235616b30dc3819e9719196d6c4bfa2489d99feaeb76b2",
+    "experiments/E018-transition-gains/wall/observe.lua": "12a1944290cd4c1650eee2be9f6ba4eb1476e35d2635da71363d43cc231d9aa6"
+  }
+}
