@@ -34,6 +34,18 @@ no-hop proposal before execution because it hits the Piranha Plant on16039.
 A new continuation needs a concrete way to improve the pipe approach; the
 stomp alone supplies no position lead or earlier support.
 
+Three further source/evidence audits identify prerequisites before more trials:
+the [8-4 lag check](../experiments/E006-baseline-profile/lag-audit.md) finds no
+missed active-gameplay timer updates; its five initialization overruns exceed
+one frame in a fixed RAM-clear loop alone. The
+[first-room platform check](../experiments/E027-object-discovery/platform-load-audit.md)
+finds that positive carry at the desired departure needs an unaffordable earlier
+object load; R000's actual landing already receives zero negative carry. The
+[8-1 ending check](../experiments/E017-acceleration-physics/eight-one-ending-audit.md)
+finds no ordinary high-cache low-grab setup that can use the small force lead
+to recover its 18-frame ending deficit. These are bounded audits with zero new
+input histories, not global route-optimality claims.
+
 ## New upstream stomp and higher pipe support
 
 [E044](../experiments/E044-upstream-paratroopa/README.md) tests a contact before
