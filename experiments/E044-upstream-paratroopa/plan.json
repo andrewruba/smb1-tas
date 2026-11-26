@@ -1,0 +1,54 @@
+{
+  "id": "E044",
+  "status": "defined_not_run",
+  "parent": "R000",
+  "parent_movie": "movies/reference/happylee-smb-warps-1715M.fm2",
+  "branch_frame": 16036,
+  "end_frame": 16420,
+  "mutation_first": 16041,
+  "mutation_last": 16043,
+  "editable_P1_bits": [
+    "A"
+  ],
+  "preserved": "All other P1 bits, all P2/commands/header, full original prefix and suffix. No inserted or removed frames.",
+  "explicit_entries": 4,
+  "changed_histories": 3,
+  "conditional_entries": 0,
+  "hold_frames": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "target": {
+    "0x075f": 7,
+    "0x075c": 3,
+    "0x0770": 1,
+    "0x0772": 3,
+    "0x000e": 8,
+    "0x074e": 3,
+    "0x0750": 101,
+    "0x0751": 12,
+    "0x006d": 12
+  },
+  "baseline_target_frame": 16354,
+  "objective": "Actual first or chained paratroopa stomp before the former16070 branch, with a useful reachable downstream state; primary score is correct next-room control before16354.",
+  "gates": [
+    "Baseline/noop restore and historical-field agreement; accepted16037 jump.",
+    "New live slot0 ID14->0 demotion with collision-bit/Y-speed evidence. Track slot1 separately: baseline already demotes it at16083.",
+    "Measure both gravity forces, Y fraction/dummy, jump origin, minimum height, player state, X/cache/facing and all enemy slots after each contact.",
+    "Conditional top-pipeY128 ground during16099..16114 at unchangedX, or postgapY176 ground by16131/32, with speed40; retain useful partial state if inherited suffix fails.",
+    "Record raised-wall height/collision/cache, fresh jump, Down entry and correct-room target; no inferred repair or time gain."
+  ],
+  "automatic_harness_controls": 2,
+  "automatic_observer_controls": 2,
+  "observer_exported_histories": 5,
+  "observer_first_frame": 16037,
+  "observer_last_frame": 16420,
+  "observer_snapshot_count": 1920,
+  "observer_watch_fields": 175,
+  "observer_historical_field_pairs": 55440,
+  "observer_noop_ram_pairs": 384,
+  "observer_terminal_pairs": 5,
+  "stop": "Only four fixed entries and their exact reobservation. Root review/commit/GO is required before execution; a followup repair requires a separate finite definition."
+}
