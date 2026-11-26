@@ -175,3 +175,18 @@ the pinned source/trace and exact-arithmetic checks. The successful foothold,
 failed fixed recovery and verified published mechanism remain available as
 evidence if a different mechanism changes these assumptions. E043 closes with
 no frame-rule or calibrated finish saving; R000 remains the record.
+
+## Other ending prerequisites
+
+The [follow-up source audit](followup-source.md) checks an8-3 transfer, a simple
+right-side flag approach, and the apparent injury timer exception. In8-3, the
+camera position needed for the wrap has not loaded the castle's star object.
+Setting task1 cannot start timer conversion until the camera catches up and
+that object loads, consuming the apparent ending benefit before setup costs.
+The simple over-pole/right-side route also fails its height/alignment gates.
+
+Injury does call the controller during shrink animation, but the size-change
+flag blocks movement in most of those calls: only0–3 moving updates remain
+before ordinary timers resume. The audit corrects the tempting39-update
+interpretation and records its scoped cost estimate. All three checks use
+existing evidence and source; they add zero input trials or timing claims.

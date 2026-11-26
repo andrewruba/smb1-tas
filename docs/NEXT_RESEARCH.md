@@ -38,6 +38,16 @@ ordinary recovery variants for that ending. It excludes powerups/injury,
 other position/camera writers, changed startup phase and different ending
 contacts. No additional input trials ran for the bound; R000 remains the record.
 
+The [follow-up audit](../experiments/E043-screen-edge-ending/followup-source.md)
+checks8-3, where the nominal ending reduction is larger. Its required camera
+position<=3175 has not loaded the castle's star object; ordinary loading needs
+camera>=3232. A wrapped collision can set task1 but cannot start countdown
+until that object appears. Catching the camera up removes the affordable setup
+budget. The simple jump over the pole and right-side low jump also miss their
+source height/alignment gates. Injury's apparent39 moving updates are instead
+mostly blocked by shrink animation, leaving only0–3 before timers resume.
+These are source/retained-evidence checks, with zero new controller histories.
+
 A separate source/geometry audit finds no affordable ordinary power-up near
 the flag for a fresh midair jump. Mushrooms emerge at their block and move
 right at1px/update; growth freezes movement for59 updates. The last upgrade
@@ -124,6 +134,13 @@ finish. The following results narrow the next search; they do not complete it.
   16549. The 64 selected continuations reach water at 16719 or later; all 16
   tied arrivals converge to R000's terminal RAM. Earlier loading alone did not
   pay back the return geometry. This result has native validation only.
+  A subsequent source audit finds no ordinary post-entry input shortcut:
+  vertical entries take48 updates to loading, the underwater side entry52,
+  and the observed correct loading/emergence takes122 more. Movement inputs
+  are overridden or not read; `ChangeAreaTimer` is manually decremented outside
+  the NMI timer array. Engine2 cannot revisit the background pipe handler, which
+  corrects E012's old later-refresh explanation. This closes post-entry retiming
+  for those ordinary paths, not a different initial contact or room route.
 - [E040 offset/recovery pairing](../experiments/E040-offset-recovery-coupling/README.md)
   tests 40 histories from four existing early 4-2 contact states. The known
   benchmark reproduces all 783 retained observations. Three later contacts gain

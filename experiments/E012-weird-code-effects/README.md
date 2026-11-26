@@ -80,9 +80,11 @@ the **first entry frame**, potentially avoiding ordinary entry delay. The same
 | 8-4 underwater side pipe | 1794 | 730 | 17589 /17589 | 3,4 |
 
 No observed first-entry sample has nibble0. First-entry timers remain160 in1-1
-and52 in8-4. This does **not** mean the timer-skip instruction never executes:
-normal pipe animation later reaches a multiple of16 and intentionally stops
-refreshing the timer. The probe records after-frame state, not instruction hooks.
+and52 in8-4. A later source audit corrects the original explanation of later
+animation frames: `PlayerBGCollision` exits for engine<4, so sideways-entry
+engine2 cannot revisit `PlyrPipe` to refresh or skip refreshing that timer.
+The low-nibble0 exception concerns the initial entry setup. The observed
+after-frame states remain unchanged; this probe did not record instruction hooks.
 No sampled absolute horizontal speed exceeds raw40 on land or24 underwater.
 These bounded observations do not prove other contact setups impossible.
 
