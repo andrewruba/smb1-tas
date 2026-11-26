@@ -1,0 +1,38 @@
+{
+  "source_movie": {
+    "path": "experiments/E042-top-clip-force-phase/direct-pipe/candidates/ordinary.fm2",
+    "sha256": "fd06a942ee42395cb609cf66f48dda032b913c6b01c006c2196ae5d5d1a112b7"
+  },
+  "source_input_commit": "7ebfbac1dcd62d619e075425d7d622a049d8ae02",
+  "source_result_commit": "cbd163d3124b74987028a77f63126055a0877d9d",
+  "source_observer": "local/experiments/E042/direct-pipe-observed-001",
+  "files_sha256": {
+    "local/experiments/E042/direct-pipe-observed-001/observation.json": "26f9d6e5c5f5493b85a2986b862f966111a8469d14df405b2998dc8c11794687",
+    "local/experiments/E042/direct-pipe-observed-001/checkpoints.csv": "8179f8e83e37a5b4e60b92e02b242df0e4540d61444ac19da48700b58baa803f",
+    "local/experiments/E042/direct-pipe-observed-001/geometry-ram.csv": "4e0765934fb493438c9d4add695f792e31f04d6d1828600df8e17f219b07293c",
+    "local/experiments/E042/direct-pipe-observed-001/terminal.csv": "f16b1ab0ab776bd4a910a80b74a136f0074ebf5db2e4a6852bdb0e5fce00c8b4",
+    "local/experiments/E042/direct-pipe-001/run.json": "cdd090e8ea9036d6939e69f4f01ae0654cdebd1e9b68a2a8c924fff5c6e195cf",
+    "local/experiments/E042/pilot-observed-001/checkpoints.csv": "19669b15fe18c45226db0a3ffd4d94350cf0325811f915c6af58da4336a89c8f",
+    "local/experiments/E042/pilot-001/run.json": "d287f8572860062eaf31b6bc4b00e9aa20060c87891854f109019ae27d455cdd",
+    "experiments/E042-top-clip-force-phase/direct-pipe/candidates/manifest.json": "809ae8a62e2eac58b1debf1c387d9cb159a2b0c29501c46ba4c2b5b1b887e249"
+  },
+  "compact_control_frames": [
+    7083,
+    7084,
+    7085,
+    7094,
+    7095,
+    7099,
+    7105,
+    7110,
+    7111,
+    7141,
+    8000
+  ],
+  "historical_full_trace_values": 46818,
+  "e017_frames": [
+    7082,
+    7141
+  ],
+  "qualification": "Actual ordinary control supplies full7082 branch and all watched suffix states. It is a different full history from contact-a; contact-a FCEUX evidence is not ordinary verification. New jump is a source-derived hypothesis."
+}

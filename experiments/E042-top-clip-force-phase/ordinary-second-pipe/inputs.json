@@ -1,0 +1,76 @@
+{
+  "id": "E042",
+  "arm": "ordinary-second-pipe",
+  "status": "defined_not_run",
+  "parent": {
+    "path": "experiments/E042-top-clip-force-phase/direct-pipe/candidates/ordinary.fm2",
+    "sha256": "fd06a942ee42395cb609cf66f48dda032b913c6b01c006c2196ae5d5d1a112b7"
+  },
+  "branch_frame": 7082,
+  "end_frame": 8000,
+  "mutation_end": 7141,
+  "primary_gate": 7141,
+  "explicit_entries": 2,
+  "unique_histories": 2,
+  "changed_entries": 1,
+  "explicit_noop": 1,
+  "automatic_harness_controls": 2,
+  "automatic_observer_controls": 2,
+  "conditional_entries": 0,
+  "movies": [
+    {
+      "trial_id": "noop",
+      "sha256": "fd06a942ee42395cb609cf66f48dda032b913c6b01c006c2196ae5d5d1a112b7",
+      "changed_frames": []
+    },
+    {
+      "trial_id": "prep-j7084-h14",
+      "sha256": "68b568ea61e27ab4d06ad9fe3df019182d5c3397461b408ee11d5ba46613b5ae",
+      "changed_frames": [
+        7083,
+        7084,
+        7085,
+        7086,
+        7087,
+        7088,
+        7089,
+        7090,
+        7091,
+        7092,
+        7093,
+        7094,
+        7095,
+        7096,
+        7097,
+        7104,
+        7110,
+        7111,
+        7112,
+        7113,
+        7114,
+        7115,
+        7116,
+        7117,
+        7118,
+        7119,
+        7120,
+        7121,
+        7122
+      ]
+    }
+  ],
+  "target": {
+    "0x075f": 7,
+    "0x075c": 0,
+    "0x0770": 1,
+    "0x0772": 3,
+    "0x000e": 8,
+    "0x074e": 1,
+    "0x0750": 48,
+    "0x0751": 0
+  },
+  "generator_sha256": "e3a5e138706c811f03db63b6148f767bb342789237bd81de3de75451dceb8a30",
+  "harness_sha256": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+  "config_sha256": "d7ad8327a20405de935cce8541180b311b8a32a0685603109ae6993714f393f3",
+  "policy": "Noop plus exactLB7083,RBA7084\u20137097,RB7098\u20137141. Replace only L/R/A, retain B/all other bits and commands/controller2/headers. Preserve full original-start prefix through7082 and inherited suffix after7141. No adaptive changes or alternate jump/contact family."
+}

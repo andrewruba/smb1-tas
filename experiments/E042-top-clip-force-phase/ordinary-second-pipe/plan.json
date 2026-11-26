@@ -1,0 +1,219 @@
+{
+  "id": "E042",
+  "arm": "ordinary-second-pipe",
+  "status": "defined_not_run",
+  "parent": {
+    "path": "experiments/E042-top-clip-force-phase/direct-pipe/candidates/ordinary.fm2",
+    "sha256": "fd06a942ee42395cb609cf66f48dda032b913c6b01c006c2196ae5d5d1a112b7"
+  },
+  "branch_frame": 7082,
+  "end_frame": 8000,
+  "mutation_end": 7141,
+  "primary_gate": 7141,
+  "explicit_entries": 2,
+  "unique_histories": 2,
+  "changed_entries": 1,
+  "explicit_noop": 1,
+  "automatic_harness_controls": 2,
+  "automatic_observer_controls": 2,
+  "conditional_entries": 0,
+  "target": {
+    "0x075f": 7,
+    "0x075c": 0,
+    "0x0770": 1,
+    "0x0772": 3,
+    "0x000e": 8,
+    "0x074e": 1,
+    "0x0750": 48,
+    "0x0751": 0
+  },
+  "policy": "Noop plus exactLB7083,RBA7084\u20137097,RB7098\u20137141. Replace only L/R/A, retain B/all other bits and commands/controller2/headers. Preserve full original-start prefix through7082 and inherited suffix after7141. No adaptive changes or alternate jump/contact family.",
+  "schema_version": 1,
+  "target_observer_predicate": {
+    "world": 7,
+    "level": 0,
+    "mode": 1,
+    "task": 3,
+    "engine": 8,
+    "area_type": 1,
+    "pointer": 48,
+    "entrance": 0
+  },
+  "source_entry_predicate": {
+    "world": 3,
+    "level": 1,
+    "mode": 1,
+    "task": 3,
+    "engine": 3,
+    "area_type": 2,
+    "pointer": 47,
+    "entrance": 0,
+    "xpage": 5,
+    "y": 128
+  },
+  "correct_warp_predicate": {
+    "world": 3,
+    "level": 1,
+    "mode": 1,
+    "task": 3,
+    "engine": 8,
+    "area_type": 1,
+    "pointer": 47,
+    "entrance": 0
+  },
+  "normal_room_predicate": {
+    "world": 3,
+    "level": 1,
+    "mode": 1,
+    "task": 3,
+    "engine": 8,
+    "area_type": 2,
+    "pointer": 47,
+    "entrance": 0
+  },
+  "reference_correct_warp": 7238,
+  "reference_correct_8_1": 7933,
+  "source_observer": "local/experiments/E042/direct-pipe-observed-001",
+  "branch_state": {
+    "frame": 7082,
+    "x": 1204.3125,
+    "camera": 1092,
+    "separation": 112.3125,
+    "y": 112,
+    "state": 0,
+    "raw_speed": 40,
+    "force": 116,
+    "cached_absolute": 40,
+    "facing": 1,
+    "moving": 1,
+    "collision": 255,
+    "side_timer": 0,
+    "y_dummy": 184,
+    "previous_ab": 64
+  },
+  "geometry": {
+    "head": [
+      8,
+      18
+    ],
+    "feet": [
+      [
+        3,
+        32
+      ],
+      [
+        12,
+        32
+      ]
+    ],
+    "sides": [
+      [
+        2,
+        24
+      ],
+      [
+        13,
+        24
+      ]
+    ],
+    "pipe_columns": [
+      1248,
+      1264
+    ],
+    "pipe_top": 96,
+    "pipe_body": [
+      112,
+      128,
+      144,
+      160,
+      176,
+      192
+    ],
+    "side_clear_max_y": 71,
+    "pipe_player_land_y": 64,
+    "left_blocks": [
+      1216,
+      1232
+    ],
+    "right_blocks": [
+      1280,
+      1296
+    ],
+    "block_top": 144,
+    "plant_slot": 1,
+    "plant_x": 1256,
+    "plant_up": 72,
+    "plant_down": 96,
+    "plant_y7082_7110": 72,
+    "plant_timer7082": 34,
+    "plant_timer7110": 6,
+    "plant_collision_offsets": [
+      3,
+      14,
+      13,
+      20
+    ],
+    "plant_collision_frame_parity": "odd movie frames / even FrameCounter"
+  },
+  "predictions": {
+    "status": "source_arithmetic_unmeasured",
+    "input": "LB7083;RBA7084\u20137097;RB7098\u20137141",
+    "speed_loss_pixels": 0.0625,
+    "plant_overlap_y": {
+      "7099": 51,
+      "7101": 48,
+      "7103": 47,
+      "7105": 49,
+      "7107": 53
+    },
+    "plant_top": 86,
+    "highest_player_bottom_at_predicted_overlap": 85,
+    "landing": {
+      "frame": 7111,
+      "x": 1276.75,
+      "y": 64,
+      "raw_speed": 40,
+      "left_foot_x": 1279
+    },
+    "scope": "Ordinary passage with source-predicted safe plant overlap and top landing. No offset restoration or runtime gain is predicted. No alternate near-apex contact is included."
+  },
+  "gate": {
+    "primary_frame": 7141,
+    "e017": {
+      "x": 1303.875,
+      "camera": 1171,
+      "separation": 132.875,
+      "y": 84,
+      "state": 1,
+      "speed": 40
+    },
+    "required_measures": [
+      "Accepted7084 jump after groundLeft7083",
+      "Side clearance at the secondpipe and actual plant collision/parity",
+      "First actualY64 ground near7111, raw speed and left-foot support",
+      "X/camera/separation/Y/state at7141",
+      "Actual correct source pipe/destination/8-1 under inherited suffix through8000"
+    ],
+    "retention": "Preserve a useful actual top landing or faster passage even if offset stays112 or inherited tail fails; no time gain from position alone."
+  },
+  "observer": {
+    "worker": "experiments/E042-top-clip-force-phase/ordinary-second-pipe/observe.lua",
+    "source_worker": "experiments/E042-top-clip-force-phase/direct-recovery/geometry/observe.lua",
+    "worker_change": "Only full-RAM window changes from6843\u20136916 to7083\u20137141; byte-identical remainder checked.",
+    "full_ram_branch": 7082,
+    "full_ram_window": [
+      7083,
+      7141
+    ],
+    "full_snapshots": 177,
+    "prior_full_snapshot_pairs": 28,
+    "full_noop_snapshot_pairs": 59,
+    "historical_trace_values": 46818,
+    "noop_trace_values": 46818,
+    "terminal_ram_pairs": 3,
+    "target_frame_pairs": 3,
+    "new_input_trials": 0
+  },
+  "stop": "Exactly2 fixed entries and unchanged observer. No alternate jump/contact/recovery, adaptive repair or broader horizon without separately reviewed definition.",
+  "ownership": "Only ordinary-second-pipe/. Root owns Git/global/FCEUX; water owns interior-search/."
+}
