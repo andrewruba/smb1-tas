@@ -113,3 +113,49 @@ contacts, immediate camera deltas and survival. The earlier seed improves lift
 phase; higher seeds test the tradeoff against time spent falling. No preselected
 result or assumption of successful repeat. Any further approach/second jump
 requires its own exact definition before trials.
+
+## Foothold recovery and bounded return search, before execution
+
+The early grid produces11 entries with grounded footholds atY112 around the
+revealed block, but none yet reattaches to the vine. The middle grid has no such
+foothold. These are useful approach states, not repeated camera gains. During
+these approaches ordinary movement also advances the camera; it is kept separate
+from the original two-pixel placement step.
+
+Define two finite heuristic return searches from the following complete
+`local/experiments/E023/early-001/candidates/` movies:
+
+| Seed | Parent | Branch | State | SHA256 |
+| --- | --- | ---: | --- | --- |
+| fast | d12-j36-h40-rb.fm2 | 7629 | X1054.5/Y112, grounded, speed40, camera965 | 1d7674a4eb0302401b74f553d31e7cab3a1178fd08717a56a757e1fd9d44e07a |
+| slow | d12-j36-h40-r.fm2 | 7642 | X1044.5625/Y112, grounded, speed24, camera960 | 5a19c27cc8c4e3ae669dcc70337a75dcecd88f01662a7c1afc9fca54775dd96d |
+
+Each uses192 layers of two-frame actions, width96, at most two nodes per bucket,
+and these16 complete controller masks: neutral, R, RB, RA, RBA, L, LB, LA, LBA,
+A, B, LR, LRB, LRA, LRBA, U. Preserve simultaneous directions exactly. No
+arbitrary state changes. Full savestates restore nodes; full internal-RAM
+deduplication and bucket pruning are heuristics, not proofs of state equivalence
+or global optimality. Buckets are floor(X/8), floor(Y/8), state, facing, sign of
+horizontal speed, A-held, and whether the climb-side timer is zero.
+
+The goal is an actual new large placement (page>8), followed on the next frame
+by correction to camera-left with camera greater than at that placement, still
+in world3/level1/area2, engine8, Yhigh1. Track the pending placement across action
+boundaries. Search live states require engine8 in that area, Y16..208 and
+X900..1120, except a pending large placement; reject death, area changes and
+automatic cloud climbing. Score pending large states100000; ordinary vine
+attachment atX1017/facing1/state3 with saved scroll1..3 scores10000; otherwise
+score −0.6×abs(X−1014)−1.5×abs(Y−48), plus12 for grounded Y≤112, plus signed
+horizontal speed/32. This prioritizes roof/vine recovery while retaining diverse
+heights, positions and direction states. It does not score ordinary rightward
+camera movement as the teleport goal.
+
+Stop after the earliest layer with a goal, sorting goals by earliest frame,
+greatest immediate camera delta, greatest camera, then lexical input sequence;
+otherwise stop at192 layers or no live nodes. Per-seed ceiling294912 action
+expansions, total589824, counted separately from the3611 explicit grid entries.
+Export the successful complete FM2 or best final retained node, with exact
+path/config/worker/tool hashes and direct/restored baseline checks. No extra
+tail controller trials are implicit in this definition. A further repeat cycle
+requires another explicit bound and plan. Selected outcomes must receive
+original-start pinned FCEUX verification.
