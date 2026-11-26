@@ -1,0 +1,92 @@
+{
+  "status": "no_gain",
+  "id": "E042",
+  "stage": "pipe",
+  "source_commit": "8e3f6261399522c152b1eeaa9f557161893d4ccf",
+  "source_dirty": true,
+  "definition_pins": 19,
+  "explicit_entries": 1730,
+  "unique_histories": 1728,
+  "harness_controls": 4,
+  "observer_controls": 4,
+  "historical_values": 1020,
+  "full_anchor_values": 181764,
+  "coast_geometry_values": 1328640,
+  "full_terminal_ram_pairs": 1732,
+  "target_frame_pairs": 1732,
+  "correct_warp_entries": 12,
+  "earlier_wrong_entries": 552,
+  "outcomes": [
+    {
+      "family": "k1",
+      "explicit_entries": 865,
+      "correct_warps": 4,
+      "earlier_wrong_entries": 256,
+      "earliest_correct_warp": 7238,
+      "earliest_correct_8_1": 7933
+    },
+    {
+      "family": "k2",
+      "explicit_entries": 865,
+      "correct_warps": 8,
+      "earlier_wrong_entries": 296,
+      "earliest_correct_warp": 7238,
+      "earliest_correct_8_1": 7933
+    }
+  ],
+  "selected": [
+    {
+      "family": "k1",
+      "trial_id": "c9-b7153-lr7157-d7163",
+      "path": "experiments/E042-top-clip-force-phase/pipe/candidates/k1-restored-tie.fm2",
+      "sha256": "0f1bae274b1270447b4fea2b9f04fab5d759ed5ec69457c5ef26ef99358bd09f",
+      "reason": "Fewest changed input rows among this parent\u2019s successful restored ties; no new timing gain."
+    },
+    {
+      "family": "k2",
+      "trial_id": "c3-b7153-lr7157-d7163",
+      "path": "experiments/E042-top-clip-force-phase/pipe/candidates/k2-restored-tie.fm2",
+      "sha256": "ca36c8214e8bd7cdf25437d030d5a7782ba978aae4670300850025f4f31d9543",
+      "reason": "Fewest changed input rows among this parent\u2019s successful restored ties; no new timing gain."
+    }
+  ],
+  "sources": [
+    {
+      "family": "k1",
+      "source": {
+        "commit": "8e3f6261399522c152b1eeaa9f557161893d4ccf",
+        "dirty": true
+      },
+      "files_sha256": {
+        "local/experiments/E042/pipe-k1-001/run.json": "17581f993c454c6c5a5c29b0ffb3eb194b519de6a58a38df75bcfc317730ef0e",
+        "local/experiments/E042/pipe-k1-001/job.lua": "32512e4f31e1021a91b2aa65210c556d9294de2adbdb1d6fb2a3b9833a7fb937",
+        "local/experiments/E042/pipe-k1-001/results.csv": "9084be8c226ba865c3500613c86ff38350ed7f05e55ba021493ab596b3a7ca05",
+        "local/experiments/E042/pipe-k1-001/observations.csv": "afd394076f5e72459fffe1cf9039f63eb51e677ccd6470cd5e1bf364384e5007",
+        "local/experiments/E042/pipe-k1-observed-001/observation.json": "e612c72590e8dde3b70591bf63629086b7ebf298ef7483903a1f7cfb7bc538af",
+        "local/experiments/E042/pipe-k1-observed-001/checkpoints.csv": "6fbc2d64620fdc3f3845dfff50f9c507a45ea3a6bc1fe9e2955c7bcdd0075418",
+        "local/experiments/E042/pipe-k1-observed-001/events.csv": "fcd9f3e992171a13f8cdb978577446b08fc3138b345bb9f8993407dce3ecefe4",
+        "local/experiments/E042/pipe-k1-observed-001/terminal.csv": "597519cf2870806ffa365c9665f9931250744fcae7ba7bc85191abbcd323ec4c",
+        "local/experiments/E042/pipe-k1-observed-001/branch-ram.hex": "c40e5e6f5aaf1a5a21053e5923892c22c29830d9fadbbd07af9bf02373fb553e"
+      }
+    },
+    {
+      "family": "k2",
+      "source": {
+        "commit": "8e3f6261399522c152b1eeaa9f557161893d4ccf",
+        "dirty": true
+      },
+      "files_sha256": {
+        "local/experiments/E042/pipe-k2-001/run.json": "89573d7593780d608d9b210af608200a1a39f69b74a5d4439ec7dceb0d5e6355",
+        "local/experiments/E042/pipe-k2-001/job.lua": "ff2b418fb17b0b86af7d85a3f178f94576582d7b01d25a1d23f03f792f63251c",
+        "local/experiments/E042/pipe-k2-001/results.csv": "eadc49f5835ec223488439f3d32d516ca158dc64be35fff35035882ee0a8d566",
+        "local/experiments/E042/pipe-k2-001/observations.csv": "22620dca2c74b9321cb3a5cbb4256058452878e7bc2ad20d84da330563a8ed15",
+        "local/experiments/E042/pipe-k2-observed-001/observation.json": "8e3d330f3a8afe522d288f6ced2b1e9ab36865d409b88e72c520e188b811a1ae",
+        "local/experiments/E042/pipe-k2-observed-001/checkpoints.csv": "a56ad36633165f16a900e6dd67fd8165bd541c3576b8c775048ef9c7e74556e0",
+        "local/experiments/E042/pipe-k2-observed-001/events.csv": "21a282bc39e946939227eaa60e2eb8e6a0cefb2d38e61ccd98dc87de419e592c",
+        "local/experiments/E042/pipe-k2-observed-001/terminal.csv": "83cbecdda1d900a124cd57b33ce4912ddfba4f52dc620bcd0f9aacf7cff34dd8",
+        "local/experiments/E042/pipe-k2-observed-001/branch-ram.hex": "efb26264e5abe838988cf8a74c1785cdde2b92df7a404d614c6404c387e7620b"
+      }
+    }
+  ],
+  "interpretation": "Twelve routes restore the correct warp at7238 and playable8-1 at7933. All enter7163 with camera1216/saved scroll0.552 earlier source entries load the wrong area. The fractional early leads are spent restoring entry alignment; no earlier correct-warp prefix qualifies for suffix retiming in this family. Native bounded result, not global impossibility; no new FCEUX run or full-run claim."
+}

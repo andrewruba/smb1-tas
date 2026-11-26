@@ -100,11 +100,38 @@ then advances the camera during entry and loads the wrong destination. This is
 now a measured pipe-brake repair problem, not a lost approach gain.
 
 A separate eight-entry earlier-launch test retains speed40 but encounters an
-overhead brick on6780 before reaching the side-clearance gate. Longer A cannot
-fix that earlier interruption. A proposed later brake train must clear the
-actual overhead X boundary and still avoid the side wall; its own finite
-definition precedes any trial. An earlier correct8-1 must continue through the
-calibrated finish before promotion.
+overhead brick on6780 before reaching the side-clearance gate. Its eight-entry
+delayed-braking follow-up clears both obstacles. Four cases land directly on
+top at6790/6791, retaining speed instead of taking the slow clip. The strongest
+inherited continuation reaches6843 atX569.0625 (+10.125px), speed40 andY112, but
+camera457 leaves only112.0625px separation (20.875px less than E017). Original-
+start FCEUX matches4,335 watched values and both full RAM snapshots, including
+the empty overhead probe and actual top landing. Remove the now-unnecessary
+inherited braking in a finite recovery test, then require concrete geometry
+for restoring camera separation. An earlier correct8-1 must continue through
+the calibrated finish before promotion.
+
+Read-only leads outside4-2 remain hypotheses. At8-1 frame10216, R000 has
+X5703.4375/Y144, speed40 and force248. Right instead of neutral10217 predicts
+force220 without moving farther that frame, so neutral10218 would retain40
+rather than39. A predicted1.75px later lead would change the flag-base landing;
+moving the final jump10278→10277 is a specific possible repair. None of290
+inspected saved harness manifests edits10217/10218. The same normal ending
+path still needs its six-interval timer set by10685 instead of10703, an18-frame
+deficit, so this small lead alone is lower priority. These are source/trace
+calculations, not new gameplay observations.
+
+An8-3 source audit identifies Y165–167 as a possible first-pole height that
+could avoid the existing clip's two24-frame regrab cycles. The retained states
+do not support it: all72 grounded base samples within shaft alignment have
+cached speed<=2, versus25 needed for the171→166 jump profile. The nearest
+fast-cache state, `jump-14431-h04` at14489/X3411/Y176, has cached37/actual0,
+but its immediate jump is bounded atX3410 byY166 after the first left ejection;
+shaft alignment requiresX>=3414. Rising motion skips the proposed rightward
+foot correction. A descending165–167 approach instead hits the foot-return
+branch before pole detection. Reopen for a different reachable approach, not
+the same immediate jump or simple airborne wait. This audit uses the pinned
+R000 FCEUX trace and E028 native/original-start clip evidence and ran no trials.
 
 The later roof-route arm remains parked. Any new family must be defined and
 committed before execution; carry any earlier correct section through the finish.

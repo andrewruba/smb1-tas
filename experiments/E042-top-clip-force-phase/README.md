@@ -77,6 +77,23 @@ RAM/target pairs. Its source manifests retain dirty=true despite all18 committed
 definition pins matching. The exact repaired movies remain available for a
 separately defined pipe-brake test; no such extra trial is included here.
 
+## Full replay and reference-suffix repair
+
+The selected k2 pipe route also reaches correct warp7238 and8-1 at7933 in
+original-start FCEUX. Its inherited E017 warp-zone translation continues into
+the next level through8000, replacing the required LR7934/RA7935 startup.
+The full replay therefore fails after the tied transition and has no axe or
+late ending by19000. `evidence/finish-inherited.json` preserves that failed
+full replay; a section tie is not a completed-run tie.
+
+`finish/` defines one deterministic controller repair: preserve the selected
+route through7932, then restore R000's controller-one suffix from7933. Exactly
+34 rows change, all through8000; every other byte remains intact. The repaired
+finish is untested at definition and requires its own original-start timing
+and visual endpoint checks. This new history is not yet in the1763 executed
+entry count. The separate12-entry `direct-recovery/` family is also defined,
+not yet run.
+
 ## Definition before execution
 
 The original plan below defined nine fixed controller histories, branch after
@@ -183,12 +200,32 @@ Root owns git, generated progress, independent FCEUX and promotion.
 
 ## Completed native entry count
 
-The completed families contain **25 explicit entries**: nine force-pilot entries,
-four first-ledge repairs, four second-ledge repairs and eight earlier-launch
-entries. The height arm reports an upward interruption on6780/Y140 for all six
-changed launches, followed by the side collision6787/Y153 and ground6793/Y176.
-No useful new foothold survives that arm. Its unchanged observer matches13,005
-historical values and nine full terminal RAM pairs; this bounded native result
-is retained in [height/evidence/summary.json](height/evidence/summary.json).
-The experiment remains active on the retained k1/k2 route states. No new
-full-run or next-section improvement is claimed.
+The completed families contain **1,763 explicit entries**: nine force-pilot
+entries, four first-ledge repairs, four second-ledge repairs, eight earlier
+launches, eight delayed-braking launches and1,730 pipe-brake entries. The first
+height arm's six changed launches meet an upward interruption at6780/Y140 and
+produce no useful foothold. Its13,005 historical values and nine terminal RAM
+pairs match; see [height/evidence/summary.json](height/evidence/summary.json).
+
+The delayed-braking arm clears that overhead contact. Holds12/13 land directly
+atY112 on6790/6791 with raw speed34 or32/33. Four retained states reach6843
+9.5625–10.125px farther forward, with20.125–20.875px less camera separation.
+Original-start FCEUX confirms the k6/hold12 empty overhead probe and direct
+landing:4,335 watched values and two complete RAM snapshots match. Its6843
+state isX569.0625/camera457/speed40/Y112, separation112.0625. This is a verified
+local mechanism and a useful changed state; the needed camera separation and
+correct route remain unresolved. See
+[evidence/verification-direct.json](evidence/verification-direct.json).
+
+The pipe family repairs the smaller k1/k2 leads into12 correct routes, all
+entering7163 with camera1216/saved scroll0, reaching the correct warp7238 and
+playable8-1 at7933. All552 earlier source-pipe entries select the wrong area.
+The19 frozen pins match despite dirty source provenance. The unchanged
+observer verifies1,020 historical values,181,764 full noop/anchor values,
+1,328,640 coast-geometry values and1,732 terminal RAM/target pairs. Two full
+restored ties are retained under`pipe/candidates/`; the bounds and compact
+results are in [pipe/evidence/summary.json](pipe/evidence/summary.json).
+
+E042 remains active for the direct-landing recovery. No earlier next-section
+arrival or full-run improvement has been established. The completed pipe
+family earns no suffix-shift allocation.

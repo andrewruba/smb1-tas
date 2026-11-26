@@ -1,0 +1,261 @@
+{
+  "schema_version": 1,
+  "id": "E042",
+  "arm": "direct-recovery",
+  "status": "defined_not_run",
+  "parents": [
+    {
+      "id": "k5-h12",
+      "path": "experiments/E042-top-clip-force-phase/height2/candidates/k5-j6773-d3-h12.fm2",
+      "sha256": "256726b3b7d5abdb8348fc3a794d6e061b2c2f096514d78210649c603f647bd0",
+      "branch_frame": 6790,
+      "first_ground": 6790,
+      "source_trial": "k5-j6773-d3-h12"
+    },
+    {
+      "id": "k5-h13",
+      "path": "experiments/E042-top-clip-force-phase/height2/candidates/k5-j6773-d3-h13.fm2",
+      "sha256": "c9daec52616e4aa28b65ce5d99cb04bccea276c3f73173afcc983725128afd85",
+      "branch_frame": 6791,
+      "first_ground": 6791,
+      "source_trial": "k5-j6773-d3-h13"
+    },
+    {
+      "id": "k6-h12",
+      "path": "experiments/E042-top-clip-force-phase/height2/candidates/k6-j6773-d3-h12.fm2",
+      "sha256": "ead9b1a03e103543d3534cda1fa529630d53476b50cfa8d267f196feb79b1c1f",
+      "branch_frame": 6790,
+      "first_ground": 6790,
+      "source_trial": "k6-j6773-d3-h12"
+    },
+    {
+      "id": "k6-h13",
+      "path": "experiments/E042-top-clip-force-phase/height2/candidates/k6-j6773-d3-h13.fm2",
+      "sha256": "5cd1cbfc574957479e851dbbefa451cea4d0ddfca0ae83db6d2e4eee3116e344",
+      "branch_frame": 6791,
+      "first_ground": 6791,
+      "source_trial": "k6-j6773-d3-h13"
+    }
+  ],
+  "configs": [
+    {
+      "family": "k5-h12",
+      "path": "configs/k5-h12.json",
+      "sha256": "83b878354d569c8d12d5b7982d4e8f750b791ad9154b1cccd74a19f5517700ad",
+      "parent": "experiments/E042-top-clip-force-phase/height2/candidates/k5-j6773-d3-h12.fm2",
+      "explicit_entries": 3
+    },
+    {
+      "family": "k5-h13",
+      "path": "configs/k5-h13.json",
+      "sha256": "82a63ab9c19a93f3b9003c725924cd476abae6c135372ca17815173b175b95e7",
+      "parent": "experiments/E042-top-clip-force-phase/height2/candidates/k5-j6773-d3-h13.fm2",
+      "explicit_entries": 3
+    },
+    {
+      "family": "k6-h12",
+      "path": "configs/k6-h12.json",
+      "sha256": "83b878354d569c8d12d5b7982d4e8f750b791ad9154b1cccd74a19f5517700ad",
+      "parent": "experiments/E042-top-clip-force-phase/height2/candidates/k6-j6773-d3-h12.fm2",
+      "explicit_entries": 3
+    },
+    {
+      "family": "k6-h13",
+      "path": "configs/k6-h13.json",
+      "sha256": "82a63ab9c19a93f3b9003c725924cd476abae6c135372ca17815173b175b95e7",
+      "parent": "experiments/E042-top-clip-force-phase/height2/candidates/k6-j6773-d3-h13.fm2",
+      "explicit_entries": 3
+    }
+  ],
+  "movies": [
+    {
+      "family": "k5-h12",
+      "trial_id": "noop",
+      "sha256": "256726b3b7d5abdb8348fc3a794d6e061b2c2f096514d78210649c603f647bd0",
+      "changed_frames": []
+    },
+    {
+      "family": "k5-h12",
+      "trial_id": "rb",
+      "sha256": "5b3ffa47ac4b158795d78d6fa269c2fe331f7bd7b5e97cc00fd58094e88efc39",
+      "changed_frames": [
+        6791,
+        6792,
+        6793,
+        6794,
+        6795,
+        6796,
+        6797,
+        6798,
+        6799,
+        6817,
+        6818
+      ]
+    },
+    {
+      "family": "k5-h12",
+      "trial_id": "rba1",
+      "sha256": "623c7fb3edf2f5a611259fc80b60c9fa6e73dbc97b7e697a4401d705178cc10c",
+      "changed_frames": [
+        6791,
+        6792,
+        6793,
+        6794,
+        6795,
+        6796,
+        6797,
+        6798,
+        6799,
+        6817,
+        6818
+      ]
+    },
+    {
+      "family": "k5-h13",
+      "trial_id": "noop",
+      "sha256": "c9daec52616e4aa28b65ce5d99cb04bccea276c3f73173afcc983725128afd85",
+      "changed_frames": []
+    },
+    {
+      "family": "k5-h13",
+      "trial_id": "rb",
+      "sha256": "7db06ab77fa055ce898171848b460f0449ff67c28ed96a0d01c86cb5cff182be",
+      "changed_frames": [
+        6792,
+        6793,
+        6794,
+        6795,
+        6796,
+        6797,
+        6798,
+        6799,
+        6817,
+        6818
+      ]
+    },
+    {
+      "family": "k5-h13",
+      "trial_id": "rba1",
+      "sha256": "3ab99ae1766db521e1e2d35e6807746262f5a0500f9b306229782a88939b8930",
+      "changed_frames": [
+        6792,
+        6793,
+        6794,
+        6795,
+        6796,
+        6797,
+        6798,
+        6799,
+        6817,
+        6818
+      ]
+    },
+    {
+      "family": "k6-h12",
+      "trial_id": "noop",
+      "sha256": "ead9b1a03e103543d3534cda1fa529630d53476b50cfa8d267f196feb79b1c1f",
+      "changed_frames": []
+    },
+    {
+      "family": "k6-h12",
+      "trial_id": "rb",
+      "sha256": "23fc4e635033f28c5cbaafb91dfaecb5c2dbd80546b8b8b2a54599024365fec2",
+      "changed_frames": [
+        6791,
+        6792,
+        6793,
+        6794,
+        6795,
+        6796,
+        6797,
+        6798,
+        6799,
+        6817,
+        6818
+      ]
+    },
+    {
+      "family": "k6-h12",
+      "trial_id": "rba1",
+      "sha256": "467da3bbf985845e711662be40d46ccec58e4cb2766db24e12a610e433130277",
+      "changed_frames": [
+        6791,
+        6792,
+        6793,
+        6794,
+        6795,
+        6796,
+        6797,
+        6798,
+        6799,
+        6817,
+        6818
+      ]
+    },
+    {
+      "family": "k6-h13",
+      "trial_id": "noop",
+      "sha256": "5cd1cbfc574957479e851dbbefa451cea4d0ddfca0ae83db6d2e4eee3116e344",
+      "changed_frames": []
+    },
+    {
+      "family": "k6-h13",
+      "trial_id": "rb",
+      "sha256": "e3dac069f697d7d0f0b900eafc94df5633a8f74875635ea44f27ea708b244591",
+      "changed_frames": [
+        6792,
+        6793,
+        6794,
+        6795,
+        6796,
+        6797,
+        6798,
+        6799,
+        6817,
+        6818
+      ]
+    },
+    {
+      "family": "k6-h13",
+      "trial_id": "rba1",
+      "sha256": "55b5f88d6867bce8526b809c67e43fe3cd577d4a1c378e67839c62d07b0db91e",
+      "changed_frames": [
+        6792,
+        6793,
+        6794,
+        6795,
+        6796,
+        6797,
+        6798,
+        6799,
+        6817,
+        6818
+      ]
+    }
+  ],
+  "explicit_entries": 12,
+  "unique_histories": 12,
+  "changed_entries": 8,
+  "explicit_controls": 4,
+  "automatic_harness_controls": 8,
+  "automatic_observer_controls": 8,
+  "branches": [
+    6790,
+    6791
+  ],
+  "end_frame": 8000,
+  "mutation_end": 6843,
+  "target": {
+    "0x075f": 7,
+    "0x075c": 0,
+    "0x0770": 1,
+    "0x0772": 3,
+    "0x000e": 8,
+    "0x074e": 1,
+    "0x0750": 48,
+    "0x0751": 0
+  },
+  "harness_sha256": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+  "generator_sha256": "1f77586e4ece8430000d3d72f8fb2e34e2fa70cd9f66f668081f2d808145365d",
+  "policy": "Each full parent branches after its first direct grounded state. Inherited noop; immediate RB; immediate RB plus freshA on first recovery frame. Only L/R/A on branch+1 through6843 may change. B remains present and U/all other bits, every other row, full suffix, commands, headers and controller2 remain identical to that separate parent."
+}

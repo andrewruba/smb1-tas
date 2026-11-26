@@ -2,9 +2,8 @@
 
 Exactly eight fixed histories from the full E017 parent, branch after frame
 6758 through 6843: six new delayed-brake launches and two exact controls from
-the completed [height arm](../height/README.md). No gameplay has run for this
-definition. Bounds are in [plan.json](plan.json); root reviews and commits them
-before GO.
+the completed [height arm](../height/README.md). The definition was committed at `0637cf4` before GO; all eight entries and
+unchanged observations have completed. Original bounds are in [plan.json](plan.json).
 
 The prior earlier-launch arm retained raw speed 40 after Left prep on 6772,
 but its rise stopped on 6780 at Y140, X454.25/454.3125. All three A holds then
@@ -85,3 +84,47 @@ python3 experiments/E042-top-clip-force-phase/height2/observe.py --run local/exp
 
 This arm owns only `height2/`. Root owns git, global progress and FCEUX; the
 other author owns E042's top-level catalog and ledge arms.
+
+
+## Result: direct top landing with a forward lead
+
+All six delayed-brake launches clear both predicted gates: on 6780 Mario is
+X456/Y140 and still rising, then on 6786 he remains below integer X467 while
+Y121/120/120; on 6787 he reaches Y119/118/117. The exact geometry prediction
+survives until the next collision.
+
+Holds 12 and 13 produce direct Y112 landings without any side-reset through
+6843. Hold 12 lands on 6790 at X474.5625/474.6875 with raw speed34; hold 13
+lands on 6791 at X476.5625/476.75 with raw speed32/33. These four histories
+retain substantial speed at the new foothold. Hold 11 instead resets speed on
+6789 and loses progress under the inherited continuation.
+
+| Retained history | X at6843 | X versus E017 | Camera | Separation | Speed |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| k5, hold12 | 568.8125 | +9.875 | 456 | 112.8125 | 40 |
+| k5, hold13 | 568.5 | +9.5625 | 456 | 112.5 | 40 |
+| k6, hold12 | 569.0625 | +10.125 | 457 | 112.0625 | 40 |
+| k6, hold13 | 568.8125 | +9.875 | 456 | 112.8125 | 40 |
+
+All four endpoint states are grounded Y112. E017 separation is132.9375, so the
+larger camera advance remains an unresolved warp constraint. This is a useful
+partial setup gain, not a section or run improvement. The complete movies are
+saved in `candidates/` with exact hashes; their inherited histories beyond6843
+are unmeasured here.
+
+The inherited Left/neutral segment slows the hold12 landing from34 to21 before
+the 6799 jump, which then takes the walking cap. A separate finite running
+recovery is justified by this measured state. No such continuation or camera
+repair was included in these eight entries.
+
+The run used clean commit `0637cf4`. All13005 historical values and nine full
+terminal RAM pairs match. `catalog.py` reconstructs all eight complete movies,
+checks the frozen21 pins against the definition checkout, verifies both gates
+and all four selected changed movies, and retains compact landing/checkpoint
+rows. This arm's evidence is native; any later FCEUX verification is recorded
+separately. The original frozen checker intentionally rejects later README and
+results updates; the catalog handles those historical pins.
+
+```sh
+python3 experiments/E042-top-clip-force-phase/height2/catalog.py
+```

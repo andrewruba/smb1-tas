@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "id": "E042",
+  "arm": "direct-recovery",
+  "status": "defined_not_run",
+  "parents": [
+    {
+      "id": "k5-h12",
+      "path": "experiments/E042-top-clip-force-phase/height2/candidates/k5-j6773-d3-h12.fm2",
+      "sha256": "256726b3b7d5abdb8348fc3a794d6e061b2c2f096514d78210649c603f647bd0",
+      "branch_frame": 6790,
+      "first_ground": 6790,
+      "source_trial": "k5-j6773-d3-h12"
+    },
+    {
+      "id": "k5-h13",
+      "path": "experiments/E042-top-clip-force-phase/height2/candidates/k5-j6773-d3-h13.fm2",
+      "sha256": "c9daec52616e4aa28b65ce5d99cb04bccea276c3f73173afcc983725128afd85",
+      "branch_frame": 6791,
+      "first_ground": 6791,
+      "source_trial": "k5-j6773-d3-h13"
+    },
+    {
+      "id": "k6-h12",
+      "path": "experiments/E042-top-clip-force-phase/height2/candidates/k6-j6773-d3-h12.fm2",
+      "sha256": "ead9b1a03e103543d3534cda1fa529630d53476b50cfa8d267f196feb79b1c1f",
+      "branch_frame": 6790,
+      "first_ground": 6790,
+      "source_trial": "k6-j6773-d3-h12"
+    },
+    {
+      "id": "k6-h13",
+      "path": "experiments/E042-top-clip-force-phase/height2/candidates/k6-j6773-d3-h13.fm2",
+      "sha256": "5cd1cbfc574957479e851dbbefa451cea4d0ddfca0ae83db6d2e4eee3116e344",
+      "branch_frame": 6791,
+      "first_ground": 6791,
+      "source_trial": "k6-j6773-d3-h13"
+    }
+  ],
+  "branch_frames": [
+    6790,
+    6791
+  ],
+  "end_frame": 8000,
+  "mutation_end": 6843,
+  "explicit_entries": 12,
+  "unique_histories": 12,
+  "changed_entries": 8,
+  "explicit_controls": 4,
+  "automatic_harness_controls": 8,
+  "automatic_observer_controls": 8,
+  "conditional_entries": 0,
+  "cases": [
+    "noop",
+    "rb",
+    "rba1"
+  ],
+  "policy": "Each full parent branches after its first direct grounded state. Inherited noop; immediate RB; immediate RB plus freshA on first recovery frame. Only L/R/A on branch+1 through6843 may change. B remains present and U/all other bits, every other row, full suffix, commands, headers and controller2 remain identical to that separate parent.",
+  "target": {
+    "0x075f": 7,
+    "0x075c": 0,
+    "0x0770": 1,
+    "0x0772": 3,
+    "0x000e": 8,
+    "0x074e": 1,
+    "0x0750": 48,
+    "0x0751": 0
+  },
+  "target_observer_predicate": {
+    "world": 7,
+    "level": 0,
+    "mode": 1,
+    "task": 3,
+    "engine": 8,
+    "area_type": 1,
+    "pointer": 48,
+    "entrance": 0
+  },
+  "source_entry_predicate": {
+    "world": 3,
+    "level": 1,
+    "mode": 1,
+    "task": 3,
+    "engine": 3,
+    "area_type": 2,
+    "pointer": 47,
+    "entrance": 0,
+    "xpage": 5,
+    "y": 128
+  },
+  "correct_warp_predicate": {
+    "world": 3,
+    "level": 1,
+    "mode": 1,
+    "task": 3,
+    "engine": 8,
+    "area_type": 1,
+    "pointer": 47,
+    "entrance": 0
+  },
+  "reference_source_entry": 7163,
+  "reference_correct_warp": 7238,
+  "reference_correct_8_1": 7933,
+  "source_facts": {
+    "landings": "Hold12 lands6790 raw34; hold13 lands6791 raw32/33; allY112.",
+    "inherited_loss": "Left6791\u201392 and neutral6793\u201398 slow hold12 from34 to21, and the6799 jump gets walking cap24.",
+    "rb_branch": "Ground Right+B matches moving1 and selects running cap40. Initial facing2 doubles228 to456, then ground animation sets facing1; later Right uses228.",
+    "rba_branch": "FreshA first sets jumping; cached>=25 selects cap40 and air movement retains facing2, permitting456 while facing differs from moving. Overhead collision may affect the result.",
+    "source_ranges": [
+      "prg.asm:4735\u20134802",
+      "prg.asm:4910\u20135048",
+      "prg.asm:5091\u20135135"
+    ]
+  },
+  "predictions": {
+    "status": "source_arithmetic_unmeasured",
+    "k6_h12_ground_rb": {
+      "frames": [
+        6791,
+        6792,
+        6793,
+        6794,
+        6795
+      ],
+      "raw_speed": [
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    "qualification": "No no-collision trajectory or timing guarantee; observe actual state and later geometry."
+  },
+  "gate": {
+    "primary_frame": 6843,
+    "e017_x": 558.9375,
+    "e017_camera": 426,
+    "e017_separation": 132.9375,
+    "e017_speed": 40,
+    "e017_y": 112,
+    "e017_state": 0,
+    "retention": "Preserve positiveX or useful changed geometry even if inherited tail fails. Record fractional camera separation independently; the current direct route has insufficient separation and this is unresolved.",
+    "later": "Observe exact source entry, actual correct loaded warp and full correct8-1. Earlier engine3 alone is not gain. Preserve useful prefixes for separately defined later repairs."
+  },
+  "observer": {
+    "worker": "experiments/E026-collision-discovery/observe.lua",
+    "unchanged_worker": true,
+    "replays_exact_jobs": true,
+    "historical_control_samples": 210,
+    "historical_control_fields": 51,
+    "historical_control_values": 10710,
+    "terminal_ram_pairs": 16,
+    "target_frame_pairs": 16,
+    "noop_full_traces": 4,
+    "branch_full_native_state": true,
+    "new_input_trials": 0
+  },
+  "stop": "Exactly12 entries on four separate full parents, unchanged observers and inherited suffixes through8000. No later retiming, offset-contact repair or full-finish extension is included. Root review/commit/GO required before execution.",
+  "ownership": "Only direct-recovery/; root owns git/global/FCEUX and the other author owns top-levelE042 and pipe/."
+}

@@ -1,0 +1,107 @@
+{
+  "experiment": "E042",
+  "status": "verified_direct_top_landing",
+  "movie_sha256": "ead9b1a03e103543d3534cda1fa529630d53476b50cfa8d267f196feb79b1c1f",
+  "original_start": true,
+  "new_input_trials": 0,
+  "compared_updates": 85,
+  "fields_per_update": 51,
+  "matching_values": 4335,
+  "matching_full_ram_snapshots": 2,
+  "bytes_per_snapshot": 2048,
+  "mismatches": 0,
+  "hook_evidence": [
+    {
+      "frame": 6780,
+      "site": "head_probe_result",
+      "cpu_a": 0,
+      "x": 456.0,
+      "y": 140,
+      "yspeed": 252,
+      "speed": 34,
+      "metatile": 0,
+      "ram_sha256": "8f6407c20e28918426b80497a1f0b38fed3987f85ed9d82856cadf5b07cec448"
+    },
+    {
+      "frame": 6790,
+      "site": "land",
+      "cpu_a": 82,
+      "x": 474.6875,
+      "y": 116,
+      "yspeed": 0,
+      "speed": 34,
+      "metatile": 82,
+      "ram_sha256": "f9685e6789d275dde4d870338276c7b859893579f6710eee4d98d603e12ae9f9"
+    }
+  ],
+  "grounded_frame": 6790,
+  "endpoint": {
+    "frame": 6843,
+    "x": 569.0625,
+    "camera": 457,
+    "separation": 112.0625,
+    "speed": 40,
+    "y": 112,
+    "state": 0,
+    "x_gain_vs_e017": 10.125,
+    "separation_gain_vs_e017": -20.875
+  },
+  "fceux_provenance": {
+    "status": "complete",
+    "movie": "experiments/E042-top-clip-force-phase/height2/candidates/k6-j6773-d3-h12.fm2",
+    "first": 6758,
+    "last": 6843,
+    "original_start": true,
+    "new_input_trials": 0,
+    "command": [
+      "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+      "--sound",
+      "0",
+      "--pal",
+      "0",
+      "--newppu",
+      "0",
+      "--no-config",
+      "1",
+      "--playmov",
+      "/Users/andrewruba/code/smb1-tas/experiments/E042-top-clip-force-phase/height2/candidates/k6-j6773-d3-h12.fm2",
+      "--loadlua",
+      "/Users/andrewruba/code/smb1-tas/experiments/E042-top-clip-force-phase/verify.lua",
+      "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+    ],
+    "settings": {
+      "PAL": 0,
+      "NewPPU": 0
+    },
+    "source": {
+      "commit": "0637cf4375bc7eed64312ad397046f39752893f3",
+      "dirty": true
+    },
+    "hashes": {
+      "movie": "ead9b1a03e103543d3534cda1fa529630d53476b50cfa8d267f196feb79b1c1f",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "driver": "61dda9109090c7962693bd93b2d6aed64a473b4a158418f90b2e7a3532bed462",
+      "worker": "129519ca52909d4161c89876ace80dd2a8c07da52e9b09abe6b8b52b908167c4",
+      "game_source": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+      "game_listing": "7632fbed440361dad1e447dbbdc9bd3896b1540e541504e7de195b6a1084eee3",
+      "toolchain": "29d7fd852e82462351de2fa673e058bc508b8175da29da53c16485e1321dff83",
+      "harness": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+    },
+    "outputs": {
+      "trace.csv": "e864c9fe6e9cb36f1df0979bfa5c87abcdff660c754bc34bcdaa0138bb1330d7",
+      "hooks.csv": "437056cd6ead1cd099f8ec11e5493614b5f0b515149e612b4ad58a31dc5a9947"
+    }
+  },
+  "evidence_sha256": {
+    "experiments/E042-top-clip-force-phase/verification-direct-plan.json": "53b2b6cf0c5afbc9d8e4e0b120f32cc32bd3d0d7249392918e92a187088a6052",
+    "local/experiments/E042/fceux-direct-001/validation.json": "31a090307ced6548ff69b20057a4b2dce0e30db128fc2ac56fba7111caca07c3",
+    "local/experiments/E042/fceux-direct-001/trace.csv": "e864c9fe6e9cb36f1df0979bfa5c87abcdff660c754bc34bcdaa0138bb1330d7",
+    "local/experiments/E042/fceux-direct-001/hooks.csv": "437056cd6ead1cd099f8ec11e5493614b5f0b515149e612b4ad58a31dc5a9947",
+    "local/experiments/E042/height2-observed-001/observation.json": "406dcab6ef96c212a83a950685fd86f8f5e650c07655558cc8d71e015f402611",
+    "local/experiments/E042/height2-observed-001/checkpoints.csv": "fdc3cef5095b33d069161d9d86ae209dc5de81201e5139bbe4f9ad8ef7df0ae0",
+    "local/experiments/E042/height2-observed-001/terminal.csv": "d864df095f88847ada32190bbeb0c1613f7669eed3d2e50bf5a4b94a98f7caa7",
+    "local/experiments/E042/height2-observed-001/branch-ram.hex": "8224a8d70b979dc9747ba78e74ce554d380a157aa1f6d5c68af5bac0bc230c70"
+  },
+  "scope": "Original-start FCEUX confirms an empty overhead probe and direct top landing with speed34 retained. The inherited continuation reaches6843 faster in X but with less camera separation. No correct warp, earlier section or full-run saving is established."
+}

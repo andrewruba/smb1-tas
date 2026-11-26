@@ -1,0 +1,17 @@
+{
+  "kind": "Completed height2 direct landings and baseline traces",
+  "source": {
+    "commit": "0637cf4375bc7eed64312ad397046f39752893f3",
+    "dirty": false
+  },
+  "files_sha256": {
+    "local/experiments/E042/height2-001/run.json": "ad9642fc5d97e4b4b16193048bad27c9ed91cdcee3d35e5c7646927c1b83ee32",
+    "local/experiments/E042/height2-observed-001/observation.json": "406dcab6ef96c212a83a950685fd86f8f5e650c07655558cc8d71e015f402611",
+    "local/experiments/E042/height2-observed-001/checkpoints.csv": "fdc3cef5095b33d069161d9d86ae209dc5de81201e5139bbe4f9ad8ef7df0ae0",
+    "local/experiments/E042/height2-observed-001/terminal.csv": "d864df095f88847ada32190bbeb0c1613f7669eed3d2e50bf5a4b94a98f7caa7"
+  },
+  "source_control_samples": 210,
+  "source_landing_samples": 4,
+  "fields": 51,
+  "qualification": "Existing native controls through6843 only. Parent trajectories after6843 and new recovery inputs are unmeasured in this definition. Root separately verified k6-h12 from original start; no new FCEUX is run by this arm."
+}

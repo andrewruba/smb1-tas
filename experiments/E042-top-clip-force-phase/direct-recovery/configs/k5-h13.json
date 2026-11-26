@@ -1,0 +1,55 @@
+{
+  "branch_frame": 6791,
+  "end_frame": 8000,
+  "target": {
+    "0x075f": 7,
+    "0x075c": 0,
+    "0x0770": 1,
+    "0x0772": 3,
+    "0x000e": 8,
+    "0x074e": 1,
+    "0x0750": 48,
+    "0x0751": 0
+  },
+  "trials": [
+    {
+      "id": "noop",
+      "edits": []
+    },
+    {
+      "id": "rb",
+      "edits": [
+        {
+          "frame": 6792,
+          "length": 8,
+          "buttons": "R.....B."
+        },
+        {
+          "frame": 6817,
+          "length": 2,
+          "buttons": "R.....B."
+        }
+      ]
+    },
+    {
+      "id": "rba1",
+      "edits": [
+        {
+          "frame": 6792,
+          "length": 1,
+          "buttons": "R.....BA"
+        },
+        {
+          "frame": 6793,
+          "length": 7,
+          "buttons": "R.....B."
+        },
+        {
+          "frame": 6817,
+          "length": 2,
+          "buttons": "R.....B."
+        }
+      ]
+    }
+  ]
+}

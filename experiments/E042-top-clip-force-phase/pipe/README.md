@@ -1,9 +1,33 @@
 # E042 pipe brake — preserve the repaired forward lead
 
+## Completed result
+
+All1,730 entries and exact observations completed from commit `8e3f626`.
+The run manifests record dirty=true; all19 frozen definition/dependency pins
+match committed bytes. Twelve variants restore correct pipe entry7163 with
+camera1216 and saved scroll0, correct warp7238 and playable8-1 at7933. There
+are four such variants on k1 and eight on k2. None improves those timings.
+All552 earlier source entries select the wrong area, so this family earns
+no translated-suffix continuation.
+
+All1,020 historical values,181,764 full noop/anchor values,1,328,640 geometry
+values and1,732 full terminal RAM/target pairs match. The smaller forward leads
+are spent restoring the pipe alignment. This is a bounded native result,
+not a global impossibility or a newly verified full-run endpoint.
+
+`candidates/k1-restored-tie.fm2` and `k2-restored-tie.fm2` preserve full successful
+movies with the fewest changed rows in their respective successful groups.
+`catalog.py` reconstructs all inputs, checks historical pins and provenance,
+recomputes actual room/target events and validates compact evidence under
+`evidence/`. Run it without arguments to check saved evidence; it never runs
+gameplay. Earlier families and original verification files remain intact.
+
+## Original definition
+
 Defined before execution: two separate original-start parents from `ledge2/`,
 branch7109/end8000. Each receives865 explicit entries: noop plus32 coast phases
 ×3 brake starts ×3 LR frames ×3 Down starts. Total1730 entries,1728 distinct
-full movies. No trial has run. Root reviews and commits before GO.
+full movies. This was frozen and committed before root authorized execution.
 
 Both repaired routes preserve0.125/0.3125px relative to E017 through7163.
 They then enter atX1349.0625/1349.25 with saved scroll1, rather than

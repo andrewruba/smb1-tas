@@ -1,0 +1,17 @@
+{
+  "experiment": "E042",
+  "kind": "Unchanged original-start full-run verification of a repaired pipe tie",
+  "new_input_trials": 0,
+  "movie": "experiments/E042-top-clip-force-phase/pipe/candidates/k2-restored-tie.fm2",
+  "movie_sha256": "ca36c8214e8bd7cdf25437d030d5a7782ba978aae4670300850025f4f31d9543",
+  "limit": 19000,
+  "baseline_displayed_finish": 17868,
+  "reference_calibration": "experiments/E001-timing-calibration/README.md",
+  "checks": [
+    "Pinned FCEUX/ROM and PAL0/NewPPU0",
+    "Original reset and unchanged complete selected movie",
+    "Actual axe handler, displayed endpoint and late ending",
+    "Visual endpoint before/after axe; do not equate input length with finish"
+  ],
+  "scope": "No earlier8-1 was observed. Verify actual completion/timing rather than assuming the remaining suffix works."
+}
