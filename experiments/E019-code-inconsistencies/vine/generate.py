@@ -2,7 +2,7 @@
 """Finite E019 vine family definitions; no emulator launches."""
 import argparse,json
 from pathlib import Path
-p=argparse.ArgumentParser();p.add_argument('family',choices=['observe','approach','step','attach','corner','roof','touch']);p.add_argument('--out',type=Path,required=True);a=p.parse_args()
+p=argparse.ArgumentParser();p.add_argument('family',choices=['observe','approach','step','attach','corner','roof','touch','switch']);p.add_argument('--out',type=Path,required=True);a=p.parse_args()
 if a.family=='observe':c={'branch_frame':6980,'end_frame':7140,'trials':[{'id':'noop','edits':[]}]}
 if a.family=='approach':
  trials=[{'id':'noop','edits':[]}]
@@ -97,4 +97,16 @@ if a.family=='touch':
     if value!=last:edits.append({'frame':start,'length':frame-start,'buttons':last});start=frame;last=value
    trials.append({'id':f'touch-p{pulse}-j{int(jump)}','edits':edits})
  c={'branch_frame':7460,'end_frame':7560,'trials':trials}
+if a.family=='switch':
+ trials=[{'id':'noop','edits':[]}]
+ for bits in range(64):
+  buttons=''.join(c if bits&(1<<i) else '.' for i,c in enumerate('RLDU'))+'..'+('B' if bits&16 else '.')+('A' if bits&32 else '.')
+  for hold in [1,2,8,32]:
+   trials.append({'id':f'switch-m{bits:02d}-h{hold}','edits':[
+    {'frame':7500,'length':1,'buttons':'........'},
+    {'frame':7501,'length':1,'buttons':'.L......'},
+    {'frame':7502,'length':1,'buttons':'........'},
+    {'frame':7503,'length':hold,'buttons':buttons},
+    {'frame':7503+hold,'length':7701-7503-hold,'buttons':'........'}]})
+ c={'branch_frame':7499,'end_frame':7700,'trials':trials}
 a.out.parent.mkdir(parents=True,exist_ok=True);a.out.write_text(json.dumps(c,indent=2)+'\n');print(len(c['trials']))

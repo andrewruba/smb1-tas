@@ -87,3 +87,18 @@ Objective: observe actual attachment with facing2/3 and the page-table lookup,
 then the following screen clamp. A transient page rewrite is not sustained
 world traversal. The small player's side probe Y+24 now samples row64,
 which contains the grown vine metatile at column0.
+
+## Side-switch boundary family, defined before execution
+
+The66 touch entries reproduce actual climbing and facing3 page28/X255.
+Pinned FCEUX original-start instruction snapshots verify `touch-p7499-j0`:
+at7499 facing3, buffer$0500, camera-right page4 -> player page28/X255;
+at7500 screen clamp selects the left edge, page3/X183. No sustained forward gain.
+`switch` takes `touch-left.fm2` at7499 (attached normally, facing2, X1031,Y48).
+Neutral7500 clears the climb-side timer; Left7501 should switch to facing1;
+neutral7502 clears the timer again. Enumerate all64 R/L/D/U/B/A masks for
+1/2/8/32 frames beginning7503, neutral afterward through7700. Start/Select stay
+released.256 combinations plus noop, within the2048 vine cap. This tests
+facing0 from climbing LR, Up+Down precedence and hold-duration limits. Watch
+attachment, page rewrite, camera clamp and auto-climb/area transitions; no
+memory writes and no speed claim.
