@@ -1,0 +1,143 @@
+{
+  "id": "E042",
+  "arm": "direct-recovery-geometry",
+  "status": "complete_observation",
+  "new_input_trials": 0,
+  "explicit_unchanged_reobservations": 3,
+  "automatic_controls": 2,
+  "full_snapshots": 296,
+  "prior_watched_values": 246840,
+  "terminal_ram_pairs": 4,
+  "noop_full_snapshot_pairs": 74,
+  "selected_history": "k6-h12/rba1",
+  "source_run": "local/experiments/E042/direct-k6-h12-001",
+  "probe_offsets": {
+    "head": [
+      8,
+      18
+    ],
+    "feet": [
+      [
+        3,
+        32
+      ],
+      [
+        12,
+        32
+      ]
+    ],
+    "sides": [
+      [
+        2,
+        24
+      ],
+      [
+        13,
+        24
+      ]
+    ]
+  },
+  "probe_correction": "Small player selects adder14. Earlier Y+8/row128 side explanation used the wrong size row; actualY+24 and topY144 retainY<=119 clearance. The apparent ceiling discrepancy was the wrong headY+2 assumption; actual headY+18 explains the measured6857 brick bump.",
+  "geometry": {
+    "floor_y": 144,
+    "left_support_through_x": 767,
+    "gap_x": [
+      768,
+      799
+    ],
+    "right_support_x": [
+      800,
+      831
+    ],
+    "right_top_metatile": 192,
+    "ceiling_y": 80,
+    "ceiling_through_x": 767,
+    "head_bump": {
+      "frame": 6857,
+      "x": 641.8125,
+      "y": 77,
+      "head_x": 649,
+      "head_y": 95,
+      "tile_before": 82,
+      "tile_after": 35,
+      "block_bounce": 16
+    },
+    "bounds": "Loaded snapshots corroborate these columns. Tiles are read from actual buffers, restricted to already parsed columns; no slower-parent map is substituted."
+  },
+  "enemy_contacts": [
+    {
+      "frame": 6867,
+      "slot": 0,
+      "id": 6,
+      "name": "Goomba",
+      "enemy_x": 665,
+      "enemy_y": 120,
+      "player_x": 666.8125,
+      "player_y": 104,
+      "state": [
+        0,
+        4
+      ],
+      "collision": [
+        0,
+        1
+      ],
+      "stomp_chain": [
+        0,
+        1
+      ],
+      "vertical_speed": [
+        4,
+        -4
+      ]
+    },
+    {
+      "frame": 6883,
+      "slot": 2,
+      "id": 6,
+      "name": "Goomba",
+      "enemy_x": 705,
+      "enemy_y": 120,
+      "player_x": 706.8125,
+      "player_y": 108,
+      "state": [
+        0,
+        4
+      ],
+      "collision": [
+        0,
+        1
+      ],
+      "stomp_chain": [
+        1,
+        2
+      ],
+      "vertical_speed": [
+        4,
+        -4
+      ]
+    }
+  ],
+  "grounded_window": {
+    "first": 6900,
+    "last": 6906,
+    "first_x": 749.3125,
+    "last_x": 764.3125
+  },
+  "interpretation": "A6848\u20136850 starts a hop, hits the ceiling, then stomps the first and third of three Goombas. Those bounces postpone grounding to6900. A6875 is airborne and adds no fresh jump on this history. Omitting/retiming the first hop changes enemy contacts and must be tested, not inferred safe from flat floor.",
+  "next_hypothesis": "A separately defined first-hop retime may pass above the first Goomba and land on the middle one, avoiding the second bounce and grounding earlier. That could enable a descending far-face contact without paying an air-braking cost. No new-input outcome is claimed.",
+  "source_anchors": [
+    "prg.asm:11132\u201311143",
+    "prg.asm:12295\u201312359",
+    "prg.asm:10623\u201310702",
+    "ram.asm:431\u2013432",
+    "defs.asm:54"
+  ],
+  "files_sha256": {
+    "local/experiments/E042/direct-geometry-001/observation.json": "c57c2481c346bfe7059c8c7d45a6c129ee2df0faf9f601846e9a0ac79a8ddd40",
+    "local/experiments/E042/direct-geometry-001/geometry-ram.csv": "f717c5886b357225f6aefce37930745861f0acc98457fdcf23b8e7c6800bafbc",
+    "local/experiments/E042/direct-geometry-001/checkpoints.csv": "08b9e87d5cf0d6b3e3733d0a0e350a944634080348a8b4bb61f4c26d3f1564c5",
+    "local/experiments/E042/direct-geometry-001/terminal.csv": "ce53c513ed03ae45dc6cdc44bf67323a400da99b6459b9cf930e5830c689959b",
+    "external/smb1-disassembly/src/defs.asm": "06c93238854f642036aca200be8d2ca4c7521cb4c858dbb0379023bd29876b29"
+  }
+}

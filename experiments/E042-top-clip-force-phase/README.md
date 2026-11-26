@@ -91,8 +91,11 @@ route through7932, then restore R000's controller-one suffix from7933. Exactly
 34 rows change, all through8000; every other byte remains intact. Its replay
 restores startup and matches logged movement through8026, but Y diverges8027
 and no finish occurs by19000. `finish/results.json` preserves this failed new
-history. The separately defined `finish2/` restores the already full-verified
-E017 local warp-zone continuation; it remains untested before its own replay.
+history. The separately committed `finish2/` restores the already full-verified
+E017 local warp-zone continuation. Its original-start FCEUX replay completes:
+axe/victory17867, displayed endpoint17868, late ending18757. Root viewed the
+17867/17868/17869 images: sprites disappear17868 and return17869, matching E001.
+This is a verified full-run tie, with both earlier failures preserved.
 
 The12-entry `direct-recovery/` family also completed. Removing inherited braking
 gives bestX606.8125 at6843, speed40/Y112, camera494/separation112.8125. That is
@@ -100,8 +103,8 @@ gives bestX606.8125 at6843, speed40/Y112, camera494/separation112.8125. That is
 Its old suffix fails at the first gap after earlier enemy bounces. The new
 recovery has native evidence only; the original-start FCEUX verification above
 applies to its unchanged direct-landing parent. The geometry observation adds
-no new controller history. Total executed entries are1776 including the failed
-one-entry suffix repair; no earlier correct next-section or full-run saving
+no new controller history. Total executed entries are1777 including both
+one-entry suffix repairs; no earlier correct next-section or full-run saving
 has been established.
 
 ## Definition before execution

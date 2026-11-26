@@ -94,3 +94,16 @@ catalog handles the later README/results update.
 A separate delayed-braking definition may test the precise earlier overhead
 alignment. It is not included in these eight entries or their result. No wider
 hold, delay, exit or recovery search was executed here.
+
+
+## Later probe-coordinate correction
+
+The direct-recovery full-RAM/source audit establishes the small-Mario collision
+row: head `(X+8,Y+18)`, feet `(X+3,Y+32)` and `(X+12,Y+32)`, and both left/right
+side samples at `Y+24` (X+2 andX+13). Small Mario selects adder offset14 in
+`prg.asm`11132–11143 and12295–12308. Earlier explanatory references to an upper
+side probe atY+8 used the wrong size row. The measured clearance gateY<=119
+remains correct because the actual top blocks begin atY144:119+24=143.
+The head and side outcomes, player coordinates, exact input definitions and
+FCEUX hook observations remain unchanged. Frozen prediction files are preserved;
+this note corrects their interpretation explicitly.

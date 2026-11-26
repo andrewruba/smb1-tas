@@ -1,0 +1,120 @@
+{
+  "id": "E042",
+  "arm": "direct-hop",
+  "status": "defined_not_run",
+  "parent": {
+    "path": "experiments/E042-top-clip-force-phase/direct-recovery/candidates/k6-h12-rba1.fm2",
+    "sha256": "467da3bbf985845e711662be40d46ccec58e4cb2766db24e12a610e433130277"
+  },
+  "branch_frame": 6843,
+  "end_frame": 8000,
+  "explicit_entries": 7,
+  "unique_histories": 7,
+  "changed_entries": 6,
+  "explicit_controls": 1,
+  "automatic_harness_controls": 2,
+  "automatic_observer_controls": 2,
+  "conditional_entries": 0,
+  "start_frames": [
+    6853,
+    6854,
+    6855
+  ],
+  "holds": [
+    1,
+    3
+  ],
+  "target": {
+    "0x075f": 7,
+    "0x075c": 0,
+    "0x0770": 1,
+    "0x0772": 3,
+    "0x000e": 8,
+    "0x074e": 1,
+    "0x0750": 48,
+    "0x0751": 0
+  },
+  "movies": [
+    {
+      "trial_id": "noop",
+      "sha256": "467da3bbf985845e711662be40d46ccec58e4cb2766db24e12a610e433130277",
+      "changed_frames": []
+    },
+    {
+      "trial_id": "j6853-h1",
+      "sha256": "5957ce7b50c6babc199795a5de3788e1bdf38bd80494bee07911b38236337396",
+      "changed_frames": [
+        6848,
+        6849,
+        6850,
+        6853,
+        6875
+      ]
+    },
+    {
+      "trial_id": "j6853-h3",
+      "sha256": "3cf43869edff19f9d1d6a99162b3c8cd38eab1808cfb71e669feede520a07e8c",
+      "changed_frames": [
+        6848,
+        6849,
+        6850,
+        6853,
+        6854,
+        6855,
+        6875
+      ]
+    },
+    {
+      "trial_id": "j6854-h1",
+      "sha256": "de8ab9628ec6644edf653ba06927fef8fe7375068936302e9fb2e297c17a8e80",
+      "changed_frames": [
+        6848,
+        6849,
+        6850,
+        6854,
+        6875
+      ]
+    },
+    {
+      "trial_id": "j6854-h3",
+      "sha256": "495a82b4f0ced7e01a626344f87bbf9b0f84ff719b789ff7d97fbfb72e55c749",
+      "changed_frames": [
+        6848,
+        6849,
+        6850,
+        6854,
+        6855,
+        6856,
+        6875
+      ]
+    },
+    {
+      "trial_id": "j6855-h1",
+      "sha256": "67631cb7dbe68069acea08f8f40e2b043711840aedc1ba57418b031581d78b86",
+      "changed_frames": [
+        6848,
+        6849,
+        6850,
+        6855,
+        6875
+      ]
+    },
+    {
+      "trial_id": "j6855-h3",
+      "sha256": "06afdd49690adfa3ca1b80a38348d90c344a278c8f4c433e90d6a3edc0a346c4",
+      "changed_frames": [
+        6848,
+        6849,
+        6850,
+        6855,
+        6856,
+        6857,
+        6875
+      ]
+    }
+  ],
+  "generator_sha256": "de898878da83cade635fd982f7f4d3cc2857de96d34f7c0b32a5abae4cf6ad9b",
+  "harness_sha256": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+  "config_sha256": "1ec803cb327118a0726f3635f75f7309f530629d8ed49744d4b2a0fee2c230f1",
+  "policy": "Inherited noop plus six first-hop retimings. Clear only A6848\u20136884 and set a fresh A6853/54/55 for1/3frames. Every other controller1 bit, row, command, controller2 byte, header, original-start prefix and full suffix remains identical to the separate full parent."
+}

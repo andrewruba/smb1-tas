@@ -1,0 +1,31 @@
+{
+  "kind": "Completed direct-recovery best path and its unchanged full-RAM geometry replay",
+  "source_input_commit": "5726123a1df17951c351374a7c381de7cbd9bdc1",
+  "source_movie": {
+    "path": "experiments/E042-top-clip-force-phase/direct-recovery/candidates/k6-h12-rba1.fm2",
+    "sha256": "467da3bbf985845e711662be40d46ccec58e4cb2766db24e12a610e433130277"
+  },
+  "source_observer": "local/experiments/E042/direct-geometry-001",
+  "files_sha256": {
+    "local/experiments/E042/direct-geometry-001/observation.json": "c57c2481c346bfe7059c8c7d45a6c129ee2df0faf9f601846e9a0ac79a8ddd40",
+    "local/experiments/E042/direct-geometry-001/checkpoints.csv": "08b9e87d5cf0d6b3e3733d0a0e350a944634080348a8b4bb61f4c26d3f1564c5",
+    "local/experiments/E042/direct-geometry-001/geometry-ram.csv": "f717c5886b357225f6aefce37930745861f0acc98457fdcf23b8e7c6800bafbc",
+    "local/experiments/E042/direct-geometry-001/terminal.csv": "ce53c513ed03ae45dc6cdc44bf67323a400da99b6459b9cf930e5830c689959b",
+    "experiments/E042-top-clip-force-phase/direct-recovery/geometry/evidence/summary.json": "7268b466dc2f9885775002d5182ddbf9582b1b0611ddcecd957763429d9450eb"
+  },
+  "compact_control_frames": [
+    6844,
+    6848,
+    6857,
+    6867,
+    6883,
+    6900,
+    6916,
+    6923,
+    8000
+  ],
+  "compact_control_values": 459,
+  "full_historical_trace_frames": 1157,
+  "full_historical_trace_values": 59007,
+  "qualification": "Existing native and RAM state observations. Parent height2 direct landing is independently verified; this best recovery and proposed retimed hops are not FCEUX-verified."
+}

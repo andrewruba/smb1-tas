@@ -1,0 +1,28 @@
+{
+  "id": "E042",
+  "arm": "direct-recovery-geometry",
+  "status": "defined_not_run",
+  "source_run": "local/experiments/E042/direct-k6-h12-001",
+  "reference_observer": "local/experiments/E042/direct-k6-h12-observed-001",
+  "branch_frame": 6790,
+  "end_frame": 8000,
+  "snapshot_first": 6843,
+  "snapshot_last": 6916,
+  "histories": [
+    "baseline",
+    "noop",
+    "rb",
+    "rba1"
+  ],
+  "explicit_unchanged_reobservations": 3,
+  "automatic_controls": 2,
+  "new_input_trials": 0,
+  "policy": "Replay exact completed job.lua and all original histories, preserving original full-state restore and repeat controls. Add only read-only full2048-byte snapshots on6843\u20136916; compare all original51-field traces and fullterminal states exactly. Full snapshots remain ignored. Root explicitly authorized this observation after saving the plan and worker pins; no new input-search commit is required.",
+  "purpose": "Determine actual loaded support/head geometry and enemy state at the preceding rebounds before defining further controller inputs.",
+  "source_ranges": [
+    "prg.asm:3917\u20133940",
+    "prg.asm:10535\u201310711",
+    "prg.asm:12295\u201312359"
+  ],
+  "observations_only": true
+}

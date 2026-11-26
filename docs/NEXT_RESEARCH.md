@@ -97,7 +97,12 @@ repairs move the fresh A presses6952→6951 and6984→6983. Both jumps are accep
 and the full fractional X leads survive through the source pipe. Both still
 enter7163, but cross the integer boundary to X1349.0625/1349.25. Saved scroll1
 then advances the camera during entry and loads the wrong destination. This is
-now a measured pipe-brake repair problem, not a lost approach gain.
+now a measured pipe-brake repair problem, not a lost approach gain. Its1730-entry
+phase/brake grid restores12 correct routes, all tying warp7238 and8-1 at7933.
+The retimed warp suffix and a later-only input repair both fail full replay.
+Restoring E017's already verified local warp continuation completes in original-
+start FCEUX at17868 displayed frames; the endpoint images match E001. Equal8-1
+readiness did not by itself guarantee a compatible enemy/movement continuation.
 
 A separate eight-entry earlier-launch test retains speed40 but encounters an
 overhead brick on6780 before reaching the side-clearance gate. Its eight-entry
@@ -106,10 +111,13 @@ top at6790/6791, retaining speed instead of taking the slow clip. The strongest
 inherited continuation reaches6843 atX569.0625 (+10.125px), speed40 andY112, but
 camera457 leaves only112.0625px separation (20.875px less than E017). Original-
 start FCEUX matches4,335 watched values and both full RAM snapshots, including
-the empty overhead probe and actual top landing. Remove the now-unnecessary
-inherited braking in a finite recovery test, then require concrete geometry
-for restoring camera separation. An earlier correct8-1 must continue through
-the calibrated finish before promotion.
+the empty overhead probe and actual top landing. Twelve native recovery entries
+remove unnecessary inherited braking: bestX606.8125 at6843 is47.875px ahead of
+E017, with speed40/Y112 but only112.8125px camera separation. The old tail fails
+after earlier enemy bounces and a gap. Use actual loaded geometry and corrected
+small-player probes to define the next passage/offset test; the recovery itself
+has native validation only. An earlier correct8-1 must continue through the
+calibrated finish before promotion.
 
 Read-only leads outside4-2 remain hypotheses. At8-1 frame10216, R000 has
 X5703.4375/Y144, speed40 and force248. Right instead of neutral10217 predicts

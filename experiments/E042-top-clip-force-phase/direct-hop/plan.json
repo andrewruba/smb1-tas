@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "id": "E042",
+  "arm": "direct-hop",
+  "status": "defined_not_run",
+  "parent": {
+    "path": "experiments/E042-top-clip-force-phase/direct-recovery/candidates/k6-h12-rba1.fm2",
+    "sha256": "467da3bbf985845e711662be40d46ccec58e4cb2766db24e12a610e433130277"
+  },
+  "branch_frame": 6843,
+  "end_frame": 8000,
+  "explicit_entries": 7,
+  "unique_histories": 7,
+  "changed_entries": 6,
+  "explicit_controls": 1,
+  "automatic_harness_controls": 2,
+  "automatic_observer_controls": 2,
+  "conditional_entries": 0,
+  "starts": [
+    6853,
+    6854,
+    6855
+  ],
+  "holds": [
+    1,
+    3
+  ],
+  "clear_a_window": [
+    6848,
+    6884
+  ],
+  "policy": "Inherited noop plus six first-hop retimings. Clear only A6848\u20136884 and set a fresh A6853/54/55 for1/3frames. Every other controller1 bit, row, command, controller2 byte, header, original-start prefix and full suffix remains identical to the separate full parent.",
+  "target": {
+    "0x075f": 7,
+    "0x075c": 0,
+    "0x0770": 1,
+    "0x0772": 3,
+    "0x000e": 8,
+    "0x074e": 1,
+    "0x0750": 48,
+    "0x0751": 0
+  },
+  "target_observer_predicate": {
+    "world": 7,
+    "level": 0,
+    "mode": 1,
+    "task": 3,
+    "engine": 8,
+    "area_type": 1,
+    "pointer": 48,
+    "entrance": 0
+  },
+  "source_entry_predicate": {
+    "world": 3,
+    "level": 1,
+    "mode": 1,
+    "task": 3,
+    "engine": 3,
+    "area_type": 2,
+    "pointer": 47,
+    "entrance": 0,
+    "xpage": 5,
+    "y": 128
+  },
+  "correct_warp_predicate": {
+    "world": 3,
+    "level": 1,
+    "mode": 1,
+    "task": 3,
+    "engine": 8,
+    "area_type": 1,
+    "pointer": 47,
+    "entrance": 0
+  },
+  "reference_correct_warp": 7238,
+  "reference_correct_8_1": 7933,
+  "source_observer": "local/experiments/E042/direct-geometry-001",
+  "observed_parent": {
+    "x6843": 606.8125,
+    "y6843": 112,
+    "speed6843": 40,
+    "camera6843": 494,
+    "separation6843": 112.8125,
+    "ceiling_bump": {
+      "frame": 6857,
+      "head": [
+        649,
+        95
+      ],
+      "tile_before": 82,
+      "tile_after": 35,
+      "bounce_timer": 16
+    },
+    "goomba_stomps": [
+      {
+        "frame": 6867,
+        "slot": 0,
+        "x": 665,
+        "y": 120
+      },
+      {
+        "frame": 6883,
+        "slot": 2,
+        "x": 705,
+        "y": 120
+      }
+    ],
+    "rejected_a": 6875,
+    "first_ground": 6900,
+    "first_ground_x": 749.3125,
+    "gap_drop": 6907,
+    "wall_hit": 6916
+  },
+  "source_geometry": {
+    "player_size": 1,
+    "head": [
+      8,
+      18
+    ],
+    "feet": [
+      [
+        3,
+        32
+      ],
+      [
+        12,
+        32
+      ]
+    ],
+    "sides": [
+      [
+        2,
+        24
+      ],
+      [
+        13,
+        24
+      ]
+    ],
+    "floor_y": 144,
+    "continuous_support_through": 767,
+    "gap": [
+      768,
+      799
+    ],
+    "far_support": [
+      800,
+      831
+    ],
+    "far_support_metatile": 192,
+    "ceiling_y": 80,
+    "side_clear_max_y": 119,
+    "first_ground_sample_integer_x": 788
+  },
+  "predictions": {
+    "status": "source_geometry_hypothesis_unmeasured",
+    "reason": "Continuous floor supports the selected later first jumps; all three Goombas are ahead. Timing may pass above the first/third and stomp the middle. Independent source/shifted-profile predictions forhold3: j6853 stomp6873/land6889; j6854 stomp6873/land6890; j6855 stomp6875/land6891. Actual contacts and grounded states decide the gate;6891 is potentially useful because freshA6892 remains possible.",
+    "scope": "No assumption that the inherited first hop is unnecessary, no assumed enemy or full-state equivalence, and no achieved offset claim.",
+    "hold3_predictions": [
+      {
+        "start": 6853,
+        "middle_stomp": 6873,
+        "landing": 6889
+      },
+      {
+        "start": 6854,
+        "middle_stomp": 6873,
+        "landing": 6890
+      },
+      {
+        "start": 6855,
+        "middle_stomp": 6875,
+        "landing": 6891
+      }
+    ]
+  },
+  "gate": {
+    "primary": "Earlier actual normal grounded state after enemy passage with no X loss relative to the parent at that frame; record exact enemy/loaded terrain state and future gap-jump access. Grounding6891 is explicitly eligible; there is no6888\u201390-only cutoff.",
+    "retention": "Retain earlier grounded states or distinct useful contact geometry even if the inherited later suffix fails. Preserve current speed, fractional X and camera separation separately.",
+    "later": "Actual source-entry/destination and full correct8-1 through8000; old suffix is unchanged. A useful early-ground state earns a separate finite passage/offset definition."
+  },
+  "observer": {
+    "worker": "experiments/E042-top-clip-force-phase/direct-recovery/geometry/observe.lua",
+    "unchanged_existing_worker": true,
+    "full_ram_window": [
+      6844,
+      6916
+    ],
+    "full_snapshots": 584,
+    "prior_full_snapshot_pairs": 73,
+    "prior_branch_ram_match": true,
+    "historical_trace_values": 59007,
+    "noop_trace_values": 59007,
+    "terminal_ram_pairs": 8,
+    "target_frame_pairs": 8,
+    "explicit_unchanged_reobservations": 7,
+    "new_input_trials": 0
+  },
+  "stop": "Exactly7 entries and exact observers. No new gap jump, horizontal brake, changed bounce control, tail retiming or finish extension. Root review/commit/GO before gameplay.",
+  "ownership": "Only direct-hop/. Root owns git/global/FCEUX; other authors own their E042 arms."
+}
