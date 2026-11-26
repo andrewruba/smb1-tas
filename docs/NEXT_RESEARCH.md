@@ -32,14 +32,25 @@ finish. The following results narrow the next search; they do not complete it.
   the intended later target. Omitting the original Left preparation increases
   early speed but loses doubled friction afterward. The selected final-room
   diagnostic matches FCEUX. This finite beam is heuristic, not exhaustive.
+- [E038 raised-pipe inputs](../experiments/E038-raised-pipe-input-beam/README.md)
+  explores 925,728 full-savestate branches and finds 414 pipe-entry states.
+  The 64 selected continuations reach the correct room no earlier than R000;
+  63 tie its room start and complete terminal RAM. At the earlier contact,
+  Down alone still leaves Mario 1/16px short. Combining Down with horizontal
+  input clears the effective pipe request. A selected later entry has more X
+  but the same room time. No new FCEUX or full-run verification is claimed.
 
 Counts above distinguish model transitions, adaptive emulator branches, fixed
 input entries and observational replays. No new record was promoted. Repeating
 first-stroke grids or the tested grounded schedules is lower priority than a
-different contact route. The next concrete lead is jointly varying the earlier
-8-4 raised-pipe jump and facing preparation, which the prior timing grids and
-flat-ground models did not cover together. Any new family must be defined and
-committed before execution, then scored through the correct room and finish.
+different contact route. [E039](../experiments/E039-turnback-input-beam/README.md)
+next joins the earlier turn-back approach jump, camera loading and return-pipe
+contact. Prior turn searches kept the approach jump fixed. Its independently
+reviewed bound is 909,312 adaptive branches and 64 entry continuations, with
+success requiring the correct underwater room before 16719. Anchor controls
+with later edits do not validate truncated search exports; each selected entry
+must pass its own continuation. Commit the definition before execution, then
+carry any earlier correct room through the finish.
 
 ## Latest directed pass: E030–E031
 

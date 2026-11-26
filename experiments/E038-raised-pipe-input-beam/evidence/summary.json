@@ -1,0 +1,60 @@
+{
+  "status": "no_gain",
+  "adaptive_expansions": 925728,
+  "generated_entry_states": 414,
+  "terminal_continuations": 64,
+  "continuation_frames": 15103,
+  "baseline_room_ready": 16354,
+  "best_room_ready": 16354,
+  "observed_room_frames_saved": 0,
+  "automatic_anchor_continuations": 6,
+  "source_run": "local/experiments/E038/approach-001",
+  "source_run_sha256": "03607296fc73bd0cc36be47ad19941f195387aed499099fbb6d7e545ce5f8ee6",
+  "complete_marker_sha256": "c8fc115ee71e291b08b19092536c06735704d8539fe5102f2e1c83ae70e7a8c9",
+  "run_log_sha256": "b434fe0878d6882cba0773c9b82fd767385f9260dab0babafba5eb2c7a7f1901",
+  "pinned_files_verified": 18,
+  "job_reconstructed": true,
+  "exported_movies_reconstructed": 210,
+  "layers": 115,
+  "useful_rows": 41078,
+  "entry_groups": 2,
+  "selected_group_representatives": 2,
+  "selected_fill_entries": 62,
+  "excluded_entry_states": 350,
+  "earliest_entry_frame": 16184,
+  "entry_frame_distribution": {
+    "16184": 168,
+    "16185": 246
+  },
+  "entry_destination_distribution": {
+    "101:12": 414
+  },
+  "selected_terminal_full_ram_equal_r000": 63,
+  "selected_terminal_full_ram_different_r000": 1,
+  "retained_candidate": {
+    "path": "experiments/E038-raised-pipe-input-beam/candidates/position-surplus-tie.fm2",
+    "source_movie": "entry_selected-16184-3.fm2",
+    "sha256": "3bb058c66e720e3c2ac2a211f5d8c4dd9e875800bdff656eec6fe27063e27902"
+  },
+  "room_observation_distribution": {
+    "16354": 63,
+    "16355": 1
+  },
+  "archive_hashes": {
+    "continuations.csv": "cb4d5bae531ea9ef6eebabfc964324a93635e71f635940057fb2c0d4e91e0f98",
+    "controls.csv": "574be6b0fd3e25cfa880163412e3cc0098ed7f173080d9692df8089fb5a5ca16",
+    "entries.csv": "3071f4242e6d343d9f0d0fde122050d340b25230c604d082dc3ea511991fdd49",
+    "layers.csv": "0c5ee246a27f49b98f19fc74309166f8ba8163833f4a69be4c699993fe0c9edd",
+    "paths.csv": "12d19a26b33152f93f0bfe715728fd8bb4a9bfd2ab184ea691351d9d17be60da",
+    "useful.csv": "f863a8b0c17a21721f1bd0f04bac60e4fb1ed025c739f62398c97cb39054c51e"
+  },
+  "outputs_sha256": {
+    "source-run.json": "03607296fc73bd0cc36be47ad19941f195387aed499099fbb6d7e545ce5f8ee6",
+    "definition-verification.json": "5e78785aa318a3bf4ee2840873cd85c02c89aa257f8ba448d127d53fa2b37f08",
+    "controls.csv": "574be6b0fd3e25cfa880163412e3cc0098ed7f173080d9692df8089fb5a5ca16",
+    "layer-screening.csv": "197f9df15a15a3393d5ffd4492e4d8d227fabc79a679de24289ac78ef1935bc8",
+    "contact-16183.json": "5e0fec0d465a26ed2ea3482d4ea5d760dbf7708c4563f5b45db5762e82ddd217",
+    "entry-selection.csv": "80ec6eb686c398964180fb96dd892ef0a6b90e7b01ccf6705c3af49642b103d4"
+  },
+  "scope": "Offline consistency and exact input reconstruction for the declared heuristic beam. All entry rows are checked; compact evidence retains only selected entry fields and full source hashes. First-room frames are recorded native observations, not independently inferable from terminal RAM. Protected repeats and full-savestate assertions are evidenced by completion of the pinned worker, not a second replay by this catalog. Useful position-lead labels cannot be independently recomputed without the unlogged baseline X. No global optimality or calibrated full-run gain is claimed."
+}

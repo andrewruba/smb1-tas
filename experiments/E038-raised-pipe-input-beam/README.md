@@ -1,13 +1,60 @@
 # E038 — Search the raised-pipe approach and contact sequence jointly
 
+## Outcome
+
+**No earlier correct room was found.** The committed search ran once as
+`local/experiments/E038/approach-001`: 925,728 adaptive expansions over 115 input
+layers, with all 32 masks per retained state and total width at most 256. It
+archived 414 unique generated entry states: 168 at frame 16184 and 246 at 16185.
+Every archived entry had the expected destination pointer101/entrance12.
+
+The defined selection continued 64 entries for 15,103 frames in total. The 63
+selected entries at 16184 reached correct next-room control at 16354, tying
+R000; the one selected 16185 entry reached it at 16355. All 63 ties had exactly
+the same 2048-byte RAM as the direct R000 control at frame 16420. The six anchor
+control/repeat continuations also passed their full-RAM and frame-counter checks.
+The remaining 350 entry histories are archived and recoverable, but were not
+continued. There was no conditional expansion or full-run promotion.
+
+The closest contact reproduced the existing gap. Among archived generated
+grounded Y64 states at 16183, the furthest state with Down held reached
+X2435.9375, still 1/16 px below the pipe-entry interval. The original protected
+E017 near-miss input prefix through 16183 is among those states; this is not a
+claim that the complete exported movies are identical. Without Down, X2436.0625 was
+reachable, but that position cannot be substituted for the Down case: input
+filtering changes the horizontal update. Grounded Down plus Left/Right also
+clears the internal Up/Down bits, so a raw Down-containing mask need not request
+pipe entry. The cited protected near-miss uses Down alone. The search generated no engine3 entry
+before 16184. Its score reaching zero at 16183 therefore does not mean an early
+pipe entry.
+
+`candidates/position-surplus-tie.fm2` retains a changed, original-start example:
+replace LR with R at 16179, LR with R+B at 16181, and neutral with R at 16182.
+It enters at X2437.4375 on frame 16184, versus R000's X2436.25 on that same
+frame, yet reaches the same room at 16354 and converges to the same full RAM by
+16420. Its 1.1875 px entry-position surplus is not a time saving. All other
+inputs, reset history and controller 2 are inherited from R000.
+
+No new original-start FCEUX replay was run for E038. This arm rediscovered the
+previously measured contact limit and qualified no earlier room or new
+mechanism for further verification. The selected movie and compact terminal
+RAM hashes remain available for later checks; no full-run gain is claimed.
+
+This closes only the declared finite beam. Its width, phase quotas, input
+alphabet, RAM merging and physics buckets are heuristic and can discard useful
+histories. In particular, terminal convergence is a RAM comparison at one
+frame, not proof of full emulator-state equivalence or a verified final finish.
+The broad joint approach found no new timing gate beyond the earlier fixed
+families; it does not establish global optimality.
+
 ## Definition before execution
 
 Parent R000, original-start movie SHA256
 `66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b`.
-No search, model enumeration or new emulator trial has run under this definition.
-Root reviews and commits the complete pinned definition before giving GO.
-Root owns git, progress generation, independent FCEUX and record promotion.
-This arm does not resume the parked roof investigation.
+Root reviewed and committed the complete pinned definition as `bd9493b` before
+giving GO. The following bounds describe that definition. Root owns git,
+progress generation, independent FCEUX and record promotion. This arm does not
+resume the parked roof investigation.
 
 The required workflow, frame scoring, game-code/toolchain references,
 acceleration notes and E006 hypotheses were read. This is a bounded native
@@ -177,9 +224,12 @@ must reproduce before interpreting a changed entry.
 ```sh
 python3 experiments/E038-raised-pipe-input-beam/search.py --check
 # After root's definition commit and GO only:
-python3 experiments/E038-raised-pipe-input-beam/search.py --out local/experiments/E038/joint-001
+python3 experiments/E038-raised-pipe-input-beam/search.py --out local/experiments/E038/approach-001
 ```
 
 All raw search logs, candidates and savestate-backed runtime work remain in
-ignored `local/experiments/E038/`. No emulator or new model case is run while
-this definition is being reviewed.
+ignored `local/experiments/E038/`. `catalog.py` checks compact evidence against
+that complete local run, including archived input histories, exact entry
+selection, exported movies, pinned source provenance and the stated contact
+maxima. The original README hash is checked at the definition commit because
+this file now includes findings.

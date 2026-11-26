@@ -1,0 +1,35 @@
+{
+  "scope": "Maximum X among recorded useful rows at frame16183, grounded Y64, separated by whether Down is held. Not a global bound or proof that no pruned history can do better.",
+  "observations": [
+    {
+      "condition": "down",
+      "frame": 16183,
+      "x": 2435.9375,
+      "y": 64,
+      "state": 0,
+      "speed": 26,
+      "cached_speed": 26,
+      "xsub": 240,
+      "force": 216,
+      "last_mask": 32,
+      "matching_anchor_prefixes": [
+        "near-miss"
+      ],
+      "masks_sha256": "374c766ff2cfec9cfa0e86f0f3708e42a21ba6315eaa7df23794361df94b9939"
+    },
+    {
+      "condition": "without_down",
+      "frame": 16183,
+      "x": 2436.0625,
+      "y": 64,
+      "state": 0,
+      "speed": 28,
+      "cached_speed": 28,
+      "xsub": 16,
+      "force": 84,
+      "last_mask": 128,
+      "matching_anchor_prefixes": [],
+      "masks_sha256": "2bed9f0d153b09089c9d9186a45dd844a48ae1595756f6b44eb4bc0056457ed8"
+    }
+  ]
+}
