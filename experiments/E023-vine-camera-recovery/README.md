@@ -1,5 +1,73 @@
 # E023 — Recover the lift and repeat the vine camera step
 
+## Result
+
+**Changing the approach makes the camera step repeat.** Pinned FCEUX verifies
+two positive vine-placement steps in one original-start route: **+2 pixels,
+then +1 pixel**. The next bounded continuation finds no third positive step.
+This is a retained mechanism/setup result, with no level or full-run timing gain.
+
+The original failure is a missed descending lift. At 7513, Mario lands at Y80 on
+the lift at Y112 and jumps from it at 7524. By the later snap-back at 7581, the lift
+has descended to Y176. The repeated A press at 7604 occurs while Mario is falling
+and cannot start a jump. At 7618 his feet are almost at lift height, but his left
+bounding-box edge is already 6 pixels beyond the lift's right edge. FCEUX's
+platform and jump hooks verify that causal sequence.
+
+The repaired route clears the climb-side timer immediately, moving the first
+camera correction to 7559, **22 frames earlier**. Delaying horizontal departure
+keeps Mario over the lift: he lands at 7590, jumps at 7595, and reaches the raised
+block at 7629. A further jump/reversal rebuilds the roof/vine approach with a
+positive saved scroll value, enabling another facing 0 placement and camera step.
+
+| Route / selected movie | Second placement and correction | State after correction |
+| --- | --- | --- |
+| [Faster return](candidates/second-step-fast.fm2) |7692: X2954, camera 977; 7693: camera 978|X978/Y48, falling |
+| [Return onto the lift](candidates/second-step-lift.fm2) |7737: X2954, camera 978; 7738: camera 979|X979.0625/Y35, grounded on lift at Y67 |
+
+The second route's total camera change 951→979 is **28 pixels: 3 from the two
+teleport corrections and 25 from ordinary movement**. The first route reaches 978
+with the same 3 teleport pixels plus 24 ordinary pixels. These totals do not mean
+that teleportation moved the camera by 27 or 28 pixels. Every large placement
+still corrects to camera-left on its next frame; distant scenery is not reached.
+
+The subsequent search starts from the grounded 7738 state and evaluates up to
+384 further frames. It completes 192 layers/268688 action expansions without a
+third positive step, so the planned recurrence stops after one of at most three
+rounds. The [retained continuation](candidates/repeat-continuation.fm2) is also
+verified from original start through 8122. Its camera stays 979 after the second
+step. This heuristic negative result is not proof that no other timing, approach,
+or phase choice can repeat again.
+
+Contact heights Y33–48 all preserve the first two-pixel correction in the tested
+height family. Down did not lower Mario below Y48 at this attachment. The tested higher
+setups landed later on the descending lift;
+the earliest Y48 setup is the only tested recovery family to reach the high
+foothold (11 entries). No tested height crosses the Y<32 automatic-climb trigger.
+
+## Coverage and retained evidence
+
+- **3611 explicit grid entries**, including inherited noops; 10 additional
+  automatic direct/restored controls. [Native catalog](evidence/native-summary.json).
+- **377648 beam action expansions**: 43696 fast return, 65264 slower return,
+  268688 continuation; 6 automatic controls. These are not complete grid trials.
+  [Beam catalog](recovery/evidence/summary.json).
+- Three unchanged native movie observations, each with its own two automatic
+  controls, are separate from search counts. Five original-start FCEUX replays
+  match 1074 overlapping native frames across 156 common fields and verify the
+  decisive instruction ordering. [Verification](verification/README.md).
+
+Selected movies are verified only through their recorded section horizons;
+later inherited suffixes are not validated full-run continuations. No flag/axe
+contact or next-level timing gain is claimed. R000 remains 17868 displayed frames.
+`early-camera-step.fm2` is a native-screened setup parent; its prefix through7559
+is reproduced by the later FCEUX-verified routes, but its separate neutral suffix
+does not have its own full FCEUX replay. The verification table names each movie
+and comparison horizon explicitly.
+Shared harness, original record, ROM and emulators are unchanged. All changed
+gameplay is controller input; the observers only read state. The plans below
+were committed before their respective searches and retain their original scope.
+
 ## Question and prior evidence
 
 Why did E022 stop after its two-pixel camera step, and can a changed approach

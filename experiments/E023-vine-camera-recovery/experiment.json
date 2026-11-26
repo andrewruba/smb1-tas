@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "E023",
   "title": "Retune lift recovery and vine contact height for repeated camera steps",
-  "status": "active",
+  "status": "partial_gain",
   "baseline_record": "R000",
   "created_at": "2026-11-25",
-  "summary": "3611 grid entries repair lift catching and move the 2-pixel camera step 22 frames earlier. The earliest approach reaches 11 high footholds; FCEUX verifies lift and block recovery. Defined two bounded return searches for another camera step; no repeated gain yet.",
+  "summary": "3611 grid entries and 377648 bounded beam expansions repair the missed descending lift and reproduce a second positive vine-camera step. Five original-start FCEUX replays verify +2 then +1 pixels; the 28-pixel total includes 25 ordinary movement pixels. No third positive step in the bounded continuation, no level/run gain; R000 unchanged.",
   "record_ids": []
 }

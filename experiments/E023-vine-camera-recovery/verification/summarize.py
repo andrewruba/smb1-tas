@@ -96,6 +96,24 @@ def collect():
                                   "cpu_y": row["cpu_y"], **{k: row[k] for k in FIELDS}})
         ending = [row for row in hooks if row["site"] in ("flag_contact", "axe_contact")]
         assert not ending
+        if name == "late-control":
+            assert (at[7513]["state"], at[7513]["y"], at[7513]["enemy_y3"]) == ("0", "80", "112")
+            attempt = next(r for r in hooks if r["frame"] == "7604" and r["site"] == "proc_jump")
+            assert attempt["state"] == "2"
+            assert not any(r["frame"] == "7604" and r["site"] == "jump_start" for r in hooks)
+            missed = next(r for r in hooks if r["frame"] == "7618" and
+                          r["site"] == "platform_test" and r["object_offset"] == "3")
+            assert int(missed["player_bbox_left"]) > int(missed["enemy_bbox_right3"])
+        elif name == "lift-to-block":
+            assert (at[7590]["state"], at[7590]["y"], at[7590]["platform_collision3"]) == ("0", "152", "3")
+            assert any(r["frame"] == "7595" and r["site"] == "jump_start" for r in hooks)
+            assert (at[7629]["state"], at[7629]["y"]) == ("0", "112")
+        if name in ("second-fast", "second-lift", "repeat-continuation"):
+            assert len(events) == 2
+            assert [e["following_camera"] - e["camera"] for e in events] == [2, 1]
+        if name in ("second-lift", "repeat-continuation"):
+            assert (at[7738]["camera_x"], at[7738]["state"], at[7738]["y"],
+                    at[7738]["enemy_y3"], at[7738]["platform_collision3"]) == ("211", "0", "35", "67", "3")
         cases[name] = {"manifest": manifest, "native_run": case["native_run"],
                        "native_trial": case["native_trial"], "matching_frames": len(native),
                        "common_fields": pairs, "large_events": events,
