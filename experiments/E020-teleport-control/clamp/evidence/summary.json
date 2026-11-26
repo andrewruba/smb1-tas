@@ -1,0 +1,4131 @@
+{
+  "status": "native_complete",
+  "explicit_entries": 264,
+  "gameplay_mask_entries": 256,
+  "explicit_inherited_noops": 4,
+  "pause_resume_entries": 4,
+  "distinct_explicit_movie_hashes": 262,
+  "automatic_direct_baselines": 4,
+  "automatic_restoration_repeats": 4,
+  "all_restore_and_inherited_noop_checks": "passed",
+  "runs": [
+    {
+      "parent": "facing3-low",
+      "local_output": "local/experiments/E020/clamp-facing3-low-001",
+      "manifest": {
+        "status": "complete",
+        "explicit_trials": 66,
+        "automatic_controls": 2,
+        "branch_frame": 7499,
+        "end_frame": 7589,
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E019-code-inconsistencies/vine/candidates/facing3-low.fm2",
+        "hashes": {
+          "movie": "4b9725eca59207802b5d614576370d5a101db59f787ab2a568c100029443a505",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "worker": "8afa831a593ccbd0611b83793f7c5083598bd11439d80ed2d5af716a3aa3bb32",
+          "driver": "6960ecf6c99dd31bf34919d06e5be03e5f9a509b39aa7f33debb4ad635d61a51",
+          "config": "c6b9bae1e64fad3eb417db0e9e6496e2e25f0fa5fffdbc39aaffad59207752b3"
+        },
+        "git": {
+          "commit": "9308c1f69630a27b003f2f0b2813053c9e82b90e",
+          "dirty": true
+        },
+        "results_sha256": "003de2d04e80b290bcea5ced17931beb0749f758c7252c0fa05ad60cd3cbdae2",
+        "trace_sha256": "a8d3a27cc8d2b7e16a8cac29cda03c794443b0588e5b87273fdc4d78bd857675"
+      },
+      "config": {
+        "branch_frame": 7499,
+        "end_frame": 7589,
+        "trials": [
+          {
+            "id": "inherited-noop",
+            "edits": []
+          },
+          {
+            "id": "mask-00",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "........"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-01",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "R......."
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-02",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": ".L......"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-03",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "RL......"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-04",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "..D....."
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-05",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "R.D....."
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-06",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": ".LD....."
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-07",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "RLD....."
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-08",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-09",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "R..U...."
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-10",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": ".L.U...."
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-11",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "RL.U...."
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-12",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "..DU...."
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-13",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "R.DU...."
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-14",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": ".LDU...."
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-15",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "RLDU...."
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-16",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "......B."
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-17",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "R.....B."
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-18",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-19",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "RL....B."
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-20",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "..D...B."
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-21",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "R.D...B."
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-22",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": ".LD...B."
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-23",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "RLD...B."
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-24",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "...U..B."
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-25",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "R..U..B."
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-26",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": ".L.U..B."
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-27",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "RL.U..B."
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-28",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "..DU..B."
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-29",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "R.DU..B."
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-30",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": ".LDU..B."
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-31",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "RLDU..B."
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-32",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": ".......A"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-33",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-34",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": ".L.....A"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-35",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "RL.....A"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-36",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "..D....A"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-37",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "R.D....A"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-38",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": ".LD....A"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-39",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "RLD....A"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-40",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "...U...A"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-41",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "R..U...A"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-42",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": ".L.U...A"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-43",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "RL.U...A"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-44",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "..DU...A"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-45",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "R.DU...A"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-46",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": ".LDU...A"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-47",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "RLDU...A"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-48",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "......BA"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-49",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "R.....BA"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-50",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-51",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "RL....BA"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-52",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "..D...BA"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-53",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "R.D...BA"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-54",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": ".LD...BA"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-55",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "RLD...BA"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-56",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "...U..BA"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-57",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "R..U..BA"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-58",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": ".L.U..BA"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-59",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "RL.U..BA"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-60",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "..DU..BA"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-61",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "R.DU..BA"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-62",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": ".LDU..BA"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-63",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "RLDU..BA"
+              },
+              {
+                "frame": 7501,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "pause-45-resume",
+            "edits": [
+              {
+                "frame": 7500,
+                "length": 1,
+                "buttons": "....T..."
+              },
+              {
+                "frame": 7501,
+                "length": 44,
+                "buttons": "........"
+              },
+              {
+                "frame": 7545,
+                "length": 1,
+                "buttons": "....T..."
+              },
+              {
+                "frame": 7546,
+                "length": 44,
+                "buttons": "........"
+              }
+            ]
+          }
+        ]
+      },
+      "distinct_explicit_movie_hashes": 66,
+      "inherited_noop_matches_baseline": true,
+      "pause_frames": 45,
+      "gameplay_masks_clamp_first_active_frame": 64,
+      "pause_resume_clamp_frame": 7545
+    },
+    {
+      "parent": "facing3-high",
+      "local_output": "local/experiments/E020/clamp-facing3-high-001",
+      "manifest": {
+        "status": "complete",
+        "explicit_trials": 66,
+        "automatic_controls": 2,
+        "branch_frame": 7497,
+        "end_frame": 7587,
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E019-code-inconsistencies/vine/candidates/facing3-high.fm2",
+        "hashes": {
+          "movie": "e28efff0e07b0362575287a1cff34e00df86562cf9f7a883a3ca2772a9fd5902",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "worker": "8afa831a593ccbd0611b83793f7c5083598bd11439d80ed2d5af716a3aa3bb32",
+          "driver": "6960ecf6c99dd31bf34919d06e5be03e5f9a509b39aa7f33debb4ad635d61a51",
+          "config": "2820030871bd435c1dee2a57f75923904c8c26afb47f1cefe55a720c4bc737eb"
+        },
+        "git": {
+          "commit": "9308c1f69630a27b003f2f0b2813053c9e82b90e",
+          "dirty": true
+        },
+        "results_sha256": "838d3abb121c46ada92869ff0035000cf1e3efb3ff0af5f912aa6c5228a0b0e0",
+        "trace_sha256": "39e76bde6ea25eb7c6efb322fa36088f86c1fcd0ae864c101ba7e92fb12ebf1d"
+      },
+      "config": {
+        "branch_frame": 7497,
+        "end_frame": 7587,
+        "trials": [
+          {
+            "id": "inherited-noop",
+            "edits": []
+          },
+          {
+            "id": "mask-00",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "........"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-01",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "R......."
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-02",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": ".L......"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-03",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "RL......"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-04",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "..D....."
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-05",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "R.D....."
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-06",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": ".LD....."
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-07",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "RLD....."
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-08",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-09",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "R..U...."
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-10",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": ".L.U...."
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-11",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "RL.U...."
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-12",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "..DU...."
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-13",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "R.DU...."
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-14",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": ".LDU...."
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-15",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "RLDU...."
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-16",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "......B."
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-17",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "R.....B."
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-18",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-19",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "RL....B."
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-20",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "..D...B."
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-21",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "R.D...B."
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-22",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": ".LD...B."
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-23",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "RLD...B."
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-24",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "...U..B."
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-25",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "R..U..B."
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-26",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": ".L.U..B."
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-27",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "RL.U..B."
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-28",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "..DU..B."
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-29",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "R.DU..B."
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-30",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": ".LDU..B."
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-31",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "RLDU..B."
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-32",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": ".......A"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-33",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-34",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": ".L.....A"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-35",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "RL.....A"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-36",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "..D....A"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-37",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "R.D....A"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-38",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": ".LD....A"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-39",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "RLD....A"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-40",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "...U...A"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-41",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "R..U...A"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-42",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": ".L.U...A"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-43",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "RL.U...A"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-44",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "..DU...A"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-45",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "R.DU...A"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-46",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": ".LDU...A"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-47",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "RLDU...A"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-48",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "......BA"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-49",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "R.....BA"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-50",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-51",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "RL....BA"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-52",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "..D...BA"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-53",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "R.D...BA"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-54",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": ".LD...BA"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-55",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "RLD...BA"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-56",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "...U..BA"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-57",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "R..U..BA"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-58",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": ".L.U..BA"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-59",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "RL.U..BA"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-60",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "..DU..BA"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-61",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "R.DU..BA"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-62",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": ".LDU..BA"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-63",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "RLDU..BA"
+              },
+              {
+                "frame": 7499,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "pause-45-resume",
+            "edits": [
+              {
+                "frame": 7498,
+                "length": 1,
+                "buttons": "....T..."
+              },
+              {
+                "frame": 7499,
+                "length": 44,
+                "buttons": "........"
+              },
+              {
+                "frame": 7543,
+                "length": 1,
+                "buttons": "....T..."
+              },
+              {
+                "frame": 7544,
+                "length": 44,
+                "buttons": "........"
+              }
+            ]
+          }
+        ]
+      },
+      "distinct_explicit_movie_hashes": 66,
+      "inherited_noop_matches_baseline": true,
+      "pause_frames": 45,
+      "gameplay_masks_clamp_first_active_frame": 64,
+      "pause_resume_clamp_frame": 7543
+    },
+    {
+      "parent": "facing0-low",
+      "local_output": "local/experiments/E020/clamp-facing0-low-001",
+      "manifest": {
+        "status": "complete",
+        "explicit_trials": 66,
+        "automatic_controls": 2,
+        "branch_frame": 7503,
+        "end_frame": 7593,
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E019-code-inconsistencies/vine/candidates/facing0-low.fm2",
+        "hashes": {
+          "movie": "ee52dbd0a947dee769d7b059563a4ea098865dc936c694ffc40ac766165136f7",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "worker": "8afa831a593ccbd0611b83793f7c5083598bd11439d80ed2d5af716a3aa3bb32",
+          "driver": "6960ecf6c99dd31bf34919d06e5be03e5f9a509b39aa7f33debb4ad635d61a51",
+          "config": "8f11bf4ddeaae1d90770ac005b25f1ba14a2f76de4aaeaf22b34fe3e785be3db"
+        },
+        "git": {
+          "commit": "9308c1f69630a27b003f2f0b2813053c9e82b90e",
+          "dirty": true
+        },
+        "results_sha256": "e9196caf7ed6d1b2c23e38dfa0830a9e6793b04b7e5720473430dd032c26b08f",
+        "trace_sha256": "5f82ed18b2329266f040684f735bb008ae72eca98ad6961278dd4393752cbb92"
+      },
+      "config": {
+        "branch_frame": 7503,
+        "end_frame": 7593,
+        "trials": [
+          {
+            "id": "inherited-noop",
+            "edits": []
+          },
+          {
+            "id": "mask-00",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "........"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-01",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "R......."
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-02",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": ".L......"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-03",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "RL......"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-04",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "..D....."
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-05",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "R.D....."
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-06",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": ".LD....."
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-07",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "RLD....."
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-08",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-09",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "R..U...."
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-10",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": ".L.U...."
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-11",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "RL.U...."
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-12",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "..DU...."
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-13",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "R.DU...."
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-14",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": ".LDU...."
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-15",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "RLDU...."
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-16",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "......B."
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-17",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "R.....B."
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-18",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-19",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "RL....B."
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-20",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "..D...B."
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-21",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "R.D...B."
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-22",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": ".LD...B."
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-23",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "RLD...B."
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-24",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "...U..B."
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-25",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "R..U..B."
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-26",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": ".L.U..B."
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-27",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "RL.U..B."
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-28",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "..DU..B."
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-29",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "R.DU..B."
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-30",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": ".LDU..B."
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-31",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "RLDU..B."
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-32",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": ".......A"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-33",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-34",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": ".L.....A"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-35",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "RL.....A"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-36",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "..D....A"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-37",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "R.D....A"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-38",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": ".LD....A"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-39",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "RLD....A"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-40",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "...U...A"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-41",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "R..U...A"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-42",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": ".L.U...A"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-43",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "RL.U...A"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-44",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "..DU...A"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-45",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "R.DU...A"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-46",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": ".LDU...A"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-47",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "RLDU...A"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-48",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "......BA"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-49",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "R.....BA"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-50",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-51",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "RL....BA"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-52",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "..D...BA"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-53",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "R.D...BA"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-54",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": ".LD...BA"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-55",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "RLD...BA"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-56",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "...U..BA"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-57",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "R..U..BA"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-58",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": ".L.U..BA"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-59",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "RL.U..BA"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-60",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "..DU..BA"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-61",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "R.DU..BA"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-62",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": ".LDU..BA"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-63",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "RLDU..BA"
+              },
+              {
+                "frame": 7505,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "pause-45-resume",
+            "edits": [
+              {
+                "frame": 7504,
+                "length": 1,
+                "buttons": "....T..."
+              },
+              {
+                "frame": 7505,
+                "length": 44,
+                "buttons": "........"
+              },
+              {
+                "frame": 7549,
+                "length": 1,
+                "buttons": "....T..."
+              },
+              {
+                "frame": 7550,
+                "length": 44,
+                "buttons": "........"
+              }
+            ]
+          }
+        ]
+      },
+      "distinct_explicit_movie_hashes": 65,
+      "inherited_noop_matches_baseline": true,
+      "pause_frames": 45,
+      "gameplay_masks_clamp_first_active_frame": 64,
+      "pause_resume_clamp_frame": 7549
+    },
+    {
+      "parent": "facing0-high",
+      "local_output": "local/experiments/E020/clamp-facing0-high-001",
+      "manifest": {
+        "status": "complete",
+        "explicit_trials": 66,
+        "automatic_controls": 2,
+        "branch_frame": 7522,
+        "end_frame": 7612,
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E019-code-inconsistencies/vine/candidates/facing0-high.fm2",
+        "hashes": {
+          "movie": "7291959eb94b2d8617edcc0f99ef371375b6b44953af1dba399bc29de1af1e77",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "worker": "8afa831a593ccbd0611b83793f7c5083598bd11439d80ed2d5af716a3aa3bb32",
+          "driver": "6960ecf6c99dd31bf34919d06e5be03e5f9a509b39aa7f33debb4ad635d61a51",
+          "config": "a47491b3affa61272f445e5b7725b1929288b451ca47c2b997f9190cbdf50a20"
+        },
+        "git": {
+          "commit": "9308c1f69630a27b003f2f0b2813053c9e82b90e",
+          "dirty": true
+        },
+        "results_sha256": "fb87e633aac23256a2c84d09279b8e88bcd13956e2013410c3d672bd002ea29a",
+        "trace_sha256": "f8e1a28cc2552dc41d04066bb679023276d8817e0fe0671c9119e12c1676079d"
+      },
+      "config": {
+        "branch_frame": 7522,
+        "end_frame": 7612,
+        "trials": [
+          {
+            "id": "inherited-noop",
+            "edits": []
+          },
+          {
+            "id": "mask-00",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "........"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-01",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "R......."
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-02",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": ".L......"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-03",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "RL......"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-04",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "..D....."
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-05",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "R.D....."
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-06",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": ".LD....."
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-07",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "RLD....."
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-08",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-09",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "R..U...."
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-10",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": ".L.U...."
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-11",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "RL.U...."
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-12",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "..DU...."
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-13",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "R.DU...."
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-14",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": ".LDU...."
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-15",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "RLDU...."
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-16",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "......B."
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-17",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "R.....B."
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-18",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-19",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "RL....B."
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-20",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "..D...B."
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-21",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "R.D...B."
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-22",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": ".LD...B."
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-23",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "RLD...B."
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-24",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "...U..B."
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-25",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "R..U..B."
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-26",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": ".L.U..B."
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-27",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "RL.U..B."
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-28",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "..DU..B."
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-29",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "R.DU..B."
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-30",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": ".LDU..B."
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-31",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "RLDU..B."
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-32",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": ".......A"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-33",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-34",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": ".L.....A"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-35",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "RL.....A"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-36",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "..D....A"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-37",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "R.D....A"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-38",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": ".LD....A"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-39",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "RLD....A"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-40",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "...U...A"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-41",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "R..U...A"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-42",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": ".L.U...A"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-43",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "RL.U...A"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-44",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "..DU...A"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-45",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "R.DU...A"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-46",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": ".LDU...A"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-47",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "RLDU...A"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-48",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "......BA"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-49",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "R.....BA"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-50",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-51",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "RL....BA"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-52",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "..D...BA"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-53",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "R.D...BA"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-54",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": ".LD...BA"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-55",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "RLD...BA"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-56",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "...U..BA"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-57",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "R..U..BA"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-58",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": ".L.U..BA"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-59",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "RL.U..BA"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-60",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "..DU..BA"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-61",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "R.DU..BA"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-62",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": ".LDU..BA"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "mask-63",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "RLDU..BA"
+              },
+              {
+                "frame": 7524,
+                "length": 89,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "pause-45-resume",
+            "edits": [
+              {
+                "frame": 7523,
+                "length": 1,
+                "buttons": "....T..."
+              },
+              {
+                "frame": 7524,
+                "length": 44,
+                "buttons": "........"
+              },
+              {
+                "frame": 7568,
+                "length": 1,
+                "buttons": "....T..."
+              },
+              {
+                "frame": 7569,
+                "length": 44,
+                "buttons": "........"
+              }
+            ]
+          }
+        ]
+      },
+      "distinct_explicit_movie_hashes": 65,
+      "inherited_noop_matches_baseline": true,
+      "pause_frames": 45,
+      "gameplay_masks_clamp_first_active_frame": 64,
+      "pause_resume_clamp_frame": 7568
+    }
+  ],
+  "selected_movies": [
+    {
+      "path": "candidates/pause-facing3-low.fm2",
+      "source": "local/experiments/E020/clamp-facing3-low-001/candidates/pause-45-resume.fm2",
+      "sha256": "cc8aa8b299e97eea2251618b951152d11c60c61bb97705a4b7e8815a3b3c67b4"
+    },
+    {
+      "path": "candidates/all-buttons-facing3-low.fm2",
+      "source": "local/experiments/E020/clamp-facing3-low-001/candidates/mask-63.fm2",
+      "sha256": "32cb25c491c1d393516a2728a819f7a0b9db419f7712b70919322075ba0526ae"
+    }
+  ],
+  "scope": "Four fixed E019 post-teleport states; no gameplay mask retains the large page through the next active frame. Pause retains it only while game state is frozen. No full-run or global-impossibility claim.",
+  "fceux_validation": "Coordinated separately by root; this catalog contains native observations only."
+}

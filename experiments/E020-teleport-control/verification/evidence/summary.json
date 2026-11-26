@@ -1,0 +1,250 @@
+{
+  "status": "verified_bounded_mechanisms",
+  "new_input_trials": 0,
+  "original_start_mechanism_replays": 3,
+  "additional_media_replays": 1,
+  "full_run_improvement_claimed": false,
+  "runs": [
+    {
+      "local_output": "local/experiments/E020/fceux-durable-001",
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E020/height-001/candidates/teleport-u000.fm2",
+        "start_frame": 7893,
+        "end_frame": 8250,
+        "hashes": {
+          "movie": "a0c7db25ae4707b0ece61a1ddd279217541e38a4096d4f7d4d1c6c1a3c2e11e4",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "f1f8883cb51909c53fb8fe2164a304e0bc35fdcbe5b2b20bcbda81a09e277b0d",
+          "driver": "e57088f14155b5b00089525a44ba860dbdd6071f32c510947116f9832f662fc4"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/local/experiments/E020/height-001/candidates/teleport-u000.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E020-teleport-control/verification/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "19258f807627dd873f0d81065ed466e744f523b624d947325a73007a4e6a1682",
+        "internal_victory": null,
+        "hooks_sha256": "a16f31a724e4beaf1655e2e01047a93caf7a9f7211e69b50fc3b4b6daffd3cd8",
+        "screenshots_sha256": {
+          "frame-7893.png": "f2835bb667c6d672ebc317732da6810b5e309be9f9219f577c4049e3ac2e2326",
+          "frame-8250.png": "fae70b53806a7cd2ecbdef53333d71b3a8fe0619b963bfa0deae363c61d1d327"
+        }
+      }
+    },
+    {
+      "local_output": "local/experiments/E020/fceux-pause-clamp-001",
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E020-teleport-control/clamp/candidates/pause-facing3-low.fm2",
+        "start_frame": 7499,
+        "end_frame": 7547,
+        "hashes": {
+          "movie": "cc8aa8b299e97eea2251618b951152d11c60c61bb97705a4b7e8815a3b3c67b4",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "f1f8883cb51909c53fb8fe2164a304e0bc35fdcbe5b2b20bcbda81a09e277b0d",
+          "driver": "e57088f14155b5b00089525a44ba860dbdd6071f32c510947116f9832f662fc4"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E020-teleport-control/clamp/candidates/pause-facing3-low.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E020-teleport-control/verification/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "8504e122fe700324487a83442bc9ad82f57a481b7749f9dcdbb202db94c16abc",
+        "internal_victory": null,
+        "hooks_sha256": "c811fd1241b56430fdebfbed62e48205b0329c7773125c6e560e568c7bb74315",
+        "screenshots_sha256": {
+          "frame-7499.png": "9fcf39857d2fd0ebddcabd73730b1888920bd54ed30acc19cd2266867453c0e0",
+          "frame-7547.png": "5268dd5d3e69084cab33e268b559e3be9484f49479f1172036653700e9698ecb"
+        }
+      }
+    },
+    {
+      "local_output": "local/experiments/E020/fceux-pole-normalization-001",
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E020-teleport-control/ending/candidates/eight-LR-contact.fm2",
+        "start_frame": 14487,
+        "end_frame": 14492,
+        "hashes": {
+          "movie": "5bfff29240bf1ad5e3ba780960c06bb958a80b5cd7855ca83ad3f8c279551751",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "f1f8883cb51909c53fb8fe2164a304e0bc35fdcbe5b2b20bcbda81a09e277b0d",
+          "driver": "e57088f14155b5b00089525a44ba860dbdd6071f32c510947116f9832f662fc4"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E020-teleport-control/ending/candidates/eight-LR-contact.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E020-teleport-control/verification/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "b40748673353be578b560764d83385a87d57e6cdce41d00493bbb8d5d81e27ac",
+        "internal_victory": null,
+        "hooks_sha256": "2816a5832fe674e0cb30b03e3697534e6239e8f5a3c1fa4d47826498996c0c56",
+        "screenshots_sha256": {
+          "frame-14487.png": "e966d0ba96ca764f2615634bbba173c955028b56925992a408150048420f34fe",
+          "frame-14492.png": "cff4323f4b5613d4ab34b7415cb1fb98a9a6c3eb00a64066f149c0052694130d"
+        }
+      }
+    },
+    {
+      "local_output": "local/experiments/E020/video-durable-001",
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E020/height-001/candidates/teleport-u000.fm2",
+        "start_frame": 7890,
+        "end_frame": 7945,
+        "hashes": {
+          "movie": "a0c7db25ae4707b0ece61a1ddd279217541e38a4096d4f7d4d1c6c1a3c2e11e4",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "2d2908efc19507b849a6609d75c7abba462ddeb07a14df4d745775ee15d6ab4c",
+          "driver": "7939d2aa7f04e307eb2a74e27dad19a7098166be90840a6e74b22e8ecd051102"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/local/experiments/E020/height-001/candidates/teleport-u000.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E020-teleport-control/verification/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "capture_all": true,
+        "trace_sha256": "dbf01a592b71fe1ebb5f7c5360b1cc5c89d62c05ca5670fe5cc46b8d83d93d2e",
+        "internal_victory": null,
+        "hooks_sha256": "fb17271e30ad9884656c07295fdd77543f3ed43d8f504c6dc388406d29c8ba4c",
+        "screenshots_sha256": {
+          "frame-7909.png": "bc896359625ff31f02058b7f1c0b828de4e54878d6f2f98a555f0fd6f5638a5c",
+          "frame-7935.png": "4a4f5168791f7da0b7ba5ca86d4636d335ccdd03e5952f575e383e482dc95530",
+          "frame-7921.png": "f5b00f3d1f594e61467d7a446003364914dc856a7c01bf208271522525472e25",
+          "frame-7896.png": "f929b2abb0c7027e3fec771ced4025904de1ef1954b3e5dd51861afcd0416aa7",
+          "frame-7897.png": "4ce80acebba867179cfd8f9725644c710dfe1e60e7c93c2802b126f19b1419ae",
+          "frame-7920.png": "f5b00f3d1f594e61467d7a446003364914dc856a7c01bf208271522525472e25",
+          "frame-7934.png": "4a4f5168791f7da0b7ba5ca86d4636d335ccdd03e5952f575e383e482dc95530",
+          "frame-7908.png": "8c07bf0431bfab6613aee117d4867cc13977d6a46909095575feef774e676484",
+          "frame-7922.png": "f5b00f3d1f594e61467d7a446003364914dc856a7c01bf208271522525472e25",
+          "frame-7936.png": "4a4f5168791f7da0b7ba5ca86d4636d335ccdd03e5952f575e383e482dc95530",
+          "frame-7895.png": "f2835bb667c6d672ebc317732da6810b5e309be9f9219f577c4049e3ac2e2326",
+          "frame-7894.png": "f2835bb667c6d672ebc317732da6810b5e309be9f9219f577c4049e3ac2e2326",
+          "frame-7937.png": "4a4f5168791f7da0b7ba5ca86d4636d335ccdd03e5952f575e383e482dc95530",
+          "frame-7923.png": "f5b00f3d1f594e61467d7a446003364914dc856a7c01bf208271522525472e25",
+          "frame-7927.png": "f5b00f3d1f594e61467d7a446003364914dc856a7c01bf208271522525472e25",
+          "frame-7933.png": "188606d6a6ab7e270885aacf681dd7621133cb1b598028a88f8057fb6829ff89",
+          "frame-7890.png": "cd67d721ab23148aa112a82bb10bccf41c7615143622cae5a7eec6b429682d4c",
+          "frame-7891.png": "f2835bb667c6d672ebc317732da6810b5e309be9f9219f577c4049e3ac2e2326",
+          "frame-7932.png": "188606d6a6ab7e270885aacf681dd7621133cb1b598028a88f8057fb6829ff89",
+          "frame-7926.png": "f5b00f3d1f594e61467d7a446003364914dc856a7c01bf208271522525472e25",
+          "frame-7930.png": "188606d6a6ab7e270885aacf681dd7621133cb1b598028a88f8057fb6829ff89",
+          "frame-7924.png": "f5b00f3d1f594e61467d7a446003364914dc856a7c01bf208271522525472e25",
+          "frame-7918.png": "f5b00f3d1f594e61467d7a446003364914dc856a7c01bf208271522525472e25",
+          "frame-7893.png": "f2835bb667c6d672ebc317732da6810b5e309be9f9219f577c4049e3ac2e2326",
+          "frame-7892.png": "f2835bb667c6d672ebc317732da6810b5e309be9f9219f577c4049e3ac2e2326",
+          "frame-7919.png": "f5b00f3d1f594e61467d7a446003364914dc856a7c01bf208271522525472e25",
+          "frame-7925.png": "f5b00f3d1f594e61467d7a446003364914dc856a7c01bf208271522525472e25",
+          "frame-7931.png": "188606d6a6ab7e270885aacf681dd7621133cb1b598028a88f8057fb6829ff89",
+          "frame-7942.png": "7eca19596df3b29c53cf1ee48590e5c70af69f329757b9b5e163c8cf13703c1a",
+          "frame-7943.png": "7eca19596df3b29c53cf1ee48590e5c70af69f329757b9b5e163c8cf13703c1a",
+          "frame-7941.png": "7eca19596df3b29c53cf1ee48590e5c70af69f329757b9b5e163c8cf13703c1a",
+          "frame-7940.png": "7eca19596df3b29c53cf1ee48590e5c70af69f329757b9b5e163c8cf13703c1a",
+          "frame-7944.png": "7eca19596df3b29c53cf1ee48590e5c70af69f329757b9b5e163c8cf13703c1a",
+          "frame-7945.png": "7eca19596df3b29c53cf1ee48590e5c70af69f329757b9b5e163c8cf13703c1a",
+          "frame-7928.png": "f5b00f3d1f594e61467d7a446003364914dc856a7c01bf208271522525472e25",
+          "frame-7914.png": "c37135c6c42f808286b49cdd8d8734194940046ec4a32ea7da10f93e5216f68c",
+          "frame-7900.png": "7b93b7df1d0c2732a8c52b4b683025b7dd2eac3d898619d8f46f14815a44eb4c",
+          "frame-7901.png": "93b1342049e17369ab7904c30453713555c5529ed6d1ad690f2c74430a1eab66",
+          "frame-7915.png": "f5b00f3d1f594e61467d7a446003364914dc856a7c01bf208271522525472e25",
+          "frame-7929.png": "f5b00f3d1f594e61467d7a446003364914dc856a7c01bf208271522525472e25",
+          "frame-7903.png": "001229ae6a75d9c08e8b116b6340aa36882422c4d98c8e074c400e7dd7f4df42",
+          "frame-7917.png": "f5b00f3d1f594e61467d7a446003364914dc856a7c01bf208271522525472e25",
+          "frame-7916.png": "f5b00f3d1f594e61467d7a446003364914dc856a7c01bf208271522525472e25",
+          "frame-7902.png": "93b1342049e17369ab7904c30453713555c5529ed6d1ad690f2c74430a1eab66",
+          "frame-7906.png": "79924ab86d42950df4c012c83949ca0a73af5037f69660cfda16e23688894831",
+          "frame-7912.png": "fa14d07a19237d5bb943a8f5bea023f7cb5dcc2359ee7da1a6de3730ca0dadec",
+          "frame-7899.png": "7b93b7df1d0c2732a8c52b4b683025b7dd2eac3d898619d8f46f14815a44eb4c",
+          "frame-7898.png": "7b93b7df1d0c2732a8c52b4b683025b7dd2eac3d898619d8f46f14815a44eb4c",
+          "frame-7913.png": "73beeb49f98233b5a38d8987f668f54a037d72bbae1a8fa288d4b5aea7e2e7e2",
+          "frame-7907.png": "b7b4e928d0642f0e0f6ece4afc1eca92bdd40174e213824e32c18698bd065741",
+          "frame-7911.png": "a1cdb21dda2da02549d824fff6cbfe7c268c9f6b6a852484ed72205bcba083ac",
+          "frame-7905.png": "aff157d53ea8d4d8c532a3fe112ea7d289dbfbd852c1aa567daad745bef5bfd4",
+          "frame-7939.png": "7eca19596df3b29c53cf1ee48590e5c70af69f329757b9b5e163c8cf13703c1a",
+          "frame-7938.png": "7eca19596df3b29c53cf1ee48590e5c70af69f329757b9b5e163c8cf13703c1a",
+          "frame-7904.png": "c2df8b79343d6e090601addd929060c8d1a522a552bb856503ec5751a94f4d0c",
+          "frame-7910.png": "f26f4bb7f21f0cebcd0fbc3be5503eb3607ecf7c4f55d74a7efb93dbc07956fc"
+        }
+      }
+    }
+  ],
+  "local_only_media": {
+    "path": "local/experiments/E020/video-durable-001/durable-teleport.mp4",
+    "sha256": "94b4fb6dad92693d3fee137572f15edd3426c8ebcce29665ed81cc5cda4824d9",
+    "input_frames": [
+      7890,
+      7945
+    ],
+    "source_frame_rate": 12,
+    "output_frame_rate": 60,
+    "scale": "768x720 nearest neighbor",
+    "hold_before_after_seconds": 0.5,
+    "audio": false
+  },
+  "limitations": "Selected fields and bounded horizons. The persistent displacement lands on ordinary floor; no unsupported wall/gap or full-run gain claim."
+}

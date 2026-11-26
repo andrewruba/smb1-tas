@@ -76,4 +76,35 @@ coordinated by the root agent.
 
 ## Results
 
-Pending committed plan and execution. No test outcome is assumed here.
+**All256 gameplay-mask entries clamp on the first active frame.** The resulting
+position is page3/X183, world X951, at the unchanged left camera edge. None
+retains the large player page in any later active frame within its horizon.
+All four45-frame pauses retain the displaced coordinates while the logged game
+frame counter and camera remain fixed, then clamp immediately upon resuming.
+
+| Parent | Gameplay-mask clamp frame | Paused frames | Resume and clamp |
+| --- | ---: | --- | ---: |
+| facing3-low | 7500 | 7500–7544 | 7545 |
+| facing3-high | 7498 | 7498–7542 | 7543 |
+| facing0-low | 7504 | 7504–7548 | 7549 |
+| facing0-high | 7523 | 7523–7567 | 7568 |
+
+These264 explicit entries include four inherited noops and four pause controls.
+All automatic restoration repeats and inherited-noop terminal RAM comparisons
+passed. The plan was committed at9308c1f before generation/execution. Manifests
+record the actual source state, hashes and bounded configuration for each run.
+
+[Screening](evidence/screening.csv) retains all264 explicit outcomes plus four
+direct baselines; [checkpoints](evidence/checkpoints.csv) distinguish frozen
+coordinates from first active movement. [Summary](evidence/summary.json) retains
+all four manifests/configs and selected hashes. Two representative full movies
+are retained: [pause/resume](candidates/pause-facing3-low.fm2) and
+[all six gameplay buttons](candidates/all-buttons-facing3-low.fm2).
+`summarize.py` verifies hashes, complete traces, controls, actual45-frame freeze
+and immediate-resume clamp; its default checks the retained evidence, while
+`--write` creates it once and refuses replacement.
+
+The result closes only this next-frame input family at these four states.
+It does not prove that an earlier setup cannot arrange a smaller in-screen
+displacement, or that a different same-frame interaction cannot change engine
+state. No new FCEUX replay or full-run improvement is claimed by this arm.

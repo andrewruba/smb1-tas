@@ -1,5 +1,42 @@
 # E020 — Ending triggers and flagpole direction controls
 
+**Native bounded test complete: no new teleport or earlier ending contact.**
+The two batches contain 386 explicit entries and 379 distinct movie hashes.
+Both automatic baseline/restoration checks and explicit no-op checks passed.
+All 370 entries that entered an ending routine did so on the baseline contact
+frame with facing1. The other 16 entries missed the 1-1 ending within the
+100-frame horizon. No next-level or full-run time saving is claimed.
+
+## Observed results and limits
+
+| Window | Explicit entries | Enter ending routine | First ending frame | Facing at that event |
+| --- | ---: | ---: | ---: | --- |
+| 1-1 | 193 | 177 | 1288, engine5 | 1 in all177 |
+| 8-3 | 193 | 193 | 14489, engine4 | 1 in all193 |
+
+No after-frame sample in either family has facing0 or3. This supports the
+predicted direction constraints for these windows; it does not by itself prove
+which assignment ran inside the collision routine. Many input bits are ignored
+once the ending routine takes over. A pulse identical to inherited input is
+still counted as a configured entry, which is why distinct movie counts differ.
+
+The retained [1-1 LR contact](candidates/one-LR-contact.fm2) presses LR on1288.
+Its raw saved pad is3 at contact, but after-frame facing is1 and engine5.
+The [8-3 LR contact](candidates/eight-LR-contact.fm2) presses LR on14489:
+the preceding sample has facing2/engine8, then contact has raw pad3,
+facing1/engine4. These are useful selections for root's independent read-only
+FCEUX collision hooks. No FCEUX replay is included in this native arm's catalog.
+
+[Native evidence](evidence/native-summary.json) retains both original manifests,
+exact configs, hashes, control results and selected movie provenance.
+[Results](results.csv) contains all386 explicit entries and the two automatic
+direct baselines; [checkpoints](evidence/checkpoints.csv) show the selected
+contacts and baseline transitions. Full traces and all trial movies remain
+ignored under local/experiments/E020/ending-{one,eight}-001. The summarizer
+refuses to replace existing retained evidence. No shared tools were changed.
+
+## Original source audit and pre-trial plan
+
 This arm asks whether the vine's transient coordinate rewrite can itself reach
 an ending condition, and whether a flagpole provides another input-reachable
 route to the same invalid-facing placement. Code facts below use the pinned,
@@ -92,7 +129,7 @@ python3 experiments/E020-teleport-control/ending/generate.py eight --out local/e
 python3 experiments/E020-teleport-control/native/run.py --config local/experiments/E020/ending-eight.json --out local/experiments/E020/ending-eight-001
 ```
 
-No trials have run when this plan is written. Broad controller reachability,
+No trials had run when this plan was written. Broad controller reachability,
 other pole setups, alternate ROMs and every possible glitch combination are
 outside this finite test. A negative result will bound these two contact windows,
 not prove global impossibility.

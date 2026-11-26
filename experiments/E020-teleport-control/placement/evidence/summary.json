@@ -1,0 +1,858 @@
+{
+  "status": "native_complete_with_existing_FCEUX_crosscheck",
+  "explicit_entries": 41,
+  "explicit_inherited_noops": 2,
+  "distinct_explicit_movie_hashes": 40,
+  "automatic_direct_baselines": 2,
+  "automatic_restoration_repeats": 2,
+  "runs": [
+    {
+      "family": "arrival",
+      "local_output": "local/experiments/E020/arrival-001",
+      "manifest": {
+        "status": "complete",
+        "explicit_trials": 6,
+        "automatic_controls": 2,
+        "branch_frame": 7885,
+        "end_frame": 8080,
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E019-code-inconsistencies/vine/candidates/facing3-high.fm2",
+        "hashes": {
+          "movie": "e28efff0e07b0362575287a1cff34e00df86562cf9f7a883a3ca2772a9fd5902",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "worker": "8afa831a593ccbd0611b83793f7c5083598bd11439d80ed2d5af716a3aa3bb32",
+          "driver": "6960ecf6c99dd31bf34919d06e5be03e5f9a509b39aa7f33debb4ad635d61a51",
+          "config": "c010e6a50b68bd95c8fc0e3f990d4878c95eb0bb9a1263caa1f4b7decf7390aa"
+        },
+        "git": {
+          "commit": "8e80670a90d52edb06fb172a904c2bb51552621b",
+          "dirty": false
+        },
+        "results_sha256": "b5254900a94fb3d5fa1ae6e7dfd5a536a2356aa463672727620408dc321573e6",
+        "trace_sha256": "e5a453da724568275aa545a069416dfd454b1d945eaa7fd85ea5b78c33351ffb"
+      },
+      "config": {
+        "branch_frame": 7885,
+        "end_frame": 8080,
+        "trials": [
+          {
+            "id": "noop",
+            "edits": []
+          },
+          {
+            "id": "neutral",
+            "edits": [
+              {
+                "frame": 7886,
+                "length": 195,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "left-8",
+            "edits": [
+              {
+                "frame": 7886,
+                "length": 8,
+                "buttons": ".L......"
+              },
+              {
+                "frame": 7894,
+                "length": 187,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "left-16",
+            "edits": [
+              {
+                "frame": 7886,
+                "length": 16,
+                "buttons": ".L......"
+              },
+              {
+                "frame": 7902,
+                "length": 179,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "left-32",
+            "edits": [
+              {
+                "frame": 7886,
+                "length": 32,
+                "buttons": ".L......"
+              },
+              {
+                "frame": 7918,
+                "length": 163,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "left-48",
+            "edits": [
+              {
+                "frame": 7886,
+                "length": 48,
+                "buttons": ".L......"
+              },
+              {
+                "frame": 7934,
+                "length": 147,
+                "buttons": "........"
+              }
+            ]
+          }
+        ]
+      },
+      "distinct_explicit_movie_hashes": 6,
+      "inherited_noop_final_ram_matches_baseline": true
+    },
+    {
+      "family": "height",
+      "local_output": "local/experiments/E020/height-001",
+      "manifest": {
+        "status": "complete",
+        "explicit_trials": 35,
+        "automatic_controls": 2,
+        "branch_frame": 7894,
+        "end_frame": 8250,
+        "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E020/arrival-001/candidates/left-8.fm2",
+        "hashes": {
+          "movie": "f2c1f98ee8f667c337a99be3be62ced4d7c6e0f28425bc48253e904596c3b451",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "worker": "8afa831a593ccbd0611b83793f7c5083598bd11439d80ed2d5af716a3aa3bb32",
+          "driver": "6960ecf6c99dd31bf34919d06e5be03e5f9a509b39aa7f33debb4ad635d61a51",
+          "config": "d325f2afb39d0de1bee067051e814eb84e878ccba8ac039cae8e111fdcd5b640"
+        },
+        "git": {
+          "commit": "9308c1f69630a27b003f2f0b2813053c9e82b90e",
+          "dirty": false
+        },
+        "results_sha256": "e00b2c8fff41a7ded4065d1ac7c2ae53d6bdfd98b859af073cfbfda5002152dd",
+        "trace_sha256": "935c2e90e00f6cb4ab0c200b99fcb44eb9b5a6e9432aaf4aa5acabb98a28ce84"
+      },
+      "config": {
+        "branch_frame": 7894,
+        "end_frame": 8250,
+        "trials": [
+          {
+            "id": "noop",
+            "edits": []
+          },
+          {
+            "id": "teleport-u000",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 1,
+                "buttons": "RL......"
+              },
+              {
+                "frame": 7896,
+                "length": 355,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "normal-u000",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 1,
+                "buttons": "R......."
+              },
+              {
+                "frame": 7896,
+                "length": 355,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "teleport-u008",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 8,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 7903,
+                "length": 1,
+                "buttons": "RL......"
+              },
+              {
+                "frame": 7904,
+                "length": 347,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "normal-u008",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 8,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 7903,
+                "length": 1,
+                "buttons": "R......."
+              },
+              {
+                "frame": 7904,
+                "length": 347,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "teleport-u016",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 16,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 7911,
+                "length": 1,
+                "buttons": "RL......"
+              },
+              {
+                "frame": 7912,
+                "length": 339,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "normal-u016",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 16,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 7911,
+                "length": 1,
+                "buttons": "R......."
+              },
+              {
+                "frame": 7912,
+                "length": 339,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "teleport-u024",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 24,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 7919,
+                "length": 1,
+                "buttons": "RL......"
+              },
+              {
+                "frame": 7920,
+                "length": 331,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "normal-u024",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 24,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 7919,
+                "length": 1,
+                "buttons": "R......."
+              },
+              {
+                "frame": 7920,
+                "length": 331,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "teleport-u032",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 32,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 7927,
+                "length": 1,
+                "buttons": "RL......"
+              },
+              {
+                "frame": 7928,
+                "length": 323,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "normal-u032",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 32,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 7927,
+                "length": 1,
+                "buttons": "R......."
+              },
+              {
+                "frame": 7928,
+                "length": 323,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "teleport-u040",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 40,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 7935,
+                "length": 1,
+                "buttons": "RL......"
+              },
+              {
+                "frame": 7936,
+                "length": 315,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "normal-u040",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 40,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 7935,
+                "length": 1,
+                "buttons": "R......."
+              },
+              {
+                "frame": 7936,
+                "length": 315,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "teleport-u048",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 48,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 7943,
+                "length": 1,
+                "buttons": "RL......"
+              },
+              {
+                "frame": 7944,
+                "length": 307,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "normal-u048",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 48,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 7943,
+                "length": 1,
+                "buttons": "R......."
+              },
+              {
+                "frame": 7944,
+                "length": 307,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "teleport-u056",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 56,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 7951,
+                "length": 1,
+                "buttons": "RL......"
+              },
+              {
+                "frame": 7952,
+                "length": 299,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "normal-u056",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 56,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 7951,
+                "length": 1,
+                "buttons": "R......."
+              },
+              {
+                "frame": 7952,
+                "length": 299,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "teleport-u064",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 64,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 7959,
+                "length": 1,
+                "buttons": "RL......"
+              },
+              {
+                "frame": 7960,
+                "length": 291,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "normal-u064",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 64,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 7959,
+                "length": 1,
+                "buttons": "R......."
+              },
+              {
+                "frame": 7960,
+                "length": 291,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "teleport-u072",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 72,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 7967,
+                "length": 1,
+                "buttons": "RL......"
+              },
+              {
+                "frame": 7968,
+                "length": 283,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "normal-u072",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 72,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 7967,
+                "length": 1,
+                "buttons": "R......."
+              },
+              {
+                "frame": 7968,
+                "length": 283,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "teleport-u080",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 80,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 7975,
+                "length": 1,
+                "buttons": "RL......"
+              },
+              {
+                "frame": 7976,
+                "length": 275,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "normal-u080",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 80,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 7975,
+                "length": 1,
+                "buttons": "R......."
+              },
+              {
+                "frame": 7976,
+                "length": 275,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "teleport-u088",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 88,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 7983,
+                "length": 1,
+                "buttons": "RL......"
+              },
+              {
+                "frame": 7984,
+                "length": 267,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "normal-u088",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 88,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 7983,
+                "length": 1,
+                "buttons": "R......."
+              },
+              {
+                "frame": 7984,
+                "length": 267,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "teleport-u096",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 96,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 7991,
+                "length": 1,
+                "buttons": "RL......"
+              },
+              {
+                "frame": 7992,
+                "length": 259,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "normal-u096",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 96,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 7991,
+                "length": 1,
+                "buttons": "R......."
+              },
+              {
+                "frame": 7992,
+                "length": 259,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "teleport-u104",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 104,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 7999,
+                "length": 1,
+                "buttons": "RL......"
+              },
+              {
+                "frame": 8000,
+                "length": 251,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "normal-u104",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 104,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 7999,
+                "length": 1,
+                "buttons": "R......."
+              },
+              {
+                "frame": 8000,
+                "length": 251,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "teleport-u112",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 112,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 8007,
+                "length": 1,
+                "buttons": "RL......"
+              },
+              {
+                "frame": 8008,
+                "length": 243,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "normal-u112",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 112,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 8007,
+                "length": 1,
+                "buttons": "R......."
+              },
+              {
+                "frame": 8008,
+                "length": 243,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "teleport-u120",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 120,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 8015,
+                "length": 1,
+                "buttons": "RL......"
+              },
+              {
+                "frame": 8016,
+                "length": 235,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "normal-u120",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 120,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 8015,
+                "length": 1,
+                "buttons": "R......."
+              },
+              {
+                "frame": 8016,
+                "length": 235,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "teleport-u128",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 128,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 8023,
+                "length": 1,
+                "buttons": "RL......"
+              },
+              {
+                "frame": 8024,
+                "length": 227,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "normal-u128",
+            "edits": [
+              {
+                "frame": 7895,
+                "length": 128,
+                "buttons": "...U...."
+              },
+              {
+                "frame": 8023,
+                "length": 1,
+                "buttons": "R......."
+              },
+              {
+                "frame": 8024,
+                "length": 227,
+                "buttons": "........"
+              }
+            ]
+          }
+        ]
+      },
+      "distinct_explicit_movie_hashes": 35,
+      "inherited_noop_final_ram_matches_baseline": true
+    }
+  ],
+  "selected_movies": [
+    {
+      "path": "candidates/approach-left-8.fm2",
+      "source": "local/experiments/E020/arrival-001/candidates/left-8.fm2",
+      "sha256": "f2c1f98ee8f667c337a99be3be62ced4d7c6e0f28425bc48253e904596c3b451"
+    },
+    {
+      "path": "candidates/durable-145.fm2",
+      "source": "local/experiments/E020/height-001/candidates/teleport-u000.fm2",
+      "sha256": "a0c7db25ae4707b0ece61a1ddd279217541e38a4096d4f7d4d1c6c1a3c2e11e4"
+    },
+    {
+      "path": "candidates/higher-placement.fm2",
+      "source": "local/experiments/E020/height-001/candidates/teleport-u016.fm2",
+      "sha256": "3b47699587f1c0e8a12a58519ecc5db0d6c992eace77260e1ec3802837d5939c"
+    },
+    {
+      "path": "candidates/normal-switch.fm2",
+      "source": "local/experiments/E020/height-001/candidates/normal-u000.fm2",
+      "sha256": "50ade348e4ff2fabf0059cbf69246e880fb051dc74cd0a215e216a51256ee1ba"
+    }
+  ],
+  "existing_independent_FCEUX": {
+    "local_output": "local/experiments/E020/fceux-durable-001",
+    "validation_sha256": "bac019d298624c056284cf703babad5cc25baefc3bbef78ed337a0dc05e76544",
+    "movie_sha256": "a0c7db25ae4707b0ece61a1ddd279217541e38a4096d4f7d4d1c6c1a3c2e11e4",
+    "trace_sha256": "19258f807627dd873f0d81065ed466e744f523b624d947325a73007a4e6a1682",
+    "hooks_sha256": "a16f31a724e4beaf1655e2e01047a93caf7a9f7211e69b50fc3b4b6daffd3cd8",
+    "checked": "All overlapping player position/state/camera fields match native through8250. Root owns original validation; it was not rewritten."
+  },
+  "conclusion": "Only Up0/8/16 among17 LR timings produce and preserve X202; initial after-frame relocation57->202 is145 pixels, versus normal Right57->71. All three land on floorY176. Longer tested Up holds lose or reacquire vine attachment and do not produce the teleport.",
+  "limitations": "No platform-top landing, ending condition, downstream speedup or full-run finish established by these41 entries."
+}

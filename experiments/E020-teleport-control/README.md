@@ -1,5 +1,28 @@
 # E020 — Controlling vine displacement
 
+**Confirmed in original-start FCEUX: a different vine makes the displacement
+persist.** At the warp-area entrance vine, LR while attached on the left moves
+Mario fromX57 toX202 without changing his page. He lands normally and remains
+there through8250. This is a145-pixel position change (131 beyond the normal
+side-switch), not the transient multi-page E019 jump. The landing is on ordinary
+floor; route continuation is evaluated separately below.
+
+The [placement arm](placement/README.md) retains selected movies, precise height
+bounds and native evidence. [Independent FCEUX checks and video](verification/README.md)
+confirm persistent placement, the pause limitation and flagpole normalization.
+All256 next-frame gameplay-mask probes on the original large displacements
+clamp immediately; four pause controls merely defer the clamp45 real frames.
+The [ending arm](ending/README.md) tests386 pole entries: every reached contact
+uses facing1, with no earlier contact in the tested windows.
+[Other-trigger audit](OTHER_TRIGGERS.md) separates other stock vine geometries
+from unverified routes and explains why this is not a freely aimed ability.
+
+The [continuation arm](continuation/README.md) compares direct normal movement
+from the same area arrival against the teleport route, counting its setup cost.
+Native screening preserves a50-frame lead toX600 and49 to a stair landing;
+later obstacle/pipe transitions remain under investigation. No R000 improvement
+or full-run completion is claimed.
+
 Parent record R000; setup parents are the full original-start E019 selected
 movies. User requests preserving the teleport, invoking it elsewhere to skip
 obstacles, and reaching an ending condition. Only controller inputs and

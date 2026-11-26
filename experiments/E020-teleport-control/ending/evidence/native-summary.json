@@ -1,0 +1,3962 @@
+{
+  "status": "native_complete",
+  "explicit_entries": 386,
+  "distinct_explicit_movie_hashes": 379,
+  "automatic_direct_baselines": 2,
+  "automatic_restoration_repeats": 2,
+  "explicit_inherited_noops": 2,
+  "source_model": "Initial flag contact normalizes facing; scripted ending input overrides user mask.",
+  "findings": "370 explicit entries reached ending engine4/5 at the baseline contact frame; all had facing1. Sixteen 1-1 entries did not enter an ending routine by1386. No sampled invalid facing or earlier contact.",
+  "limitations": "After-frame native evidence. No next-level target, instruction-hook proof, full-run timing or global impossibility claim. FCEUX is coordinated by root.",
+  "runs": [
+    {
+      "window": "one",
+      "local_output": "local/experiments/E020/ending-one-001",
+      "manifest": {
+        "status": "complete",
+        "explicit_trials": 193,
+        "automatic_controls": 2,
+        "branch_frame": 1286,
+        "end_frame": 1386,
+        "movie": "/Users/andrewruba/code/smb1-tas/movies/reference/happylee-smb-warps-1715M.fm2",
+        "hashes": {
+          "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "worker": "8afa831a593ccbd0611b83793f7c5083598bd11439d80ed2d5af716a3aa3bb32",
+          "driver": "6960ecf6c99dd31bf34919d06e5be03e5f9a509b39aa7f33debb4ad635d61a51",
+          "config": "468b97f8078e397162485a491bb5a99f97a816ebc48e7d49982b4a638557066f"
+        },
+        "git": {
+          "commit": "9308c1f69630a27b003f2f0b2813053c9e82b90e",
+          "dirty": true
+        },
+        "results_sha256": "0a1bfa056b93e84d38d9aa3e97d6641a7bf496fa3f7874a5da5dceb00f0454c0",
+        "trace_sha256": "f57301b8703600389304e5a4de0151201ce0bf8ba66a06f5a4fb120645dad247"
+      },
+      "config": {
+        "branch_frame": 1286,
+        "end_frame": 1386,
+        "trials": [
+          {
+            "id": "noop",
+            "edits": []
+          },
+          {
+            "id": "pole-f1287-m00",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m01",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "R......."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m02",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": ".L......"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m03",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "RL......"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m04",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "..D....."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m05",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "R.D....."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m06",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": ".LD....."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m07",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "RLD....."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m08",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "...U...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m09",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "R..U...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m10",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": ".L.U...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m11",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "RL.U...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m12",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "..DU...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m13",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "R.DU...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m14",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": ".LDU...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m15",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "RLDU...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m16",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "......B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m17",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m18",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m19",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "RL....B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m20",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "..D...B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m21",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "R.D...B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m22",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": ".LD...B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m23",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "RLD...B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m24",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "...U..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m25",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "R..U..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m26",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": ".L.U..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m27",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "RL.U..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m28",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "..DU..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m29",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "R.DU..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m30",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": ".LDU..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m31",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "RLDU..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m32",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": ".......A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m33",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "R......A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m34",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": ".L.....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m35",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "RL.....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m36",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "..D....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m37",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "R.D....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m38",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": ".LD....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m39",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "RLD....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m40",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "...U...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m41",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "R..U...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m42",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": ".L.U...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m43",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "RL.U...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m44",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "..DU...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m45",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "R.DU...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m46",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": ".LDU...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m47",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "RLDU...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m48",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "......BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m49",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "R.....BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m50",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": ".L....BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m51",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "RL....BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m52",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "..D...BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m53",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "R.D...BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m54",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": ".LD...BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m55",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "RLD...BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m56",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "...U..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m57",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "R..U..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m58",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": ".L.U..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m59",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "RL.U..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m60",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "..DU..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m61",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "R.DU..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m62",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": ".LDU..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1287-m63",
+            "edits": [
+              {
+                "frame": 1287,
+                "length": 1,
+                "buttons": "RLDU..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m00",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m01",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "R......."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m02",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": ".L......"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m03",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "RL......"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m04",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "..D....."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m05",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "R.D....."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m06",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": ".LD....."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m07",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "RLD....."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m08",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "...U...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m09",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "R..U...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m10",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": ".L.U...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m11",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "RL.U...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m12",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "..DU...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m13",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "R.DU...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m14",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": ".LDU...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m15",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "RLDU...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m16",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "......B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m17",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m18",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m19",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "RL....B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m20",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "..D...B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m21",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "R.D...B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m22",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": ".LD...B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m23",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "RLD...B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m24",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "...U..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m25",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "R..U..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m26",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": ".L.U..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m27",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "RL.U..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m28",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "..DU..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m29",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "R.DU..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m30",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": ".LDU..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m31",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "RLDU..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m32",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": ".......A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m33",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "R......A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m34",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": ".L.....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m35",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "RL.....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m36",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "..D....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m37",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "R.D....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m38",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": ".LD....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m39",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "RLD....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m40",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "...U...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m41",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "R..U...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m42",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": ".L.U...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m43",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "RL.U...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m44",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "..DU...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m45",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "R.DU...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m46",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": ".LDU...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m47",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "RLDU...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m48",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "......BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m49",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "R.....BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m50",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": ".L....BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m51",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "RL....BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m52",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "..D...BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m53",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "R.D...BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m54",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": ".LD...BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m55",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "RLD...BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m56",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "...U..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m57",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "R..U..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m58",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": ".L.U..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m59",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "RL.U..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m60",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "..DU..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m61",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "R.DU..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m62",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": ".LDU..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1288-m63",
+            "edits": [
+              {
+                "frame": 1288,
+                "length": 1,
+                "buttons": "RLDU..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m00",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m01",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "R......."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m02",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": ".L......"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m03",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "RL......"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m04",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "..D....."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m05",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "R.D....."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m06",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": ".LD....."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m07",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "RLD....."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m08",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "...U...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m09",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "R..U...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m10",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": ".L.U...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m11",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "RL.U...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m12",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "..DU...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m13",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "R.DU...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m14",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": ".LDU...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m15",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "RLDU...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m16",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "......B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m17",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m18",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m19",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "RL....B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m20",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "..D...B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m21",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "R.D...B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m22",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": ".LD...B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m23",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "RLD...B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m24",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "...U..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m25",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "R..U..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m26",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": ".L.U..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m27",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "RL.U..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m28",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "..DU..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m29",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "R.DU..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m30",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": ".LDU..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m31",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "RLDU..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m32",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": ".......A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m33",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "R......A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m34",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": ".L.....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m35",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "RL.....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m36",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "..D....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m37",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "R.D....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m38",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": ".LD....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m39",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "RLD....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m40",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "...U...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m41",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "R..U...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m42",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": ".L.U...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m43",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "RL.U...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m44",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "..DU...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m45",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "R.DU...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m46",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": ".LDU...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m47",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "RLDU...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m48",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "......BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m49",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "R.....BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m50",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": ".L....BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m51",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "RL....BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m52",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "..D...BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m53",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "R.D...BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m54",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": ".LD...BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m55",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "RLD...BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m56",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "...U..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m57",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "R..U..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m58",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": ".L.U..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m59",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "RL.U..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m60",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "..DU..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m61",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "R.DU..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m62",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": ".LDU..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f1289-m63",
+            "edits": [
+              {
+                "frame": 1289,
+                "length": 1,
+                "buttons": "RLDU..BA"
+              }
+            ]
+          }
+        ]
+      },
+      "explicit_entries": 193,
+      "distinct_explicit_movies": 190,
+      "explicit_entries_reaching_ending_engine": 177,
+      "explicit_entries_with_invalid_facing_after_frame": 0,
+      "control_checks": {
+        "full_savestate_restore_worker_assertions": "passed",
+        "automatic_restored_baseline_final_ram": "passed",
+        "explicit_noop_final_ram": "matches direct baseline",
+        "explicit_noop_movie": "matches parent"
+      }
+    },
+    {
+      "window": "eight",
+      "local_output": "local/experiments/E020/ending-eight-001",
+      "manifest": {
+        "status": "complete",
+        "explicit_trials": 193,
+        "automatic_controls": 2,
+        "branch_frame": 14487,
+        "end_frame": 14587,
+        "movie": "/Users/andrewruba/code/smb1-tas/movies/reference/happylee-smb-warps-1715M.fm2",
+        "hashes": {
+          "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "worker": "8afa831a593ccbd0611b83793f7c5083598bd11439d80ed2d5af716a3aa3bb32",
+          "driver": "6960ecf6c99dd31bf34919d06e5be03e5f9a509b39aa7f33debb4ad635d61a51",
+          "config": "40aec544147c5474355e4c3b201793263956442f8d98937e2b30cb3961bf41f3"
+        },
+        "git": {
+          "commit": "9308c1f69630a27b003f2f0b2813053c9e82b90e",
+          "dirty": true
+        },
+        "results_sha256": "2b7b18359ecae635eafb76d355a3a87e48a73028d0a792a02d23259fef3505a7",
+        "trace_sha256": "5c4269637eac2e6535e1df3bb91c01f90241a64a7a670053d3d6e6f725161961"
+      },
+      "config": {
+        "branch_frame": 14487,
+        "end_frame": 14587,
+        "trials": [
+          {
+            "id": "noop",
+            "edits": []
+          },
+          {
+            "id": "pole-f14488-m00",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m01",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "R......."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m02",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": ".L......"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m03",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "RL......"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m04",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "..D....."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m05",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "R.D....."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m06",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": ".LD....."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m07",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "RLD....."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m08",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "...U...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m09",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "R..U...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m10",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": ".L.U...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m11",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "RL.U...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m12",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "..DU...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m13",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "R.DU...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m14",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": ".LDU...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m15",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "RLDU...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m16",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "......B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m17",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m18",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m19",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "RL....B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m20",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "..D...B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m21",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "R.D...B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m22",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": ".LD...B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m23",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "RLD...B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m24",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "...U..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m25",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "R..U..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m26",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": ".L.U..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m27",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "RL.U..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m28",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "..DU..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m29",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "R.DU..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m30",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": ".LDU..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m31",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "RLDU..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m32",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": ".......A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m33",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "R......A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m34",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": ".L.....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m35",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "RL.....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m36",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "..D....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m37",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "R.D....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m38",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": ".LD....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m39",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "RLD....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m40",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "...U...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m41",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "R..U...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m42",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": ".L.U...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m43",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "RL.U...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m44",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "..DU...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m45",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "R.DU...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m46",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": ".LDU...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m47",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "RLDU...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m48",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "......BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m49",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "R.....BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m50",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": ".L....BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m51",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "RL....BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m52",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "..D...BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m53",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "R.D...BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m54",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": ".LD...BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m55",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "RLD...BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m56",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "...U..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m57",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "R..U..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m58",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": ".L.U..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m59",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "RL.U..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m60",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "..DU..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m61",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "R.DU..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m62",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": ".LDU..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14488-m63",
+            "edits": [
+              {
+                "frame": 14488,
+                "length": 1,
+                "buttons": "RLDU..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m00",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m01",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "R......."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m02",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": ".L......"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m03",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "RL......"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m04",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "..D....."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m05",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "R.D....."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m06",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": ".LD....."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m07",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "RLD....."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m08",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "...U...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m09",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "R..U...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m10",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": ".L.U...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m11",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "RL.U...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m12",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "..DU...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m13",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "R.DU...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m14",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": ".LDU...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m15",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "RLDU...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m16",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "......B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m17",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m18",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m19",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "RL....B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m20",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "..D...B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m21",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "R.D...B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m22",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": ".LD...B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m23",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "RLD...B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m24",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "...U..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m25",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "R..U..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m26",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": ".L.U..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m27",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "RL.U..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m28",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "..DU..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m29",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "R.DU..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m30",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": ".LDU..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m31",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "RLDU..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m32",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": ".......A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m33",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "R......A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m34",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": ".L.....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m35",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "RL.....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m36",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "..D....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m37",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "R.D....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m38",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": ".LD....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m39",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "RLD....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m40",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "...U...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m41",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "R..U...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m42",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": ".L.U...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m43",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "RL.U...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m44",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "..DU...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m45",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "R.DU...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m46",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": ".LDU...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m47",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "RLDU...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m48",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "......BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m49",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "R.....BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m50",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": ".L....BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m51",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "RL....BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m52",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "..D...BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m53",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "R.D...BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m54",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": ".LD...BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m55",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "RLD...BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m56",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "...U..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m57",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "R..U..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m58",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": ".L.U..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m59",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "RL.U..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m60",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "..DU..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m61",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "R.DU..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m62",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": ".LDU..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14489-m63",
+            "edits": [
+              {
+                "frame": 14489,
+                "length": 1,
+                "buttons": "RLDU..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m00",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m01",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "R......."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m02",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": ".L......"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m03",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "RL......"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m04",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "..D....."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m05",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "R.D....."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m06",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": ".LD....."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m07",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "RLD....."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m08",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "...U...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m09",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "R..U...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m10",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": ".L.U...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m11",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "RL.U...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m12",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "..DU...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m13",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "R.DU...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m14",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": ".LDU...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m15",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "RLDU...."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m16",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "......B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m17",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m18",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m19",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "RL....B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m20",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "..D...B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m21",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "R.D...B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m22",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": ".LD...B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m23",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "RLD...B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m24",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "...U..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m25",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "R..U..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m26",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": ".L.U..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m27",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "RL.U..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m28",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "..DU..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m29",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "R.DU..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m30",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": ".LDU..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m31",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "RLDU..B."
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m32",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": ".......A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m33",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "R......A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m34",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": ".L.....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m35",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "RL.....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m36",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "..D....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m37",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "R.D....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m38",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": ".LD....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m39",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "RLD....A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m40",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "...U...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m41",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "R..U...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m42",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": ".L.U...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m43",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "RL.U...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m44",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "..DU...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m45",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "R.DU...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m46",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": ".LDU...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m47",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "RLDU...A"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m48",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "......BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m49",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "R.....BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m50",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": ".L....BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m51",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "RL....BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m52",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "..D...BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m53",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "R.D...BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m54",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": ".LD...BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m55",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "RLD...BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m56",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "...U..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m57",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "R..U..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m58",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": ".L.U..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m59",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "RL.U..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m60",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "..DU..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m61",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "R.DU..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m62",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": ".LDU..BA"
+              }
+            ]
+          },
+          {
+            "id": "pole-f14490-m63",
+            "edits": [
+              {
+                "frame": 14490,
+                "length": 1,
+                "buttons": "RLDU..BA"
+              }
+            ]
+          }
+        ]
+      },
+      "explicit_entries": 193,
+      "distinct_explicit_movies": 190,
+      "explicit_entries_reaching_ending_engine": 193,
+      "explicit_entries_with_invalid_facing_after_frame": 0,
+      "control_checks": {
+        "full_savestate_restore_worker_assertions": "passed",
+        "automatic_restored_baseline_final_ram": "passed",
+        "explicit_noop_final_ram": "matches direct baseline",
+        "explicit_noop_movie": "matches parent"
+      }
+    }
+  ],
+  "selected_movies": [
+    {
+      "window": "one",
+      "trial": "pole-f1288-m03",
+      "source": "local/experiments/E020/ending-one-001/candidates/pole-f1288-m03.fm2",
+      "retained": "experiments/E020-teleport-control/ending/candidates/one-LR-contact.fm2",
+      "sha256": "23f4c8a0ed9d1c45b4373ef4efeeaf9501d6f06101e4d3bb2b11c6f58c119e6c"
+    },
+    {
+      "window": "eight",
+      "trial": "pole-f14489-m03",
+      "source": "local/experiments/E020/ending-eight-001/candidates/pole-f14489-m03.fm2",
+      "retained": "experiments/E020-teleport-control/ending/candidates/eight-LR-contact.fm2",
+      "sha256": "5bfff29240bf1ad5e3ba780960c06bb958a80b5cd7855ca83ad3f8c279551751"
+    }
+  ],
+  "summarizer_sha256": "775ea49852e2ceb3263eb9b1b6548d26c70244d30c78540c390e47da4c08a7f7"
+}
