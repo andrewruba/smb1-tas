@@ -1,0 +1,124 @@
+{
+  "status": "no_gain",
+  "experiment": "E041",
+  "stage": "continuation",
+  "source_commit": "96f1341e920b0b182ddb0e4126fe1ba4462ca812",
+  "source_dirty": false,
+  "explicit_entries": 195,
+  "unique_histories": 195,
+  "changed_entries": 194,
+  "harness_controls": 2,
+  "observer_controls": 2,
+  "branch_frame": 6790,
+  "end_frame": 6843,
+  "definition_pins_checked": 21,
+  "observed_samples": 10388,
+  "ram_fields": 52,
+  "pilot_overlap_values": 51,
+  "terminal_ram_pairs": 196,
+  "terminal_ram_values": 401408,
+  "best_progress": {
+    "trial_id": "l6791-j6796-h1-p4-r6803-rb-a",
+    "x": 529.5,
+    "camera": 402,
+    "separation": 127.5,
+    "signed_speed": 38,
+    "cached_speed": 38,
+    "force": 4,
+    "y": 176,
+    "state": 0,
+    "facing": 1,
+    "moving": 1,
+    "viable_context": true,
+    "comparable_e017_geometry": false
+  },
+  "best_separation": {
+    "trial_id": "l6791-j6796-h1-p4-r6807-rb-a",
+    "x": 524.375,
+    "camera": 393,
+    "separation": 131.375,
+    "signed_speed": 34,
+    "cached_speed": 34,
+    "force": 116,
+    "y": 176,
+    "state": 0,
+    "facing": 1,
+    "moving": 1,
+    "viable_context": true,
+    "comparable_e017_geometry": false
+  },
+  "e017_comparator": {
+    "x": 558.9375,
+    "camera": 426,
+    "separation": 132.9375,
+    "speed": 40,
+    "y": 112,
+    "state": 0
+  },
+  "r000_comparator": {
+    "x": 534.625,
+    "camera": 402,
+    "separation": 132.625,
+    "speed": 40,
+    "y": 176,
+    "state": 0
+  },
+  "first40_histories": 0,
+  "geometry_counts": [
+    {
+      "y": 176,
+      "state": 0,
+      "count": 195
+    }
+  ],
+  "threshold_hop_bound": {
+    "eligibility": {
+      "world": 3,
+      "level": 1,
+      "mode": 1,
+      "task": 3,
+      "engine": 8,
+      "area_type": 2,
+      "pointer": 47,
+      "entrance": 0,
+      "yhigh": 1,
+      "player_size": 1,
+      "player_status": 0,
+      "state": 0,
+      "cached_absolute_speed_min": 25
+    },
+    "samples": 452,
+    "histories": 36,
+    "histories_without_eligible_state": 159,
+    "actual_cached_mismatches": 0,
+    "maximizer": {
+      "trial_id": "l6791-j6796-h1-p4-r6803-rb-a",
+      "frame": 6829,
+      "x": 501.625,
+      "actual_speed": 25,
+      "cached_speed": 25,
+      "force": 140,
+      "y": 176,
+      "free_instant40_x6843": 536.625
+    },
+    "e017_deficit": 22.3125,
+    "scope": "Grant speed40 immediately after every observed eligible grounded state, with no setup cost or collision loss. Bounds ordinary capped forward displacement through6843 after those states; does not bound altered earlier histories, new displacement contacts or later terrain routes."
+  },
+  "retained_candidate": {
+    "path": "candidates/lower-passage.fm2",
+    "source_trial": "l6791-j6796-h1-p4-r6803-rb-a",
+    "sha256": "f73008fa579e8bb52eab89bba049dc42c01e632066decbaf56d0a71cc2c0ed1c",
+    "parent_sha256": "65d4a9e259318b8ccb53454e5b4f0403e4675a89e1c0b7b1e156c26c2b5c0d49",
+    "classification": "changed native lower-passage witness; no independent continuation or full-finish verification"
+  },
+  "source_files_sha256": {
+    "local/experiments/E041/continuation-001/run.json": "7157d171f8edab13e3e3ce27fbd6d6f7ad44b21f779d91dd6d31cbf5cfae9a17",
+    "local/experiments/E041/continuation-001/observations.csv": "949265c0d65925ca8976cdf77982134f9de4a27b7b4f5e277c1edfce89d9d846",
+    "local/experiments/E041/continuation-observed-001/observation.json": "d5d873a136c68d73490b563915cbf309f4920228cc0544ba6ece86a8b5d3ef45",
+    "local/experiments/E041/continuation-observed-001/checkpoints.csv": "a848f728328251c073d73a317aa866d9a6ebb3d756f671e2550aa5d0bbbfd2c1",
+    "local/experiments/E041/continuation-observed-001/terminal.csv": "54d8bf0670cb94b98a4da0d3802580d7455461647ffe6df893e53f5115b2cff7",
+    "local/experiments/E041/continuation-observed-001/branch-ram.hex": "348878d5c821d5d5786386e0806999cbf26f6275bc3929e6cab792be03ad618d",
+    "local/experiments/E017/physics-baseline-001/trace.csv": "551204508b9b531f15a69e2222653daab85caa1a2b6a32d34d6af648e37aced1"
+  },
+  "conclusion": "The verified earlier brick contact supports subsequent solid-bonk cycles and a lower passage, but every tested6843 endpoint is slower than E017 and lacks its combined camera separation. No further ordinary threshold-hop trial is justified by the observed-state bound. No new section/full-run time or global impossibility is claimed."
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "Existing evidence only; E042 controller changes remain unmeasured",
+  "files_sha256": {
+    "local/experiments/E017/physics-camera-recovery-001/trace.csv": "442d162710affb47c349b0b1a04cb7741c9133c5b6791ee9da97f3bfaa872fd1",
+    "local/experiments/E017/physics-camera-recovery-001/validation.json": "a318433a582922744f7c76e7d0be49ef3a4345ffc1648f011d630395e3f41b19",
+    "local/experiments/E008/top-route-trace/trace.csv": "2e00a37cb2db0c939b62f0288c99b5460aeae4dc5a2b09716531a6c2b3eb4bfb",
+    "local/experiments/E017/camera-retimed-probe-001/trace.csv": "9f20f9ae9c50a7aa8f31ac79679089ae3245c71aae55503783d7222ace532172",
+    "local/experiments/E017/camera-retimed-probe-001/probe.json": "47d9babd60ad2686bccd00b34e75644c9b1127c154a773efaadc5fa4a55c3f90"
+  },
+  "prefix": {
+    "source": "local/experiments/E017/physics-camera-recovery-001/trace.csv",
+    "first": 6758,
+    "last": 6774,
+    "fields": 37,
+    "aliases": {
+      "pointer": "area_pointer",
+      "entrance": "entrance_page",
+      "xpage": "x_page",
+      "xsub": "x_sub",
+      "speed": "x_speed",
+      "force": "x_force",
+      "abs_speed": "x_absolute",
+      "friction_hi": "friction_high",
+      "friction_lo": "friction_low",
+      "yhigh": "y_high",
+      "yspeed": "y_speed"
+    },
+    "traced_movie": "experiments/E017-acceleration-physics/camera/candidates/recovery-hop-top.fm2",
+    "traced_movie_sha256": "c71812bafcd5e79428c1da5ef6f301c6374dc77555b6d99aac7d2accf1d649f4",
+    "scope": "Original-start pinned FCEUX trace; exact controller/reset/P2 rows match the E042 full parent through6774."
+  },
+  "later_parent_probe": {
+    "source": "local/experiments/E017/camera-retimed-probe-001/trace.csv",
+    "movie": "experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-retimed.fm2",
+    "scope": "Original-start native section probe; retimed suffix is not represented as independently full-run verified.",
+    "source_commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+    "source_dirty": true,
+    "qualification": "Original source reported a dirty checkout; pinned movie, worker and trace hashes identify evidence. The commit alone does not identify every executed byte."
+  },
+  "coverage": "Read-only audit of80 saved E008/E017/E018 runs found no isolated directional/neutral phase experiment before6768 on this prefix. Five earlier E008 wholesale6585\u20137175 transplants with shifts\u22122..+2 did vary earlier history; they did not isolate free force.",
+  "local_gate_reference": {
+    "movie": "experiments/E017-acceleration-physics/camera/candidates/recovery-hop-fast.fm2",
+    "movie_sha256": "515fd8c3a2e54d98acc071031e758d4d6f8721da35d6414c63d265fdc8aa1474",
+    "equal_input_prefix_through": 6843,
+    "evidence": "experiments/E040-offset-recovery-coupling/evidence/benchmark.csv",
+    "evidence_sha256": "678091d067e920dd98a4829ee8c201838e8bf6c8c4d01c2c10c8cc89cf8a22a9"
+  }
+}

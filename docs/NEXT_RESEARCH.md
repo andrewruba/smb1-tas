@@ -72,12 +72,25 @@ and observes the actual brick-head handler on6790. The subsequent inherited
 inputs still eject Mario backward. This is a new reachable contact, not a route
 or timing gain.
 
-The next committed family tests195 recoveries through6843, varying the first
-Left, fresh-jump cadence and release into running. The first brick bump sets
-vertical speed0; its temporary blank-looking tile remains solid, so subsequent
-contacts can have a different cycle. Observe actual passage, speed and camera
-separation before allocating a full-route continuation. Compare against E017's
-retained nine-frame local gain, not only R000's slower early contact route.
+The195 defined recoveries reach a lower passage, but the best6843 endpoint is
+X529.5, separation127.5 and speed38, behind both R000 and E017. The first brick
+bump sets vertical speed0; its temporary blank-looking tile remains solid, and
+the later solid-bonk cycles were observed. Across all195 histories,452 eligible
+grounded states in36 histories reach cached speed25. Even granting immediate
+full speed after each such state leaves the best bound22.3125px behind E017 at
+6843. This closes ordinary capped recovery from those measured states, not
+different earlier inputs or new displacement contacts. E041 retains its verified
+contact and lower-passage witness as a bounded negative result.
+
+[E042](../experiments/E042-top-clip-force-phase/README.md) instead prepares force
+on the competitive early top-route prefix. Nine fixed histories remove only
+Right from zero through eight already airborne, capped-speed frames6759–6766,
+preserving B/A. The source-backed k6 prediction keeps earlier motion unchanged
+but avoids the speed40→39 borrow on Left6773. Observe that gate, compare the
+6843 position/separation/speed combination, and score the inherited continuation
+through correct8-1 by8000. A useful changed prefix earns a separately defined
+repair even if its old suffix fails. An earlier correct8-1 must continue through
+the calibrated finish before promotion. This family is defined, not yet run.
 
 The later roof-route arm remains parked. Any new family must be defined and
 committed before execution; carry any earlier correct section through the finish.

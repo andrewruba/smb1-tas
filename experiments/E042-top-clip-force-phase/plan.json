@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "id": "E042",
+  "status": "defined_not_run",
+  "baseline_record": "R000",
+  "parent_movie": "experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-retimed.fm2",
+  "parent_sha256": "d813704d3a11cb7390bf602802cd8e031aa4c0f646188796a4c1d7f54eb1215d",
+  "branch_frame": 6758,
+  "end_frame": 8000,
+  "explicit_entries": 9,
+  "maximum_explicit_entries": 9,
+  "conditional_entries": 0,
+  "automatic_harness_controls": 2,
+  "automatic_observer_controls": 2,
+  "k_values": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "input_policy": "For k0 inherit all rows; for k1..8 remove ONLY Right on6759..6758+k. Preserve A/B and all other controller bits, commands, controller2, headers and complete original suffix. Assert Right initially present on every affected row.",
+  "target": {
+    "0x075f": 7,
+    "0x075c": 0,
+    "0x0770": 1,
+    "0x0772": 3,
+    "0x000e": 8,
+    "0x074e": 1,
+    "0x0750": 48,
+    "0x0751": 0
+  },
+  "reference_target_frame": 7933,
+  "hypothesis": "Change force without preceding movement cost so the6773 Left subtraction retains speed40 before the fixed early top clip.",
+  "observed_branch": {
+    "frame": "6758",
+    "world": "3",
+    "level": "1",
+    "mode": "1",
+    "task": "3",
+    "engine": "8",
+    "state": "0",
+    "area_type": "2",
+    "pointer": "47",
+    "entrance": "0",
+    "xpage": "1",
+    "x": "145",
+    "xsub": "192",
+    "speed": "40",
+    "force": "184",
+    "abs_speed": "40",
+    "facing": "1",
+    "moving": "1",
+    "friction_hi": "0",
+    "friction_lo": "228",
+    "running_speed": "40",
+    "running_timer": "0",
+    "y": "176",
+    "yhigh": "1",
+    "yspeed": "0",
+    "y_fraction": "0",
+    "y_dummy": "104",
+    "vertical_force": "144",
+    "collision": "255",
+    "side_timer": "0",
+    "camera_page": "1",
+    "camera_x": "33",
+    "scroll": "2",
+    "saved_pad": "65",
+    "previous_ab": "64",
+    "interval": "19",
+    "screen_timer": "0",
+    "screen_task": "12"
+  },
+  "phase_window": {
+    "first": 6759,
+    "last": 6766,
+    "fresh_jump_frames": [
+      6759,
+      6763
+    ],
+    "landing_frames": [
+      6762,
+      6766
+    ],
+    "source_reason": "Each input frame uses airborne movement after jump initialization. Neutral LR skips friction but preserves capped raw40 and the retained A/B jump edges. Grounded frames6767+ are not changed."
+  },
+  "predictions": {
+    "status": "source_arithmetic_unmeasured",
+    "k6": {
+      "force_at6768": 72,
+      "force_before6773": 216,
+      "raw_speed_at6773": 40,
+      "force_at6773": 8,
+      "raw_speed_at6774": 40
+    },
+    "inherited": {
+      "force_at6768": 160,
+      "force_before6773": 48,
+      "raw_speed_at6773": 39,
+      "force_at6773": 96,
+      "raw_speed_at6774": 39
+    },
+    "basis": "Removing six228 additions changes force by168 modulo256. Left6773 uses208 and checks the left limit;216\u2212208 has no borrow, while48\u2212208 borrows. Both subsequent jump speeds use the same>=28 jump category."
+  },
+  "movement_gate": {
+    "first": 6759,
+    "last": 6772,
+    "equal_to_inherited_fields": [
+      "world",
+      "level",
+      "mode",
+      "task",
+      "engine",
+      "xpage",
+      "x",
+      "xsub",
+      "speed",
+      "abs_speed",
+      "y",
+      "yhigh",
+      "yspeed",
+      "state",
+      "facing",
+      "moving",
+      "camera_page",
+      "camera_x",
+      "collision",
+      "side_timer",
+      "scroll",
+      "pointer",
+      "entrance",
+      "area_type",
+      "y_fraction",
+      "y_dummy",
+      "vertical_force",
+      "vertical_force_down",
+      "running_speed",
+      "running_timer"
+    ],
+    "integer_speed_frames": [
+      6773,
+      6774
+    ],
+    "desired_raw_speed": 40,
+    "note": "Compare force and intentionally changed saved input separately. A failed prediction is retained as evidence; do not suppress other useful states."
+  },
+  "screening": {
+    "frame": 6843,
+    "reference": {
+      "x": 558.9375,
+      "camera": 426,
+      "separation": 132.9375,
+      "speed": 40,
+      "y": 112,
+      "state": 0
+    },
+    "policy": "Measure X, separation, signed speed, contact and vertical geometry against the inherited full parent. Retain any strict fractional Pareto improvement in comparable viable geometry and distinct useful contact states separately. Prefix positives remain eligible for a separately defined repair even if the inherited later suffix fails."
+  },
+  "observer": {
+    "worker": "experiments/E026-collision-discovery/observe.lua",
+    "fields": 51,
+    "horizon": "Exact completed job through8000; no extra inputs or changed branch",
+    "historical_prefix_samples": 16,
+    "historical_prefix_fields": 37,
+    "terminal_ram_pairs": 10
+  },
+  "followup": "Stop after9 entries and exact observations. An earlier correct8-1 target earns full-route completion and independent original-start FCEUX/timing. A positive prefix with failed suffix earns a separately committed finite repair. No continuation or wider phase/contact grid is included.",
+  "source_anchors": {
+    "path": "external/smb1-disassembly/src/prg.asm",
+    "ranges": [
+      [
+        4735,
+        4802
+      ],
+      [
+        4910,
+        5048
+      ],
+      [
+        5058,
+        5135
+      ],
+      [
+        6487,
+        6537
+      ]
+    ]
+  },
+  "constraints": [
+    "No emulator runs before root review, commit and GO.",
+    "Only E042 files; root owns git, generated progress, FCEUX and promotion.",
+    "No parked late-roof investigation."
+  ]
+}

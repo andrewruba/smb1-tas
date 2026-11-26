@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "experiment": "E042",
+  "status": "defined_not_run",
+  "parent": {
+    "path": "experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-retimed.fm2",
+    "sha256": "d813704d3a11cb7390bf602802cd8e031aa4c0f646188796a4c1d7f54eb1215d"
+  },
+  "traced_parent": {
+    "path": "experiments/E017-acceleration-physics/camera/candidates/recovery-hop-top.fm2",
+    "sha256": "c71812bafcd5e79428c1da5ef6f301c6374dc77555b6d99aac7d2accf1d649f4",
+    "identical_original_start_bytes_through_frame": 6774
+  },
+  "branch_frame": 6758,
+  "end_frame": 8000,
+  "target": {
+    "0x075f": 7,
+    "0x075c": 0,
+    "0x0770": 1,
+    "0x0772": 3,
+    "0x000e": 8,
+    "0x074e": 1,
+    "0x0750": 48,
+    "0x0751": 0
+  },
+  "explicit_entries": 9,
+  "changed_entries": 8,
+  "unchanged_control": "k0",
+  "family": {
+    "k": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "first_frame": 6759,
+    "last_possible_edit_frame": 6766,
+    "operation": "Remove only Right from consecutive frames 6759 through 6758+k"
+  },
+  "inherited_inputs": {
+    "6759": "R.....BA",
+    "6760": "R.....B.",
+    "6761": "R.....B.",
+    "6762": "R.....B.",
+    "6763": "R.....BA",
+    "6764": "R.....B.",
+    "6765": "R.....B.",
+    "6766": "R.....B."
+  },
+  "source_pins": {
+    "experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-retimed.fm2": "d813704d3a11cb7390bf602802cd8e031aa4c0f646188796a4c1d7f54eb1215d",
+    "experiments/E017-acceleration-physics/camera/candidates/recovery-hop-top.fm2": "c71812bafcd5e79428c1da5ef6f301c6374dc77555b6d99aac7d2accf1d649f4",
+    "scripts/try_inputs.py": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+  },
+  "generator_sha256": "649a30369791a90bb091a870493841eac2366e4cc8e0f6e6955df02d91ee3cd1",
+  "config_sha256": "d80fdb1d115ef82e5f53e04fdace90430eb46cfacedc0444ed3a8b0f7e636a36",
+  "movies": [
+    {
+      "trial_id": "k0",
+      "k": 0,
+      "sha256": "d813704d3a11cb7390bf602802cd8e031aa4c0f646188796a4c1d7f54eb1215d",
+      "changed_frames": [],
+      "changed_input_rows": 0
+    },
+    {
+      "trial_id": "k1",
+      "k": 1,
+      "sha256": "a62137b05baf428b6d53974312eed95eec0d6964a846fb83d4117d9ae2c0c513",
+      "changed_frames": [
+        6759
+      ],
+      "changed_input_rows": 1
+    },
+    {
+      "trial_id": "k2",
+      "k": 2,
+      "sha256": "a97811768f4aadf82853b3242191d481136126906bc102764d7121e9d4f51a92",
+      "changed_frames": [
+        6759,
+        6760
+      ],
+      "changed_input_rows": 2
+    },
+    {
+      "trial_id": "k3",
+      "k": 3,
+      "sha256": "a66bc53b404b00c5a0e2cfffd40083caa48583b3703bf1c21f63fa3558dfb033",
+      "changed_frames": [
+        6759,
+        6760,
+        6761
+      ],
+      "changed_input_rows": 3
+    },
+    {
+      "trial_id": "k4",
+      "k": 4,
+      "sha256": "5180012047013ac0a9d1e030bd6bca15e51cdc68b8332070671e4a99b99d9701",
+      "changed_frames": [
+        6759,
+        6760,
+        6761,
+        6762
+      ],
+      "changed_input_rows": 4
+    },
+    {
+      "trial_id": "k5",
+      "k": 5,
+      "sha256": "54b344366ee6afecd356b6c940c1160f58906b320200a583b85c186e6bed99f3",
+      "changed_frames": [
+        6759,
+        6760,
+        6761,
+        6762,
+        6763
+      ],
+      "changed_input_rows": 5
+    },
+    {
+      "trial_id": "k6",
+      "k": 6,
+      "sha256": "93d64cddc2bc6adcf902221eb646a0af5070dde650f9488402099ca2a77b00ab",
+      "changed_frames": [
+        6759,
+        6760,
+        6761,
+        6762,
+        6763,
+        6764
+      ],
+      "changed_input_rows": 6
+    },
+    {
+      "trial_id": "k7",
+      "k": 7,
+      "sha256": "54ab330604e465606c9c17a7ef27ffa7003910b9afddabb7dd65d5c9f03013d4",
+      "changed_frames": [
+        6759,
+        6760,
+        6761,
+        6762,
+        6763,
+        6764,
+        6765
+      ],
+      "changed_input_rows": 7
+    },
+    {
+      "trial_id": "k8",
+      "k": 8,
+      "sha256": "6cc350af2f33e5b05feb2493121c32ded4c002058797b0f08883a90f0d3b9209",
+      "changed_frames": [
+        6759,
+        6760,
+        6761,
+        6762,
+        6763,
+        6764,
+        6765,
+        6766
+      ],
+      "changed_input_rows": 8
+    }
+  ],
+  "preservation": "Only the controller-one Right bit is removed on declared consecutive frames. Every other byte, including B/A/other directions, headers, commands, controller two, original-start prefix and inherited suffix, stays unchanged. No opposite-direction masks are normalized and no emulator is invoked."
+}

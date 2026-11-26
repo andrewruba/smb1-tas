@@ -19,7 +19,7 @@ See `evidence/pilot-summary.json`, `evidence/pilot-checkpoints.csv` and
 
 This is a verified local contact, not a route gain. The inherited next frames
 still eject left, ending6790 at X471 and6791 at X470. The195-entry continuation
-defined below tests how to retain this new state and turn it into passage.
+below restored a lower passage but found no competitive route state.
 
 ## Original six-entry definition
 
@@ -137,7 +137,7 @@ or new record is claimed by this definition.
 ## Bounded continuation, defined before execution
 
 From the exact verified `candidates/combined.fm2`, branch after6790 and end6843.
-No continuation trials have run. The three controls retain the inherited suffix,
+This definition was committed at `96f1341` before execution. The three controls retain the inherited suffix,
 with no edit, only Left6791, or only Left6792. The other192 entries are exactly:
 
 `2 Left times × 2 first-A times × 2 A holds × 2 A periods × 3 releases × 2 release styles × 2 first-jump directions`.
@@ -182,3 +182,53 @@ python3 experiments/E041-coin-force-facing/check_continuation.py
 python3 scripts/try_inputs.py --movie experiments/E041-coin-force-facing/candidates/combined.fm2 --config experiments/E041-coin-force-facing/continuation-config.json --out local/experiments/E041/continuation-001 --timeout 180
 python3 experiments/E041-coin-force-facing/continuation_observe.py --run local/experiments/E041/continuation-001 --out local/experiments/E041/continuation-observed-001
 ```
+
+The frozen checker applies to the definition checkout at `96f1341`. After the
+results update, `catalog_continuation.py` checks its historical README pin,
+unchanged executable dependencies, exact195 histories and saved evidence.
+
+## Continuation result: no gain within the defined histories
+
+All195 continuation entries and their unchanged observations completed.
+All196 full harness/observer terminal RAM pairs match, and the inherited6791
+sample matches all51 pilot fields. The additional BlockBounceTimer watch confirms
+the contact cadence. Total E041 input entries are201 across the two horizons;
+unchanged observer and FCEUX replays do not add input variations.
+
+The best policy uses Left6791, A6796 and6800, then RB6803. It lands6795 and6799,
+reproduces the solid-tile bonks, and begins ordinary lower-passage acceleration
+on6803. The left-probe boundary permits the release without another speed reset,
+but facing1 then produces ordinary grounded acceleration.
+
+| State at6843 | X | Camera | Separation | Speed | Geometry |
+| --- | ---: | ---: | ---: | ---: | --- |
+| E041 best progress | 529.5 | 402 | 127.5 | 38 | GroundedY176 |
+| E041 largest separation | 524.375 | 393 | 131.375 | 34 | GroundedY176 |
+| R000 | 534.625 | 402 | 132.625 | 40 | GroundedY176 |
+| E017 | 558.9375 | 426 | 132.9375 | 40 | GroundedY112 |
+
+All195 endpoints are groundedY176. None reaches full speed40 within the measured
+continuation, and none improves E017's combined progress/separation/speed.
+The best passage trails R000 by5.125px and E017 by29.4375px. Its exact complete
+movie is retained as `candidates/lower-passage.fm2`, a native diagnostic witness.
+That continuation has not been independently replayed in FCEUX or timed through
+the warp/finish; the original-start verification above applies to the short
+combined contact movie through6791.
+
+We also checked whether the omitted threshold recovery hop could recover the
+deficit. Across **all195 histories**,452 correct-room, normal-control grounded
+samples in36 histories have cached absolute speed>=25. Actual speed equals cached
+speed in every eligible sample;159 histories never reach this threshold. Granting
+free instant speed40 after each eligible sample gives the optimistic bound
+`X + 2.5 × (6843 − frame)`. Its maximum is536.625 from6829/X501.625/speed25,
+still22.3125px short of E017. This grants away all hop/setup and collision costs.
+It closes ordinary capped forward recovery from these observed states; it does
+not bound different earlier acceleration histories, new displacement contacts,
+or a later terrain route. No extra hop trials were added.
+
+The verified force/facing coupling and first brick contact remain useful
+mechanical evidence. The measured lower passage, solid-bonk cadence and bounded
+negative continuation are preserved in `evidence/continuation-summary.json`,
+`continuation-screening.csv`, `continuation-selected.csv` and
+`threshold-hop-bound.csv`. E041 is **no_gain**: no earlier correct next section
+or full-run saving was established, and no global impossibility is claimed.
