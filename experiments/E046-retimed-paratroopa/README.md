@@ -1,9 +1,15 @@
 # E046 — Retimed paratroopa launch
 
-Status: defined, not run. Parent: R000. Three explicit entries test a
-minimal plant-clearing jump, a fresh floor jump and a possible ascending
-paratroopa stomp that retains the rising gravity value. See the immutable
-[plan](plan.json) and [source audit](source-audit.md).
+Status: completed, no timing gain. Parent: R000. The two changed histories
+confirm an ascending paratroopa stomp that retains gravity40, after a short
+plant-clearing jump and fresh floor jump. Both lose horizontal speed at the
+next pipe on16099 and miss the correct-room target through16420. The no-op
+and automatic baseline reproduce room16354. These are native diagnostics;
+no new FCEUX replay, calibrated finish or record promotion is claimed.
+
+[Results and compact evidence](RESULTS.md) retain both complete input movies,
+contacts and bounded failures. The immutable [plan](plan.json) and
+[source audit](source-audit.md) distinguish pretrial predictions from results.
 
 The batch has an exact no-op, jump16036 held1 followed by jump16065 held32,
 and jump16037 held1 followed by jump16066 held32. Changed histories use RB
@@ -30,7 +36,7 @@ python3 experiments/E046-retimed-paratroopa/check_definition.py
 python3 scripts/try_inputs_v2.py --config experiments/E046-retimed-paratroopa/config.json --check
 ```
 
-Only after review, commit and GO:
+The reviewed definition was committed as `9e229ea` before this completed run:
 
 ```sh
 python3 scripts/try_inputs_v2.py --config experiments/E046-retimed-paratroopa/config.json --out local/experiments/E046/pilot-001

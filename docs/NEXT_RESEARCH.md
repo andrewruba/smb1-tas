@@ -23,6 +23,17 @@ machine fingerprints, persistent checkpoints, instruction-hook conformance and
 the geometry prerequisite checker remain future work. Native milestones do not
 replace original-start FCEUX or the displayed-finish promotion gate.
 
+[E046](../experiments/E046-retimed-paratroopa/README.md) is its first new
+gameplay pilot: two short plant-clearing jumps followed by fresh floor jumps
+confirm ascending paratroopa stomps on16069 with gravity40 retained. Both
+histories reach the next pipe too low and lose speed on16099; neither reaches
+the correct room by16420. The three explicit entries use four native episodes,
+one replay control and17,960 updates. Both full movies and contact evidence are
+retained, with no new FCEUX or finish claim. Source review rejected an earlier
+no-hop proposal before execution because it hits the Piranha Plant on16039.
+A new continuation needs a concrete way to improve the pipe approach; the
+stomp alone supplies no position lead or earlier support.
+
 ## New upstream stomp and higher pipe support
 
 [E044](../experiments/E044-upstream-paratroopa/README.md) tests a contact before
