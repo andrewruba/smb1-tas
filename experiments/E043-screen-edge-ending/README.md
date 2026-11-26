@@ -8,14 +8,16 @@ skipping the castle entry. The [2014 author explanation](https://tasvideos.org/4
 describes repeated block pushes that move Mario toward the right screen edge,
 followed by a marginal flagpole interaction. [MrWint’s mechanics explanation](https://tasvideos.org/5862S)
 connects screen wrap and a subsequent block collision with ending the castle-walk phase.
-These are attributed source claims, not observations of the donor in this project.
+The published 21-frame comparison belongs to the walkathon category. The donor's
+mechanism is now independently observed below; its saving has not transferred.
 
 This first stage replays the donor without changing its inputs. It measures the
 cost of building separation, the flag interaction, the actual ending trajectory,
 and the next 4-2 control state. R000 is a separate unchanged benchmark. A useful
 result is a reproducible, specific controller mechanism and its actual setup
-states; there is no transfer or time-saving claim. The relevant frame-rule deficit
-for a transferred setup remains unmeasured.
+states; there is no time-saving claim. For R000's same ending/loading path, the
+earlier timer-arm threshold is5914, nine frames before5923. A transferred setup
+must satisfy its actual ending, clock and loading gates.
 
 ## Original movie and bounds
 
@@ -133,3 +135,19 @@ pre-outcome README; the catalog explicitly validates the preserved copy instead.
 The adapter/prefix checks retain their separately pinned files. A running-route
 transfer still needs an affordable measured setup and an earlier next-section
 boundary; no such saving is claimed by this observation stage.
+
+## Four running-pipe contact trials
+
+The separately committed [running-pipe pilot](running-pipe/RESULTS.md) completed
+four fixed controller histories, including an unchanged R000 control. The4808
+launch reaches the predicted interior landing at4831: X2111.375/Y128, camera1993,
+separation118.375. Its subsequent corrections reach4841 atX2121.375 with
+separation128.375, gaining16.3125px of separation while losing26.6875px of
+progress against R000. The fixed recovery dies to the descending plant at4858.
+The adjacent launch controls stay outside the pipe.
+
+The selected full movie preserves this native-observed setup and failed exit.
+All515 full snapshots,26,265 watched values, historical R000 comparisons and
+restoration controls pass. These are four new fixed entries (three changed
+movies), separate from the unchanged source observations above. No changed-movie
+FCEUX check, recovery expansion or faster completed section is claimed.
