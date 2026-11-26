@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "E048",
   "title": "Observe collision phase after a tied 8-1 entry",
-  "status": "planned",
+  "status": "active",
   "baseline_record": "R000",
   "created_at": "2026-11-26",
-  "summary": "Defined three unchanged original-start FCEUX observations through 8050, with full RAM on 7932–8050 and read-only initialization/collision hooks. Test whether the retained internal-counter phase explains the failed tied-entry continuation. Zero new input histories; no execution or timing gain yet.",
+  "summary": "The first unchanged R000 observation failed a Lua startup/frame-counter assumption before recording the planned window. Failed evidence preserved; a separately defined observer calibration precedes further collision-phase observations. Zero new input histories or verified timing gains.",
   "record_ids": []
 }

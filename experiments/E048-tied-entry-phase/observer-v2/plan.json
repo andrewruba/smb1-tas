@@ -1,0 +1,167 @@
+{
+  "id": "E048",
+  "movies": [
+    {
+      "id": "r000",
+      "path": "movies/reference/happylee-smb-warps-1715M.fm2",
+      "sha256": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+      "reference_trace": "local/experiments/E001/calibration-001/baseline-a/trace.csv",
+      "reference_trace_sha256": "246a944d4053bf040c174ee5ddcfb4c272f45ea528cc734aa757b742b1097201"
+    },
+    {
+      "id": "failed-splice",
+      "path": "experiments/E042-top-clip-force-phase/finish/candidates/k2-complete.fm2",
+      "sha256": "d2c38490696bedf91f4cb9fc4149c72bec68a7791a8fa184ec731cfbbade0701",
+      "reference_trace": "local/experiments/E042/fceux-spliced-finish-001/trace.csv",
+      "reference_trace_sha256": "6b4532f0cc678b2988c85607f1c9f47c4195db032b8865b0c6e6b0d76bf6e990"
+    },
+    {
+      "id": "verified-suffix",
+      "path": "experiments/E042-top-clip-force-phase/finish2/candidates/k2-verified-warp-suffix.fm2",
+      "sha256": "7d9fcab9617ceb8606811c228c6433f7c6ecda11c69acc0c9483edb46c2b9abf",
+      "reference_trace": "local/experiments/E042/fceux-local-suffix-finish-001/trace.csv",
+      "reference_trace_sha256": "50381e3040597f4b7dd40f1ca178c1ebb5e11ccd284b1473cc8348186ea57efe"
+    }
+  ],
+  "runtime": {
+    "binary": "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+    "binary_sha256": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+    "rom": "roms/Super Mario Bros. (Japan, USA).nes",
+    "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "settings": {
+      "SDL.PAL": 0,
+      "SDL.NewPPU": 0
+    },
+    "timeout_seconds": 180
+  },
+  "reference_fields": {
+    "world": "0x075f",
+    "level": "0x075c",
+    "mode": "0x0770",
+    "task": "0x0772",
+    "engine": "0x000e",
+    "area_type": "0x074e",
+    "area_pointer": "0x0750",
+    "entrance_page": "0x0751",
+    "x_page": "0x006d",
+    "x": "0x0086",
+    "x_sub": "0x0400",
+    "x_speed": "0x0057",
+    "x_force": "0x0705",
+    "y": "0x00ce",
+    "camera_page": "0x071a",
+    "camera_x": "0x071c",
+    "interval": "0x077f",
+    "end_timer": "0x07a1",
+    "saved_pad": "0x06fc"
+  },
+  "target": {
+    "0x075f": 7,
+    "0x075c": 0,
+    "0x0770": 1,
+    "0x0772": 3,
+    "0x000e": 8,
+    "0x074e": 1,
+    "0x0750": 48,
+    "0x0751": 0
+  },
+  "predictions": {
+    "collision_frames": {
+      "r000": 8027,
+      "failed-splice": 8026,
+      "verified-suffix": 8027
+    },
+    "status": "source-supported hypothesis; not asserted by runtime validation"
+  },
+  "version": 2,
+  "kind": "callback-owned unchanged-movie observation with prerequisite calibration",
+  "bounds": {
+    "calibration_frames": 32,
+    "observation_replays": 3,
+    "observation_frames_each": 8050,
+    "total_actual_completed_frames": 24182,
+    "full_ram_snapshots": 485,
+    "new_input_histories": 0,
+    "extra_yields_per_run": 8,
+    "bootstrap_after_callbacks_per_run": 2,
+    "hook_events_per_run": 2048
+  },
+  "trace_windows": {
+    "calibration": [
+      [
+        1,
+        32
+      ]
+    ],
+    "observation": [
+      [
+        1,
+        32
+      ],
+      [
+        7932,
+        8050
+      ]
+    ]
+  },
+  "hook_windows": {
+    "calibration": {
+      "initialization": [
+        1,
+        32
+      ],
+      "collision": null
+    },
+    "observation": {
+      "initialization": [
+        7650,
+        7800
+      ],
+      "collision": [
+        8020,
+        8040
+      ]
+    }
+  },
+  "hook_ownership": "Before-callback ordinal; canonical frame assigned by its completed after callback. Raw counters recorded; no fixed offset assumed.",
+  "diagnostic_row_bound": "6 * completed-frame limit + 2048",
+  "failure": "Protected non-yielding callbacks request exit; launcher monitors failure/Lua-error log and terminates. Preserve partial output; completed count unverified on failure.",
+  "stop": "Calibration must pass and root must release stage2. Exactly three unchanged8050-frame observations; no retries/newinputs/repairs authorized.",
+  "hooks": [
+    {
+      "address": "8fe4",
+      "site": "initialize_before",
+      "opcode": "a0 4b"
+    },
+    {
+      "address": "8fe9",
+      "site": "initialize_after_clear",
+      "opcode": "a2 21"
+    },
+    {
+      "address": "d853",
+      "site": "collision_entry",
+      "opcode": "a5 09"
+    },
+    {
+      "address": "d858",
+      "site": "collision_parity_pass",
+      "opcode": "20 41 dc"
+    },
+    {
+      "address": "d969",
+      "site": "stomp_entry",
+      "opcode": "b5 16"
+    },
+    {
+      "address": "d9f1",
+      "site": "bounce_before",
+      "opcode": "a9 fc"
+    },
+    {
+      "address": "d9f5",
+      "site": "bounce_after",
+      "opcode": "60"
+    }
+  ]
+}

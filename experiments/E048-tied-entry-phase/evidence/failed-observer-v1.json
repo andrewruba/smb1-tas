@@ -1,0 +1,37 @@
+{
+  "id": "E048",
+  "observer_version": 1,
+  "status": "failed",
+  "run_path": "local/experiments/E048/r000-001",
+  "run_json_sha256": "5e8092ea9e2dbda2486566a8026bae15610718df2f2121fc33fceb690c355e19",
+  "source": {
+    "commit": "0746b67f43f7378cba16dc0be9177323e10c930f",
+    "dirty": false
+  },
+  "hashes_sha256": {
+    "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+    "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+    "driver": "ae3c4ec8f4bbea69a45edd6daea24f8caec6db7c19bd928e57a8d841264f0cff",
+    "worker": "ab7544a9e717cb100871de9a59c3c493c85e8e0175ee802b9fe52292c22fe474",
+    "checker": "a53c51c47b99d5393cba66456322122f0354cc5fa6ba480e3d9603912c49c3a5",
+    "plan": "5bec13cedfb9cb8bc30498802850f9103cb034c80c0ed038351946aa40e1b2eb",
+    "definition": "5a2ccbb45bf1d6b5b2d944e503250e8ca9538c895b4e63817b498b19eb0d9f3d"
+  },
+  "outputs_sha256": {
+    "run.log": "376baceb9435ac23e84238664a54c20caaccea6dd1d3542f537a79d63c32158a",
+    "trace.csv": "b5c5008ba5bf0ca8d5eeee56e2e36918baab26230d992f1b0d05ef9b2ba53f5c",
+    "hooks.csv": "7ba9a049bb94276fca4401998e2671e50c993567d7f58523ddbd08a759821f34"
+  },
+  "lua_errors": [
+    "Lua thread bombed out: ...b1-tas/experiments/E048-tied-entry-phase/observe.lua:56: Post-advance counter",
+    "Lua thread bombed out: ...b1-tas/experiments/E048-tied-entry-phase/observe.lua:38: After-callback/frame-advance alignment"
+  ],
+  "trace_rows": 0,
+  "hook_rows": 0,
+  "complete_marker_present": false,
+  "actual_completed_game_frames": null,
+  "termination": "Python subprocess timeout at180seconds; child terminated; exit1",
+  "new_input_histories": 0,
+  "interpretation": "Observer startup assertion failed; the continued playback before timeout was not measured. No collision-phase or timing result."
+}

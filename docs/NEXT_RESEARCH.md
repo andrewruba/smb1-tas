@@ -110,6 +110,11 @@ from below the floor; it does not support the rejected upper-probe idea. The
 submitted whole route is slower than R000. Inspecting its unchanged input movie
 and measuring the 1-1 setup cost is a future source of concrete geometry, not a
 claimed transferable gain or locally verified result. No donor replay has run.
+The primary-page follow-up identifies the [official input download](https://tasvideos.org/10643S?handler=Download)
+and matching ROM SHA1, but the file was not retrieved. The page gives generic
+FFPG prerequisites without the exact 1-1 setup or its acquisition cost. Preserve
+this as an external lead; a locally attributed input movie and measured route
+cost are still required before defining a transfer experiment.
 
 ## New upstream stomp and higher pipe support
 

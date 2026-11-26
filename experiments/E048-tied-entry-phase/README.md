@@ -3,10 +3,34 @@
 This is a defined observational experiment, not an input search. Replay exactly
 three existing complete movies from their original starts in pinned FCEUX:
 R000, E042's failed R000-suffix splice, and E042's verified local-warp-suffix tie.
-No inputs are changed and no emulator has run under this definition yet. Root
-owns review, the definition commit, authorization and serialized launches.
+No inputs are changed. The first launch failed in the observer before collecting
+the planned snapshots; see the preserved failure below. Root owns review,
+the definition commit, authorization and serialized launches.
 This README and `experiment.json` are mutable outcome documents; the frozen
 execution contract is `plan.json`, and outcome edits do not change its pins.
+
+## First observer failure — no collision measurements
+
+The original R000 launch from clean commit `0746b67` failed its post-advance
+counter assertion, followed by its callback-alignment assertion. Its CSVs contain
+headers only; neither the initialization nor collision window was measured.
+The launcher timed out after 180 seconds and terminated its child process.
+`local/experiments/E048/r000-001/` preserves the failed manifest and log. The other
+two original launches were not attempted.
+
+The worker incorrectly equated Lua `frameadvance()` returns with completed game
+frames. [The calibrated timing notes](../../docs/TIMING.md) already document the
+possible initial frame-0 return. The original worker, plan and definition pins
+remain unchanged. A separately defined observer revision must first measure
+startup/callback alignment, then validate snapshots against the archived traces.
+No gameplay result or timing saving follows from this failed instrumentation.
+
+The separately pinned [observer v2](observer-v2/README.md) begins with a 32-frame
+unchanged startup calibration. Only a passing calibration permits its three
+8050-frame observations. Frames come from paired callbacks; Lua yield counts
+are diagnostic. Each full observation also repeats the 32 startup snapshots,
+for 485 full-RAM snapshots and 24,182 completed movie frames across the four runs.
+The original contract below is preserved as history, not the current launcher.
 
 ## Question and existing evidence
 
@@ -31,7 +55,7 @@ failed splice may test the first collision at 8026 instead of 8027. That is a
 prediction to calibrate with actual hooks, not an asserted result or a timing
 gain. Equal RNG/interval values do not imply equal collision phase.
 
-## Exact observation bounds
+## Original observation bounds
 
 - Three unchanged movies; 8050 frame advances each, **24150 total**. No resets
   beyond each movie's original command row and no branch-state injection.
@@ -49,7 +73,7 @@ and canonical original-start FCEUX instruction hooks are the question. The
 launcher follows the established E044/measurement pattern, with NTSC and the
 original PPU, a fresh per-run configuration and the exact pinned movie.
 
-## Alignment, controls and interpretation
+## Original alignment checks (superseded)
 
 The worker requires emulator counter zero at startup. It owns a numbered
 `frameadvance` loop and checks both before/after counters, all 8050 after-frame
@@ -77,7 +101,7 @@ agreement is not full-machine equivalence, and no RAM-equivalence pruning is
 introduced. This short observation neither measures a full finish nor awards a
 record. Any new controller repair requires a separate finite definition.
 
-## Commands after review, commit and authorization
+## Original commands (superseded; use observer v2)
 
 ```sh
 python3 experiments/E048-tied-entry-phase/check_definition.py
