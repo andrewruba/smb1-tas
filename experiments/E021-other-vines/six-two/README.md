@@ -1,0 +1,49 @@
+# E021 — 6-2 vine across two pipes
+
+## Established reference and initial plan
+
+Parent record is R000; the separate research parent is HappyLee and Mars608's
+original-start warpless movie #3728M, retained at
+`local/experiments/E021/reference/happylee-mars608-warpless-3728M.fm2`, SHA256
+`a9a3403b639cd30bd06d721ebb44449555ac64f979d95b3ce1c77642bc4ba423`.
+The authors already report the 6-2 L+D+R vine technique; this is not a novelty
+claim. Its unchanged native replay reaches 6-2 at 42221 and 6-3 at 44322.
+At this point Mario is big/fire (size0/status2), not E020's small Mario.
+
+The reference activates the vine at 42747. It attaches on 42810 at X1289/Y43,
+facing1, camera1191, ClimbSideTimer24. Down on 42811 clears that timer and moves
+to Y44. L+D+R on 42812 places Mario at X1434/Y46/facing0, camera1193; the next
+frame remains X1434 while camera reaches1195. The screen clamp therefore does
+not undo the observed reference placement. This is the existing published
+controller sequence, not a new input-search result.
+
+The verified source has a vine at X1296/Y80, followed by pipes X1344–1375/top176
+and X1392–1423/top112. Facing0 gives X1434, beyond both; facing3 gives X1295.
+The pointer is nonzero, so no E019-style page rewrite is expected. The flag is
+at X3456, far beyond either target. Read-only collision/landing observations and
+independent FCEUX replay are required before a stronger obstacle/ending claim.
+
+## Contact-mask family, before trials
+
+Use E021's committed native observer, original parent above, branch42810,
+horizon44400. Replace exactly one controller1 row at42811,42812, or42813 with
+each of the64 R/L/D/U/B/A combinations (Start/Select released), preserving the
+original suffix, reset and controller2. Add an explicit inherited noop:193
+entries. Direct/restored baseline controls are additional. Commit this definition
+before execution. The first family changes the setup/trigger/detachment rows
+and includes all opposite-direction combinations without normalization.
+
+Record per-frame direction, camera, height, placement, actual landing/survival,
+end routine, and first correct 6-3 readiness: world5/level2, mode1/task3/engine8,
+area type1, destination45, entrance0. Compare to44322, including all subsequent
+movement and ending costs. A failing inherited suffix is not proof that the
+changed setup cannot be repaired. Per-vine ceiling4096 explicit entries, with
+later height/camera/continuation families defined and committed before trials.
+No R000 improvement can be inferred from a local warpless comparison alone.
+
+Reproduce with fresh output paths:
+
+```sh
+python3 experiments/E021-other-vines/six-two/generate.py contact --out local/experiments/E021/six-two-contact.json
+python3 experiments/E021-other-vines/native/run.py --config local/experiments/E021/six-two-contact.json --movie local/experiments/E021/reference/happylee-mars608-warpless-3728M.fm2 --out local/experiments/E021/six-two-contact-001
+```

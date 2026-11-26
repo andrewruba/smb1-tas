@@ -1,0 +1,46 @@
+# E021 — 3-1 vine and staircase
+
+Parent record R000; research setup parent is the unchanged published warpless
+movie at `local/experiments/E021/reference/happylee-mars608-warpless-3728M.fm2`,
+SHA256 `a9a3403b639cd30bd06d721ebb44449555ac64f979d95b3ce1c77642bc4ba423`.
+Its legitimate original-start native replay first reaches 3-1 control at17237.
+At18104 it activates the vine atX2096/Y80 while Mario isX2102/Y76, big/fire,
+with rightward speed40. It never attaches before scrolling the vine away.
+
+## Source hypothesis and objective
+
+Facing0 placement predicts X2234, same page8, from vine column3. This can
+cross the remaining part of the gap2048–2111 and reach the staircase2176–2271.
+The six step tops areY192,176,160,144,128,112; X2234 lies within the staircase.
+The actual flag isX3200, so this calculated placement cannot directly touch it.
+A straightforward camera range1995–2087 keeps the target within camera+239
+and passes the facing override at sourceX2103. These are source hypotheses,
+not replayed obstacle claims. Read `SOURCE.md` for decoding and constraints.
+
+First create an attachment with the vine still alive; then vary facing, camera,
+height and continuation. A useful result requires persistent placement, actual
+landing/obstacle passage and a correct later playable event. R000 does not
+visit3-1; local warpless gains alone do not improve its warps category.
+
+## Approach family, before execution
+
+Branch18104/end18500, from the research parent. One inherited noop and20
+variants: Right+B for delay0/8/16/24 frames, then Left+B for16/24/32/40/48
+frames, then neutral through18500. Exact windows begin at18105; no jump,
+Up/Down, Start or Select is inserted. This tests reversal/grounding, camera
+progress and vine survival before an adaptive jump family. The unchanged noop
+and restored direct baseline are controls, not successful setups by definition.
+
+21 explicit entries count toward this arm's4096 ceiling. Use the unchanged
+E021 native observer because the shared harness lacks detailed vine/player/
+camera evidence. No game RAM/ROM writes. All inherited commands and controller2
+rows stay intact; simultaneous directions will remain allowed in later families.
+Root commits this plan and generator before running the family. Generate:
+
+```sh
+python3 experiments/E021-other-vines/three-one/generate.py approach --out local/experiments/E021/three-one-approach.json
+python3 experiments/E021-other-vines/native/run.py --config local/experiments/E021/three-one-approach.json --movie local/experiments/E021/reference/happylee-mars608-warpless-3728M.fm2 --out local/experiments/E021/three-one-approach-001
+```
+
+No changed-controller trials have run at this plan stage. Further families
+require exact parents, bounds and a separate plan commit before execution.

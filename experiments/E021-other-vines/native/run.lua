@@ -8,6 +8,8 @@ local function ram()local b={};for i=0,2047 do b[#b+1]=string.char(r(i)) end;ret
 local function step(n,mask)local row=j.inputs[n] or {0,0,0};if row[1]==1 then emu.softreset() elseif row[1]==2 then emu.poweron() end;joypad.set(1,mask==nil and row[2] or mask);joypad.set(2,row[3]);emu.frameadvance()end
 emu.loadrom(j.rom);for n=1,j.branch_frame do step(n) end
 local s=savestate.create();savestate.save(s);local branchram=ram();local counter=emu.framecount()
+local snapshot=assert(io.open(j.out..'/branch-ram.hex','w'));snapshot:write(branchram:gsub('.',function(b)return string.format('%02x',b:byte())end)..'\n');snapshot:close()
+gui.savescreenshotas(j.out..'/branch.png')
 local trace=assert(io.open(j.out..'/trace.csv','w'));trace:write('id,frame');for _,f in ipairs(fields) do trace:write(','..f[1]) end;trace:write('\n')
 local results=assert(io.open(j.out..'/results.csv','w'));results:write('id,first_vine,first_attach,first_large_page,max_page,ram_sha_placeholder,ram_hex\n')
 local function run(t,restore,log)
