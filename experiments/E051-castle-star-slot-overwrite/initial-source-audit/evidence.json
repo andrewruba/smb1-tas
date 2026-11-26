@@ -1,0 +1,1099 @@
+{
+  "kind": "source and retained-observation audit; zero new controller histories or replays",
+  "source_hashes": {
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164",
+    "external/smb1-disassembly/src/levels/objects.asm": "b9fbea0d03404a66977e3f4f400db56e48ece23f104da5e5d383683573b3198b",
+    "external/smb1-disassembly/src/levels/enemies.asm": "6757f4541c62467555302e26135faad42ef2ecc4ae6a267b29ad20c52615efe2",
+    "external/smb1-disassembly/src/music-engine.asm": "088719007d2de968910a1031c61732423539a7ebf355fd57b729abe9900e5ecf",
+    "local/experiments/E025/fresh-r000-001/trace.csv": "558082d7de5a2e64159893bd3df96615c9a5f66593e85c964a45489f894a919c",
+    "experiments/E048-tied-entry-phase/flag-entry-phase-audit.md": "2c61bbb9a4202f943078d01b19dd59fc789b9789c0f9fb16f337ee8a7c5cb492",
+    "experiments/E043-screen-edge-ending/followup-source.md": "e1b43bbb3211f60ac946145de272841c51745c8a745fe2c3d76eff68544c6ef0",
+    "experiments/E032-water-prefix-bound/exit-timer-audit.md": "9f30fd57a3dd8678f36f2e72c3cc6863e44764c5b669cbd3fe85203c8c3f7e90",
+    "experiments/E049-enemy-assisted-endings/damage-source-review/README.md": "5966db5ef2c503bf4b1f81df2e915f6428555df0e7d09324352533d432b63bba"
+  },
+  "named_timer_references": {
+    "IntervalTimerControl": [
+      {
+        "line": 128,
+        "label": "DecTimers",
+        "instruction": "DEC IntervalTimerControl"
+      },
+      {
+        "line": 131,
+        "label": "DecTimers",
+        "instruction": "STA IntervalTimerControl"
+      },
+      {
+        "line": 4123,
+        "label": "ProcELoop",
+        "instruction": "LDA IntervalTimerControl"
+      }
+    ],
+    "TimerControl": [
+      {
+        "line": 122,
+        "label": "InitBuffer",
+        "instruction": "LDA TimerControl"
+      },
+      {
+        "line": 124,
+        "label": "InitBuffer",
+        "instruction": "DEC TimerControl"
+      },
+      {
+        "line": 2496,
+        "label": "ContinueGame",
+        "instruction": "STA TimerControl"
+      },
+      {
+        "line": 4549,
+        "label": "PlayerChangeSize",
+        "instruction": "LDA TimerControl"
+      },
+      {
+        "line": 4563,
+        "label": "PlayerInjuryBlink",
+        "instruction": "LDA TimerControl"
+      },
+      {
+        "line": 4587,
+        "label": "PlayerDeath",
+        "instruction": "LDA TimerControl"
+      },
+      {
+        "line": 4594,
+        "label": "DonePlayerTask",
+        "instruction": "STA TimerControl"
+      },
+      {
+        "line": 4601,
+        "label": "PlayerFireFlower",
+        "instruction": "LDA TimerControl"
+      },
+      {
+        "line": 5379,
+        "label": "ProcessWhirlpools",
+        "instruction": "LDA TimerControl"
+      },
+      {
+        "line": 5521,
+        "label": "JumpspringHandler",
+        "instruction": "LDA TimerControl"
+      },
+      {
+        "line": 5688,
+        "label": "FireCannon",
+        "instruction": "LDA TimerControl"
+      },
+      {
+        "line": 5731,
+        "label": "BulletBillHandler",
+        "instruction": "LDA TimerControl"
+      },
+      {
+        "line": 5817,
+        "label": "ProcHammerObj",
+        "instruction": "LDA TimerControl"
+      },
+      {
+        "line": 6094,
+        "label": "PowerUpObjHandler",
+        "instruction": "LDA TimerControl"
+      },
+      {
+        "line": 6542,
+        "label": "MovePlayerVertically",
+        "instruction": "LDA TimerControl"
+      },
+      {
+        "line": 8110,
+        "label": "RunNormalEnemies",
+        "instruction": "LDY TimerControl"
+      },
+      {
+        "line": 8182,
+        "label": "RunLargePlatform",
+        "instruction": "LDA TimerControl"
+      },
+      {
+        "line": 8773,
+        "label": "ProcFirebar",
+        "instruction": "LDA TimerControl"
+      },
+      {
+        "line": 8882,
+        "label": "FirebarCollision",
+        "instruction": "ORA TimerControl"
+      },
+      {
+        "line": 9264,
+        "label": "BowserControl",
+        "instruction": "LDA TimerControl"
+      },
+      {
+        "line": 9452,
+        "label": "ProcBowserFlame",
+        "instruction": "LDA TimerControl"
+      },
+      {
+        "line": 9758,
+        "label": "RiseFallPiranhaPlant",
+        "instruction": "LDA TimerControl"
+      },
+      {
+        "line": 10144,
+        "label": "MoveLiftPlatforms",
+        "instruction": "LDA TimerControl"
+      },
+      {
+        "line": 10379,
+        "label": "PlayerHammerCollision",
+        "instruction": "LDA TimerControl"
+      },
+      {
+        "line": 10603,
+        "label": "SetPRout",
+        "instruction": "STY TimerControl"
+      },
+      {
+        "line": 10904,
+        "label": "LargePlatformCollision",
+        "instruction": "LDA TimerControl"
+      },
+      {
+        "line": 10937,
+        "label": "SmallPlatformCollision",
+        "instruction": "LDA TimerControl"
+      },
+      {
+        "line": 12476,
+        "label": "DrawHammer",
+        "instruction": "LDA TimerControl"
+      },
+      {
+        "line": 12990,
+        "label": "GmbaAnim",
+        "instruction": "ORA TimerControl"
+      },
+      {
+        "line": 13157,
+        "label": "CheckAnimationStop",
+        "instruction": "ORA TimerControl"
+      }
+    ],
+    "ScreenTimer": [
+      {
+        "line": 974,
+        "label": "GameOverInter",
+        "instruction": "STA ScreenTimer"
+      },
+      {
+        "line": 1211,
+        "label": "ResetSpritesAndScreenTimer",
+        "instruction": "LDA ScreenTimer"
+      },
+      {
+        "line": 1217,
+        "label": "ResetScreenTimer",
+        "instruction": "STA ScreenTimer"
+      },
+      {
+        "line": 2474,
+        "label": "RunGameOver",
+        "instruction": "LDA ScreenTimer"
+      },
+      {
+        "line": 2486,
+        "label": "TerminateGame",
+        "instruction": "STA ScreenTimer"
+      }
+    ],
+    "WorldEndTimer": [
+      {
+        "line": 613,
+        "label": "SetEndTimer",
+        "instruction": "STA WorldEndTimer"
+      },
+      {
+        "line": 622,
+        "label": "PlayerEndWorld",
+        "instruction": "LDA WorldEndTimer"
+      }
+    ],
+    "EnemyIntervalTimer": [
+      {
+        "line": 7127,
+        "label": "InitPodoboo",
+        "instruction": "STA EnemyIntervalTimer,x"
+      },
+      {
+        "line": 7174,
+        "label": "InitHammerBro",
+        "instruction": "STA EnemyIntervalTimer,x"
+      },
+      {
+        "line": 8214,
+        "label": "EraseEnemyObject",
+        "instruction": "STA EnemyIntervalTimer,x"
+      },
+      {
+        "line": 8223,
+        "label": "MovePodoboo",
+        "instruction": "LDA EnemyIntervalTimer,x"
+      },
+      {
+        "line": 8231,
+        "label": "MovePodoboo",
+        "instruction": "STA EnemyIntervalTimer,x"
+      },
+      {
+        "line": 8328,
+        "label": "Shimmy",
+        "instruction": "LDA EnemyIntervalTimer,x"
+      },
+      {
+        "line": 8386,
+        "label": "ReviveStunned",
+        "instruction": "LDA EnemyIntervalTimer,x"
+      },
+      {
+        "line": 8614,
+        "label": "SlowSwim",
+        "instruction": "STA EnemyIntervalTimer,x"
+      },
+      {
+        "line": 8619,
+        "label": "ChkForFloatdown",
+        "instruction": "LDA EnemyIntervalTimer,x"
+      },
+      {
+        "line": 9698,
+        "label": "DrawFlagSetTimer",
+        "instruction": "STA EnemyIntervalTimer,x"
+      },
+      {
+        "line": 9706,
+        "label": "DelayToAreaEnd",
+        "instruction": "LDA EnemyIntervalTimer,x"
+      },
+      {
+        "line": 10546,
+        "label": "HandlePECollisions",
+        "instruction": "LDY EnemyIntervalTimer,x"
+      },
+      {
+        "line": 10694,
+        "label": "HandleStompedShellE",
+        "instruction": "STA EnemyIntervalTimer,x"
+      },
+      {
+        "line": 11774,
+        "label": "SetForStn",
+        "instruction": "STA EnemyIntervalTimer,x"
+      },
+      {
+        "line": 13115,
+        "label": "CheckForBloober",
+        "instruction": "LDA EnemyIntervalTimer,y"
+      }
+    ],
+    "ChangeAreaTimer": [
+      {
+        "line": 4306,
+        "label": "IntroEntr",
+        "instruction": "DEC ChangeAreaTimer"
+      },
+      {
+        "line": 4521,
+        "label": "ChgAreaPipe",
+        "instruction": "DEC ChangeAreaTimer"
+      },
+      {
+        "line": 11315,
+        "label": "SetCATmr",
+        "instruction": "STA ChangeAreaTimer"
+      },
+      {
+        "line": 11508,
+        "label": "HandlePipeEntry",
+        "instruction": "STA ChangeAreaTimer"
+      }
+    ],
+    "GameTimerCtrlTimer": [
+      {
+        "line": 5325,
+        "label": "RunGameTimer",
+        "instruction": "LDA GameTimerCtrlTimer"
+      },
+      {
+        "line": 5341,
+        "label": "ResGTCtrl",
+        "instruction": "STA GameTimerCtrlTimer"
+      }
+    ],
+    "StarFlagTaskControl": [
+      {
+        "line": 4670,
+        "label": "ChkStop",
+        "instruction": "LDA StarFlagTaskControl"
+      },
+      {
+        "line": 4672,
+        "label": "ChkStop",
+        "instruction": "INC StarFlagTaskControl"
+      },
+      {
+        "line": 4677,
+        "label": "RdyNextA",
+        "instruction": "LDA StarFlagTaskControl"
+      },
+      {
+        "line": 9590,
+        "label": "RunStarFlagObj",
+        "instruction": "LDA StarFlagTaskControl"
+      },
+      {
+        "line": 9618,
+        "label": "IncrementSFTask1",
+        "instruction": "INC StarFlagTaskControl"
+      },
+      {
+        "line": 9701,
+        "label": "IncrementSFTask2",
+        "instruction": "INC StarFlagTaskControl"
+      }
+    ],
+    "DisableIntermediate": [
+      {
+        "line": 961,
+        "label": "DisplayIntermediate",
+        "instruction": "LDA DisableIntermediate"
+      },
+      {
+        "line": 2215,
+        "label": "ClearVRLoop",
+        "instruction": "STA DisableIntermediate"
+      },
+      {
+        "line": 4308,
+        "label": "IntroEntr",
+        "instruction": "INC DisableIntermediate"
+      }
+    ],
+    "AltEntranceControl": [
+      {
+        "line": 956,
+        "label": "DisplayIntermediate",
+        "instruction": "LDA AltEntranceControl"
+      },
+      {
+        "line": 2145,
+        "label": "ClrTimersLoop",
+        "instruction": "LDY AltEntranceControl"
+      },
+      {
+        "line": 2284,
+        "label": "GetAreaMusic",
+        "instruction": "LDA AltEntranceControl"
+      },
+      {
+        "line": 2343,
+        "label": "ChkStPos",
+        "instruction": "LDY AltEntranceControl"
+      },
+      {
+        "line": 2351,
+        "label": "SetStPos",
+        "instruction": "LDA PlayerStarting_Y_Pos,x"
+      },
+      {
+        "line": 4287,
+        "label": "PlayerEntrance",
+        "instruction": "LDA AltEntranceControl"
+      },
+      {
+        "line": 4345,
+        "label": "PlayerRdy",
+        "instruction": "STA AltEntranceControl"
+      },
+      {
+        "line": 4471,
+        "label": "CloudExit",
+        "instruction": "INC AltEntranceControl"
+      },
+      {
+        "line": 4490,
+        "label": "SetEntr",
+        "instruction": "STA AltEntranceControl"
+      },
+      {
+        "line": 4523,
+        "label": "ChgAreaPipe",
+        "instruction": "STY AltEntranceControl"
+      },
+      {
+        "line": 11541,
+        "label": "GetWNum",
+        "instruction": "STA AltEntranceControl"
+      }
+    ]
+  },
+  "object_stream_inventory": [
+    {
+      "area": "L_CastleArea1",
+      "castle_records": [],
+      "loop_records": []
+    },
+    {
+      "area": "L_CastleArea2",
+      "castle_records": [],
+      "loop_records": [
+        {
+          "offset": 52,
+          "line": 26,
+          "page": 4
+        },
+        {
+          "offset": 96,
+          "line": 30,
+          "page": 8
+        }
+      ]
+    },
+    {
+      "area": "L_CastleArea3",
+      "castle_records": [],
+      "loop_records": []
+    },
+    {
+      "area": "L_CastleArea4",
+      "castle_records": [],
+      "loop_records": []
+    },
+    {
+      "area": "L_CastleArea5",
+      "castle_records": [],
+      "loop_records": [
+        {
+          "offset": 32,
+          "line": 75,
+          "page": 3
+        },
+        {
+          "offset": 36,
+          "line": 75,
+          "page": 4
+        },
+        {
+          "offset": 46,
+          "line": 76,
+          "page": 5
+        },
+        {
+          "offset": 80,
+          "line": 79,
+          "page": 7
+        },
+        {
+          "offset": 96,
+          "line": 81,
+          "page": 8
+        },
+        {
+          "offset": 100,
+          "line": 81,
+          "page": 9
+        }
+      ]
+    },
+    {
+      "area": "L_CastleArea6",
+      "castle_records": [],
+      "loop_records": [
+        {
+          "offset": 20,
+          "line": 92,
+          "page": 3
+        },
+        {
+          "offset": 44,
+          "line": 95,
+          "page": 7
+        },
+        {
+          "offset": 80,
+          "line": 98,
+          "page": 14
+        }
+      ]
+    },
+    {
+      "area": "L_GroundArea1",
+      "castle_records": [
+        {
+          "offset": 2,
+          "line": 107,
+          "start_page": 0,
+          "start_x": 0,
+          "height_nibble": 6,
+          "third_column_x": 32,
+          "ordinary_star_created": false,
+          "bytes": "0f 26"
+        },
+        {
+          "offset": 96,
+          "line": 116,
+          "start_page": 9,
+          "start_x": 2496,
+          "height_nibble": 0,
+          "third_column_x": 2528,
+          "ordinary_star_created": true,
+          "bytes": "cf 20"
+        }
+      ],
+      "loop_records": []
+    },
+    {
+      "area": "L_GroundArea2",
+      "castle_records": [
+        {
+          "offset": 2,
+          "line": 122,
+          "start_page": 0,
+          "start_x": 0,
+          "height_nibble": 6,
+          "third_column_x": 32,
+          "ordinary_star_created": false,
+          "bytes": "0f 26"
+        },
+        {
+          "offset": 102,
+          "line": 132,
+          "start_page": 13,
+          "start_x": 3552,
+          "height_nibble": 0,
+          "third_column_x": 3584,
+          "ordinary_star_created": true,
+          "bytes": "ef 20"
+        }
+      ],
+      "loop_records": []
+    },
+    {
+      "area": "L_GroundArea3",
+      "castle_records": [
+        {
+          "offset": 2,
+          "line": 138,
+          "start_page": 0,
+          "start_x": 0,
+          "height_nibble": 0,
+          "third_column_x": 32,
+          "ordinary_star_created": false,
+          "bytes": "0f 20"
+        },
+        {
+          "offset": 80,
+          "line": 145,
+          "start_page": 14,
+          "start_x": 3664,
+          "height_nibble": 6,
+          "third_column_x": 3696,
+          "ordinary_star_created": true,
+          "bytes": "5f 26"
+        }
+      ],
+      "loop_records": []
+    },
+    {
+      "area": "L_GroundArea4",
+      "castle_records": [
+        {
+          "offset": 2,
+          "line": 151,
+          "start_page": 0,
+          "start_x": 0,
+          "height_nibble": 6,
+          "third_column_x": 32,
+          "ordinary_star_created": false,
+          "bytes": "0f 26"
+        },
+        {
+          "offset": 140,
+          "line": 164,
+          "start_page": 13,
+          "start_x": 3520,
+          "height_nibble": 6,
+          "third_column_x": 3552,
+          "ordinary_star_created": true,
+          "bytes": "cf 26"
+        }
+      ],
+      "loop_records": []
+    },
+    {
+      "area": "L_GroundArea5",
+      "castle_records": [
+        {
+          "offset": 2,
+          "line": 170,
+          "start_page": 0,
+          "start_x": 0,
+          "height_nibble": 0,
+          "third_column_x": 32,
+          "ordinary_star_created": false,
+          "bytes": "0f 20"
+        },
+        {
+          "offset": 114,
+          "line": 181,
+          "start_page": 12,
+          "start_x": 3264,
+          "height_nibble": 6,
+          "third_column_x": 3296,
+          "ordinary_star_created": true,
+          "bytes": "cf 26"
+        }
+      ],
+      "loop_records": []
+    },
+    {
+      "area": "L_GroundArea6",
+      "castle_records": [
+        {
+          "offset": 98,
+          "line": 196,
+          "start_page": 12,
+          "start_x": 3232,
+          "height_nibble": 6,
+          "third_column_x": 3264,
+          "ordinary_star_created": true,
+          "bytes": "af 26"
+        }
+      ],
+      "loop_records": []
+    },
+    {
+      "area": "L_GroundArea7",
+      "castle_records": [
+        {
+          "offset": 2,
+          "line": 202,
+          "start_page": 0,
+          "start_x": 0,
+          "height_nibble": 6,
+          "third_column_x": 32,
+          "ordinary_star_created": false,
+          "bytes": "0f 26"
+        },
+        {
+          "offset": 82,
+          "line": 210,
+          "start_page": 9,
+          "start_x": 2512,
+          "height_nibble": 0,
+          "third_column_x": 2544,
+          "ordinary_star_created": true,
+          "bytes": "df 20"
+        }
+      ],
+      "loop_records": []
+    },
+    {
+      "area": "L_GroundArea8",
+      "castle_records": [
+        {
+          "offset": 2,
+          "line": 216,
+          "start_page": 0,
+          "start_x": 0,
+          "height_nibble": 6,
+          "third_column_x": 32,
+          "ordinary_star_created": false,
+          "bytes": "0f 26"
+        },
+        {
+          "offset": 130,
+          "line": 228,
+          "start_page": 14,
+          "start_x": 3680,
+          "height_nibble": 0,
+          "third_column_x": 3712,
+          "ordinary_star_created": true,
+          "bytes": "6f 20"
+        }
+      ],
+      "loop_records": []
+    },
+    {
+      "area": "L_GroundArea9",
+      "castle_records": [
+        {
+          "offset": 2,
+          "line": 234,
+          "start_page": 0,
+          "start_x": 0,
+          "height_nibble": 0,
+          "third_column_x": 32,
+          "ordinary_star_created": false,
+          "bytes": "0f 20"
+        },
+        {
+          "offset": 98,
+          "line": 243,
+          "start_page": 12,
+          "start_x": 3264,
+          "height_nibble": 6,
+          "third_column_x": 3296,
+          "ordinary_star_created": true,
+          "bytes": "cf 26"
+        }
+      ],
+      "loop_records": []
+    },
+    {
+      "area": "L_GroundArea10",
+      "castle_records": [
+        {
+          "offset": 2,
+          "line": 249,
+          "start_page": 0,
+          "start_x": 0,
+          "height_nibble": 6,
+          "third_column_x": 32,
+          "ordinary_star_created": false,
+          "bytes": "0f 26"
+        }
+      ],
+      "loop_records": []
+    },
+    {
+      "area": "L_GroundArea11",
+      "castle_records": [
+        {
+          "offset": 2,
+          "line": 255,
+          "start_page": 0,
+          "start_x": 0,
+          "height_nibble": 6,
+          "third_column_x": 32,
+          "ordinary_star_created": false,
+          "bytes": "0f 26"
+        },
+        {
+          "offset": 60,
+          "line": 260,
+          "start_page": 12,
+          "start_x": 3248,
+          "height_nibble": 6,
+          "third_column_x": 3280,
+          "ordinary_star_created": true,
+          "bytes": "bf 26"
+        }
+      ],
+      "loop_records": []
+    },
+    {
+      "area": "L_GroundArea12",
+      "castle_records": [],
+      "loop_records": []
+    },
+    {
+      "area": "L_GroundArea13",
+      "castle_records": [
+        {
+          "offset": 2,
+          "line": 273,
+          "start_page": 0,
+          "start_x": 0,
+          "height_nibble": 6,
+          "third_column_x": 32,
+          "ordinary_star_created": false,
+          "bytes": "0f 26"
+        },
+        {
+          "offset": 100,
+          "line": 282,
+          "start_page": 9,
+          "start_x": 2432,
+          "height_nibble": 0,
+          "third_column_x": 2464,
+          "ordinary_star_created": true,
+          "bytes": "8f 20"
+        }
+      ],
+      "loop_records": []
+    },
+    {
+      "area": "L_GroundArea14",
+      "castle_records": [
+        {
+          "offset": 2,
+          "line": 288,
+          "start_page": 0,
+          "start_x": 0,
+          "height_nibble": 6,
+          "third_column_x": 32,
+          "ordinary_star_created": false,
+          "bytes": "0f 26"
+        },
+        {
+          "offset": 98,
+          "line": 297,
+          "start_page": 10,
+          "start_x": 2752,
+          "height_nibble": 0,
+          "third_column_x": 2784,
+          "ordinary_star_created": true,
+          "bytes": "cf 20"
+        }
+      ],
+      "loop_records": []
+    },
+    {
+      "area": "L_GroundArea15",
+      "castle_records": [
+        {
+          "offset": 2,
+          "line": 303,
+          "start_page": 0,
+          "start_x": 0,
+          "height_nibble": 0,
+          "third_column_x": 32,
+          "ordinary_star_created": false,
+          "bytes": "0f 20"
+        },
+        {
+          "offset": 112,
+          "line": 314,
+          "start_page": 12,
+          "start_x": 3072,
+          "height_nibble": 6,
+          "third_column_x": 3104,
+          "ordinary_star_created": true,
+          "bytes": "0f a6"
+        }
+      ],
+      "loop_records": []
+    },
+    {
+      "area": "L_GroundArea16",
+      "castle_records": [],
+      "loop_records": []
+    },
+    {
+      "area": "L_GroundArea17",
+      "castle_records": [
+        {
+          "offset": 2,
+          "line": 330,
+          "start_page": 0,
+          "start_x": 0,
+          "height_nibble": 0,
+          "third_column_x": 32,
+          "ordinary_star_created": false,
+          "bytes": "0f 20"
+        },
+        {
+          "offset": 144,
+          "line": 344,
+          "start_page": 23,
+          "start_x": 6080,
+          "height_nibble": 6,
+          "third_column_x": 6112,
+          "ordinary_star_created": true,
+          "bytes": "cf 26"
+        }
+      ],
+      "loop_records": []
+    },
+    {
+      "area": "L_GroundArea18",
+      "castle_records": [
+        {
+          "offset": 2,
+          "line": 350,
+          "start_page": 0,
+          "start_x": 0,
+          "height_nibble": 6,
+          "third_column_x": 32,
+          "ordinary_star_created": false,
+          "bytes": "0f 26"
+        },
+        {
+          "offset": 112,
+          "line": 361,
+          "start_page": 12,
+          "start_x": 3264,
+          "height_nibble": 6,
+          "third_column_x": 3296,
+          "ordinary_star_created": true,
+          "bytes": "cf 26"
+        }
+      ],
+      "loop_records": []
+    },
+    {
+      "area": "L_GroundArea19",
+      "castle_records": [
+        {
+          "offset": 2,
+          "line": 367,
+          "start_page": 0,
+          "start_x": 0,
+          "height_nibble": 6,
+          "third_column_x": 32,
+          "ordinary_star_created": false,
+          "bytes": "0f 26"
+        },
+        {
+          "offset": 118,
+          "line": 378,
+          "start_page": 13,
+          "start_x": 3520,
+          "height_nibble": 6,
+          "third_column_x": 3552,
+          "ordinary_star_created": true,
+          "bytes": "cf 26"
+        }
+      ],
+      "loop_records": []
+    },
+    {
+      "area": "L_GroundArea20",
+      "castle_records": [
+        {
+          "offset": 2,
+          "line": 384,
+          "start_page": 0,
+          "start_x": 0,
+          "height_nibble": 0,
+          "third_column_x": 32,
+          "ordinary_star_created": false,
+          "bytes": "0f 20"
+        },
+        {
+          "offset": 86,
+          "line": 392,
+          "start_page": 11,
+          "start_x": 2928,
+          "height_nibble": 6,
+          "third_column_x": 2960,
+          "ordinary_star_created": true,
+          "bytes": "7f 26"
+        }
+      ],
+      "loop_records": []
+    },
+    {
+      "area": "L_GroundArea21",
+      "castle_records": [],
+      "loop_records": []
+    },
+    {
+      "area": "L_GroundArea22",
+      "castle_records": [
+        {
+          "offset": 2,
+          "line": 407,
+          "start_page": 0,
+          "start_x": 0,
+          "height_nibble": 6,
+          "third_column_x": 32,
+          "ordinary_star_created": false,
+          "bytes": "0f 26"
+        },
+        {
+          "offset": 48,
+          "line": 411,
+          "start_page": 13,
+          "start_x": 3408,
+          "height_nibble": 6,
+          "third_column_x": 3440,
+          "ordinary_star_created": true,
+          "bytes": "5f 26"
+        }
+      ],
+      "loop_records": []
+    },
+    {
+      "area": "L_UndergroundArea1",
+      "castle_records": [],
+      "loop_records": []
+    },
+    {
+      "area": "L_UndergroundArea2",
+      "castle_records": [],
+      "loop_records": []
+    },
+    {
+      "area": "L_UndergroundArea3",
+      "castle_records": [],
+      "loop_records": []
+    },
+    {
+      "area": "L_WaterArea1",
+      "castle_records": [],
+      "loop_records": []
+    },
+    {
+      "area": "L_WaterArea2",
+      "castle_records": [],
+      "loop_records": []
+    },
+    {
+      "area": "L_WaterArea3",
+      "castle_records": [],
+      "loop_records": []
+    }
+  ],
+  "enemy_stream_inventory": {
+    "areas": 34,
+    "ordinary_records": 406,
+    "direct_ID49_records": []
+  },
+  "retained_R000_star_inventory": {
+    "trace_rows": 17868,
+    "maximum_simultaneously_live_ID49": 1,
+    "duplicate_frames": [],
+    "first_engine8_star_by_level": {
+      "1-1": {
+        "frame": 1229,
+        "slots": [
+          0
+        ],
+        "camera": 2913
+      },
+      "4-1": {
+        "frame": 5362,
+        "slots": [
+          2
+        ],
+        "camera": 3338
+      },
+      "8-1": {
+        "frame": 10285,
+        "slots": [
+          0
+        ],
+        "camera": 5761
+      },
+      "8-2": {
+        "frame": 12415,
+        "slots": [
+          3
+        ],
+        "camera": 3201
+      },
+      "8-3": {
+        "frame": 14461,
+        "slots": [
+          0
+        ],
+        "camera": 3233
+      }
+    }
+  },
+  "inventory_scope": "Static parsing of declared source records, not an emulator model or proof against corrupted/misindexed data."
+}

@@ -1,0 +1,70 @@
+# E051 — missing pole flag through castle-star slot fallback
+
+## Hypothesis and objective
+
+Parent record is R000, the unchanged original-start input movie
+`movies/reference/happylee-smb-warps-1715M.fm2`, SHA256
+`66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b`.
+The active goal seeks a new game interaction or route, rather than a wider
+ordinary optimization grid. All gameplay must use controller inputs only.
+
+`CastleObject` selects the first free ordinary enemy slot, but falls back to
+slot 5 when slots 0–4 are occupied. That can replace the pole flag with the
+castle star. `FlagpoleSlide` explicitly advances engine 4 to 5 when slot 5 is
+not the pole flag. This supplies a different ending transition, rather than
+assuming the missing flag softlocks the game.
+
+The narrow proposed payoff is a rising shaft grab at Y149–151. Without the
+normal downward slide, forced Right climbing can retain that height until the
+first side switch. At a suitable screen-edge wrap, the feet can enter the
+invalid-foot collision path and immediately start the castle countdown. The
+source review must establish each link; it does not establish an input setup.
+
+Success means correct next-section control earlier than R000: 8-3 before
+13122, or 4-2 before 6584. A section gain remains a candidate until the full
+original-start movie improves the calibrated displayed finish in pinned FCEUX.
+R000 remains 17,868 displayed frames. No candidate or promoted record exists.
+
+## Defined prerequisite phase and bounds
+
+This initial phase runs zero emulator episodes and changes no inputs. Its finite
+scope is the pinned source's slot-5 creation/removal paths, five retained R000
+flag endings, and E016's already retained 8-2 slot-routing histories. Inspect
+source-controlled contact ordering and terrain around the two most plausible
+flag endings, 4-1 and 8-2. Preserve exact source and evidence hashes.
+
+Required gates before a controller pilot:
+
+1. Demonstrate an affordable route to five occupied ordinary slots at castle-star
+   creation, or another source-supported controller route to remove the pole flag.
+2. Verify the missing-flag state preserves the proposed grab height through the
+   first climbing switch, including head, foot and side collision ordering.
+3. Account for star initialization, music, timer phase, fireworks and ordinary
+   next-level loading. A diagnostic earlier collision is not a section saving.
+4. Define and commit exact parent movie, branch, masks, finite trial count,
+   observation windows and continuation horizon before executing that pilot.
+
+The existing V2 bounded harness is preferred for any resulting pilot. It can
+watch all enemy flags/IDs and engine/climb/ending state, retain full RAM at named
+milestones and export complete original-start FM2s. No state injection, ROM
+patches, partial-RAM reconstruction or RAM-equality search pruning is permitted.
+Simultaneous opposite controller directions remain intact.
+
+## Initial evidence and uncertainty
+
+The [initial source audit](initial-source-audit/README.md) records how the
+missing-flag branch emerged from a separate duplicate-star prerequisite check.
+Its slot-5 appendix retains five pre-star snapshots: ordinary occupancy is
+0, 2, 0, 3, 0 across the five baseline flag endings. Neither a duplicate star
+nor slot-5 replacement was observed. A second live star has no established
+ordinary creation route in the audited area records.
+
+E050's ordinary 8-2 bound excluded this changed flag-object state. Its ideal
+contact bound plus the proposed 24-update ending would leave four frames of
+slack before the earlier task-4 boundary. A corresponding 4-1 source review
+suggests a larger margin. These are conditional calculations awaiting archived
+independent review, not measured gameplay or proof of feasible construction.
+
+Compact source/retained-state findings belong here. Exhaustive trial output,
+full traces and any local video or savestate belong under `local/experiments/E051/`.
+The first gameplay definition will name an immutable setup/configuration commit.
