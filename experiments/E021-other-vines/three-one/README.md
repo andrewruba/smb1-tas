@@ -59,3 +59,18 @@ end18500. Left+B for delay0..36 step2, then Left+B+A for12/24/40 frames,
 Left+B afterward.57 variants plus inherited noop=58; cumulative79. Aim for
 an actual attachment from the higher stair, retain camera/height and distinguish
 engine1 cloud ascent from engine8 placement. No LR pulse is inserted yet.
+
+## Return failure and grounded jump plan
+
+The58 stair-return trials never attach: their rightward momentum advances the
+camera past the vine before reversal. This is the measured failure, not a
+claim that every stair setup fails. Instead select the stable grounded
+`approach-d00-h16.fm2` (SHA256 `8a11aca189fd0e191a8bc4244f12d23497838593849ffc123686e88d21f9e389`)
+from the approach batch. At18500 it is X2162/Y176, stationary, camera2021,
+with mature vine_count2/height96.
+
+Commit `ground_jump` before execution: branch18500/end18850. Left+B for
+delay0..32 step2, then A held32/48 frames; during that jump use Left+B for
+0/8/16/24 frames and Right+B for the rest, then neutral through18850.
+136 variants plus noop=137, cumulative216. This tests running jump height
+and midair braking without scrolling the vine away. Score actual attachment.

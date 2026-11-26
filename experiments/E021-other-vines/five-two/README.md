@@ -54,3 +54,15 @@ branch/horizon with `vine-fine`: Right+B delay20..32 step1, then Right+B+A
 held12/24/40, then neutral.39 variants plus noop=40, cumulative172. This is a
 specified later-alignment family, committed before running. The foothold
 parent hash is `294842e56aab21e62759da60c3fa03a808b0b8d5c90e10e4d10d2c9604ffde95`.
+
+## Vine activation and attachment plan
+
+The40 finer entries include18 vine activations. Select `vine-d27-h12-r.fm2`
+(SHA256 `505c97ffe0989429dd31090c1935420536cf98aa77bf611267b06dc9c5da2403`) from
+`five-two-vine-fine-001/candidates/`. It spawns the vine35512 and lands on the
+hidden block35522, later resting atX1352/Y112 with camera1299.
+
+Commit before running `attach`: branch35600/end36000, Right+B delay0..16step2,
+then A, Right+A, or Left+Right+A for8/16/24/40 frames, neutral afterward.
+108 variants plus noop=109; cumulative281. The wait in the fixed prefix lets
+the vine grow. Score measured contact, facing/timer and any cloud transition.

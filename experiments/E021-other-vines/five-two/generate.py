@@ -2,7 +2,7 @@
 """Bounded controller families for the 5-2 vine."""
 import argparse,json
 from pathlib import Path
-p=argparse.ArgumentParser();p.add_argument('family',choices=['step','vine','vine-fine']);p.add_argument('--out',type=Path,required=True);a=p.parse_args()
+p=argparse.ArgumentParser();p.add_argument('family',choices=['step','vine','vine-fine','attach']);p.add_argument('--out',type=Path,required=True);a=p.parse_args()
 if a.family=='step':
  branch,end=35410,35610
  trials=[{'id':'noop','edits':[]}]
@@ -26,6 +26,17 @@ if a.family in ('vine','vine-fine'):
     edits.extend([{'frame':start,'length':hold,'buttons':jump},
                   {'frame':start+hold,'length':end-start-hold+1,'buttons':'........'}])
     trials.append({'id':f'vine-d{delay:02d}-h{hold}-{name}','edits':edits})
+ c={'branch_frame':branch,'end_frame':end,'trials':trials}
+if a.family=='attach':
+ branch,end=35600,36000
+ trials=[{'id':'noop','edits':[]}]
+ for delay in range(0,17,2):
+  for hold in [8,16,24,40]:
+   for name,jump in [('n','.......A'),('r','R......A'),('lr','RL.....A')]:
+    start=branch+1+delay;edits=[]
+    if delay:edits.append({'frame':branch+1,'length':delay,'buttons':'R.....B.'})
+    edits.extend([{'frame':start,'length':hold,'buttons':jump},{'frame':start+hold,'length':end-start-hold+1,'buttons':'........'}])
+    trials.append({'id':f'attach-d{delay:02d}-h{hold}-{name}','edits':edits})
  c={'branch_frame':branch,'end_frame':end,'trials':trials}
 a.out.parent.mkdir(parents=True,exist_ok=True)
 with a.out.open('x') as f:json.dump(c,f,indent=2);f.write('\n')

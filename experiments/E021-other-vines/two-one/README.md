@@ -115,3 +115,35 @@ already-attached normal control does not include the return-to-vine cost;
 compare reference trajectory at each diagnostic crossing separately. The
 unchanged warpless movie reaches playable2-2 at10485; no new next-level gain
 is yet claimed. Commit this definition before running either bridge batch.
+
+## Bridge result and earlier-attachment plan
+
+Both80-entry bridge batches completed. All79 active teleport continuations pass
+X1536 alive; only5 active normal variants do. Earliest threshold crossing is
+8803 teleport versus8856 normal (53 frames after a shared already-attached
+setup). Teleport continuous Right+B walks over the raised bridge, then lands
+beyond the floor pit at8838/X1624/Y176; it later stops atX1634 against another
+obstacle. This is a useful live continuation, but not a teleport across the
+whole pit. The unchanged warpless reference reaches X1536 at8732,71 frames
+earlier than this selected teleport route, with different height/speed.
+
+Two independent finite setup refinements are defined before execution:
+
+1. `reset`: parent `return-r08-j16-h24.fm2` (hash above), branch8725 at its
+   first right-side attachment, horizon9300. Neutral8726, Left8727,
+   neutral8728, then Right/LR/LDR/LRUD on8729, neutral afterward. Four variants
+   plus inherited noop =5 entries. This removes the observed wait for the
+   climbing side-switch timer rather than changing game memory.
+2. `refine`: original warpless parent (hash above), branch8646/end8850.
+   Right+B lead0..20 step2, then Left+B for96 frames and neutral afterward.
+   During the leftward segment, one Left+B+A jump starts after12/16/20/24/28/32
+   frames and lasts20/24/28 frames.11×6×3 variants plus inherited noop =199
+   entries. This refines attachment timing around the successful return family;
+   it neither assumes attachment nor discards later useful setup states.
+
+Combined cumulative arm count after both planned families:770/4096. Score
+first actual attachment, camera support, controllable height and survival;
+any selected earlier attachment needs another committed pulse family. Root
+commits this plan before either run. Config/output names are `two-one-reset`
+and `two-one-refine` with the usual `.json`/`-001` suffixes. No earlier ending
+or next-level improvement has been found in the completed horizon.

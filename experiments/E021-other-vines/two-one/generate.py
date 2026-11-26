@@ -7,10 +7,41 @@ from pathlib import Path
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument('family', choices=['return', 'placement', 'bridge'])
+    parser.add_argument('family', choices=['return', 'placement', 'bridge', 'refine', 'reset'])
     parser.add_argument('--setup', choices=['near', 'far'])
     parser.add_argument('--out', type=Path, required=True)
     args = parser.parse_args()
+    if args.family in ('refine', 'reset'):
+        trials = [dict(id='noop', edits=[])]
+        if args.family == 'refine':
+            branch, end = 8646, 8850
+            for lead in range(0,21,2):
+                left = branch+1+lead
+                for delay in range(12,33,4):
+                    for hold in [20,24,28]:
+                        edits = []
+                        if lead:
+                            edits.append(dict(frame=branch+1,length=lead,buttons='R.....B.'))
+                        edits.extend([
+                            dict(frame=left,length=delay,buttons='.L....B.'),
+                            dict(frame=left+delay,length=hold,buttons='.L....BA'),
+                            dict(frame=left+delay+hold,length=96-delay-hold,buttons='.L....B.'),
+                            dict(frame=left+96,length=end-left-95,buttons='........')])
+                        trials.append(dict(id=f'refine-r{lead:02d}-j{delay:02d}-h{hold}',edits=edits))
+        else:
+            branch, end = 8725,9300
+            for name,buttons in [('r','R.......'),('lr','RL......'),('ldr','RLD.....'),('lrud','RLDU....')]:
+                trials.append(dict(id=f'reset-{name}',edits=[
+                    dict(frame=8726,length=1,buttons='........'),
+                    dict(frame=8727,length=1,buttons='.L......'),
+                    dict(frame=8728,length=1,buttons='........'),
+                    dict(frame=8729,length=1,buttons=buttons),
+                    dict(frame=8730,length=end-8729,buttons='........')]))
+        config = dict(branch_frame=branch,end_frame=end,trials=trials)
+        args.out.parent.mkdir(parents=True,exist_ok=True)
+        with args.out.open('x') as output:output.write(json.dumps(config,indent=2)+'\n')
+        print(json.dumps(dict(family=args.family,explicit_entries=len(trials))))
+        return
     if args.family == 'bridge':
         branch, end = 8753, 9300
         trials = [dict(id='noop', edits=[]), dict(id='run', edits=[
