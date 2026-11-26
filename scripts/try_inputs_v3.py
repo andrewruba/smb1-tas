@@ -20,6 +20,18 @@ exports, reference_files = v2.exports, v2.reference_files
 read_rows, write_rows, score_event = v2.read_rows, v2.write_rows, v2.score_event
 
 
+def lua_value(value):
+    # V3 introduces booleans; keep the frozen V1 serializer unchanged.
+    if type(value) is bool:
+        return 'true' if value else 'false'
+    if isinstance(value, list):
+        return '{' + ','.join(lua_value(item) for item in value) + '}'
+    if isinstance(value, dict):
+        return '{' + ','.join('[' + lua_value(k) + ']=' + lua_value(v)
+                              for k, v in value.items()) + '}'
+    return h.lua_value(value)
+
+
 def validate_config(config, inputs):
     require(isinstance(config, dict) and type(config.get('schema_version')) is int
             and config['schema_version'] == 3, 'Expected schema_version 3')
@@ -252,7 +264,7 @@ def run(args):
     started=time.perf_counter()
     try:
         job.update(rom=str(args.rom),out=str(args.out),inputs=inputs,context_module=str(ROOT/'scripts/event_context_v3.lua'))
-        job_path=args.out/'job.lua'; job_path.write_text('return '+h.lua_value(job)+'\n')
+        job_path=args.out/'job.lua'; job_path.write_text('return '+lua_value(job)+'\n')
         with (args.out/'runner.log').open('w') as log:
             subprocess.run([str(args.runner),str(worker)],env=dict(os.environ,SMB1_V3_JOB=str(job_path)),stdout=log,stderr=subprocess.STDOUT,check=True,timeout=args.timeout)
         counters=dict(line.split('=',1) for line in (args.out/'complete.txt').read_text().splitlines())

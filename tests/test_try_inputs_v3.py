@@ -37,6 +37,16 @@ class ContextTests(unittest.TestCase):
         config['event_context']['max_snapshots']=26
         self.assertEqual(h.validate_config(config,self.inputs())['bounds']['max_context_snapshots'],26)
 
+    def test_serialized_job_supports_nested_boolean_options(self):
+        job=h.validate_config(self.config(),self.inputs())
+        text=h.lua_value(job)
+        self.assertIn('=true',text)
+        job['event_context']['first_failure']=False
+        text=h.lua_value(job)
+        self.assertIn('=false',text)
+        self.assertEqual(h.lua_value([True,False,0,1]),'{true,false,0,1}')
+        with self.assertRaises(ValueError):h.lua_value(None)
+
     def test_invalid_context_contracts(self):
         cases = [('before_frames',True),('before_frames',121),('after_frames',-1),
             ('first_failure',1),('milestones',['unknown']),('milestones',['contact','contact']),
@@ -165,6 +175,7 @@ class ContextTests(unittest.TestCase):
     def test_lua_ring_union_clipping_and_terminal_trigger_without_emulation(self):
         # The native executable hosts Lua only; no ROM or emulator methods called.
         script='''local m=dofile(arg_path)
+assert(options.enabled==true and options.disabled==false)
 local n=0
 local c=m.new(3,10,2,2,function()n=n+1 end)
 for f=3,10 do
@@ -188,7 +199,7 @@ print('synthetic context tests passed; zero emulator updates')
         import json
         with tempfile.TemporaryDirectory() as tmp:
             path=Path(tmp)/'test.lua'
-            path.write_text('local arg_path='+json.dumps(str(ROOT/'scripts/event_context_v3.lua'))+'\n'+script)
+            path.write_text('local arg_path='+json.dumps(str(ROOT/'scripts/event_context_v3.lua'))+'\nlocal options='+h.lua_value(dict(enabled=True,disabled=False))+'\n'+script)
             result=subprocess.run([str(ROOT/'external/nesl/build/nesl'),str(path)],capture_output=True,text=True,timeout=10)
             self.assertEqual(result.returncode,0,result.stdout+result.stderr)
             self.assertIn('zero emulator updates',result.stdout)
