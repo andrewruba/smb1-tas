@@ -88,11 +88,21 @@ full replay; a section tie is not a completed-run tie.
 
 `finish/` defines one deterministic controller repair: preserve the selected
 route through7932, then restore R000's controller-one suffix from7933. Exactly
-34 rows change, all through8000; every other byte remains intact. The repaired
-finish is untested at definition and requires its own original-start timing
-and visual endpoint checks. This new history is not yet in the1763 executed
-entry count. The separate12-entry `direct-recovery/` family is also defined,
-not yet run.
+34 rows change, all through8000; every other byte remains intact. Its replay
+restores startup and matches logged movement through8026, but Y diverges8027
+and no finish occurs by19000. `finish/results.json` preserves this failed new
+history. The separately defined `finish2/` restores the already full-verified
+E017 local warp-zone continuation; it remains untested before its own replay.
+
+The12-entry `direct-recovery/` family also completed. Removing inherited braking
+gives bestX606.8125 at6843, speed40/Y112, camera494/separation112.8125. That is
+47.875px ahead of E017, but the missing camera separation remains unresolved.
+Its old suffix fails at the first gap after earlier enemy bounces. The new
+recovery has native evidence only; the original-start FCEUX verification above
+applies to its unchanged direct-landing parent. The geometry observation adds
+no new controller history. Total executed entries are1776 including the failed
+one-entry suffix repair; no earlier correct next-section or full-run saving
+has been established.
 
 ## Definition before execution
 

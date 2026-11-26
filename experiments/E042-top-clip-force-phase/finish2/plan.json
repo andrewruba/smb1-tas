@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "E042",
+  "stage": "finish2",
+  "status": "defined_not_run",
+  "explicit_new_histories": 1,
+  "conditional_histories": 0,
+  "parent": "experiments/E042-top-clip-force-phase/pipe/candidates/k2-restored-tie.fm2",
+  "reference": "experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-local.fm2",
+  "source_pins": {
+    "experiments/E042-top-clip-force-phase/pipe/candidates/k2-restored-tie.fm2": "ca36c8214e8bd7cdf25437d030d5a7782ba978aae4670300850025f4f31d9543",
+    "experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-local.fm2": "6550aed18e37b3edd61326edebd36cd5212c7ce662443a80a0624e4690020695"
+  },
+  "preserved_prefix_through": 7237,
+  "reference_suffix_from": 7238,
+  "mutation": "Copy only P1 mask from verified E017 local reference rows7238\u201317868. Every earlier row and all other bytes remain identical to selectedk2.",
+  "changed_rows": 265,
+  "changed_range": [
+    7239,
+    7999
+  ],
+  "input_rows": 17868,
+  "candidate": "experiments/E042-top-clip-force-phase/finish2/candidates/k2-verified-warp-suffix.fm2",
+  "movie_sha256": "7d9fcab9617ceb8606811c228c6433f7c6ecda11c69acc0c9483edb46c2b9abf",
+  "execution": {
+    "method": "Original-start pinned FCEUX full timing replay",
+    "limit": 19000,
+    "pal": 0,
+    "new_ppu": 0,
+    "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "emulator_sha256": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+    "driver": "scripts/measure_timing.py",
+    "worker": "scripts/measure_timing.lua"
+  },
+  "reference_timing": {
+    "source_entry": 7163,
+    "correct_warp": 7238,
+    "final_warp_pipe": 7723,
+    "correct_8_1": 7933,
+    "axe_handler": 17867,
+    "displayed_finish": 17868,
+    "late_ending": 18757
+  },
+  "actual_checks": [
+    "Original reset and exact generated movie",
+    "Correct warp and8-1 trajectory; arrival alone is insufficient",
+    "Actual axe handler and displayed endpoint",
+    "Late ending/full_completion and visual calibrated endpoint when reached"
+  ],
+  "rationale": "The earlier7933-only suffix repair leaves the retimed final warp entry7714 in place and actually diverges vertically8027. Restore the already full-verified warp continuation from shared recorded readiness7238; do not assume full-state equality.",
+  "stop": "Exactly one generated history. Root reviews/commits before any emulator execution. Preserve both prior failed replays. Any failure or further repair requires a new finite definition; no input search is included.",
+  "constraints": [
+    "No emulator launch by this author.",
+    "Root owns FCEUX, first finish failure evidence and global metadata/git.",
+    "Only finish2/ files are authored here."
+  ]
+}

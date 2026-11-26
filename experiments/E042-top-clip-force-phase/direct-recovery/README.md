@@ -5,8 +5,8 @@ Each parent branches after its actual first Y112 landing: frame6790 for hold12,
 frame6791 for hold13. Three cases per parent: inherited noop, immediate RB,
 and immediate RB with a fresh one-frame A on the first recovery frame.
 The input edits stop at6843; the inherited later suffix plays through8000 with
-the established correct playable8-1 target. No trials have run. Root reviews,
-commits and gives GO before execution. Bounds are in [plan.json](plan.json).
+the established correct playable8-1 target. All12 entries and unchanged observations completed after definition commit
+`5726123` and root GO. Original bounds are in [plan.json](plan.json).
 
 The saved landings have raw34 for hold12 and raw32/33 for hold13. The inherited
 Left/neutral interval slows hold12 from34 to21 by6798, then the jump6799 uses
@@ -68,3 +68,52 @@ Root owns git, global progress and FCEUX. This arm owns only `direct-recovery/`;
 the other author owns top-level E042 and the separate pipe family. Required
 workflow, scoring, toolchain and source documents were read. No parked late-roof
 investigation is resumed.
+
+
+## Result: a larger surviving prefix, then a mistimed gap
+
+All eight changed recoveries reach6843 grounded Y112/raw40. The best,
+`k6-h12/rba1`, is X606.8125, **47.875px ahead of E017** and37.75px ahead of its
+own inherited control. Camera494 leaves separation112.8125, so the offset
+constraint remains unresolved. No section or run-time gain is established.
+
+| Parent | RB X6843 | RB+A X6843 | RB+A separation |
+| --- | ---: | ---: | ---: |
+| k5 hold12 | 606.4375 | 606.6875 | 112.6875 |
+| k5 hold13 | 605.25 | 605.8125 | 112.8125 |
+| k6 hold12 | 606.5625 | 606.8125 | 112.8125 |
+| k6 hold13 | 605.4375 | 606 | 112 |
+
+The inherited later inputs fail for every entry, including the noops. All changed
+recoveries walk off the first relevant upper gap on6907 and hit its far side on
+6916/Y132, losing horizontal speed. No source-pipe entry, correct loaded warp or
+correct8-1 occurs by8000. The four noops reach that same failure on6931. Eight
+changed full histories are retained in `candidates/`, with exact hashes and the
+failed inherited tail explicitly recorded.
+
+On the best path, ground6900–6906 precedes the drop. Observed support thresholds
+and collision offsets locate this gap atX768–799: left-foot+3 loses support at
+integerX765, right-side+13 reaches the far face at integerX787, and right-foot+12
+reaches it at788. A possible descending-foot contact needs Y117–119 there. This
+is a research gate, not an achieved contact.
+
+The preceding movement must also be considered. A6848–6850 starts an inherited
+jump; no-A downward-to-upward resets occur on6867 and6883, consistent with enemy
+stomps. A6875 is pressed airborne and does not start a fresh jump. The51-field
+observer does not expose full loaded terrain or enemy slots at those events,
+so an earlier new jump or omission is not yet justified by assuming flat terrain.
+Any further passage or offset family must be defined from that geometry before
+execution. No extra input trials are included here.
+
+All four runs used clean commit `5726123`. The exact observers and catalog pass
+10710 historical values, complete noop trace comparisons,16 full terminal RAM
+pairs and16 independent target-frame pairs. `catalog.py` checks27 historical or
+current pins, all12 full movies and all8 selected changed histories. Compact
+results and checkpoints are under `evidence/`; full logs remain local. These
+recovery inputs are native-only; the earlier original-start verification applies
+to the preceding height2 parent. The original pretrial checker intentionally
+rejects later README/results edits; the catalog uses their committed bytes.
+
+```sh
+python3 experiments/E042-top-clip-force-phase/direct-recovery/catalog.py
+```

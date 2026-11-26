@@ -1,0 +1,75 @@
+{
+  "experiment": "E042",
+  "stage": "finish",
+  "status": "failed_continuation",
+  "explicit_new_histories": 1,
+  "movie_sha256": "d2c38490696bedf91f4cb9fc4149c72bec68a7791a8fa184ec731cfbbade0701",
+  "correct_8_1": 7933,
+  "matching_logged_fields": 12,
+  "matching_updates": 94,
+  "first_logged_movement_difference": {
+    "frame": 8027,
+    "fields": {
+      "y": [
+        "173",
+        "165"
+      ]
+    }
+  },
+  "full_completion": false,
+  "displayed_finish": null,
+  "measurement": {
+    "status": "complete",
+    "movie": "/Users/andrewruba/code/smb1-tas/experiments/E042-top-clip-force-phase/finish/candidates/k2-complete.fm2",
+    "input_rows": 17868,
+    "last_active_row": 17849,
+    "hashes": {
+      "movie": "d2c38490696bedf91f4cb9fc4149c72bec68a7791a8fa184ec731cfbbade0701",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "worker": "6d9871aaf122bff46c11a7533e473ab40eb470b2d04f9c08ab6a596bbf0adfc0",
+      "driver": "51d8271b7f94a5de58e4eee326cdee414dafa9850e140dfb92ce66ca5da9bb8d"
+    },
+    "source": {
+      "commit": "5726123a1df17951c351374a7c381de7cbd9bdc1",
+      "dirty": false
+    },
+    "settings": {
+      "PAL": 0,
+      "NewPPU": 0
+    },
+    "command": [
+      "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+      "--sound",
+      "0",
+      "--pal",
+      "0",
+      "--newppu",
+      "0",
+      "--no-config",
+      "1",
+      "--playmov",
+      "/Users/andrewruba/code/smb1-tas/experiments/E042-top-clip-force-phase/finish/candidates/k2-complete.fm2",
+      "--loadlua",
+      "/Users/andrewruba/code/smb1-tas/scripts/measure_timing.lua",
+      "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+    ],
+    "events": {
+      "lua_start": 0
+    },
+    "full_completion": false,
+    "underwater_ready_frame": null,
+    "published_convention_frame": null,
+    "note": "Published convention is the first display frame after the axe trigger. Check captured images; raw counters and input length are separate.",
+    "trace_sha256": "6b4532f0cc678b2988c85607f1c9f47c4195db032b8865b0c6e6b0d76bf6e990",
+    "wall_seconds": 9.995
+  },
+  "evidence_sha256": {
+    "local/experiments/E042/fceux-spliced-finish-001/measurement.json": "6cd4b608ab24c7a64f4841eb7e0d894c74ea7fc9dd0ec97328a4fe95f37aa21f",
+    "local/experiments/E042/fceux-spliced-finish-001/trace.csv": "6b4532f0cc678b2988c85607f1c9f47c4195db032b8865b0c6e6b0d76bf6e990",
+    "local/experiments/E042/fceux-spliced-finish-001/events.csv": "1c82a2454af3b975e58be029082b8e2064d7cfa242e36c9f29de9cc57d1d8366",
+    "experiments/E042-top-clip-force-phase/finish/inputs.json": "aa74ee6980b3aa1678fe38a58db2f7c24c6e799edd22e80ec1262cba6298454d",
+    "local/experiments/E025/fresh-r000-001/trace.csv": "558082d7de5a2e64159893bd3df96615c9a5f66593e85c964a45489f894a919c"
+  },
+  "scope": "The deterministic suffix restores startup and matches logged movement through8026. Y diverges8027 and the run never completes by19000. This is consistent with a changed bounce phase but the limited trace does not prove the cause. Matching fields do not establish full-state equivalence. Retain this failed repair; no timing gain."
+}

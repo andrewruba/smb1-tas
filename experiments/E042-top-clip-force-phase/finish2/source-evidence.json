@@ -1,0 +1,131 @@
+{
+  "sources": [
+    {
+      "id": "verified_e017",
+      "path": "local/experiments/E017/fceux-camera-full-001",
+      "movie": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-local.fm2",
+      "movie_sha256": "6550aed18e37b3edd61326edebd36cd5212c7ce662443a80a0624e4690020695",
+      "full_completion": true,
+      "events": {
+        "lua_start": 0,
+        "axe_handler": 17867,
+        "victory_transition": 17867,
+        "late_ending": 18757
+      },
+      "source": {
+        "commit": "3444afa7b20fdb6ad0cfb2876a2565bf6733af3d",
+        "dirty": true
+      },
+      "files_sha256": {
+        "local/experiments/E017/fceux-camera-full-001/measurement.json": "b0e8ffc6fb371f899c23b9dc32c4712a97fdf37934803fc1f79cc816fe040dae",
+        "local/experiments/E017/fceux-camera-full-001/trace.csv": "5121aba3072d5e326afa2443ae20b356ee6f1d23d388459f9ef9313e2dc01a5e"
+      }
+    },
+    {
+      "id": "inherited_pipe",
+      "path": "local/experiments/E042/fceux-pipe-finish-001",
+      "movie": "/Users/andrewruba/code/smb1-tas/experiments/E042-top-clip-force-phase/pipe/candidates/k2-restored-tie.fm2",
+      "movie_sha256": "ca36c8214e8bd7cdf25437d030d5a7782ba978aae4670300850025f4f31d9543",
+      "full_completion": false,
+      "events": {
+        "lua_start": 0
+      },
+      "source": {
+        "commit": "8e3f6261399522c152b1eeaa9f557161893d4ccf",
+        "dirty": true
+      },
+      "files_sha256": {
+        "local/experiments/E042/fceux-pipe-finish-001/measurement.json": "5b68994889e1e7fe62d6bcd02d77b364e8ea5763c26745a01fee44278092a9e0",
+        "local/experiments/E042/fceux-pipe-finish-001/trace.csv": "4b9404168288559cbf2233ff88b722039e489deebf8ee5423380f080ac8f201d"
+      }
+    },
+    {
+      "id": "first_suffix_repair",
+      "path": "local/experiments/E042/fceux-spliced-finish-001",
+      "movie": "/Users/andrewruba/code/smb1-tas/experiments/E042-top-clip-force-phase/finish/candidates/k2-complete.fm2",
+      "movie_sha256": "d2c38490696bedf91f4cb9fc4149c72bec68a7791a8fa184ec731cfbbade0701",
+      "full_completion": false,
+      "events": {
+        "lua_start": 0
+      },
+      "source": {
+        "commit": "5726123a1df17951c351374a7c381de7cbd9bdc1",
+        "dirty": false
+      },
+      "files_sha256": {
+        "local/experiments/E042/fceux-spliced-finish-001/measurement.json": "6cd4b608ab24c7a64f4841eb7e0d894c74ea7fc9dd0ec97328a4fe95f37aa21f",
+        "local/experiments/E042/fceux-spliced-finish-001/trace.csv": "6b4532f0cc678b2988c85607f1c9f47c4195db032b8865b0c6e6b0d76bf6e990"
+      }
+    }
+  ],
+  "matching_arrival_frames": [
+    7237,
+    7238
+  ],
+  "matching_fields": [
+    "world",
+    "level",
+    "mode",
+    "task",
+    "engine",
+    "area_type",
+    "area_pointer",
+    "entrance_page",
+    "x_page",
+    "x",
+    "x_sub",
+    "x_speed",
+    "x_force",
+    "y",
+    "camera_page",
+    "camera_x",
+    "interval",
+    "end_timer",
+    "saved_pad",
+    "oam_visible"
+  ],
+  "matching_values": 40,
+  "first_repair_movement_fields": [
+    "world",
+    "level",
+    "mode",
+    "task",
+    "engine",
+    "area_type",
+    "area_pointer",
+    "entrance_page",
+    "x_page",
+    "x",
+    "x_sub",
+    "x_speed",
+    "x_force",
+    "y",
+    "camera_page",
+    "camera_x",
+    "interval"
+  ],
+  "first_repair_first_movement_difference": 8027,
+  "first_repair_difference": {
+    "frame": 8027,
+    "reference_y": 173,
+    "repaired_y": 165
+  },
+  "observed_source_entry_difference": {
+    "frame": 7163,
+    "reference": {
+      "x": 1348.9375,
+      "speed": 15,
+      "force": 8
+    },
+    "selected": {
+      "x": 1348.875,
+      "speed": 14,
+      "force": 152
+    }
+  },
+  "reference_full_validation": {
+    "path": "experiments/E017-acceleration-physics/verification/camera-validation.json",
+    "sha256": "9495a07b55900e7f6278f7421a4dd9a7f38d21a2f8493282d121176dd45f04b0"
+  },
+  "limitation": "These are20-field frame traces, not complete branch-state equality. The local reference completes, but the newly combined history remains unexecuted."
+}

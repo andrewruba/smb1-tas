@@ -40,3 +40,18 @@ R000's displayed finish is17868. Do not infer a full tie merely from the tied
 The independent read-only reconstruction predicts SHA256
 `d2c38490696bedf91f4cb9fc4149c72bec68a7791a8fa184ec731cfbbade0701`.
 Root owns this deterministic repair, FCEUX, timing evidence and count update.
+
+## Executed result: startup restored, full continuation still fails
+
+The one committed history ran from clean commit `5726123` in original-start
+pinned FCEUX through19000. It reaches correct8-1 at7933, and all12 shared logged
+movement/area/interval fields match R000 through8026. Y first differs on8027:
+R000 is173 and the repaired route is165. This is consistent with an earlier
+bounce, but the limited timing trace does not prove its cause. No axe, victory
+or late ending occurs. This is a failed continuation, not a completed tie.
+
+`catalog.py` reconstructs the exact candidate and checks toolchain/source hashes,
+target and matching observations; `results.json` retains the measured failure.
+The full logs stay in `local/experiments/E042/fceux-spliced-finish-001/`.
+Restoring the already full-verified E017 local warp-zone suffix is a separate
+one-entry definition in `../finish2/`; it must be tested before claiming a finish.
