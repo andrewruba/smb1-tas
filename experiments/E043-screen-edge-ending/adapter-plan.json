@@ -1,0 +1,19 @@
+{
+  "id": "E043",
+  "arm": "unchanged-power-on-replay-adapter",
+  "source_run": "local/experiments/E043/donor-001",
+  "reference_run": "local/experiments/E043/fceux-donor-001",
+  "changed_input_histories": 0,
+  "end_frame_bound": 13000,
+  "startup": "Load ROM then call existing emu.poweron before consuming original row1. No inserted/reset input row, mid-run reset or RAM write. Original failed job inputs remain byte-for-byte the same.",
+  "first_gate": "Before passing inputframe260, every full2048RAM snapshot1\u2013260 must exactly match pinned canonical FCEUX. Stop immediately on first mismatch and preserve actual/expected/frame; no adaptation.",
+  "section_gate": "At first4-1control and every frame thereafter through correct4-2or13000, match all2048RAM against pinned FCEUX; fullsavestate-restored repeat also matches all121watches, RAM, reconstructedprobes, target and terminal. Expected canonical5136\u21928642.",
+  "scope": "Playback semantics correction for a power-on movie, not a gameplay candidate or input experiment.",
+  "source_basis": {
+    "loadrom": "external/nesl/src/nesl.cpp86\u201393 performs full reset with counter\u22121 and no deadframe.",
+    "poweron": "external/nesl/src/nesl/emu.cpp54\u201359 provides existing fullreset, counter0 anddeadframes1.",
+    "actual_diagnosis": "Unadapted donor native1\u201340 matches canonical FCEUX2\u201341; sameStart42 changes interval phase and delays actual1-1control196\u2192216."
+  },
+  "failure_policy": "Stop and preserve mismatch; no adaptive offsets, extra reset or larger horizon.",
+  "command": "python3 experiments/E043-screen-edge-ending/adapter.py --out local/experiments/E043/donor-adapter-001"
+}
