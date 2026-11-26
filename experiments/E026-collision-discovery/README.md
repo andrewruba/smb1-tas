@@ -121,3 +121,62 @@ Selected mechanisms require root-serialized original-start FCEUX replay.
 Full dumps and images remain in ignored `local/experiments/E026/`; compact
 findings, selected original-start FM2s and exact bounds are retained here.
 No full-run timing, record promotion or global exclusion is claimed at definition.
+
+## Initial findings and exact followup definition
+
+The initial164 entries were committed at `e44c978` before execution. Both harness
+jobs and their unchanged-input observation passes completed with restoration
+controls. All162 changed movies fail to preserve the original late continuation;
+that alone does not close their newly observed contact states.
+
+**Actual new coin state:** `priornone-j6767-h2-inherit` collects the corner coin
+on6785 at X468.8125/Y162 with speed40, collision bits255 and side timer0. R000
+has already lost speed on that frame. The first speed-reset collision moves to
+6786. The coin early-return path still needs instruction-level confirmation.
+Two additional retained seeds collect on6785 with speed40: `j6768-h4` atX468.4375/Y163,
+and `j6769-h1` atX467.875/Y161. Their full original-start input hashes are pinned
+in `followup-plan.json` and the original `plan.json`.
+
+The inherited Left pulse6786 no longer runs after a speed reset: Mario is still
+moving right, so it fails to turn the moving direction before collision zeroes
+speed. Neutral frames then eject left and strand the route outside the wall.
+Retiming that reversal is a specific recovery hypothesis. The new seeds also
+first reach grounded state on6789, three frames before R000, requiring new
+fresh-A timing instead of retaining6793/6797.
+
+**Actual new clip phase:** `j3560-h4-p4-phase0` grounds at3577/3581/3585, one frame
+earlier than R000's first two contacts, with a different embedded X. Its third
+fresh pulse3586 works, but the inherited LR train changes moving direction on
+3588 and the subsequent inputs eject Mario left. A bounded release repair is
+justified by that measured contact sequence, without a runtime-gain claim.
+
+Define124 followup entries, using the unchanged shared harness and observer:
+
+- **99 coin recoveries:** three retained coin parents, each branching6785 and
+  ending6843, with one inherited no-op plus32 combinations. Replace6786–6810
+  with neutral; insert one Left at6787 or6788; fresh-A pulse train starts6790 or6791,
+  hold1 or2, repeats three times with stride4 or5; insert one LR release6801 or6803,
+  then RB through6810. Apply A after directional overlays. Resume the retained
+  parent from6811. These are exact complete masks, not adaptive state writes.
+- **25 clip recoveries:** retained clip parent, branch3585/end3635, one no-op plus
+  A3586 held1 or2 × LR release3588–3593 × LR duration1 or2. Replace3586–3605 with
+  neutral, that A pulse, then the LR interval and RB until3605. Resume the parent
+  afterwards. This changes the observed final-cycle release, not the early seed.
+
+`followup.py` creates and verifies the four exact configs and all full-movie
+hashes. These124 entries use the conditional512 allowance; the initial164/192
+count is unchanged. Root must commit/release this definition before execution.
+Score coin collision timing, signed direction, first successful release past
+the wall, camera separation and recovery speed, then the same local exit
+horizons. Any useful surviving state can earn a separately bounded whole-route
+continuation, even if the unchanged later movie stalls. A local lead over R000
+must also be compared with the faster retained E017 setup before claiming a
+new best. Negative outcomes remain useful mechanism limits.
+
+Root-serialized original-start confirmation of the first coin seed uses the
+unchanged E025 read-only coin/castle worker; the new driver only chooses movie
+and horizon, pins all hashes and uses no savestate:
+
+```sh
+python3 experiments/E026-collision-discovery/verify.py --movie experiments/E026-collision-discovery/candidates/priornone-j6767-h2-inherit.fm2 --end 6843 --out local/experiments/E026/fceux-coin-first-001
+```
