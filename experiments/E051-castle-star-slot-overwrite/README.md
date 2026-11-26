@@ -92,8 +92,8 @@ collision trigger. The last item block is at X2368, at least 864 pixels behind
 the minimum flag-load camera. The nearby X3520 block is coin-only. This is a
 bounded writer/terrain result; it does not close new enemy-retention mechanisms.
 
-Recheck 18 pinned files, 272 retained state values, seven terrain columns and
-the conditional timing arithmetic without launching an emulator:
+Recheck pinned source/evidence, 272 retained state values, seven terrain columns,
+the conditional timing arithmetic and calibration evidence without emulating:
 
 ```sh
 python3 experiments/E051-castle-star-slot-overwrite/check_evidence.py
@@ -101,4 +101,25 @@ python3 experiments/E051-castle-star-slot-overwrite/check_evidence.py
 
 Compact source/retained-state findings belong here. Exhaustive trial output,
 full traces and any local video or savestate belong under `local/experiments/E051/`.
-The first gameplay definition will name an immutable setup/configuration commit.
+Each gameplay definition names an immutable setup/configuration commit.
+
+## First controller experiment: staircase transfer failed
+
+The [defined calibration](staircase-calibration/README.md) ran from clean commit
+`19b4669`: one new P1 history transplanted the attributed donor's 4-1 controls
+after R000's valid 4-1 entry. Its 2,419 assigned input rows contain 1,740 masks
+that differ from the original. It completed two logical episodes and one
+restoration control, using 11,238 updates and 2,419 full-RAM comparisons.
+
+The changed history first enters death engine 11 at frame 4292 and never
+establishes the intended high staircase. Its first ten movement states match
+250 selected donor values, but full RAM differs. The failure's immediate
+collision context was outside the trace windows, so its killer is unknown.
+The later five-slot milestone at 6285 occurs after death, near X369 in a
+restarted level; it is not the required castle-slot state.
+
+[Compact results](staircase-calibration/evidence/README.md) and the complete
+failed movie are retained. No native repair follows from this result. A separate
+canonical-FCEUX diagnostic uses the donor's actual original-start prefix rather
+than assuming its staircase can be transferred to another state. This is a
+reachability fixture, not an R000 timing candidate.

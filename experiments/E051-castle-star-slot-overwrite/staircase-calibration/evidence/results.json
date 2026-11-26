@@ -1,0 +1,109 @@
+{
+  "status": "calibration_failed_before_staircase",
+  "run_status": "complete",
+  "source": {
+    "commit": "19b46696c42397253b1f2351ef60216e368130bd",
+    "dirty": false
+  },
+  "counters": {
+    "episodes": 2,
+    "control_replays": 1,
+    "emulated_frames": 11238,
+    "comparison_frames": 2419
+  },
+  "verified_output_hashes": 8,
+  "verified_candidate_hashes": 2,
+  "candidate_sha256": "5d575fd59bf7ecac45700c6eb32947912689d563ded445fbb67381188e10e4f6",
+  "first_failure": {
+    "frame": 4292,
+    "engine": 11,
+    "cause": "unknown; no failure-frame RAM was captured"
+  },
+  "donor_comparison": {
+    "native_frames": [
+      3981,
+      3990
+    ],
+    "donor_frames": [
+      5136,
+      5145
+    ],
+    "pairs": 10,
+    "fields_per_pair": 25,
+    "matching_values": 250,
+    "field_addresses": {
+      "engine": "000e",
+      "state": "001d",
+      "xpage": "006d",
+      "x": "0086",
+      "xfrac": "0400",
+      "speed": "0057",
+      "force": "0705",
+      "cached": "0700",
+      "facing": "0033",
+      "moving": "0045",
+      "y": "00ce",
+      "yhigh": "00b5",
+      "vy": "009f",
+      "yfrac": "0433",
+      "ydummy": "0416",
+      "vforce": "0709",
+      "fallforce": "070a",
+      "camera_page": "071a",
+      "camera_x": "071c",
+      "collision": "0490",
+      "side_timer": "0785",
+      "climb_timer": "0789",
+      "previous_ab": "000d",
+      "saved_pad": "06fc",
+      "interval": "077f"
+    },
+    "full_RAM_difference_counts": [
+      35,
+      41,
+      41,
+      43,
+      34,
+      28,
+      28,
+      31,
+      34,
+      40
+    ],
+    "same_full_state": false
+  },
+  "historical_context_only": {
+    "donor_frame": 5447,
+    "corresponding_native_frame": 4292,
+    "row": {
+      "donor_frame": 5447,
+      "transplant_equivalent_frame": 4292,
+      "engine": 8,
+      "player_x": 491.5,
+      "player_y": 173,
+      "player_y_high": 1,
+      "player_state": 1,
+      "raw_speed": 24,
+      "raw_y_speed": 4,
+      "counter": 208,
+      "camera": 379,
+      "collision": 255,
+      "saved_pad": 0,
+      "enemy_slots": "0:id18/flag1/state5/X425/Y16/Yhigh1; 1:id17/flag1/state0/X439/Y40/Yhigh1; 2:id18/flag1/state0/X460/Y184/Yhigh1"
+    },
+    "no_causal_inference": true
+  },
+  "new_runs_by_this_review": 0,
+  "input_sha256": {
+    "local/experiments/E051/staircase-calibration-001/run.json": "2b54ec01802fb7f08490d1fabd910065904a152aa2fe9b0207e0e41b78764972",
+    "local/experiments/E051/staircase-calibration-001/trace.csv": "38bd1610a6c1e9ead577a7d1a28d665a69df118f8ab535e43c7d639fa5bd6cd6",
+    "local/experiments/E051/staircase-calibration-001/episodes.csv": "9a202c3cedbb1a72edecbbac83f2e915134fd7aedeed6ab0e1bab6646a9d1ab3",
+    "local/experiments/E051/staircase-calibration-001/milestones.csv": "a1237cf9ce4cc75d1ff49b382dabe8551c4e48c6cff4b12dad530014379bf06b",
+    "local/experiments/E051/staircase-calibration-001/candidates/donor-four-one-inputs.fm2": "5d575fd59bf7ecac45700c6eb32947912689d563ded445fbb67381188e10e4f6",
+    "local/experiments/E043/fceux-donor-001/trace.csv": "de3281a716afe451ff18f4d84a9ffdd36cc55fa95be0b553cdbd38dfb8e1d64c",
+    "experiments/E051-castle-star-slot-overwrite/staircase-calibration/definition.json": "a1f205dd50c6d57669b6f24b896d655d067f367f0057adbfd1efbfd078447984",
+    "experiments/E051-castle-star-slot-overwrite/staircase-calibration/config.json": "99bb2a8dbe9d26c26d5dbd463833941e524db4356ce413397f26a3c12d1bd152",
+    "experiments/E043-screen-edge-ending/source/mars608-happylee-10180S.fm2": "5c0e6031e36509fc0638dfd0ff440162459a49a742441e3cdb9f02f602c3b59a",
+    "external/smb1-disassembly/src/ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164"
+  }
+}

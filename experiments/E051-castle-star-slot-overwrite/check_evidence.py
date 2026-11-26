@@ -19,10 +19,13 @@ def main():
     height = read_json('nofp-height-review/evidence.json')
     writers = read_json('nofp-height-review/writer-evidence.json')
     payoff = read_json('nofp-payoff-review/facts.json')
+    pressure = read_json('slot-pressure-review/facts.json')
+    calibration = read_json('staircase-calibration/evidence/results.json')
     pins = {}
     for evidence, key in [(initial, 'source_hashes'), (slots, 'sources_sha256'),
                           (height, 'source_hashes'), (writers, 'source_hashes'),
-                          (payoff, 'input_sha256')]:
+                          (payoff, 'input_sha256'), (pressure, 'input_sha256'),
+                          (calibration, 'input_sha256')]:
         for name, digest in evidence[key].items():
             assert name not in pins or pins[name] == digest, name
             pins[name] = digest
@@ -65,9 +68,38 @@ def main():
                  if c + 107 + clock(c) + 33 <= facts['required_task4']
                  and clock(c) % 10 not in (1, 3, 6)]
         assert max(clean) == facts['nowrap_preoverwrite_latest_no_firework_contact_necessary']
+    directory = ROOT / 'local/experiments/E051/staircase-calibration-001'
+    run = json.loads((directory / 'run.json').read_text())
+    assert run['status'] == 'complete' and run['source']['dirty'] is False
+    assert run['counters'] == calibration['counters']
+    assert run['counters']['emulated_frames'] == 11238
+    for name, digest in run['outputs_sha256'].items():
+        assert hashlib.sha256((directory / name).read_bytes()).hexdigest() == digest
+    for name, digest in run['candidate_sha256'].items():
+        assert hashlib.sha256((directory / 'candidates' / name).read_bytes()).hexdigest() == digest
+    kept = HERE / 'staircase-calibration/candidates/donor-four-one-inputs-failed.fm2'
+    assert hashlib.sha256(kept.read_bytes()).hexdigest() == calibration['candidate_sha256']
+    with (directory / 'episodes.csv').open() as stream:
+        episode = next(r for r in csv.DictReader(stream) if r['episode_id'] == 'donor-four-one-inputs')
+    assert episode['first_failure_frame'] == '4292' and episode['first_failure_engine'] == '11'
+    with (directory / 'trace.csv').open() as stream:
+        observed = {int(r['frame']): bytes.fromhex(r['ram_hex']) for r in csv.DictReader(stream)
+                    if r['episode_id'] == 'donor-four-one-inputs'}
+    with (ROOT / 'local/experiments/E043/fceux-donor-001/trace.csv').open() as stream:
+        donor = {int(r['frame']): bytes.fromhex(r['ram_hex']) for r in csv.DictReader(stream)}
+    assert 4292 not in observed
+    fields = calibration['donor_comparison']['field_addresses']
+    counts = []
+    for frame in range(3981, 3991):
+        a, b = observed[frame], donor[frame + 1155]
+        assert all(a[int(address, 16)] == b[int(address, 16)] for address in fields.values())
+        counts.append(sum(x != y for x, y in zip(a, b)))
+    assert counts == calibration['donor_comparison']['full_RAM_difference_counts']
+    assert len(fields) * len(counts) == 250
     print(f'E051: {len(pins)} pinned files, {comparisons} retained state values, '
           f'{len(retained)} terrain columns and both conditional timing bounds pass. '
-          'No emulator started; no reachable candidate certified.')
+          'Failed calibration: 11,238 recorded updates and 250 donor-field matches verified. '
+          'No emulator started by this check; no reachable ending candidate certified.')
 
 
 if __name__ == '__main__':

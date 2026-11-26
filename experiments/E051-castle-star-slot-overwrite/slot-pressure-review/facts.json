@@ -1,0 +1,62 @@
+{
+  "new_histories": 0,
+  "new_emulator_runs": 0,
+  "input_sha256": {
+    "local/experiments/E025/fresh-r000-001/trace.csv": "558082d7de5a2e64159893bd3df96615c9a5f66593e85c964a45489f894a919c",
+    "local/experiments/E025/fresh-r000-001/columns.csv": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "local/experiments/E043/r000-001/ram.csv": "ece0537e34dfcae517852232f5076e19d822adf35daeabf41a359481455b9329",
+    "local/experiments/E043/r000-001/observation.json": "f00007256bab79e462c6605c2c1e3b0c97bc5cefbe3d077e108e15f5e2ebfdc0",
+    "local/experiments/E016/fceux-upstream-tie-001/trace.csv": "2ca9a9af309155e6223a1128f1cc862b809f985d65f8d791bdef75679593b8b0",
+    "local/experiments/E016/fceux-upstream-tie-001/validation.json": "b32c5012c4df759b5dc786657ef92fbe4fc63f2b603b8717ca8e44602df9c3e0",
+    "experiments/E016-bill-synchronization/upstream/candidates/upstream-slot3-lower-tie.fm2": "76008de0b647fb1b23c07d26a7a4f0ccede98e51020b12abf34a977a1e13c93d",
+    "experiments/E016-bill-synchronization/upstream/README.md": "5729da5906d5febf313f4564c4c1f21088c672909137f1b49a051a495fbec804",
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164",
+    "external/smb1-disassembly/src/levels/enemies.asm": "6757f4541c62467555302e26135faad42ef2ecc4ae6a267b29ad20c52615efe2",
+    "external/smb1-disassembly/src/levels/objects.asm": "b9fbea0d03404a66977e3f4f400db56e48ece23f104da5e5d383683573b3198b",
+    "local/experiments/E043/fceux-donor-001/trace.csv": "de3281a716afe451ff18f4d84a9ffdd36cc55fa95be0b553cdbd38dfb8e1d64c",
+    "local/experiments/E043/fceux-donor-001/validation.json": "dcf4a82b33c90c476acf6918412ed29b060508961cd54a55fce4dee79c53fd1f",
+    "experiments/E043-screen-edge-ending/source/mars608-happylee-10180S.fm2": "5c0e6031e36509fc0638dfd0ff440162459a49a742441e3cdb9f02f602c3b59a",
+    "experiments/E043-screen-edge-ending/source/provenance.json": "2cc7e8e1d3926f0e911c16d2a44069e00399480fd2c2950dbf62b0a227942a3d"
+  },
+  "source_facts": {
+    "castle_fallback_slot": 5,
+    "required_normal_occupied_slots": 5,
+    "cannon_slots": [
+      0,
+      1,
+      2
+    ],
+    "frenzy_enemy_timer": 1935,
+    "aliases_enemy_frame_timer_slot": 5,
+    "ordinary_spiny_cadence": 128
+  },
+  "scope": "Observed baseline and retained slot3-route inventory; no claim that arbitrary input-controlled Lakitu/Spiny histories are impossible.",
+  "transplant_prerequisite": {
+    "donor_entry_frame": 5136,
+    "R000_entry_frame": 3981,
+    "frame_translation": -1155,
+    "full_RAM_byte_differences": 35,
+    "R000_FrameCounter": 165,
+    "donor_FrameCounter": 153,
+    "R000_rng": [
+      66,
+      254,
+      123,
+      135,
+      112,
+      126,
+      158
+    ],
+    "donor_rng": [
+      122,
+      242,
+      7,
+      227,
+      236,
+      43,
+      243
+    ],
+    "status": "source-supported new-history calibration only; no transplant replay or state-equivalence claim"
+  }
+}

@@ -4,6 +4,37 @@ Review date: 2026-11-26. This review separates implemented tooling from the next
 proposed additions. It used existing source and evidence and added no gameplay
 histories. R000 remains the 17,868-frame benchmark.
 
+## E051 breakpoint: make failure context the next small upgrade
+
+E051 supplies a concrete reason to bring the event-context proposal below
+forward. Its one donor-input transplant completed the bounded runner correctly
+but reached death engine 11 at frame 4292. The declared trace windows covered
+the entry and intended late staircase, so the first-failure time is known while
+the preceding collision states are absent. The first ten observed movement
+states matched the donor; that was insufficient to certify the later setup.
+Repeating a whole replay merely to recover this context spends time without
+adding a new controller history.
+
+For a separately versioned runner, make the next increment a bounded RAM window
+around the first failure signal and named milestones: for example eight frames
+before and eight after, clipped to the declared episode horizon. Include the
+trigger frame even if execution ends there; deduplicate overlapping snapshots
+while preserving every event reference. Predeclare the maximum snapshot count
+and report actual counts. Keep the original V2 runner and its pins unchanged.
+
+The evidence should retain exact input masks, complete movie provenance, room,
+engine, internal counter, RNG, object slots and full RAM. Label the trigger as
+an observed failure signal; it does not identify the responsible enemy or
+collision instruction by itself. Do not treat matching projected entry fields
+as a guarantee that a transplanted controller sequence transfers.
+
+Acceptance fixture: replay the unchanged E051 failed movie and recover frames
+4284–4300, including the engine transition at 4292, with exact exported inputs
+and restoration checks. Overlapping events, an event at the final frame and a
+missed event need coverage. This feature remains proposed, not implemented.
+For the current mechanism diagnostic, the canonical FCEUX donor prefix is the
+established starting history; the failed transplant is preserved separately.
+
 ## Already implemented and verified
 
 The separate [V2 runner](HARNESS_V2.md) provides named first-match milestones,
