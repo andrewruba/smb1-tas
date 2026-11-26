@@ -12,9 +12,24 @@ of ending to a screen wrap and collision with a block on the left.
 
 This is a published setup newly added to our research catalog, not a newly
 discovered game mechanism or a demonstrated transfer to the running category.
-First measure the donor's actual offset-building contacts, wrap, ending trigger,
-and complete setup cost. Only a concrete transferable state earns a separately
-defined input family. R000 remains the benchmark; no saving is claimed.
+Original-start pinned FCEUX now confirms the donor: flag contact at7585 has
+separation242.5; the climbing switch at7647 adds14, triggers a left-edge clamp,
+then a descending foot collision clears bit0 and starts timer conversion in
+the same frame. It reaches correct4-2 at8642. This is an unchanged donor replay,
+with no transfer to the running route. Native startup diagnostics are retained
+separately; the donor evidence is authoritative FCEUX observation.
+
+The donor still needs62 frames from pole contact to timer conversion, versus
+R000's126. A simple lower grab does not combine the two shortcuts: Y162–164
+settles at160, and the later wrap selects landing and a left-side collision
+that clears only bit2. The useful donorY158 contact instead clears bit0 through
+foot impedance. This is a source/observed-state restriction, not a global
+exclusion of different endings. R000 needs its same-path timer6 arm by5914,
+nine frames before5923, for predicted4-2 readiness6563 rather than6584.
+The literal donor contacts/exits are too costly; any transfer needs materially
+cheaper separation plus the actual ending/clock gates. A small running-pipe
+prerequisite is being defined from R000. R000 remains the benchmark; no saving
+is claimed.
 
 Two other read-only prerequisite checks supplied no new trial. Earlier title
 Start is predicted to catch the same loading tick and first-control frame196;

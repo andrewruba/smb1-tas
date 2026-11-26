@@ -1,0 +1,128 @@
+{
+  "id": "E043",
+  "status": "verified_published_donor_mechanism",
+  "original_start": true,
+  "changed_input_histories": 0,
+  "new_gameplay_executed_by_checker": 0,
+  "attribution": {
+    "authors": [
+      "Mars608",
+      "HappyLee"
+    ],
+    "submission": "https://tasvideos.org/10180S",
+    "publication": "https://tasvideos.org/6972M",
+    "movie": "experiments/E043-screen-edge-ending/source/mars608-happylee-10180S.fm2",
+    "movie_sha256": "5c0e6031e36509fc0638dfd0ff440162459a49a742441e3cdb9f02f602c3b59a",
+    "input_rows": 24429,
+    "category_limit": "Walkathon donor is not an NTSC warps speed record and does not establish a transferable setup or gain.",
+    "emulator_discrepancy": "The downloaded original FM2 header says emuVersion 22020; the publication names FCEUX 2.6.4. Neither is rewritten or treated as current local replay verification."
+  },
+  "replay_source": {
+    "commit": "8b853df50ee8a7e5304d329d4b709c66b99acd36",
+    "dirty": false
+  },
+  "settings": {
+    "PAL": 0,
+    "NewPPU": 0
+  },
+  "coverage": {
+    "first": 1,
+    "last": 13000,
+    "contiguous_full_ram_frames": 13000,
+    "bytes_per_snapshot": 2048,
+    "hook_rows": 1646,
+    "hook_counts": {
+      "clamp_after": 66,
+      "clamp_before": 66,
+      "ending_collision_test": 454,
+      "impede_after": 138,
+      "impede_entry": 138,
+      "impede_reset": 41,
+      "offscreen_bits": 576,
+      "star_task_after": 40,
+      "star_task_increment": 1,
+      "switch_after": 1,
+      "switch_before": 1,
+      "vine_entry": 62,
+      "vine_placed": 62
+    },
+    "selected_states": 11,
+    "selected_hooks": 19
+  },
+  "first_events": {
+    "four_one_ready": 5136,
+    "flag_contact": 7585,
+    "ending_engine5": 7646,
+    "star_task2": 7647,
+    "four_two_ready": 8642
+  },
+  "mechanism": {
+    "wrap_frame": 7647,
+    "hook_order": [
+      "switch_before",
+      "switch_after",
+      "offscreen_bits",
+      "clamp_before",
+      "clamp_after",
+      "impede_entry",
+      "impede_reset",
+      "impede_after",
+      "ending_collision_test",
+      "star_task_increment",
+      "star_task_after"
+    ],
+    "before_x": 3593.5,
+    "switch_x": 3607.5,
+    "clamp_x": 3351.5,
+    "after_impede_x": 3350.5,
+    "camera": 3351,
+    "y": 158,
+    "moving": 1,
+    "foot_nibble": 14,
+    "foot_tile": 97,
+    "last_foot_probe_address": "0x0662",
+    "foot_probe_tiles": {
+      "0x0661": 97,
+      "0x0662": 97
+    },
+    "collision_after": 254,
+    "star_task_instruction_after": 1,
+    "star_task_after_frame": 2
+  },
+  "native_comparison": {
+    "status": "not_performed_by_this_checker",
+    "scope": "Separate adapter evidence owns cross-core comparison."
+  },
+  "qualification": "Reproduces the attributed walkathon mechanism only. No edited inputs, transferred setup, NTSC-warps timing gain, full-run gain or new-discovery claim.",
+  "low_contact_argument": {
+    "path": "experiments/E043-screen-edge-ending/low-contact-source.md",
+    "sha256": "cc00af8bd9d04ff21e971dff27455cfb70987891208b6fe61b5b281b52d86a33",
+    "status": "Conditional source reasoning; no low-contact gameplay trial."
+  },
+  "source_files_sha256": {
+    "experiments/E043-screen-edge-ending/verification-plan.json": "55a6e0ad755a9a152ad11eb3cbe3004a78bbbb638ff736378776996df999da32",
+    "experiments/E043-screen-edge-ending/source/provenance.json": "2cc7e8e1d3926f0e911c16d2a44069e00399480fd2c2950dbf62b0a227942a3d",
+    "local/experiments/E043/fceux-donor-001/validation.json": "dcf4a82b33c90c476acf6918412ed29b060508961cd54a55fce4dee79c53fd1f",
+    "local/experiments/E043/fceux-donor-001/complete.txt": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+    "local/experiments/E043/fceux-donor-001/trace.csv": "de3281a716afe451ff18f4d84a9ffdd36cc55fa95be0b553cdbd38dfb8e1d64c",
+    "local/experiments/E043/fceux-donor-001/hooks.csv": "c3271ef44f0399e81aa2a612e972d754d7ab8cc6240315128fbb3abb5f1fadfa"
+  },
+  "replay_dependency_hashes": {
+    "movie": "5c0e6031e36509fc0638dfd0ff440162459a49a742441e3cdb9f02f602c3b59a",
+    "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+    "driver": "a4eb5b7ff62de47305c6986cf566d1293f371f9f775273ec8be4466bce7166d0",
+    "worker": "fa41fa5975ded5a171fa8e5edb244b9c79e5e8b7900d252791822a143f58f388",
+    "plan": "55a6e0ad755a9a152ad11eb3cbe3004a78bbbb638ff736378776996df999da32",
+    "parser": "9435b178e933dbad70dcce2720fc2395b40bf8dfbe994ff4ba92bd4d43f461a7",
+    "game_source": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "game_listing": "7632fbed440361dad1e447dbbdc9bd3896b1540e541504e7de195b6a1084eee3",
+    "toolchain": "29d7fd852e82462351de2fa673e058bc508b8175da29da53c16485e1321dff83",
+    "harness": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+  },
+  "checker_sha256": "a1bc3e385ad55b37e18b115da5f0a3167360de3bab04806c3710163a555cadad",
+  "evidence_sha256": {
+    "fceux-selected-states.csv": "85cf7d57e464479c68a771a320256f5eee6cfdfe10acc5fd738940e9aa690fa3",
+    "fceux-selected-hooks.csv": "a059dc5bce52d7e9185a941b1e985fee0b63e8884ca699671cfaeacc2fa97426"
+  }
+}

@@ -60,7 +60,7 @@ is 5424; StarFlagTask 2 begins at 5550. These are comparison points, not donor
 frame predictions. Full snapshots preserve both sides of any decisive transition
 for a later independent FCEUX replay and executed collision hooks.
 
-Exact commands after the root commits and authorizes this definition:
+Original commands, executed from the committed definition (the exact pinned README is preserved in [evidence/initial/README.md](evidence/initial/README.md)):
 
 ```sh
 python3 experiments/E043-screen-edge-ending/observe.py --check
@@ -74,8 +74,62 @@ expand the scope. `--check` parses/pins/serializes only and never starts emulati
 
 ## Results and conclusion
 
-Defined, not executed. Zero changed-input histories and no new record.
-[results.csv](results.csv) is intentionally empty until observation. Compare the
-donor’s section-relative setup and ending durations, not its absolute movie clock,
-with R000. A native repeat proves local determinism; independent pinned FCEUX and
-calibrated full-run timing remain necessary for any eventual improvement claim.
+The unchanged original donor reproduces the screen-edge ending in pinned FCEUX.
+At frame 7585 it grabs the flag at X3593.5, Y44, camera3351: separation242.5.
+At7647 the climbing switch adds14, giving separation256.5. Executed hooks show
+an offscreen mask255, a left-edge clamp to3351.5, and a collision correction to
+3350.5 with collisionbit0 cleared. StarFlagTask reaches2 on that same frame.
+This establishes the donor mechanism; no input-transfer attempt has run.
+
+| Event | Donor (FCEUX) | R000 (native, exact restored repeat) |
+| --- | ---: | ---: |
+| 4-1 control | 5136 | 3981 |
+| Flag contact | 7585 | 5424 |
+| Castle-walk engine5 | 7646 | 5424 |
+| StarFlagTask2 | 7647 | 5550 |
+| StarFlagTask3 | 7946 | 5891 |
+| StarFlagTask4 | 7978 | 5923 |
+| Correct underground4-2 control | 8642 | 6584 |
+
+Flag-to-StarFlagTask2 takes62 donor frames versus126 in R000. Their countdowns
+also differ:299 versus341 frames from task2 to task3. Their entry-to-flag/setup
+trajectories differ substantially. These are different-category observations,
+**not a transferable64-frame or106-frame saving**. The author's21-frame claim
+compares walkathon versions; it is not an improvement over R000.
+
+There were zero changed-input histories: one external original donor and one
+original R000 benchmark. Four native original-start attempts comprised the failed
+unadapted donor, successful R000 observation, unchanged donor prefix diagnostic,
+and failed strict power-on adapter. One restored section repeat completed for
+R000 (2604 frames ×121 watches and2604 full RAM pairs). One canonical original-start
+FCEUX donor replay observed13000 complete RAM frames and the executed ending hooks.
+No candidate or record was promoted.
+
+The unadapted native donor failed to reach4-1 by13000. Its first RAM/watch difference
+from FCEUX is frame3; native1–40 instead match FCEUX2–41 exactly. The sameStart42
+lands on a different interval phase, and normal1-1 control is216 instead of196.
+A separately committed playback adapter used existing `emu.poweron()` before the
+unchanged original row1. Its strict gate matched42 complete RAM frames, then
+stopped at43: only sprite-shadow addresses$022c/$0230 differed (native0, FCEUX248).
+All121 watched fields agreed there, but the full-RAM requirement was not waived;
+no later native donor claim or adaptive correction followed. Both diagnostic
+source manifests retain their actual dirty flags and checked dependency pins.
+
+Compact evidence and checks:
+
+- [Timing and executed hook summary](evidence/observation-summary.json),
+  [event table](evidence/timing-events.csv), and
+  [wrap hook states](evidence/wrap-hook-summary.csv).
+- [Native diagnosis and scope](evidence/native-diagnosis.json),
+  [prefix definition](prefix-plan.json), and [strict adapter definition](adapter-plan.json).
+- Root-owned FCEUX verification and original full traces remain separate; full RAM,
+  logs and mismatch snapshots are local-only. Native donor compatibility remains
+  unverified; FCEUX is authoritative for the observed donor mechanism.
+
+Run `python3 experiments/E043-screen-edge-ending/catalog.py` to validate the
+preserved historical definition, original movies, all observation sources,
+counts, timing and hook evidence. The original `observe.py --check` pins its
+pre-outcome README; the catalog explicitly validates the preserved copy instead.
+The adapter/prefix checks retain their separately pinned files. A running-route
+transfer still needs an affordable measured setup and an earlier next-section
+boundary; no such saving is claimed by this observation stage.

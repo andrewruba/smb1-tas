@@ -1,0 +1,56 @@
+{
+  "status": "complete",
+  "source": {
+    "commit": "9dd53076a5acb4e74acfcb5cd83c9a901f0c8c6d",
+    "dirty": false
+  },
+  "created_at": "2026-11-26T17:47:07.800795+00:00",
+  "parent": "r000",
+  "parent_path": "movies/reference/happylee-smb-warps-1715M.fm2",
+  "parent_sha256": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+  "movie_header": {
+    "version": "3",
+    "emuVersion": "9828",
+    "rerecordCount": "9739",
+    "palFlag": "0",
+    "romFilename": "Super Mario Bros. (JU) [!]",
+    "romChecksum": "base64:jjYwGG411HcjG/j9UOVM3Q==",
+    "guid": "9DC2C910-F325-2B4B-8543-0DBB5060B555",
+    "fourscore": "0",
+    "port0": "1",
+    "port1": "1",
+    "port2": "0",
+    "comment": "author  HappyLee"
+  },
+  "unchanged_original_inputs": true,
+  "changed_input_histories": 0,
+  "explicit_unchanged_histories": 1,
+  "automatic_full_state_repeats": 1,
+  "end_frame_bound": 13000,
+  "definition_sha256": "69c45a53e69dd9a34f023c2902090628f0e3b4a887554a22c357cbb30b353385",
+  "job_sha256": "00006b146abe1f8b42ff730410fe41faa37482634d5f70968b1582d34d34c555",
+  "command": [
+    "/Users/andrewruba/code/smb1-tas/external/nesl/build/nesl",
+    "/Users/andrewruba/code/smb1-tas/experiments/E043-screen-edge-ending/observe.lua"
+  ],
+  "branch_frame": 3981,
+  "terminal_frame": 6584,
+  "target_frame": 6584,
+  "full_state_repeat_passed": true,
+  "trace_rows": 2604,
+  "watched_fields": 121,
+  "full_ram_pairs": 2604,
+  "terminal_ram_repeat": true,
+  "outputs_sha256": {
+    "summary.csv": "b95a62a61be05993c2b98a4c5fb41ee392eb79aaa9a34f31f0a22cd062e48eb7",
+    "post-frame-probes.csv": "4b6a3099823372e31d10ae9a458aab164ddc0baaa379903d697455f33bb78686",
+    "runner.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "complete.txt": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+    "trace.csv": "e7dc33ffddd46b4a45094e26bce072643aa65cab527387668103de3a4d90ba90",
+    "ram.csv": "ece0537e34dfcae517852232f5076e19d822adf35daeabf41a359481455b9329",
+    "events.csv": "f3c358cae61717c12caf115c64e113123940550933ebc15d4694c8cc96058f97",
+    "job.lua": "00006b146abe1f8b42ff730410fe41faa37482634d5f70968b1582d34d34c555",
+    "branch-ram.hex": "6f1622e0f974595b8e6f9f0b125910a35d618d331ba9b5c136e68b95f97c1d3a",
+    "terminal-ram.hex": "1c998bc0701651eccedf9555f7cadac0b2849fa685624d623d9d2279045fdbbe"
+  }
+}

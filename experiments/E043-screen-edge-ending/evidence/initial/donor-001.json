@@ -1,0 +1,42 @@
+{
+  "status": "failed",
+  "source": {
+    "commit": "9dd53076a5acb4e74acfcb5cd83c9a901f0c8c6d",
+    "dirty": false
+  },
+  "created_at": "2026-11-26T17:47:07.802705+00:00",
+  "parent": "donor",
+  "parent_path": "experiments/E043-screen-edge-ending/source/mars608-happylee-10180S.fm2",
+  "parent_sha256": "5c0e6031e36509fc0638dfd0ff440162459a49a742441e3cdb9f02f602c3b59a",
+  "movie_header": {
+    "version": "3",
+    "emuVersion": "22020",
+    "rerecordCount": "7991",
+    "palFlag": "0",
+    "romFilename": "Super Mario Bros. (JU) [!]",
+    "romChecksum": "base64:jjYwGG411HcjG/j9UOVM3Q==",
+    "guid": "648339D3-72F0-0E72-69D3-E4EAE6772527",
+    "fourscore": "0",
+    "microphone": "0",
+    "port0": "1",
+    "port1": "0",
+    "port2": "0",
+    "FDS": "0",
+    "NewPPU": "0",
+    "RAMInitOption": "0",
+    "RAMInitSeed": "0",
+    "comment": "author Mars608 & HappyLee"
+  },
+  "unchanged_original_inputs": true,
+  "changed_input_histories": 0,
+  "explicit_unchanged_histories": 1,
+  "automatic_full_state_repeats": 1,
+  "end_frame_bound": 13000,
+  "definition_sha256": "69c45a53e69dd9a34f023c2902090628f0e3b4a887554a22c357cbb30b353385",
+  "job_sha256": "0dba6448362129958cafc04f82fc698de07fc9e4e8230edfdfc35801f3ed5d49",
+  "command": [
+    "/Users/andrewruba/code/smb1-tas/external/nesl/build/nesl",
+    "/Users/andrewruba/code/smb1-tas/experiments/E043-screen-edge-ending/observe.lua"
+  ],
+  "error": "Command '['/Users/andrewruba/code/smb1-tas/external/nesl/build/nesl', '/Users/andrewruba/code/smb1-tas/experiments/E043-screen-edge-ending/observe.lua']' returned non-zero exit status 255."
+}

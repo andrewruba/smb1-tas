@@ -1,0 +1,90 @@
+{
+  "id": "E043",
+  "stage": "unchanged source observation",
+  "changed_input_histories": 0,
+  "external_donor_movies": 1,
+  "unchanged_benchmark_movies": 1,
+  "native_original_start_attempts": 4,
+  "native_completed_section_observations": 1,
+  "native_completed_restored_repeats": 1,
+  "native_failed_branch_matches": 1,
+  "native_completed_prefix_diagnostics": 1,
+  "native_failed_startup_adapters": 1,
+  "canonical_fceux_original_start_observations": 1,
+  "native_r000": {
+    "source": {
+      "commit": "9dd53076a5acb4e74acfcb5cd83c9a901f0c8c6d",
+      "dirty": false
+    },
+    "branch_frame": 3981,
+    "target_frame": 6584,
+    "watched_fields": 121,
+    "trace_pairs": 2604,
+    "full_ram_pairs": 2604
+  },
+  "native_donor_failure": {
+    "source": {
+      "commit": "9dd53076a5acb4e74acfcb5cd83c9a901f0c8c6d",
+      "dirty": false
+    },
+    "end_frame_bound": 13000,
+    "reason": "No matching4-1control; no donor native timing claim."
+  },
+  "donor_fceux": {
+    "source": {
+      "commit": "8b853df50ee8a7e5304d329d4b709c66b99acd36",
+      "dirty": false
+    },
+    "full_ram_frames": 13000,
+    "movie_sha256": "5c0e6031e36509fc0638dfd0ff440162459a49a742441e3cdb9f02f602c3b59a",
+    "emulator_sha256": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+    "settings": {
+      "PAL": 0,
+      "NewPPU": 0
+    }
+  },
+  "timing": {
+    "donor": {
+      "events": {
+        "control_4_1": 5136,
+        "control_4_2": 8642,
+        "flag_contact": 7585,
+        "castle_walk_engine5": 7646,
+        "star2": 7647,
+        "star3": 7946,
+        "star4": 7978
+      },
+      "entry_to_flag": 2449,
+      "flag_to_star2": 62,
+      "star2_to_star3": 299,
+      "star3_to_star4": 32,
+      "section_duration": 3506
+    },
+    "r000": {
+      "events": {
+        "control_4_1": 3981,
+        "control_4_2": 6584,
+        "flag_contact": 5424,
+        "castle_walk_engine5": 5424,
+        "star2": 5550,
+        "star3": 5891,
+        "star4": 5923
+      },
+      "entry_to_flag": 1443,
+      "flag_to_star2": 126,
+      "star2_to_star3": 341,
+      "star3_to_star4": 32,
+      "section_duration": 2603
+    }
+  },
+  "observed_mechanism": "Donor grabs the flag at separation242.5, then its rightward climbing switch adds14. The offscreen mask becomes255, the left clamp moves Mario to cameraX3351.5, and the hooked collision ejects to3350.5 with collisionbit0clear. StarFlagTask reaches2 on that same7647 frame.",
+  "qualification": "Different-category unchanged source observation. Setup/clock/countdown differ fromR000; these timing spans are not transferable savings. No edited history, frame-rule improvement, calibrated full-run result, or promoted record.",
+  "source_files_sha256": {
+    "local/experiments/E043/r000-001/observation.json": "f00007256bab79e462c6605c2c1e3b0c97bc5cefbe3d077e108e15f5e2ebfdc0",
+    "local/experiments/E043/donor-001/observation.json": "16e49b0f006e5ccbef04774dedb1facb43edbc92271f90ae8c016692182e3ef7",
+    "local/experiments/E043/donor-001/runner.log": "3fb93bd113d8ebfdde64e21d9c2f153b8c002e10bc12cf91a49a66b071d4172f",
+    "local/experiments/E043/fceux-donor-001/validation.json": "dcf4a82b33c90c476acf6918412ed29b060508961cd54a55fce4dee79c53fd1f",
+    "local/experiments/E043/fceux-donor-001/trace.csv": "de3281a716afe451ff18f4d84a9ffdd36cc55fa95be0b553cdbd38dfb8e1d64c",
+    "local/experiments/E043/fceux-donor-001/hooks.csv": "c3271ef44f0399e81aa2a612e972d754d7ab8cc6240315128fbb3abb5f1fadfa"
+  }
+}

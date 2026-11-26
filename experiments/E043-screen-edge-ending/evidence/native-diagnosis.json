@@ -1,0 +1,47 @@
+{
+  "prefix_source": {
+    "commit": "cb3e7578e07ae9cd3bbc981b147714409e1de700",
+    "dirty": true
+  },
+  "adapter_source": {
+    "commit": "e7d7c4b9afc99571461ca2451a0baf67e3ee6c5c",
+    "dirty": true
+  },
+  "prefix_frames": 13000,
+  "full_startup_snapshots": 261,
+  "terminal_full_snapshots": 1,
+  "compared_same_frame_startup_ram": 260,
+  "compared_same_frame_watch_values": 31460,
+  "first_full_ram_difference": 3,
+  "first_watched_difference": 3,
+  "unadapted_native_frames1_to40_equal_fceux_frames2_to41": true,
+  "start42_interval_native": 6,
+  "start42_interval_fceux": 7,
+  "first_normal_game_control_native": 216,
+  "first_normal_game_control_fceux": 196,
+  "source_explanation": "Unadapted loadrom has no power-on deadframe; native startup is one frame ahead through the pre-Start prefix. The same Start42 lands on a different interval phase; screen timer initialization misses a decrement and normal control is20frames later. This diagnoses unadapted playback, not a controller failure.",
+  "adapter_result": "Existing pre-row1 poweron matched all2048bytes for42frames, then stopped at the first strict gate mismatch43. No continued section or restored repeat occurred; no adaptive correction or relaxed gate.",
+  "adapter_first_mismatch_frame": 43,
+  "adapter_first_mismatch_bytes": [
+    {
+      "address": "0x022c",
+      "native": 0,
+      "fceux": 248
+    },
+    {
+      "address": "0x0230",
+      "native": 0,
+      "fceux": 248
+    }
+  ],
+  "adapter_watched_fields_equal_at_failure": true,
+  "qualification": "Native donor compatibility remains unverified. Canonical original-start FCEUX provides the donor mechanism evidence. Dirty source flags are preserved; the exact runtime/input/dependency pins passed for both diagnostics.",
+  "source_files_sha256": {
+    "local/experiments/E043/donor-prefix-001/observation.json": "9bbb37df82e0f9b0395d2fe3de995a7de586c9a93d1fe4b551a64492e46bc09b",
+    "local/experiments/E043/donor-prefix-001/trace.csv": "9c853bf83cf4d219e8b6171f0b428f09ebe792665a976f31d556c218ace52a7e",
+    "local/experiments/E043/donor-prefix-001/startup-ram.csv": "2214b5b04b8a224e04a332a64ff7853cf469fa9304b1cf27450f4fbae6d03eff",
+    "local/experiments/E043/donor-adapter-001/observation.json": "fad754eac25f553d15dec7471ce5208a20d54c06b21c00235570fa1094402326",
+    "local/experiments/E043/donor-adapter-001/runner.log": "cdfd39582c77acde240d60f2ce8a1a538e21d609996bdd3f4beefef15b65ab28",
+    "local/experiments/E043/donor-adapter-001/mismatch.txt": "4f6e0fe1e722b594cc4b23a5cc1b2172076e2cebb71986c6ed0c78414943b839"
+  }
+}
