@@ -47,7 +47,18 @@ savestates. They justify no RAM-equivalence pruning rule. They do show that the
 recorded RAM supplies no overlooked continuation advantage for these tied
 entries.
 
-## Next concrete archive
+## E042 archive lead and completed follow-up
+
+The subsequent [E048 observation](../experiments/E048-tied-entry-phase/RESULTS.md)
+resolves the collision-phase question described below. Original-start FCEUX
+shows initialization clearing `$0009` nine frames earlier in the failed splice,
+followed by tied control at 7933 but opposite collision parity. Executed hooks
+confirm the Buzzy Beetle stomp at 8026 instead of 8027. RNG and interval agree;
+horizontal progress remains equal and the 22 measured player/camera fields
+reconverge at 8043. Full RAM remains different. This illustrates why the index
+now exposes the internal counter and all seven RNG bytes separately.
+
+The following archive description records the evidence available before E048.
 
 E042's tied 8-1 arrival at 7933 is a useful next offline query. Its
 [first suffix repair](../experiments/E042-top-clip-force-phase/finish/README.md)

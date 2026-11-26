@@ -1,5 +1,12 @@
 # E048 — observe collision phase after a tied 8-1 entry
 
+**Completed observation:** [results](RESULTS.md) confirm that clearing the internal
+counter nine frames earlier changes the first Buzzy Beetle stomp from 8027 to
+8026, despite tied 8-1 control. No horizontal lead is gained; the measured
+player/camera fields reconverge at 8043. The calibrated observer records 485
+full RAM snapshots with 9215 archived values matching. No new input histories
+or timing gain. The original failed observer remains preserved below.
+
 This is a defined observational experiment, not an input search. Replay exactly
 three existing complete movies from their original starts in pinned FCEUX:
 R000, E042's failed R000-suffix splice, and E042's verified local-warp-suffix tie.

@@ -100,8 +100,20 @@ The new [continuation-state audit](CONTACT_STATE_AUDIT.md) confirms that E045
 and E047's useful ties have already converged to baseline RAM at their scored
 section entries. E042 remains a concrete exception to investigate: its earlier
 final warp entry changes the internal frame-counter phase despite tied 8-1
-readiness and identical later inputs. Existing logs omit the decisive collision
-state, so an unchanged-movie observation is the next check before new inputs.
+readiness and identical later inputs. [E048](../experiments/E048-tied-entry-phase/RESULTS.md)
+now verifies the cause with unchanged original-start FCEUX replays: clearing
+the internal counter nine frames earlier changes the first Buzzy Beetle stomp
+from 8027 to 8026. RNG and interval agree, and no horizontal lead appears. The
+22 measured player/camera fields reconverge at 8043, while counter/object
+differences remain. This is a useful comparison rule, not a faster continuation.
+
+E048 also repairs and calibrates frame observation: the initial Lua yield is
+not an emulated frame, and initialization hooks can straddle two video frames.
+Its successful totals are 485 full RAM snapshots, 9215 historical values and 96
+startup RAM pairs. The offline index now exposes the internal counter and RNG
+explicitly; its 45 tests pass and 1292 historical rows retain all previous values.
+The next phase experiment needs a specific contact where altered parity improves
+a scored continuation, rather than extending the failed suffix without a mechanism.
 
 A newly located [August 2026 submission by Destroyer3886](https://tasvideos.org/10643S)
 reports a controller-played full flagpole glitch in 1-1 as part of an 8:05.750

@@ -5,6 +5,16 @@ does not change the three movies, game state or emulator. Root owns commits,
 authorization and serialized FCEUX launches. This README is mutable outcome
 documentation; `plan.json` and the runtime/evidence pins are the frozen contract.
 
+## Completed execution
+
+The calibration and all three observations passed from clean commit `06cdee5`.
+The first yield returned at frame zero; 24186 total yields produced 24182
+completed frames. Recorded totals are 485 full RAM snapshots, 335 hook rows,
+9215 matching archived values and 96 full-RAM startup comparison pairs. All
+observed before/hook counters match their enclosing after-frame counters.
+Initialization spans two frames and is correctly attributed per hook.
+See the parent [results](../RESULTS.md) and offline `../catalog.py --check`.
+
 ## Failure and evidence boundary
 
 The original E048 observer assumed each `frameadvance()` return completed one

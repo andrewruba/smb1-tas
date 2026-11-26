@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "E048",
   "title": "Observe collision phase after a tied 8-1 entry",
-  "status": "active",
+  "status": "completed",
   "baseline_record": "R000",
   "created_at": "2026-11-26",
-  "summary": "The first unchanged R000 observation failed a Lua startup/frame-counter assumption before recording the planned window. Failed evidence preserved; a separately defined observer calibration precedes further collision-phase observations. Zero new input histories or verified timing gains.",
+  "summary": "Calibrated unchanged-movie FCEUX observations confirm that nine-frame-earlier initialization changes collision parity and the first Buzzy Beetle stomp (8026 versus 8027) despite tied 8-1 control. No horizontal lead; 22 measured player/camera fields reconverge at 8043. Validated 485 RAM snapshots and 9215 archived values; zero new input histories or timing gains. Original observer failure preserved.",
   "record_ids": []
 }
