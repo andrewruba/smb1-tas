@@ -1,0 +1,132 @@
+{
+  "experiment": "E025",
+  "scope": "Two unchanged observations of E017 retimed parent; zero candidate input trials.",
+  "observations": 2,
+  "new_input_trials": 0,
+  "restoration_controls": 1,
+  "frames_per_core": 140,
+  "full_ram_bytes_compared_per_frame": 2048,
+  "total_ram_bytes_compared": 286720,
+  "actual_player_block_samples": 950,
+  "hook_counts": {
+    "scroll_entry": 140,
+    "bg_entry": 140,
+    "sample_begin": 950,
+    "sample_result": 950,
+    "foot_check": 79,
+    "ground_land": 78,
+    "pipe_entry": 78,
+    "warp_activate": 1
+  },
+  "checks": {
+    "full_cross_core_fields_and_ram_equal": true,
+    "sample_adders_addresses_and_metatiles_verified": true,
+    "unchanged_parent_and_tool_hashes": true,
+    "native_full_ram_restoration_replay": true
+  },
+  "provenance": {
+    "native": {
+      "local_source": "local/experiments/E025/roof-map-native-001",
+      "manifest": {
+        "status": "complete",
+        "engine": "native",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-retimed.fm2",
+        "first": 7526,
+        "last": 7665,
+        "unchanged_observations": 1,
+        "new_input_trials": 0,
+        "restoration_controls": 1,
+        "hashes": {
+          "movie": "d813704d3a11cb7390bf602802cd8e031aa4c0f646188796a4c1d7f54eb1215d",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "driver": "9b70270e577585557b69241d30c99ddad6f5c4e7db9c9ec7abfcd98a01b62171",
+          "worker": "3c96c6aca182c66385a33ca72b26632adbcfc242c42b82b343cbfdeaa287ad77",
+          "job": "936ec72d064cce62647f3da7c0be4344a361fdb6158b100cf328397df8dc2059"
+        },
+        "command": [
+          "/Users/andrewruba/code/smb1-tas/external/nesl/build/nesl",
+          "/Users/andrewruba/code/smb1-tas/experiments/E025-next-route-tests/roof/map.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "git": {
+          "commit": "387b4a47854a696e6864fc04d2de8cbd5c035175",
+          "dirty": true
+        },
+        "output_sha256": {
+          "trace.csv": "d905d585f850725188e59de53187b91f41ffce7292e7639aee41edc20f43431e"
+        }
+      },
+      "manifest_sha256": "a66144c4a9dbb2336bce197a747c6ff794580f16c11120b794cb7a9d8b2d5af2"
+    },
+    "fceux": {
+      "local_source": "local/experiments/E025/roof-map-fceux-001",
+      "manifest": {
+        "status": "complete",
+        "engine": "fceux",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-retimed.fm2",
+        "first": 7526,
+        "last": 7665,
+        "unchanged_observations": 1,
+        "new_input_trials": 0,
+        "restoration_controls": 0,
+        "hashes": {
+          "movie": "d813704d3a11cb7390bf602802cd8e031aa4c0f646188796a4c1d7f54eb1215d",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "driver": "9b70270e577585557b69241d30c99ddad6f5c4e7db9c9ec7abfcd98a01b62171",
+          "worker": "3c96c6aca182c66385a33ca72b26632adbcfc242c42b82b343cbfdeaa287ad77",
+          "job": "a1e0ff28442e25ea81fb22ef50e1621e4b704ab39b15a19017d919287f8c4ae0"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-retimed.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E025-next-route-tests/roof/map.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "git": {
+          "commit": "387b4a47854a696e6864fc04d2de8cbd5c035175",
+          "dirty": true
+        },
+        "output_sha256": {
+          "trace.csv": "d905d585f850725188e59de53187b91f41ffce7292e7639aee41edc20f43431e",
+          "hooks.csv": "10cd08d93850af0fd604bd705c88d0a2ec336eb646c5538eb04897394c6482cb"
+        }
+      },
+      "manifest_sha256": "981549310e3a6291a0777e5b1e87f34640b037b7c302a9f1c8048f9980607b3b"
+    }
+  },
+  "source": {
+    "prg_sha256": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "symbols_sha256": "3799f39399f56c33c8ffe58f84b3cfecbf504f769f7f238bab305cb6d005a604",
+    "summarizer_sha256": "2677255a8b78bb9f5f6babe713c9535a32adef21b615ad8198b283d9d1bbd2a8"
+  },
+  "geometry": {
+    "roof": "solid0x61 X768..959,Y64..79",
+    "left_wall": "solid0x61 X768..783,Y64..207; staircase joins it",
+    "right_drop": "clear X960..991,Y64..207; tall right wall begins992",
+    "pipes": "mouths X800..831,864..895,928..959 atY160; bodyY176..207",
+    "page_reuse": "page2 retained from7543; page3 from7598. Later even buffer columns begin representing page4, so they are not relabeled as page2.",
+    "lower_corridor": "Open interior exists, but its left entry is sealed. Ordinary no-A walking cannot reach it; a useful left route requires observed collision displacement."
+  },
+  "observed": {
+    "warp_activation": 7598,
+    "first_roof_landing": 7562,
+    "roof_landing_raw_y": 34,
+    "roof_landing_after_y": 32,
+    "last_roof_ground_frame": 7633,
+    "first_falling_frame": 7634,
+    "first_right_pipe_landing": 7662
+  },
+  "limitation": "The observed parent has no side impediment in this window. Map geometry is not proof that a controller-induced corner contact cannot cross the wall or improve the right-edge descent."
+}
