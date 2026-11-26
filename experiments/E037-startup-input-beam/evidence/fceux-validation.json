@@ -1,0 +1,40 @@
+{
+  "status": "complete",
+  "movie": "experiments/E037-startup-input-beam/candidates/final-peak.fm2",
+  "first": 17589,
+  "last": 17626,
+  "original_start": true,
+  "new_input_trials": 0,
+  "command": [
+    "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+    "--sound",
+    "0",
+    "--pal",
+    "0",
+    "--newppu",
+    "0",
+    "--no-config",
+    "1",
+    "--playmov",
+    "/Users/andrewruba/code/smb1-tas/experiments/E037-startup-input-beam/candidates/final-peak.fm2",
+    "--loadlua",
+    "/Users/andrewruba/code/smb1-tas/experiments/E037-startup-input-beam/verify.lua",
+    "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+  ],
+  "settings": {
+    "PAL": 0,
+    "NewPPU": 0
+  },
+  "hashes": {
+    "movie": "156e81c877574ac4d0998de836ecc00f8749fb69e944e258b35107f64bd0f1f2",
+    "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+    "driver": "c0c07c4be2b36b753aa46fb432157b25b8d79db6ad499ce96926030b7b540a43",
+    "worker": "6deb7cba312101d1911340c1e81f8d451d185de432458f0dad26d10b82fd2430",
+    "game_source": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137"
+  },
+  "outputs": {
+    "trace.csv": "df8aefb56fc98f1a1e8f5bba9c19fca791dbff721a352fd2f780b5c24bb9b1dc",
+    "hooks.csv": "5b7e1b400457beaa34d9cfa82b4cc84a3db26abb3111189a75aec142b25f5903"
+  }
+}

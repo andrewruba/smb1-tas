@@ -1,0 +1,41 @@
+{
+  "status": "no_gain",
+  "adaptive_expansions": 473152,
+  "beam_windows": 2,
+  "beam_automatic_controls": 4,
+  "explicit_continuation_entries": 4,
+  "changed_continuation_movies": 2,
+  "continuation_automatic_controls": 4,
+  "exact_history_reobservations": 4,
+  "observer_automatic_controls": 4,
+  "conditional_repair_entries": 0,
+  "original_start_fceux_replays": 1,
+  "frontier_peak": 0.125,
+  "first_actual_lead_lost": 15259,
+  "final_actual_lead_lost": 17617,
+  "new_internal_axe_by_17950": false,
+  "first_peak_correct_second_room_by_17950": false,
+  "fceux": {
+    "branch_bytes": 2048,
+    "branch_mismatches": 0,
+    "first_compared_frame": 17590,
+    "last_compared_frame": 17626,
+    "frames": 37,
+    "watched_fields": 72,
+    "compared_values": 2664,
+    "mismatches": 0
+  },
+  "outputs_sha256": {
+    "first-layers.csv": "47f346780fa1925ef637d4cb70a8f31b13e263bb2d67206019c22f05abf5dbcb",
+    "final-layers.csv": "4be5e67088c6e8f3b17ca95078b30fe95817d8b5f6b95bff6e46314afd04b188",
+    "beam-run.json": "43a1e9f53fc881a6aef98458f752a61a3869c0e0a388c3ae9927c64997d178ac",
+    "beam-summary.csv": "95ae76c6787257299a726bd802bd1ea08f1353619de79a1c0ac98d4eb4315d8b",
+    "frontier-peaks.csv": "43380145e6bbc5c7a8d81278cb6ed3f6adbadbad14918d7adaf4c181fe75adc5",
+    "continuation.json": "87b14df9a3fb564d96ac8d9712cfbfbe4f3835d9beeda8e797988da7bf990a53",
+    "checkpoints.csv": "ebf456a8046a18e1e70c3fc6cff4ee5be384adb3eb1446dca240e418ea9722d1",
+    "fceux-trace.csv": "8cba1d5b921d1c02036b529c16c1630dc74e3711e0059e5657c57de1317f5ec5",
+    "fceux-validation.json": "2e25ca6dda2f7bad5aa3e78b9f7017ab1d37ef0144b141e02498749109660610",
+    "branch-comparison.json": "3d7b10acdc670e81f2adb99c883ad579b24ef48bd3e68a286f5f8c39ecde5e6f"
+  },
+  "scope": "Bounded heuristic beams and two fixed inherited continuations. Frontier envelopes are not individual trajectories. No optimality or calibrated full-run gain claimed."
+}

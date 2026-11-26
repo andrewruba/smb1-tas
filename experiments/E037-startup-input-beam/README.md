@@ -1,5 +1,58 @@
 # E037 — Arbitrary controller prefixes at both 8-4 entrances
 
+## Completed result: no gain within the defined search
+
+The two beams completed 473,152 adaptive expansions. Their frontiers briefly
+lead by 1/8 px, then tie R000 at the startup endpoints. After continuation
+definition commit `f081879`, the four fixed longer entries completed as well.
+Neither selected peak movie preserves its local lead or reaches the internal
+axe by frame 17950. No repair grid was run and no record gain is claimed.
+
+The first peak's exact trajectory gains 1/8 px on 15256–15257, falls behind on
+15259, and trails by 1.1875px on 15263 and 16.9375px on 15305. It replaces the
+original Left preparation with Right, retaining facing 1 instead of facing 2.
+That gives a slightly higher immediate speed but loses the doubled-friction
+acceleration during the next airborne frames. At the inherited Down input on
+15747 it is stopped at X328.125/Y144, speed 0, in the first room. The pipe entry
+does not trigger: engine remains 8 throughout the checked continuation, and the
+correct second-room state never appears by 17950. R000 reaches it at 15917.
+This is a failed inherited route, not a death or an earlier room transition.
+
+The final peak behaves similarly: 1/8 px ahead on 17614–17615, behind from
+17617, and 2.75px behind at the same landing frame 17626. Its speed there is 35
+versus R000's 40. It remains in engine 8 and never reaches the internal axe by
+17950. The two inherited no-op controls reach that internal event at 17867.
+That event is a diagnostic; the calibrated displayed endpoint remains 17868.
+No new calibrated finish or whole-run FCEUX result is claimed.
+
+Root's original-start pinned-FCEUX replay of the final peak confirms the local
+mechanism. Full 2,048-byte branch RAM at 17589 matches the saved E035
+original-start branch control. On 17590–17626, all 72 native-observer fields
+agree exactly: 37 frames, 2,664 values, zero mismatches. This selected comparison
+does not validate every beam state, the first-peak movie in FCEUX, or full-run
+timing. Both native jobs and both unchanged observers passed their restoration
+and repeated-baseline controls.
+
+`evidence/summary.json` separates adaptive expansions, four explicit longer
+entries, four exact-history re-observations and automatic controls. The layer
+CSVs retain the entire generated/retained frontier envelope. `frontier-peaks.csv`
+and the two selected FM2s preserve the useful transient; `checkpoints.csv` and
+`continuation.json` distinguish each actual trajectory from that envelope.
+`beam-run.json` pins the original definition, execution and candidate hashes.
+FCEUX validation, comparison fields and branch-reference hashes are also retained.
+`catalog.py` reconstructs and checks these compact artifacts without emulation.
+The complete useful-prefix archives remain local for any later relevant idea.
+
+```sh
+python3 experiments/E037-startup-input-beam/catalog.py --write
+python3 experiments/E037-startup-input-beam/catalog.py
+```
+
+This closes the bounded beams and selected inherited continuations. It does not
+prove startup optimality; pruning, eligibility and the finite horizons remain
+explicit limits. No surviving lead or new useful contact justified another repair
+family in this experiment.
+
 ## Beam result and exact continuation gate
 
 After definition commit `24d649d`, both native windows completed: 328,736
@@ -41,7 +94,7 @@ continuation reveals a relevant new contact state. Any further family must be
 written and committed before trials. Root will independently replay the final
 peak from original start in FCEUX and record 17589–17626, including the branch
 and the post-peak startup frames. No longer continuation or FCEUX result is
-claimed at this definition stage.
+claimed at that definition stage; completed results are reported above.
 
 ```sh
 python3 experiments/E037-startup-input-beam/generate_continuations.py

@@ -1,5 +1,46 @@
 # Next TAS research plan
 
+## Goal-mode pass: underwater limits and broader entrance inputs
+
+R000 remains **17,868 displayed frames**, with no verified saving. The active
+goal is an earlier pre-final transition or at least one frame at the final 8-4
+finish. The following results narrow the next search; they do not complete it.
+
+- [E032 underwater bound](../experiments/E032-water-prefix-bound/README.md)
+  explores 120,897 finite horizontal-model transitions through frame 16760,
+  freely allowing ground/swim and input-filter states. Its best position equals
+  R000 at every frame. The model matches 731 real-game updates from 17 controller
+  histories; two original-start FCEUX diagnostics verify the distinct negative
+  speed and Down-filter cases. Normal water speed is capped at 24 afterward,
+  so a collision-free acceleration retiming cannot recover the missing 3/16px
+  at the exit. A different position update or route remains outside this bound.
+- [E033 position audit](../experiments/E033-position-geometry-audit/README.md)
+  records the explicit position/camera writers and existing 4-2 roof evidence.
+  It found no new affordable setup and ran no input trials. Its conclusions are
+  conditional on the audited paths; a solid map alone is not a universal route
+  impossibility proof.
+- [E034 first entrance](../experiments/E034-first-room-departure/README.md)
+  and [E035 final entrance](../experiments/E035-grounded-final-startup/README.md)
+  tested 99 and 254 fixed controller policies respectively. Neither produces
+  a positive prefix lead. Independent FCEUX diagnostics confirm the missed
+  intermediate ledge and slower grounded acceleration.
+- [E037 arbitrary startup inputs](../experiments/E037-startup-input-beam/README.md)
+  explores 473,152 full-savestate branches across both entrances, preserving
+  the baseline and retaining useful pruned histories. Both frontiers briefly
+  lead by 1/8px, then tie their endpoints. The two selected peak histories were
+  continued through frame 17950: neither retains the startup lead or reaches
+  the intended later target. Omitting the original Left preparation increases
+  early speed but loses doubled friction afterward. The selected final-room
+  diagnostic matches FCEUX. This finite beam is heuristic, not exhaustive.
+
+Counts above distinguish model transitions, adaptive emulator branches, fixed
+input entries and observational replays. No new record was promoted. Repeating
+first-stroke grids or the tested grounded schedules is lower priority than a
+different contact route. The next concrete lead is jointly varying the earlier
+8-4 raised-pipe jump and facing preparation, which the prior timing grids and
+flat-ground models did not cover together. Any new family must be defined and
+committed before execution, then scored through the correct room and finish.
+
 ## Latest directed pass: E030–E031
 
 [E030 underwater acceleration](../experiments/E030-underwater-acceleration/README.md)
