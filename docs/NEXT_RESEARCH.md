@@ -45,6 +45,11 @@ finish. The following results narrow the next search; they do not complete it.
   16549. The 64 selected continuations reach water at 16719 or later; all 16
   tied arrivals converge to R000's terminal RAM. Earlier loading alone did not
   pay back the return geometry. This result has native validation only.
+- [E040 offset/recovery pairing](../experiments/E040-offset-recovery-coupling/README.md)
+  tests 40 histories from four existing early 4-2 contact states. The known
+  benchmark reproduces all 783 retained observations. Three later contacts gain
+  0.5/2/2.5px of separation but lose 1.5/3/4.5px of forward progress; none improves
+  the existing position/separation/speed combination or earns continuation.
 
 Counts above distinguish model transitions, adaptive emulator branches, fixed
 input entries and observational replays. No new record was promoted. Repeating
@@ -58,12 +63,17 @@ frame earlier instead loses the cached-speed25 gate; jumping with Left skips
 the grounded facing update. These source/trace comparisons are not a replay
 of a new route or an exhaustive third-entrance search.
 
-The next review returns to the retained 4-2 nine-frame local gain and the early
-offset-building contact, before allocating another search. It must identify a
-way to improve progress and preserve the camera separation together; repeating
-the tested foothold recovery or late-brake grids is insufficient. The later
-roof-route arm remains parked. Any new family must be defined and committed
-before execution; carry any earlier correct section through the finish.
+The next concrete hypothesis concerns E026's early coin contact. Its low-floor
+route stops short of the X472 head-probe threshold. Force preparation alone on
+the existing left-facing trajectory cannot close that gap. A different coupled
+sequence prepares fractional force during capped motion, then changes facing
+and approach speed before the coin. Source arithmetic predicts a safe coin
+contact followed by grounded X472 at6789, but this is untested until E041's
+matched controller-only pilot. Confirm the state and fresh jump before planning
+any clip recovery. A head contact alone is not a route improvement.
+
+The later roof-route arm remains parked. Any new family must be defined and
+committed before execution; carry any earlier correct section through the finish.
 Anchor controls with later edits do not validate truncated exports, which must
 pass their own continuations.
 

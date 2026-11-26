@@ -1,0 +1,303 @@
+{
+  "status": "no_gain",
+  "source_commit": "3a811a9eaf09d838e559db986eaf725089c8dfa5",
+  "definition_sha256": "6cfc22943e141ff10ea1699da76a54e5923f951e865127be0ce67d79c8ccf12e",
+  "definition_pins": 30,
+  "explicit_entries": 40,
+  "changed_entries": 36,
+  "inherited_noops": 4,
+  "harness_automatic_controls": 8,
+  "observer_automatic_controls": 8,
+  "unchanged_reobservations": 40,
+  "terminal_ram_comparisons": 44,
+  "terminal_ram_bytes_each": 2048,
+  "watched_fields": 51,
+  "observed_samples": 1276,
+  "benchmark_values": 783,
+  "benchmark_mismatches": 0,
+  "comparable_grounded_entries": 34,
+  "strict_pareto_improvements": 0,
+  "geometry_class_fields": [
+    "yhigh",
+    "y",
+    "y_fraction",
+    "y_dummy",
+    "yspeed",
+    "state",
+    "vertical_force",
+    "vertical_force_down",
+    "collision",
+    "side_timer",
+    "crouch",
+    "collision_disabled"
+  ],
+  "geometry_classes": 12,
+  "diagnostic_nondominated": [
+    {
+      "family": "exit6799",
+      "trial_id": "noop"
+    },
+    {
+      "family": "exit6800",
+      "trial_id": "noop"
+    },
+    {
+      "family": "exit6801",
+      "trial_id": "noop"
+    },
+    {
+      "family": "exit6802",
+      "trial_id": "noop"
+    },
+    {
+      "family": "exit6799",
+      "trial_id": "p6816-h1"
+    },
+    {
+      "family": "exit6800",
+      "trial_id": "p6817-h1"
+    },
+    {
+      "family": "exit6801",
+      "trial_id": "p6818-h1"
+    },
+    {
+      "family": "exit6802",
+      "trial_id": "p6819-h1"
+    },
+    {
+      "family": "exit6799",
+      "trial_id": "p6816-h2"
+    },
+    {
+      "family": "exit6800",
+      "trial_id": "p6817-h2"
+    },
+    {
+      "family": "exit6801",
+      "trial_id": "p6818-h2"
+    },
+    {
+      "family": "exit6799",
+      "trial_id": "p6816-h4"
+    },
+    {
+      "family": "exit6799",
+      "trial_id": "p6817-h1"
+    },
+    {
+      "family": "exit6800",
+      "trial_id": "p6818-h1"
+    },
+    {
+      "family": "exit6801",
+      "trial_id": "p6819-h1"
+    },
+    {
+      "family": "exit6802",
+      "trial_id": "p6820-h1"
+    },
+    {
+      "family": "exit6799",
+      "trial_id": "p6817-h2"
+    },
+    {
+      "family": "exit6800",
+      "trial_id": "p6818-h2"
+    },
+    {
+      "family": "exit6801",
+      "trial_id": "p6819-h2"
+    },
+    {
+      "family": "exit6802",
+      "trial_id": "p6820-h2"
+    },
+    {
+      "family": "exit6799",
+      "trial_id": "p6817-h4"
+    },
+    {
+      "family": "exit6800",
+      "trial_id": "p6818-h4"
+    },
+    {
+      "family": "exit6801",
+      "trial_id": "p6819-h4"
+    },
+    {
+      "family": "exit6802",
+      "trial_id": "p6820-h4"
+    },
+    {
+      "family": "exit6800",
+      "trial_id": "p6817-h4"
+    },
+    {
+      "family": "exit6801",
+      "trial_id": "p6818-h4"
+    },
+    {
+      "family": "exit6802",
+      "trial_id": "p6819-h2"
+    },
+    {
+      "family": "exit6802",
+      "trial_id": "p6819-h4"
+    },
+    {
+      "family": "exit6802",
+      "trial_id": "p6821-h2"
+    }
+  ],
+  "best_per_parent": [
+    {
+      "family": "exit6799",
+      "trial_id": "p6817-h1",
+      "position": 558.9375,
+      "camera": 426,
+      "separation": 132.9375,
+      "signed_speed": 40,
+      "first40": "6826",
+      "y": 112,
+      "state": 0,
+      "terminal_ram_sha256": "9f6a530c3e39d379378812f3bfbec50bb6edb0de637d1194f215610468f7654b"
+    },
+    {
+      "family": "exit6800",
+      "trial_id": "p6818-h1",
+      "position": 557.4375,
+      "camera": 424,
+      "separation": 133.4375,
+      "signed_speed": 40,
+      "first40": "6827",
+      "y": 112,
+      "state": 0,
+      "terminal_ram_sha256": "3af2ae38cde8fae31c78b1d7f7489f2d22e0ee27d48a83f4845c430afb973692"
+    },
+    {
+      "family": "exit6801",
+      "trial_id": "p6819-h1",
+      "position": 555.9375,
+      "camera": 421,
+      "separation": 134.9375,
+      "signed_speed": 40,
+      "first40": "6828",
+      "y": 112,
+      "state": 0,
+      "terminal_ram_sha256": "9d4c371de33bcfbba1a6cb07902faedb583cbacadc2768d525e167d0f760e40c"
+    },
+    {
+      "family": "exit6802",
+      "trial_id": "p6820-h1",
+      "position": 554.4375,
+      "camera": 419,
+      "separation": 135.4375,
+      "signed_speed": 40,
+      "first40": "6829",
+      "y": 112,
+      "state": 0,
+      "terminal_ram_sha256": "164f5ba302208db47380c994b2fe95165e145566bdd2f464f251425c414d2d5e"
+    }
+  ],
+  "sources": [
+    {
+      "family": "exit6799",
+      "source_commit": "3a811a9eaf09d838e559db986eaf725089c8dfa5",
+      "source_dirty": false,
+      "hashes_sha256": {
+        "local/experiments/E040/exit6799-001/run.json": "16812b3c16cf518ff8d3572b9260645a14df28ae5937564fce119c515d0a351e",
+        "local/experiments/E040/exit6799-001/job.lua": "3d87944c5e14344f4a2981642275c74ac6d7665f70112a0a03275e489b94ba94",
+        "local/experiments/E040/exit6799-001/results.csv": "2cf2a5726970658f6ef2d8f5eda1d790364fd14e4ca3b97c4797f23eef18f311",
+        "local/experiments/E040/exit6799-001/observations.csv": "5d0503525cfbbfab338d8af1ab9c6b3ac99328729e0953d339045eadb19bfc09",
+        "local/experiments/E040/exit6799-001/complete.txt": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+        "local/experiments/E040/exit6799-observed-001/observation.json": "10c29aed5e8de84542b210829a5f3533e300524f83bdd50dbbc98252125134ae",
+        "local/experiments/E040/exit6799-observed-001/branch-ram.hex": "9a21525d1983f757d21f5c59a37b4a6a7222f30d8deb7f69daadc6069d2f19c7",
+        "local/experiments/E040/exit6799-observed-001/checkpoints.csv": "00a3939c88403e5c2a0ca105edcc026a932c85c3ebb53f01559eaff843cc231f",
+        "local/experiments/E040/exit6799-observed-001/summary.csv": "21793e5564f36fc688ad7645d003e2b8851ec69afc4759b38479deb1e8d61bf1",
+        "local/experiments/E040/exit6799-observed-001/terminal.csv": "47a3b2d6c1ceafcc88c346d2b6a06fa832f61f514258904e4c43a2f5e9578266",
+        "local/experiments/E040/exit6799-observed-001/complete.txt": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22"
+      }
+    },
+    {
+      "family": "exit6800",
+      "source_commit": "3a811a9eaf09d838e559db986eaf725089c8dfa5",
+      "source_dirty": false,
+      "hashes_sha256": {
+        "local/experiments/E040/exit6800-001/run.json": "d3a3790181bcf42978337f8db1328a89d887c7e1d53e8e87b4fa42571bec40c0",
+        "local/experiments/E040/exit6800-001/job.lua": "1ba5e4e0e556bce5e951aa78c6b6186fbb15e7a7b4c38e8cb569a53bd998024e",
+        "local/experiments/E040/exit6800-001/results.csv": "259a379d1718075ea21d941c44a3cb537546c3b167ce2d45e1d9cabab9a343b2",
+        "local/experiments/E040/exit6800-001/observations.csv": "fc69f7139b3ce8c3f4c6f9a737df4212adff3983d105244513b78fc2a476f226",
+        "local/experiments/E040/exit6800-001/complete.txt": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+        "local/experiments/E040/exit6800-observed-001/observation.json": "02003e58a784fa53038341840bc7e247172f2f44154842f25c4ce04d73a83081",
+        "local/experiments/E040/exit6800-observed-001/branch-ram.hex": "7133437d0e06d7629fca6457998602cbceb35dc6e7a5ebb423825f2ba0e0ef51",
+        "local/experiments/E040/exit6800-observed-001/checkpoints.csv": "8f43e51175c2324937de5167b270054ba0b505326f67479fdc25e98dc4e3aa72",
+        "local/experiments/E040/exit6800-observed-001/summary.csv": "86f95828f077189829893a241661157ad73e5af5fb22fb93c954c6be7b9afe55",
+        "local/experiments/E040/exit6800-observed-001/terminal.csv": "b273f8b740074caa53e8801623e9994985e385655f48f3c5af6d89befa8b4d47",
+        "local/experiments/E040/exit6800-observed-001/complete.txt": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22"
+      }
+    },
+    {
+      "family": "exit6801",
+      "source_commit": "3a811a9eaf09d838e559db986eaf725089c8dfa5",
+      "source_dirty": false,
+      "hashes_sha256": {
+        "local/experiments/E040/exit6801-001/run.json": "31d5b78c57b6484837db3775fcc071ff413a0ce25d325700fe57bdbd03069a2f",
+        "local/experiments/E040/exit6801-001/job.lua": "2811d20dc687d750cd7d13ef2fc25fbc654b03e5044e35d669a67ec68a65c483",
+        "local/experiments/E040/exit6801-001/results.csv": "e47b078e8474cdf50275abcf90bbce21261afabcbf86b331d29e1dfc98e55b56",
+        "local/experiments/E040/exit6801-001/observations.csv": "b3e698b83f662219b27c3155cc3b129485ebfdb4f37b91d39d84f86906a93de6",
+        "local/experiments/E040/exit6801-001/complete.txt": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+        "local/experiments/E040/exit6801-observed-001/observation.json": "484e55ee0bd37bc19aab423e4cbb40961ebc08e62f7b426504229716781976b1",
+        "local/experiments/E040/exit6801-observed-001/branch-ram.hex": "02549d3a1d2c4929438f0dcd496ce9533b53161c23e4d226595152db65a5b11f",
+        "local/experiments/E040/exit6801-observed-001/checkpoints.csv": "486d8f27fefe8c34f06971803a48b8742eb002cd74072fcf0dc6ee5541334453",
+        "local/experiments/E040/exit6801-observed-001/summary.csv": "4105916953321027fe1857a3b051092122fe9f9ad8ad233c7487c90b442a8776",
+        "local/experiments/E040/exit6801-observed-001/terminal.csv": "fa636879e5524bac08d1c40c8411b4664bd250d63c089047e485ee0b6e1e6613",
+        "local/experiments/E040/exit6801-observed-001/complete.txt": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22"
+      }
+    },
+    {
+      "family": "exit6802",
+      "source_commit": "3a811a9eaf09d838e559db986eaf725089c8dfa5",
+      "source_dirty": false,
+      "hashes_sha256": {
+        "local/experiments/E040/exit6802-001/run.json": "e7a4740a140a93d28a618a91d86cd8aa5568bd12d34a5beeac7bdf4c5dc3e0cc",
+        "local/experiments/E040/exit6802-001/job.lua": "b989bdc72e2088cfc7aac1f72efc8da3b2b6aa450b1fb9344f33e52510345eb5",
+        "local/experiments/E040/exit6802-001/results.csv": "f10f9a2a7fe61289686810da84bf4bf31eb3abe21bd81958cee82cedb57479c5",
+        "local/experiments/E040/exit6802-001/observations.csv": "4930539e572d69ab955221ee179c2008545157db07f2f35ce14f88db0b137f63",
+        "local/experiments/E040/exit6802-001/complete.txt": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+        "local/experiments/E040/exit6802-observed-001/observation.json": "e34507472e7dd89e7b32a854655edae68dd36ad9120c0f9925c60cc0a330995f",
+        "local/experiments/E040/exit6802-observed-001/branch-ram.hex": "6491ee73362c90895461731b7db0a0343e32e7c20034d46f919f449e766ee7e6",
+        "local/experiments/E040/exit6802-observed-001/checkpoints.csv": "47f9d2be1621c07d0c57c592422d106b1e275b2a980fd45d6d0606580aa5e900",
+        "local/experiments/E040/exit6802-observed-001/summary.csv": "04475855ca81bd3096fc142660f419d65cf7d4d479f6e4e063e84320ef2057fa",
+        "local/experiments/E040/exit6802-observed-001/terminal.csv": "871e0e2bc7c7ca5d7b238fb0fa558b8170651775bec406a02b23796fae7556f3",
+        "local/experiments/E040/exit6802-observed-001/complete.txt": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22"
+      }
+    }
+  ],
+  "selected": [
+    {
+      "path": "candidates/exit6800-recovery-tradeoff.fm2",
+      "family": "exit6800",
+      "trial_id": "p6818-h1",
+      "sha256": "9e27bd6307021360ba07bac92312162115f02b2633931751608ef58928ebdbf6",
+      "purpose": "Measured separation/progress tradeoff; no timing gain"
+    },
+    {
+      "path": "candidates/exit6801-recovery-tradeoff.fm2",
+      "family": "exit6801",
+      "trial_id": "p6819-h1",
+      "sha256": "b9535b6c1dfdb5689cd0369c4f3f33de535173e279675a4e0c88f9ae705ae8e1",
+      "purpose": "Measured separation/progress tradeoff; no timing gain"
+    },
+    {
+      "path": "candidates/exit6802-recovery-tradeoff.fm2",
+      "family": "exit6802",
+      "trial_id": "p6820-h1",
+      "sha256": "6dee0c353adfc55181cb8fe84164a91593c1cb6cae8fd8148b2893b12351f538",
+      "purpose": "Measured separation/progress tradeoff; no timing gain"
+    }
+  ],
+  "new_fceux_replays": 0,
+  "followup_trials": 0,
+  "conclusion": "No progress/separation/speed Pareto improvement over E017 within the frozen family. Later contacts gain separation at a larger progress cost. No timing saving or global optimality claim."
+}

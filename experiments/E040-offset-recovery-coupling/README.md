@@ -1,9 +1,70 @@
 # E040 — Pair higher camera separation with threshold recovery in early 4-2
 
+## Completed pilot: no gain
+
+All 40 defined controller histories completed from the clean definition commit
+`3a811a9`. The observer replayed the exact same histories without new variations.
+There was **no strict Pareto improvement over E017** in forward position,
+camera separation and speed with comparable viable geometry.
+
+| Parent exit | Best prep / hold | X at 6843 | Separation | Difference from E017 | First speed 40 |
+| --- | --- | ---: | ---: | --- | ---: |
+| 6799 | 6817 / 1 | 558.9375 | 132.9375 | Exact known benchmark | 6826 |
+| 6800 | 6818 / 1 | 557.4375 | 133.4375 | X −1.5; separation +0.5 | 6827 |
+| 6801 | 6819 / 1 | 555.9375 | 134.9375 | X −3; separation +2 | 6828 |
+| 6802 | 6820 / 1 | 554.4375 | 135.4375 | X −4.5; separation +2.5 | 6829 |
+
+These four best endpoints have speed 40 and are grounded at Y112. Recovery adds
+the same 2.4375 pixels to each parent's inherited continuation. The later contact
+states therefore retain their original progress penalty; their extra separation
+alone does not satisfy either continuation gate. Holds of 2 or 4 frames produce
+the same horizontal endpoints at these preparation times, with distinct vertical
+or residual states recorded in the evidence.
+
+The trace explains the timing boundary consistently across all parents. Preparing
+at exit+17 reduces cached speed from 24 to 22; the next jump misses the >=25
+running branch, and none of those 12 entries reaches speed 40 by 6843. At
+exit+18, Left+B preserves cached speed 25 while changing force from 200 to 48
+and facing left. The following jump retains that facing and uses friction
+1/200, reaching speed 40 six frames before the corresponding inherited control.
+Preparing at exit+19 reaches speed 40 on the same frame as exit+18 but loses
+0.375 pixels of progress by the endpoint.
+
+All 44 harness/observer terminal RAM states matched across all 2,048 bytes.
+The four noop traces matched their inherited baselines; every completed worker
+passed its repeated-baseline check. The E017 benchmark matched all 783 retained
+values (29 frames, 27 fields). The observer recorded 51 fields over 1,276 samples.
+An independent read-only review reproduced these checks and the timing diagnosis.
+
+`evidence/entries.csv` retains all 40 endpoints, exact movie hashes, terminal RAM
+hashes and vertical/contact state. `evidence/results.json` records source hashes,
+counts, geometry classes and their diagnostic nondominated states. The three
+best later-parent movies are retained under `candidates/` as measured tradeoffs,
+not gains. The known benchmark remains in E017. Full logs stay under
+`local/experiments/E040/exit*-001` and `exit*-observed-001`.
+
+No continuation or new FCEUX replay was performed: no new positive state or
+mechanism met the defined gate. This closes only the declared four-parent,
+three-preparation, three-hold family; it does not establish global optimality.
+No level or full-run timing saving is claimed.
+
+For completed-evidence verification, run:
+
+```sh
+python3 experiments/E040-offset-recovery-coupling/catalog.py
+```
+
+The catalog preserves the original `definition.json` and validates all 30 pins
+against the clean source commit. Only this README, the outcome metadata and
+results table may differ from their original pinned bytes; executable inputs,
+source, observers and toolchain remain unchanged. The original
+`check_definition.py` below is the pre-execution check and intentionally rejects
+those later outcome edits.
+
 ## Definition before execution
 
-**40 controller-input entries; no trials have run.** Root reviews and commits
-this definition before GO. Each of four exact E008 movies supplies its own
+The following is the original pre-execution plan. **40 controller-input entries**
+were defined and committed before GO. Each of four exact E008 movies supplies its own
 original-start state after 6814; the horizon is 6843. The unchanged bounded input
 harness runs the inputs, and an experiment-local read-only observer repeats the
 same jobs at the same horizon. No ROM, RAM, registers, shared tools or emulator

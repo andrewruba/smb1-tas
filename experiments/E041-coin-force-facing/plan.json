@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "id": "E041",
+  "status": "defined_not_run",
+  "baseline_record": "R000",
+  "parent_movie": "experiments/E026-collision-discovery/candidates/priornone-j6767-h2-inherit.fm2",
+  "branch_frame": 6758,
+  "end_frame": 6791,
+  "explicit_entries": 6,
+  "maximum_explicit_entries": 6,
+  "conditional_entries": 0,
+  "automatic_harness_controls": 2,
+  "automatic_observer_controls": 2,
+  "hypothesis": "Combine capped airborne force preparation before the grounding with right-facing countersteering to reach the low-floor head-contact threshold.",
+  "trial_ids": [
+    "base-coin",
+    "old-best-repair",
+    "late-right-control",
+    "force-only",
+    "facing-only",
+    "combined"
+  ],
+  "free_force_input": {
+    "frame": 6759,
+    "buttons": "R......."
+  },
+  "facing_inputs": [
+    {
+      "frame": 6766,
+      "length": 1,
+      "buttons": "R.....B."
+    },
+    {
+      "frame": 6767,
+      "length": 2,
+      "buttons": ".L.....A"
+    },
+    {
+      "frame": 6769,
+      "length": 1,
+      "buttons": ".L......"
+    }
+  ],
+  "matched_repair": [
+    {
+      "frame": 6786,
+      "buttons": "........"
+    },
+    {
+      "frame": 6787,
+      "buttons": ".L......"
+    },
+    {
+      "frame": 6788,
+      "buttons": "........"
+    },
+    {
+      "frame": 6789,
+      "buttons": "R......."
+    },
+    {
+      "frame": 6790,
+      "buttons": ".......A"
+    }
+  ],
+  "old_repair_difference": "Same repair except neutral6789; input prefix matches existing E026 l6787-j6790-h1-s4-r6801 through6791.",
+  "input_policy": "Only explicit controller-one rows; preserve all other bytes and simultaneous directions. Full original-start parent supplies the branch state.",
+  "combined_predictions": [
+    {
+      "frame": 6764,
+      "x": 417.5625,
+      "signed_speed": 40,
+      "force": 232,
+      "facing": 2,
+      "moving": 1,
+      "status": "source_prediction_unmeasured"
+    },
+    {
+      "frame": 6765,
+      "x": 420,
+      "signed_speed": 39,
+      "force": 72,
+      "facing": 2,
+      "moving": 1,
+      "status": "source_prediction_unmeasured"
+    },
+    {
+      "frame": 6766,
+      "x": 422.5,
+      "signed_speed": 40,
+      "force": 16,
+      "facing": 1,
+      "moving": 1,
+      "status": "source_prediction_unmeasured"
+    },
+    {
+      "frame": 6767,
+      "x": 424.9375,
+      "signed_speed": 39,
+      "force": 44,
+      "facing": 1,
+      "moving": 1,
+      "status": "source_prediction_unmeasured"
+    },
+    {
+      "frame": 6768,
+      "x": 427.3125,
+      "signed_speed": 38,
+      "force": 72,
+      "facing": 1,
+      "moving": 1,
+      "status": "source_prediction_unmeasured"
+    },
+    {
+      "frame": 6769,
+      "x": 429.625,
+      "signed_speed": 37,
+      "force": 100,
+      "facing": 1,
+      "moving": 1,
+      "status": "source_prediction_unmeasured"
+    },
+    {
+      "frame": 6770,
+      "x": 432,
+      "signed_speed": 38,
+      "force": 72,
+      "facing": 1,
+      "moving": 1,
+      "status": "source_prediction_unmeasured"
+    },
+    {
+      "frame": 6771,
+      "x": 434.4375,
+      "signed_speed": 39,
+      "force": 44,
+      "facing": 1,
+      "moving": 1,
+      "status": "source_prediction_unmeasured"
+    },
+    {
+      "frame": 6772,
+      "x": 436.9375,
+      "signed_speed": 40,
+      "force": 16,
+      "facing": 1,
+      "moving": 1,
+      "status": "source_prediction_unmeasured"
+    },
+    {
+      "frame": 6773,
+      "x": 439.4375,
+      "signed_speed": 40,
+      "force": 244,
+      "facing": 1,
+      "moving": 1,
+      "status": "source_prediction_unmeasured"
+    },
+    {
+      "frame": 6774,
+      "x": 441.9375,
+      "signed_speed": 40,
+      "force": 216,
+      "facing": 1,
+      "moving": 1,
+      "status": "source_prediction_unmeasured"
+    },
+    {
+      "frame": 6784,
+      "x": 466.9375,
+      "signed_speed": 40,
+      "force": 216,
+      "facing": 1,
+      "moving": 1,
+      "status": "source_prediction_unmeasured"
+    },
+    {
+      "frame": 6785,
+      "x": 469.4375,
+      "signed_speed": 40,
+      "force": 216,
+      "facing": 1,
+      "moving": 1,
+      "status": "source_prediction_unmeasured"
+    },
+    {
+      "frame": 6786,
+      "x": 470.9375,
+      "signed_speed": 0,
+      "force": 216,
+      "facing": 1,
+      "moving": 1,
+      "status": "source_prediction_unmeasured"
+    },
+    {
+      "frame": 6787,
+      "x": 471.875,
+      "signed_speed": 0,
+      "force": 244,
+      "facing": 1,
+      "moving": 2,
+      "status": "source_prediction_unmeasured"
+    },
+    {
+      "frame": 6788,
+      "x": 472.875,
+      "signed_speed": 0,
+      "force": 244,
+      "facing": 1,
+      "moving": 2,
+      "status": "source_prediction_unmeasured"
+    },
+    {
+      "frame": 6789,
+      "x": 472,
+      "signed_speed": 0,
+      "force": 148,
+      "facing": 1,
+      "moving": 1,
+      "status": "source_prediction_unmeasured"
+    }
+  ],
+  "prediction_notes": [
+    "No predicted checkpoint is emulator evidence.",
+    "RunningSpeed becomes39 on grounded6766 and remains nonzero in air; at6789 cached1 selects friction208 and facing1/moving2 doubles it to416.",
+    "Grounded6789 X472 should place the6790 head probe at480, but after-frame vertical interruption alone is not an instruction hook."
+  ],
+  "goal": {
+    "coin_before_speed_reset": true,
+    "ground_frame": 6789,
+    "x_min": 472,
+    "y": 176,
+    "state": 0,
+    "fresh_jump_frame": 6790,
+    "diagnostic_end": 6791
+  },
+  "observer": {
+    "worker": "experiments/E026-collision-discovery/observe.lua",
+    "policy": "Unchanged exact-job replay at the same horizon, full savestate restore plus RAM/counter and repeated-baseline trace/terminal checks.",
+    "control_samples": 33,
+    "ram_fields": 51,
+    "control_values": 1683
+  },
+  "later_scoring": {
+    "correct_warp_before": 7238,
+    "eight_one_ready_before": 7933,
+    "displayed_finish_before": 17868,
+    "achieved": false
+  },
+  "stop": "Stop after six entries and unchanged observation through6791. Any positive contact needs a separately committed finite continuation and conditional original-start FCEUX. No automatic repair/grid extension.",
+  "source": "external/smb1-disassembly/src/prg.asm",
+  "source_ranges": [
+    [
+      4357,
+      4420
+    ],
+    [
+      4735,
+      4802
+    ],
+    [
+      4910,
+      5048
+    ],
+    [
+      5058,
+      5135
+    ],
+    [
+      11149,
+      11235
+    ],
+    [
+      11547,
+      11583
+    ]
+  ],
+  "constraints": [
+    "No emulation before root review, commit and GO.",
+    "Root owns git, generated progress and serialized FCEUX.",
+    "No parked late-roof investigation.",
+    "Reserve verify.py and verify.lua for root conditional independent playback."
+  ]
+}
