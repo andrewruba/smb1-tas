@@ -14,10 +14,17 @@ The [wall pilot](wall/README.md) is complete: all 14 entries ran, and none of
 replays confirm the failure mechanisms and match the native traces. No wall
 repairs were run; water and full-run timing were not measured.
 
-The [roof map](roof/README.md) matches between emulators over 140 complete RAM
-snapshots. Its exact 28-entry contact/drop pilot was committed before execution.
-Fresh castle and coin observations are in progress. The bounds below are the
-original pretrial plan, not claimed results.
+The [roof map and first 28 probes](roof/README.md) are complete. The map matches
+140 full RAM snapshots between emulators; three selected changed movies also
+match in original-start FCEUX. Observed pipe landings are too far right, while
+full-speed run-offs hit the right wall. Four remaining initial entries test
+last-grounded facing before the earlier fall; no return repairs have run.
+
+The [fresh lead observations](fresh/README.md) found no castle allocation setup.
+The 17-entry coin pilot also failed its gate: every changed jump hits the wall
+before collection. Independent replay of its closest case matches the native
+trace. Evidence archiving and the final four roof probes remain in progress.
+The bounds below are the original pretrial plan, not claimed results.
 
 ## Bounds and decisions before execution
 

@@ -2,7 +2,9 @@
 
 This arm executes the roof part of the committed E025 plan. The first operation
 replays the existing E017 retimed movie unchanged, observing frames7526–7665.
-There are zero new input trials. No candidate family is authorized to run yet.
+Those map observations contain zero new input trials. The separately committed
+initial28-entry pilot below has now completed; later families require their
+own committed definition and release.
 
 Parent: `experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-retimed.fm2`,
 SHA256 `d813704d3a11cb7390bf602802cd8e031aa4c0f646188796a4c1d7f54eb1215d`.
@@ -54,7 +56,7 @@ LR at7625 reduces speed40 to24. It remains on the roof through7633, falls from
 7634, and first lands on the right pipe at7662, X935.5625/Y128. This landing's
 ordinary optimistic bound is815.5625 at7710, already short of the needed812.9375.
 
-## Proposed28-entry pilot, not run yet
+## Initial28-entry pilot, completed
 
 The unchanged parent above is the only parent. Branch7543; horizon7665.
 `generate.py --out NEW.json` defines exactly28 entries. `probe.json` is its exact
@@ -93,9 +95,46 @@ displacement must survive subsequent frames and receive its own comparison.
 At most256 repairs require a newly written, committed finite family after a
 real gate passes; no automatic expansion or old E018 landing-grid rerun.
 
-Before any execution, root reviews/commits these exact bounds and explicitly
-releases the batch. Expected run command after that release:
+Root committed these exact bounds at `a568bf4` and explicitly released the batch.
+The command used was:
 
 ```sh
 python3 scripts/try_inputs.py --movie experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-retimed.fm2 --config experiments/E025-next-route-tests/roof/probe.json --out local/experiments/E025/roof-probe-001
 ```
+
+## Initial pilot result and independent replay
+
+All28 entries completed, with26 changed movies and two exact-parent entries.
+The complete baseline/no-op/anchor observer traces and terminal RAM agree;
+restoration checks pass. No candidate reached the full8-1 target within this
+short diagnostic horizon, and no full-run timing was measured.
+
+|Retained diagnostic|Observed effect|Ordinary bound / consequence|
+|---|---|---|
+|`no-ascent-rb`|At7548 a side sample hits solid0x61; X757.0625 is corrected left to756.0625 and speed becomes0|No entry through the sealed left wall in the tested trajectory|
+|`corner-j7547-h2`|First right-pipe landing7661 atX940.375/Y128, one frame earlier than parent|Even instantaneous cap from that landing givesX817.875 at7710, outside812.9375|
+|`runoff-l7630`|Falls7628, six frames earlier; right-wall contact7638 clears speed; reachesY128 at7656 still falling atX963.125|Misses the right pipe; terminal7665 state cannot reach the desired pipe by7710 with ordinary motion|
+
+The parent lands7662 atX935.5625, whose corresponding bound is815.5625. All
+observed pipe-top landings fail the necessary bound. Other successful ascent
+variants remain on the roof; no tested ascent enters the interior from the left.
+All eight full-speed run-offs collide with the right wall and have no pipe-top
+landing by7665. These results exclude ordinary repairs **from those observed
+landing/terminal states**, not every earlier steering change. In particular,
+the new earlier falling state remains useful evidence for a separately bounded
+prelanding input test.
+
+Three original-start FCEUX replays verify the table. Across their overlapping
+native observation windows,366 frames match28 common fields exactly. Each also
+matches18 unchanged-prefix full-RAM frames and its complete2048-byte terminal
+RAM. Instruction hooks independently confirm the two solid-wall collisions and
+the earlier pipe landing. `catalog.py` verifies input exports, configs, manifests,
+hashes, coverage, controls, native observations and those replay comparisons;
+default mode checks retained `evidence/probe-*` without running emulators.
+
+Independent review identified the remaining novel policy: groundedLR just before
+the edge, followed by a shorter1–3-frame gap before Left than E018 tested. A
+separate four-entry supplement can fit the remaining initial32-entry ceiling.
+No256-entry repair family has run or is automatically released by this result.
+The original generator, config and successful observer/replay scripts remain
+immutable; supplementary definitions and evidence are separate.

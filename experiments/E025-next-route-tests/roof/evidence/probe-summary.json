@@ -1,0 +1,1256 @@
+{
+  "experiment": "E025",
+  "scope": "Roof pilot only; original map and replay observations are separate from candidate trials.",
+  "explicit_entries": 28,
+  "changed_movies": 26,
+  "parent_identical_entries": 2,
+  "distinct_exported_movies": 27,
+  "harness_automatic_controls": 2,
+  "reobserved_native_entries": 28,
+  "native_observer_direct_baselines": 1,
+  "native_observer_restoration_controls": 1,
+  "fceux_original_start_diagnostics": 3,
+  "fceux_native_overlap_frames": 366,
+  "common_fields": 28,
+  "manifest": {
+    "status": "complete",
+    "started_at": "2026-11-26T04:33:09.758526+00:00",
+    "input_policy": "unrestricted_opposite_directions_allowed",
+    "hashes_sha256": {
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "movie": "d813704d3a11cb7390bf602802cd8e031aa4c0f646188796a4c1d7f54eb1215d",
+      "config": "cc79c1d5e78f6585017caeff52a1e80b2b1d9a0f65e7af25dcc547542d2137de",
+      "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+      "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+      "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+    },
+    "source": {
+      "commit": "a568bf4ce4da74ed5a3dfd6a7d14df7a56e639d4",
+      "dirty": true
+    },
+    "config": {
+      "branch_frame": 7543,
+      "end_frame": 7665,
+      "trials": [
+        {
+          "id": "inherited-noop",
+          "edits": []
+        },
+        {
+          "id": "corner-j7544-h1",
+          "edits": [
+            {
+              "frame": 7544,
+              "length": 1,
+              "buttons": ".......A"
+            },
+            {
+              "frame": 7545,
+              "length": 18,
+              "buttons": "........"
+            }
+          ]
+        },
+        {
+          "id": "corner-j7544-h2",
+          "edits": [
+            {
+              "frame": 7544,
+              "length": 2,
+              "buttons": ".......A"
+            },
+            {
+              "frame": 7546,
+              "length": 17,
+              "buttons": "........"
+            }
+          ]
+        },
+        {
+          "id": "corner-j7544-h4",
+          "edits": [
+            {
+              "frame": 7544,
+              "length": 4,
+              "buttons": ".......A"
+            },
+            {
+              "frame": 7548,
+              "length": 15,
+              "buttons": "........"
+            }
+          ]
+        },
+        {
+          "id": "corner-j7545-h1",
+          "edits": [
+            {
+              "frame": 7544,
+              "length": 1,
+              "buttons": "R.....B."
+            },
+            {
+              "frame": 7545,
+              "length": 1,
+              "buttons": ".......A"
+            },
+            {
+              "frame": 7546,
+              "length": 17,
+              "buttons": "........"
+            }
+          ]
+        },
+        {
+          "id": "corner-j7545-h2",
+          "edits": [
+            {
+              "frame": 7544,
+              "length": 1,
+              "buttons": "R.....B."
+            },
+            {
+              "frame": 7545,
+              "length": 2,
+              "buttons": ".......A"
+            },
+            {
+              "frame": 7547,
+              "length": 16,
+              "buttons": "........"
+            }
+          ]
+        },
+        {
+          "id": "corner-j7545-h4",
+          "edits": [
+            {
+              "frame": 7544,
+              "length": 1,
+              "buttons": "R.....B."
+            },
+            {
+              "frame": 7545,
+              "length": 4,
+              "buttons": ".......A"
+            },
+            {
+              "frame": 7549,
+              "length": 14,
+              "buttons": "........"
+            }
+          ]
+        },
+        {
+          "id": "corner-j7546-h1",
+          "edits": [
+            {
+              "frame": 7544,
+              "length": 2,
+              "buttons": "R.....B."
+            },
+            {
+              "frame": 7546,
+              "length": 1,
+              "buttons": ".......A"
+            },
+            {
+              "frame": 7547,
+              "length": 16,
+              "buttons": "........"
+            }
+          ]
+        },
+        {
+          "id": "corner-j7546-h2",
+          "edits": [
+            {
+              "frame": 7544,
+              "length": 2,
+              "buttons": "R.....B."
+            },
+            {
+              "frame": 7546,
+              "length": 2,
+              "buttons": ".......A"
+            },
+            {
+              "frame": 7548,
+              "length": 15,
+              "buttons": "........"
+            }
+          ]
+        },
+        {
+          "id": "corner-j7546-h4",
+          "edits": [
+            {
+              "frame": 7544,
+              "length": 2,
+              "buttons": "R.....B."
+            },
+            {
+              "frame": 7546,
+              "length": 4,
+              "buttons": ".......A"
+            },
+            {
+              "frame": 7550,
+              "length": 13,
+              "buttons": "........"
+            }
+          ]
+        },
+        {
+          "id": "corner-j7547-h1",
+          "edits": [
+            {
+              "frame": 7544,
+              "length": 3,
+              "buttons": "R.....B."
+            },
+            {
+              "frame": 7547,
+              "length": 1,
+              "buttons": ".......A"
+            },
+            {
+              "frame": 7548,
+              "length": 15,
+              "buttons": "........"
+            }
+          ]
+        },
+        {
+          "id": "corner-j7547-h2",
+          "edits": [
+            {
+              "frame": 7544,
+              "length": 3,
+              "buttons": "R.....B."
+            },
+            {
+              "frame": 7547,
+              "length": 2,
+              "buttons": ".......A"
+            },
+            {
+              "frame": 7549,
+              "length": 14,
+              "buttons": "........"
+            }
+          ]
+        },
+        {
+          "id": "corner-j7547-h4",
+          "edits": [
+            {
+              "frame": 7544,
+              "length": 3,
+              "buttons": "R.....B."
+            },
+            {
+              "frame": 7547,
+              "length": 4,
+              "buttons": ".......A"
+            },
+            {
+              "frame": 7551,
+              "length": 12,
+              "buttons": "........"
+            }
+          ]
+        },
+        {
+          "id": "corner-j7548-h1",
+          "edits": [
+            {
+              "frame": 7544,
+              "length": 4,
+              "buttons": "R.....B."
+            },
+            {
+              "frame": 7548,
+              "length": 1,
+              "buttons": ".......A"
+            },
+            {
+              "frame": 7549,
+              "length": 14,
+              "buttons": "........"
+            }
+          ]
+        },
+        {
+          "id": "corner-j7548-h2",
+          "edits": [
+            {
+              "frame": 7544,
+              "length": 4,
+              "buttons": "R.....B."
+            },
+            {
+              "frame": 7548,
+              "length": 2,
+              "buttons": ".......A"
+            },
+            {
+              "frame": 7550,
+              "length": 13,
+              "buttons": "........"
+            }
+          ]
+        },
+        {
+          "id": "corner-j7548-h4",
+          "edits": [
+            {
+              "frame": 7544,
+              "length": 4,
+              "buttons": "R.....B."
+            },
+            {
+              "frame": 7548,
+              "length": 4,
+              "buttons": ".......A"
+            },
+            {
+              "frame": 7552,
+              "length": 11,
+              "buttons": "........"
+            }
+          ]
+        },
+        {
+          "id": "corner-j7549-h1",
+          "edits": [
+            {
+              "frame": 7544,
+              "length": 5,
+              "buttons": "R.....B."
+            },
+            {
+              "frame": 7549,
+              "length": 1,
+              "buttons": ".......A"
+            },
+            {
+              "frame": 7550,
+              "length": 13,
+              "buttons": "........"
+            }
+          ]
+        },
+        {
+          "id": "corner-j7549-h2",
+          "edits": [
+            {
+              "frame": 7544,
+              "length": 5,
+              "buttons": "R.....B."
+            },
+            {
+              "frame": 7549,
+              "length": 2,
+              "buttons": ".......A"
+            },
+            {
+              "frame": 7551,
+              "length": 12,
+              "buttons": "........"
+            }
+          ]
+        },
+        {
+          "id": "corner-j7549-h4",
+          "edits": [
+            {
+              "frame": 7544,
+              "length": 5,
+              "buttons": "R.....B."
+            },
+            {
+              "frame": 7549,
+              "length": 4,
+              "buttons": ".......A"
+            },
+            {
+              "frame": 7553,
+              "length": 10,
+              "buttons": "........"
+            }
+          ]
+        },
+        {
+          "id": "no-ascent-rb",
+          "edits": [
+            {
+              "frame": 7544,
+              "length": 19,
+              "buttons": "R.....B."
+            }
+          ]
+        },
+        {
+          "id": "runoff-l7626",
+          "edits": [
+            {
+              "frame": 7625,
+              "length": 1,
+              "buttons": "R.....B."
+            },
+            {
+              "frame": 7626,
+              "length": 40,
+              "buttons": ".L......"
+            }
+          ]
+        },
+        {
+          "id": "runoff-l7627",
+          "edits": [
+            {
+              "frame": 7625,
+              "length": 2,
+              "buttons": "R.....B."
+            },
+            {
+              "frame": 7627,
+              "length": 39,
+              "buttons": ".L......"
+            }
+          ]
+        },
+        {
+          "id": "runoff-l7628",
+          "edits": [
+            {
+              "frame": 7625,
+              "length": 3,
+              "buttons": "R.....B."
+            },
+            {
+              "frame": 7628,
+              "length": 38,
+              "buttons": ".L......"
+            }
+          ]
+        },
+        {
+          "id": "runoff-l7629",
+          "edits": [
+            {
+              "frame": 7625,
+              "length": 4,
+              "buttons": "R.....B."
+            },
+            {
+              "frame": 7629,
+              "length": 37,
+              "buttons": ".L......"
+            }
+          ]
+        },
+        {
+          "id": "runoff-l7630",
+          "edits": [
+            {
+              "frame": 7625,
+              "length": 5,
+              "buttons": "R.....B."
+            },
+            {
+              "frame": 7630,
+              "length": 36,
+              "buttons": ".L......"
+            }
+          ]
+        },
+        {
+          "id": "runoff-l7631",
+          "edits": [
+            {
+              "frame": 7625,
+              "length": 6,
+              "buttons": "R.....B."
+            },
+            {
+              "frame": 7631,
+              "length": 35,
+              "buttons": ".L......"
+            }
+          ]
+        },
+        {
+          "id": "runoff-l7632",
+          "edits": [
+            {
+              "frame": 7625,
+              "length": 7,
+              "buttons": "R.....B."
+            },
+            {
+              "frame": 7632,
+              "length": 34,
+              "buttons": ".L......"
+            }
+          ]
+        },
+        {
+          "id": "runoff-l7633",
+          "edits": [
+            {
+              "frame": 7625,
+              "length": 8,
+              "buttons": "R.....B."
+            },
+            {
+              "frame": 7633,
+              "length": 33,
+              "buttons": ".L......"
+            }
+          ]
+        }
+      ],
+      "target": {
+        "0x075f": 7,
+        "0x075c": 0,
+        "0x0770": 1,
+        "0x0772": 3,
+        "0x000e": 8,
+        "0x074e": 1,
+        "0x0750": 48,
+        "0x0751": 0
+      }
+    },
+    "movie": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-retimed.fm2",
+    "rom": "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes",
+    "runner": "/Users/andrewruba/code/smb1-tas/external/nesl/build/nesl",
+    "note": "Uncalibrated headless observations and candidates, not verified timing improvements.",
+    "candidate_sha256": {
+      "corner-j7544-h1.fm2": "d8546929745062367278a68dde3f088ce54a47ab6234b3ef6c54bcd493b31418",
+      "corner-j7544-h2.fm2": "d813704d3a11cb7390bf602802cd8e031aa4c0f646188796a4c1d7f54eb1215d",
+      "corner-j7544-h4.fm2": "61e15c146768bedbdc11e2839dc7b5326a2cd912ce052958e00fb9705099ba6a",
+      "corner-j7545-h1.fm2": "b390b8b3258b707929e626f2ed75e5af0f016b4b9d0a68379f4c70de2f8dac87",
+      "corner-j7545-h2.fm2": "e899b93131446983900a500b3f6c68119fe8457b906a1091707663b08241bb41",
+      "corner-j7545-h4.fm2": "105afa50b0e56abf3a21f096c65f8ee46fe5d20895795b2fce3741e4b13e4de7",
+      "corner-j7546-h1.fm2": "98456ccf7b6e2f7df8a1bb9c1449a8dabecc0c3a9405b88b0849da5a57aaa804",
+      "corner-j7546-h2.fm2": "9086198f7e28b619805af1761b1007ed8729bb5ff4e337c479a959158e831915",
+      "corner-j7546-h4.fm2": "2dfac856508e075e69fc79c2c0c31380c915cd99a84d9cca5c43c002c7e447c8",
+      "corner-j7547-h1.fm2": "a7e680bf01211fbf1d38a8770a38121a7cae6031db2cc51bb344088b44baa44e",
+      "corner-j7547-h2.fm2": "f23fcd497e5055add1860de350ab111c31f4671c967c5257d983e3b23e97b857",
+      "corner-j7547-h4.fm2": "6242292aced691385ea53a632be59e79b2329f9330de3a20e7c8dde836f4a846",
+      "corner-j7548-h1.fm2": "a53b01c93b0c7ecd721c3675d4640d5eaa43802d8351862c999e64d2a23cc3ed",
+      "corner-j7548-h2.fm2": "352fbcdd97a2ac3683f1a954355e766fe366d5c7284868fa8050d6dffdbc0428",
+      "corner-j7548-h4.fm2": "49fc6be0946c44019063e0a9e032765ec1154e5dec4947b9c2e735218060d249",
+      "corner-j7549-h1.fm2": "43f0eaa2ca4438c8ab78f321e2b3009c7e6cecd094183ee97b03f6682998dbb8",
+      "corner-j7549-h2.fm2": "98902236110e4d7c05e5a1afd4b656a9fbdfb956bc9c187575085c30f6b0b829",
+      "corner-j7549-h4.fm2": "3a1b60490498cd74f8ac7f24b3c49902c57c656fd447989295233b68d5d09e89",
+      "inherited-noop.fm2": "d813704d3a11cb7390bf602802cd8e031aa4c0f646188796a4c1d7f54eb1215d",
+      "no-ascent-rb.fm2": "5dfda8c918c57dd70d740b389a197d8b84b93e7721e6319d88eb5d52e880da9e",
+      "runoff-l7626.fm2": "8c8236835eff1da0e243157307aad0de30c3221f224ba3c7f3c898f4cc8c4a76",
+      "runoff-l7627.fm2": "44713a2a87f23b09f36e3a11495753725901b07e37d72817525a63811d99c541",
+      "runoff-l7628.fm2": "309dbb2caeca65e49c7dd8a11d4cf4a96fa2e825f82bf076fe08bc86b79f8aa8",
+      "runoff-l7629.fm2": "e7e928645734374a244859b97a6927bd5e92e52d08eae4b653f430883bf24203",
+      "runoff-l7630.fm2": "38d076bb0fcab67bf692bba179e8d348cb0526689c45a5dd66f52b2df953389e",
+      "runoff-l7631.fm2": "cf8c7c90af2d03b71e2c051cfe8b62652d950b73452936df17bdf772aa951584",
+      "runoff-l7632.fm2": "8518df28f9f48571f78cf5e276da9dec715a4d0d70686a1841931f36239278b0",
+      "runoff-l7633.fm2": "91fa9425926e74e22ee99c79cc37b49a655b5b556be3ba23e602293f04c891c4"
+    },
+    "finished_at": "2026-11-26T04:33:10.229452+00:00",
+    "wall_seconds": 0.437006
+  },
+  "manifest_sha256": "7c02d475cf6f64e464500d8280320fa4df6c2d9c5c644ee7ea430c514a164f48",
+  "observation": {
+    "status": "complete",
+    "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E025/roof-probe-001",
+    "source_run_sha256": "7c02d475cf6f64e464500d8280320fa4df6c2d9c5c644ee7ea430c514a164f48",
+    "job_sha256": "854a592103d38a7e063b6f73606acdcbf3fb70246e79abd2e11ce9977d94cdc0",
+    "driver_sha256": "cc33df602e45bcf44d31a8d07bf834e114cda44184da238f78d0ebf093e2fbaa",
+    "worker_sha256": "4e5e8d5b0802765ef212b6bca5904862827b9e3ec0b4edb60c5849de9fdc4306",
+    "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+    "end_frame": 7665,
+    "outputs_sha256": {
+      "summary.csv": "df8f6c07c4d14eb7d3e4ecb873c26bea0efa09d6412d9684a74c80695aea588f",
+      "checkpoints.csv": "32a1648d13a76e197af91424070cca6eed667227319b3e33f44cbcaa9fb40563"
+    },
+    "note": "Read-only exact input replay to diagnostic horizon; initial RAM/counter restoration and full baseline trace/RAM repeat pass. No new trials or memory writes."
+  },
+  "observer_manifest_sha256": "6f0158455df55cd0bcec060d5e65db4db620fb1961402ae616e907302fd962f0",
+  "summarizer_sha256": "1da101db89b7f1fbea738ef3dd929182f3a13e4eabda1cfb984d4a387cda5999",
+  "evidence_hashes": {
+    "results.csv": "676035f69ba4ee2cf0928ff1cb1e49af07b038da525427eb7b73ce6ce45ccf29",
+    "observations.csv": "4f795306383c93df4ab471f426fe73fc8291768be3e8675ed61cf3536ca61bb3",
+    "job.lua": "854a592103d38a7e063b6f73606acdcbf3fb70246e79abd2e11ce9977d94cdc0"
+  },
+  "checks": {
+    "config_and_exact_inputs": true,
+    "all_provenance_hashes": true,
+    "full_coverage": true,
+    "full_control_trace_and_ram_equal": true,
+    "original_start_selected_fields_and_terminal_ram_equal": true
+  },
+  "outcome": {
+    "left_access_without_right_shaft": 0,
+    "pipe_landings_passing_ordinary_bound": 0,
+    "repair_entries_run": 0,
+    "full_run_gain": null,
+    "limitation": "No accepted gate on these trajectories by7665; this is not a proof excluding all alternative prelanding controls, corner interactions, or later horizons."
+  },
+  "baseline": {
+    "first_roof": {
+      "frame": 7562,
+      "x": 792.0625,
+      "y": 32,
+      "state": 0,
+      "speed": 40,
+      "facing": 1,
+      "moving": 1,
+      "camera": 680
+    },
+    "first_side": null,
+    "first_fall": {
+      "frame": 7634,
+      "x": 957.375,
+      "y": 32,
+      "state": 2,
+      "speed": 9,
+      "facing": 3,
+      "moving": 1,
+      "camera": 770
+    },
+    "first_pipe_landing": {
+      "frame": 7662,
+      "x": 935.5625,
+      "y": 128,
+      "state": 0,
+      "speed": 232,
+      "facing": 3,
+      "moving": 2,
+      "camera": 770
+    },
+    "landing_bound_x7710": 815.5625,
+    "final": {
+      "frame": 7665,
+      "x": 930.625,
+      "y": 123,
+      "state": 1,
+      "speed": 229,
+      "facing": 1,
+      "moving": 2,
+      "camera": 770
+    },
+    "final_bound_x7710": 818.125
+  },
+  "replays": {
+    "no-ascent-rb": {
+      "manifest": {
+        "status": "complete",
+        "candidate": "no-ascent-rb",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E025-next-route-tests/roof/candidates/no-ascent-rb.fm2",
+        "first": 7526,
+        "last": 7665,
+        "original_start": true,
+        "new_input_trials": 0,
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E025-next-route-tests/roof/candidates/no-ascent-rb.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E025-next-route-tests/roof/map.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "hashes": {
+          "movie": "5dfda8c918c57dd70d740b389a197d8b84b93e7721e6319d88eb5d52e880da9e",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "3c96c6aca182c66385a33ca72b26632adbcfc242c42b82b343cbfdeaa287ad77",
+          "driver": "fada05ed0c3f476456f9c85fbce9bc73c0c59ba9f0649c5eca56fd1b0cb40bc2",
+          "job": "5d83a2e68a7a2ced4b7e2ec103137ce2fe0edae9d5528828368fe6c4055e4dca"
+        },
+        "output_sha256": {
+          "trace.csv": "cef2855fd9bba8b715e18e9d4d7e8a57bfee0e6f74b34f2415322cd372ba114f",
+          "hooks.csv": "23108132a29efb158e1890baa2d48ba15cd769a15bfcc06a14bfec95ae2ea18e"
+        }
+      },
+      "manifest_sha256": "bbab1596316a7c038f16e38f01f62dd7c39170d0dfbe05306519c06da0fd59fe",
+      "overlapping_native_frames": 122,
+      "matching_common_fields": [
+        [
+          "world",
+          "world"
+        ],
+        [
+          "level",
+          "level"
+        ],
+        [
+          "mode",
+          "mode"
+        ],
+        [
+          "task",
+          "task"
+        ],
+        [
+          "engine",
+          "engine"
+        ],
+        [
+          "state",
+          "state"
+        ],
+        [
+          "x_page",
+          "xpage"
+        ],
+        [
+          "x",
+          "x"
+        ],
+        [
+          "x_sub",
+          "xsub"
+        ],
+        [
+          "speed",
+          "speed"
+        ],
+        [
+          "force",
+          "force"
+        ],
+        [
+          "y",
+          "y"
+        ],
+        [
+          "y_high",
+          "yhigh"
+        ],
+        [
+          "y_speed",
+          "yspeed"
+        ],
+        [
+          "facing",
+          "facing"
+        ],
+        [
+          "moving",
+          "moving"
+        ],
+        [
+          "camera_page",
+          "camera_page"
+        ],
+        [
+          "camera_x",
+          "camera_x"
+        ],
+        [
+          "scroll",
+          "scroll"
+        ],
+        [
+          "side_timer",
+          "side_timer"
+        ],
+        [
+          "collision",
+          "collision"
+        ],
+        [
+          "pointer",
+          "pointer"
+        ],
+        [
+          "entrance",
+          "entrance"
+        ],
+        [
+          "area_type",
+          "area_type"
+        ],
+        [
+          "warp_control",
+          "warp_control"
+        ],
+        [
+          "interval",
+          "interval"
+        ],
+        [
+          "saved_pad",
+          "saved_pad"
+        ],
+        [
+          "previous_ab",
+          "previous_ab"
+        ]
+      ],
+      "unchanged_prefix_full_ram_frames": 18,
+      "terminal_full_ram_equal": true,
+      "observations": {
+        "first_roof": null,
+        "first_side": {
+          "frame": 7548,
+          "x": 756.0625,
+          "y": 48,
+          "state": 0,
+          "speed": 0,
+          "facing": 1,
+          "moving": 1,
+          "camera": 645
+        },
+        "first_fall": {
+          "frame": 7660,
+          "x": 739.375,
+          "y": 48,
+          "state": 2,
+          "speed": 241,
+          "facing": 2,
+          "moving": 2,
+          "camera": 645
+        },
+        "first_pipe_landing": null,
+        "landing_bound_x7710": null,
+        "final": {
+          "frame": 7665,
+          "x": 734.5625,
+          "y": 54,
+          "state": 2,
+          "speed": 240,
+          "facing": 2,
+          "moving": 2,
+          "camera": 645
+        },
+        "final_bound_x7710": 622.0625
+      }
+    },
+    "corner-j7547-h2": {
+      "manifest": {
+        "status": "complete",
+        "candidate": "corner-j7547-h2",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E025-next-route-tests/roof/candidates/corner-j7547-h2.fm2",
+        "first": 7526,
+        "last": 7665,
+        "original_start": true,
+        "new_input_trials": 0,
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E025-next-route-tests/roof/candidates/corner-j7547-h2.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E025-next-route-tests/roof/map.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "hashes": {
+          "movie": "f23fcd497e5055add1860de350ab111c31f4671c967c5257d983e3b23e97b857",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "3c96c6aca182c66385a33ca72b26632adbcfc242c42b82b343cbfdeaa287ad77",
+          "driver": "fada05ed0c3f476456f9c85fbce9bc73c0c59ba9f0649c5eca56fd1b0cb40bc2",
+          "job": "b435cd9279872065d36a52786d69a425d244bf022e30415644dc766ccb2a48f4"
+        },
+        "output_sha256": {
+          "trace.csv": "af3dff726e1b9caf125dbd52c6b158bba8dac1cedbf5d580ff6951748b7e7934",
+          "hooks.csv": "ecd11d37f5e3f01b48511423b131779412ff3b907156c1c201e29e775c3dc501"
+        }
+      },
+      "manifest_sha256": "73afa2a3bf9d21df2bf8b0f9b232bb48e9768d03df25a9489e7b65e88df49eec",
+      "overlapping_native_frames": 122,
+      "matching_common_fields": [
+        [
+          "world",
+          "world"
+        ],
+        [
+          "level",
+          "level"
+        ],
+        [
+          "mode",
+          "mode"
+        ],
+        [
+          "task",
+          "task"
+        ],
+        [
+          "engine",
+          "engine"
+        ],
+        [
+          "state",
+          "state"
+        ],
+        [
+          "x_page",
+          "xpage"
+        ],
+        [
+          "x",
+          "x"
+        ],
+        [
+          "x_sub",
+          "xsub"
+        ],
+        [
+          "speed",
+          "speed"
+        ],
+        [
+          "force",
+          "force"
+        ],
+        [
+          "y",
+          "y"
+        ],
+        [
+          "y_high",
+          "yhigh"
+        ],
+        [
+          "y_speed",
+          "yspeed"
+        ],
+        [
+          "facing",
+          "facing"
+        ],
+        [
+          "moving",
+          "moving"
+        ],
+        [
+          "camera_page",
+          "camera_page"
+        ],
+        [
+          "camera_x",
+          "camera_x"
+        ],
+        [
+          "scroll",
+          "scroll"
+        ],
+        [
+          "side_timer",
+          "side_timer"
+        ],
+        [
+          "collision",
+          "collision"
+        ],
+        [
+          "pointer",
+          "pointer"
+        ],
+        [
+          "entrance",
+          "entrance"
+        ],
+        [
+          "area_type",
+          "area_type"
+        ],
+        [
+          "warp_control",
+          "warp_control"
+        ],
+        [
+          "interval",
+          "interval"
+        ],
+        [
+          "saved_pad",
+          "saved_pad"
+        ],
+        [
+          "previous_ab",
+          "previous_ab"
+        ]
+      ],
+      "unchanged_prefix_full_ram_frames": 18,
+      "terminal_full_ram_equal": true,
+      "observations": {
+        "first_roof": {
+          "frame": 7565,
+          "x": 799.5625,
+          "y": 32,
+          "state": 0,
+          "speed": 40,
+          "facing": 1,
+          "moving": 1,
+          "camera": 687
+        },
+        "first_side": null,
+        "first_fall": {
+          "frame": 7633,
+          "x": 957.125,
+          "y": 32,
+          "state": 2,
+          "speed": 11,
+          "facing": 3,
+          "moving": 1,
+          "camera": 770
+        },
+        "first_pipe_landing": {
+          "frame": 7661,
+          "x": 940.375,
+          "y": 128,
+          "state": 0,
+          "speed": 232,
+          "facing": 3,
+          "moving": 2,
+          "camera": 770
+        },
+        "landing_bound_x7710": 817.875,
+        "final": {
+          "frame": 7665,
+          "x": 934.4375,
+          "y": 124,
+          "state": 1,
+          "speed": 232,
+          "facing": 1,
+          "moving": 2,
+          "camera": 770
+        },
+        "final_bound_x7710": 821.9375
+      }
+    },
+    "runoff-l7630": {
+      "manifest": {
+        "status": "complete",
+        "candidate": "runoff-l7630",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E025-next-route-tests/roof/candidates/runoff-l7630.fm2",
+        "first": 7526,
+        "last": 7665,
+        "original_start": true,
+        "new_input_trials": 0,
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E025-next-route-tests/roof/candidates/runoff-l7630.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E025-next-route-tests/roof/map.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "hashes": {
+          "movie": "38d076bb0fcab67bf692bba179e8d348cb0526689c45a5dd66f52b2df953389e",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "3c96c6aca182c66385a33ca72b26632adbcfc242c42b82b343cbfdeaa287ad77",
+          "driver": "fada05ed0c3f476456f9c85fbce9bc73c0c59ba9f0649c5eca56fd1b0cb40bc2",
+          "job": "5849594c708134debfac253fca730299746d5f46719bff00f4853f60ee2b6aac"
+        },
+        "output_sha256": {
+          "trace.csv": "645c92cc251b6fdfc4dc348fefc97efbd9fc092aeeb5ced836fe15c654fcf97b",
+          "hooks.csv": "458cd02b0bd1a22a30cba61d0cbedd2d3b7469fff4e654273fa7578ce94ead36"
+        }
+      },
+      "manifest_sha256": "bc00e04869c50c6ad7b66c52f237d74baa4ce166126dac5d0113499885aa8642",
+      "overlapping_native_frames": 122,
+      "matching_common_fields": [
+        [
+          "world",
+          "world"
+        ],
+        [
+          "level",
+          "level"
+        ],
+        [
+          "mode",
+          "mode"
+        ],
+        [
+          "task",
+          "task"
+        ],
+        [
+          "engine",
+          "engine"
+        ],
+        [
+          "state",
+          "state"
+        ],
+        [
+          "x_page",
+          "xpage"
+        ],
+        [
+          "x",
+          "x"
+        ],
+        [
+          "x_sub",
+          "xsub"
+        ],
+        [
+          "speed",
+          "speed"
+        ],
+        [
+          "force",
+          "force"
+        ],
+        [
+          "y",
+          "y"
+        ],
+        [
+          "y_high",
+          "yhigh"
+        ],
+        [
+          "y_speed",
+          "yspeed"
+        ],
+        [
+          "facing",
+          "facing"
+        ],
+        [
+          "moving",
+          "moving"
+        ],
+        [
+          "camera_page",
+          "camera_page"
+        ],
+        [
+          "camera_x",
+          "camera_x"
+        ],
+        [
+          "scroll",
+          "scroll"
+        ],
+        [
+          "side_timer",
+          "side_timer"
+        ],
+        [
+          "collision",
+          "collision"
+        ],
+        [
+          "pointer",
+          "pointer"
+        ],
+        [
+          "entrance",
+          "entrance"
+        ],
+        [
+          "area_type",
+          "area_type"
+        ],
+        [
+          "warp_control",
+          "warp_control"
+        ],
+        [
+          "interval",
+          "interval"
+        ],
+        [
+          "saved_pad",
+          "saved_pad"
+        ],
+        [
+          "previous_ab",
+          "previous_ab"
+        ]
+      ],
+      "unchanged_prefix_full_ram_frames": 18,
+      "terminal_full_ram_equal": true,
+      "observations": {
+        "first_roof": {
+          "frame": 7562,
+          "x": 792.0625,
+          "y": 32,
+          "state": 0,
+          "speed": 40,
+          "facing": 1,
+          "moving": 1,
+          "camera": 680
+        },
+        "first_side": {
+          "frame": 7638,
+          "x": 978.8125,
+          "y": 56,
+          "state": 2,
+          "speed": 0,
+          "facing": 1,
+          "moving": 1,
+          "camera": 770
+        },
+        "first_fall": {
+          "frame": 7628,
+          "x": 957.0625,
+          "y": 32,
+          "state": 2,
+          "speed": 40,
+          "facing": 1,
+          "moving": 1,
+          "camera": 770
+        },
+        "first_pipe_landing": null,
+        "landing_bound_x7710": null,
+        "final": {
+          "frame": 7665,
+          "x": 958.75,
+          "y": 164,
+          "state": 2,
+          "speed": 254,
+          "facing": 1,
+          "moving": 2,
+          "camera": 770
+        },
+        "final_bound_x7710": 846.25
+      }
+    }
+  }
+}

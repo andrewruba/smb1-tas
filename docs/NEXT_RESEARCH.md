@@ -1,5 +1,9 @@
 # Next TAS research plan
 
+Execution is tracked in [E025](../experiments/E025-next-route-tests/README.md).
+The proposal below is preserved as the pretrial plan; use the experiment results
+for tested bounds, retained diagnostics, and remaining uncertainties.
+
 Start with a **14-entry 8-4 launch/contact pilot**, then make the **earlier 4-2
 roof approach** the main route investigation. Both change geometry that the
 completed late-input searches left fixed. Keep the vine results available for
