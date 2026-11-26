@@ -123,3 +123,22 @@ failed movie are retained. No native repair follows from this result. A separate
 canonical-FCEUX diagnostic uses the donor's actual original-start prefix rather
 than assuming its staircase can be transferred to another state. This is a
 reachability fixture, not an R000 timing candidate.
+
+## Canonical donor waiting: five slots reached, castle gate not reached
+
+The [four fixed FCEUX replays](donor-wait-pilot/README.md) completed from clean
+commit `bd110e9`: one unchanged control and three neutral waits after the actual
+donor staircase state. All 37,600 completed frames, 8,532 snapshots and 2,739
+historical full-RAM pairs pass. These are separate from the native transplant.
+
+Each changed movie reaches Lakitu plus four Spinies at 7624 and keeps that
+five-slot state while alive through 7696. Mario then dies at 7697, before the
+pole or castle star loads. The newest Spiny lands on his stair. All three waits
+share the same RAM through 7853, so merely waiting longer repeats the failure.
+
+This establishes the first controller-reachable five-slot waiting state, not
+the required five slots at castle allocation. The separately defined
+[retention pilot](donor-retention-pilot/README.md) adds exactly one 24-frame A
+pulse before the observed contact, with two fixed release times. It tests
+survival and replacement of older, poorly positioned Spinies. No timing saving,
+missing-flag handoff or new record has yet been demonstrated.

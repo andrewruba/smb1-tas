@@ -1,8 +1,8 @@
 # E051 — canonical donor wait diagnostic
 
-Definition only. Root commits this definition and runs the unchanged control
-before the three fixed variants. No gameplay has run under this definition.
-This is a reachability fixture for castle-slot pressure, not a speed candidate.
+The four defined replays completed from clean commit `bd110e9`, with the
+unchanged control passing before the three fixed variants. This is a
+reachability fixture for castle-slot pressure, not a speed candidate.
 
 The original movie is by [Mars608 and HappyLee](https://tasvideos.org/10180S),
 published as [6972M](https://tasvideos.org/6972M). Its exact attributed FM2 and
@@ -89,3 +89,28 @@ attribution, archived donor evidence and runtime/toolchain sources. This README
 and parent catalog documents are mutable and deliberately excluded from runtime
 pins. No ROM, emulator binary, full RAM dump or generated diagnostic movie is
 added to tracked experiment files.
+
+## Completed result
+
+All 37,600 completed frames, 8,532 full-RAM snapshots and 2,739 historical RAM
+pairs pass their declared checks. The unchanged donor reaches 4-2 control at
+8642. Each changed history first occupies all five ordinary enemy slots at
+7624: Lakitu plus four Spinies. That original-attempt state persists while
+Mario is alive through 7696, then death engine 11 begins at 7697.
+
+Mario stopped at X3426.4375/Y64, camera3188. The fourth Spiny spawns at
+X3434.5, lands on the stairs at 7682 and reaches Mario. No EndFrenzy, pole or
+castle-star creation occurs before death; slot 5 remains inactive. This is a
+measured five-slot setup, not a missing-pole-flag ending. Later states after
+the checkpoint restart are separate attempts and do not establish the gate.
+
+All three changed traces are byte-identical over 7469–7853, 385 sampled frames;
+the shared death occurs before the shortest wait ends. A longer neutral wait
+therefore does not avoid this failure. This is recorded equality within this
+fixed family, not full-machine equivalence or a search-pruning rule.
+
+The [independent review](independent-review/README.md) retains the decisive
+events and complete checkpoint RAM. The next separately defined diagnostic
+changes one timed A pulse to avoid the observed stair contact, then compares
+two release times intended to allow old Spinies to leave and be replaced.
+Five occupied slots still must survive until actual castle-star allocation.

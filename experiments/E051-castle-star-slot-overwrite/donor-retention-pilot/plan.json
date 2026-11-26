@@ -1,0 +1,88 @@
+{
+  "id": "E051",
+  "arm": "donor-retention-pilot",
+  "kind": "Two fixed controller-only retention histories; no timing candidate",
+  "source": {
+    "path": "experiments/E043-screen-edge-ending/source/mars608-happylee-10180S.fm2",
+    "sha256": "5c0e6031e36509fc0638dfd0ff440162459a49a742441e3cdb9f02f602c3b59a",
+    "input_rows": 24429,
+    "attribution": "Original walkathon donor by Mars608 and HappyLee, TASVideos10180S /6972M. These two A-only retention variants are local reachability diagnostics; no speed improvement or publication claim.",
+    "provenance": "experiments/E043-screen-edge-ending/source/provenance.json"
+  },
+  "hypothesis": "The single A-only pulse7688\u20137711 may avoid observed staircase Spiny contact7697. Releases after waits512 and768 are intended to allow earlier slot3 versus later slot0 turnover and fresher right-side occupants. That later turnover was not measured in the old waits, which died first. These are fixed diagnostic choices, not a promise of survival or five-slot allocation at the castle.",
+  "bounds": {
+    "waits": [
+      512,
+      768
+    ],
+    "insert_after": 7469,
+    "a_only_frames": [
+      7688,
+      7711
+    ],
+    "frames_each": 9800,
+    "replays": 2,
+    "completed_frames_total": 19600,
+    "trace_windows": [
+      [
+        1,
+        32
+      ],
+      [
+        7300,
+        9800
+      ]
+    ],
+    "snapshots_each": 2533,
+    "snapshots_total": 5066,
+    "changed_input_histories": 2,
+    "prefix_comparison_end": 7687,
+    "prefix_comparison_snapshots_each": 420,
+    "historical_full_ram_pairs_total": 840,
+    "timeout_seconds": 180,
+    "extra_yields_each": 8,
+    "bootstrap_after_callbacks_each": 2
+  },
+  "movies": [
+    {
+      "wait": 512,
+      "input_rows": 24941,
+      "sha256": "237108ef53b6569ad7a0a4b78be73df4eca9b2c9ba1e0c31180901fca44d0ed3",
+      "resume_original_row7470_at": 7982
+    },
+    {
+      "wait": 768,
+      "input_rows": 25197,
+      "sha256": "7c84696fbd7a9cc8db6b554a2448bdf69c8e9205cb2d4d75eb80ca847c5f1891",
+      "resume_original_row7470_at": 8238
+    }
+  ],
+  "references": {
+    "512": {
+      "old_wait": 512,
+      "run": "local/experiments/E051/donor-wait512-001/run.json",
+      "start": "local/experiments/E051/donor-wait512-001/start.json",
+      "trace": "local/experiments/E051/donor-wait512-001/trace.csv"
+    },
+    "768": {
+      "old_wait": 640,
+      "run": "local/experiments/E051/donor-wait640-001/run.json",
+      "start": "local/experiments/E051/donor-wait640-001/start.json",
+      "trace": "local/experiments/E051/donor-wait640-001/trace.csv"
+    }
+  },
+  "runtime": {
+    "binary": "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+    "binary_sha256": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+    "rom": "roms/Super Mario Bros. (Japan, USA).nes",
+    "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "settings": {
+      "SDL.PAL": 0,
+      "SDL.NewPPU": 0
+    },
+    "callback_basis": "experiments/E048-tied-entry-phase/observer-v2/observe.lua"
+  },
+  "input_policy": "Preserve original donor bytes through row7469 and every later original row/header/command/P2. Insert512 or768 rows after7469, neutral except exactly A-only7688\u20137711. No R/B, other inputs, autojump, feedback, reset or state writes.",
+  "measurement_policy": "Original-start pinned FCEUX, no hooks, read-only full RAM in fixed windows, callback-owned actual frames. Compare all420 sampled prefix snapshots through7687 against completed wait512 for new512 and completed wait640 for new768. Continue fixed history to9800 after gameplay failure; runtime/control failure is preserved and stops.",
+  "launch_policy": "Root commits and serially launches exactly two defined movies from a clean tree. Completed prior wait512/640 are controls; no additional control replay or automatic retry is allocated. No adaptive continuation."
+}
