@@ -223,3 +223,40 @@ retain the verified one-frame omission and its measured geometry limit.
 Root must commit/release this exact supplement before execution. Initial total
 will be183/192, conditional count remains124/512; no new whole-route continuation
 is authorized by this definition.
+
+## New higher foothold:50 defined walljump tests
+
+The19 alignment entries were committed at `4c7c919` and completed with controls.
+They did not produce the planned low-floor X472 state, but hold3 reveals a
+different state: coin collection at Y160 skips foot landing, then the next frame
+grounds Mario on the brick's top at Y160,16 pixels above the previous floor.
+
+Two retained observed seeds:
+
+| Parent | Grounded after | X | Y | Actual speed | Cached absolute speed | Facing |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| `j6767-h3-rb6765` |6785|469.0625|160|0|40|1|
+| `j6768-h3-rbnone` |6786|469.8125|160|0|38|2|
+
+Both have collision bits254 and side timer16. The cached high speed is read
+when choosing a fresh jump's vertical profile before the next friction update
+(`prg.asm:4922–4970`). The observed grounded state supports an immediate fresh-A
+hypothesis; accepted jump and useful ascent are not assumed until replayed.
+Pressing Left for one frame may keep the subsequent right-side collision from
+ejecting a left-moving Mario, while neutral departure may retain longer camera
+suppression from repeated ejections. Their setup costs and camera offsets differ.
+
+Define50 conditional entries: each seed has one no-op plus A holds4/8/16 ×
+departure neutral/Left × delay6/8/10/12 before Right. Branch at its grounded
+frame above; end6843. Replace all remaining input through6843 with neutral until
+Right starts on fresh-jump-frame+delay, then RB. Add Left only on the fresh jump
+frame for that departure; overlay A for its hold. Resume the parent from6844.
+`ledge.py` pins both exact25-entry configs and all movies in `ledge-plan.json`.
+
+Observe accepted fresh jump, head/side contact sequence, highest useful Y,
+actual landing on the upper structure, speed recovery, camera separation and
+exit X. Compare the complete6843 state against R000 and E017. A fast traversal
+with insufficient camera offset is not a valid wrong-warp improvement. Preserve
+both useful states and limits; only an actually competitive surviving setup earns
+a separate complete4-2 continuation. These50 entries use the conditional allowance
+(124→174 of512); initial count stays183 of192. Root commits/releases first.
