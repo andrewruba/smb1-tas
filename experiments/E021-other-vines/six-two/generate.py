@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 
 p=argparse.ArgumentParser()
-p.add_argument('family', choices=['contact', 'height', 'earlier', 'fall', 'continue'])
+p.add_argument('family', choices=['contact', 'height', 'earlier', 'fall', 'continue', 'repair'])
 p.add_argument('--out',type=Path,required=True)
 p.add_argument('--part',type=int,choices=[0,1])
 a=p.parse_args()
@@ -47,6 +47,17 @@ elif a.family == 'continue':
         trials.append({'id':'fall-'+'-'.join(names),'edits':[
             {'frame':42814+i,'length':1,'buttons':masks[name]} for i,name in enumerate(names)]})
     c={'branch_frame':42813,'end_frame':44400,'trials':trials}
+elif a.family == 'repair':
+    for hold in range(4,13):
+        for jump in range(43043,43048):
+            edits=[{'frame':43008,'length':hold,'buttons':'......BA'},
+                   {'frame':43008+hold,'length':18-hold,'buttons':'......B.'}]
+            if jump>43043:edits.append({'frame':43043,'length':jump-43043,'buttons':'......B.'})
+            edits.extend([{'frame':jump,'length':1,'buttons':'..D...BA'},
+                          {'frame':jump+1,'length':31,'buttons':'......BA'},
+                          {'frame':jump+32,'length':43081-jump-32,'buttons':'......B.'}])
+            trials.append({'id':f'repair-h{hold:02d}-j{jump}','edits':edits})
+    c={'branch_frame':43006,'end_frame':44400,'trials':trials}
 else:
     if a.part is None:p.error('fall requires --part 0 or 1')
     choices=[('r','R.......'),('rb','R.....B.'),('n','........'),

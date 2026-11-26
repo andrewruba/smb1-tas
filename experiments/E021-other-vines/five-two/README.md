@@ -76,3 +76,18 @@ same parent/branch35600/end36000, Left+B4/8/12/16/20frames, then jump24/40
 frames, Left+A for0/4/8/12/16 of those frames and Right+A for the rest,
 neutral afterward.50 variants plus noop=51, cumulative332. Aim to rise left
 of the used block, then move into the vine at a real climbable tile.
+
+## Attached height and placement family
+
+Select `corner-d04-t04-h40.fm2` from `five-two-corner-001/candidates/`, SHA256
+`6d88eb15f8852c7a948d5299d10dafe453e222c85ab25c875854842b071389d9`.
+Its measured right attachment is the branch35631 state. Commit before
+running: neutral, Left, neutral for three frames to clear the side timer and
+prepare facing1. Then neutral0, Up1..16, Down1..24, or Up+Down2..16step2;
+then one R/LR/LDR/LRUD pulse and Right+B through36150.49preparations×4
+pulses plus inherited noop=197 entries; cumulative529.
+
+The ordinary R pulse is the corresponding side-switch control. The grid
+records actual placement, first active persistence, terrain landing/death,
+cloud transitions and any ending, without assuming the vine remains attached
+during longer preparations. `placement.py five-two` generates the exact config.

@@ -167,3 +167,22 @@ correct6-3 readiness against44322; the one-frame X crossing alone is not a gain.
 The summary's placement field now requires climbing state3, so a later falling
 sample atX1434 is not mislabeled as the placement event. In falling/continuation
 families the actual placement occurred in their fixed prefix at42812.
+
+## Continuation result and narrow landing repair
+
+All three selected leading variants miss6-3 by44400. The first vertical divergence
+is43046: the reference is X1964.875/Y176/state0, while the leading movie is
+X1965.0/Y178/state1. The extra1/8 pixel misses a narrow floor edge, preventing
+the inherited43047 jump and eventually causing a fall/death. This is a concrete
+failure of the fixed continuation, not proof that the position gain is unusable.
+
+The `repair` family uses the selected leading full movie
+`local/experiments/E021/six-two-fall-a-001/candidates/fall-r-r-r-n.fm2`, SHA256
+`9eca0ef0f85d8e61c5f912dac5b137ab0b79fba7d31ef72f02be87d3da0ff8ed`.
+Commit before execution. Branch43006/end44400. Keep the first jump at43008 but
+hold B+A for4..12 frames, then B through43025. Retiming the next jump is necessary
+because the edge may be gone by43047: choose start43043..43047, Down+B+A for its
+first frame then B+A for31 frames, B on other rows43043..43080. Original suffix
+resumes outside those two windows.45 variants plus noop=46 entries, cumulative
+2515/4096. Score a recovered landing, correct6-3 readiness and any gain against
+44322; leave full-run timing unmeasured. This changes only controller rows.

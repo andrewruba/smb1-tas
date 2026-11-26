@@ -1,5 +1,13 @@
 # E021 — 2-1 vine control
 
+**Native result: persistent 145-pixel placement at X1466, with a live route
+across the following pit using its overhead brick bridge.** The earliest
+retained placement is frame8722,30 frames earlier than the first setup. It
+still reaches the pit's far boundary41 frames later than the unchanged
+warpless reference. No ending or R000 gain was found in this bounded arm.
+Independent pinned FCEUX verification is coordinated by root; these notes and
+the per-trial catalog are native evidence unless explicitly appended later.
+
 ## First family, before trials
 
 Parent record R000. Research parent is the unchanged HappyLee/Mars608 warpless
@@ -173,3 +181,65 @@ subsequent obstacles, and any ending event through9500. Compare against both
 the common attached state and the unchanged original-start research route.
 The selected earliest valid live continuation will be retained for independent
 FCEUX replay. No R000/full-run gain is claimed without a valid complete route.
+
+## Final bounded results and verification targets
+
+All815 explicit entries across8 batches completed, with808 distinct movie
+hashes. Every direct/restored baseline and inherited noop comparison passed.
+Automatic controls and future read-only FCEUX replays are not new input entries.
+The full inventory is in [native evidence](evidence/native-summary.json),
+[per-trial results](evidence/results.csv), and [checkpoints](evidence/checkpoints.csv).
+`summarize.py` checks these files by default; `--write` explicitly refreshes the
+cumulative catalog after a new completed family.
+
+The final paired family starts from the same observed attachment at8718,
+X1335/Y48, camera1240. Neutral/Left/neutral prepares X1321/facing1/timer0;
+LR on8722 gives X1466/facing0 with unchanged page and camera. It is grounded
+atY48 on8723. Normal Right on8722 instead gives X1335/facing2 on the vine.
+This demonstrates the timer reset using controller inputs; no RAM/ROM patch
+or hard-mode level-selection shortcut was used.
+
+| Route/event | Original warpless reference | Final teleport | Final normal control |
+| --- | ---: | ---: | ---: |
+| First X1536 alive in the main area | 8732 | 8773 | 8826 |
+| Selected far-side floor landing | Different trajectory | 8809 atX1626/Y176 | 8876 atX1634/Y176 |
+
+The53-frame crossing lead against the common attached control does not repay
+the setup: the unchanged route is still41 frames earlier atX1536. Height,
+speed, camera and later terrain outcomes differ, so this is a local coordinate
+diagnostic, not a next-level saving or proof of optimality. The teleport itself
+ends6 pixels before the floor gap1472–1535; right-foot overlap with its solid
+overhead bricks permits landing atY48. It bypasses the upper-platform gap and
+enables walking over the floor pit, rather than directly teleporting across
+the entire floor pit. [Captured terrain](evidence/terrain.csv) and its
+[provenance](evidence/terrain.json) preserve this distinction.
+
+The final family has22 normal and22 teleport variants plus inherited noop.
+Only2 normal variants crossX1536 alive; all22 teleport variants do. A later
+ordinary jump in `teleport-d40-h40` clears the pipe near1648 and reaches a
+grounded edge atX1734/Y176 on8852, then reaches the next obstacle near1828.
+That continuation takes damage at8931; the continuous-walk selection takes
+damage at8827 while blocked near1634. Neither reaches an ending or playable
+2-2 by9500. Some other variants die and respawn; their later coordinates are
+not counted as successful continuations. The level's flag is atX3200, well
+beyond this vine's fixed X1466 placement, and no ending-state path was observed.
+These bounds do not rule out other complete routes or setup combinations.
+
+Selected original-start FM2s for root's pinned FCEUX verification:
+
+- [Fast bridge walk](candidates/fast-bridge-walk.fm2): observe8717–8815;
+  attachment8718, teleport8722, immediate grounded retention8723,
+  X1536 at8773 and far-side floor landing8809, before its later injury.
+- [Fast obstacle jump](candidates/fast-obstacle-jump.fm2): observe8717–8890;
+  same teleport, then ordinary jump from8764 through8803 and far-side landing8852,
+  before the later injury at8931.
+- [Matched normal jump](candidates/fast-normal-bridge-jump.fm2): observe8717–8880;
+  normal-side placement8722, X1536 at8826, floor landing8876.
+- [Stationary earlier setup](candidates/durable-bridge-edge.fm2): observe8751–9300
+  to verify the original placement stays atX1466 without continuing movement.
+
+The initial [bridge walk](candidates/bridge-walk.fm2) and
+[normal jump](candidates/normal-bridge-jump.fm2) remain retained as earlier
+milestones. All later inherited suffixes are unverified. The research parent
+visits worlds omitted by R000, and this arm establishes no faster legal transfer
+to R000's finish route; no record promotion is warranted.

@@ -11,7 +11,7 @@ def xpos(r):return int(r['x_page'])*256+int(r['x'])+int(r['x_sub'])/256
 
 def main():
     records=[];checkpoints=[];runs=[]
-    for family in ['contact','height','earlier','fall-a','fall-b','continue']:
+    for family in ['contact','height','earlier','fall-a','fall-b','continue','repair']:
         d=LOCAL/f'six-two-{family}-001'
         if not (d/'run.json').exists():continue
         m=json.loads((d/'run.json').read_text());assert m['status']=='complete'

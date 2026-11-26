@@ -84,3 +84,18 @@ camera2021. This is beside the used vine block, with enough height for a new
 jump. Commit before execution: branch18564/end18900; neutral0/4/8/12frames,
 then A, Left+A, Right+A, or Left+Right+A for8/16/24/40frames, neutral afterward.
 64variants+noop=65; cumulative281. Measure actual attachment and cloud mode.
+
+## Attached height and placement family
+
+Select `attach-d08-h24-l.fm2` from `three-one-attach-001/candidates/`, SHA256
+`867ff9e576cd186ae6c6caa5770b466cdfde2c3f2a6b62400f7e95a784c4eb03`.
+Its measured right attachment is the branch18600 state. Commit before
+running: neutral, Left, neutral for three frames to clear the side timer and
+prepare facing1. Then neutral0, Up1..16, Down1..24, or Up+Down2..16step2;
+then one R/LR/LDR/LRUD pulse and Right+B through19100.49preparations×4
+pulses plus inherited noop=197 entries; cumulative478.
+
+The ordinary R pulse is the corresponding side-switch control. The grid
+records actual placement, first active persistence, terrain landing/death,
+cloud transitions and any ending, without assuming the vine remains attached
+during longer preparations. `placement.py three-one` generates the exact config.
