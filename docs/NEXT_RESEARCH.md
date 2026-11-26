@@ -154,6 +154,24 @@ pipe collision. Preserve this native passage state for a concrete future offset
 idea; it is not a correct shortcut or completed gain. The independent interior
 recovery search evaluates the measured offset mechanism under fixed bounds.
 
+That single recovery search completed1,216,576 adaptive branches and found no
+surviving improvement. Earliest recorded exit7101 ties the slow witness's
+logged state; the maximum retained X at7141 is1235.5625,68.3125px behind E017,
+with speed−1. All32 exported movies and1,915 archived prefixes remain locally
+recoverable. Treat the tested interior recovery as a bounded negative; a new
+trial needs a concrete changed mechanism or setup, not a wider repeat by default.
+
+A read-only audit of the pre16070 castle force window also supplies no new
+promising gate. Adding Right during16040–16070 can prepare32 zero-motion-cost
+force phases outside E038's branch. Source arithmetic with the measured contact
+timing predicts that25 retain braking speed38 and none beats the existing
+X2435.9375/Down16183 near miss; the seven speed39 phases still hit the unwanted
+side on16168. Nine wall-force values are absent from E017's46-case screen, but
+the strongest omitted232/8 phases respectively remain3/16 short or still hit
+the side. These are source-only predictions, not newly emulated trajectories
+or a global closure of earlier inputs. Do not re-run this force-only family
+without a distinct improvement gate.
+
 Read-only leads outside4-2 remain hypotheses. At8-1 frame10216, R000 has
 X5703.4375/Y144, speed40 and force248. Right instead of neutral10217 predicts
 force220 without moving farther that frame, so neutral10218 would retain40

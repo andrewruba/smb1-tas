@@ -1,14 +1,22 @@
 # E042 — Bounded interior exit search
 
-This definition starts from the measured inside-pipe landing and asks whether mixed controller inputs can recover useful speed while preserving enough camera separation for the later wrong warp. It has **not run**. The four-entry direct-pipe pilot established the mechanism; its slower inherited continuation is not a time saving.
+The single bounded search is complete: **no qualifying surviving gain**. From the measured inside-pipe landing, it executed **1,216,576 one-frame branches**, archived1,915 predicate transitions, retained256 final states and exported32 complete movies. It did not run their suffixes or any additional continuation.
 
-The first launch from definition commit `b564fba` stopped while constructing the Lua job, before invoking the emulator. The shared fixed-input serializer does not accept floating-point ranking data. The failed attempt remains at `local/experiments/E042/interior-search-001/search.json`; no adaptive input was emulated. A local serializer now accepts finite fractional numbers while preserving the shared scalar encoding, and `--check` serializes the entire actual job shape. Inputs, ranking, scope and bounds are unchanged. A new execution still requires root review, commit and GO; the failed directory will not be reused.
+All branch and restoration controls passed: exact7065 RAM,3,876 existing watched values,45 full-RAM pairs and the protected parent's76-frame repeat. Actual successful provenance is commit `e03e3db`, dirty=true, preserved in `local/experiments/E042/interior-search-002/search.json`; the dirty flag reflects concurrent work and is not rewritten as clean.
+
+The earliest exit event1244 at7101 is X1184/raw24/Y127/camera1034/separation150. Every logged state field matches the exact protected parent's same-frame row, although its masks differ. This is a **logged-state witness tie**, not an improvement or a claim of full-RAM equivalence. The1,243 position-with-offset events all occur7080 at X1166.25/raw0/separation132.25, with Y136–144; their+14.8125px versus E017 is an early setup lead at zero speed. The672 exit events occur7101/7102. No block, tall-pipe, right-block support or source-pipe-entry event was archived.
+
+At7141, final_id1 is both the highest-ranked state and maximumX among all256 finals and among finals with integer separation≥132. It is X1235.5625/raw−1/Y144 descending/camera1087/separation148.5625. The protected parent is X1234.8125/raw4/Y176 grounded/camera1085/separation149.8125. Thus the changed ending gains0.75px over that slow witness while losing speed and1.25px separation; it remains **68.3125px behind E017**. No measured state qualifies for another continuation. This closes only the declared beam, not every controller route: phase quotas, ranking, RAM deduplication, active-domain filtering and the finite horizon remain explicit limits.
+
+All32 exported movies were reconstructed byte-for-byte by the catalog. Compact exported masks/hashes and selected final-state comparisons are retained; bulk histories and full snapshots remain local. No extra full movie is copied into the repository because none supplies a useful measured speedup or new qualified continuation. [The summary](evidence/summary.json), [event groups](evidence/event-summary.csv), [selected states](evidence/selected-states.csv) and [exported histories](evidence/exported-movies.csv) distinguish individual histories from independent layer maxima.
+
+The first launch from definition commit `b564fba` stopped while constructing the Lua job, before invoking the emulator. The shared fixed-input serializer did not accept fractional ranking data. Failed001 remains preserved with **zero emulator/branch work**. The reviewed local finite-float serializer and exact-job preflight were committed as `e03e3db` before successful002. Inputs, ranking, scope and bounds were unchanged; this was one search pass following a startup tooling repair. [Initialization evidence](evidence/initialization-failure.json) records the failure at its original definition stage.
 
 The complete parent is `../direct-pipe/candidates/contact-a.fm2`, SHA256 `687e85ae95d3e85c9d6a5f33736d22f42c863888e46ee4bcdfda114c22809471`. Replay its original start through7065 before saving a complete native state. Actual7065 RAM gives X1151.25, camera1034, separation117.25, Y144/grounded, current/cached speed0, force252, facing/moving2, collision253 and side timer16. The pinned source trace and compact branch/control evidence reconstruct this state. Contact-b has a different full history and is not transplanted into this branch.
 
 The verified disassembly, workflow, scoring, acceleration, WR setup, toolchain, E006 hypotheses and bounded-harness guidance were consulted. A custom worker adapted from E039 is needed because `try_inputs.py` accepts fixed histories; this experiment chooses one-frame children adaptively and retains complete emulator savestates. Shared tools and emulator code are unchanged.
 
-## Fixed scope
+## Fixed definition before execution
 
 Search **7066–7141**, exactly76 editable frames, once. Try all64 combinations of R/L/U/Down/B/A using native/FM2 bits128/64/16/32/2/1. Both opposing direction pairs remain intact. Start, Select, controller2, commands, headers and every row outside the prefix stay inherited. Width256 includes the protected parent. The hard ceiling is **1,245,184 one-frame expansions**. Process timeout900seconds bounds the attempt; a timeout is a preserved failure, not permission to rerun or expand it.
 
@@ -34,11 +42,19 @@ Each branch restores a **complete emulator savestate**. Layer deduplication uses
 
 At7141 the comparable E017 state is X1303.875, camera1171, separation132.875, Y84 and raw40. Final ordering first prefers X≥1305.5/raw40/S≥132 with destination47/0, then X ahead of E017/S≥132, then progress. The stronger position threshold comes from the optimistic2.5px/frame budget to an earlier pipe boundary; it is not observed pipe entry or a frame-rule saving. Actual success ultimately means an earlier correct8-1 arrival and verified complete finish.
 
-## Restoration, provenance and execution
+## Restoration, provenance and validation
 
 The driver pins the full parent, runner, ROM, toolchain, imports, source code, existing traces and all definition files. It checks exact parent7065 RAM,45 prior full snapshots through7110, and3,876 watched values through7141. The protected original parent is replayed directly and then repeated after all branching, comparing every frame's RAM/counter (76frames each). Every child checks its restored counter and its advanced counter against the corresponding baseline frame; the first child of each parent checks all RAM. Both controller ports are assigned before every advance. No RAM/ROM/register writes are introduced.
 
 The worker archives every retained final's RAM/masks and all useful event prefixes. There is no claim that a union of layer peaks is one feasible trajectory. A selected result must be replayed as its exact complete movie before using it as another branch parent.
+
+The completed catalog checks both attempt manifests, exact job reconstruction, all output hashes, per-layer expansion accounting, controls, every event/final prefix,256 terminal RAM snapshots and all32 complete exported movies. The25 definition pins remain frozen historically at `e03e3db`; README/results now describe the outcome. The catalog checks those historical versions instead of silently replacing their original pins.
+
+```sh
+python3 experiments/E042-top-clip-force-phase/interior-search/catalog.py
+```
+
+Historical execution commands from the committed definition follow; they do not authorize another pass. `--check` is the pre-execution guard, while `catalog.py` validates the completed outcome above.
 
 ```sh
 python3 experiments/E042-top-clip-force-phase/interior-search/search.py --check

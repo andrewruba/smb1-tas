@@ -154,6 +154,24 @@ then hits the destination pipe7134 and the inherited route dies. The complete
 movie and exact7111 state are retained as native evidence. The two entries add
 no correct transition or finish; fixed executed entries now total1798.
 
+The single `interior-search/` pass completed1,216,576 adaptive one-frame branches,
+archived1,915 entry transitions and exported32 full movies. All historical,
+branch and protected-parent replay checks passed. An earlier startup attempt
+failed in job serialization before invoking the emulator and adds zero trials.
+
+No surviving search state improves E017. The earliest recorded exit7101 ties
+the protected witness's logged state. At7141 the furthest retained state is
+X1235.5625/Y144 with speed−1 and separation148.5625:68.3125px behind E017.
+Its0.75px lead over the slow witness costs speed and separation, so it earns no
+finish continuation. All prefixes remain recoverable; beam width, ranking,
+eligibility and RAM deduplication make this a bounded negative result rather
+than an optimality proof. See [interior-search/README.md](interior-search/README.md).
+
+E042 retains useful local states and the verified repeatable pipe correction
+as partial findings. The smaller fractional route completes in a verified full
+tie, while the faster ordinary route still lacks camera offset. No frame rule
+or calibrated finish frame has been saved within these tested bounds.
+
 ## Definition before execution
 
 The original plan below defined nine fixed controller histories, branch after

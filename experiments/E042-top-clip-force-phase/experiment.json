@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "E042",
   "title": "Prepare early top-clip force without changing approach motion",
-  "status": "active",
+  "status": "partial_gain",
   "baseline_record": "R000",
   "created_at": "2026-11-26",
-  "summary": "1798 fixed entries completed. The fractional-gain branch is a verified17868 displayed-frame full tie. A faster ordinary route clears both later pipes while retaining47.8125px, but camera offset remains insufficient and the destination changes. A separate pipe-interior route provides twenty repeated+1px corrections and a safe exit, verified in FCEUX, but is slower. A single bounded mixed-input recovery search is in progress from that verified landing; no verified time saving.",
+  "summary": "1798 fixed entries and1,216,576 adaptive branches. Verified local findings include a faster ordinary4-2 route retaining47.8125px and twenty repeatable pipe corrections with a fixed camera. The fractional-gain branch completes at17868 displayed frames, tying R000. Ordinary route still lacks offset; interior recovery remains slower after the bounded search. Useful states/movies and negative bounds retained; no frame-rule or calibrated finish saving.",
   "record_ids": []
 }

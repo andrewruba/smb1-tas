@@ -1,0 +1,164 @@
+{
+  "id": "E042",
+  "arm": "interior-search",
+  "status": "no_gain",
+  "definition_commit": "e03e3db61fb3dc91e38906c3d5b2271fa3103c1a",
+  "definition_sha256": "c4df1642e4b490aa8583a85d137eb0139d32e6974ac863b6b2eb03df3c1c0544",
+  "historical_definition_pins": 25,
+  "parent": {
+    "path": "experiments/E042-top-clip-force-phase/direct-pipe/candidates/contact-a.fm2",
+    "sha256": "687e85ae95d3e85c9d6a5f33736d22f42c863888e46ee4bcdfda114c22809471"
+  },
+  "failed_initialization": {
+    "path": "local/experiments/E042/interior-search-001",
+    "manifest_sha256": "42b246063fe1bddfe9b494aebcb189d24ec910e1909a651ac2b31b99164ccde8",
+    "source": {
+      "commit": "b564fbab58ee38380d92de7f23a620ba43ee3282",
+      "dirty": true
+    },
+    "adaptive_expansions": 0,
+    "emulator_invoked": false,
+    "error": "ValueError: Unsupported Lua job value"
+  },
+  "completed_search": {
+    "path": "local/experiments/E042/interior-search-002",
+    "manifest_sha256": "c26e6e5418e23c21c55de8755cb80f4e53b9a991460ef20a16b7692f15355148",
+    "source": {
+      "commit": "e03e3db61fb3dc91e38906c3d5b2271fa3103c1a",
+      "dirty": true
+    },
+    "job_sha256": "174be1eeb65178b0f3764701b41212825d36eb37e1cd23f846baf42d73d8be81",
+    "outputs_sha256": {
+      "controls.csv": "f4f9c2813b13260fdaf198a583b14b39916ad6c16ec91d6cd4c1265c4a8ae991",
+      "events.csv": "8e06f364ff8ca044de06054b374d6c83a52bb5c31599e221e2e2c92f10d52fde",
+      "finals.csv": "c2ec0966cacb2a982e385b4a9821ff5eaa057a8dee13e23f27e1cb3628822d96",
+      "layer-best.csv": "855795c15d6708afb044ae42a72032218fbd779f7dad80582342d199f21f773c",
+      "layers.csv": "2d2eaaccd3aaa4fa6b2cba5d7149c18a5cb31531c3a9f658a9e7a7bccedee74f"
+    },
+    "hashes": {
+      "movie": "687e85ae95d3e85c9d6a5f33736d22f42c863888e46ee4bcdfda114c22809471",
+      "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "worker": "31921f31c652d3d46f0875c9339945492c446d4aa0e842942ca27bde74f181fd",
+      "driver": "f45e47ad485002bc5f956fdb0ce590c50b9020b1234650c7b81023964a88a5e5",
+      "common": "c6f30cba3b3e8dbf39c796d2b12c79eb42b14576698b317487e92aee023df9ff",
+      "exporter": "62acdbd9c4091aa6d0027b5ea04122e8af56a4fe3aa291cee69579a98a4483c1",
+      "plan": "0acc58e9ce5ff4c44c7cabdf934d0e2a5510bb150c94b532cab49c7833875317",
+      "definition": "c4df1642e4b490aa8583a85d137eb0139d32e6974ac863b6b2eb03df3c1c0544",
+      "harness": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+      "toolchain": "29d7fd852e82462351de2fa673e058bc508b8175da29da53c16485e1321dff83"
+    }
+  },
+  "counts": {
+    "adaptive_expansions": 1216576,
+    "archived_event_prefixes": 1915,
+    "final_states": 256,
+    "exported_final_movies": 32,
+    "original_parent_controls": 2,
+    "control_frame_advances": 152,
+    "prior_watch_values": 3876,
+    "prior_full_ram_pairs": 45,
+    "branch_full_ram_match": true,
+    "parent_repeat_frames": 76,
+    "continuation_trials": 0
+  },
+  "maximum_expansions": 1245184,
+  "frames": [
+    7066,
+    7141
+  ],
+  "masks": 64,
+  "width": 256,
+  "events": {
+    "position_with_offset": 1243,
+    "exit": 672,
+    "block": 0,
+    "tall": 0,
+    "upper": 0,
+    "source_pipe_entry": 0
+  },
+  "earliest_exit": {
+    "event_id": 1244,
+    "frame": 7101,
+    "x": 1184,
+    "signed_speed": 24,
+    "y": 127,
+    "camera": 1034,
+    "separation": 150,
+    "logged_state_ties_parent": true,
+    "compared_fields": [
+      "frame",
+      "x",
+      "signed_speed",
+      "cached_speed",
+      "y",
+      "yspeed",
+      "state",
+      "engine",
+      "area_type",
+      "yhigh",
+      "camera",
+      "separation",
+      "integer_separation",
+      "score",
+      "acceleration_score",
+      "phase",
+      "region",
+      "force",
+      "xsub",
+      "y_fraction",
+      "y_dummy",
+      "facing",
+      "moving",
+      "collision",
+      "side_timer",
+      "scroll",
+      "pointer",
+      "entrance",
+      "plant0_y",
+      "plant0_timer",
+      "plant1_y",
+      "plant1_timer",
+      "e017_x_delta",
+      "strong"
+    ],
+    "different_controller_prefix": true,
+    "masks_hex": "020202020202020202020202020202020202020283828282828282828282828282828280",
+    "full_ram_equivalence": "Not claimed: event archive has diagnostics, not full RAM.",
+    "interpretation": "Existing witness exit reproduced; not a new improvement."
+  },
+  "endpoint": {
+    "frame": 7141,
+    "e017": {
+      "x": 1303.875,
+      "camera": 1171,
+      "separation": 132.875,
+      "y": 84,
+      "speed": 40,
+      "state": 1
+    },
+    "max_x_all_and_offset_finals": 1235.5625,
+    "best_final_id": 1,
+    "x_behind_e017": 68.3125,
+    "x_delta_parent": 0.75,
+    "speed": -1,
+    "parent_speed": 4,
+    "y": 144,
+    "yspeed": 2,
+    "parent_y": 176,
+    "parent_grounded": true,
+    "separation": 148.5625,
+    "parent_separation": 149.8125,
+    "qualified_improvements": 0,
+    "strong_states": 0
+  },
+  "retained_evidence": "All1915 prefix events and256 finals remain local/recoverable.32 existing full movie exports are reconstructed exactly; compact exported masks are retained. No extra movie copied because no measured state qualifies for continuation.",
+  "conclusion": "No surviving E017 lead or qualifying continuation in this single bounded beam. The+0.75px witness-relative final trades away speed and1.25px separation and remains68.3125px behind E017. No new emulation, continuation or FCEUX replay was performed for this catalog.",
+  "limits": [
+    "Full emulator states are restored, but dedup uses only2048-byte RAM as a heuristic.",
+    "Width256,16 terrain/motion phases, acceleration/offset/global rankings, active-room eligibility and horizon7141 prune possible histories.",
+    "Event archives are immediate-parent predicate entry transitions, not once-ever or exhaustive lineage coverage.",
+    "Layer maxima can belong to different histories; they are not concatenated into a claimed trajectory.",
+    "No global impossibility or optimality claim; inherited suffixes of exported movies were not played by this search."
+  ]
+}
