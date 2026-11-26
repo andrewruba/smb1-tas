@@ -1,5 +1,12 @@
 # E021 — 6-2 vine across two pipes
 
+**Native screening complete: the known teleport passes two real pipes and has
+a valid repaired continuation, but no earlier 6-3 arrival.** The 2585 configured
+entries include a new 1/8-pixel intermediate lead; preserving completion requires
+surrendering that lead before a narrow floor edge. The selected repaired movie
+reaches playable 6-3 at44322, tying the published research parent. Independent
+FCEUX verification is a separate root check. This is not an R000 improvement.
+
 ## Established reference and initial plan
 
 Parent record is R000; the separate research parent is HappyLee and Mars608's
@@ -238,3 +245,41 @@ There are39 variants plus noop=40 entries; cumulative2585/4096. The fixed
 43047 jump and all prior jump heights remain unchanged. Score actual6-3
 readiness against44322 and retain any valid repaired continuation. No memory
 state is synthesized; the complete original-start leading movie is replayed.
+
+## Final bounded result
+
+The40 fractional-braking entries completed. All14 variants with exactly one
+Left+B frame followed by exactly one Right+B frame restore correct6-3 at44322;
+the longer Right holds do not. The latest successful pair is43045/43046,
+retained as [repaired fractional lead](candidates/repaired-fraction-lead.fm2),
+SHA256 `ae099daadc65b4b79e3e1177672d10a7746e92f8e551b337b68c939d833f7d46`.
+It retains the earlier1/8-pixel lead until the narrow edge, then sacrifices it
+to recover the original jump schedule. This is an actual completed section
+continuation in native screening, not a claim based on an unchanged suffix
+that fails. It ties the published next-level time; no new section gain is found.
+[Repair checkpoints](evidence/repair-checkpoints.csv) compare the reference,
+unrepaired lead and successful repair through the actual next-level event.
+
+| Family | Explicit entries | Main bounded result |
+| --- | ---: | --- |
+| Contact masks | 193 | 25 entries preserve6-3 at44322; none earlier |
+| Height and release | 205 | 127 retain target placement; high contact uses ordinary cloud route |
+| Earlier attachment | 769 | No earlier tested X1470/X1500/X1550 crossing |
+| Four falling inputs, two parts | 1298 | 54 variants retain1/8 pixel; no earlier floor landing |
+| Leading continuations | 4 | All three changed routes miss the narrow floor edge |
+| Landing/jump repair | 46 | Edge repaired; later unshifted route stalls |
+| Suffix alignment, three parents | 30 | No6-3 by44400 |
+| Fractional braking repair | 40 | 14 valid repaired6-3 ties at44322 |
+| Total | **2585** | **2555 distinct full input-movie hashes** |
+
+All11 native batches restore full savestates and pass their baseline/restoration
+and explicit noop terminal-RAM checks; alignment zero-shift movies are byte-identical to their
+parents. Automatic direct/restored controls are additional to the explicit
+entry count. Read-only terrain evidence confirms both pipes are loaded solid
+geometry. The known vine placement really moves past them and permits live
+continuation; the ordinary-side control is blocked before the taller pipe.
+No direct ending placement, earlier6-3 arrival, or R000 improvement was found
+in these finite families. Other approach histories and route combinations are
+not ruled out. R000 does not visit6-2, and this research parent's long prefix
+must not be treated as a competitive R000 route. Root separately evaluates
+route relevance and performs original-start FCEUX validation.

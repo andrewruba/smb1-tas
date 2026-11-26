@@ -1,7 +1,7 @@
 {
   "status": "native_screening",
-  "explicit_entries": 2545,
-  "distinct_explicit_movie_hashes": 2516,
+  "explicit_entries": 2585,
+  "distinct_explicit_movie_hashes": 2555,
   "runs": [
     {
       "family": "contact",
@@ -292,8 +292,37 @@
       "branch_ram_sha256": "aab563d86ff4ef0bc558f97cc56dd85ab7ce0aa11715c818a88387068bd42e81",
       "branch_screenshot_sha256": "cb9954578072cda86bf672f6e19c9f8d3ca4501477cf85d3f55ec8aa7e42e514",
       "controls": "Restored baseline and inherited noop match direct baseline."
+    },
+    {
+      "family": "brake",
+      "manifest": {
+        "status": "complete",
+        "explicit_trials": 40,
+        "automatic_controls": 2,
+        "branch_frame": 43030,
+        "end_frame": 44400,
+        "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E021/six-two-fall-a-001/candidates/fall-r-r-r-n.fm2",
+        "hashes": {
+          "movie": "9eca0ef0f85d8e61c5f912dac5b137ab0b79fba7d31ef72f02be87d3da0ff8ed",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "worker": "4003f820d04702b90725f60f1eb1bcf3741589b4dd34cc6453f90e6e66c399e6",
+          "driver": "6960ecf6c99dd31bf34919d06e5be03e5f9a509b39aa7f33debb4ad635d61a51",
+          "config": "c7db81dd2a636d357e1d39ede2213f020cf7734664ddeaffaa6946779d8ad791"
+        },
+        "git": {
+          "commit": "9d2278ce1c2d8d314d5d03b785a2af45394758e9",
+          "dirty": false
+        },
+        "results_sha256": "c50eeb7d39e49f8be0814c95c1e9c31fcc5af45b0f0b6b796ef4951cf3f011c4",
+        "trace_sha256": "326d53d97041abdc13575106cca5b41ecb74c8747213bd2c86641327d9caf308"
+      },
+      "config_path": "local/experiments/E021/six-two-brake.json",
+      "branch_ram_sha256": "80af60976fe03a24534640a64c6610b9bcee4c4e66fe60515ee66d7070ef4a5b",
+      "branch_screenshot_sha256": "9ccc2297b8c300852ec57511fc2ee6ad8626573153bb017105926b8df41b66cc",
+      "controls": "Restored baseline and inherited noop match direct baseline."
     }
   ],
-  "summarizer_sha256": "fb6ad719159942ea4f2c7163eccd5c6ece2af48b672b4e258f65dcdb9ebbd7ed",
+  "summarizer_sha256": "3088c95931abf7732cef89cd3b2bacfc96d558c51ec418f5e39766f7e342c7c5",
   "limitations": "Original-start native prefixes and full savestate controls; selected effects require independent FCEUX verification. Early X thresholds do not establish next-level or full-run gain."
 }

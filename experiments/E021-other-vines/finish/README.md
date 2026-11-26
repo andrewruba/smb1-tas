@@ -1,0 +1,49 @@
+# E021 — Ordinary-controller completion after obstacle placements
+
+The explicit suffix transfers reached no next level: 3-1's91 entries reached
+at mostX2787; 5-2's18 reached at mostX1918. Their differing height, speed,
+player size and enemies make blind reference timing unreliable. Before giving
+up a live placement, test a separately bounded ordinary-controller route beam.
+This is route repair, not a search for another displacement mechanism.
+
+Commit before execution. Parents are the retained original-start
+`three-one/candidates/staircase-placement.fm2` and
+`five-two/candidates/gap-landing.fm2`, with hashes recorded in the preceding
+arm plan and again in each run manifest. Start after safe far-side landings:
+3-1 branch18665 X2339/Y176 (small Mario), 5-2 branch35672 X1537/Y176 (fire Mario).
+Both are normal mode1/task3/engine8. No savestate reconstruction or RAM writes.
+
+Use eight-frame actions RB, RBA, R, RA, neutral, B, LRB, LRBA. Opposite buttons
+remain intact. At each layer restore full emulator states and expand all eight
+actions from at most32 retained states. Retain at most2 per bucket consisting
+of player state, 8-pixel Y bin, vertical-speed bin, size, and A-held flag. Rank
+by worldX + signed speed/8 - 2*max(0,worldY-176), with deterministic path tie
+breaking. Exact2KiB RAM dedup is heuristic pruning, not equality of whole
+emulator states. Keep full states for all actual continuations.
+
+Reject changed world/level, non-game mode, death engines6/11, and worldY>208;
+retain only engine8 nodes between layers. This deliberately excludes deliberate
+damage pauses and pipe/cloud routes; it does not prove those routes impossible.
+The only success trigger is engine4/5 in the original level. Keep the earliest
+such frame within that layer, then neutral for up to1600 frames to observe the
+actual next-playable level. Measure actual arrival, including ending costs.
+
+3-1:96 layers, at most24576 expansions /768-frame search horizon.
+5-2:128 layers, at most32768 expansions /1024-frame search horizon.
+Total ceiling57344 expansions, reported separately from explicit-grid entries.
+Stop on the first successful layer or exhausted/lost beam. Export one selected
+path per run, preserving original reset/controller2; later inherited suffix is
+unvalidated. Automatic direct and restored baseline horizon RAM must match.
+All branching is controller input plus full-snapshot restoration.
+
+Use fresh ignored directories:
+
+```sh
+python3 experiments/E021-other-vines/finish/search.py three-one --out local/experiments/E021/finish-three-one-001
+python3 experiments/E021-other-vines/finish/search.py five-two --out local/experiments/E021/finish-five-two-001
+```
+
+Only independent original-start FCEUX replay can verify any selected completion.
+No local or full-run saving is assumed; both setups include substantial detours.
+The pinned R000 benchmark remains17868 until an actual complete faster movie is
+verified under its calibrated finish convention.
