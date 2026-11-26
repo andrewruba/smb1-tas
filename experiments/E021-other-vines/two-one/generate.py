@@ -7,9 +7,33 @@ from pathlib import Path
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument('family', choices=['return'])
+    parser.add_argument('family', choices=['return', 'placement'])
+    parser.add_argument('--setup', choices=['near', 'far'])
     parser.add_argument('--out', type=Path, required=True)
     args = parser.parse_args()
+    if args.family == 'placement':
+        assert args.setup is not None
+        branch, end = {'near':8751, 'far':8759}[args.setup], 9300
+        trials = [dict(id='noop', edits=[])]
+        heights = [('u', n, '...U....') for n in range(0, 41, 2)]
+        heights += [('d', n, '..D.....') for n in range(1, 13)]
+        heights += [('ud', n, '..DU....') for n in range(2, 17, 2)]
+        for vertical, duration, hold_buttons in heights:
+            for name, buttons in [('r','R.......'), ('lr','RL......'),
+                                  ('ldr','RLD.....'), ('lrud','RLDU....')]:
+                pulse = branch + 1 + duration
+                edits = []
+                if duration:
+                    edits.append(dict(frame=branch+1, length=duration, buttons=hold_buttons))
+                edits.append(dict(frame=pulse, length=1, buttons=buttons))
+                edits.append(dict(frame=pulse+1, length=end-pulse, buttons='........'))
+                trials.append(dict(id=f'{vertical}{duration:02d}-{name}', edits=edits))
+        config = dict(branch_frame=branch, end_frame=end, trials=trials)
+        args.out.parent.mkdir(parents=True, exist_ok=True)
+        with args.out.open('x') as output:
+            output.write(json.dumps(config, indent=2)+'\n')
+        print(json.dumps(dict(family=args.family, setup=args.setup, explicit_entries=len(trials))))
+        return
     branch, end = 8646, 8900
     trials = [dict(id='noop', edits=[])]
     for lead in [0, 8, 16, 24, 32]:

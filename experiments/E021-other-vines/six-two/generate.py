@@ -5,15 +5,27 @@ import json
 from pathlib import Path
 
 p=argparse.ArgumentParser()
-p.add_argument('family', choices=['contact'])
+p.add_argument('family', choices=['contact', 'height'])
 p.add_argument('--out',type=Path,required=True)
 a=p.parse_args()
 trials=[{'id':'noop','edits':[]}]
-for frame in [42811,42812,42813]:
-    for bits in range(64):
-        mask=''.join(c if bits&(1<<i) else '.' for i,c in enumerate('RLDU'))+'..'+('B' if bits&16 else '.')+('A' if bits&32 else '.')
-        trials.append({'id':f'contact-f{frame}-m{bits:02d}','edits':[{'frame':frame,'length':1,'buttons':mask}]})
-c={'branch_frame':42810,'end_frame':44400,'trials':trials}
+if a.family == 'contact':
+    for frame in [42811,42812,42813]:
+        for bits in range(64):
+            mask=''.join(c if bits&(1<<i) else '.' for i,c in enumerate('RLDU'))+'..'+('B' if bits&16 else '.')+('A' if bits&32 else '.')
+            trials.append({'id':f'contact-f{frame}-m{bits:02d}','edits':[{'frame':frame,'length':1,'buttons':mask}]})
+    c={'branch_frame':42810,'end_frame':44400,'trials':trials}
+else:
+    for direction, pre in [('u','...U....'),('d','..D.....'),('n','........')]:
+        for delay in range(0,33,2):
+            for name, mask in [('lr','RL......'),('ldr','RLD.....'),('lrud','RLDU....'),('r','R.......')]:
+                start=42812+delay
+                edits=[]
+                if delay:edits.append({'frame':42812,'length':delay,'buttons':pre})
+                edits.append({'frame':start,'length':1,'buttons':mask})
+                edits.append({'frame':start+1,'length':43450-start,'buttons':'R.....B.'})
+                trials.append({'id':f'height-{direction}{delay:02d}-{name}','edits':edits})
+    c={'branch_frame':42811,'end_frame':43450,'trials':trials}
 a.out.parent.mkdir(parents=True,exist_ok=True)
 with a.out.open('x') as f:f.write(json.dumps(c,indent=2)+'\n')
 print(json.dumps({'family':a.family,'explicit_entries':len(trials)}))

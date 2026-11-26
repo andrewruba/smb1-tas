@@ -35,7 +35,7 @@ and includes all opposite-direction combinations without normalization.
 
 Record per-frame direction, camera, height, placement, actual landing/survival,
 end routine, and first correct 6-3 readiness: world5/level2, mode1/task3/engine8,
-area type1, destination45, entrance0. Compare to44322, including all subsequent
+area type1, destination45, entrance6. Compare to44322, including all subsequent
 movement and ending costs. A failing inherited suffix is not proof that the
 changed setup cannot be repaired. Per-vine ceiling4096 explicit entries, with
 later height/camera/continuation families defined and committed before trials.
@@ -47,3 +47,34 @@ Reproduce with fresh output paths:
 python3 experiments/E021-other-vines/six-two/generate.py contact --out local/experiments/E021/six-two-contact.json
 python3 experiments/E021-other-vines/native/run.py --config local/experiments/E021/six-two-contact.json --movie local/experiments/E021/reference/happylee-mars608-warpless-3728M.fm2 --out local/experiments/E021/six-two-contact-001
 ```
+
+## Height and release family, before trials
+
+The reference after42811 is left-attached atX1289/Y44, facing1, climb timer0.
+Use the same original-start parent, branch42811/end43450. Before the pulse,
+hold Up, Down, or neutral for0..32 frames in steps of2. Then pulse LR, LDR,
+LRUD, or ordinary Right for one frame, followed by Right+B through43450.
+This is3×17×4=204 variants plus inherited noop,205 entries. Delay0 duplicates
+are counted as configured entries. Combined with contact, cumulative398/4096.
+Commit this definition before running it.
+
+This tests lower/higher attachment, loss or reacquisition, and the high-contact
+engine1 transition as a separate effect from ordinary active traversal. The
+longer horizon covers a potential cloud-area load; entering that area is not
+an ending. Compare actual landing and position with the ordinary-Right controls,
+and preserve successful low/high boundary cases for independent observation.
+No memory values are written; all preparatory motion is controller-driven.
+
+## Contact result
+
+All193 explicit entries completed with matching restored baseline and inherited
+noop. Twenty-five entries reach correct 6-3 at44322; none reaches it earlier.
+There are97 explicit entries with a sample X>=1430 during42811–42820, including
+the known route, but most altered inherited continuations do not reach6-3 by44400.
+That distinction prevents a local displacement from being scored as a finish gain.
+
+The initially written readiness predicate assumed entrance0. Inspection of the
+unchanged reference and completed batch instead shows entrance6 at ordinary
+6-3 readiness (destination45, X40/Y176). The analysis predicate is corrected
+accordingly; no trial inputs or scoring horizon changed. Zero results under the
+wrong predicate were an analysis error, not a failure of the reference movie.

@@ -46,3 +46,37 @@ python3 experiments/E021-other-vines/native/run.py --config local/experiments/E0
 Use the committed E021 observer because per-frame attachment/camera/height and
 player-size fields are needed. The shared bounded harness remains unchanged.
 No trials have run at this plan stage.
+
+## Return results and placement family
+
+All76 return entries completed. Three attach; the remaining73 do not attach
+within8900. `return-r08-j16-h24` attaches at8725 on the right side, moves to
+X1321/facing1 at8749, then neutral clears the side timer at8751. Y48 and
+camera1234 remain stable through8900. `return-r16-j24-h24` similarly reaches
+X1321/Y48/facing1/timer0 at8759, with camera1256. Both camera positions contain
+the predicted X1466 destination. The third attached variant remains on the
+right side and is not selected for this first malformed-facing test.
+
+Next commit the `placement` family before execution. Two setup parents under
+`local/experiments/E021/two-one-return-001/candidates/`:
+
+- near: `return-r08-j16-h24.fm2`, branch8751,
+  SHA256 `176c3820cd3b6a15e21f49607880c6d81c0ae7e7767eb783fc1422b9c01ab0ae`;
+- far: `return-r16-j24-h24.fm2`, branch8759,
+  SHA256 `ed8b5a43f016e5f5d23e58b546cc9ea0b7aa8c564f003143f490c0184e560d6f`.
+
+For each parent, horizon9300. From branch+1 hold Up for0..40 frames step2,
+Down for1..12 frames step1, or Up+Down for2..16 frames step2. Follow with one
+frame of Right, Left+Right, Left+Down+Right, or Left+Right+Up+Down, then neutral
+through9300.41 height preparations ×4 pulse masks plus inherited noop gives
+165 entries per setup,330 total; cumulative arm406/4096. Measure actual facing,
+attachment, displacement, camera clamp, terrain landing, survival, and any
+cloud-area/ending transition. The Right pulse is the same-height normal-side
+control. Up+Down remains intact. No claim depends on the pulse still occurring
+while attached; loss of attachment and forced auto-climb are recorded outcomes.
+
+Generate `placement --setup near` / `placement --setup far`, with configs
+`two-one-placement-near.json` / `two-one-placement-far.json`, and run E021's
+observer with the matching parent above and fresh output directory
+`two-one-placement-near-001` / `two-one-placement-far-001`. This plan awaits
+root's commit before running either batch.
