@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """Generate committed finite controller families for the E021 6-2 vine."""
 import argparse
+import itertools
 import json
 from pathlib import Path
 
 p=argparse.ArgumentParser()
-p.add_argument('family', choices=['contact', 'height', 'earlier'])
+p.add_argument('family', choices=['contact', 'height', 'earlier', 'fall'])
 p.add_argument('--out',type=Path,required=True)
+p.add_argument('--part',type=int,choices=[0,1])
 a=p.parse_args()
 trials=[{'id':'noop','edits':[]}]
 if a.family == 'contact':
@@ -26,7 +28,7 @@ elif a.family == 'height':
                 edits.append({'frame':start+1,'length':43450-start,'buttons':'R.....B.'})
                 trials.append({'id':f'height-{direction}{delay:02d}-{name}','edits':edits})
     c={'branch_frame':42811,'end_frame':43450,'trials':trials}
-else:
+elif a.family == 'earlier':
     for jump in range(42807,42813):
         for bits in range(32):
             pre=''.join(c if bits&(1<<i) else '.' for i,c in enumerate('RLDU'))+'..'+('B' if bits&16 else '.')+'.'
@@ -39,6 +41,15 @@ else:
                        {'frame':jump+3,'length':1,'buttons':'..D.....'}]
                 trials.append({'id':f'earlier-j{jump}-m{bits:02d}-{name}','edits':edits})
     c={'branch_frame':42805,'end_frame':42900,'trials':trials}
+else:
+    if a.part is None:p.error('fall requires --part 0 or 1')
+    choices=[('r','R.......'),('rb','R.....B.'),('n','........'),
+             ('b','......B.'),('l','.L......'),('lrb','RL....B.')]
+    first=choices[:3] if a.part==0 else choices[3:]
+    for sequence in itertools.product(first,choices,choices,choices):
+        trials.append({'id':'fall-'+'-'.join(v[0] for v in sequence),
+            'edits':[{'frame':42814+i,'length':1,'buttons':v[1]} for i,v in enumerate(sequence)]})
+    c={'branch_frame':42813,'end_frame':42960,'trials':trials}
 a.out.parent.mkdir(parents=True,exist_ok=True)
 with a.out.open('x') as f:f.write(json.dumps(c,indent=2)+'\n')
 print(json.dumps({'family':a.family,'explicit_entries':len(trials)}))

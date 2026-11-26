@@ -108,3 +108,42 @@ can attach and release sooner while preserving the landing. First measure
 actual attachment, displacement, first floor landing and X1500/X1550 progress.
 The42900 horizon is screening only; a useful selected input needs a separately
 committed continuation through correct6-3 readiness before any section gain.
+
+## Earlier-contact result and falling acceleration plan
+
+The769 earlier-contact entries completed. None crosses X1470/X1500/X1550 before
+the reference's42845/42861/42881. This bounds the six sampled jump timings and
+single preceding input, not all earlier approach preparations. The known setup
+still gives the earliest observed floor landing within this family.
+
+For a final short acceleration family, retain the successful reference through
+42813 (including its Down on the first post-placement frame). Branch42813,
+horizon42960, same original parent. Independently replace rows42814..42817 with
+one of Right, Right+B, neutral, B, Left or Left+Right+B, then preserve the entire
+original suffix.6^4=1296 variants, split into two parts to remain below the
+harness's1000-entry limit: part0 starts with Right/Right+B/neutral, part1 with
+B/Left/Left+Right+B. Each part has648 variants plus inherited noop,649 entries;
+combined1298 entries, cumulative2465/4096. Generate with `fall --part 0` or
+`fall --part 1`, storing configs and runs as `six-two-fall-a` / `six-two-fall-b`.
+Commit before execution. These four falling frames can change horizontal force,
+acceleration and fireball timing while preserving the measured fast downward
+release. First score valid landing and progress through the later jumps; any
+promising local lead requires a separate full section continuation. A later
+failure of a fixed suffix does not establish impossibility.
+
+## Retained evidence and movies
+
+`results.csv` and `evidence/checkpoints.csv` summarize completed batches only.
+`evidence/native-summary.json` records original manifests, hashes and controls;
+`summarize.py` rechecks them before regenerating the cumulative catalog.
+`evidence/terrain.csv` / `terrain.json` decode the read-only branch collision
+buffer for the vine, both pipes, and the destination column.
+
+Selected movies retain the original HappyLee/Mars608 prefix and attribution:
+[published setup with extra B](candidates/published-setup-extra-b.fm2) changes
+only the42812 trigger fromLDR toLDR+B and reaches6-3 at44322 in native screening;
+[ordinary side control](candidates/ordinary-side-control.fm2) stops atX1378
+before the tall pipe; [high cloud placement](candidates/high-cloud-placement.fm2)
+places atY31 and proceeds into the ordinary cloud area. These are bounded
+research selections, not improved full-run records. Root performs independent
+FCEUX validation and records its horizon separately.
