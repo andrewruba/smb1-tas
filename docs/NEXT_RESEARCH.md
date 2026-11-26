@@ -46,6 +46,29 @@ finds no ordinary high-cache low-grab setup that can use the small force lead
 to recover its 18-frame ending deficit. These are bounded audits with zero new
 input histories, not global route-optimality claims.
 
+## Flag direction retained, quarter-pixel gap remains
+
+[E047](../experiments/E047-flag-moving-direction/README.md) confirms a new
+combination: six capped Right inputs adjust force without moving Mario, then
+Right on the low flag grab preserves moving direction1 through both climbing
+switches. The castle walk gains 1.125 pixels. At frame 1413, X3266.75 remains
+0.25 pixel short of the integer3267 castle collision; correct 1-2 still starts
+at2486. Original-start pinned FCEUX completes the selected full movie at17,868
+displayed frames, with all three endpoint images identical to E001.
+
+The five-entry pilot also measures why the simple earlier acceleration coupling
+fails: its 5/16-pixel lead moves the right-foot probe onto the flag base at1281,
+landing Y160 and triggering the ordinary flag wait. That history reaches1-2
+at2507, 21 frames later. Retain both movies and the changed moving direction,
+but require a compatible vertical/contact setup before another force grid.
+
+The [clock/loading audit](../experiments/E047-flag-moving-direction/clock-loading-audit.md)
+also checks whether arrival-only scoring hid a useful lower clock. All 836
+stored E012 surface ties converge to identical RAM at1120; later entries take
+the same282-frame loading duration. E028's full-clock observations and the
+source agree. The ordinary bonus-pipe path offers no free loading slack to pay
+for an extra clock tick. This audit adds no input histories.
+
 ## New upstream stomp and higher pipe support
 
 [E044](../experiments/E044-upstream-paratroopa/README.md) tests a contact before

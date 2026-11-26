@@ -1,0 +1,41 @@
+{
+  "id": "E047",
+  "measurement_path": "local/experiments/E047/fceux-finish-001/measurement.json",
+  "measurement_sha256": "c9910eaba8f7fae5a23746ffcdecf6ca31e0c026f75800c74865c884c6586a90",
+  "native_run_sha256": "0a844b4606c134de4f6036f8e022650df38e843a191baafa1d09a15f338fdfac",
+  "candidate_sha256": "ca4132c42fbb83e5ea327ee9d523e0ba6cb10bdc4deb2648b0ec44c9e88e3a54",
+  "native_fceux_compared_distinct_frames": 92,
+  "fields_per_frame": 20,
+  "field_pairs": 1840,
+  "fields": [
+    "world",
+    "level",
+    "mode",
+    "task",
+    "engine",
+    "area_type",
+    "area_pointer",
+    "entrance_page",
+    "x_page",
+    "x",
+    "x_sub",
+    "x_speed",
+    "x_force",
+    "y",
+    "camera_page",
+    "camera_x",
+    "interval",
+    "end_timer",
+    "saved_pad",
+    "oam_visible"
+  ],
+  "displayed_finish": 17868,
+  "internal_axe": 17867,
+  "late_completion": 18757,
+  "endpoint_png_sha256_matches_E001": {
+    "17867": "5f5744260a964718a96a93ffdcadfdd012e6f436dd95183c8a121c9342955b47",
+    "17868": "4732eb77d81fb2488eb63ab2d74c2b5822c0bca2650e32b1e8b276f070c77318",
+    "17869": "fc080ba8664a490d1d6163f0d20a3edd9730bbd367777fea1c0cfaf93794f768"
+  },
+  "note": "Read-only original-start FCEUX; field equality is not full-machine identity. Root inspected displayed endpoint17868."
+}
