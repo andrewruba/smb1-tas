@@ -1,0 +1,87 @@
+{
+  "id": "E051",
+  "arm": "donor-wait-pilot",
+  "kind": "Four fixed canonical-donor FCEUX reachability fixtures; not speed candidates",
+  "source": {
+    "path": "experiments/E043-screen-edge-ending/source/mars608-happylee-10180S.fm2",
+    "sha256": "5c0e6031e36509fc0638dfd0ff440162459a49a742441e3cdb9f02f602c3b59a",
+    "input_rows": 24429,
+    "attribution": "Original walkathon movie by Mars608 and HappyLee, TASVideos submission10180S / publication6972M; original headers retained. The three inserted-wait variants are local diagnostic derivatives, not a published TAS or speed improvement.",
+    "provenance": "experiments/E043-screen-edge-ending/source/provenance.json"
+  },
+  "input_policy": "Insert exactly wait neutral P1 rows |0|........||| after original row7469; keep original header, every original row including command/disconnectedP2, and complete shifted suffix byte-for-byte. No other inputs, resets, state edits, native adaptation, or adaptive recovery.",
+  "bounds": {
+    "waits": [
+      0,
+      384,
+      512,
+      640
+    ],
+    "insert_after": 7469,
+    "frames_each": 9400,
+    "replays": 4,
+    "completed_frames_total": 37600,
+    "trace_windows": [
+      [
+        1,
+        32
+      ],
+      [
+        7300,
+        9400
+      ]
+    ],
+    "snapshots_each": 2133,
+    "snapshots_total": 8532,
+    "changed_input_histories": 3,
+    "prefix_comparison_snapshots_each": 202,
+    "baseline_comparison_snapshots": 2133,
+    "historical_full_ram_pairs_total": 2739,
+    "timeout_seconds": 180,
+    "extra_yields_each": 8,
+    "bootstrap_after_callbacks_each": 2
+  },
+  "movies": [
+    {
+      "wait": 0,
+      "input_rows": 24429,
+      "sha256": "5c0e6031e36509fc0638dfd0ff440162459a49a742441e3cdb9f02f602c3b59a"
+    },
+    {
+      "wait": 384,
+      "input_rows": 24813,
+      "sha256": "17d9f131527f414ff86be02694c8824c346b2d5ce33a488903011614fb71ee0f"
+    },
+    {
+      "wait": 512,
+      "input_rows": 24941,
+      "sha256": "f2934984a4add5d96cea6f77e9f00e9ab7fe6c423c7e9989168425a53946635d"
+    },
+    {
+      "wait": 640,
+      "input_rows": 25069,
+      "sha256": "8fe0b6b3206f176cdecc90e373e6200f084400a6b11685a7989a4a67e3e378cf"
+    }
+  ],
+  "runtime": {
+    "binary": "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+    "binary_sha256": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+    "rom": "roms/Super Mario Bros. (Japan, USA).nes",
+    "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "settings": {
+      "SDL.PAL": 0,
+      "SDL.NewPPU": 0
+    },
+    "callback_basis": "experiments/E048-tied-entry-phase/observer-v2/observe.lua"
+  },
+  "reference": {
+    "trace": "local/experiments/E043/fceux-donor-001/trace.csv",
+    "sha256": "de3281a716afe451ff18f4d84a9ffdd36cc55fa95be0b553cdbd38dfb8e1d64c",
+    "sampled_wait0_full_ram_pairs": 2133,
+    "sampled_changed_prefix_full_ram_pairs_each": 202,
+    "comparison_end_before_mutation": 7469
+  },
+  "launch_policy": "Root runs wait0 first, then384/512/640 serially after definition commit from a clean tree. Fresh local/experiments/E051/<run>/ only. A control failure blocks later launches. No optional reruns or extra input histories are allocated.",
+  "measurement_policy": "Read-only full2048RAM in the fixed windows, callback-owned actual framecount; no execution hooks or input injection. Every run continues to9400 even if neutral waiting causes injury, death, or the unchanged suffix misses its setup. Runtime/controls failing abort and preserve output; a gameplay failure is recorded rather than repaired.",
+  "payoff_gate": "Observe actual five-slot pressure and slot5 ID48\u219249, engine4\u21925 and any later ending/area state. Diagnostic observations alone are not evidence of a faster NTSC-warps section or finish. No predicted state is asserted as a run-success requirement."
+}
