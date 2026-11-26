@@ -1,0 +1,73 @@
+{
+  "sources": [
+    {
+      "family": "k1",
+      "source": {
+        "commit": "722304ccb15c5e5e35b30a07b9702037bb9ca07a",
+        "dirty": true
+      },
+      "trial_id": "a6983",
+      "files_sha256": {
+        "local/experiments/E042/ledge2-k1-001/run.json": "b7b8b384e631aad4b204652ae7a1d16ae18f2b65c21f312ea75c7b165213588b",
+        "local/experiments/E042/ledge2-k1-observed-001/observation.json": "f32882059b54f6770554a61c7d345b87b4ad09ae928568bbf3dfeabf92867b69",
+        "local/experiments/E042/ledge2-k1-observed-001/checkpoints.csv": "9d454ad38862752dbb144781636ecb2d7bb201a82b7b73c73ca4373661c21450",
+        "local/experiments/E042/ledge2-k1-observed-001/terminal.csv": "4b17939af3e707361df75ba1fc459c600252952703b94a81b975e6f4910967d5"
+      }
+    },
+    {
+      "family": "k2",
+      "source": {
+        "commit": "722304ccb15c5e5e35b30a07b9702037bb9ca07a",
+        "dirty": true
+      },
+      "trial_id": "a6983",
+      "files_sha256": {
+        "local/experiments/E042/ledge2-k2-001/run.json": "cf1b258f0674e9908671ecce693bf72a01570af04dc6311629631a798b4efd3c",
+        "local/experiments/E042/ledge2-k2-observed-001/observation.json": "34617e3cd0d25ca4caefb1aae53cba5e3831f7b6c7d392caf6e016ccaa6ed16a",
+        "local/experiments/E042/ledge2-k2-observed-001/checkpoints.csv": "3e10c6e86d3441cab14c5541fd0e2ab707219e9dbb3036cca8ce6c433278b244",
+        "local/experiments/E042/ledge2-k2-observed-001/terminal.csv": "4b17939af3e707361df75ba1fc459c600252952703b94a81b975e6f4910967d5"
+      }
+    }
+  ],
+  "historical_frames": [
+    7110,
+    7141,
+    7153,
+    7157,
+    7161,
+    7162,
+    7163,
+    7164,
+    7238,
+    8000
+  ],
+  "fields": 51,
+  "values": 1020,
+  "source_code": {
+    "path": "external/smb1-disassembly/src/prg.asm",
+    "sha256": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "ranges": [
+      [
+        4165,
+        4210
+      ],
+      [
+        4495,
+        4507
+      ],
+      [
+        4989,
+        5050
+      ],
+      [
+        5058,
+        5135
+      ]
+    ]
+  },
+  "reference_warp": {
+    "path": "experiments/E017-acceleration-physics/camera/fceux-checkpoints.csv",
+    "sha256": "3973ec012b84d0a64343db17e8d6b3716b9f435080395f3e7dc58d9152dfc782",
+    "frame": 7238
+  }
+}
