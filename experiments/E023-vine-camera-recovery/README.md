@@ -84,3 +84,32 @@ Use `lift` for the second generator family. Retain selected FM2s, compact
 evidence and bounded conclusions here; bulk traces, trial movies, screenshots,
 states and video remain ignored in `local/experiments/E023/`. The plan stage
 contains no new input-trial result.
+
+## Initial findings and altered-height recovery family, before execution
+
+All175 height entries and859 lift entries completed with restoration controls.
+The174 modified height entries each produce facing0 X2954 and a two-pixel
+camera step to953, at placement heights33–48. None crosses the Y<32 automatic-
+climb boundary. Down does not lower contact below48 because of the block beneath
+the vine. Neutral continuation catches the lift in all174 modified height
+entries. Clearing the climb timer makes the earliest correction7559,22 frames
+before E022's7581. The original late-state recovery grid can also catch the lift
+and jump, but finds no vine attachment or grounded high foothold in its bounds.
+
+Apply exactly the859-entry lift family to each of these three height parents:
+
+| Family | Movie in `local/experiments/E023/height-001/candidates/` | Branch | Y / liftY | SHA256 |
+| --- | --- | ---: | --- | --- |
+| early | w0-neutral1-lr.fm2 | 7559 | 48 / 155 | 3124242919bd578fc737d93a90f50bb3994a4fba9b27de8f0e4758863b09ae05 |
+| middle | w0-up8-lrud.fm2 | 7566 | 40 / 162 | eb1fa48849d11bdb57613fedffbe2e3a743fcbfade94ded91402fd982a7385aa |
+| high | w0-up16-lrud.fm2 | 7574 | 33 / 169 | 477b42caabb941612820537c1983337b8e756318898c4bdaac984982af9b4c5e |
+
+Every branch has X/camera953, state2, facing0, speed0, xsub16 and saved scroll2.
+Horizonal delay0..40 step4, A onset branch+16..64 step4, hold8/24/40, R/RB,
+plus inherited noop, are unchanged. Each horizon is branch+320. Total2577
+additional explicit entries, consuming the4096 reserve and leaving1519 entries.
+Score actual platform landings, grounded high footholds, normal/large vine
+contacts, immediate camera deltas and survival. The earlier seed improves lift
+phase; higher seeds test the tradeoff against time spent falling. No preselected
+result or assumption of successful repeat. Any further approach/second jump
+requires its own exact definition before trials.

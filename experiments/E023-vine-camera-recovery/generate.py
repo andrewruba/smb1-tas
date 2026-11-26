@@ -31,8 +31,9 @@ def build(family):
                     trials.append({"id": f"w{wait}-{direction}{length}-{trigger}",
                                    "edits": edits_from_masks(branch, masks)})
         assert len(trials) == 175
-    elif family == "lift":
-        branch, end = 7581, 7901
+    elif family in ("lift", "early", "middle", "high"):
+        branch = {"lift": 7581, "early": 7559, "middle": 7566, "high": 7574}[family]
+        end = branch + 320
         for delay in range(0, 41, 4):
             for jump in range(16, 65, 4):
                 for hold in (8, 24, 40):
@@ -53,7 +54,7 @@ def build(family):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("family", choices=("height", "lift"))
+    parser.add_argument("family", choices=("height", "lift", "early", "middle", "high"))
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
     config = build(args.family)
