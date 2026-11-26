@@ -7,11 +7,11 @@ experiment's original definition or evidence.
 
 ## Measured E012 outcomes
 
-The two1-1 batches contain868 successful surface matches including their two
+The two 1-1 batches contain 868 successful surface matches including their two
 automatic baselines (866 explicit successes). Joining each run's
 `observations.csv` to its corrected `effects-002/one-N/effects.csv` gives:
 
-| First side-pipe entry | Surface control | Count | Clock at1120 | Clock-control timer at1120 |
+| First side-pipe entry | Surface control | Count | Clock at 1120 | Clock-control timer at 1120 |
 | ---: | ---: | ---: | ---: | ---: |
 |766|1048|836|376|24|
 |768|1050|8|377|2|
@@ -20,10 +20,10 @@ automatic baselines (866 explicit successes). Joining each run's
 |772|1054|8|377|6|
 |773|1055|4|377|7|
 
-Every successful duration is282 frames. All836 rows tied at1048 have identical
-complete2048-byte RAM at1120, SHA256
+Every successful duration is 282 frames. All 836 rows tied at 1048 have identical
+complete 2048-byte RAM at 1120, SHA256
 `31638e0bab05017baca302e1b0afeb0fc12205ccd10b296b523b13c30a2a4f6e`.
-Thus no clock or other RAM diversity survives to1120 among these tied histories.
+Thus no clock or other RAM diversity survives to 1120 among these tied histories.
 This is RAM equality, not a claim of complete machine-state equality.
 
 E012 did **not** record entry or surface-control RAM: the effect observer stores
@@ -35,54 +35,54 @@ The corrected effect manifests' source-run and effect-file hashes pass.
 ## Measured E028 clock events
 
 `bonus-observed-001/checkpoints.csv` records every frame and both clock display
-and clock-control timer. Its14 successful entry/control pairs comprise baseline,
-inherited no-op and12 changed histories. Every pair again has duration282.
+and clock-control timer. Its 14 successful entry/control pairs comprise baseline,
+inherited no-op and 12 changed histories. Every pair again has duration 282.
 
-- Baseline/no-op: entry766 with clock380/timer9; control1048 with379/timer24.
-- Changed histories: entries1133–1152 with clock364 or365; control1415–1434
-  with363 or364/timer24. These lower clocks come with the full later arrival;
+- Baseline/no-op: entry 766 with clock 380/timer 9; control 1048 with 379/timer 24.
+- Changed histories: entries 1133–1152 with clock 364 or 365; control 1415–1434
+  with 363 or 364/timer 24. These lower clocks come with the full later arrival;
   none ties the original control frame.
 
-Only baseline and no-op reach the scored1-2 control2486 in that observation.
+Only baseline and no-op reach the scored 1-2 control 2486 in that observation.
 There is no saved later-entry/same-control/lower-clock candidate to promote or
 repair from these two experiments.
 
 ## Source interpretation and scope
 
 All source references below are `external/smb1-disassembly/src/prg.asm` at the
-hash listed below. `SideExitPipeEntry`/`ChgAreaPipe`4517–4528 decrement
-`ChangeAreaTimer` every update; successful E012 entries use160. Initialization
-2135–2145 clears$0780–$07a1, including `GameTimerCtrlTimer`$0787. In
-`DisplayIntermediate`950–981, nonzero `AltEntranceControl` jumps to task8,
+hash listed below. `SideExitPipeEntry`/`ChgAreaPipe` at lines 4517–4528 decrement
+`ChangeAreaTimer` every update; successful E012 entries use 160. Initialization
+at lines 2135–2145 clears $0780–$07a1, including `GameTimerCtrlTimer` ($0787). In
+`DisplayIntermediate` at lines 950–981, nonzero `AltEntranceControl` jumps to task 8,
 skipping the intermediate screen and its interval-counted `ScreenTimer` wait.
-`AreaParserTaskControl`985ff renders one complete column set per call, with12
-sets initialized at2169–2171. The mode2 return in `PlayerEntrance`4309ff moves
+`AreaParserTaskControl` at line 985 onward renders one complete column set per call, with 12
+sets initialized at lines 2169–2171. The mode 2 return in `PlayerEntrance` at line 4309 onward moves
 up one pixel per update until the control-ready Y threshold.
 
 These branches explain why the observed ordinary side-pipe path has no
 21-frame loading bucket that can absorb a later entry. They also explain why
 a leftover clock-control phase is reset by area initialization. The original
-vertical pipe uses nonzero alternate-entry mode too; its observed564→655
-duration is91 frames, but this audit has no changed-entry observations for it.
+vertical pipe uses nonzero alternate-entry mode too; its observed 564→655
+duration is 91 frames, but this audit has no changed-entry observations for it.
 Do not treat that single baseline sample as an exhaustive timing measurement.
 
-Existing R000 clock changes are556→385 before first-pipe entry564, and751→380
-before bonus exit766. The next ordinary ticks would be580 and775. Therefore
-staying active until those next ticks would require16 or9 extra updates. The
+Existing R000 clock changes are 556→385 before first-pipe entry 564, and 751→380
+before bonus exit 766. The next ordinary ticks would be 580 and 775. Therefore
+staying active until those next ticks would require 16 or 9 extra updates. The
 saved side-pipe evidence provides no loading slack to repay the latter wait.
 This closes the proposed free lower-clock transfer for the observed ordinary
 loading path, not different destinations, timer exceptions or new position
 mechanisms.
 
 The separate delayed-flag idea has a real ordering premise: `FlagpoleRoutine`
-runs before `RunGameTimer` at4113–4114, and the timer routine exits for engine<8
-at5314ff. R000 last ticks to370 on1264; its1288 flag contact preempts the next
-tick. A source-predicted1289 grab could instead retain369. However, a simple
+runs before `RunGameTimer` at lines 4113–4114, and the timer routine exits for engine <8
+at line 5314 onward. R000 last ticks to 370 on 1264; its 1288 flag contact preempts the next
+tick. A source-predicted 1289 grab could instead retain 369. However, a simple
 one-frame grounded wait before the low jump resets fractional force via
-`GetPlayerAnimSpeed`/`ProcSkid`5058–5091. It does not preserve the proposed
-moving1 grab. For the checked LR-wait/A-next-frame/Right-at-grab construction,
-the source predicts castle1415 with clock369: the extra arrival frame and
-saved conversion frame cancel, leaving task4 at1817. No such delayed history
+`GetPlayerAnimSpeed`/`ProcSkid` at lines 5058–5091. It does not preserve the proposed
+moving-direction-1 grab. For the checked LR-wait/A-next-frame/Right-at-grab construction,
+the source predicts castle 1415 with clock 369: the extra arrival frame and
+saved conversion frame cancel, leaving task 4 at 1817. No such delayed history
 was run, and this is not a bound on all possible flag setups.
 
 ## Evidence identities

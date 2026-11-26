@@ -80,6 +80,15 @@ the same282-frame loading duration. E028's full-clock observations and the
 source agree. The ordinary bonus-pipe path offers no free loading slack to pay
 for an extra clock tick. This audit adds no input histories.
 
+The subsequent [fraction audit](../experiments/E047-flag-moving-direction/source-phase-audit.md)
+checks all 64 force phases and 0–15/16-pixel approach losses under the original
+jump/contact schedule. Its source model matches 280 measured values; none of
+600,536 evaluated transitions produces a better valid flag fraction. A small
+braking loss wraps the fraction only after missing the shaft's integer-X gate.
+The [earlier-launch repair](../experiments/E047-flag-moving-direction/contact-repair-audit.md)
+also leaves the proposed grab too far left. These checks add no emulator trials
+and leave changed jump schedules, grounded waits and other contact heights open.
+
 ## New upstream stomp and higher pipe support
 
 [E044](../experiments/E044-upstream-paratroopa/README.md) tests a contact before

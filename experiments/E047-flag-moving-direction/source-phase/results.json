@@ -1,0 +1,626 @@
+{
+  "scope": "Conditional source arithmetic only; fixed Y/contact schedule and freshA1286. Nonzero-loss/force joint start tuples are granted. No new emulator histories.",
+  "model_sha256": "b2d18322d0fe0edcf8f624fd84df16a6ac4f0e4fa00c0d74e683c317022d8642",
+  "source_sha256": {
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164",
+    "local/reference/smb1-disassembly/smb1.lst": "7632fbed440361dad1e447dbbdc9bd3896b1540e541504e7de195b6a1084eee3",
+    "movies/reference/happylee-smb-warps-1715M.fm2": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+    "local/experiments/E017/physics-baseline-001/trace.csv": "551204508b9b531f15a69e2222653daab85caa1a2b6a32d34d6af648e37aced1",
+    "local/experiments/E025/fresh-r000-001/columns.csv": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "local/experiments/E047/pilot-001/run.json": "0a844b4606c134de4f6036f8e022650df38e843a191baafa1d09a15f338fdfac",
+    "local/experiments/E047/pilot-001/trace.csv": "3739690499ffdfdc513bd529de413a60f6be39a1b70c7c645f4f0383eba5db75"
+  },
+  "domain": {
+    "loss_sixteenths": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "force_residues": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28,
+      32,
+      36,
+      40,
+      44,
+      48,
+      52,
+      56,
+      60,
+      64,
+      68,
+      72,
+      76,
+      80,
+      84,
+      88,
+      92,
+      96,
+      100,
+      104,
+      108,
+      112,
+      116,
+      120,
+      124,
+      128,
+      132,
+      136,
+      140,
+      144,
+      148,
+      152,
+      156,
+      160,
+      164,
+      168,
+      172,
+      176,
+      180,
+      184,
+      188,
+      192,
+      196,
+      200,
+      204,
+      208,
+      212,
+      216,
+      220,
+      224,
+      228,
+      232,
+      236,
+      240,
+      244,
+      248,
+      252
+    ],
+    "start_tuples": 1024,
+    "frames": [
+      1282,
+      1283,
+      1284,
+      1285,
+      1286,
+      1287,
+      1288
+    ],
+    "horizontal_masks": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "fixed_A_frames": [
+      1286
+    ],
+    "possible_mask_sequences_per_start": 16384,
+    "cartesian_sequences_before_pruning": 16777216
+  },
+  "validation_histories": 4,
+  "validation_frames": 28,
+  "validation_values": 280,
+  "validation_fields": [
+    "x_in_sixteenths",
+    "signed_speed",
+    "force",
+    "cached_speed",
+    "moving",
+    "collision",
+    "state",
+    "facing",
+    "running_speed",
+    "y"
+  ],
+  "enumeration": {
+    "layers": [
+      {
+        "frame": 1282,
+        "expanded_states": 1024,
+        "mask_evaluations": 4096,
+        "accepted_transitions": 4096,
+        "distinct_outputs": 1936
+      },
+      {
+        "frame": 1283,
+        "expanded_states": 1936,
+        "mask_evaluations": 7744,
+        "accepted_transitions": 7744,
+        "distinct_outputs": 5696
+      },
+      {
+        "frame": 1284,
+        "expanded_states": 5696,
+        "mask_evaluations": 22784,
+        "accepted_transitions": 22784,
+        "distinct_outputs": 10864
+      },
+      {
+        "frame": 1285,
+        "expanded_states": 10864,
+        "mask_evaluations": 43456,
+        "accepted_transitions": 43456,
+        "distinct_outputs": 20341
+      },
+      {
+        "frame": 1286,
+        "expanded_states": 20341,
+        "mask_evaluations": 81364,
+        "accepted_transitions": 73620,
+        "distinct_outputs": 36929
+      },
+      {
+        "frame": 1287,
+        "expanded_states": 36929,
+        "mask_evaluations": 147716,
+        "accepted_transitions": 147716,
+        "distinct_outputs": 73344
+      },
+      {
+        "frame": 1288,
+        "expanded_states": 73344,
+        "mask_evaluations": 293376,
+        "accepted_transitions": 3145,
+        "distinct_outputs": 89
+      }
+    ],
+    "expanded_states": 150134,
+    "mask_evaluations": 600536,
+    "accepted_transitions": 302561
+  },
+  "results": [
+    {
+      "loss_sixteenths": 0,
+      "layer_states": [
+        64,
+        121,
+        356,
+        679,
+        1208,
+        2086,
+        4175,
+        24
+      ],
+      "final_distinct_states": 24,
+      "moving1_states": 2,
+      "maximum_fraction": 0.4375,
+      "best_witness": {
+        "state": {
+          "x16": 50583,
+          "speed": 0,
+          "force": 0,
+          "cache": 1,
+          "moving": 1,
+          "collision": 255,
+          "state": 3
+        },
+        "start_force": 116,
+        "masks": [
+          0,
+          2,
+          0,
+          1,
+          2,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "loss_sixteenths": 1,
+      "layer_states": [
+        64,
+        121,
+        356,
+        679,
+        1208,
+        2086,
+        4175,
+        20
+      ],
+      "final_distinct_states": 20,
+      "moving1_states": 2,
+      "maximum_fraction": 0.375,
+      "best_witness": {
+        "state": {
+          "x16": 50582,
+          "speed": 0,
+          "force": 0,
+          "cache": 1,
+          "moving": 1,
+          "collision": 255,
+          "state": 3
+        },
+        "start_force": 116,
+        "masks": [
+          0,
+          2,
+          0,
+          1,
+          2,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "loss_sixteenths": 2,
+      "layer_states": [
+        64,
+        121,
+        356,
+        679,
+        1208,
+        2086,
+        4175,
+        16
+      ],
+      "final_distinct_states": 16,
+      "moving1_states": 2,
+      "maximum_fraction": 0.3125,
+      "best_witness": {
+        "state": {
+          "x16": 50581,
+          "speed": 0,
+          "force": 0,
+          "cache": 1,
+          "moving": 1,
+          "collision": 255,
+          "state": 3
+        },
+        "start_force": 116,
+        "masks": [
+          0,
+          2,
+          0,
+          1,
+          2,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "loss_sixteenths": 3,
+      "layer_states": [
+        64,
+        121,
+        356,
+        679,
+        1208,
+        2086,
+        4175,
+        12
+      ],
+      "final_distinct_states": 12,
+      "moving1_states": 2,
+      "maximum_fraction": 0.25,
+      "best_witness": {
+        "state": {
+          "x16": 50580,
+          "speed": 0,
+          "force": 0,
+          "cache": 1,
+          "moving": 1,
+          "collision": 255,
+          "state": 3
+        },
+        "start_force": 116,
+        "masks": [
+          0,
+          2,
+          0,
+          1,
+          2,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "loss_sixteenths": 4,
+      "layer_states": [
+        64,
+        121,
+        356,
+        679,
+        1208,
+        2086,
+        4175,
+        8
+      ],
+      "final_distinct_states": 8,
+      "moving1_states": 2,
+      "maximum_fraction": 0.1875,
+      "best_witness": {
+        "state": {
+          "x16": 50579,
+          "speed": 0,
+          "force": 0,
+          "cache": 1,
+          "moving": 1,
+          "collision": 255,
+          "state": 3
+        },
+        "start_force": 116,
+        "masks": [
+          0,
+          2,
+          0,
+          1,
+          2,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "loss_sixteenths": 5,
+      "layer_states": [
+        64,
+        121,
+        356,
+        679,
+        1208,
+        2086,
+        4175,
+        5
+      ],
+      "final_distinct_states": 5,
+      "moving1_states": 2,
+      "maximum_fraction": 0.125,
+      "best_witness": {
+        "state": {
+          "x16": 50578,
+          "speed": 0,
+          "force": 0,
+          "cache": 1,
+          "moving": 1,
+          "collision": 255,
+          "state": 3
+        },
+        "start_force": 116,
+        "masks": [
+          0,
+          2,
+          0,
+          1,
+          2,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "loss_sixteenths": 6,
+      "layer_states": [
+        64,
+        121,
+        356,
+        679,
+        1258,
+        2276,
+        4647,
+        3
+      ],
+      "final_distinct_states": 3,
+      "moving1_states": 2,
+      "maximum_fraction": 0.0625,
+      "best_witness": {
+        "state": {
+          "x16": 50577,
+          "speed": 0,
+          "force": 0,
+          "cache": 1,
+          "moving": 1,
+          "collision": 255,
+          "state": 3
+        },
+        "start_force": 116,
+        "masks": [
+          0,
+          2,
+          0,
+          1,
+          2,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "loss_sixteenths": 7,
+      "layer_states": [
+        64,
+        121,
+        356,
+        679,
+        1315,
+        2449,
+        4859,
+        1
+      ],
+      "final_distinct_states": 1,
+      "moving1_states": 1,
+      "maximum_fraction": 0.0,
+      "best_witness": {
+        "state": {
+          "x16": 50576,
+          "speed": 0,
+          "force": 0,
+          "cache": 1,
+          "moving": 1,
+          "collision": 255,
+          "state": 3
+        },
+        "start_force": 116,
+        "masks": [
+          0,
+          2,
+          0,
+          1,
+          2,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "loss_sixteenths": 8,
+      "layer_states": [
+        64,
+        121,
+        356,
+        679,
+        1315,
+        2461,
+        4838,
+        0
+      ],
+      "final_distinct_states": 0,
+      "moving1_states": 0,
+      "maximum_fraction": null,
+      "best_witness": null
+    },
+    {
+      "loss_sixteenths": 9,
+      "layer_states": [
+        64,
+        121,
+        356,
+        679,
+        1315,
+        2461,
+        4850,
+        0
+      ],
+      "final_distinct_states": 0,
+      "moving1_states": 0,
+      "maximum_fraction": null,
+      "best_witness": null
+    },
+    {
+      "loss_sixteenths": 10,
+      "layer_states": [
+        64,
+        121,
+        356,
+        679,
+        1315,
+        2461,
+        4850,
+        0
+      ],
+      "final_distinct_states": 0,
+      "moving1_states": 0,
+      "maximum_fraction": null,
+      "best_witness": null
+    },
+    {
+      "loss_sixteenths": 11,
+      "layer_states": [
+        64,
+        121,
+        356,
+        679,
+        1315,
+        2461,
+        4850,
+        0
+      ],
+      "final_distinct_states": 0,
+      "moving1_states": 0,
+      "maximum_fraction": null,
+      "best_witness": null
+    },
+    {
+      "loss_sixteenths": 12,
+      "layer_states": [
+        64,
+        121,
+        356,
+        679,
+        1315,
+        2461,
+        4850,
+        0
+      ],
+      "final_distinct_states": 0,
+      "moving1_states": 0,
+      "maximum_fraction": null,
+      "best_witness": null
+    },
+    {
+      "loss_sixteenths": 13,
+      "layer_states": [
+        64,
+        121,
+        356,
+        679,
+        1315,
+        2461,
+        4850,
+        0
+      ],
+      "final_distinct_states": 0,
+      "moving1_states": 0,
+      "maximum_fraction": null,
+      "best_witness": null
+    },
+    {
+      "loss_sixteenths": 14,
+      "layer_states": [
+        64,
+        121,
+        356,
+        679,
+        1315,
+        2461,
+        4850,
+        0
+      ],
+      "final_distinct_states": 0,
+      "moving1_states": 0,
+      "maximum_fraction": null,
+      "best_witness": null
+    },
+    {
+      "loss_sixteenths": 15,
+      "layer_states": [
+        64,
+        121,
+        356,
+        679,
+        1315,
+        2461,
+        4850,
+        0
+      ],
+      "final_distinct_states": 0,
+      "moving1_states": 0,
+      "maximum_fraction": null,
+      "best_witness": null
+    }
+  ]
+}

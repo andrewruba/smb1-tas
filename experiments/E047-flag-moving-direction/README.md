@@ -42,6 +42,15 @@ and E028 evidence. It finds no surviving lower-clock state among the 836 tied
 surface arrivals, and no loading slack on the observed ordinary bonus-pipe
 path. It adds no input histories or emulator runs.
 
+Two further source checks narrow the follow-up. The
+[fixed-schedule fraction model](source-phase-audit.md) reproduces 280 measured
+values and checks 600,536 arithmetic transitions; all 64 force phases and small
+upstream X losses remain at or below the measured .4375 moving-direction-1 flag
+fraction. A half-pixel loss misses the shaft's integer-position gate. The
+[earlier-jump repair](contact-repair-audit.md) instead loses the necessary
+horizontal alignment. These are conditional source results, with no additional
+controller trials; other jump schedules and contact heights remain outside them.
+
 Immutable plan/config/input manifest, checker, source evidence and runtime are
 pinned in `definition.json`. This README and experiment metadata remain mutable
 outcome documents outside the pins. Raw logs and RAM stay under ignored local/.
