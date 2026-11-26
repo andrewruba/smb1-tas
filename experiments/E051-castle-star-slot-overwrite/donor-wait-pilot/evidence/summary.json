@@ -1,0 +1,212 @@
+{
+  "status": "verified_four_fixed_wait_observations",
+  "input_histories": 4,
+  "changed_histories": 3,
+  "completed_frames": 37600,
+  "RAM_samples": 8532,
+  "historical_full_RAM_pairs": 2739,
+  "historical_byte_comparisons": 5609472,
+  "runs": [
+    {
+      "wait": 0,
+      "movie_sha256": "5c0e6031e36509fc0638dfd0ff440162459a49a742441e3cdb9f02f602c3b59a",
+      "source": {
+        "commit": "bd110e953efbad8ec7c659601f9e8266d068e5c1",
+        "dirty": false
+      },
+      "completed_frames": 9400,
+      "RAM_samples": 2133,
+      "historical_pairs": 2133,
+      "original_life": {
+        "five_normal_slots": null,
+        "EndFrenzy_Lakitu_state1": 7486,
+        "pole_flag_slot5": 7510,
+        "castle_star_any_slot": 7574,
+        "castle_star_slot5": null,
+        "flag_engine4": 7585,
+        "ending_engine5": 7646,
+        "StarTask2": 7647
+      },
+      "first_death": null,
+      "postdeath_control": null,
+      "postdeath_five": null,
+      "correct_4_2_control": 8642,
+      "rewritten_config_sha256": "d2b7b88cdf1d4b597327e9940ec3c68c90502dad37056481b433c36131185b41"
+    },
+    {
+      "wait": 384,
+      "movie_sha256": "17d9f131527f414ff86be02694c8824c346b2d5ce33a488903011614fb71ee0f",
+      "source": {
+        "commit": "bd110e953efbad8ec7c659601f9e8266d068e5c1",
+        "dirty": false
+      },
+      "completed_frames": 9400,
+      "RAM_samples": 2133,
+      "historical_pairs": 202,
+      "original_life": {
+        "five_normal_slots": 7624,
+        "EndFrenzy_Lakitu_state1": null,
+        "pole_flag_slot5": null,
+        "castle_star_any_slot": null,
+        "castle_star_slot5": null,
+        "flag_engine4": null,
+        "ending_engine5": null,
+        "StarTask2": null
+      },
+      "first_death": 7697,
+      "postdeath_control": 8102,
+      "postdeath_five": 8358,
+      "correct_4_2_control": null,
+      "rewritten_config_sha256": "81ad8f2b9aa89fe080b81f8620365c2de8809a923d5cc72ed51584a2d20c0dcf"
+    },
+    {
+      "wait": 512,
+      "movie_sha256": "f2934984a4add5d96cea6f77e9f00e9ab7fe6c423c7e9989168425a53946635d",
+      "source": {
+        "commit": "bd110e953efbad8ec7c659601f9e8266d068e5c1",
+        "dirty": false
+      },
+      "completed_frames": 9400,
+      "RAM_samples": 2133,
+      "historical_pairs": 202,
+      "original_life": {
+        "five_normal_slots": 7624,
+        "EndFrenzy_Lakitu_state1": null,
+        "pole_flag_slot5": null,
+        "castle_star_any_slot": null,
+        "castle_star_slot5": null,
+        "flag_engine4": null,
+        "ending_engine5": null,
+        "StarTask2": null
+      },
+      "first_death": 7697,
+      "postdeath_control": 8102,
+      "postdeath_five": 8358,
+      "correct_4_2_control": null,
+      "rewritten_config_sha256": "647e9b922a993c9bac1b10cf9569db46340e280ac32a2fd01b7730549b27f682"
+    },
+    {
+      "wait": 640,
+      "movie_sha256": "8fe0b6b3206f176cdecc90e373e6200f084400a6b11685a7989a4a67e3e378cf",
+      "source": {
+        "commit": "bd110e953efbad8ec7c659601f9e8266d068e5c1",
+        "dirty": false
+      },
+      "completed_frames": 9400,
+      "RAM_samples": 2133,
+      "historical_pairs": 202,
+      "original_life": {
+        "five_normal_slots": 7624,
+        "EndFrenzy_Lakitu_state1": null,
+        "pole_flag_slot5": null,
+        "castle_star_any_slot": null,
+        "castle_star_slot5": null,
+        "flag_engine4": null,
+        "ending_engine5": null,
+        "StarTask2": null
+      },
+      "first_death": 7697,
+      "postdeath_control": 8102,
+      "postdeath_five": 8358,
+      "correct_4_2_control": null,
+      "rewritten_config_sha256": "a6ea2c6b4dc54350ea85667343714bd59294c3a3c321ec3ee1a5e12144824462"
+    }
+  ],
+  "partial_observational_identity": [
+    {
+      "left_wait": 384,
+      "right_wait": 512,
+      "first_sampled_RAM_difference": 7854,
+      "identical_sampled_states_before_difference": 586,
+      "common_early_window": [
+        1,
+        32
+      ],
+      "common_continuous_window": [
+        7300,
+        7853
+      ],
+      "equal_states_through_shortest_wait_end": 586
+    },
+    {
+      "left_wait": 384,
+      "right_wait": 640,
+      "first_sampled_RAM_difference": 7854,
+      "identical_sampled_states_before_difference": 586,
+      "common_early_window": [
+        1,
+        32
+      ],
+      "common_continuous_window": [
+        7300,
+        7853
+      ],
+      "equal_states_through_shortest_wait_end": 586
+    },
+    {
+      "left_wait": 512,
+      "right_wait": 640,
+      "first_sampled_RAM_difference": 7982,
+      "identical_sampled_states_before_difference": 714,
+      "common_early_window": [
+        1,
+        32
+      ],
+      "common_continuous_window": [
+        7300,
+        7981
+      ],
+      "equal_states_through_shortest_wait_end": 586
+    }
+  ],
+  "identity_scope": "Only recorded 2048-byte RAM; no full-savestate equivalence, pruning or merged histories claimed.",
+  "config_note": "FCEUX expands fceux.cfg on exit; pinned initial literal, CLI flags and final PAL/NewPPU values checked separately.",
+  "excluded": "The separate two-history jump-avoidance pilot is not included.",
+  "input_sha256": {
+    "experiments/E051-castle-star-slot-overwrite/donor-wait-pilot/plan.json": "6210c39fe6c47f6db39d870ea0f202f2dee2cec784aeeabc9ea2b2ac4659aa9a",
+    "experiments/E051-castle-star-slot-overwrite/donor-wait-pilot/generate.py": "f7f9b057c4d0457f97891ba39d2ff11b80036fc83d8105c4cac0268fce270c06",
+    "experiments/E051-castle-star-slot-overwrite/donor-wait-pilot/check_definition.py": "edecd6385c89f1207ed5574437b1f27e7fb26c2212c609558ea458664cf1bfa4",
+    "experiments/E051-castle-star-slot-overwrite/donor-wait-pilot/observe.py": "85ff07167e1749a25c9b8d21b719e6068990964748a8223c8725db951c589de6",
+    "experiments/E051-castle-star-slot-overwrite/donor-wait-pilot/observe.lua": "d05adf1703e47b906aca75b6aa5747acd3174e838a43c4cf83f4ce57f1ff2a0a",
+    "experiments/E043-screen-edge-ending/source/mars608-happylee-10180S.fm2": "5c0e6031e36509fc0638dfd0ff440162459a49a742441e3cdb9f02f602c3b59a",
+    "experiments/E043-screen-edge-ending/source/provenance.json": "2cc7e8e1d3926f0e911c16d2a44069e00399480fd2c2950dbf62b0a227942a3d",
+    "local/experiments/E043/fceux-donor-001/trace.csv": "de3281a716afe451ff18f4d84a9ffdd36cc55fa95be0b553cdbd38dfb8e1d64c",
+    "local/experiments/E043/fceux-donor-001/validation.json": "dcf4a82b33c90c476acf6918412ed29b060508961cd54a55fce4dee79c53fd1f",
+    "experiments/E043-screen-edge-ending/verification-plan.json": "55a6e0ad755a9a152ad11eb3cbe3004a78bbbb638ff736378776996df999da32",
+    "experiments/E048-tied-entry-phase/observer-v2/observe.lua": "7ca35b86f11c211ca4396f7ef983e6d91d1325b86cf18aae0ef1f6e537cab984",
+    "toolchain.json": "29d7fd852e82462351de2fa673e058bc508b8175da29da53c16485e1321dff83",
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164",
+    "local/reference/smb1-disassembly/smb1.lst": "7632fbed440361dad1e447dbbdc9bd3896b1540e541504e7de195b6a1084eee3",
+    "roms/Super Mario Bros. (Japan, USA).nes": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+    "local/experiments/E051/donor-wait0-001/run.log": "43f52483ee1950d711a28340a268ce7d04d151b3ca77351a1aaff64e251dddad",
+    "local/experiments/E051/donor-wait0-001/trace.csv": "5cffac7a8d9b26b3f3d914d764d2d486f1fc5498fa1ff25126c18c5bcbdc9250",
+    "local/experiments/E051/donor-wait0-001/sequence.csv": "a292bc5fe05f328fb9eedab8347efba1922bcc28a9c7e4f4d165435351750b11",
+    "local/experiments/E051/donor-wait0-001/start.json": "fea41dd792d568d38579066b7daec47ad68c843ad65a2f65a6de3e734eddd539",
+    "local/experiments/E051/donor-wait0-001/movie.fm2": "5c0e6031e36509fc0638dfd0ff440162459a49a742441e3cdb9f02f602c3b59a",
+    "local/experiments/E051/donor-wait0-001/complete.json": "c43d38b5975016183b759367f3973f407218f39bb061ce6fb4a85c3933413c3e",
+    "local/experiments/E051/donor-wait0-001/run.json": "77c896700452c7566a335437bce4b6c918c7cb42823c3de10ff4e56fcb129aa9",
+    "local/experiments/E051/donor-wait384-001/run.log": "05b31ccfc6b2d77d3de36c4fce86710acb165f10a917f8a6b4bd114a826f89a1",
+    "local/experiments/E051/donor-wait384-001/trace.csv": "725c845d952db701777715728ee651922af39b58db9389191978bc79f633a341",
+    "local/experiments/E051/donor-wait384-001/sequence.csv": "a292bc5fe05f328fb9eedab8347efba1922bcc28a9c7e4f4d165435351750b11",
+    "local/experiments/E051/donor-wait384-001/start.json": "1f3b9964bafbdbb1e83a600958c4c5046f6b2a751466b5c349f7e91c1fcf4221",
+    "local/experiments/E051/donor-wait384-001/movie.fm2": "17d9f131527f414ff86be02694c8824c346b2d5ce33a488903011614fb71ee0f",
+    "local/experiments/E051/donor-wait384-001/complete.json": "c43d38b5975016183b759367f3973f407218f39bb061ce6fb4a85c3933413c3e",
+    "local/experiments/E051/donor-wait384-001/run.json": "6c85a3e6ce7357951785caef6f080d6c4064426d9039836d74c58649efc9f12e",
+    "local/experiments/E051/donor-wait512-001/run.log": "d711fdd73ba138929b5bef13ed78b3bc3e9bf1b5576d8d64787f16e9f18b2340",
+    "local/experiments/E051/donor-wait512-001/trace.csv": "6443799249b01e0760aa02ff18e255ae34f882af609595a1135965298bad83e0",
+    "local/experiments/E051/donor-wait512-001/sequence.csv": "a292bc5fe05f328fb9eedab8347efba1922bcc28a9c7e4f4d165435351750b11",
+    "local/experiments/E051/donor-wait512-001/start.json": "ebbe5797726f3331c9f0c97d994bbffc766482013764c240e8638e69a8643bb4",
+    "local/experiments/E051/donor-wait512-001/movie.fm2": "f2934984a4add5d96cea6f77e9f00e9ab7fe6c423c7e9989168425a53946635d",
+    "local/experiments/E051/donor-wait512-001/complete.json": "c43d38b5975016183b759367f3973f407218f39bb061ce6fb4a85c3933413c3e",
+    "local/experiments/E051/donor-wait512-001/run.json": "1d175243c2b7de7431717d4b748b08001d532cbc68fa495e37c221b7cf069b00",
+    "local/experiments/E051/donor-wait640-001/run.log": "738c87c98fa45c7e2773c74b3c434b30ff580fc0a2a3eceac221dd0d9c4a9669",
+    "local/experiments/E051/donor-wait640-001/trace.csv": "bfc5477524f755e5853b8e4fbf0d7404e2d468989f34714cc3cc90cdb73164d7",
+    "local/experiments/E051/donor-wait640-001/sequence.csv": "a292bc5fe05f328fb9eedab8347efba1922bcc28a9c7e4f4d165435351750b11",
+    "local/experiments/E051/donor-wait640-001/start.json": "43c4568fb96efe5275253d8167b28e9817906387c5750ec334732f9549f62625",
+    "local/experiments/E051/donor-wait640-001/movie.fm2": "8fe0b6b3206f176cdecc90e373e6200f084400a6b11685a7989a4a67e3e378cf",
+    "local/experiments/E051/donor-wait640-001/complete.json": "c43d38b5975016183b759367f3973f407218f39bb061ce6fb4a85c3933413c3e",
+    "local/experiments/E051/donor-wait640-001/run.json": "46dc3235071a973c623e883f2b33b0799c2589aa68582f3f38d14107968285dd"
+  }
+}

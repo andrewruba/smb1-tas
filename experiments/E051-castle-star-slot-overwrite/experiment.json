@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "E051",
   "title": "Test missing-pole-flag ending through castle-star slot fallback",
-  "status": "active",
+  "status": "no_gain",
   "baseline_record": "R000",
   "created_at": "2026-11-26",
-  "summary": "Canonical FCEUX waiting reaches five ordinary enemy slots at7624, but Mario dies7697 before castle-star allocation. Four fixed replays total37,600 frames; all8,532 snapshots and2,739 historical RAM pairs verified. Earlier native transplant failed. Defined two timed-jump retention histories to test survival/slot turnover; no missing-flag ending or time saving yet.",
+  "summary": "Six changed controller histories found no timing gain. Canonical donor waits reach five occupied enemy slots at 7624, then die at 7697 before castle loading; a timed jump dies at 7689. Six FCEUX replays verify 57,200 frames and 3,579 historical RAM pairs; the separate native transfer failed. Missing-flag handoff remains conditional; retain the five-slot fixture and reopen only with a new affordable retention route.",
   "record_ids": []
 }

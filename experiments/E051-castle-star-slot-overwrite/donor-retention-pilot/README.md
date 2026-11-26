@@ -1,7 +1,7 @@
 # E051 — two fixed donor retention jumps
 
-Definition only; no new gameplay has run. This is a reachability follow-up to
-the completed canonical waits, not a timing candidate or an adaptive search.
+Both fixed replays completed from clean commit `1a82b10`. This is a reachability
+follow-up to the canonical waits, not a timing candidate or an adaptive search.
 The original walkathon movie is by [Mars608 and HappyLee](https://tasvideos.org/10180S),
 published as [6972M](https://tasvideos.org/6972M). Original headers and attribution
 remain intact in both diagnostic derivatives.
@@ -80,3 +80,23 @@ the new start manifest. Death or a failed setup is not a validation error.
 runtime, source/toolchain and completed reference manifests/traces. This README
 and parent catalog documents remain mutable and are excluded from runtime pins.
 No files in the pinned first pilot, shared tools or global catalogs are changed.
+
+## Completed result
+
+Both runs pass: 19,600 completed frames, 5,066 full-RAM snapshots and 840 exact
+historical prefix pairs. The added jump produces death engine 11 on **7689**,
+eight frames earlier than the neutral waits. Mario's Y changes from 64 to 60
+to 56 over 7687–7689; the stair Spiny remains at Y56. At the death sample,
+Mario's box `[241,76,251,88]` touches the Spiny's `[246,70,255,76]`.
+This is retained RAM evidence consistent with the contact, not an execution-hook
+trace of the collision instruction.
+
+Neither original attempt reaches EndFrenzy, pole loading, castle-star allocation
+or the missing-flag transition. The intended later slot turnover was not tested
+successfully. Different release times occur after the shared death and do not
+repair it. Post-death histories remain separate from the original attempt.
+
+The bounded result is no gain. A different avoidance/retention route and an
+affordable setup would be needed to reopen this mechanism; these two failures
+do not establish global impossibility. The first pilot's five-slot state and
+the conditional source payoff are retained without claiming a faster ending.

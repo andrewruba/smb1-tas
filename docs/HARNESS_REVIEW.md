@@ -35,6 +35,30 @@ missed event need coverage. This feature remains proposed, not implemented.
 For the current mechanism diagnostic, the canonical FCEUX donor prefix is the
 established starting history; the failed transplant is preserved separately.
 
+Two further E051 observations sharpen how to spend the next search budget:
+
+- **Evaluate a shared input prefix before its later variants.** The three
+  neutral waits first differ after frame 7853, but their original attempts all
+  die at 7697. The two jump variants likewise share the input prefix containing
+  death at 7689. Define a living, usable checkpoint before expanding the release
+  choices; V2's named continuation checkpoints already support this workflow.
+  A skipped child must be recorded as unexecuted, with the exact unmet gate.
+  This uses identical full input history and a stated experiment requirement;
+  it does not merge different histories based on RAM equality or rule out
+  experiments that deliberately use death.
+- **Keep original-attempt and post-death milestones distinct.** The transplant
+  reached a five-slot milestone after restarting near the first pipe, whereas
+  the needed state was near castle creation. Report the event's location and
+  whether a failure/area reset occurred earlier. For E051 the decisive objective
+  is five occupied slots at the star allocation, followed by a measured ending;
+  a five-slot count anywhere in the level is only a diagnostic.
+
+The next implementation order is bounded failure/event context, explicit
+attempt-context labels, then shared-prefix checkpoint scheduling where the
+existing continuation interface cannot express it. New timing searches still
+require source-supported mechanics and full continuation scoring. None of these
+proposed additions is represented as an implemented feature.
+
 ## Already implemented and verified
 
 The separate [V2 runner](HARNESS_V2.md) provides named first-match milestones,

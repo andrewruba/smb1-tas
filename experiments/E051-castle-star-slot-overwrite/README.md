@@ -139,6 +139,30 @@ share the same RAM through 7853, so merely waiting longer repeats the failure.
 This establishes the first controller-reachable five-slot waiting state, not
 the required five slots at castle allocation. The separately defined
 [retention pilot](donor-retention-pilot/README.md) adds exactly one 24-frame A
-pulse before the observed contact, with two fixed release times. It tests
-survival and replacement of older, poorly positioned Spinies. No timing saving,
-missing-flag handoff or new record has yet been demonstrated.
+pulse before the observed contact, with two fixed release times.
+
+Both retention histories also completed in pinned FCEUX from clean commit
+`1a82b10`: 19,600 frames, 5,066 RAM snapshots and 840 historical prefix pairs.
+The jump moves Mario upward into the stair Spiny: death begins at 7689, eight
+frames earlier than in the neutral waits. The intended later slot replacement
+never occurs in the original attempt. No pole/star loading or missing-flag
+handoff is observed before death.
+
+## Bounded conclusion and reopening condition
+
+The six changed histories produce no timing gain. E051 totals 68,438 emulated
+updates: 11,238 in the native calibration and 57,200 across six canonical
+FCEUX replays. The latter retain 13,598 RAM snapshots and verify 3,579 historical
+RAM pairs. [Results](results.csv) keep unmeasured timing fields blank.
+
+The useful finding is a controller-reachable five-slot waiting state and the
+source-positive missing-flag transition that it might eventually enable. The
+tested controls do not retain those slots through castle creation, and their
+long waits are not affordable R000 timing candidates. Reopen with a concrete
+survival/retention route or a cheaper late object source, then measure the
+complete ending. These bounded failures do not prove the mechanism impossible.
+
+The [harness review](../../docs/HARNESS_REVIEW.md) records the next testing
+improvements: bounded failure context, explicit attempt context and shared-input
+prefix gates. Original V2 tooling remains unchanged. R000 is still the sole
+promoted record, at 17,868 displayed frames.

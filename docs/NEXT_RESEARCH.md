@@ -14,9 +14,19 @@ ending routine without the normal slide. Reachable slot occupancy, the resulting
 contact height and a complete ending payoff still need evidence. Retained 8-2
 has three occupied ordinary slots at star creation, the closest baseline case.
 Independent source checks preserve the middle-height grab and find conditional
-timing margins of 32 frames in 4-1 and four in 8-2. Creating the five-slot state
-and completing the ending remain unverified. This is a source hypothesis, not
-an observed input setup or timing improvement.
+timing margins of 32 frames in 4-1 and four in 8-2. Canonical FCEUX waiting now
+does establish five ordinary occupied slots on 7624, but the new stair Spiny
+kills Mario before castle loading. A timed in-place jump makes contact eight
+frames earlier. The bounded families therefore supply a reproducible waiting
+state, not a missing-flag ending or timing improvement. A new survival/retention
+route and an affordable setup are still required; longer neutral waits alone
+repeat the observed failure.
+
+The requested [harness breakpoint review](HARNESS_REVIEW.md) now prioritizes
+automatic bounded failure context, clear original-attempt/post-death event
+labels, and evaluating shared input prefixes before their later variants.
+E051 provides concrete regression fixtures for each. The shared V2 runner and
+its historical evidence remain unchanged.
 
 [E050](../experiments/E050-eight-two-screen-edge/README.md) closes the ordinary
 8-2 screen-edge replacement within its stated scope. A loaded-star low wrap
