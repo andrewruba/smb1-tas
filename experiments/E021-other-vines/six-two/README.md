@@ -147,3 +147,23 @@ before the tall pipe; [high cloud placement](candidates/high-cloud-placement.fm2
 places atY31 and proceeds into the ordinary cloud area. These are bounded
 research selections, not improved full-run records. Root performs independent
 FCEUX validation and records its horizon separately.
+
+## Falling result and selected continuation plan
+
+The1298 falling entries completed with matching controls.54 variants reach
+X1500 and X1550 one frame earlier (42860/42880 versus42861/42881), then retain
+only0.125 pixel at42960: X1750.0 versus1749.875, same Y171/engine8. Floor landing
+is still42846. These leading entries have three distinct terminal RAM hashes;
+this is a screening classification, not equivalence of full emulator state.
+
+Commit a four-entry `continue` family before execution: same original parent,
+branch42813/end44400; inherited noop plus exact four-row sequences R/R/R/neutral,
+R/R/R/B, and R/R/RB/neutral at42814..42817, original suffix otherwise. These are
+`fall-r-r-r-n`, `fall-r-r-r-b`, and `fall-r-r-rb-n`, one retained representative
+of each observed leading RAM class. All movies preserve complete original-start
+prefixes; no RAM state is reconstructed. Cumulative2469/4096 entries. Score
+correct6-3 readiness against44322; the one-frame X crossing alone is not a gain.
+
+The summary's placement field now requires climbing state3, so a later falling
+sample atX1434 is not mislabeled as the placement event. In falling/continuation
+families the actual placement occurred in their fixed prefix at42812.

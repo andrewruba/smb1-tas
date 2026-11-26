@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 
 p=argparse.ArgumentParser()
-p.add_argument('family', choices=['contact', 'height', 'earlier', 'fall'])
+p.add_argument('family', choices=['contact', 'height', 'earlier', 'fall', 'continue'])
 p.add_argument('--out',type=Path,required=True)
 p.add_argument('--part',type=int,choices=[0,1])
 a=p.parse_args()
@@ -41,6 +41,12 @@ elif a.family == 'earlier':
                        {'frame':jump+3,'length':1,'buttons':'..D.....'}]
                 trials.append({'id':f'earlier-j{jump}-m{bits:02d}-{name}','edits':edits})
     c={'branch_frame':42805,'end_frame':42900,'trials':trials}
+elif a.family == 'continue':
+    masks={'r':'R.......','rb':'R.....B.','n':'........','b':'......B.'}
+    for names in [('r','r','r','n'),('r','r','r','b'),('r','r','rb','n')]:
+        trials.append({'id':'fall-'+'-'.join(names),'edits':[
+            {'frame':42814+i,'length':1,'buttons':masks[name]} for i,name in enumerate(names)]})
+    c={'branch_frame':42813,'end_frame':44400,'trials':trials}
 else:
     if a.part is None:p.error('fall requires --part 0 or 1')
     choices=[('r','R.......'),('rb','R.....B.'),('n','........'),

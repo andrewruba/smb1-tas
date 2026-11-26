@@ -1,7 +1,7 @@
 {
   "status": "native_screening",
-  "explicit_entries": 1167,
-  "distinct_explicit_movie_hashes": 1153,
+  "explicit_entries": 2465,
+  "distinct_explicit_movie_hashes": 2448,
   "runs": [
     {
       "family": "contact",
@@ -89,8 +89,66 @@
       "branch_ram_sha256": "ff3fa2435cf81777f974a2b6afeb04a88f761c395f653f51fae2628a2acc7cd5",
       "branch_screenshot_sha256": "1f3f3895d29bda23ce9bec5e8d56369dc918af29384f25b3d5a63c2639c8894c",
       "controls": "Restored baseline and inherited noop match direct baseline."
+    },
+    {
+      "family": "fall-a",
+      "manifest": {
+        "status": "complete",
+        "explicit_trials": 649,
+        "automatic_controls": 2,
+        "branch_frame": 42813,
+        "end_frame": 42960,
+        "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E021/reference/happylee-mars608-warpless-3728M.fm2",
+        "hashes": {
+          "movie": "a9a3403b639cd30bd06d721ebb44449555ac64f979d95b3ce1c77642bc4ba423",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "worker": "4003f820d04702b90725f60f1eb1bcf3741589b4dd34cc6453f90e6e66c399e6",
+          "driver": "6960ecf6c99dd31bf34919d06e5be03e5f9a509b39aa7f33debb4ad635d61a51",
+          "config": "5602393214df7229a440dd9d9266ad1fd3ce01f00912cc2b645ccfdbf02ed3b9"
+        },
+        "git": {
+          "commit": "45ebd3c4a2da8e68e2ffc21efb926303656f1d98",
+          "dirty": false
+        },
+        "results_sha256": "bab75947010c88e034c6616f94b98435b976ab75615bf5c70d99622f9b3c0311",
+        "trace_sha256": "e2686331b0302f9843ead110cc0a2edc511e8f927dd6de5c016be087dc4d4830"
+      },
+      "config_path": "local/experiments/E021/six-two-fall-a.json",
+      "branch_ram_sha256": "a93891d9785584182a9494a06b14db727ec24f2b56815d7f6d114dc20cf62e75",
+      "branch_screenshot_sha256": "20c8fd9ce3e9677f9f4b5b568b2945d3cbe78b1abafb3cd8595f0d03f5d4203c",
+      "controls": "Restored baseline and inherited noop match direct baseline."
+    },
+    {
+      "family": "fall-b",
+      "manifest": {
+        "status": "complete",
+        "explicit_trials": 649,
+        "automatic_controls": 2,
+        "branch_frame": 42813,
+        "end_frame": 42960,
+        "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E021/reference/happylee-mars608-warpless-3728M.fm2",
+        "hashes": {
+          "movie": "a9a3403b639cd30bd06d721ebb44449555ac64f979d95b3ce1c77642bc4ba423",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "worker": "4003f820d04702b90725f60f1eb1bcf3741589b4dd34cc6453f90e6e66c399e6",
+          "driver": "6960ecf6c99dd31bf34919d06e5be03e5f9a509b39aa7f33debb4ad635d61a51",
+          "config": "c2520ec5a866460b915b7e47ff8de3783ba8455ea0df090c3da698bded13627d"
+        },
+        "git": {
+          "commit": "45ebd3c4a2da8e68e2ffc21efb926303656f1d98",
+          "dirty": false
+        },
+        "results_sha256": "e680392b79b1faa1f4b25b7a80cfb872a383acb32149cc86c57df2c02b840714",
+        "trace_sha256": "c2ff05aed7758eeee523659734a7911f4b21385b822dc6f9acf15debbe4c4fd6"
+      },
+      "config_path": "local/experiments/E021/six-two-fall-b.json",
+      "branch_ram_sha256": "a93891d9785584182a9494a06b14db727ec24f2b56815d7f6d114dc20cf62e75",
+      "branch_screenshot_sha256": "20c8fd9ce3e9677f9f4b5b568b2945d3cbe78b1abafb3cd8595f0d03f5d4203c",
+      "controls": "Restored baseline and inherited noop match direct baseline."
     }
   ],
-  "summarizer_sha256": "459d81d1f20a46ff802fccf4097fe456eddb3dc8b135ec912259b1b981860a31",
+  "summarizer_sha256": "3cc998041d893e33580ebbbbe6d2fa58b6e03ebbb99f5333d2a30e6e04364c1b",
   "limitations": "Original-start native prefixes and full savestate controls; selected effects require independent FCEUX verification. Early X thresholds do not establish next-level or full-run gain."
 }

@@ -28,8 +28,9 @@ def main():
             for ident,group in itertools.groupby(csv.DictReader(f),key=lambda r:r['id']):
                 rs=list(group);seen.append(ident)
                 assert [int(r['frame']) for r in rs]==list(range(m['branch_frame']+1,m['end_frame']+1))
-                place=next((r for r in rs if r['world']=='5' and r['level']=='1' and r['facing']=='0' and r['x_page']=='5' and r['x']=='154'),None)
-                land=next((r for r in rs if place and int(r['frame'])>int(place['frame']) and r['state']=='0' and r['engine']=='8' and r['world']=='5' and r['level']=='1' and xpos(r)>1423),None)
+                place=next((r for r in rs if r['world']=='5' and r['level']=='1' and r['state']=='3' and r['facing']=='0' and r['x_page']=='5' and r['x']=='154'),None)
+                release_frame=int(place['frame']) if place else 42812 if family in ['fall-a','fall-b','continue'] else None
+                land=next((r for r in rs if release_frame is not None and int(r['frame'])>release_frame and r['state']=='0' and r['engine']=='8' and r['world']=='5' and r['level']=='1' and xpos(r)>1423),None)
                 auto=next((r for r in rs if r['engine']=='1'),None)
                 ready=next((r for r in rs if all(r[k]==v for k,v in dict(world='5',level='2',mode='1',task='3',engine='8',area_type='1',destination='45',entrance='6').items())),None)
                 rec=dict(family=family,id=ident,movie_sha256=m['hashes']['movie'] if ident=='baseline' else sha(d/'candidates'/f'{ident}.fm2'),placement_frame=place['frame'] if place else '',placement_y=place['y'] if place else '',landing_frame=land['frame'] if land else '',landing_x=xpos(land) if land else '',landing_y=land['y'] if land else '',autoclimb_frame=auto['frame'] if auto else '',first_6_3_ready=ready['frame'] if ready else '')
