@@ -106,3 +106,23 @@ python3 experiments/E027-object-discovery/run.py stomp --out local/experiments/E
 Root serializes independent FCEUX observations of selected outcomes. Small
 selected FM2s, compact evidence, exact hashes and bounded conclusions will be
 retained here. No changed-input trials have run at this definition stage.
+
+
+## Initial pilot observations
+
+All147 entries completed with six separate automatic direct/restored controls.
+The initial families produce no greater-than2.5-pixel horizontal step during
+normal active play and no qualified route improvement.1-2 lift variants change
+supported duration and landing height; the closest changed endpoint at3540 is
+1.3125 pixels behind R000. Long left-braked variants retain or regain lift support.
+The8-4 platform applies actual−1-pixel carry while moving left, but unadapted
+riders lose contact within12 frames; later below-screen Y values are failures,
+not useful far positions. The no-op already enters room loading by the horizon,
+so raw terminal X comparisons across that transition are not meaningful.
+
+The paired-Koopa pulses mostly preserve both stomps. A capped Right pulse changes
+fractional force while initial motion stays identical; later ground/fall phase
+at8227 changes, and grounded input at8228 can clamp speed to24 instead of retaining
+40. This is a measured state sensitivity and a loss, not a newly faster stomp.
+The [boundary supplement](BOUNDARIES.md) uses42 remaining initial entries for
+long support and moving-platform phase, before any conditional continuation.
