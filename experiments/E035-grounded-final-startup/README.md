@@ -56,10 +56,50 @@ The per-frame observer, if used, will replay unchanged completed job inputs
 with full-state restore and baseline repeat controls. It is observational,
 not another input family. Keep bulk output and movies ignored in the local
 experiment directory; retain only compact evidence and selected complete FM2s.
-Experiment branch: `codex/E032-goal-route-gains`. Definition commit is recorded
-in the harness run manifest. No search has yet run.
+Experiment branch: `codex/E032-goal-route-gains`. The definition was committed
+as `b652b42`; the native run manifest records that clean source state.
 
 ## Results and conclusion
 
-Pending. Intermediate motion, actual finish and independent verification are
-separate measurements. No record has been promoted.
+The254 entries export247 distinct movies (246 changed histories). No changed
+policy is ahead at any measured prefix frame17590–17626. At17626 the best
+changed case is `lr-rb-s17602-j17614`, trailing5.8125px with speed37 rather
+than40. It is still airborne atY118; R000 is grounded atY176. None of the253
+changed entries reaches the internal axe by17950 with inherited later inputs.
+The explicit no-op and automatic baseline both reach17867. This is a bounded
+continuation result; absence of the target is not a claim that every route died.
+
+The steady grounded policy initially matches R000's integer steps through17594,
+then falls behind. LR17590 followed by RB17591 yields raw speed2, exactly as
+the airborne parent does; doubled friction alone does not guarantee a different
+integer carry. At17601 it reaches speed11, whereas R000 did so at17599. The
+best alternating policy gains some later acceleration back but does not recover
+the prefix deficit. There is no positive position state to justify the reserved
+repair budget, and no extra position writer in the proposed final-room policy.
+
+Original-start pinned FCEUX independently replays the selected movie through
+17626. The complete2048-byte branch RAM matches native; all37 subsequent frames
+match all52 watched movement, camera, controller and timer fields. Instruction
+hooks record the physics/animation/skid/friction/movement paths. This verifies
+the diagnostic state, not a full-run completion. No new full finish check is
+needed for a slower diagnostic with no native axe target.
+
+Retained [grounded-best.fm2](candidates/grounded-best.fm2), SHA-256
+`47ed8f02e8a84f56995415440009bcccc16339809a28bb06036203c30629ab47`,
+is an unsuccessful diagnostic. [Screening](evidence/screening.csv),
+[checkpoints](evidence/checkpoints.csv) and [summary](evidence/summary.json)
+retain exact counts, hashes and the numerical limits. Bulk native, observer
+and FCEUX output is local-only under `local/experiments/E035/`.
+
+```sh
+python3 experiments/E035-grounded-final-startup/observe.py --run local/experiments/E035/ground-001 --out local/experiments/E035/observe-ground-NEW
+python3 experiments/E035-grounded-final-startup/verify.py --movie experiments/E035-grounded-final-startup/candidates/grounded-best.fm2 --out local/experiments/E035/fceux-ground-NEW --start 17589 --end 17626
+python3 experiments/E035-grounded-final-startup/catalog.py
+```
+
+The catalog checks exact regenerated definitions and exported movie hashes,
+native/observer terminal RAM, branch restoration, all watched FCEUX fields and
+deterministic compact evidence. Read-only re-observations are counted separately
+from changed input entries. This closes the specified grounded pulse family,
+not all startup strategies. The first room's stepped entrance is distinct and
+is tested separately in E034. No record has been promoted; R000 remains17868.

@@ -1,0 +1,31 @@
+{
+  "experiment": "E035",
+  "entries": 254,
+  "unique_movies": 247,
+  "changed_unique_movies": 246,
+  "unchanged_observational_replays": 254,
+  "automatic_observer_controls": 2,
+  "positive_prefixes": 0,
+  "positive_17626": 0,
+  "explicit_axe_ties": 1,
+  "changed_axe_targets": 0,
+  "selected": "lr-rb-s17602-j17614",
+  "selected_movie_sha256": "47ed8f02e8a84f56995415440009bcccc16339809a28bb06036203c30629ab47",
+  "selected_lead_17626_px": -5.8125,
+  "native_horizon": 17950,
+  "fceux_branch_full_ram_match": true,
+  "fceux_after_frames": 37,
+  "fceux_matched_fields": 52,
+  "definition_commit": "b652b4238ca5f3c800e0469338f2b0332d2c8b43",
+  "native_source_dirty": false,
+  "sources": {
+    "local/experiments/E035/ground-001/run.json": "e351c902b29c1498d85453c59f83abc3a460c19bf60f611a60770e3448fad3ce",
+    "local/experiments/E035/ground-001/results.csv": "8dcdf4f3f7bff9e664ba699d7469670fdfb71ee629ecfc04a6baf6255b7985a1",
+    "local/experiments/E035/observe-ground-001/observation.json": "f4096fca7d1e47e3fec6775bdef9753da64e1b9c0c9dab33ad48a47485259617",
+    "local/experiments/E035/observe-ground-001/checkpoints.csv": "dbd1a9d06266fac09f002408301572b45c8ce56b144b21cf0e3f53e999b73ac9",
+    "local/experiments/E035/fceux-ground-001/validation.json": "544c7769c5025550e7d89a0247e82f6adaf9e2ffc4b991f64e6cbabed790ab7e",
+    "local/experiments/E035/fceux-ground-001/trace.csv": "945d14c6fc3832c261b0b676d4aba81b59caefb74fcf0d531dc00e771f233462",
+    "local/experiments/E035/fceux-ground-001/hooks.csv": "83476a0986003ad635f2dbaafddc4fad8d06b7486be0b526f95eb17a3ea31e98"
+  },
+  "conclusion": "No lead or earlier axe in this finite family; selected FCEUX replay verifies the acceleration deficit, not full completion or global optimality."
+}
