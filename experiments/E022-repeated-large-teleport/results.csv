@@ -1,1 +1,6 @@
 attempt_id,recorded_at,baseline_record,candidate_path,search_commit,parameters,local_frames_saved,next_section_frames_saved,full_run_frames_saved,finish_event,verification,notes
+initial-held-and-pulsed,2026-11-25,R000,,7f25dff,2 parents; 209 entries each; 512 frames,,,,,native full-state restore and baseline checks,418 entries; nine repeat large placements; all correct next frame; no ending contact
+repeated-far,2026-11-25,R000,candidates/repeated-far.fm2,7f25dff,facing3 parent; LR1/RA32 periodic,,,,,original-start pinned FCEUX through 8011,Additional X7423 placement7553; clamp to951 at7554; no camera step or ending
+camera-step,2026-11-25,R000,candidates/camera-step.fm2,7f25dff,facing3 parent; LR4/RA16 periodic,,,,,original-start pinned FCEUX through 8011,Additional X2954 placement7580; camera951 to953 then clamp to953 at7581; 2 pixels of camera state; no timing saving claimed
+held-lr,2026-11-25,R000,candidates/held-lr.fm2,7f25dff,LR held 512 frames after7499,,,,,original-start pinned FCEUX through 8011,Initial large placement corrects next frame; held LR does not repeat placement
+camera-repeat-round-1,2026-11-25,R000,,4d67594,branch7581; 209 entries; end8093,,,,,native full-state restore and baseline checks,No new large placement after prior 2-pixel camera step; stops defined greedy extension after1 of4 rounds

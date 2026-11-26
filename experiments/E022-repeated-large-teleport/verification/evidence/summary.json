@@ -1,0 +1,697 @@
+{
+  "cases": {
+    "camera-step": {
+      "manifest": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E022-repeated-large-teleport/candidates/camera-step.fm2",
+        "start_frame": 7495,
+        "end_frame": 8011,
+        "hashes": {
+          "movie": "848b6eb01c9b82a91be6a8d3ddd270cd445fca915f21484b99b0d9d61ce94e98",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "8caab51576ce0586d8861ca7657651db0211908a228def7eeae7e2a38c1a380c",
+          "driver": "8d6eaee0cc2b52247bf771ce74cd288540f1dab7c117e172a5f2e5a6e96b8dd7"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E022-repeated-large-teleport/candidates/camera-step.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E022-repeated-large-teleport/verification/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "capture_all": false,
+        "playback": "original reset/power; no savestate; movie inputs unchanged",
+        "added_hooks": {
+          "scroll_entry": "0xAF93",
+          "bg_collision": "0xDC64"
+        },
+        "trace_sha256": "4d9a253a198e7d07fecdc860a0bbe107072a4b10fc941d7ada92b850a91bc70c",
+        "internal_victory": null,
+        "hooks_sha256": "a978d12bd82bfebc0ce7b351064aeaaef05035e44e42134700234ddd3f04e915",
+        "screenshots_sha256": {
+          "frame-8011.png": "8e49c0d8776150d3a3b97216736819496d45fe105439b0dabf59b227135d7ff0",
+          "frame-7495.png": "0cd3adedf40b038e990d942c95d70ba88316861dfd3c6c2c24f38875a2cef674"
+        }
+      },
+      "native_trial": "pulse-4-gap-16-jump",
+      "common_fields": [
+        [
+          "world",
+          "world"
+        ],
+        [
+          "level",
+          "level"
+        ],
+        [
+          "mode",
+          "mode"
+        ],
+        [
+          "task",
+          "task"
+        ],
+        [
+          "engine",
+          "engine"
+        ],
+        [
+          "state",
+          "state"
+        ],
+        [
+          "area_type",
+          "area_type"
+        ],
+        [
+          "area_pointer",
+          "destination"
+        ],
+        [
+          "entrance_page",
+          "entrance"
+        ],
+        [
+          "x_page",
+          "x_page"
+        ],
+        [
+          "x",
+          "x"
+        ],
+        [
+          "x_sub",
+          "x_sub"
+        ],
+        [
+          "x_speed",
+          "speed"
+        ],
+        [
+          "x_force",
+          "force"
+        ],
+        [
+          "facing",
+          "facing"
+        ],
+        [
+          "moving",
+          "moving"
+        ],
+        [
+          "y",
+          "y"
+        ],
+        [
+          "y_high",
+          "y_high"
+        ],
+        [
+          "y_speed",
+          "y_speed"
+        ],
+        [
+          "collision",
+          "collision"
+        ],
+        [
+          "side_timer",
+          "side_timer"
+        ],
+        [
+          "camera_page",
+          "camera_page"
+        ],
+        [
+          "camera_x",
+          "camera_x"
+        ],
+        [
+          "scroll",
+          "player_scroll"
+        ],
+        [
+          "scroll_amount",
+          "scroll_amount"
+        ],
+        [
+          "saved_pad",
+          "saved_pad"
+        ],
+        [
+          "interval",
+          "interval"
+        ],
+        [
+          "pause",
+          "pause"
+        ],
+        [
+          "frame_counter",
+          "frame_counter"
+        ],
+        [
+          "vine_count",
+          "vine_count"
+        ],
+        [
+          "vine_height",
+          "vine_height"
+        ],
+        [
+          "right_page",
+          "screen_right_page"
+        ],
+        [
+          "climb_timer",
+          "climb_timer"
+        ],
+        [
+          "current_page",
+          "current_page"
+        ],
+        [
+          "area_offset",
+          "area_offset"
+        ],
+        [
+          "enemy_offset",
+          "enemy_offset"
+        ],
+        [
+          "area_parser_task",
+          "area_parser_task"
+        ],
+        [
+          "scroll_lock",
+          "scroll_lock"
+        ],
+        [
+          "bb_0574",
+          "bb_0574"
+        ],
+        [
+          "bb_0584",
+          "bb_0584"
+        ],
+        [
+          "bb_0594",
+          "bb_0594"
+        ]
+      ],
+      "matching_frames": 512,
+      "flag_or_axe_hook_count": 0
+    },
+    "repeated-far": {
+      "manifest": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E022-repeated-large-teleport/candidates/repeated-far.fm2",
+        "start_frame": 7495,
+        "end_frame": 8011,
+        "hashes": {
+          "movie": "43a9aa1a0c22e0539a79fd6cba2f737da748fafdc34f796e31b8ab2d00c428ef",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "8caab51576ce0586d8861ca7657651db0211908a228def7eeae7e2a38c1a380c",
+          "driver": "8d6eaee0cc2b52247bf771ce74cd288540f1dab7c117e172a5f2e5a6e96b8dd7"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E022-repeated-large-teleport/candidates/repeated-far.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E022-repeated-large-teleport/verification/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "capture_all": false,
+        "playback": "original reset/power; no savestate; movie inputs unchanged",
+        "added_hooks": {
+          "scroll_entry": "0xAF93",
+          "bg_collision": "0xDC64"
+        },
+        "trace_sha256": "c99aa360bd50ce554db414c11e5a3bcf9214ebd4ea62349b0856d3db1db6966f",
+        "internal_victory": null,
+        "hooks_sha256": "af2470642a468b70f4054ba7c97f5afdc3720493d50ef9a65beb8b8e90a2c26b",
+        "screenshots_sha256": {
+          "frame-8011.png": "8e49c0d8776150d3a3b97216736819496d45fe105439b0dabf59b227135d7ff0",
+          "frame-7495.png": "0cd3adedf40b038e990d942c95d70ba88316861dfd3c6c2c24f38875a2cef674"
+        }
+      },
+      "native_trial": "pulse-1-gap-32-jump",
+      "common_fields": [
+        [
+          "world",
+          "world"
+        ],
+        [
+          "level",
+          "level"
+        ],
+        [
+          "mode",
+          "mode"
+        ],
+        [
+          "task",
+          "task"
+        ],
+        [
+          "engine",
+          "engine"
+        ],
+        [
+          "state",
+          "state"
+        ],
+        [
+          "area_type",
+          "area_type"
+        ],
+        [
+          "area_pointer",
+          "destination"
+        ],
+        [
+          "entrance_page",
+          "entrance"
+        ],
+        [
+          "x_page",
+          "x_page"
+        ],
+        [
+          "x",
+          "x"
+        ],
+        [
+          "x_sub",
+          "x_sub"
+        ],
+        [
+          "x_speed",
+          "speed"
+        ],
+        [
+          "x_force",
+          "force"
+        ],
+        [
+          "facing",
+          "facing"
+        ],
+        [
+          "moving",
+          "moving"
+        ],
+        [
+          "y",
+          "y"
+        ],
+        [
+          "y_high",
+          "y_high"
+        ],
+        [
+          "y_speed",
+          "y_speed"
+        ],
+        [
+          "collision",
+          "collision"
+        ],
+        [
+          "side_timer",
+          "side_timer"
+        ],
+        [
+          "camera_page",
+          "camera_page"
+        ],
+        [
+          "camera_x",
+          "camera_x"
+        ],
+        [
+          "scroll",
+          "player_scroll"
+        ],
+        [
+          "scroll_amount",
+          "scroll_amount"
+        ],
+        [
+          "saved_pad",
+          "saved_pad"
+        ],
+        [
+          "interval",
+          "interval"
+        ],
+        [
+          "pause",
+          "pause"
+        ],
+        [
+          "frame_counter",
+          "frame_counter"
+        ],
+        [
+          "vine_count",
+          "vine_count"
+        ],
+        [
+          "vine_height",
+          "vine_height"
+        ],
+        [
+          "right_page",
+          "screen_right_page"
+        ],
+        [
+          "climb_timer",
+          "climb_timer"
+        ],
+        [
+          "current_page",
+          "current_page"
+        ],
+        [
+          "area_offset",
+          "area_offset"
+        ],
+        [
+          "enemy_offset",
+          "enemy_offset"
+        ],
+        [
+          "area_parser_task",
+          "area_parser_task"
+        ],
+        [
+          "scroll_lock",
+          "scroll_lock"
+        ],
+        [
+          "bb_0574",
+          "bb_0574"
+        ],
+        [
+          "bb_0584",
+          "bb_0584"
+        ],
+        [
+          "bb_0594",
+          "bb_0594"
+        ]
+      ],
+      "matching_frames": 512,
+      "flag_or_axe_hook_count": 0
+    },
+    "held-lr": {
+      "manifest": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E022-repeated-large-teleport/candidates/held-lr.fm2",
+        "start_frame": 7495,
+        "end_frame": 8011,
+        "hashes": {
+          "movie": "6cfb4fe6659db22f721631f3e241309846bb6054123ad7a238a31ed1d7598d36",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "8caab51576ce0586d8861ca7657651db0211908a228def7eeae7e2a38c1a380c",
+          "driver": "8d6eaee0cc2b52247bf771ce74cd288540f1dab7c117e172a5f2e5a6e96b8dd7"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E022-repeated-large-teleport/candidates/held-lr.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E022-repeated-large-teleport/verification/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "capture_all": false,
+        "playback": "original reset/power; no savestate; movie inputs unchanged",
+        "added_hooks": {
+          "scroll_entry": "0xAF93",
+          "bg_collision": "0xDC64"
+        },
+        "trace_sha256": "3cde46652340d04ed13d7db68810dac1a1ffb8d4710d4223e362d861c6db982e",
+        "internal_victory": null,
+        "hooks_sha256": "3011c2655817867571657d3bba071976eb8cb3e94db9e10b27a2731077d0a271",
+        "screenshots_sha256": {
+          "frame-8011.png": "8e49c0d8776150d3a3b97216736819496d45fe105439b0dabf59b227135d7ff0",
+          "frame-7495.png": "0cd3adedf40b038e990d942c95d70ba88316861dfd3c6c2c24f38875a2cef674"
+        }
+      },
+      "native_trial": "hold-03",
+      "common_fields": [
+        [
+          "world",
+          "world"
+        ],
+        [
+          "level",
+          "level"
+        ],
+        [
+          "mode",
+          "mode"
+        ],
+        [
+          "task",
+          "task"
+        ],
+        [
+          "engine",
+          "engine"
+        ],
+        [
+          "state",
+          "state"
+        ],
+        [
+          "area_type",
+          "area_type"
+        ],
+        [
+          "area_pointer",
+          "destination"
+        ],
+        [
+          "entrance_page",
+          "entrance"
+        ],
+        [
+          "x_page",
+          "x_page"
+        ],
+        [
+          "x",
+          "x"
+        ],
+        [
+          "x_sub",
+          "x_sub"
+        ],
+        [
+          "x_speed",
+          "speed"
+        ],
+        [
+          "x_force",
+          "force"
+        ],
+        [
+          "facing",
+          "facing"
+        ],
+        [
+          "moving",
+          "moving"
+        ],
+        [
+          "y",
+          "y"
+        ],
+        [
+          "y_high",
+          "y_high"
+        ],
+        [
+          "y_speed",
+          "y_speed"
+        ],
+        [
+          "collision",
+          "collision"
+        ],
+        [
+          "side_timer",
+          "side_timer"
+        ],
+        [
+          "camera_page",
+          "camera_page"
+        ],
+        [
+          "camera_x",
+          "camera_x"
+        ],
+        [
+          "scroll",
+          "player_scroll"
+        ],
+        [
+          "scroll_amount",
+          "scroll_amount"
+        ],
+        [
+          "saved_pad",
+          "saved_pad"
+        ],
+        [
+          "interval",
+          "interval"
+        ],
+        [
+          "pause",
+          "pause"
+        ],
+        [
+          "frame_counter",
+          "frame_counter"
+        ],
+        [
+          "vine_count",
+          "vine_count"
+        ],
+        [
+          "vine_height",
+          "vine_height"
+        ],
+        [
+          "right_page",
+          "screen_right_page"
+        ],
+        [
+          "climb_timer",
+          "climb_timer"
+        ],
+        [
+          "current_page",
+          "current_page"
+        ],
+        [
+          "area_offset",
+          "area_offset"
+        ],
+        [
+          "enemy_offset",
+          "enemy_offset"
+        ],
+        [
+          "area_parser_task",
+          "area_parser_task"
+        ],
+        [
+          "scroll_lock",
+          "scroll_lock"
+        ],
+        [
+          "bb_0574",
+          "bb_0574"
+        ],
+        [
+          "bb_0584",
+          "bb_0584"
+        ],
+        [
+          "bb_0594",
+          "bb_0594"
+        ]
+      ],
+      "matching_frames": 512,
+      "flag_or_axe_hook_count": 0
+    }
+  },
+  "matching_frames_total": 1536,
+  "failed_launch": {
+    "status": "failed",
+    "movie": "/Users/andrewruba/code/smb1-tas/experiments/E022-repeated-large-teleport/candidates/camera-step.fm2",
+    "start_frame": 7495,
+    "end_frame": 8011,
+    "hashes": {
+      "movie": "848b6eb01c9b82a91be6a8d3ddd270cd445fca915f21484b99b0d9d61ce94e98",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "worker": "8caab51576ce0586d8861ca7657651db0211908a228def7eeae7e2a38c1a380c",
+      "driver": "8d6eaee0cc2b52247bf771ce74cd288540f1dab7c117e172a5f2e5a6e96b8dd7"
+    },
+    "command": [
+      "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+      "--sound",
+      "0",
+      "--pal",
+      "0",
+      "--newppu",
+      "0",
+      "--no-config",
+      "1",
+      "--playmov",
+      "/Users/andrewruba/code/smb1-tas/experiments/E022-repeated-large-teleport/candidates/camera-step.fm2",
+      "--loadlua",
+      "/Users/andrewruba/code/smb1-tas/experiments/E022-repeated-large-teleport/verification/trace.lua",
+      "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+    ],
+    "settings": {
+      "PAL": 0,
+      "NewPPU": 0
+    },
+    "capture_all": false,
+    "playback": "original reset/power; no savestate; movie inputs unchanged",
+    "added_hooks": {
+      "scroll_entry": "0xAF93",
+      "bg_collision": "0xDC64"
+    },
+    "error": "Command '['/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux', '--sound', '0', '--pal', '0', '--newppu', '0', '--no-config', '1', '--playmov', '/Users/andrewruba/code/smb1-tas/experiments/E022-repeated-large-teleport/candidates/camera-step.fm2', '--loadlua', '/Users/andrewruba/code/smb1-tas/experiments/E022-repeated-large-teleport/verification/trace.lua', '/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes']' returned non-zero exit status 255."
+  },
+  "scope": "Three original-start section replays, not complete-run timing. Initial large placement, repeated placement and two-pixel camera correction verified; no ending contact in logged windows."
+}
