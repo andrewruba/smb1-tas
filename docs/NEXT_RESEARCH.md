@@ -115,6 +115,16 @@ explicitly; its 45 tests pass and 1292 historical rows retain all previous value
 The next phase experiment needs a specific contact where altered parity improves
 a scored continuation, rather than extending the failed suffix without a mechanism.
 
+[E049](../experiments/E049-enemy-assisted-endings/README.md) checks two distinct
+ways to supply a better flag contact. The late 8-1 ground Koopas cannot cross
+the second pipe through ordinary kicks; even granted delayed spawning, their
+last possible bounce is at least 132 full-speed updates from the shaft, versus
+at most 35 rising updates. In 4-1, ordinary shrinking does not remove the
+descending foot obstruction, and the retained approach has no damaging enemy
+at the flag. These source/retained-state checks add zero gameplay histories.
+They leave a demonstrated new enemy transport or powered collision pose as
+the necessary reopening evidence, rather than just a larger timing grid.
+
 A newly located [August 2026 submission by Destroyer3886](https://tasvideos.org/10643S)
 reports a controller-played full flagpole glitch in 1-1 as part of an 8:05.750
 "No Walk to Castle" route. Its explanation uses an enemy bounce or an approach

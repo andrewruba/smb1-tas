@@ -1,5 +1,35 @@
 # E049 — prerequisites for enemy-assisted flag endings
 
+## Completed source/evidence audit
+
+Neither proposed ordinary setup supplies a justified input pilot:
+
+- **8-1:** Kicking the late Koopas cannot lift them over the pipes. Even granting
+  delayed group spawning and passage through the first pipe, the second pipe
+  leaves more than 328 pixels from the last possible bounce to the shaft. That
+  takes at least 132 full-speed updates, versus at most 35 rising updates for
+  the generously modeled ordinary bounce. The inventory and bounds are in
+  [the retained-state audit](prerequisite-review/README.md) and
+  [source review](source-review/shell-flag-prerequisites.md).
+- **4-1:** Shrinking changes neither Y nor the obstructed foot/lower-side probes.
+  Granting injury at the measured descending Y166 contact still returns through
+  foot impedance before flag attachment. The actual route also has no damaging
+  enemy near the flag. A powered route with a different pose remains untested;
+  see [the damage audit](damage-source-review/README.md).
+
+No emulator or new input history ran. The review checks 14 source/evidence
+hashes, 1062 retained damage-state values, 22 enemy spans, 15 transitions and
+55 loaded terrain columns. Recheck without emulating:
+
+```sh
+python3 experiments/E049-enemy-assisted-endings/check_evidence.py
+```
+
+These are bounded prerequisite findings, not proof that all enemy or damage
+routes are impossible. Reopen with a usable enemy beyond the second pipe,
+a demonstrated enemy-launch operation, or a concrete powered collision pose.
+There is no timing gain or record promotion from this audit.
+
 ## Hypothesis and scoring
 
 An enemy bounce or damage-related contact might supply the rising flag-shaft

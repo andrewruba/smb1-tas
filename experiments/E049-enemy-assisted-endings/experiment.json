@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "E049",
   "title": "Audit enemy-assisted flag-ending prerequisites",
-  "status": "active",
+  "status": "completed",
   "baseline_record": "R000",
   "created_at": "2026-11-26",
-  "summary": "Read-only prerequisite audit of late 8-1 enemy preservation/spawn timing and a distinct 4-1 damage-assisted flag contact. Require source-backed geometry and full setup cost before a finite controller-input pilot. No new emulator runs, input histories or timing saving.",
+  "summary": "Source and retained-state audit finds no ordinary late-Koopa flag assist in 8-1: the second pipe leaves at least 132 updates to the shaft versus at most 35 rising bounce updates. In 4-1, shrinking preserves the foot obstruction and baseline has no enemy at the flag. Validated 14 hashes, 1062 state values, 22 enemy spans and 55 terrain columns. Zero new gameplay histories or timing gain; distinct transport/contact mechanisms remain open.",
   "record_ids": []
 }
