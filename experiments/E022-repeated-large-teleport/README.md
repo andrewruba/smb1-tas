@@ -72,3 +72,36 @@ python3 experiments/E021-other-vines/native/run.py --config local/experiments/E0
 Keep bulk traces, generated trial movies, savestates and video in ignored
 `local/experiments/E022/`. Retain selected movies, compact evidence and bounded
 conclusions here. No trial has run at this initial plan stage.
+
+## First results and bounded camera-repeat extension, before execution
+
+The418 initial entries completed with direct/restored checks. All correct the
+initial large placement on the first active frame. Nine periodic entries later
+produce one additional large placement each; all correct again on the following
+frame. None reaches a flag/axe ending within its512-frame horizon.
+
+The two `pulse-4-gap-16-jump` cases reattach with positive saved scroll2, change
+facing1 to0, and scroll the camera951→953 on the correction frame. This is a
+measured2-pixel camera step, not sustained distant travel. For the facing3 parent,
+the additional placement occurs at7580 (X2954), with correction at7581 (X953).
+The other seven repeat entries use facing3 and gain no camera at the correction.
+
+Extend from `local/experiments/E022/facing3-001/candidates/pulse-4-gap-16-jump.fm2`,
+SHA256 `848b6eb01c9b82a91be6a8d3ddd270cd445fca915f21484b99b0d9d61ce94e98`,
+branch7581 (camera953, X953, Y48). Reuse the exact209-entry family for512 frames
+from this new state, including inherited noop. At most four sequential rounds
+(836 explicit entries) may run. After each round, consider every new large
+placement (player page>8 in world3/level1/area_type2/engine8) followed by a
+next-frame correction to camera-left in that same area, with y_high1 and
+engine8. Choose the candidate whose correction has the greatest camera X,
+breaking ties by earliest correction frame then trial ID. Continue only if
+that camera exceeds the branch camera; otherwise stop. Next branch consumes
+that correction frame, with the selected complete exported FM2 as parent.
+Recheck/pin its hash in the round catalog before the next run. This is a greedy
+bounded camera-repeat experiment, not an exhaustive reattachment search.
+
+The four-round ceiling is1254 entries including the initial418. Compare actual
+large-contact and correction frames; later ordinary rightward camera movement
+does not count as teleport-driven camera gain. Use the same unchanged native
+worker and original-start FCEUX for selected repeated placements. The exact
+generator accepts `camera-step --branch FRAME` for these rounds.

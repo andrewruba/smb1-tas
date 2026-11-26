@@ -11,8 +11,8 @@ RECOVERY = {
 }
 
 
-def build(parent):
-    branch = BRANCHES[parent]
+def build(parent, branch=None):
+    branch = BRANCHES[parent] if branch is None else branch
     end = branch + 512
     trials = [{"id": "inherited-noop", "edits": []}]
     for bits in range(64):
@@ -39,10 +39,13 @@ def build(parent):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("parent", choices=BRANCHES)
+    parser.add_argument("parent", choices=[*BRANCHES, "camera-step"])
+    parser.add_argument("--branch", type=int)
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
-    config = build(args.parent)
+    if (args.parent == "camera-step") != (args.branch is not None):
+        parser.error("--branch is required only for camera-step")
+    config = build(args.parent, args.branch)
     args.out.parent.mkdir(parents=True, exist_ok=True)
     with args.out.open("x") as output:
         output.write(json.dumps(config, indent=2) + "\n")
