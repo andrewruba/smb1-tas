@@ -1,0 +1,413 @@
+{
+  "experiment": "E025",
+  "scope": "Four separately committed final-grounded-brake probes; earlier28 evidence is immutable.",
+  "explicit_entries": 4,
+  "changed_entries": 3,
+  "parent_identical_entries": 1,
+  "harness_automatic_controls": 2,
+  "native_observation_rows": 205,
+  "fceux_diagnostics": 1,
+  "matching_native_frames": 41,
+  "common_fields": [
+    "world",
+    "level",
+    "mode",
+    "task",
+    "engine",
+    "state",
+    "x_page",
+    "x",
+    "x_sub",
+    "speed",
+    "force",
+    "y",
+    "y_high",
+    "y_speed",
+    "facing",
+    "moving",
+    "camera_page",
+    "camera_x",
+    "scroll",
+    "side_timer",
+    "collision",
+    "pointer",
+    "entrance",
+    "area_type",
+    "warp_control",
+    "interval",
+    "saved_pad",
+    "previous_ab"
+  ],
+  "original_start_branch_full_ram_equal": true,
+  "terminal_full_ram_equal": true,
+  "plan_sha256": "377ec0e669d30f128ea5de4821182ea8612d0306b25666bff4eae970b32e61a7",
+  "manifest": {
+    "status": "complete",
+    "started_at": "2026-11-26T04:43:57.172754+00:00",
+    "input_policy": "unrestricted_opposite_directions_allowed",
+    "hashes_sha256": {
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "movie": "d813704d3a11cb7390bf602802cd8e031aa4c0f646188796a4c1d7f54eb1215d",
+      "config": "037beafe85b168e498d38aa63d09f2c422eaf09fa83feb933f83241be18a86ba",
+      "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+      "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+      "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+    },
+    "source": {
+      "commit": "285921920c4cebe87fa5bbac1ec184d9fb1a9d3f",
+      "dirty": true
+    },
+    "config": {
+      "branch_frame": 7624,
+      "end_frame": 7665,
+      "trials": [
+        {
+          "id": "inherited-noop",
+          "edits": []
+        },
+        {
+          "id": "lastground-lr7628-g1",
+          "edits": [
+            {
+              "frame": 7625,
+              "length": 3,
+              "buttons": "R.....B."
+            },
+            {
+              "frame": 7628,
+              "length": 1,
+              "buttons": "RL......"
+            },
+            {
+              "frame": 7629,
+              "length": 37,
+              "buttons": ".L......"
+            }
+          ]
+        },
+        {
+          "id": "lastground-lr7628-g2",
+          "edits": [
+            {
+              "frame": 7625,
+              "length": 3,
+              "buttons": "R.....B."
+            },
+            {
+              "frame": 7628,
+              "length": 1,
+              "buttons": "RL......"
+            },
+            {
+              "frame": 7629,
+              "length": 1,
+              "buttons": "........"
+            },
+            {
+              "frame": 7630,
+              "length": 36,
+              "buttons": ".L......"
+            }
+          ]
+        },
+        {
+          "id": "lastground-lr7628-g3",
+          "edits": [
+            {
+              "frame": 7625,
+              "length": 3,
+              "buttons": "R.....B."
+            },
+            {
+              "frame": 7628,
+              "length": 1,
+              "buttons": "RL......"
+            },
+            {
+              "frame": 7629,
+              "length": 2,
+              "buttons": "........"
+            },
+            {
+              "frame": 7631,
+              "length": 35,
+              "buttons": ".L......"
+            }
+          ]
+        }
+      ],
+      "target": {
+        "0x075f": 7,
+        "0x075c": 0,
+        "0x0770": 1,
+        "0x0772": 3,
+        "0x000e": 8,
+        "0x074e": 1,
+        "0x0750": 48,
+        "0x0751": 0
+      }
+    },
+    "movie": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-retimed.fm2",
+    "rom": "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes",
+    "runner": "/Users/andrewruba/code/smb1-tas/external/nesl/build/nesl",
+    "note": "Uncalibrated headless observations and candidates, not verified timing improvements.",
+    "candidate_sha256": {
+      "inherited-noop.fm2": "d813704d3a11cb7390bf602802cd8e031aa4c0f646188796a4c1d7f54eb1215d",
+      "lastground-lr7628-g1.fm2": "334edf8ae6ecfee59bad7692bd60149832f3afe32630c563195244750b571db2",
+      "lastground-lr7628-g2.fm2": "2065de23b1b4d7e1cb0850a8266c64934a4f6fecf972e91334516f86dcf3836f",
+      "lastground-lr7628-g3.fm2": "8928903bd95b63371d58338ddb542817e0abac542343749dad35e0c6218667d4"
+    },
+    "finished_at": "2026-11-26T04:43:57.498373+00:00",
+    "wall_seconds": 0.288452
+  },
+  "manifest_sha256": "15990ac8c380543778a6e9a5af8983c6d622e76a4f9b5522dcf9979e3cfdd362",
+  "observation": {
+    "status": "complete",
+    "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E025/roof-supplement-001",
+    "source_run_sha256": "15990ac8c380543778a6e9a5af8983c6d622e76a4f9b5522dcf9979e3cfdd362",
+    "job_sha256": "6941be282cfd4873080de3dac28090d6982e0397d619099080cc5ed9fa1bc6e1",
+    "driver_sha256": "cc33df602e45bcf44d31a8d07bf834e114cda44184da238f78d0ebf093e2fbaa",
+    "worker_sha256": "4e5e8d5b0802765ef212b6bca5904862827b9e3ec0b4edb60c5849de9fdc4306",
+    "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+    "end_frame": 7665,
+    "outputs_sha256": {
+      "summary.csv": "35b6d3755acc68da3332ed026732c6a60adf9d6b15206da8942529e4fadf8658",
+      "checkpoints.csv": "d75534ead7107ffe621eb7389801195805fff468aaeb2269d6a184b55511c6e6"
+    },
+    "note": "Read-only exact input replay to diagnostic horizon; initial RAM/counter restoration and full baseline trace/RAM repeat pass. No new trials or memory writes."
+  },
+  "observer_manifest_sha256": "654746cafb336d7fe06be87266ccaeb4617cf989fbf972d02360fa756a15964f",
+  "replay": {
+    "status": "complete",
+    "candidate": "lastground-lr7628-g2",
+    "movie": "/Users/andrewruba/code/smb1-tas/experiments/E025-next-route-tests/roof/candidates/lastground-lr7628-g2.fm2",
+    "first": 7624,
+    "last": 7665,
+    "original_start": true,
+    "new_input_trials": 0,
+    "command": [
+      "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+      "--sound",
+      "0",
+      "--pal",
+      "0",
+      "--newppu",
+      "0",
+      "--no-config",
+      "1",
+      "--playmov",
+      "/Users/andrewruba/code/smb1-tas/experiments/E025-next-route-tests/roof/candidates/lastground-lr7628-g2.fm2",
+      "--loadlua",
+      "/Users/andrewruba/code/smb1-tas/experiments/E025-next-route-tests/roof/map.lua",
+      "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+    ],
+    "settings": {
+      "PAL": 0,
+      "NewPPU": 0
+    },
+    "hashes": {
+      "movie": "2065de23b1b4d7e1cb0850a8266c64934a4f6fecf972e91334516f86dcf3836f",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "runner": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "worker": "3c96c6aca182c66385a33ca72b26632adbcfc242c42b82b343cbfdeaa287ad77",
+      "driver": "d523ce7a8cdba872a39621e3f8df3dffd7e1d1d225fbf2d1445fde3f252f5979",
+      "job": "6d5c5929f2717cdaa166323f7f2031d88f35cebebf2290c3c9f8812bb0a1715d"
+    },
+    "output_sha256": {
+      "trace.csv": "f2b24310b8783f13fc3cc1d0040e3550bc6852c29916a10beb504b00c9fa9659",
+      "hooks.csv": "91d93c7ee9bc7b0b60969dde3064cb61fdc3fe8598fd55c2c26dca41bac59752"
+    }
+  },
+  "replay_manifest_sha256": "1a32b6c3bc3d3369e337ab96da7673f83d08d24174150fb932a484a44149a477",
+  "summarizer_sha256": "da66b33d63366d28ec9d89527fa960aba53f72647c117b6437b081c3f933de97",
+  "output_hashes": {
+    "results.csv": "fb1d6aa68779534b1409a504a42286b6382c9b665521fb852c8686f76c0220a6",
+    "observations.csv": "f30335ae24945d9b5a0cf8337f437b0f6fca15a7ad794b6f1fd66e6420df709b",
+    "job.lua": "6941be282cfd4873080de3dac28090d6982e0397d619099080cc5ed9fa1bc6e1"
+  },
+  "checks": {
+    "exact_declared_candidates_and_hashes": true,
+    "complete_ordered_frames": true,
+    "full_baseline_noop_trace_and_ram_equal": true,
+    "all_selected_common_fields_equal": true
+  },
+  "outcomes": {
+    "baseline": {
+      "first_fall": {
+        "frame": 7634,
+        "x": 957.375,
+        "y": 32,
+        "state": 2,
+        "speed": 9,
+        "facing": 3,
+        "moving": 1,
+        "camera": 770
+      },
+      "first_side": null,
+      "first_pipe_landing": {
+        "frame": 7662,
+        "x": 935.5625,
+        "y": 128,
+        "state": 0,
+        "speed": 232,
+        "facing": 3,
+        "moving": 2,
+        "camera": 770
+      },
+      "landing_bound_x7710": 815.5625,
+      "final": {
+        "frame": 7665,
+        "x": 930.625,
+        "y": 123,
+        "state": 1,
+        "speed": 229,
+        "facing": 1,
+        "moving": 2,
+        "camera": 770
+      },
+      "final_bound_x7710": 818.125
+    },
+    "inherited-noop": {
+      "first_fall": {
+        "frame": 7634,
+        "x": 957.375,
+        "y": 32,
+        "state": 2,
+        "speed": 9,
+        "facing": 3,
+        "moving": 1,
+        "camera": 770
+      },
+      "first_side": null,
+      "first_pipe_landing": {
+        "frame": 7662,
+        "x": 935.5625,
+        "y": 128,
+        "state": 0,
+        "speed": 232,
+        "facing": 3,
+        "moving": 2,
+        "camera": 770
+      },
+      "landing_bound_x7710": 815.5625,
+      "final": {
+        "frame": 7665,
+        "x": 930.625,
+        "y": 123,
+        "state": 1,
+        "speed": 229,
+        "facing": 1,
+        "moving": 2,
+        "camera": 770
+      },
+      "final_bound_x7710": 818.125
+    },
+    "lastground-lr7628-g1": {
+      "first_fall": {
+        "frame": 7629,
+        "x": 957.5,
+        "y": 32,
+        "state": 2,
+        "speed": 23,
+        "facing": 2,
+        "moving": 1,
+        "camera": 770
+      },
+      "first_side": {
+        "frame": 7661,
+        "x": 958.25,
+        "y": 144,
+        "state": 2,
+        "speed": 0,
+        "facing": 2,
+        "moving": 2,
+        "camera": 770
+      },
+      "first_pipe_landing": null,
+      "landing_bound_x7710": null,
+      "final": {
+        "frame": 7665,
+        "x": 958.875,
+        "y": 160,
+        "state": 2,
+        "speed": 0,
+        "facing": 2,
+        "moving": 2,
+        "camera": 770
+      },
+      "final_bound_x7710": 846.375
+    },
+    "lastground-lr7628-g2": {
+      "first_fall": {
+        "frame": 7629,
+        "x": 957.5,
+        "y": 32,
+        "state": 2,
+        "speed": 23,
+        "facing": 3,
+        "moving": 1,
+        "camera": 770
+      },
+      "first_side": null,
+      "first_pipe_landing": {
+        "frame": 7657,
+        "x": 956.1875,
+        "y": 128,
+        "state": 0,
+        "speed": 233,
+        "facing": 3,
+        "moving": 2,
+        "camera": 770
+      },
+      "landing_bound_x7710": 823.6875,
+      "final": {
+        "frame": 7665,
+        "x": 944.1875,
+        "y": 128,
+        "state": 0,
+        "speed": 232,
+        "facing": 2,
+        "moving": 2,
+        "camera": 770
+      },
+      "final_bound_x7710": 831.6875
+    },
+    "lastground-lr7628-g3": {
+      "first_fall": {
+        "frame": 7629,
+        "x": 957.5,
+        "y": 32,
+        "state": 2,
+        "speed": 23,
+        "facing": 3,
+        "moving": 1,
+        "camera": 770
+      },
+      "first_side": {
+        "frame": 7659,
+        "x": 957.125,
+        "y": 136,
+        "state": 2,
+        "speed": 0,
+        "facing": 3,
+        "moving": 2,
+        "camera": 770
+      },
+      "first_pipe_landing": null,
+      "landing_bound_x7710": null,
+      "final": {
+        "frame": 7665,
+        "x": 958.6875,
+        "y": 160,
+        "state": 2,
+        "speed": 255,
+        "facing": 3,
+        "moving": 2,
+        "camera": 770
+      },
+      "final_bound_x7710": 846.1875
+    }
+  },
+  "conclusion": "Facing3 persists into the earlier fall and removes the observed wall collision, but the first pipe landing is too far right for ordinary continuation from that state. Stop initial roof pilot at32;0 repair entries. No earlier8-1 or full-run gain demonstrated.",
+  "limitation": "The distance bound applies from an observed state, not to every alternative earlier input, clipping mechanism, or later horizon."
+}

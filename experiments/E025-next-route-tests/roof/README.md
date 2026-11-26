@@ -138,3 +138,36 @@ separate four-entry supplement can fit the remaining initial32-entry ceiling.
 No256-entry repair family has run or is automatically released by this result.
 The original generator, config and successful observer/replay scripts remain
 immutable; supplementary definitions and evidence are separate.
+
+
+## Final supplement: stop at 32 roof entries
+
+The [four-entry definition](SUPPLEMENT.md) was committed at `2859219` before
+execution. All four entries and their restoration controls passed. Grounded
+LR at 7628 changes speed 40 to 24 and facing to 3; all three changed approaches
+begin falling at 7629. Gap 2 preserves facing 3 into that fall and lands on the
+right pipe at **7657, X956.1875**: five frames earlier than the parent, but farther
+right. Gaps 1 and 3 miss the pipe top and hit its side.
+
+The gap-2 landing gives an optimistic ordinary-motion bound of X823.6875 at
+7710, missing the required X812.9375 by **10.75 pixels**. No continuation repair
+is justified from that landing under the stated bound. The earlier fall remains
+an observed setup for a different prelanding policy, not a new timing record.
+No additional initial entries or conditional repair entries were run.
+
+The [retained gap-2 movie](candidates/lastground-lr7628-g2.fm2) was independently
+replayed from original start in pinned FCEUX through 7665. All 41 overlapping
+frames match 28 common fields, and complete terminal RAM matches. The four
+selected roof diagnostics together match 407 frames across those 28 fields;
+the original map and initial 28-entry evidence remain unchanged.
+
+[Aggregate evidence](evidence/roof-aggregate.json) records 32 explicit entries:
+29 changed entries and three parent-identical controls, yielding 30 distinct
+movies. Automatic restoration controls and unchanged observations are separate.
+There are zero repair entries and no full-run timing claim.
+
+```sh
+python3 experiments/E025-next-route-tests/roof/supplement_catalog.py
+```
+
+This checks the compact supplementary evidence without running an emulator.

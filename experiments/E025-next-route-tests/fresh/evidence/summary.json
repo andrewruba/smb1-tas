@@ -1,0 +1,4501 @@
+{
+  "experiment": "E025",
+  "arm": "fresh",
+  "input_trials": 17,
+  "distinct_trial_movies": 16,
+  "changed_movies": 15,
+  "explicit_baseline_input_entries": 2,
+  "automatic_native_controls": 2,
+  "successful_original_start_observations": 4,
+  "failed_observations": [
+    {
+      "local_run": "local/experiments/E025/fresh-slot3-001",
+      "manifest_sha256": "ce0ff5220f8bcd55c680a44c6a4d2d620d0c163326768b12a6aa9e1f9f25dfff",
+      "status": "timed_out_with_empty_csv",
+      "input_trials": 0,
+      "interpretation": "Unchanged isolated serial retry succeeded; no observer bug established."
+    },
+    {
+      "local_run": "local/experiments/E025/fresh-direct-001",
+      "manifest_sha256": "8ad78baf1a76c15544b335e7680eb3ceb7fc92b3809bdb386eb7af131dd25923",
+      "status": "timed_out_with_empty_csv",
+      "input_trials": 0,
+      "interpretation": "Unchanged isolated serial retry succeeded; no observer bug established."
+    }
+  ],
+  "provenance": {
+    "catalog_sha256": "8d722d691b76d21db64fc423d41e76cda98e36d32cdbbdf46114ea61eda68e71",
+    "observation_runs": [
+      {
+        "case": "r000",
+        "local_run": "local/experiments/E025/fresh-r000-001",
+        "manifest_sha256": "c1640dd1167cf3b9618a069221c5e461d2d3c123d053abb819388dca00aa861c",
+        "manifest": {
+          "status": "complete",
+          "case": "r000",
+          "start_frame": 1,
+          "end_frame": 17868,
+          "movie": "/Users/andrewruba/code/smb1-tas/movies/reference/happylee-smb-warps-1715M.fm2",
+          "command": [
+            "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+            "--sound",
+            "0",
+            "--pal",
+            "0",
+            "--newppu",
+            "0",
+            "--no-config",
+            "1",
+            "--playmov",
+            "/Users/andrewruba/code/smb1-tas/movies/reference/happylee-smb-warps-1715M.fm2",
+            "--loadlua",
+            "/Users/andrewruba/code/smb1-tas/experiments/E025-next-route-tests/fresh/observe.lua",
+            "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+          ],
+          "settings": {
+            "PAL": 0,
+            "NewPPU": 0
+          },
+          "input_interventions": 0,
+          "playback": "Unchanged original-start FM2; read-only observers; no savestate.",
+          "hashes": {
+            "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+            "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+            "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+            "driver": "a067308e96098226ac7c55025780930be0c0cc045c9103b43b8e3ab40c9f6d7e",
+            "worker": "a2737447e0f447ab8d0b37b94ef32732c8b48916f3e209e7013d446173be8024",
+            "game_source": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+            "game_listing": "7632fbed440361dad1e447dbbdc9bd3896b1540e541504e7de195b6a1084eee3"
+          },
+          "git": {
+            "commit": "387b4a47854a696e6864fc04d2de8cbd5c035175",
+            "dirty": true
+          },
+          "output_sha256": {
+            "coins.csv": "c65f201c7c24cb1e0f0632ba339eef8c2e5edf7e9e1ccd23b278d585ddc6dd28",
+            "columns.csv": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+            "events.csv": "ac01cb8ef1df044df6dfb0d7936d60a2d4f9af6092e65875693303885aba44a2",
+            "trace.csv": "558082d7de5a2e64159893bd3df96615c9a5f66593e85c964a45489f894a919c"
+          },
+          "internal_axe_frame": 17867
+        },
+        "all_hashes_and_complete_trace_checked": true
+      },
+      {
+        "case": "slot3",
+        "local_run": "local/experiments/E025/fresh-slot3-002",
+        "manifest_sha256": "1de1b209c0392a2cc9262cbe180c457a25a626119280c6287ba0aed0b51c519b",
+        "manifest": {
+          "status": "complete",
+          "case": "slot3",
+          "start_frame": 1,
+          "end_frame": 13400,
+          "movie": "/Users/andrewruba/code/smb1-tas/experiments/E016-bill-synchronization/upstream/candidates/upstream-slot3-lower-tie.fm2",
+          "command": [
+            "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+            "--sound",
+            "0",
+            "--pal",
+            "0",
+            "--newppu",
+            "0",
+            "--no-config",
+            "1",
+            "--playmov",
+            "/Users/andrewruba/code/smb1-tas/experiments/E016-bill-synchronization/upstream/candidates/upstream-slot3-lower-tie.fm2",
+            "--loadlua",
+            "/Users/andrewruba/code/smb1-tas/experiments/E025-next-route-tests/fresh/observe.lua",
+            "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+          ],
+          "settings": {
+            "PAL": 0,
+            "NewPPU": 0
+          },
+          "input_interventions": 0,
+          "playback": "Unchanged original-start FM2; read-only observers; no savestate.",
+          "hashes": {
+            "movie": "76008de0b647fb1b23c07d26a7a4f0ccede98e51020b12abf34a977a1e13c93d",
+            "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+            "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+            "driver": "a067308e96098226ac7c55025780930be0c0cc045c9103b43b8e3ab40c9f6d7e",
+            "worker": "a2737447e0f447ab8d0b37b94ef32732c8b48916f3e209e7013d446173be8024",
+            "game_source": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+            "game_listing": "7632fbed440361dad1e447dbbdc9bd3896b1540e541504e7de195b6a1084eee3"
+          },
+          "git": {
+            "commit": "9133c1a9c17e9ac03bbd421c5ca8be5faf7936a6",
+            "dirty": true
+          },
+          "output_sha256": {
+            "coins.csv": "c7212bf13c149730827b5e9a7a72cc4fdfa4b66f516f87e3919d5eb6278819dd",
+            "columns.csv": "78641d273e1d084044da078a7ab09c43cae2a275c0e576ceb49561c07f64d3ad",
+            "events.csv": "c33234995191112940ac335aad3c740158db6983dbdebab4c5f636f11213d0ab",
+            "trace.csv": "4ac48bf1f01fe02735804c64320c4bcdb375f29d3b03c40728e732906d56a9d7"
+          },
+          "internal_axe_frame": null
+        },
+        "all_hashes_and_complete_trace_checked": true
+      },
+      {
+        "case": "direct",
+        "local_run": "local/experiments/E025/fresh-direct-002",
+        "manifest_sha256": "f7032a2591a04f10641cd40e2aa5480a8e043a8452440f06efb7efa485c806d4",
+        "manifest": {
+          "status": "complete",
+          "case": "direct",
+          "start_frame": 1,
+          "end_frame": 13400,
+          "movie": "/Users/andrewruba/code/smb1-tas/experiments/E016-bill-synchronization/pace-control/candidates/direct-ordinary-no-fireworks.fm2",
+          "command": [
+            "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+            "--sound",
+            "0",
+            "--pal",
+            "0",
+            "--newppu",
+            "0",
+            "--no-config",
+            "1",
+            "--playmov",
+            "/Users/andrewruba/code/smb1-tas/experiments/E016-bill-synchronization/pace-control/candidates/direct-ordinary-no-fireworks.fm2",
+            "--loadlua",
+            "/Users/andrewruba/code/smb1-tas/experiments/E025-next-route-tests/fresh/observe.lua",
+            "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+          ],
+          "settings": {
+            "PAL": 0,
+            "NewPPU": 0
+          },
+          "input_interventions": 0,
+          "playback": "Unchanged original-start FM2; read-only observers; no savestate.",
+          "hashes": {
+            "movie": "f77e118c0e7719c1eea319a319cc66ef437b3ea4386b5e67d20aaf51d8191398",
+            "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+            "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+            "driver": "a067308e96098226ac7c55025780930be0c0cc045c9103b43b8e3ab40c9f6d7e",
+            "worker": "a2737447e0f447ab8d0b37b94ef32732c8b48916f3e209e7013d446173be8024",
+            "game_source": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+            "game_listing": "7632fbed440361dad1e447dbbdc9bd3896b1540e541504e7de195b6a1084eee3"
+          },
+          "git": {
+            "commit": "9133c1a9c17e9ac03bbd421c5ca8be5faf7936a6",
+            "dirty": true
+          },
+          "output_sha256": {
+            "coins.csv": "c7212bf13c149730827b5e9a7a72cc4fdfa4b66f516f87e3919d5eb6278819dd",
+            "columns.csv": "78641d273e1d084044da078a7ab09c43cae2a275c0e576ceb49561c07f64d3ad",
+            "events.csv": "7537cc22b5039e8bc91c92baba7f609b9d38ebee837e58a7781a9b73b25ea084",
+            "trace.csv": "12562056d0c0d4de7ec0d8f375174fcb8c547b116233abb369e7e3dbbd5f21d4"
+          },
+          "internal_axe_frame": null
+        },
+        "all_hashes_and_complete_trace_checked": true
+      },
+      {
+        "case": "closest",
+        "local_run": "local/experiments/E025/fresh-coin-fceux-001",
+        "manifest_sha256": "1940847670606b0cb6fb076d16e9ceb4c2ebf2b2136c8b2871e42daf6c649ea2",
+        "manifest": {
+          "status": "complete",
+          "case": "closest",
+          "start_frame": 1,
+          "end_frame": 6843,
+          "movie": "/Users/andrewruba/code/smb1-tas/experiments/E025-next-route-tests/fresh/candidates/j6770-h1.fm2",
+          "command": [
+            "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+            "--sound",
+            "0",
+            "--pal",
+            "0",
+            "--newppu",
+            "0",
+            "--no-config",
+            "1",
+            "--playmov",
+            "/Users/andrewruba/code/smb1-tas/experiments/E025-next-route-tests/fresh/candidates/j6770-h1.fm2",
+            "--loadlua",
+            "/Users/andrewruba/code/smb1-tas/experiments/E025-next-route-tests/fresh/observe.lua",
+            "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+          ],
+          "settings": {
+            "PAL": 0,
+            "NewPPU": 0
+          },
+          "input_interventions": 0,
+          "playback": "Unchanged original-start FM2; read-only observers; no savestate.",
+          "hashes": {
+            "movie": "53cf93114da727cb45bd2939c36cb3a8346873a6709b5e5aa809295c552c837c",
+            "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+            "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+            "driver": "a6f02754c74c307e96f454c4da62d854b9490950e4aa25dde8197caffc1ac23a",
+            "worker": "a2737447e0f447ab8d0b37b94ef32732c8b48916f3e209e7013d446173be8024",
+            "game_source": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+            "game_listing": "7632fbed440361dad1e447dbbdc9bd3896b1540e541504e7de195b6a1084eee3"
+          },
+          "git": {
+            "commit": "ee922f605bf3799f7e58cf0c1d7d62c7675a7228",
+            "dirty": true
+          },
+          "output_sha256": {
+            "coins.csv": "cec71e1ed5add349e4827116073e3767f63e448687ed2a4eeb8d6447af0047e6",
+            "columns.csv": "a99c2f64b6c8ffabdb600edb30ae4eedf94097ff3d321c50c9d87249671ac02d",
+            "events.csv": "be702e8e6cb32a79b9d31ccc83d847edc745cb48d8a4e0408467ba2d00c7dd91",
+            "trace.csv": "a7b14551fe2574a86a738028c489017dec9eb866abfc858235395849ba8cadf7"
+          },
+          "internal_axe_frame": null
+        },
+        "all_hashes_and_complete_trace_checked": true
+      }
+    ],
+    "unchanged_prefix_checks": [
+      {
+        "case": "slot3",
+        "first_changed_input": 11542,
+        "identical_observed_prefix_frames": 11541
+      },
+      {
+        "case": "direct",
+        "first_changed_input": 12287,
+        "identical_observed_prefix_frames": 12286
+      },
+      {
+        "case": "closest",
+        "first_changed_input": 6770,
+        "identical_observed_prefix_frames": 6769
+      }
+    ]
+  },
+  "castle": {
+    "calls": [
+      {
+        "case": "r000",
+        "world": 8,
+        "level": 2,
+        "frame": 12415,
+        "returned_x": 3,
+        "returned_carry": 0,
+        "ordinary_slots_before": 3,
+        "ordinary_slots_after": 4,
+        "before": {
+          "frame": 12415,
+          "x": 3313.25,
+          "y": 48,
+          "state": 0,
+          "speed_raw": 28,
+          "speed_signed": 28,
+          "force": 164,
+          "camera": 3201,
+          "side_timer": 0,
+          "engine": 8
+        },
+        "slots_before": [
+          {
+            "slot": 0,
+            "flag": 1,
+            "id": 51,
+            "state": 1,
+            "x": 3342,
+            "y": 184,
+            "y_high": 1
+          },
+          {
+            "slot": 1,
+            "flag": 1,
+            "id": 0,
+            "state": 0,
+            "x": 3148,
+            "y": 184,
+            "y_high": 1
+          },
+          {
+            "slot": 2,
+            "flag": 1,
+            "id": 51,
+            "state": 1,
+            "x": 3304,
+            "y": 152,
+            "y_high": 1
+          },
+          {
+            "slot": 3,
+            "flag": 0,
+            "id": 0,
+            "state": 0,
+            "x": 3248,
+            "y": 184,
+            "y_high": 1
+          },
+          {
+            "slot": 4,
+            "flag": 0,
+            "id": 0,
+            "state": 0,
+            "x": 3030,
+            "y": 184,
+            "y_high": 1
+          },
+          {
+            "slot": 5,
+            "flag": 1,
+            "id": 48,
+            "state": 0,
+            "x": 3448,
+            "y": 48,
+            "y_high": 1
+          }
+        ],
+        "slots_after": [
+          {
+            "slot": 0,
+            "flag": 1,
+            "id": 51,
+            "state": 1,
+            "x": 3342,
+            "y": 184,
+            "y_high": 1
+          },
+          {
+            "slot": 1,
+            "flag": 1,
+            "id": 0,
+            "state": 0,
+            "x": 3148,
+            "y": 184,
+            "y_high": 1
+          },
+          {
+            "slot": 2,
+            "flag": 1,
+            "id": 51,
+            "state": 1,
+            "x": 3304,
+            "y": 152,
+            "y_high": 1
+          },
+          {
+            "slot": 3,
+            "flag": 1,
+            "id": 49,
+            "state": 0,
+            "x": 3552,
+            "y": 144,
+            "y_high": 1
+          },
+          {
+            "slot": 4,
+            "flag": 0,
+            "id": 0,
+            "state": 0,
+            "x": 3030,
+            "y": 184,
+            "y_high": 1
+          },
+          {
+            "slot": 5,
+            "flag": 1,
+            "id": 48,
+            "state": 0,
+            "x": 3448,
+            "y": 48,
+            "y_high": 1
+          }
+        ],
+        "ordinary_occupancy_max_previous120": 3,
+        "pole_flag_replaced": false
+      },
+      {
+        "case": "r000",
+        "world": 8,
+        "level": 3,
+        "frame": 14461,
+        "returned_x": 0,
+        "returned_carry": 0,
+        "ordinary_slots_before": 0,
+        "ordinary_slots_after": 1,
+        "before": {
+          "frame": 14461,
+          "x": 3345.4375,
+          "y": 231,
+          "state": 1,
+          "speed_raw": 40,
+          "speed_signed": 40,
+          "force": 28,
+          "camera": 3233,
+          "side_timer": 0,
+          "engine": 8
+        },
+        "slots_before": [
+          {
+            "slot": 0,
+            "flag": 0,
+            "id": 0,
+            "state": 0,
+            "x": 1376,
+            "y": 168,
+            "y_high": 1
+          },
+          {
+            "slot": 1,
+            "flag": 0,
+            "id": 0,
+            "state": 0,
+            "x": 288,
+            "y": 168,
+            "y_high": 1
+          },
+          {
+            "slot": 2,
+            "flag": 0,
+            "id": 0,
+            "state": 0,
+            "x": 1376,
+            "y": 168,
+            "y_high": 1
+          },
+          {
+            "slot": 3,
+            "flag": 0,
+            "id": 0,
+            "state": 0,
+            "x": 2960,
+            "y": 2,
+            "y_high": 2
+          },
+          {
+            "slot": 4,
+            "flag": 0,
+            "id": 0,
+            "state": 0,
+            "x": 2960,
+            "y": 0,
+            "y_high": 0
+          },
+          {
+            "slot": 5,
+            "flag": 1,
+            "id": 48,
+            "state": 0,
+            "x": 3416,
+            "y": 48,
+            "y_high": 1
+          }
+        ],
+        "slots_after": [
+          {
+            "slot": 0,
+            "flag": 1,
+            "id": 49,
+            "state": 0,
+            "x": 3584,
+            "y": 144,
+            "y_high": 1
+          },
+          {
+            "slot": 1,
+            "flag": 0,
+            "id": 0,
+            "state": 0,
+            "x": 288,
+            "y": 168,
+            "y_high": 1
+          },
+          {
+            "slot": 2,
+            "flag": 0,
+            "id": 0,
+            "state": 0,
+            "x": 1376,
+            "y": 168,
+            "y_high": 1
+          },
+          {
+            "slot": 3,
+            "flag": 0,
+            "id": 0,
+            "state": 0,
+            "x": 2960,
+            "y": 2,
+            "y_high": 2
+          },
+          {
+            "slot": 4,
+            "flag": 0,
+            "id": 0,
+            "state": 0,
+            "x": 2960,
+            "y": 0,
+            "y_high": 0
+          },
+          {
+            "slot": 5,
+            "flag": 1,
+            "id": 48,
+            "state": 0,
+            "x": 3416,
+            "y": 48,
+            "y_high": 1
+          }
+        ],
+        "ordinary_occupancy_max_previous120": 1,
+        "pole_flag_replaced": false
+      },
+      {
+        "case": "direct",
+        "world": 8,
+        "level": 2,
+        "frame": 12309,
+        "returned_x": 3,
+        "returned_carry": 0,
+        "ordinary_slots_before": 3,
+        "ordinary_slots_after": 4,
+        "before": {
+          "frame": 12309,
+          "x": 3313.1875,
+          "y": 48,
+          "state": 0,
+          "speed_raw": 40,
+          "speed_signed": 40,
+          "force": 108,
+          "camera": 3201,
+          "side_timer": 0,
+          "engine": 8
+        },
+        "slots_before": [
+          {
+            "slot": 0,
+            "flag": 1,
+            "id": 51,
+            "state": 1,
+            "x": 3183,
+            "y": 184,
+            "y_high": 1
+          },
+          {
+            "slot": 1,
+            "flag": 1,
+            "id": 0,
+            "state": 0,
+            "x": 3199,
+            "y": 152,
+            "y_high": 1
+          },
+          {
+            "slot": 2,
+            "flag": 1,
+            "id": 51,
+            "state": 1,
+            "x": 3145,
+            "y": 152,
+            "y_high": 1
+          },
+          {
+            "slot": 3,
+            "flag": 0,
+            "id": 0,
+            "state": 0,
+            "x": 3248,
+            "y": 184,
+            "y_high": 1
+          },
+          {
+            "slot": 4,
+            "flag": 0,
+            "id": 0,
+            "state": 0,
+            "x": 3030,
+            "y": 184,
+            "y_high": 1
+          },
+          {
+            "slot": 5,
+            "flag": 1,
+            "id": 48,
+            "state": 0,
+            "x": 3448,
+            "y": 48,
+            "y_high": 1
+          }
+        ],
+        "slots_after": [
+          {
+            "slot": 0,
+            "flag": 1,
+            "id": 51,
+            "state": 1,
+            "x": 3183,
+            "y": 184,
+            "y_high": 1
+          },
+          {
+            "slot": 1,
+            "flag": 1,
+            "id": 0,
+            "state": 0,
+            "x": 3199,
+            "y": 152,
+            "y_high": 1
+          },
+          {
+            "slot": 2,
+            "flag": 1,
+            "id": 51,
+            "state": 1,
+            "x": 3145,
+            "y": 152,
+            "y_high": 1
+          },
+          {
+            "slot": 3,
+            "flag": 1,
+            "id": 49,
+            "state": 0,
+            "x": 3552,
+            "y": 144,
+            "y_high": 1
+          },
+          {
+            "slot": 4,
+            "flag": 0,
+            "id": 0,
+            "state": 0,
+            "x": 3030,
+            "y": 184,
+            "y_high": 1
+          },
+          {
+            "slot": 5,
+            "flag": 1,
+            "id": 48,
+            "state": 0,
+            "x": 3448,
+            "y": 48,
+            "y_high": 1
+          }
+        ],
+        "ordinary_occupancy_max_previous120": 4,
+        "pole_flag_replaced": false
+      }
+    ],
+    "slot5_events": [
+      {
+        "case": "r000",
+        "frame": 10815,
+        "world": 8,
+        "level": 2,
+        "site": "slot5_after_frame_change",
+        "flag5": 0,
+        "id5": 0,
+        "x5": 0,
+        "y5": 0
+      },
+      {
+        "case": "r000",
+        "frame": 11620,
+        "world": 8,
+        "level": 2,
+        "site": "slot5_after_frame_change",
+        "flag5": 1,
+        "id5": 46,
+        "x5": 1600,
+        "y5": 136
+      },
+      {
+        "case": "r000",
+        "frame": 11699,
+        "world": 8,
+        "level": 2,
+        "site": "slot5_after_frame_change",
+        "flag5": 0,
+        "id5": 0,
+        "x5": 1612,
+        "y5": 121
+      },
+      {
+        "case": "r000",
+        "frame": 12270,
+        "world": 8,
+        "level": 2,
+        "site": "pole_flag_created",
+        "flag5": 1,
+        "id5": 48,
+        "x5": 3448,
+        "y5": 48
+      },
+      {
+        "case": "r000",
+        "frame": 12270,
+        "world": 8,
+        "level": 2,
+        "site": "slot5_after_frame_change",
+        "flag5": 1,
+        "id5": 48,
+        "x5": 3448,
+        "y5": 48
+      },
+      {
+        "case": "r000",
+        "frame": 12415,
+        "world": 8,
+        "level": 2,
+        "site": "castle_star_created",
+        "flag5": 1,
+        "id5": 48,
+        "x5": 3448,
+        "y5": 48
+      },
+      {
+        "case": "r000",
+        "frame": 12958,
+        "world": 8,
+        "level": 3,
+        "site": "slot5_after_frame_change",
+        "flag5": 0,
+        "id5": 0,
+        "x5": 0,
+        "y5": 0
+      },
+      {
+        "case": "r000",
+        "frame": 13868,
+        "world": 8,
+        "level": 3,
+        "site": "slot5_after_frame_change",
+        "flag5": 1,
+        "id5": 46,
+        "x5": 1856,
+        "y5": 72
+      },
+      {
+        "case": "r000",
+        "frame": 13943,
+        "world": 8,
+        "level": 3,
+        "site": "slot5_after_frame_change",
+        "flag5": 0,
+        "id5": 0,
+        "x5": 1865,
+        "y5": 56
+      },
+      {
+        "case": "r000",
+        "frame": 14397,
+        "world": 8,
+        "level": 3,
+        "site": "pole_flag_created",
+        "flag5": 1,
+        "id5": 48,
+        "x5": 3416,
+        "y5": 48
+      },
+      {
+        "case": "r000",
+        "frame": 14397,
+        "world": 8,
+        "level": 3,
+        "site": "slot5_after_frame_change",
+        "flag5": 1,
+        "id5": 48,
+        "x5": 3416,
+        "y5": 48
+      },
+      {
+        "case": "r000",
+        "frame": 14461,
+        "world": 8,
+        "level": 3,
+        "site": "castle_star_created",
+        "flag5": 1,
+        "id5": 48,
+        "x5": 3416,
+        "y5": 48
+      },
+      {
+        "case": "slot3",
+        "frame": 10815,
+        "world": 8,
+        "level": 2,
+        "site": "slot5_after_frame_change",
+        "flag5": 0,
+        "id5": 0,
+        "x5": 0,
+        "y5": 0
+      },
+      {
+        "case": "slot3",
+        "frame": 12271,
+        "world": 8,
+        "level": 2,
+        "site": "pole_flag_created",
+        "flag5": 1,
+        "id5": 48,
+        "x5": 3448,
+        "y5": 48
+      },
+      {
+        "case": "slot3",
+        "frame": 12271,
+        "world": 8,
+        "level": 2,
+        "site": "slot5_after_frame_change",
+        "flag5": 1,
+        "id5": 48,
+        "x5": 3448,
+        "y5": 48
+      },
+      {
+        "case": "slot3",
+        "frame": 12594,
+        "world": 8,
+        "level": 2,
+        "site": "slot5_after_frame_change",
+        "flag5": 0,
+        "id5": 0,
+        "x5": 0,
+        "y5": 0
+      },
+      {
+        "case": "direct",
+        "frame": 10815,
+        "world": 8,
+        "level": 2,
+        "site": "slot5_after_frame_change",
+        "flag5": 0,
+        "id5": 0,
+        "x5": 0,
+        "y5": 0
+      },
+      {
+        "case": "direct",
+        "frame": 11620,
+        "world": 8,
+        "level": 2,
+        "site": "slot5_after_frame_change",
+        "flag5": 1,
+        "id5": 46,
+        "x5": 1600,
+        "y5": 136
+      },
+      {
+        "case": "direct",
+        "frame": 11699,
+        "world": 8,
+        "level": 2,
+        "site": "slot5_after_frame_change",
+        "flag5": 0,
+        "id5": 0,
+        "x5": 1612,
+        "y5": 121
+      },
+      {
+        "case": "direct",
+        "frame": 12270,
+        "world": 8,
+        "level": 2,
+        "site": "pole_flag_created",
+        "flag5": 1,
+        "id5": 48,
+        "x5": 3448,
+        "y5": 48
+      },
+      {
+        "case": "direct",
+        "frame": 12270,
+        "world": 8,
+        "level": 2,
+        "site": "slot5_after_frame_change",
+        "flag5": 1,
+        "id5": 48,
+        "x5": 3448,
+        "y5": 48
+      },
+      {
+        "case": "direct",
+        "frame": 12309,
+        "world": 8,
+        "level": 2,
+        "site": "castle_star_created",
+        "flag5": 1,
+        "id5": 48,
+        "x5": 3448,
+        "y5": 48
+      },
+      {
+        "case": "direct",
+        "frame": 13021,
+        "world": 8,
+        "level": 3,
+        "site": "slot5_after_frame_change",
+        "flag5": 0,
+        "id5": 0,
+        "x5": 0,
+        "y5": 0
+      }
+    ],
+    "slot3_inherited_continuation": {
+      "castle_call_observed": false,
+      "first_death": {
+        "frame": 12591,
+        "x": 3396.0,
+        "y": 0,
+        "state": 2,
+        "speed_raw": 0,
+        "speed_signed": 0,
+        "force": 124,
+        "camera": 3157,
+        "side_timer": 0,
+        "engine": 6
+      },
+      "max_camera_before_death": 3157,
+      "occupancy_at12223": 4,
+      "slots_at12223": [
+        {
+          "slot": 0,
+          "flag": 0,
+          "id": 0,
+          "state": 0,
+          "x": 2881,
+          "y": 184,
+          "y_high": 1
+        },
+        {
+          "slot": 1,
+          "flag": 1,
+          "id": 6,
+          "state": 1,
+          "x": 2914,
+          "y": 165,
+          "y_high": 1
+        },
+        {
+          "slot": 2,
+          "flag": 1,
+          "id": 51,
+          "state": 1,
+          "x": 2935,
+          "y": 168,
+          "y_high": 1
+        },
+        {
+          "slot": 3,
+          "flag": 1,
+          "id": 14,
+          "state": 0,
+          "x": 3241,
+          "y": 90,
+          "y_high": 1
+        },
+        {
+          "slot": 4,
+          "flag": 1,
+          "id": 2,
+          "state": 0,
+          "x": 3006,
+          "y": 184,
+          "y_high": 1
+        },
+        {
+          "slot": 5,
+          "flag": 0,
+          "id": 0,
+          "state": 0,
+          "x": 2032,
+          "y": 0,
+          "y_high": 0
+        }
+      ],
+      "prior_verified_horizon": 12300,
+      "interpretation": "Earlier four-slot occupancy is not a castle-load setup. The inherited continuation stalls and dies; the existing movie's tie refers to Bill timing."
+    },
+    "direct_four_slot_context": [
+      {
+        "frame": 12250,
+        "player": {
+          "frame": 12250,
+          "x": 3166.4375,
+          "y": 161,
+          "state": 1,
+          "speed_raw": 40,
+          "speed_signed": 40,
+          "force": 212,
+          "camera": 3054,
+          "side_timer": 0,
+          "engine": 8
+        },
+        "ordinary_occupied": 4,
+        "slots": [
+          {
+            "slot": 0,
+            "flag": 1,
+            "id": 51,
+            "state": 1,
+            "x": 3095,
+            "y": 184,
+            "y_high": 1
+          },
+          {
+            "slot": 1,
+            "flag": 1,
+            "id": 14,
+            "state": 0,
+            "x": 3227,
+            "y": 63,
+            "y_high": 1
+          },
+          {
+            "slot": 2,
+            "flag": 1,
+            "id": 51,
+            "state": 0,
+            "x": 3056,
+            "y": 152,
+            "y_high": 1
+          },
+          {
+            "slot": 3,
+            "flag": 0,
+            "id": 0,
+            "state": 0,
+            "x": 3248,
+            "y": 184,
+            "y_high": 1
+          },
+          {
+            "slot": 4,
+            "flag": 1,
+            "id": 2,
+            "state": 0,
+            "x": 3020,
+            "y": 184,
+            "y_high": 1
+          },
+          {
+            "slot": 5,
+            "flag": 0,
+            "id": 0,
+            "state": 0,
+            "x": 2032,
+            "y": 121,
+            "y_high": 1
+          }
+        ],
+        "slot4_speed_raw": 8,
+        "slot4_direction": 1
+      },
+      {
+        "frame": 12269,
+        "player": {
+          "frame": 12269,
+          "x": 3213.9375,
+          "y": 102,
+          "state": 1,
+          "speed_raw": 40,
+          "speed_signed": 40,
+          "force": 212,
+          "camera": 3101,
+          "side_timer": 0,
+          "engine": 8
+        },
+        "ordinary_occupied": 4,
+        "slots": [
+          {
+            "slot": 0,
+            "flag": 1,
+            "id": 51,
+            "state": 1,
+            "x": 3123,
+            "y": 184,
+            "y_high": 1
+          },
+          {
+            "slot": 1,
+            "flag": 1,
+            "id": 14,
+            "state": 0,
+            "x": 3218,
+            "y": 91,
+            "y_high": 1
+          },
+          {
+            "slot": 2,
+            "flag": 1,
+            "id": 51,
+            "state": 1,
+            "x": 3085,
+            "y": 152,
+            "y_high": 1
+          },
+          {
+            "slot": 3,
+            "flag": 0,
+            "id": 0,
+            "state": 0,
+            "x": 3248,
+            "y": 184,
+            "y_high": 1
+          },
+          {
+            "slot": 4,
+            "flag": 1,
+            "id": 2,
+            "state": 0,
+            "x": 3029,
+            "y": 184,
+            "y_high": 1
+          },
+          {
+            "slot": 5,
+            "flag": 0,
+            "id": 0,
+            "state": 0,
+            "x": 2032,
+            "y": 121,
+            "y_high": 1
+          }
+        ],
+        "slot4_speed_raw": 8,
+        "slot4_direction": 1
+      },
+      {
+        "frame": 12270,
+        "player": {
+          "frame": 12270,
+          "x": 3216.4375,
+          "y": 100,
+          "state": 1,
+          "speed_raw": 40,
+          "speed_signed": 40,
+          "force": 212,
+          "camera": 3104,
+          "side_timer": 0,
+          "engine": 8
+        },
+        "ordinary_occupied": 3,
+        "slots": [
+          {
+            "slot": 0,
+            "flag": 1,
+            "id": 51,
+            "state": 1,
+            "x": 3125,
+            "y": 184,
+            "y_high": 1
+          },
+          {
+            "slot": 1,
+            "flag": 1,
+            "id": 14,
+            "state": 0,
+            "x": 3217,
+            "y": 94,
+            "y_high": 1
+          },
+          {
+            "slot": 2,
+            "flag": 1,
+            "id": 51,
+            "state": 1,
+            "x": 3086,
+            "y": 152,
+            "y_high": 1
+          },
+          {
+            "slot": 3,
+            "flag": 0,
+            "id": 0,
+            "state": 0,
+            "x": 3248,
+            "y": 184,
+            "y_high": 1
+          },
+          {
+            "slot": 4,
+            "flag": 0,
+            "id": 0,
+            "state": 0,
+            "x": 3030,
+            "y": 184,
+            "y_high": 1
+          },
+          {
+            "slot": 5,
+            "flag": 1,
+            "id": 48,
+            "state": 0,
+            "x": 3448,
+            "y": 48,
+            "y_high": 1
+          }
+        ],
+        "slot4_speed_raw": 8,
+        "slot4_direction": 1
+      },
+      {
+        "frame": 12309,
+        "player": {
+          "frame": 12309,
+          "x": 3313.1875,
+          "y": 48,
+          "state": 0,
+          "speed_raw": 40,
+          "speed_signed": 40,
+          "force": 108,
+          "camera": 3201,
+          "side_timer": 0,
+          "engine": 8
+        },
+        "ordinary_occupied": 4,
+        "slots": [
+          {
+            "slot": 0,
+            "flag": 1,
+            "id": 51,
+            "state": 1,
+            "x": 3183,
+            "y": 184,
+            "y_high": 1
+          },
+          {
+            "slot": 1,
+            "flag": 1,
+            "id": 0,
+            "state": 0,
+            "x": 3199,
+            "y": 152,
+            "y_high": 1
+          },
+          {
+            "slot": 2,
+            "flag": 1,
+            "id": 51,
+            "state": 1,
+            "x": 3145,
+            "y": 152,
+            "y_high": 1
+          },
+          {
+            "slot": 3,
+            "flag": 1,
+            "id": 49,
+            "state": 0,
+            "x": 3552,
+            "y": 144,
+            "y_high": 1
+          },
+          {
+            "slot": 4,
+            "flag": 0,
+            "id": 0,
+            "state": 0,
+            "x": 3030,
+            "y": 184,
+            "y_high": 1
+          },
+          {
+            "slot": 5,
+            "flag": 1,
+            "id": 48,
+            "state": 0,
+            "x": 3448,
+            "y": 48,
+            "y_high": 1
+          }
+        ],
+        "slot4_speed_raw": 8,
+        "slot4_direction": 1
+      }
+    ],
+    "direct_four_slot_interpretation": "Last four-slot stretch12250\u201312269 ends when slot4 Buzzy clears12270, X3030/camera3104. Source10168\u201310196 gives camera\u221273 for ID2 because CPY Piranha leaves carry0, consistent with cutoff3031. No erase-instruction hook was recorded, so cause is source-supported inference. Exact castle return12309 still has slots3 and4 empty; the after-frame snapshot already contains the new star in slot3. Keeping this Buzzy alone would still leave a separate missing fifth object.",
+    "input_trial_gate_passed": false,
+    "input_trials": 0,
+    "limitation": "Three existing histories; no claim that all slot-manipulation routes are impossible."
+  },
+  "coins": {
+    "rendered_column_records": 2044,
+    "rendered_maps": [
+      {
+        "visit": 1,
+        "world": 1,
+        "level": 1,
+        "area_type": 1,
+        "rendered_columns": 24,
+        "coin_tiles": 0,
+        "coins_with_nonempty_noncoin_cardinal_neighbor": []
+      },
+      {
+        "visit": 2,
+        "world": 1,
+        "level": 1,
+        "area_type": 1,
+        "rendered_columns": 76,
+        "coin_tiles": 0,
+        "coins_with_nonempty_noncoin_cardinal_neighbor": []
+      },
+      {
+        "visit": 3,
+        "world": 1,
+        "level": 1,
+        "area_type": 2,
+        "rendered_columns": 24,
+        "coin_tiles": 19,
+        "coins_with_nonempty_noncoin_cardinal_neighbor": [
+          {
+            "x": 64,
+            "y": 144,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              0,
+              194,
+              0,
+              82
+            ]
+          },
+          {
+            "x": 80,
+            "y": 144,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              194,
+              194,
+              0,
+              82
+            ]
+          },
+          {
+            "x": 96,
+            "y": 144,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              194,
+              194,
+              0,
+              82
+            ]
+          },
+          {
+            "x": 112,
+            "y": 144,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              194,
+              194,
+              0,
+              82
+            ]
+          },
+          {
+            "x": 128,
+            "y": 144,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              194,
+              194,
+              0,
+              82
+            ]
+          },
+          {
+            "x": 144,
+            "y": 144,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              194,
+              194,
+              0,
+              82
+            ]
+          },
+          {
+            "x": 160,
+            "y": 144,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              194,
+              0,
+              0,
+              82
+            ]
+          }
+        ]
+      },
+      {
+        "visit": 4,
+        "world": 1,
+        "level": 1,
+        "area_type": 1,
+        "rendered_columns": 58,
+        "coin_tiles": 0,
+        "coins_with_nonempty_noncoin_cardinal_neighbor": []
+      },
+      {
+        "visit": 5,
+        "world": 1,
+        "level": 2,
+        "area_type": 1,
+        "rendered_columns": 24,
+        "coin_tiles": 0,
+        "coins_with_nonempty_noncoin_cardinal_neighbor": []
+      },
+      {
+        "visit": 6,
+        "world": 1,
+        "level": 2,
+        "area_type": 2,
+        "rendered_columns": 200,
+        "coin_tiles": 17,
+        "coins_with_nonempty_noncoin_cardinal_neighbor": [
+          {
+            "x": 640,
+            "y": 128,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              82,
+              82,
+              0,
+              82
+            ]
+          },
+          {
+            "x": 720,
+            "y": 128,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              82,
+              82,
+              0,
+              82
+            ]
+          },
+          {
+            "x": 928,
+            "y": 128,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              0,
+              194,
+              0,
+              82
+            ]
+          },
+          {
+            "x": 944,
+            "y": 128,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              194,
+              194,
+              0,
+              82
+            ]
+          },
+          {
+            "x": 960,
+            "y": 128,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              194,
+              194,
+              0,
+              82
+            ]
+          },
+          {
+            "x": 976,
+            "y": 128,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              194,
+              82,
+              0,
+              82
+            ]
+          },
+          {
+            "x": 1088,
+            "y": 128,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              82,
+              90,
+              0,
+              82
+            ]
+          }
+        ]
+      },
+      {
+        "visit": 7,
+        "world": 4,
+        "level": 1,
+        "area_type": 1,
+        "rendered_columns": 246,
+        "coin_tiles": 16,
+        "coins_with_nonempty_noncoin_cardinal_neighbor": []
+      },
+      {
+        "visit": 8,
+        "world": 4,
+        "level": 2,
+        "area_type": 1,
+        "rendered_columns": 24,
+        "coin_tiles": 0,
+        "coins_with_nonempty_noncoin_cardinal_neighbor": []
+      },
+      {
+        "visit": 9,
+        "world": 4,
+        "level": 2,
+        "area_type": 2,
+        "rendered_columns": 100,
+        "coin_tiles": 3,
+        "coins_with_nonempty_noncoin_cardinal_neighbor": [
+          {
+            "x": 432,
+            "y": 192,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              0,
+              194,
+              0,
+              84
+            ]
+          },
+          {
+            "x": 448,
+            "y": 192,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              194,
+              194,
+              0,
+              84
+            ]
+          },
+          {
+            "x": 464,
+            "y": 192,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              194,
+              82,
+              0,
+              84
+            ]
+          }
+        ]
+      },
+      {
+        "visit": 10,
+        "world": 4,
+        "level": 2,
+        "area_type": 1,
+        "rendered_columns": 72,
+        "coin_tiles": 19,
+        "coins_with_nonempty_noncoin_cardinal_neighbor": [
+          {
+            "x": 192,
+            "y": 128,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              0,
+              194,
+              0,
+              25
+            ]
+          },
+          {
+            "x": 208,
+            "y": 128,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              194,
+              194,
+              0,
+              26
+            ]
+          },
+          {
+            "x": 224,
+            "y": 128,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              194,
+              0,
+              0,
+              27
+            ]
+          },
+          {
+            "x": 256,
+            "y": 64,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              0,
+              194,
+              0,
+              25
+            ]
+          },
+          {
+            "x": 272,
+            "y": 64,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              194,
+              194,
+              0,
+              26
+            ]
+          },
+          {
+            "x": 288,
+            "y": 64,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              194,
+              0,
+              0,
+              27
+            ]
+          },
+          {
+            "x": 352,
+            "y": 64,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              0,
+              194,
+              0,
+              25
+            ]
+          },
+          {
+            "x": 368,
+            "y": 64,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              194,
+              194,
+              0,
+              26
+            ]
+          },
+          {
+            "x": 384,
+            "y": 64,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              194,
+              0,
+              0,
+              27
+            ]
+          },
+          {
+            "x": 416,
+            "y": 96,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              0,
+              194,
+              0,
+              25
+            ]
+          },
+          {
+            "x": 432,
+            "y": 96,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              194,
+              194,
+              0,
+              26
+            ]
+          },
+          {
+            "x": 448,
+            "y": 96,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              194,
+              0,
+              0,
+              27
+            ]
+          },
+          {
+            "x": 480,
+            "y": 48,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              0,
+              194,
+              0,
+              25
+            ]
+          },
+          {
+            "x": 496,
+            "y": 48,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              194,
+              194,
+              0,
+              26
+            ]
+          },
+          {
+            "x": 512,
+            "y": 48,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              194,
+              194,
+              0,
+              26
+            ]
+          },
+          {
+            "x": 528,
+            "y": 48,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              194,
+              194,
+              0,
+              26
+            ]
+          },
+          {
+            "x": 544,
+            "y": 48,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              194,
+              0,
+              0,
+              27
+            ]
+          },
+          {
+            "x": 560,
+            "y": 144,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              0,
+              194,
+              0,
+              26
+            ]
+          },
+          {
+            "x": 576,
+            "y": 144,
+            "tile": 194,
+            "neighbors_L_R_U_D": [
+              194,
+              0,
+              0,
+              26
+            ]
+          }
+        ]
+      },
+      {
+        "visit": 11,
+        "world": 8,
+        "level": 1,
+        "area_type": 1,
+        "rendered_columns": 396,
+        "coin_tiles": 15,
+        "coins_with_nonempty_noncoin_cardinal_neighbor": []
+      },
+      {
+        "visit": 12,
+        "world": 8,
+        "level": 2,
+        "area_type": 1,
+        "rendered_columns": 232,
+        "coin_tiles": 0,
+        "coins_with_nonempty_noncoin_cardinal_neighbor": []
+      },
+      {
+        "visit": 13,
+        "world": 8,
+        "level": 3,
+        "area_type": 1,
+        "rendered_columns": 236,
+        "coin_tiles": 0,
+        "coins_with_nonempty_noncoin_cardinal_neighbor": []
+      },
+      {
+        "visit": 14,
+        "world": 8,
+        "level": 4,
+        "area_type": 3,
+        "rendered_columns": 96,
+        "coin_tiles": 0,
+        "coins_with_nonempty_noncoin_cardinal_neighbor": []
+      },
+      {
+        "visit": 15,
+        "world": 8,
+        "level": 4,
+        "area_type": 3,
+        "rendered_columns": 58,
+        "coin_tiles": 0,
+        "coins_with_nonempty_noncoin_cardinal_neighbor": []
+      },
+      {
+        "visit": 16,
+        "world": 8,
+        "level": 4,
+        "area_type": 3,
+        "rendered_columns": 40,
+        "coin_tiles": 0,
+        "coins_with_nonempty_noncoin_cardinal_neighbor": []
+      },
+      {
+        "visit": 17,
+        "world": 8,
+        "level": 4,
+        "area_type": 0,
+        "rendered_columns": 80,
+        "coin_tiles": 0,
+        "coins_with_nonempty_noncoin_cardinal_neighbor": []
+      },
+      {
+        "visit": 18,
+        "world": 8,
+        "level": 4,
+        "area_type": 3,
+        "rendered_columns": 54,
+        "coin_tiles": 0,
+        "coins_with_nonempty_noncoin_cardinal_neighbor": []
+      }
+    ],
+    "map_scope": "Actual collision-buffer columns at rendering time, grouped by area initialization visit. Pending AreaPointer is not treated as a stable loaded-area identity. Nonempty adjacency alone is not useful collision geometry.",
+    "actual_collection_events": 71,
+    "all_later_collision_counters_zero": true,
+    "collections": [
+      {
+        "frame": 701,
+        "visit": 3,
+        "world": 1,
+        "level": 1,
+        "probe_index": 19,
+        "player_x": 52.375,
+        "player_y": 135,
+        "sampled_x": 65,
+        "sampled_y": 159,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          82,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 712,
+        "visit": 3,
+        "world": 1,
+        "level": 1,
+        "probe_index": 16,
+        "player_x": 69.8125,
+        "player_y": 113,
+        "sampled_x": 81,
+        "sampled_y": 145,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          194,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 713,
+        "visit": 3,
+        "world": 1,
+        "level": 1,
+        "probe_index": 14,
+        "player_x": 71.8125,
+        "player_y": 109,
+        "sampled_x": 79,
+        "sampled_y": 127,
+        "probes_head_feet_sides": [
+          194,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 714,
+        "visit": 3,
+        "world": 1,
+        "level": 1,
+        "probe_index": 14,
+        "player_x": 73.9375,
+        "player_y": 105,
+        "sampled_x": 81,
+        "sampled_y": 123,
+        "probes_head_feet_sides": [
+          194,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 718,
+        "visit": 3,
+        "world": 1,
+        "level": 1,
+        "probe_index": 19,
+        "player_x": 83.375,
+        "player_y": 97,
+        "sampled_x": 96,
+        "sampled_y": 121,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 725,
+        "visit": 3,
+        "world": 1,
+        "level": 1,
+        "probe_index": 19,
+        "player_x": 100.875,
+        "player_y": 103,
+        "sampled_x": 113,
+        "sampled_y": 127,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 728,
+        "visit": 3,
+        "world": 1,
+        "level": 1,
+        "probe_index": 15,
+        "player_x": 108.375,
+        "player_y": 114,
+        "sampled_x": 111,
+        "sampled_y": 146,
+        "probes_head_feet_sides": [
+          0,
+          194,
+          194,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 729,
+        "visit": 3,
+        "world": 1,
+        "level": 1,
+        "probe_index": 15,
+        "player_x": 110.875,
+        "player_y": 118,
+        "sampled_x": 113,
+        "sampled_y": 150,
+        "probes_head_feet_sides": [
+          0,
+          194,
+          194,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 731,
+        "visit": 3,
+        "world": 1,
+        "level": 1,
+        "probe_index": 19,
+        "player_x": 115.875,
+        "player_y": 126,
+        "sampled_x": 128,
+        "sampled_y": 150,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 738,
+        "visit": 3,
+        "world": 1,
+        "level": 1,
+        "probe_index": 14,
+        "player_x": 133.375,
+        "player_y": 107,
+        "sampled_x": 141,
+        "sampled_y": 125,
+        "probes_head_feet_sides": [
+          194,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 740,
+        "visit": 3,
+        "world": 1,
+        "level": 1,
+        "probe_index": 14,
+        "player_x": 138.375,
+        "player_y": 102,
+        "sampled_x": 146,
+        "sampled_y": 120,
+        "probes_head_feet_sides": [
+          194,
+          0,
+          0,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 744,
+        "visit": 3,
+        "world": 1,
+        "level": 1,
+        "probe_index": 19,
+        "player_x": 148.375,
+        "player_y": 99,
+        "sampled_x": 161,
+        "sampled_y": 123,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 750,
+        "visit": 3,
+        "world": 1,
+        "level": 1,
+        "probe_index": 15,
+        "player_x": 163.375,
+        "player_y": 113,
+        "sampled_x": 166,
+        "sampled_y": 145,
+        "probes_head_feet_sides": [
+          0,
+          194,
+          194,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 2764,
+        "visit": 6,
+        "world": 1,
+        "level": 2,
+        "probe_index": 14,
+        "player_x": 662.6875,
+        "player_y": 75,
+        "sampled_x": 670,
+        "sampled_y": 93,
+        "probes_head_feet_sides": [
+          194,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 2765,
+        "visit": 6,
+        "world": 1,
+        "level": 2,
+        "probe_index": 14,
+        "player_x": 665.1875,
+        "player_y": 70,
+        "sampled_x": 673,
+        "sampled_y": 88,
+        "probes_head_feet_sides": [
+          194,
+          0,
+          0,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 2769,
+        "visit": 6,
+        "world": 1,
+        "level": 2,
+        "probe_index": 19,
+        "player_x": 675.1875,
+        "player_y": 56,
+        "sampled_x": 688,
+        "sampled_y": 80,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 2776,
+        "visit": 6,
+        "world": 1,
+        "level": 2,
+        "probe_index": 16,
+        "player_x": 692.6875,
+        "player_y": 54,
+        "sampled_x": 704,
+        "sampled_y": 86,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          194,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 3035,
+        "visit": 6,
+        "world": 1,
+        "level": 2,
+        "probe_index": 14,
+        "player_x": 1337.9375,
+        "player_y": 75,
+        "sampled_x": 1345,
+        "sampled_y": 93,
+        "probes_head_feet_sides": [
+          194,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 3039,
+        "visit": 6,
+        "world": 1,
+        "level": 2,
+        "probe_index": 19,
+        "player_x": 1347.9375,
+        "player_y": 56,
+        "sampled_x": 1360,
+        "sampled_y": 80,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 3049,
+        "visit": 6,
+        "world": 1,
+        "level": 2,
+        "probe_index": 16,
+        "player_x": 1372.9375,
+        "player_y": 48,
+        "sampled_x": 1384,
+        "sampled_y": 80,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          194,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 3052,
+        "visit": 6,
+        "world": 1,
+        "level": 2,
+        "probe_index": 16,
+        "player_x": 1380.4375,
+        "player_y": 56,
+        "sampled_x": 1392,
+        "sampled_y": 88,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          194,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 3060,
+        "visit": 6,
+        "world": 1,
+        "level": 2,
+        "probe_index": 14,
+        "player_x": 1400.4375,
+        "player_y": 70,
+        "sampled_x": 1408,
+        "sampled_y": 88,
+        "probes_head_feet_sides": [
+          194,
+          0,
+          0,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 3065,
+        "visit": 6,
+        "world": 1,
+        "level": 2,
+        "probe_index": 16,
+        "player_x": 1412.9375,
+        "player_y": 48,
+        "sampled_x": 1424,
+        "sampled_y": 80,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          194,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 4247,
+        "visit": 7,
+        "world": 4,
+        "level": 1,
+        "probe_index": 14,
+        "player_x": 663.0625,
+        "player_y": 140,
+        "sampled_x": 671,
+        "sampled_y": 158,
+        "probes_head_feet_sides": [
+          194,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 4252,
+        "visit": 7,
+        "world": 4,
+        "level": 1,
+        "probe_index": 14,
+        "player_x": 675.5625,
+        "player_y": 125,
+        "sampled_x": 683,
+        "sampled_y": 143,
+        "probes_head_feet_sides": [
+          194,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 4254,
+        "visit": 7,
+        "world": 4,
+        "level": 1,
+        "probe_index": 14,
+        "player_x": 680.5625,
+        "player_y": 123,
+        "sampled_x": 688,
+        "sampled_y": 141,
+        "probes_head_feet_sides": [
+          194,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 4259,
+        "visit": 7,
+        "world": 4,
+        "level": 1,
+        "probe_index": 19,
+        "player_x": 693.0625,
+        "player_y": 128,
+        "sampled_x": 706,
+        "sampled_y": 152,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 4649,
+        "visit": 7,
+        "world": 4,
+        "level": 1,
+        "probe_index": 19,
+        "player_x": 1668.0625,
+        "player_y": 81,
+        "sampled_x": 1681,
+        "sampled_y": 105,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 4662,
+        "visit": 7,
+        "world": 4,
+        "level": 1,
+        "probe_index": 15,
+        "player_x": 1700.5625,
+        "player_y": 65,
+        "sampled_x": 1703,
+        "sampled_y": 97,
+        "probes_head_feet_sides": [
+          0,
+          194,
+          194,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 4663,
+        "visit": 7,
+        "world": 4,
+        "level": 1,
+        "probe_index": 16,
+        "player_x": 1703.0625,
+        "player_y": 68,
+        "sampled_x": 1715,
+        "sampled_y": 100,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          194,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 4668,
+        "visit": 7,
+        "world": 4,
+        "level": 1,
+        "probe_index": 19,
+        "player_x": 1715.5625,
+        "player_y": 86,
+        "sampled_x": 1728,
+        "sampled_y": 110,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 4740,
+        "visit": 7,
+        "world": 4,
+        "level": 1,
+        "probe_index": 19,
+        "player_x": 1895.5625,
+        "player_y": 84,
+        "sampled_x": 1908,
+        "sampled_y": 108,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 4745,
+        "visit": 7,
+        "world": 4,
+        "level": 1,
+        "probe_index": 16,
+        "player_x": 1908.0625,
+        "player_y": 66,
+        "sampled_x": 1920,
+        "sampled_y": 98,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          194,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 4752,
+        "visit": 7,
+        "world": 4,
+        "level": 1,
+        "probe_index": 16,
+        "player_x": 1925.5625,
+        "player_y": 64,
+        "sampled_x": 1937,
+        "sampled_y": 96,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          194,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 4758,
+        "visit": 7,
+        "world": 4,
+        "level": 1,
+        "probe_index": 19,
+        "player_x": 1940.5625,
+        "player_y": 83,
+        "sampled_x": 1953,
+        "sampled_y": 107,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 4843,
+        "visit": 7,
+        "world": 4,
+        "level": 1,
+        "probe_index": 14,
+        "player_x": 2153.0625,
+        "player_y": 88,
+        "sampled_x": 2161,
+        "sampled_y": 106,
+        "probes_head_feet_sides": [
+          194,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 4847,
+        "visit": 7,
+        "world": 4,
+        "level": 1,
+        "probe_index": 19,
+        "player_x": 2163.0625,
+        "player_y": 73,
+        "sampled_x": 2176,
+        "sampled_y": 97,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 4854,
+        "visit": 7,
+        "world": 4,
+        "level": 1,
+        "probe_index": 16,
+        "player_x": 2180.5625,
+        "player_y": 69,
+        "sampled_x": 2192,
+        "sampled_y": 101,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          194,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 4860,
+        "visit": 7,
+        "world": 4,
+        "level": 1,
+        "probe_index": 19,
+        "player_x": 2195.5625,
+        "player_y": 86,
+        "sampled_x": 2208,
+        "sampled_y": 110,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 6765,
+        "visit": 9,
+        "world": 4,
+        "level": 2,
+        "probe_index": 19,
+        "player_x": 419.9375,
+        "player_y": 176,
+        "sampled_x": 432,
+        "sampled_y": 200,
+        "probes_head_feet_sides": [
+          0,
+          84,
+          84,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 6772,
+        "visit": 9,
+        "world": 4,
+        "level": 2,
+        "probe_index": 16,
+        "player_x": 436.9375,
+        "player_y": 166,
+        "sampled_x": 448,
+        "sampled_y": 198,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          194,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 6788,
+        "visit": 9,
+        "world": 4,
+        "level": 2,
+        "probe_index": 15,
+        "player_x": 470.375,
+        "player_y": 163,
+        "sampled_x": 473,
+        "sampled_y": 195,
+        "probes_head_feet_sides": [
+          0,
+          194,
+          82,
+          0,
+          0,
+          82,
+          82
+        ]
+      },
+      {
+        "frame": 7326,
+        "visit": 10,
+        "world": 4,
+        "level": 2,
+        "probe_index": 19,
+        "player_x": 179.5625,
+        "player_y": 118,
+        "sampled_x": 192,
+        "sampled_y": 142,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 7333,
+        "visit": 10,
+        "world": 4,
+        "level": 2,
+        "probe_index": 19,
+        "player_x": 197.0625,
+        "player_y": 112,
+        "sampled_x": 210,
+        "sampled_y": 136,
+        "probes_head_feet_sides": [
+          0,
+          25,
+          26,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 7339,
+        "visit": 10,
+        "world": 4,
+        "level": 2,
+        "probe_index": 16,
+        "player_x": 212.0625,
+        "player_y": 102,
+        "sampled_x": 224,
+        "sampled_y": 134,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          194,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 7352,
+        "visit": 10,
+        "world": 4,
+        "level": 2,
+        "probe_index": 19,
+        "player_x": 244.5625,
+        "player_y": 53,
+        "sampled_x": 257,
+        "sampled_y": 77,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          25,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 7359,
+        "visit": 10,
+        "world": 4,
+        "level": 2,
+        "probe_index": 16,
+        "player_x": 262.0625,
+        "player_y": 38,
+        "sampled_x": 274,
+        "sampled_y": 70,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          194,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 7370,
+        "visit": 10,
+        "world": 4,
+        "level": 2,
+        "probe_index": 15,
+        "player_x": 289.5625,
+        "player_y": 33,
+        "sampled_x": 292,
+        "sampled_y": 65,
+        "probes_head_feet_sides": [
+          0,
+          194,
+          194,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 7416,
+        "visit": 10,
+        "world": 4,
+        "level": 2,
+        "probe_index": 19,
+        "player_x": 404.5625,
+        "player_y": 82,
+        "sampled_x": 417,
+        "sampled_y": 106,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          25,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 7422,
+        "visit": 10,
+        "world": 4,
+        "level": 2,
+        "probe_index": 19,
+        "player_x": 419.5625,
+        "player_y": 74,
+        "sampled_x": 432,
+        "sampled_y": 98,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 7429,
+        "visit": 10,
+        "world": 4,
+        "level": 2,
+        "probe_index": 16,
+        "player_x": 437.0625,
+        "player_y": 70,
+        "sampled_x": 449,
+        "sampled_y": 102,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          194,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 7441,
+        "visit": 10,
+        "world": 4,
+        "level": 2,
+        "probe_index": 19,
+        "player_x": 467.0625,
+        "player_y": 35,
+        "sampled_x": 480,
+        "sampled_y": 59,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 7448,
+        "visit": 10,
+        "world": 4,
+        "level": 2,
+        "probe_index": 19,
+        "player_x": 484.5625,
+        "player_y": 32,
+        "sampled_x": 497,
+        "sampled_y": 56,
+        "probes_head_feet_sides": [
+          0,
+          25,
+          26,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 7454,
+        "visit": 10,
+        "world": 4,
+        "level": 2,
+        "probe_index": 19,
+        "player_x": 499.5625,
+        "player_y": 32,
+        "sampled_x": 512,
+        "sampled_y": 56,
+        "probes_head_feet_sides": [
+          0,
+          26,
+          26,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 7461,
+        "visit": 10,
+        "world": 4,
+        "level": 2,
+        "probe_index": 19,
+        "player_x": 517.0625,
+        "player_y": 32,
+        "sampled_x": 530,
+        "sampled_y": 56,
+        "probes_head_feet_sides": [
+          0,
+          26,
+          26,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 7467,
+        "visit": 10,
+        "world": 4,
+        "level": 2,
+        "probe_index": 19,
+        "player_x": 532.0625,
+        "player_y": 32,
+        "sampled_x": 545,
+        "sampled_y": 56,
+        "probes_head_feet_sides": [
+          0,
+          26,
+          27,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 8349,
+        "visit": 11,
+        "world": 8,
+        "level": 1,
+        "probe_index": 17,
+        "player_x": 1037.9375,
+        "player_y": 119,
+        "sampled_x": 1039,
+        "sampled_y": 143,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          0,
+          194,
+          194,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 8503,
+        "visit": 11,
+        "world": 8,
+        "level": 1,
+        "probe_index": 14,
+        "player_x": 1422.9375,
+        "player_y": 123,
+        "sampled_x": 1430,
+        "sampled_y": 141,
+        "probes_head_feet_sides": [
+          194,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 8557,
+        "visit": 11,
+        "world": 8,
+        "level": 1,
+        "probe_index": 16,
+        "player_x": 1557.9375,
+        "player_y": 104,
+        "sampled_x": 1569,
+        "sampled_y": 136,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          194,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 8627,
+        "visit": 11,
+        "world": 8,
+        "level": 1,
+        "probe_index": 19,
+        "player_x": 1732.9375,
+        "player_y": 50,
+        "sampled_x": 1745,
+        "sampled_y": 74,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 8634,
+        "visit": 11,
+        "world": 8,
+        "level": 1,
+        "probe_index": 16,
+        "player_x": 1750.4375,
+        "player_y": 37,
+        "sampled_x": 1762,
+        "sampled_y": 69,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          194,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 9360,
+        "visit": 11,
+        "world": 8,
+        "level": 1,
+        "probe_index": 14,
+        "player_x": 3565.4375,
+        "player_y": 123,
+        "sampled_x": 3573,
+        "sampled_y": 141,
+        "probes_head_feet_sides": [
+          194,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 9363,
+        "visit": 11,
+        "world": 8,
+        "level": 1,
+        "probe_index": 19,
+        "player_x": 3572.9375,
+        "player_y": 118,
+        "sampled_x": 3585,
+        "sampled_y": 142,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 9742,
+        "visit": 11,
+        "world": 8,
+        "level": 1,
+        "probe_index": 16,
+        "player_x": 4520.4375,
+        "player_y": 97,
+        "sampled_x": 4532,
+        "sampled_y": 129,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          194,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 9747,
+        "visit": 11,
+        "world": 8,
+        "level": 1,
+        "probe_index": 19,
+        "player_x": 4532.9375,
+        "player_y": 117,
+        "sampled_x": 4545,
+        "sampled_y": 141,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 9799,
+        "visit": 11,
+        "world": 8,
+        "level": 1,
+        "probe_index": 14,
+        "player_x": 4662.9375,
+        "player_y": 123,
+        "sampled_x": 4670,
+        "sampled_y": 141,
+        "probes_head_feet_sides": [
+          194,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 9824,
+        "visit": 11,
+        "world": 8,
+        "level": 1,
+        "probe_index": 19,
+        "player_x": 4725.4375,
+        "player_y": 117,
+        "sampled_x": 4738,
+        "sampled_y": 141,
+        "probes_head_feet_sides": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          194,
+          194
+        ]
+      },
+      {
+        "frame": 9956,
+        "visit": 11,
+        "world": 8,
+        "level": 1,
+        "probe_index": 14,
+        "player_x": 5053.4375,
+        "player_y": 125,
+        "sampled_x": 5061,
+        "sampled_y": 143,
+        "probes_head_feet_sides": [
+          194,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 9961,
+        "visit": 11,
+        "world": 8,
+        "level": 1,
+        "probe_index": 14,
+        "player_x": 5065.9375,
+        "player_y": 124,
+        "sampled_x": 5073,
+        "sampled_y": 142,
+        "probes_head_feet_sides": [
+          194,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 9989,
+        "visit": 11,
+        "world": 8,
+        "level": 1,
+        "probe_index": 14,
+        "player_x": 5135.9375,
+        "player_y": 125,
+        "sampled_x": 5143,
+        "sampled_y": 143,
+        "probes_head_feet_sides": [
+          194,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 9993,
+        "visit": 11,
+        "world": 8,
+        "level": 1,
+        "probe_index": 14,
+        "player_x": 5145.9375,
+        "player_y": 123,
+        "sampled_x": 5153,
+        "sampled_y": 141,
+        "probes_head_feet_sides": [
+          194,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "decisive_baseline_coin": [
+      {
+        "frame": 6788,
+        "visit": 9,
+        "phase": "before",
+        "world": 3,
+        "level": 1,
+        "area_type": 2,
+        "area_pointer": 47,
+        "player_x": 470,
+        "x_sub": 96,
+        "player_y": 163,
+        "state": 1,
+        "y_speed": 4,
+        "probe_index": 15,
+        "probe_x": 473,
+        "probe_y": 195,
+        "metatile": 194,
+        "block_pointer": 1501,
+        "row_offset": 160,
+        "foot_after": 0,
+        "side_after": 0,
+        "land_after": 0,
+        "impede_after": 0,
+        "probe0": 0,
+        "probe1": 194,
+        "probe2": 82,
+        "probe3": 0,
+        "probe4": 0,
+        "probe5": 82,
+        "probe6": 82
+      },
+      {
+        "frame": 6788,
+        "visit": 9,
+        "phase": "after",
+        "world": 3,
+        "level": 1,
+        "area_type": 2,
+        "area_pointer": 47,
+        "player_x": 470,
+        "x_sub": 96,
+        "player_y": 163,
+        "state": 1,
+        "y_speed": 4,
+        "probe_index": 15,
+        "probe_x": 473,
+        "probe_y": 195,
+        "metatile": 194,
+        "block_pointer": 1501,
+        "row_offset": 160,
+        "foot_after": 0,
+        "side_after": 0,
+        "land_after": 0,
+        "impede_after": 0,
+        "probe0": 0,
+        "probe1": 0,
+        "probe2": 82,
+        "probe3": 0,
+        "probe4": 0,
+        "probe5": 82,
+        "probe6": 82
+      }
+    ],
+    "baseline_context": [
+      {
+        "frame": 6783,
+        "x": 464.4375,
+        "y": 145,
+        "state": 1,
+        "speed_raw": 40,
+        "speed_signed": 40,
+        "force": 216,
+        "camera": 352,
+        "side_timer": 0,
+        "engine": 8
+      },
+      {
+        "frame": 6784,
+        "x": 466.9375,
+        "y": 148,
+        "state": 1,
+        "speed_raw": 40,
+        "speed_signed": 40,
+        "force": 216,
+        "camera": 354,
+        "side_timer": 0,
+        "engine": 8
+      },
+      {
+        "frame": 6785,
+        "x": 468.4375,
+        "y": 151,
+        "state": 1,
+        "speed_raw": 0,
+        "speed_signed": 0,
+        "force": 216,
+        "camera": 357,
+        "side_timer": 16,
+        "engine": 8
+      },
+      {
+        "frame": 6786,
+        "x": 469.375,
+        "y": 155,
+        "state": 1,
+        "speed_raw": 0,
+        "speed_signed": 0,
+        "force": 244,
+        "camera": 357,
+        "side_timer": 16,
+        "engine": 8
+      },
+      {
+        "frame": 6787,
+        "x": 470.375,
+        "y": 159,
+        "state": 1,
+        "speed_raw": 0,
+        "speed_signed": 0,
+        "force": 244,
+        "camera": 357,
+        "side_timer": 16,
+        "engine": 8
+      },
+      {
+        "frame": 6788,
+        "x": 470.375,
+        "y": 163,
+        "state": 1,
+        "speed_raw": 0,
+        "speed_signed": 0,
+        "force": 244,
+        "camera": 357,
+        "side_timer": 15,
+        "engine": 8
+      },
+      {
+        "frame": 6789,
+        "x": 471.375,
+        "y": 167,
+        "state": 1,
+        "speed_raw": 0,
+        "speed_signed": 0,
+        "force": 244,
+        "camera": 357,
+        "side_timer": 16,
+        "engine": 8
+      },
+      {
+        "frame": 6790,
+        "x": 472.375,
+        "y": 171,
+        "state": 1,
+        "speed_raw": 0,
+        "speed_signed": 0,
+        "force": 244,
+        "camera": 357,
+        "side_timer": 16,
+        "engine": 8
+      }
+    ]
+  },
+  "pilot": {
+    "manifest": {
+      "status": "complete",
+      "explicit_trials": 17,
+      "automatic_controls": 2,
+      "branch_frame": 6769,
+      "end_frame": 6843,
+      "movie": "/Users/andrewruba/code/smb1-tas/movies/reference/happylee-smb-warps-1715M.fm2",
+      "hashes": {
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "worker": "fc4b1877ec32cb0e8c48b63cb978f17bf08c515a4acc7c53eec2dee4ef0d0f78",
+        "driver": "ab90e2d6b42cd5ef024fdf76be463fbc5717d6a2ed0292a2e9052a3cd63998a0",
+        "config": "8e6cb489d3edb766cba560191ae8224e21abc8ab3dc4784329d66f451adab81f"
+      },
+      "git": {
+        "commit": "ee922f605bf3799f7e58cf0c1d7d62c7675a7228",
+        "dirty": true
+      },
+      "results_sha256": "e333f61c609ee25a760fd8fc5f1f3799368432fc6376162b2d2346ad78df5e39",
+      "trace_sha256": "79b85c7f18851f95e0cf6b550e3e1165e25fd13b77906c1d4cdfe630b6f934b1"
+    },
+    "manifest_sha256": "9974514b3f7ae326c3f81a974c67cb4aff77c1630ac325f59bb83c099fdb8074",
+    "config_sha256": "8e6cb489d3edb766cba560191ae8224e21abc8ab3dc4784329d66f451adab81f",
+    "generator_sha256": "aff2acff8d58906dd102b678aaee7326aeff8f01afd9909e1a69a2d59bf2f84d",
+    "job_sha256": "912aa9ce63af5e85f449648fe7753904b4d4bdc62595b1732200c243e924cdbf",
+    "branch_ram_sha256": "e3be2a8202ea1d20dccfa22f45cfc5ff2b4111f63df52c5c334329bc053a9194",
+    "checks": {
+      "config_generator_equal": true,
+      "all_input_and_tool_hashes": true,
+      "all_exports_equal_declared_edits": true,
+      "complete_trace_coverage": true,
+      "full_baseline_noop_and_grid_baseline_trace_equal": true,
+      "full_baseline_noop_and_grid_baseline_terminal_ram_equal": true,
+      "restored_baseline_control_passed": true
+    },
+    "outcomes": [
+      {
+        "id": "inherited-noop",
+        "movie_sha256": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "terminal_ram_sha256": "9afb0ac6ea42018c27ae9a6272e5b43d355805f2e64df2040bb9f04cf74c9da3",
+        "first_ejection": {
+          "frame": 6785,
+          "x": 468.4375,
+          "y": 151,
+          "state": 1,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 216,
+          "camera": 357,
+          "side_timer": 16,
+          "engine": 8
+        },
+        "corner_coin_disappearance": {
+          "frame": 6788,
+          "x": 470.375,
+          "y": 163,
+          "state": 1,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 244,
+          "camera": 357,
+          "side_timer": 15,
+          "engine": 8
+        },
+        "end": {
+          "frame": 6843,
+          "x": 534.625,
+          "y": 176,
+          "state": 0,
+          "speed_raw": 40,
+          "speed_signed": 40,
+          "force": 208,
+          "camera": 402,
+          "side_timer": 0,
+          "engine": 8
+        },
+        "gate_passed": false
+      },
+      {
+        "id": "j6770-h1",
+        "movie_sha256": "53cf93114da727cb45bd2939c36cb3a8346873a6709b5e5aa809295c552c837c",
+        "terminal_ram_sha256": "64728ee6269838ca7968fc709ff77b482807285a7efacb4fc8952fccca2efe21",
+        "first_ejection": {
+          "frame": 6785,
+          "x": 468.4375,
+          "y": 157,
+          "state": 1,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 104,
+          "camera": 357,
+          "side_timer": 16,
+          "engine": 8
+        },
+        "corner_coin_disappearance": {
+          "frame": 6786,
+          "x": 468.3125,
+          "y": 161,
+          "state": 1,
+          "speed_raw": 254,
+          "speed_signed": -2,
+          "force": 160,
+          "camera": 357,
+          "side_timer": 15,
+          "engine": 8
+        },
+        "end": {
+          "frame": 6843,
+          "x": 466.25,
+          "y": 176,
+          "state": 0,
+          "speed_raw": 2,
+          "speed_signed": 2,
+          "force": 112,
+          "camera": 357,
+          "side_timer": 13,
+          "engine": 8
+        },
+        "gate_passed": false
+      },
+      {
+        "id": "j6770-h2",
+        "movie_sha256": "8f30357e68b3b3cfba65988384f1a1a890ff4279195ce291b1961ce37ead28f0",
+        "terminal_ram_sha256": "25f7081213de23d5358696fc2a3164280d61b5ea24574298ab019d2795103f3d",
+        "first_ejection": {
+          "frame": 6785,
+          "x": 468.4375,
+          "y": 151,
+          "state": 1,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 104,
+          "camera": 357,
+          "side_timer": 16,
+          "engine": 8
+        },
+        "corner_coin_disappearance": {
+          "frame": 6788,
+          "x": 470.3125,
+          "y": 162,
+          "state": 1,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 160,
+          "camera": 357,
+          "side_timer": 15,
+          "engine": 8
+        },
+        "end": {
+          "frame": 6843,
+          "x": 466.0,
+          "y": 176,
+          "state": 0,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 112,
+          "camera": 357,
+          "side_timer": 15,
+          "engine": 8
+        },
+        "gate_passed": false
+      },
+      {
+        "id": "j6770-h3",
+        "movie_sha256": "ef28c70f4541ab6da687ac7ad3b12a10602dd8a94e46d9e38d8fa31f7e812c44",
+        "terminal_ram_sha256": "ec23c37e0e128ec2dd76b1a9af10d0f8c9f694a411eef3bed5aecc9204d857f9",
+        "first_ejection": {
+          "frame": 6785,
+          "x": 468.4375,
+          "y": 152,
+          "state": 1,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 104,
+          "camera": 357,
+          "side_timer": 16,
+          "engine": 8
+        },
+        "corner_coin_disappearance": {
+          "frame": 6787,
+          "x": 469.3125,
+          "y": 160,
+          "state": 1,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 160,
+          "camera": 357,
+          "side_timer": 15,
+          "engine": 8
+        },
+        "end": {
+          "frame": 6843,
+          "x": 466.8125,
+          "y": 176,
+          "state": 0,
+          "speed_raw": 4,
+          "speed_signed": 4,
+          "force": 140,
+          "camera": 358,
+          "side_timer": 11,
+          "engine": 8
+        },
+        "gate_passed": false
+      },
+      {
+        "id": "j6770-h4",
+        "movie_sha256": "8919ec2c53f348a543a44c6d2e644de7e304b94ecf0c3105ab98754d02eb999f",
+        "terminal_ram_sha256": "07b4d3d13455e03f0957c4d7d427a97e812773faeefe12c96df8cef6c5f68481",
+        "first_ejection": {
+          "frame": 6785,
+          "x": 468.4375,
+          "y": 155,
+          "state": 1,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 104,
+          "camera": 357,
+          "side_timer": 16,
+          "engine": 8
+        },
+        "corner_coin_disappearance": {
+          "frame": 6787,
+          "x": 469.3125,
+          "y": 163,
+          "state": 1,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 160,
+          "camera": 357,
+          "side_timer": 15,
+          "engine": 8
+        },
+        "end": {
+          "frame": 6843,
+          "x": 466.4375,
+          "y": 176,
+          "state": 0,
+          "speed_raw": 3,
+          "speed_signed": 3,
+          "force": 112,
+          "camera": 357,
+          "side_timer": 12,
+          "engine": 8
+        },
+        "gate_passed": false
+      },
+      {
+        "id": "j6771-h1",
+        "movie_sha256": "9cf8fd4a0f9e1d58793438db1c3d0ce588745aef10188f807c2fa76cef5a9516",
+        "terminal_ram_sha256": "aba1648199b03a80f074ab6fbaed35580029cd5ba4add2427f985fd221ada608",
+        "first_ejection": {
+          "frame": 6785,
+          "x": 468.4375,
+          "y": 154,
+          "state": 1,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 216,
+          "camera": 357,
+          "side_timer": 16,
+          "engine": 8
+        },
+        "corner_coin_disappearance": {
+          "frame": 6787,
+          "x": 469.375,
+          "y": 161,
+          "state": 1,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 244,
+          "camera": 357,
+          "side_timer": 15,
+          "engine": 8
+        },
+        "end": {
+          "frame": 6843,
+          "x": 466.1875,
+          "y": 176,
+          "state": 0,
+          "speed_raw": 2,
+          "speed_signed": 2,
+          "force": 112,
+          "camera": 357,
+          "side_timer": 13,
+          "engine": 8
+        },
+        "gate_passed": false
+      },
+      {
+        "id": "j6771-h2",
+        "movie_sha256": "d3014741465dde6ff053e28aa47bdcd51089cd244ca0e2df8e207fd9869d80e3",
+        "terminal_ram_sha256": "89d81bd46cd9853a8cda5e339599b2bf5bd1dd1a7e48474644c60836fd7a5c73",
+        "first_ejection": {
+          "frame": 6785,
+          "x": 468.4375,
+          "y": 149,
+          "state": 1,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 216,
+          "camera": 357,
+          "side_timer": 16,
+          "engine": 8
+        },
+        "corner_coin_disappearance": {
+          "frame": 6789,
+          "x": 471.375,
+          "y": 162,
+          "state": 1,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 244,
+          "camera": 357,
+          "side_timer": 15,
+          "engine": 8
+        },
+        "end": {
+          "frame": 6843,
+          "x": 466.125,
+          "y": 176,
+          "state": 0,
+          "speed_raw": 1,
+          "speed_signed": 1,
+          "force": 224,
+          "camera": 357,
+          "side_timer": 13,
+          "engine": 8
+        },
+        "gate_passed": false
+      },
+      {
+        "id": "j6771-h3",
+        "movie_sha256": "a26b779bee0db60de87aec6695285b1b7891f000f6af1d32a98b9fa9a7e3c662",
+        "terminal_ram_sha256": "5fc52976dcead40b51e0a77a020566fb8dcd4f10c52c0ff46cef08550d88c8f8",
+        "first_ejection": {
+          "frame": 6785,
+          "x": 468.4375,
+          "y": 144,
+          "state": 0,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 216,
+          "camera": 357,
+          "side_timer": 16,
+          "engine": 8
+        },
+        "corner_coin_disappearance": {
+          "frame": 6796,
+          "x": 466.4375,
+          "y": 163,
+          "state": 2,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 8,
+          "camera": 357,
+          "side_timer": 7,
+          "engine": 8
+        },
+        "end": {
+          "frame": 6843,
+          "x": 466.3125,
+          "y": 176,
+          "state": 0,
+          "speed_raw": 2,
+          "speed_signed": 2,
+          "force": 112,
+          "camera": 358,
+          "side_timer": 13,
+          "engine": 8
+        },
+        "gate_passed": false
+      },
+      {
+        "id": "j6771-h4",
+        "movie_sha256": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "terminal_ram_sha256": "9afb0ac6ea42018c27ae9a6272e5b43d355805f2e64df2040bb9f04cf74c9da3",
+        "first_ejection": {
+          "frame": 6785,
+          "x": 468.4375,
+          "y": 151,
+          "state": 1,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 216,
+          "camera": 357,
+          "side_timer": 16,
+          "engine": 8
+        },
+        "corner_coin_disappearance": {
+          "frame": 6788,
+          "x": 470.375,
+          "y": 163,
+          "state": 1,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 244,
+          "camera": 357,
+          "side_timer": 15,
+          "engine": 8
+        },
+        "end": {
+          "frame": 6843,
+          "x": 534.625,
+          "y": 176,
+          "state": 0,
+          "speed_raw": 40,
+          "speed_signed": 40,
+          "force": 208,
+          "camera": 402,
+          "side_timer": 0,
+          "engine": 8
+        },
+        "gate_passed": false
+      },
+      {
+        "id": "j6772-h1",
+        "movie_sha256": "f42f8dc09d30b79d204ca10b68ddc06b7c5a3d2b321e4d644e416e34085ee4dc",
+        "terminal_ram_sha256": "25f7081213de23d5358696fc2a3164280d61b5ea24574298ab019d2795103f3d",
+        "first_ejection": {
+          "frame": 6785,
+          "x": 468.4375,
+          "y": 151,
+          "state": 1,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 216,
+          "camera": 357,
+          "side_timer": 16,
+          "engine": 8
+        },
+        "corner_coin_disappearance": {
+          "frame": 6788,
+          "x": 470.375,
+          "y": 161,
+          "state": 1,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 244,
+          "camera": 357,
+          "side_timer": 15,
+          "engine": 8
+        },
+        "end": {
+          "frame": 6843,
+          "x": 466.0,
+          "y": 176,
+          "state": 0,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 112,
+          "camera": 357,
+          "side_timer": 15,
+          "engine": 8
+        },
+        "gate_passed": false
+      },
+      {
+        "id": "j6772-h2",
+        "movie_sha256": "e941370b6e6c69a0eae52c10b69cb90c6769ed4c99c506a1c5f3cfb52f376d4e",
+        "terminal_ram_sha256": "cd8242047ad20a6a5ac72d45bf838c1338d43610cd9a2b08bf1c4eb8aa62032c",
+        "first_ejection": {
+          "frame": 6785,
+          "x": 468.4375,
+          "y": 144,
+          "state": 0,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 216,
+          "camera": 357,
+          "side_timer": 16,
+          "engine": 8
+        },
+        "corner_coin_disappearance": {
+          "frame": 6796,
+          "x": 466.4375,
+          "y": 163,
+          "state": 2,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 8,
+          "camera": 357,
+          "side_timer": 7,
+          "engine": 8
+        },
+        "end": {
+          "frame": 6843,
+          "x": 466.3125,
+          "y": 176,
+          "state": 0,
+          "speed_raw": 2,
+          "speed_signed": 2,
+          "force": 112,
+          "camera": 358,
+          "side_timer": 13,
+          "engine": 8
+        },
+        "gate_passed": false
+      },
+      {
+        "id": "j6772-h3",
+        "movie_sha256": "fe15c85f66134b4e518d4c4be7afa8e35bcbcf4d207359d53aa31a8abe77692d",
+        "terminal_ram_sha256": "56d18b9b359964820c345245da3964a3574ba6a15b9b1151c7e6e8ac64f5dae8",
+        "first_ejection": {
+          "frame": 6785,
+          "x": 468.4375,
+          "y": 142,
+          "state": 1,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 216,
+          "camera": 357,
+          "side_timer": 16,
+          "engine": 8
+        },
+        "corner_coin_disappearance": {
+          "frame": 6797,
+          "x": 466.4375,
+          "y": 163,
+          "state": 2,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 148,
+          "camera": 357,
+          "side_timer": 7,
+          "engine": 8
+        },
+        "end": {
+          "frame": 6843,
+          "x": 466.1875,
+          "y": 176,
+          "state": 0,
+          "speed_raw": 2,
+          "speed_signed": 2,
+          "force": 112,
+          "camera": 358,
+          "side_timer": 13,
+          "engine": 8
+        },
+        "gate_passed": false
+      },
+      {
+        "id": "j6772-h4",
+        "movie_sha256": "a89d5357ee3eae82a431bef084bef044ad50efb1f56e258e48881cfa0688db9c",
+        "terminal_ram_sha256": "42608df9ad94558a70c11d902e4c5c8861af6b048c43d7d06de89912f899a091",
+        "first_ejection": {
+          "frame": 6785,
+          "x": 468.4375,
+          "y": 138,
+          "state": 1,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 216,
+          "camera": 357,
+          "side_timer": 16,
+          "engine": 8
+        },
+        "corner_coin_disappearance": {
+          "frame": 6817,
+          "x": 466.1875,
+          "y": 162,
+          "state": 1,
+          "speed_raw": 1,
+          "speed_signed": 1,
+          "force": 180,
+          "camera": 357,
+          "side_timer": 13,
+          "engine": 8
+        },
+        "end": {
+          "frame": 6843,
+          "x": 466.0,
+          "y": 176,
+          "state": 0,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 224,
+          "camera": 357,
+          "side_timer": 15,
+          "engine": 8
+        },
+        "gate_passed": false
+      },
+      {
+        "id": "j6773-h1",
+        "movie_sha256": "f399ca8f2b8b3d00ba5a3df3b3fbc8aee258d5e94be73b818c88dd9f38ac5257",
+        "terminal_ram_sha256": "89d81bd46cd9853a8cda5e339599b2bf5bd1dd1a7e48474644c60836fd7a5c73",
+        "first_ejection": {
+          "frame": 6785,
+          "x": 468.4375,
+          "y": 150,
+          "state": 1,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 216,
+          "camera": 357,
+          "side_timer": 16,
+          "engine": 8
+        },
+        "corner_coin_disappearance": {
+          "frame": 6789,
+          "x": 471.375,
+          "y": 161,
+          "state": 1,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 244,
+          "camera": 357,
+          "side_timer": 15,
+          "engine": 8
+        },
+        "end": {
+          "frame": 6843,
+          "x": 466.125,
+          "y": 176,
+          "state": 0,
+          "speed_raw": 1,
+          "speed_signed": 1,
+          "force": 224,
+          "camera": 357,
+          "side_timer": 13,
+          "engine": 8
+        },
+        "gate_passed": false
+      },
+      {
+        "id": "j6773-h2",
+        "movie_sha256": "cd08b09cdecb693086a42b624db09a479ab66b94636cb75665343c269c69c641",
+        "terminal_ram_sha256": "09a6414d1162fc480d63a8e53a5d6f6c78e2aa48d6c50fcafd48b0485d89a176",
+        "first_ejection": {
+          "frame": 6785,
+          "x": 468.4375,
+          "y": 144,
+          "state": 0,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 216,
+          "camera": 357,
+          "side_timer": 16,
+          "engine": 8
+        },
+        "corner_coin_disappearance": {
+          "frame": 6795,
+          "x": 466.4375,
+          "y": 160,
+          "state": 2,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 8,
+          "camera": 357,
+          "side_timer": 8,
+          "engine": 8
+        },
+        "end": {
+          "frame": 6843,
+          "x": 466.3125,
+          "y": 176,
+          "state": 0,
+          "speed_raw": 2,
+          "speed_signed": 2,
+          "force": 112,
+          "camera": 358,
+          "side_timer": 13,
+          "engine": 8
+        },
+        "gate_passed": false
+      },
+      {
+        "id": "j6773-h3",
+        "movie_sha256": "1a1edfe646f496cd4539d47afca9f44e32143c5ec9a3fe7f62261b940fb8b7d2",
+        "terminal_ram_sha256": "9d8096a799714a1e977be55beee40a4e5297ad8f0e69cb2d49f65c1b51dc65db",
+        "first_ejection": {
+          "frame": 6785,
+          "x": 468.4375,
+          "y": 141,
+          "state": 1,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 216,
+          "camera": 357,
+          "side_timer": 16,
+          "engine": 8
+        },
+        "corner_coin_disappearance": {
+          "frame": 6798,
+          "x": 466.375,
+          "y": 163,
+          "state": 2,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 244,
+          "camera": 357,
+          "side_timer": 7,
+          "engine": 8
+        },
+        "end": {
+          "frame": 6843,
+          "x": 466.25,
+          "y": 176,
+          "state": 0,
+          "speed_raw": 2,
+          "speed_signed": 2,
+          "force": 112,
+          "camera": 358,
+          "side_timer": 13,
+          "engine": 8
+        },
+        "gate_passed": false
+      },
+      {
+        "id": "j6773-h4",
+        "movie_sha256": "a3d3a3638513fee26790d798ef797c4247a5c43142661ec4b16c3b733bc27471",
+        "terminal_ram_sha256": "42608df9ad94558a70c11d902e4c5c8861af6b048c43d7d06de89912f899a091",
+        "first_ejection": {
+          "frame": 6785,
+          "x": 468.4375,
+          "y": 137,
+          "state": 1,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 216,
+          "camera": 357,
+          "side_timer": 16,
+          "engine": 8
+        },
+        "corner_coin_disappearance": {
+          "frame": 6817,
+          "x": 466.1875,
+          "y": 162,
+          "state": 1,
+          "speed_raw": 1,
+          "speed_signed": 1,
+          "force": 180,
+          "camera": 357,
+          "side_timer": 13,
+          "engine": 8
+        },
+        "end": {
+          "frame": 6843,
+          "x": 466.0,
+          "y": 176,
+          "state": 0,
+          "speed_raw": 0,
+          "speed_signed": 0,
+          "force": 224,
+          "camera": 357,
+          "side_timer": 15,
+          "engine": 8
+        },
+        "gate_passed": false
+      }
+    ],
+    "gate_passes": 0,
+    "repair_entries": 0,
+    "comparison_6843": {
+      "r000": {
+        "frame": 6843,
+        "x": 534.625,
+        "y": 176,
+        "state": 0,
+        "speed_raw": 40,
+        "speed_signed": 40,
+        "force": 208,
+        "camera": 402,
+        "side_timer": 0,
+        "engine": 8
+      },
+      "e017_nine_frame_route": {
+        "x": 558.9375,
+        "y": 112,
+        "speed": 40,
+        "camera": 426
+      },
+      "e017_reference_trace_sha256": "d421d47cc89321e156abde1366e535e8573a5f32b6ef391ea6dea97b5a4f4b2d"
+    },
+    "original_start_crosschecks": [
+      {
+        "native_id": "baseline",
+        "fceux_case": "r000",
+        "frames": 74,
+        "common_ram_fields": 71,
+        "field_names": [
+          "area_offset",
+          "area_type",
+          "camera_page",
+          "camera_x",
+          "collision",
+          "current_page",
+          "enemy_flag0",
+          "enemy_flag1",
+          "enemy_flag2",
+          "enemy_flag3",
+          "enemy_flag4",
+          "enemy_flag5",
+          "enemy_id0",
+          "enemy_id1",
+          "enemy_id2",
+          "enemy_id3",
+          "enemy_id4",
+          "enemy_id5",
+          "enemy_offset",
+          "enemy_page0",
+          "enemy_page1",
+          "enemy_page2",
+          "enemy_page3",
+          "enemy_page4",
+          "enemy_page5",
+          "enemy_state0",
+          "enemy_state1",
+          "enemy_state2",
+          "enemy_state3",
+          "enemy_state4",
+          "enemy_state5",
+          "enemy_x0",
+          "enemy_x1",
+          "enemy_x2",
+          "enemy_x3",
+          "enemy_x4",
+          "enemy_x5",
+          "enemy_y0",
+          "enemy_y1",
+          "enemy_y2",
+          "enemy_y3",
+          "enemy_y4",
+          "enemy_y5",
+          "enemy_y_high0",
+          "enemy_y_high1",
+          "enemy_y_high2",
+          "enemy_y_high3",
+          "enemy_y_high4",
+          "enemy_y_high5",
+          "engine",
+          "entrance",
+          "facing",
+          "force",
+          "interval",
+          "level",
+          "mode",
+          "player_size",
+          "player_status",
+          "saved_pad",
+          "scroll_lock",
+          "side_timer",
+          "speed",
+          "state",
+          "task",
+          "world",
+          "x",
+          "x_page",
+          "x_sub",
+          "y",
+          "y_high",
+          "y_speed"
+        ],
+        "all_equal": true
+      },
+      {
+        "native_id": "j6770-h1",
+        "fceux_case": "closest",
+        "frames": 74,
+        "common_ram_fields": 71,
+        "field_names": [
+          "area_offset",
+          "area_type",
+          "camera_page",
+          "camera_x",
+          "collision",
+          "current_page",
+          "enemy_flag0",
+          "enemy_flag1",
+          "enemy_flag2",
+          "enemy_flag3",
+          "enemy_flag4",
+          "enemy_flag5",
+          "enemy_id0",
+          "enemy_id1",
+          "enemy_id2",
+          "enemy_id3",
+          "enemy_id4",
+          "enemy_id5",
+          "enemy_offset",
+          "enemy_page0",
+          "enemy_page1",
+          "enemy_page2",
+          "enemy_page3",
+          "enemy_page4",
+          "enemy_page5",
+          "enemy_state0",
+          "enemy_state1",
+          "enemy_state2",
+          "enemy_state3",
+          "enemy_state4",
+          "enemy_state5",
+          "enemy_x0",
+          "enemy_x1",
+          "enemy_x2",
+          "enemy_x3",
+          "enemy_x4",
+          "enemy_x5",
+          "enemy_y0",
+          "enemy_y1",
+          "enemy_y2",
+          "enemy_y3",
+          "enemy_y4",
+          "enemy_y5",
+          "enemy_y_high0",
+          "enemy_y_high1",
+          "enemy_y_high2",
+          "enemy_y_high3",
+          "enemy_y_high4",
+          "enemy_y_high5",
+          "engine",
+          "entrance",
+          "facing",
+          "force",
+          "interval",
+          "level",
+          "mode",
+          "player_size",
+          "player_status",
+          "saved_pad",
+          "scroll_lock",
+          "side_timer",
+          "speed",
+          "state",
+          "task",
+          "world",
+          "x",
+          "x_page",
+          "x_sub",
+          "y",
+          "y_high",
+          "y_speed"
+        ],
+        "all_equal": true
+      }
+    ],
+    "selected_negative_coin": [
+      {
+        "frame": 6786,
+        "visit": 9,
+        "phase": "before",
+        "world": 3,
+        "level": 1,
+        "area_type": 2,
+        "area_pointer": 47,
+        "player_x": 468,
+        "x_sub": 80,
+        "player_y": 161,
+        "state": 1,
+        "y_speed": 4,
+        "probe_index": 15,
+        "probe_x": 471,
+        "probe_y": 193,
+        "metatile": 194,
+        "block_pointer": 1501,
+        "row_offset": 160,
+        "foot_after": 0,
+        "side_after": 0,
+        "land_after": 0,
+        "impede_after": 0,
+        "probe0": 0,
+        "probe1": 194,
+        "probe2": 82,
+        "probe3": 0,
+        "probe4": 0,
+        "probe5": 82,
+        "probe6": 82
+      },
+      {
+        "frame": 6786,
+        "visit": 9,
+        "phase": "after",
+        "world": 3,
+        "level": 1,
+        "area_type": 2,
+        "area_pointer": 47,
+        "player_x": 468,
+        "x_sub": 80,
+        "player_y": 161,
+        "state": 1,
+        "y_speed": 4,
+        "probe_index": 15,
+        "probe_x": 471,
+        "probe_y": 193,
+        "metatile": 194,
+        "block_pointer": 1501,
+        "row_offset": 160,
+        "foot_after": 0,
+        "side_after": 0,
+        "land_after": 0,
+        "impede_after": 0,
+        "probe0": 0,
+        "probe1": 0,
+        "probe2": 82,
+        "probe3": 0,
+        "probe4": 0,
+        "probe5": 82,
+        "probe6": 82
+      }
+    ],
+    "prior_hop_bound": [
+      {
+        "frame": 6768,
+        "x": 427.0625,
+        "y": 173,
+        "state": 1,
+        "speed_raw": 38,
+        "speed_signed": 38,
+        "force": 128,
+        "camera": 315,
+        "side_timer": 0,
+        "engine": 8
+      },
+      {
+        "frame": 6769,
+        "x": 429.4375,
+        "y": 176,
+        "state": 0,
+        "speed_raw": 38,
+        "speed_signed": 38,
+        "force": 128,
+        "camera": 317,
+        "side_timer": 0,
+        "engine": 8
+      }
+    ],
+    "conclusion": "Every candidate ejects at6785 before the coin is collected. Closest contactY157 is below the required numericalY160. All15 changed movies are behind both R000 and E017 at6843; no repair family earned."
+  },
+  "timing": {
+    "full_run_gain_verified": false,
+    "baseline_displayed_finish": 17868,
+    "observations_are_not_changed_movie_timing_gains": true
+  }
+}

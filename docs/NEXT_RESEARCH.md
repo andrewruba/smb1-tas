@@ -1,8 +1,10 @@
 # Next TAS research plan
 
-Execution is tracked in [E025](../experiments/E025-next-route-tests/README.md).
-The proposal below is preserved as the pretrial plan; use the experiment results
-for tested bounds, retained diagnostics, and remaining uncertainties.
+Executed as [E025](../experiments/E025-next-route-tests/README.md): 63 controller-input
+entries (14 wall, 32 roof, 17 coin), plus unchanged castle observations. No
+qualifying route gain or record promotion resulted; no conditional repair search
+ran. The proposal below is preserved as the pretrial plan. Use E025 for tested
+bounds, retained early-fall/contact states, and conditions for reopening them.
 
 Start with a **14-entry 8-4 launch/contact pilot**, then make the **earlier 4-2
 roof approach** the main route investigation. Both change geometry that the

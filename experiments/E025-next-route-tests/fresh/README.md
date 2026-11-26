@@ -38,6 +38,18 @@ raises occupancy to four; that later count is not a one-object deficit at the
 allocation call. R000's8-3 call at14461 finds zero occupied normal slots and
 returns X0/carry0. None replaces slot5's pole flag.
 
+The direct route does have four occupied slots during12250–12269, but loses
+slot4's Buzzy Beetle at12270: X3030, camera3104, moving right at0.5 pixels/frame.
+The source's offscreen check (`10168–10196`) gives a cutoff of camera−73 for
+ID2, because its Piranha comparison leaves carry clear before SBC `$48`.
+The resulting cutoff3031 is consistent with the observed clearing; no
+erase-instruction hook was recorded, so that causal explanation is an inference.
+At the castle call39 frames later, camera3201, both slots3 and4 are empty.
+Keeping the Buzzy alone would still require another fifth object. The four-slot
+count after the call includes the newly created star and cannot satisfy the
+loader's earlier condition. This is not an affordable one-object-deficit setup
+established by the observed route.
+
 The E016 `upstream-slot3-lower-tie.fm2` movie does not reach the8-2 castle loader
 under its inherited continuation. Its camera stalls at3157, then it dies and
 restarts. The previous E016 original-start verification ended at12300 and
@@ -88,6 +100,8 @@ family. It targets the low R000 corner with the verified coin early return.
 
 The native observer is a local copy of E023's fixed-input restoration observer,
 extended with the actual coin/neighbor bytes at `$067D` and `$064E/$065E/$066E/$067E`.
+These per-frame coin/neighbor observations are not supplied by the shared
+bounded harness; input validation/export still uses that harness's parser.
 It checks full prefix replay/restoration and exports original-start movies.
 The shared input parser validates edits and preserves simultaneous directions.
 
@@ -106,6 +120,62 @@ python3 experiments/E025-next-route-tests/fresh/coin_generate.py --out experimen
 python3 experiments/E025-next-route-tests/fresh/coin_native.py --config experiments/E025-next-route-tests/fresh/coin-config.json --out local/experiments/E025/fresh-coin-001
 ```
 
-Compact evidence and reproducibility checks will be retained here; full traces,
-collision-buffer maps and playback output remain local. No timing improvement
-or global exclusion is inferred from these finite diagnostics.
+## Completed pilot and independent negative replay
+
+The exact family was committed in `ee922f6` before execution. All17 entries and
+two automatic direct/restored controls completed in `fresh-coin-001`. The two
+baseline-input entries match the direct baseline's entire trace and terminal
+2KiB RAM. All exported movies match the declared A-only edits exactly.
+
+**No entry passes the coin/contact gate.** Every entry's first side ejection
+is6785, before its corner coin is collected. The closest height is
+`j6770-h1`: Y157 at6785, three pixels above the Y160 threshold, with speed
+already reset. It collects the coin at6786, with raw speed254 meaning signed
+−2, not a fast positive speed. All15 changed movies remain near X466 at6843.
+
+| Comparison at6843 | World X | Y | Raw speed | Camera |
+| --- | ---: | ---: | ---: | ---: |
+| R000 / two unchanged pilot entries |534.625|176|40|402|
+| Closest new contact `j6770-h1` |466.25|176|2|357|
+| Retained E017 nine-frame route |558.9375|112|40|426|
+
+The earlier E008 top parent is X554.8125 at6843, and its faster-contact state is
+X556.5 but needed a middle-route repair. The E017 comparison above includes
+that repaired top-route line; a local lead over R000 alone would not establish
+a new best. This pilot does not even produce such a lead.
+
+Moving A one frame earlier is unavailable from this fixed prefix: at6768
+Mario is airborne at Y173, then lands at6769/Y176. Thus6770 is the earliest
+fresh jump here. Changing the preceding hop would be a different, untested
+family; none is authorized or inferred useful by these results.
+
+The retained [negative representative](candidates/j6770-h1.fm2), SHA256
+`53cf93114da727cb45bd2939c36cb3a8346873a6709b5e5aa809295c552c837c`, was independently
+replayed from original start through6843 in pinned FCEUX. It confirms the6785
+speed reset and6786 coin early return. All71 common RAM fields match native
+over74 frames; the R000 native control separately matches the unchanged
+original-start FCEUX trace over the same74 frames. `coin_verify.py` uses the
+original immutable `observe.lua`; it introduces no gameplay edits.
+
+The complete R000 diagnostic records71 coin collections and89 loaded coin
+tiles. Only the4-2/X464,Y192 collection has the observed later brick probes
+needed for this pilot. Other loaded adjacencies alone are not evidence of a
+useful clip. The traversed8-4 areas contain no loaded coin tiles in this trace,
+so no coin shortcut at the raised-pipe contact was identified.
+
+Both fresh leads stop here: zero castle input entries,17 coin entries, zero
+repairs. These finite failures do not establish global impossibility. No
+new section timing or full-run gain is claimed.
+
+Compact [evidence](evidence/summary.json) retains exact source/movie/tool/output
+hashes, all castle allocator snapshots, slot5 changes, loaded coin adjacencies,
+coin samples, all17 pilot outcomes, controls and native/FCEUX comparisons.
+[Results](results.csv) separate unchanged observations from input entries.
+Full traces, collision-buffer maps and failed-launch manifests remain local.
+
+```sh
+python3 experiments/E025-next-route-tests/fresh/catalog.py --check
+```
+
+The default also checks; `--write` creates absent evidence once and refuses
+replacement. Reproduction requires the named local output directories.

@@ -7,24 +7,42 @@ directions, original reset and controller2. Observers only read game state;
 branches restore complete emulator savestates. No shared tools, ROM, emulator
 or prior evidence changes are required.
 
-## Execution status
+## Result: no qualifying route gain in 63 entries
 
-The [wall pilot](wall/README.md) is complete: all 14 entries ran, and none of
-12 new approaches passed the earlier-contact gate. Two original-start FCEUX
-replays confirm the failure mechanisms and match the native traces. No wall
-repairs were run; water and full-run timing were not measured.
+Completed 14 wall entries, 32 roof entries and 17 coin entries: 56 changed-input
+entries and seven explicit parent/control entries. Unchanged observations and
+automatic restoration controls are recorded separately in each arm. No
+conditional recovery family ran; no record was promoted. R000 remains the
+17,868-frame displayed-axe reference. These diagnostics do not establish that
+all other approaches are impossible, and their inherited later inputs are not
+validated full-run continuations.
 
-The [roof map and first 28 probes](roof/README.md) are complete. The map matches
-140 full RAM snapshots between emulators; three selected changed movies also
-match in original-start FCEUX. Observed pipe landings are too far right, while
-full-speed run-offs hit the right wall. Four remaining initial entries test
-last-grounded facing before the earlier fall; no return repairs have run.
+| Arm | Tested result | Decision |
+| --- | --- | --- |
+| [8-4 wall](wall/README.md) | Earlier facing and second jump can work, but none of 12 new approaches produces the raised-wall grounding needed for the fresh jump. | Stop at 14 entries; no recovery search. |
+| [4-2 roof](roof/README.md) | Left access is sealed in the tested contacts. A grounded LR turn preserves an earlier fall and lands five frames earlier, but at X956.1875: too far right for the desired pipe by 7710. | Stop at 32 entries; preserve the early-fall state and geometry for a different prelanding policy. |
+| [Coin contact](fresh/README.md) | All 17 entries hit the wall at 6785 before collection. Closest case is three pixels too high; its earlier jump is limited by the prior hop. | No continuation repair; the existing coin early return is real but too late here. |
+| [Castle allocation](fresh/README.md) | Observed loader calls have three or zero occupied normal slots, rather than the five required for flag replacement. | No changed-input castle trial was justified. |
 
-The [fresh lead observations](fresh/README.md) found no castle allocation setup.
-The 17-entry coin pilot also failed its gate: every changed jump hits the wall
-before collection. Independent replay of its closest case matches the native
-trace. Evidence archiving and the final four roof probes remain in progress.
-The bounds below are the original pretrial plan, not claimed results.
+The final roof supplement uses the four entries left in the original 32-entry
+allowance. Its best diagnostic lands at 7657/X956.1875, versus the parent at
+7662/X935.5625. Even instantaneous ordinary leftward speed gives X823.6875 at
+7710, beyond the required X812.9375. This excludes a repair starting at that
+landing under ordinary movement; it does not exclude changing earlier steering
+or a demonstrated different collision displacement.
+
+Native full-state restoration controls passed. Independent original-start
+FCEUX replays verify selected wall, roof and coin diagnostics; the roof map
+also matches 140 complete 2 KiB RAM snapshots between emulators. Full traces,
+failed startup attempts and images remain under ignored `local/experiments/E025`;
+selected FM2s and compact evidence are retained in the arm directories.
+No changed candidate received full-run timing or a next-section saving claim.
+
+Reopen these lines only with a concrete changed setup: real earlier wall
+support, a roof departure that preserves leftward alignment, an earlier prior
+hop aligning coin collection with first contact, or five occupied slots at an
+affordable castle load. E019–E024 vine evidence remains unchanged and parked.
+The original pretrial plan follows.
 
 ## Bounds and decisions before execution
 
