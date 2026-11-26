@@ -1,0 +1,15 @@
+{
+  "id": "E043",
+  "arm": "unchanged-prefix-diagnostic",
+  "source_run": "local/experiments/E043/donor-001",
+  "scope": "Exact frozen donor-001 job and original complete FM2; no command insertion, edits, or additional emulated frames.",
+  "end_frame": 13000,
+  "observations": "Trace every frame0\u201313000; mode/task/world/level/engine transitions; full2048RAM snapshots0\u2013260 plus13000.",
+  "purpose": "Distinguish startup/native divergence from an overly specific 4-1 branch predicate after donor-001 failed. Diagnostic completion does not establish donor movie sync.",
+  "controls": "Pinned exact failed source job and manifest; no restored repeat in this diagnostic. Independent FCEUX is owned by root.",
+  "startup_source": {
+    "external/nesl/src/nesl.cpp:86": "reloadRom already calls full power-on reset and decrements native counter by1.",
+    "external/nesl/src/nesl/emu.cpp:54": "poweron and softreset have different deadframe behavior; neither is added here."
+  },
+  "command": "python3 experiments/E043-screen-edge-ending/prefix.py --out local/experiments/E043/donor-prefix-001"
+}
