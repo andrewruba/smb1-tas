@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 
 p=argparse.ArgumentParser()
-p.add_argument('family', choices=['contact', 'height'])
+p.add_argument('family', choices=['contact', 'height', 'earlier'])
 p.add_argument('--out',type=Path,required=True)
 a=p.parse_args()
 trials=[{'id':'noop','edits':[]}]
@@ -15,7 +15,7 @@ if a.family == 'contact':
             mask=''.join(c if bits&(1<<i) else '.' for i,c in enumerate('RLDU'))+'..'+('B' if bits&16 else '.')+('A' if bits&32 else '.')
             trials.append({'id':f'contact-f{frame}-m{bits:02d}','edits':[{'frame':frame,'length':1,'buttons':mask}]})
     c={'branch_frame':42810,'end_frame':44400,'trials':trials}
-else:
+elif a.family == 'height':
     for direction, pre in [('u','...U....'),('d','..D.....'),('n','........')]:
         for delay in range(0,33,2):
             for name, mask in [('lr','RL......'),('ldr','RLD.....'),('lrud','RLDU....'),('r','R.......')]:
@@ -26,6 +26,19 @@ else:
                 edits.append({'frame':start+1,'length':43450-start,'buttons':'R.....B.'})
                 trials.append({'id':f'height-{direction}{delay:02d}-{name}','edits':edits})
     c={'branch_frame':42811,'end_frame':43450,'trials':trials}
+else:
+    for jump in range(42807,42813):
+        for bits in range(32):
+            pre=''.join(c if bits&(1<<i) else '.' for i,c in enumerate('RLDU'))+'..'+('B' if bits&16 else '.')+'.'
+            for name, mask in [('a','.......A'),('ra','R......A'),
+                               ('rba','R.....BA'),('lrba','RL....BA')]:
+                edits=[{'frame':jump-1,'length':1,'buttons':pre},
+                       {'frame':jump,'length':1,'buttons':mask},
+                       {'frame':jump+1,'length':1,'buttons':'..D.....'},
+                       {'frame':jump+2,'length':1,'buttons':'RLD.....'},
+                       {'frame':jump+3,'length':1,'buttons':'..D.....'}]
+                trials.append({'id':f'earlier-j{jump}-m{bits:02d}-{name}','edits':edits})
+    c={'branch_frame':42805,'end_frame':42900,'trials':trials}
 a.out.parent.mkdir(parents=True,exist_ok=True)
 with a.out.open('x') as f:f.write(json.dumps(c,indent=2)+'\n')
 print(json.dumps({'family':a.family,'explicit_entries':len(trials)}))

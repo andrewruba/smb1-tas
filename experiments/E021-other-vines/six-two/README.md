@@ -78,3 +78,33 @@ unchanged reference and completed batch instead shows entrance6 at ordinary
 6-3 readiness (destination45, X40/Y176). The analysis predicate is corrected
 accordingly; no trial inputs or scoring horizon changed. Zero results under the
 wrong predicate were an analysis error, not a failure of the reference movie.
+
+## Height results and earlier-attachment plan
+
+The205 height entries completed.127 explicit entries produce facing0/X1434;
+37 enter engine1. Active-engine placements range Y32..48 and land beyond the
+pipes. The high boundary `height-u14-lrud` places atY31 on42826, starts forced
+auto-climb, and later loads ordinary cloud area35. An Up16 ordinary-Right
+control starts auto-climb at the same frame. Cloud travel is distinct from an
+ending. Most held-Right+B continuations eventually die against later geometry;
+the verified section comparison remains the preserved reference suffix.
+
+Read-only branch RAM before the contact family confirms both actual pipes:
+metatiles12/13 at X1344/1360,Y176 and X1392/1408,Y112, with shafts14/15 below,
+and ordinary ground54 atY208 beyond. This is real obstacle geometry, unlike
+E020's decorative mushroom stems.
+
+Before trials, commit the `earlier` family. Same original-start parent,
+branch42805/end42900. Choose jump42807..42812 inclusive. On jump-1, replace the
+row with each of32 R/L/D/U/B combinations (A/Start/Select released). On the
+jump row choose A, R+A, R+B+A or L+R+B+A; then Down atjump+1, L+D+R atjump+2,
+Down atjump+3. Resume the original suffix thereafter.6×32×4=768 variants plus
+noop,769 entries; cumulative1167/4096. Overlapping horizontal/vertical buttons
+remain intact. The paired Down/LDR/Down sequence reproduces the known reference
+when jump42810 uses A and the preceding original RB row.
+
+This tests whether ground facing/speed/force and a one-frame earlier/later jump
+can attach and release sooner while preserving the landing. First measure
+actual attachment, displacement, first floor landing and X1500/X1550 progress.
+The42900 horizon is screening only; a useful selected input needs a separately
+committed continuation through correct6-3 readiness before any section gain.
