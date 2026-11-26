@@ -36,7 +36,14 @@ def main():
     total=sum(r['entries']for r in runs)
     assert total==sum(counts.values()) and total<=plan['total_explicit_entry_ceiling']
     assert all(counts[k]<=v for k,v in plan['arm_ceiling'].items()),counts
-    report=dict(explicit_entries=total,distinct_movie_hashes=len(movies),harness_runs=len(runs),entries_by_allocation=counts,excluded_incomplete_runs=incomplete,runs=runs,retained_movie_sha256={str(p.relative_to(HERE)):sha(p)for p in sorted(HERE.rglob('*.fm2'))},note='Configured controls and repeated horizons count. Automatic baseline/restoration, read-only observers and independent verification do not create new candidate input entries. Model-selected new movies do consume entries. Diagnostic RAM hashes are not full emulator state equivalence.')
+    model_path=HERE/'wall/evidence/tail-model-report.json'
+    model=json.loads(model_path.read_text())
+    assert model['status']=='validated' and model['model_cases']==493776 and model['compared_frames']==20480
+    assert model['observed_prefixes']==4096 and model['distinct_model_states']==381
+    assert model['executed_emulator_entries']==0
+    assert sha(HERE/'wall/tail_model.py')==model['driver_sha256']
+    assert sha(ROOT/'experiments/E017-acceleration-physics/wall/ground_model.py')==model['prior_model_sha256']
+    report=dict(finite_arithmetic_model_cases=model['model_cases'], model_validation_states=model['compared_frames'], model_report_sha256=sha(model_path), explicit_entries=total,distinct_movie_hashes=len(movies),harness_runs=len(runs),entries_by_allocation=counts,excluded_incomplete_runs=incomplete,runs=runs,retained_movie_sha256={str(p.relative_to(HERE)):sha(p)for p in sorted(HERE.rglob('*.fm2'))},note='Configured controls and repeated horizons count. Automatic baseline/restoration, read-only observers and independent verification do not create new candidate input entries. Model-selected new movies do consume entries. Diagnostic RAM hashes are not full emulator state equivalence.')
     (HERE/'run-summary.json').write_text(json.dumps(report,indent=2)+'\n')
     print(json.dumps({k:report[k]for k in ['explicit_entries','distinct_movie_hashes','harness_runs','entries_by_allocation','excluded_incomplete_runs']}))
 if __name__=='__main__':main()

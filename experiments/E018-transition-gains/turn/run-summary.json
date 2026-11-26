@@ -1,0 +1,198 @@
+{
+  "status": "bounded negative for room timing; confirmed latent acceleration-state mechanism",
+  "plan_commit": "8388a937291765cef97c63e0c066e1fc19a29944",
+  "conditional_commit": "3022450d9fa46449c8300bfc50b419f4b826b424",
+  "explicit_entries": 174,
+  "distinct_exported_movie_hashes": 171,
+  "harness_runs": 4,
+  "explicit_noops": 4,
+  "other_explicit_controls": 2,
+  "automatic_baselines": 4,
+  "observer_replays": {
+    "completed_jobs": 4,
+    "new_input_variants": 0
+  },
+  "stage_a_eligible_landings": 4,
+  "stage_b_seeds": 3,
+  "qualified_second_jumps": 144,
+  "completed_changed_water_entries": 2,
+  "best_changed_pipe_entry": 16570,
+  "best_changed_water_ready": 16740,
+  "reference_water_ready": 16719,
+  "parent_water_ready": 16728,
+  "changed_gain_vs_reference": -21,
+  "full_run_gain": null,
+  "full_run_note": "No full finish measured in this arm; no full-run failure claimed.",
+  "seed": {
+    "movie": "experiments/E009-grounded-turn/candidates/fastest-grounded-water.fm2",
+    "sha256": "219716e35dc3d845ae63ae9db5f60543f78bcb038ed9ffdaa77b2a2a27c7312b"
+  },
+  "retained": {
+    "early-lr-first-hop.fm2": "a1092b3bb06279e14770bdcf2b57cf41352a5a16c50d3acb277fae7bb93497bd",
+    "early-r-first-hop.fm2": "34663b3808b4286a84c9b8aeb7bcedbfd0355a1adb1e095f1734a99022573029",
+    "late-r-first-hop.fm2": "2a9d605110bbcccdb29438345ef3db308415b92798b080d725ba0c83a03bf275",
+    "late-water.fm2": "08ebd67d75c2272e6887b8f4cbfbf916bd35e45118368b8a516578be8fcc3d22"
+  },
+  "runs": [
+    {
+      "batch": "stage-a",
+      "explicit_entries": 27,
+      "local_run": "local/experiments/E018/turn-stage-a-001",
+      "observer_run": "local/experiments/E018/turn-stage-a-observed-001",
+      "target_frames": {
+        "16728": 1,
+        "not_reached": 26
+      },
+      "source": {
+        "commit": "8388a937291765cef97c63e0c066e1fc19a29944",
+        "dirty": true
+      },
+      "hashes_sha256": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "219716e35dc3d845ae63ae9db5f60543f78bcb038ed9ffdaa77b2a2a27c7312b",
+        "config": "c453fbc94c66f51f8ba86efce24916cdad751f0989af753ee179f28452676876",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "f600ccf14b305200489594692e04535ee148f0c4803b1bf8014359c3c5f0606e",
+      "results_sha256": "e48b936b83fa35bd288d8bff957b394a3a7ad16a1bb001aa1a16b5239f2d945a",
+      "job_sha256": "963a623d0ad80e9d42a58d26bf984bb952c2d2a52b5a23e4bedda75eff9951fa",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E018/turn-stage-a-001",
+        "source_run_sha256": "f600ccf14b305200489594692e04535ee148f0c4803b1bf8014359c3c5f0606e",
+        "job_sha256": "963a623d0ad80e9d42a58d26bf984bb952c2d2a52b5a23e4bedda75eff9951fa",
+        "driver_sha256": "5e13bb7b5735e7bb32fb54404920005261b4cbc57d77d137af9bda98c7e50940",
+        "worker_sha256": "beff1e67139f21e6aabe8ec0dfa476b921827646ca7473d24a4b1ae9fa2dfe6e",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "9aaf77fde2436fe763c190a9e2b5db2b7bd45f565483e20d480cf953b7600d5f",
+          "checkpoints.csv": "c28f8bd4a919b1e68cc0dea53cbcc8042f4579d28747da154769d2e779b8c9d7"
+        },
+        "note": "Read-only after-frame movement; baseline summary/checkpoints/RAM restore controls passed. Blank death does not establish all forms of survival."
+      }
+    },
+    {
+      "batch": "stage-b-early-r",
+      "explicit_entries": 49,
+      "local_run": "local/experiments/E018/turn-stage-b-early-r-001",
+      "observer_run": "local/experiments/E018/turn-stage-b-early-r-observed-001",
+      "target_frames": {
+        "not_reached": 49
+      },
+      "source": {
+        "commit": "3022450d9fa46449c8300bfc50b419f4b826b424",
+        "dirty": true
+      },
+      "hashes_sha256": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "34663b3808b4286a84c9b8aeb7bcedbfd0355a1adb1e095f1734a99022573029",
+        "config": "981b4c280976f03eb983bf1958f65465cd68a9c88e455d1399aa846548f211c8",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "9204001e0faceedaa9eac9fc77a9449f9174696987b7e5ebdcbd4f5a896bab2c",
+      "results_sha256": "422adb60f4e4158bc165ef2936acb3e9d5b5f60fdf7faae2afadcca360f225b2",
+      "job_sha256": "33418e230baaaa401c7f72688269a915615392d98da75ed298caac7fe37db6ce",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E018/turn-stage-b-early-r-001",
+        "source_run_sha256": "9204001e0faceedaa9eac9fc77a9449f9174696987b7e5ebdcbd4f5a896bab2c",
+        "job_sha256": "33418e230baaaa401c7f72688269a915615392d98da75ed298caac7fe37db6ce",
+        "driver_sha256": "5e13bb7b5735e7bb32fb54404920005261b4cbc57d77d137af9bda98c7e50940",
+        "worker_sha256": "beff1e67139f21e6aabe8ec0dfa476b921827646ca7473d24a4b1ae9fa2dfe6e",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "03d5520f9dfbdce46546702125ea6d13e5b1e600902b4d14cf54a9c8f3aff345",
+          "checkpoints.csv": "676200da759c093d42136cadf9b8ba6a3cd974688065f80cf3a23a18797b48c4"
+        },
+        "note": "Read-only after-frame movement; baseline summary/checkpoints/RAM restore controls passed. Blank death does not establish all forms of survival."
+      }
+    },
+    {
+      "batch": "stage-b-early-lr",
+      "explicit_entries": 49,
+      "local_run": "local/experiments/E018/turn-stage-b-early-lr-001",
+      "observer_run": "local/experiments/E018/turn-stage-b-early-lr-observed-001",
+      "target_frames": {
+        "not_reached": 49
+      },
+      "source": {
+        "commit": "3022450d9fa46449c8300bfc50b419f4b826b424",
+        "dirty": true
+      },
+      "hashes_sha256": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "a1092b3bb06279e14770bdcf2b57cf41352a5a16c50d3acb277fae7bb93497bd",
+        "config": "76b5ab8c0fab4f3e549f30aae5583c7174cb85b5a3c68ef76d2628ade8a98333",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "af75e0e458e54cc01c6004a162823df78a818287053c3dbea5140ba9ef1b5d6a",
+      "results_sha256": "a71ee7ab43777ea53539793dbd316a043615cafcd48e98d05f4f34e933fc364d",
+      "job_sha256": "55d5eaf64c4a486dc1c3367a718cfdefa03e1ac7d253b522fe58cc2a703ccd30",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E018/turn-stage-b-early-lr-001",
+        "source_run_sha256": "af75e0e458e54cc01c6004a162823df78a818287053c3dbea5140ba9ef1b5d6a",
+        "job_sha256": "55d5eaf64c4a486dc1c3367a718cfdefa03e1ac7d253b522fe58cc2a703ccd30",
+        "driver_sha256": "5e13bb7b5735e7bb32fb54404920005261b4cbc57d77d137af9bda98c7e50940",
+        "worker_sha256": "beff1e67139f21e6aabe8ec0dfa476b921827646ca7473d24a4b1ae9fa2dfe6e",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "492b39298e31ad39313daeadf59067326d08f2e4a664dd8ca6ae945ac4907ab7",
+          "checkpoints.csv": "b191671f46191d20596e33db122744f5232968e4898af315df99202566e9bf61"
+        },
+        "note": "Read-only after-frame movement; baseline summary/checkpoints/RAM restore controls passed. Blank death does not establish all forms of survival."
+      }
+    },
+    {
+      "batch": "stage-b-late-r",
+      "explicit_entries": 49,
+      "local_run": "local/experiments/E018/turn-stage-b-late-r-001",
+      "observer_run": "local/experiments/E018/turn-stage-b-late-r-observed-001",
+      "target_frames": {
+        "not_reached": 47,
+        "16740": 2
+      },
+      "source": {
+        "commit": "3022450d9fa46449c8300bfc50b419f4b826b424",
+        "dirty": true
+      },
+      "hashes_sha256": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "2a9d605110bbcccdb29438345ef3db308415b92798b080d725ba0c83a03bf275",
+        "config": "4caf6576492718bc506e52125c07dbaa6e5e31ceea18432a6e30f17f5af68a4d",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "77b0a01815b6706bd454cb0ec1a879af566d6d523d6ebfdab13651e8e8dd783f",
+      "results_sha256": "d559363cb9a29a95c2d30afb26f0dffa7521998856b6866968ce0efc9ecd1b4b",
+      "job_sha256": "cc3ceccbc3aee9589f3d0d4fa54d1bacabd6fa0bb753873202551a0df5007457",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E018/turn-stage-b-late-r-001",
+        "source_run_sha256": "77b0a01815b6706bd454cb0ec1a879af566d6d523d6ebfdab13651e8e8dd783f",
+        "job_sha256": "cc3ceccbc3aee9589f3d0d4fa54d1bacabd6fa0bb753873202551a0df5007457",
+        "driver_sha256": "5e13bb7b5735e7bb32fb54404920005261b4cbc57d77d137af9bda98c7e50940",
+        "worker_sha256": "beff1e67139f21e6aabe8ec0dfa476b921827646ca7473d24a4b1ae9fa2dfe6e",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "8d19396a2dbc297c55605da6e91c72c388b254158beb190ff3bda189e61368c3",
+          "checkpoints.csv": "e6bc3db38ce10bc8ba93483e23795b768e36e2f4f6419dc3cf3fbc0d49d1a410"
+        },
+        "note": "Read-only after-frame movement; baseline summary/checkpoints/RAM restore controls passed. Blank death does not establish all forms of survival."
+      }
+    }
+  ],
+  "compact_outputs_sha256": {
+    "eligible-landings.csv": "f2b773ca5fa0c91ab7433b970aac0957d8310f346b10cde8e5af6fb5bc635e10",
+    "screening.csv": "d2d5897e80fbb2e64093597490c084cb89dd66910e33bca53520062e01634f96",
+    "selected-checkpoints.csv": "25ad9efa39e667dbe2bf684dc15a69236a33659a2e8fec171846b6bacfea7875"
+  },
+  "note": "first_normal_landing requires engine8: a pipe landing that immediately switches to engine3 is separately recorded at pipe_entry. All trial bounds and horizons remain explicit; absence of death alone is not success."
+}

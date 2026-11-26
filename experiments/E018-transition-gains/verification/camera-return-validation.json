@@ -1,0 +1,75 @@
+{
+  "status": "complete",
+  "scope": "Original-start FCEUX section observation, not a completed route or full-run timing.",
+  "evidence": {
+    "local_run": "local/experiments/E018/fceux-camera-return-001",
+    "validation": {
+      "status": "complete",
+      "movie": "/Users/andrewruba/code/smb1-tas/experiments/E018-transition-gains/camera/candidates/early-two-force-repaired.fm2",
+      "start_frame": 7543,
+      "end_frame": 7718,
+      "hashes": {
+        "movie": "ebc40ddbff680f074b17dda016c1837c50decf57c50fd4e70dccb043135f6fca",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+        "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+      },
+      "command": [
+        "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+        "--sound",
+        "0",
+        "--pal",
+        "0",
+        "--newppu",
+        "0",
+        "--no-config",
+        "1",
+        "--playmov",
+        "/Users/andrewruba/code/smb1-tas/experiments/E018-transition-gains/camera/candidates/early-two-force-repaired.fm2",
+        "--loadlua",
+        "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.lua",
+        "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+      ],
+      "settings": {
+        "PAL": 0,
+        "NewPPU": 0
+      },
+      "trace_sha256": "e96e4a83b23672eb00c0337b3f64a177de6816078f75dc017a8efc32e28e753e",
+      "internal_victory": null,
+      "hooks_sha256": "81632ef7c4c0df4e10a4d22d6b4cb2a2b4e612b7d82b1b28cc9447af48363991",
+      "screenshots_sha256": {}
+    },
+    "validation_sha256": "d3bafe9e115c7c242411b1913997d4289926a82b71b52aea4ba10a02e0cee77f",
+    "complete_sha256": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+    "current_files_verified": {
+      "movie": "/Users/andrewruba/code/smb1-tas/experiments/E018-transition-gains/camera/candidates/early-two-force-repaired.fm2",
+      "rom": "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes",
+      "emulator": "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+      "worker": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.lua",
+      "driver": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.py"
+    },
+    "trace_rows": 176,
+    "instruction_rows": 0,
+    "input_rows": 17868
+  },
+  "measured": {
+    "first_floor_landing": 7660,
+    "landing_x": 942.0625,
+    "qualified_jump": 7663,
+    "first_left_speed40": 7687,
+    "x_at7710": 823.375,
+    "y_at7710": 125,
+    "pipe_entries_through7718": 0
+  },
+  "conditional_bound": {
+    "target_pipe_frame": 7710,
+    "optimistic_instant_left_speed_pixels_per_frame": 2.5,
+    "best_possible_x_from_measured_landing": 817.0625,
+    "required_x_at_or_left_of": 812.9375,
+    "assumptions": "Ordinary capped horizontal movement from this exact landing, with no extra collision displacement or new route. This does not exclude earlier setup changes or other glitches."
+  },
+  "full_run_gain": null,
+  "compact_output_sha256": "ed472fcd0f51048c30cf2d58220e4e9ea33d589cc039e9432750d6302126fce1",
+  "archive_sha256": "af9c8ca3c1655af35dd6b90cf8ebb66160238d8895880a4ffbec664ce2e6488d"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "validated",
+  "observed_prefixes": 4096,
+  "eligible_prefixes": 4096,
+  "excluded_nonflat_prefixes": 0,
+  "compared_frames": 20480,
+  "distinct_model_states": 381,
+  "model_cases": 493776,
+  "best_predicted_x": 2435.9375,
+  "predicted_distinct_endstate_leaders": 0,
+  "predicted_paths_above_previous_near": 0,
+  "executed_emulator_entries": 0,
+  "shared_reserve_used": 0,
+  "source_hashes_sha256": {
+    "local/experiments/E018/wall-early-ground-001-observed/checkpoints.csv": "08ba8924aa9bd62b76cb85840251482cf27b9f0cd64121e68e9b165400b29251",
+    "local/experiments/E018/wall-early-ground-002-observed/checkpoints.csv": "e1e5e9f01cee455740c2b20a9530d7b48e66a4a1fc42d079fa661249154b1841",
+    "local/experiments/E018/wall-early-ground-003-observed/checkpoints.csv": "5a92601e5bfefea5d43752e22b17370e339871d857940bc5ae8de613ef84b561",
+    "local/experiments/E018/wall-early-ground-004-observed/checkpoints.csv": "2095de9606be3e73f619829fe84867ae1d55c5d2244c7d52f6d56503ca3ba83a",
+    "local/experiments/E018/wall-early-ground-005-observed/checkpoints.csv": "5587a200b17d5b2c01156b0f781c0f263e90e843df20e58649635c606d600a37"
+  },
+  "prior_model_sha256": "78e13ae2b1fd0b1108f485b89bd233c683c6520a1e327114ec024b2e6ce01db3",
+  "driver_sha256": "5fa3a9978400271771c2704ecefda9b692a39a4fd3e73cbbc66fc7bfdccec6f0",
+  "outputs_sha256": {
+    "seed-members.csv": "237589f2e2d3c410fee9665ca1a567a5758a330dcc192199b18de63b6d2613db",
+    "ranking.csv": "71358a224937436bf3589c2b2917ce18e0a82d2a6ac0bba8a4c36cb9a23e94a8"
+  },
+  "note": "Only fixed-tail flat-ground states were eligible. Model-state merging does not establish full game-state equivalence; all real-prefix members are preserved. Other tails may encounter unmodeled collisions; predicted gains require actual room verification. No new emulator trials were executed."
+}

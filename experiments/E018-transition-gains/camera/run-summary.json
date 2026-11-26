@@ -1,0 +1,384 @@
+{
+  "explicit_entries": 1982,
+  "distinct_movie_hashes": 1973,
+  "harness_runs": 7,
+  "outcome": "No correct 8-1 arrival before 7933; earliest correct final pipe 7714. Input-realizable new force class verified; earlier landing states retained.",
+  "pilot": {
+    "observed_frames": 43,
+    "force_difference_mod256": 28,
+    "motion_invariant": true,
+    "note": "Reused E017 observer does not watch raw saved input. Root FCEUX confirms expected saved_pad difference at7067; movement fields remain equal."
+  },
+  "force_values_before_braking": [
+    4,
+    12,
+    20,
+    28,
+    36,
+    44,
+    52,
+    60,
+    68,
+    76,
+    84,
+    92,
+    100,
+    108,
+    116,
+    124,
+    132,
+    140,
+    148,
+    156,
+    164,
+    172,
+    180,
+    188,
+    196,
+    204,
+    212,
+    220,
+    228,
+    236,
+    244,
+    252
+  ],
+  "runs": [
+    {
+      "name": "camera-pilot-001",
+      "entries": 2,
+      "target_counts": {
+        "not_reached": 2
+      },
+      "config_reproduction": "exact",
+      "no_op_controls": "passed",
+      "source": {
+        "commit": "8388a937291765cef97c63e0c066e1fc19a29944",
+        "dirty": false
+      },
+      "hashes_sha256": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "6550aed18e37b3edd61326edebd36cd5212c7ce662443a80a0624e4690020695",
+        "config": "e4ab22ac4fd3ca80e25a32fe6c384cd92c36bf878bc5017a888c1c7de612997d",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "f28e9c4af2a9c3260dfda31e55493ff4e5f51b944c436ec411df0a648718f03e",
+      "results_sha256": "8a234b09ba3008660d743907ff2a4f91bbf3c68c7d72bf95e8c866de2cafe9f1",
+      "observation": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E018/camera-pilot-001",
+        "source_run_sha256": "f28e9c4af2a9c3260dfda31e55493ff4e5f51b944c436ec411df0a648718f03e",
+        "job_sha256": "e2101ec5fb1b164e2e1b2cd1d18bde1aaa1306de159c4caab0b14687198c5df4",
+        "driver_sha256": "51a300a1e097ed0762581c97d28e6728dd97044a1051142da3b86ab74362e9b1",
+        "worker_sha256": "b39b5ef9a6c3bd6f49cdb93bf9a5fc66d21d1ccd2f82f57ee069e5b15633561e",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "end_frame": 7109,
+        "outputs_sha256": {
+          "summary.csv": "b1cde30a6c219f3763251f2682e320060a43c236f4ea686106b3e235ac62fd03",
+          "checkpoints.csv": "d897aeec6da1a5655397e86f665ced67d7c061c0fba467d4d257454d492778ae"
+        },
+        "note": "Read-only exact input replay to diagnostic horizon; initial RAM/counter restoration and full baseline trace/RAM repeat pass. No new trials or memory writes."
+      }
+    },
+    {
+      "name": "camera-phase-001",
+      "entries": 769,
+      "target_counts": {
+        "7933": 9,
+        "not_reached": 760
+      },
+      "config_reproduction": "exact",
+      "no_op_controls": "passed",
+      "source": {
+        "commit": "8388a937291765cef97c63e0c066e1fc19a29944",
+        "dirty": false
+      },
+      "hashes_sha256": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "d813704d3a11cb7390bf602802cd8e031aa4c0f646188796a4c1d7f54eb1215d",
+        "config": "a355bcc025b0892a33073d8dcb98d7b457bb9b6942cf03b34577cdcc0b26e744",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "b52da1672457f33e6f33513eec9ea809fba1ff4b64ebc0329b42e370f906351f",
+      "results_sha256": "3d1953671f4a70075e7808f78b388cb02fd764d1306523d817f5671ca230fd4e",
+      "observation": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E018/camera-phase-001",
+        "source_run_sha256": "b52da1672457f33e6f33513eec9ea809fba1ff4b64ebc0329b42e370f906351f",
+        "job_sha256": "f50066c7688804c7660d66537296d2b1e99209a0015371b216bf184b61603030",
+        "driver_sha256": "cc33df602e45bcf44d31a8d07bf834e114cda44184da238f78d0ebf093e2fbaa",
+        "worker_sha256": "4e5e8d5b0802765ef212b6bca5904862827b9e3ec0b4edb60c5849de9fdc4306",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "end_frame": 7300,
+        "outputs_sha256": {
+          "summary.csv": "50a768ec45653604855a3e425f9adb51d58a2351c768d9789d8131967035a1e3",
+          "checkpoints.csv": "509d8ee2c71bdc0b21f3e94be4feaf71526ce3dd1ec17b15ffbdff7b3b911b82"
+        },
+        "note": "Read-only exact input replay to diagnostic horizon; initial RAM/counter restoration and full baseline trace/RAM repeat pass. No new trials or memory writes."
+      }
+    },
+    {
+      "name": "camera-edge-001",
+      "entries": 295,
+      "target_counts": {
+        "7933": 2,
+        "not_reached": 293
+      },
+      "config_reproduction": "exact",
+      "no_op_controls": "passed",
+      "source": {
+        "commit": "8388a937291765cef97c63e0c066e1fc19a29944",
+        "dirty": true
+      },
+      "hashes_sha256": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "d813704d3a11cb7390bf602802cd8e031aa4c0f646188796a4c1d7f54eb1215d",
+        "config": "4ab4fddf0117c86be60bd8327f01d47d410ec475d6170d4bcebfe20dd0f65ce8",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "a93a36a00a8399d06d406145c41c09f60ed0aecee1b238f4cc81700512fecafc",
+      "results_sha256": "89d34681c4b09db9172c73ea9a089fe72ecafa06e843cd83cc2db2d7ddf64025",
+      "observation": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E018/camera-edge-001",
+        "source_run_sha256": "a93a36a00a8399d06d406145c41c09f60ed0aecee1b238f4cc81700512fecafc",
+        "job_sha256": "7e5f3c1f3c63fb5930430da140c020572147c70ad6cc858c4c54bc4334ed237a",
+        "driver_sha256": "cc33df602e45bcf44d31a8d07bf834e114cda44184da238f78d0ebf093e2fbaa",
+        "worker_sha256": "4e5e8d5b0802765ef212b6bca5904862827b9e3ec0b4edb60c5849de9fdc4306",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "end_frame": 8000,
+        "outputs_sha256": {
+          "summary.csv": "2721ad2a9881e1a4ffc43c5bbd283f0508082d89d01591d3986a536ca1718465",
+          "checkpoints.csv": "fba6067dd9dbe56b8530380f3c7f7deded16d268811e349facb77c0a0368a45e"
+        },
+        "note": "Read-only exact input replay to diagnostic horizon; initial RAM/counter restoration and full baseline trace/RAM repeat pass. No new trials or memory writes."
+      }
+    },
+    {
+      "name": "camera-refine-nominal-001",
+      "entries": 229,
+      "target_counts": {
+        "7933": 46,
+        "not_reached": 183
+      },
+      "config_reproduction": "exact",
+      "no_op_controls": "passed",
+      "source": {
+        "commit": "41a178bf6c452a29cb9220a1abdb33b3c2dd6a3f",
+        "dirty": true
+      },
+      "hashes_sha256": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "30b9727b66c429f1a5b3b3fe95a0503edba15e1bdc9a2e93daee25928847d695",
+        "config": "475aa2cf6134feccf6a00a6b7d9d4b5383b5ec91b102b136f55b1d6712916ccf",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "ee1a8b34c1de24e8b7655d3855ba31ee9ffec683942da43e6dc4e09bfe7aefda",
+      "results_sha256": "f6e066def98e2d0d01fa9f0589825455d043db08bb72cb79c10142746713a846",
+      "observation": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E018/camera-refine-nominal-001",
+        "source_run_sha256": "ee1a8b34c1de24e8b7655d3855ba31ee9ffec683942da43e6dc4e09bfe7aefda",
+        "job_sha256": "b89239672df4cdebd8af55f5f8a90dff76ddd78a76d41066e316e1b4ecbb49ff",
+        "driver_sha256": "cc33df602e45bcf44d31a8d07bf834e114cda44184da238f78d0ebf093e2fbaa",
+        "worker_sha256": "4e5e8d5b0802765ef212b6bca5904862827b9e3ec0b4edb60c5849de9fdc4306",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "end_frame": 8000,
+        "outputs_sha256": {
+          "summary.csv": "f9d8022d012849f3582b9abdb237bf6452483f0caaa4e7f1bfc4f7a55630ebe5",
+          "checkpoints.csv": "52afb3b7b786bfb3aa5334ad406e54f744e49265d9ebd7bd3959da7c5433e981"
+        },
+        "note": "Read-only exact input replay to diagnostic horizon; initial RAM/counter restoration and full baseline trace/RAM repeat pass. No new trials or memory writes."
+      }
+    },
+    {
+      "name": "camera-refine-early_two-001",
+      "entries": 229,
+      "target_counts": {
+        "not_reached": 229
+      },
+      "config_reproduction": "exact",
+      "no_op_controls": "passed",
+      "source": {
+        "commit": "41a178bf6c452a29cb9220a1abdb33b3c2dd6a3f",
+        "dirty": true
+      },
+      "hashes_sha256": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "664a45e0eeb5bccb881dcbba9483c14e5b702bed07e09f6c7ec45000df10bb6b",
+        "config": "671bad3028e9f77268e04e500d0df35277917e1ace138534021f0eb30ce2abfa",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "535cc58a0eb5b1dc59f5e14202c41dada7ef4681f3d8704660866c143e0cde0f",
+      "results_sha256": "88355401fe599c3f9e0fbe67c06230ab80e7f96f5c7df8ec04408ccb36856bbb",
+      "observation": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E018/camera-refine-early_two-001",
+        "source_run_sha256": "535cc58a0eb5b1dc59f5e14202c41dada7ef4681f3d8704660866c143e0cde0f",
+        "job_sha256": "ad82cad170c0e393636a3981cca3387db19e935f48d6305d4febcc6105b564aa",
+        "driver_sha256": "cc33df602e45bcf44d31a8d07bf834e114cda44184da238f78d0ebf093e2fbaa",
+        "worker_sha256": "4e5e8d5b0802765ef212b6bca5904862827b9e3ec0b4edb60c5849de9fdc4306",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "end_frame": 8000,
+        "outputs_sha256": {
+          "summary.csv": "f9d8022d012849f3582b9abdb237bf6452483f0caaa4e7f1bfc4f7a55630ebe5",
+          "checkpoints.csv": "6bb1a0dda0c97f87a87fa09954409f0db7ced4e7aba991c8683c817bdde58865"
+        },
+        "note": "Read-only exact input replay to diagnostic horizon; initial RAM/counter restoration and full baseline trace/RAM repeat pass. No new trials or memory writes."
+      }
+    },
+    {
+      "name": "camera-refine-threshold_loss-001",
+      "entries": 229,
+      "target_counts": {
+        "not_reached": 229
+      },
+      "config_reproduction": "exact",
+      "no_op_controls": "passed",
+      "source": {
+        "commit": "41a178bf6c452a29cb9220a1abdb33b3c2dd6a3f",
+        "dirty": true
+      },
+      "hashes_sha256": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "51652c7352201950bd8fc154a015353cb88b9e08eb96c51aad8d652fc7e107c8",
+        "config": "7768dced1ad677ea3a4f57dec3f4a4fa9ecd04ead9b762df60eb1842417a2a9d",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "b711de83a0f3bd053df5f9f5085f4cc6c7ed3d90f19296be828915e2ac560653",
+      "results_sha256": "b4cb013abe8c08d9bd2258d1d5446644fa0475bc011100fe134aa3baa620565c",
+      "observation": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E018/camera-refine-threshold_loss-001",
+        "source_run_sha256": "b711de83a0f3bd053df5f9f5085f4cc6c7ed3d90f19296be828915e2ac560653",
+        "job_sha256": "1fe08c63f9b3e42b95cf249edb77ab9fc65e7bae78be810a99db9c346d70b431",
+        "driver_sha256": "cc33df602e45bcf44d31a8d07bf834e114cda44184da238f78d0ebf093e2fbaa",
+        "worker_sha256": "4e5e8d5b0802765ef212b6bca5904862827b9e3ec0b4edb60c5849de9fdc4306",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "end_frame": 8000,
+        "outputs_sha256": {
+          "summary.csv": "f9d8022d012849f3582b9abdb237bf6452483f0caaa4e7f1bfc4f7a55630ebe5",
+          "checkpoints.csv": "a267e777a039366845e2d1370db4d3f5788d3b37792abb0f1a7e8a12d0a6818c"
+        },
+        "note": "Read-only exact input replay to diagnostic horizon; initial RAM/counter restoration and full baseline trace/RAM repeat pass. No new trials or memory writes."
+      }
+    },
+    {
+      "name": "camera-refine-early_four-001",
+      "entries": 229,
+      "target_counts": {
+        "not_reached": 229
+      },
+      "config_reproduction": "exact",
+      "no_op_controls": "passed",
+      "source": {
+        "commit": "41a178bf6c452a29cb9220a1abdb33b3c2dd6a3f",
+        "dirty": true
+      },
+      "hashes_sha256": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "5d89e92206dcbfa47b51e7ef1c4141a0303d335553e02abcac828a3c0f20a2f5",
+        "config": "08efb21be9befce5826ba62bbb7508e95ba5098c2c284618736508c70cd96c56",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "5a1c526831b9d11b1aaef19cc32328e179b91c6005ccf56ae4bc1a4247ed39b6",
+      "results_sha256": "0201c485faf6e322900048dee7e859ae14489f4bcd2380120f2b2008a6816e4c",
+      "observation": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E018/camera-refine-early_four-001",
+        "source_run_sha256": "5a1c526831b9d11b1aaef19cc32328e179b91c6005ccf56ae4bc1a4247ed39b6",
+        "job_sha256": "d1a196bc33541d850c9bdb95b535cafe78d0a16b0d02e1eb925ea823a82f46f8",
+        "driver_sha256": "cc33df602e45bcf44d31a8d07bf834e114cda44184da238f78d0ebf093e2fbaa",
+        "worker_sha256": "4e5e8d5b0802765ef212b6bca5904862827b9e3ec0b4edb60c5849de9fdc4306",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "end_frame": 8000,
+        "outputs_sha256": {
+          "summary.csv": "f9d8022d012849f3582b9abdb237bf6452483f0caaa4e7f1bfc4f7a55630ebe5",
+          "checkpoints.csv": "0a5030ce4df4ed2ac05a25161e08c0174a8ac3ef48bb35bf50433a5bde7f29a9"
+        },
+        "note": "Read-only exact input replay to diagnostic horizon; initial RAM/counter restoration and full baseline trace/RAM repeat pass. No new trials or memory writes."
+      }
+    }
+  ],
+  "retained_movie_sha256": {
+    "candidates/early-two-force-repaired.fm2": "ebc40ddbff680f074b17dda016c1837c50decf57c50fd4e70dccb043135f6fca",
+    "candidates/force-class-pilot.fm2": "d206a2b1eee94810a4b411d2c5ab34cd3137e73159a83aaab5ed2293b87c4eb7",
+    "candidates/edge-early_four.fm2": "5d89e92206dcbfa47b51e7ef1c4141a0303d335553e02abcac828a3c0f20a2f5",
+    "candidates/edge-nominal.fm2": "30b9727b66c429f1a5b3b3fe95a0503edba15e1bdc9a2e93daee25928847d695",
+    "candidates/edge-early_two.fm2": "664a45e0eeb5bccb881dcbba9483c14e5b702bed07e09f6c7ec45000df10bb6b",
+    "candidates/force-class-complete.fm2": "3281e6871c52f5dcc62136702a051f6a707111ce24273127e6268e5d2da3e3ed",
+    "candidates/early-middle-pipe.fm2": "748a36b6c9b7a4559d55aba95394240be114d0f9ad3528992c75b3c218b79b67",
+    "candidates/edge-threshold_loss.fm2": "51652c7352201950bd8fc154a015353cb88b9e08eb96c51aad8d652fc7e107c8"
+  },
+  "shared_harness_sha256": {
+    "try_inputs.py": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+    "try_inputs.lua": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+  },
+  "scripts_sha256": {
+    "catalog.py": "f5cbd939492b718952ff54f12e6145cb13c847676033836d7dd45fb0e32e3fbf",
+    "phase.py": "13b66cf53074b6e2163268377d32f0c6542359aeeb77b7232b2571ad386e236b",
+    "pilot.py": "905d90789fa50a41706243308225ce591acf19d50d853d4d95b6cae698a9f62c",
+    "edge.py": "cea2381f8f089abc2f978947d327f967087117b6d9108469a2d74b9c051e8d39",
+    "refine.py": "c0f10f6940378c9912f85609f0b41632658c8f933d1ebf153b3bc616a25caa27",
+    "observe.py": "cc33df602e45bcf44d31a8d07bf834e114cda44184da238f78d0ebf093e2fbaa",
+    "common.py": "4ef92231580cdf440f1d050bce1e7b72a7a4114724c607721bd2c2076e645964"
+  },
+  "observer_worker_sha256": "4e5e8d5b0802765ef212b6bca5904862827b9e3ec0b4edb60c5849de9fdc4306",
+  "note": "Configured controls and repeated horizons counted; read-only observations excluded. No record promotion; root independent FCEUX verification archived separately.",
+  "root_independent_force_pilot": {
+    "local_run": "local/experiments/E018/fceux-force-pilot-001",
+    "validation_sha256": "d08664189a7075a846f400bc58c6d59db08ba94a09652f25cd5e5eada563d737",
+    "validation": {
+      "status": "complete",
+      "movie": "/Users/andrewruba/code/smb1-tas/experiments/E018-transition-gains/camera/candidates/force-class-pilot.fm2",
+      "start_frame": 7066,
+      "end_frame": 7109,
+      "hashes": {
+        "movie": "d206a2b1eee94810a4b411d2c5ab34cd3137e73159a83aaab5ed2293b87c4eb7",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+        "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+      },
+      "command": [
+        "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+        "--sound",
+        "0",
+        "--pal",
+        "0",
+        "--newppu",
+        "0",
+        "--no-config",
+        "1",
+        "--playmov",
+        "/Users/andrewruba/code/smb1-tas/experiments/E018-transition-gains/camera/candidates/force-class-pilot.fm2",
+        "--loadlua",
+        "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.lua",
+        "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+      ],
+      "settings": {
+        "PAL": 0,
+        "NewPPU": 0
+      },
+      "trace_sha256": "5e8368358059b762453997a4d4d9ace4fc7e6fea678f42e1783878ef77a89c24",
+      "internal_victory": null,
+      "hooks_sha256": "81632ef7c4c0df4e10a4d22d6b4cb2a2b4e612b7d82b1b28cc9447af48363991",
+      "screenshots_sha256": {}
+    },
+    "note": "Root original-start FCEUX confirms force +28 modulo256 through7067\u20137109, with the deliberate saved_pad difference at7067. No complete-run timing claim."
+  }
+}

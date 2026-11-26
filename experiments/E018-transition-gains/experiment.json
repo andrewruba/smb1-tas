@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "E018",
   "title": "Turn latent acceleration and landing state into actual transition gains",
-  "status": "active",
+  "status": "no_gain",
   "baseline_record": "R000",
   "created_at": "2026-11-25",
-  "summary": "Execute the reviewed 9,000-entry bounded plan: airborne pipe entry, untested 4-2 force phase and return geometry, early-ground acceleration and a small two-hop probe. Require an earlier frame rule or calibrated 8-4 completion; shared harness unchanged.",
+  "summary": "7,388 emulator entries plus 493,776 validated model cases found no earlier correct transition. Raised-pipe room remains 16354; 4-2 remains 7933; best changed two-hop water route is 21 frames late. Five original-start FCEUX section checks confirm latent force/landing mechanisms and their geometric limits. No full-run improvement verified; harness unchanged.",
   "record_ids": []
 }

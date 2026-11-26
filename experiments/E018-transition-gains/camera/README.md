@@ -1,10 +1,28 @@
 # E018: convert the 4-2 setup lead into an earlier 8-1
 
+**Bounded result: no earlier correct 8-1 transition.** The arm stopped at
+**1,982 explicit entries / 1,973 distinct exported movies / 7 harness runs**.
+The new acceleration-force class is real and independently verified in FCEUX,
+but the best correct final pipe remains **7714** and 8-1 remains **7933**.
+The conditional four-frame gap therefore remains unchanged.
+
+Earlier landings at 7660 and 7658 were followed through coupled force/hop
+repairs. Their horizontal/threshold costs prevent the tested continuations
+from reaching the earlier rule. Preserve these distinct states for an earlier
+roof/drop strategy; ordinary post-landing timing polish cannot close their
+remaining geometric gap. The 1,018 unused combination/repair entries were not
+spent merely to fill the allocation.
+
+[Run summary](run-summary.json), [all explicit entries](screening.csv),
+[selected states](selected-checkpoints.csv), and
+[independent force-pilot evidence](../verification/effects-validation.json).
+
+
 This arm follows [E017's approved next tests](../../E017-acceleration-physics/NEXT_TESTS.md),
 with a **3,000 explicit-entry ceiling**, including no-ops, repeated horizons and
 any continuation repairs. Only controller inputs change. Shared harness, ROM,
-emulators and all earlier evidence remain unchanged. No trials may start until
-the root commits the E018 plan and gives the execution signal.
+emulators and all earlier evidence remain unchanged. The initial and conditional
+plans were committed before their respective trials, as recorded below.
 
 The primary objective is the complete correct 8-1 readiness predicate before
 **7933**, not earlier X, pipe entry or warp activation alone. The retained
@@ -149,3 +167,39 @@ precise follow-up before trials. Observe capped motion, landing time, actual
 speed threshold before jumping, complete destination and 8-1 timing; stop broad
 search immediately on an earlier correct transition. The remaining 1,018
 entries retain the approved combination/repair bounds.
+
+
+## Final refinement result and stopping limit
+
+Conditional plan commit: `41a178bf6c452a29cb9220a1abdb33b3c2dd6a3f`.
+The four 229-entry batches complete the approved 916-entry refinement. The
+nominal parent has 46 correct entries at final pipe 7714 / 8-1 7933, including
+its no-op; its other 183 entries miss by 8000. Each earlier-landing parent has
+229 misses. No correct final-pipe timing improves, and no frame rule is crossed.
+
+The `early_two` force repair does retain full running speed. Its selected
+`c1-h3-j0` movie lands at 7660, X942.0625, then reaches X823.375/Y125 at 7710.
+It later lands too far right for the final pipe, and its Down window ends before
+correct alignment. The other early parents lose the running-air threshold and
+hit the middle pipe's side or descend to the lower floor. These are specific
+continuation failures, not claims that their prior setup states are impossible.
+
+There is also a useful limit on repairs confined to ordinary movement after
+these landings. Even granting instantaneous full leftward speed, 50 frames from
+7660 at X942.0625 can reach no farther left than X817.0625 at 7710. Correct pipe
+foot alignment needs X below 813. The 7658 landing around X949 is similarly
+still above X819 after 52 frames at full speed. These optimistic bounds already
+miss the conditional gate; actual reacceleration costs more. They assume the
+ordinary speed cap and no new collision displacement, and do not exclude a
+different earlier roof/drop setup or a distinct clipping mechanism.
+
+Root agreed to stop this arm at 1,982 entries. No combination family ran because
+none of the tested first-half states improved warp readiness, and no extra
+post-landing repair was justified by the bound. Retained candidate labels are
+diagnostics, not record claims. In particular `early-middle-pipe.fm2` reaches
+7-1, and `early-two-force-repaired.fm2` does not complete 8-1 within its horizon.
+
+`catalog.py` reconstructs all seven configs exactly, verifies exported movie
+hashes and configured no-op identities, validates observer manifests, checks
+the 43-frame pilot invariant and all 32 new force values, and pins the unchanged
+shared harness. Committed CSVs use LF endings. Full raw traces remain local.

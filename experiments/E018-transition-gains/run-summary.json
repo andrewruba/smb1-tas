@@ -1,0 +1,430 @@
+{
+  "finite_arithmetic_model_cases": 493776,
+  "model_validation_states": 20480,
+  "model_report_sha256": "b116219cd6a233c74979cce749148cb292f6663fa15d79189af4089fd5318364",
+  "explicit_entries": 7388,
+  "distinct_movie_hashes": 7296,
+  "harness_runs": 18,
+  "entries_by_allocation": {
+    "wall": 5232,
+    "camera": 1982,
+    "turn": 174,
+    "root_reserve": 0
+  },
+  "excluded_incomplete_runs": [],
+  "runs": [
+    {
+      "run": "camera-edge-001",
+      "entries": 295,
+      "reserve_entries": 0,
+      "branch": 7621,
+      "horizon": 8000,
+      "source": {
+        "commit": "8388a937291765cef97c63e0c066e1fc19a29944",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "d813704d3a11cb7390bf602802cd8e031aa4c0f646188796a4c1d7f54eb1215d",
+        "config": "4ab4fddf0117c86be60bd8327f01d47d410ec475d6170d4bcebfe20dd0f65ce8",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "a93a36a00a8399d06d406145c41c09f60ed0aecee1b238f4cc81700512fecafc",
+      "results_sha256": "89d34681c4b09db9172c73ea9a089fe72ecafa06e843cd83cc2db2d7ddf64025",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "camera-phase-001",
+      "entries": 769,
+      "reserve_entries": 0,
+      "branch": 7066,
+      "horizon": 8000,
+      "source": {
+        "commit": "8388a937291765cef97c63e0c066e1fc19a29944",
+        "dirty": false
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "d813704d3a11cb7390bf602802cd8e031aa4c0f646188796a4c1d7f54eb1215d",
+        "config": "a355bcc025b0892a33073d8dcb98d7b457bb9b6942cf03b34577cdcc0b26e744",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "b52da1672457f33e6f33513eec9ea809fba1ff4b64ebc0329b42e370f906351f",
+      "results_sha256": "3d1953671f4a70075e7808f78b388cb02fd764d1306523d817f5671ca230fd4e",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "camera-pilot-001",
+      "entries": 2,
+      "reserve_entries": 0,
+      "branch": 7066,
+      "horizon": 7109,
+      "source": {
+        "commit": "8388a937291765cef97c63e0c066e1fc19a29944",
+        "dirty": false
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "6550aed18e37b3edd61326edebd36cd5212c7ce662443a80a0624e4690020695",
+        "config": "e4ab22ac4fd3ca80e25a32fe6c384cd92c36bf878bc5017a888c1c7de612997d",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "f28e9c4af2a9c3260dfda31e55493ff4e5f51b944c436ec411df0a648718f03e",
+      "results_sha256": "8a234b09ba3008660d743907ff2a4f91bbf3c68c7d72bf95e8c866de2cafe9f1",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "camera-refine-early_four-001",
+      "entries": 229,
+      "reserve_entries": 0,
+      "branch": 7543,
+      "horizon": 8000,
+      "source": {
+        "commit": "41a178bf6c452a29cb9220a1abdb33b3c2dd6a3f",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "5d89e92206dcbfa47b51e7ef1c4141a0303d335553e02abcac828a3c0f20a2f5",
+        "config": "08efb21be9befce5826ba62bbb7508e95ba5098c2c284618736508c70cd96c56",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "5a1c526831b9d11b1aaef19cc32328e179b91c6005ccf56ae4bc1a4247ed39b6",
+      "results_sha256": "0201c485faf6e322900048dee7e859ae14489f4bcd2380120f2b2008a6816e4c",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "camera-refine-early_two-001",
+      "entries": 229,
+      "reserve_entries": 0,
+      "branch": 7543,
+      "horizon": 8000,
+      "source": {
+        "commit": "41a178bf6c452a29cb9220a1abdb33b3c2dd6a3f",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "664a45e0eeb5bccb881dcbba9483c14e5b702bed07e09f6c7ec45000df10bb6b",
+        "config": "671bad3028e9f77268e04e500d0df35277917e1ace138534021f0eb30ce2abfa",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "535cc58a0eb5b1dc59f5e14202c41dada7ef4681f3d8704660866c143e0cde0f",
+      "results_sha256": "88355401fe599c3f9e0fbe67c06230ab80e7f96f5c7df8ec04408ccb36856bbb",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "camera-refine-nominal-001",
+      "entries": 229,
+      "reserve_entries": 0,
+      "branch": 7543,
+      "horizon": 8000,
+      "source": {
+        "commit": "41a178bf6c452a29cb9220a1abdb33b3c2dd6a3f",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "30b9727b66c429f1a5b3b3fe95a0503edba15e1bdc9a2e93daee25928847d695",
+        "config": "475aa2cf6134feccf6a00a6b7d9d4b5383b5ec91b102b136f55b1d6712916ccf",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "ee1a8b34c1de24e8b7655d3855ba31ee9ffec683942da43e6dc4e09bfe7aefda",
+      "results_sha256": "f6e066def98e2d0d01fa9f0589825455d043db08bb72cb79c10142746713a846",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "camera-refine-threshold_loss-001",
+      "entries": 229,
+      "reserve_entries": 0,
+      "branch": 7543,
+      "horizon": 8000,
+      "source": {
+        "commit": "41a178bf6c452a29cb9220a1abdb33b3c2dd6a3f",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "51652c7352201950bd8fc154a015353cb88b9e08eb96c51aad8d652fc7e107c8",
+        "config": "7768dced1ad677ea3a4f57dec3f4a4fa9ecd04ead9b762df60eb1842417a2a9d",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "b711de83a0f3bd053df5f9f5085f4cc6c7ed3d90f19296be828915e2ac560653",
+      "results_sha256": "b4cb013abe8c08d9bd2258d1d5446644fa0475bc011100fe134aa3baa620565c",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "turn-stage-a-001",
+      "entries": 27,
+      "reserve_entries": 0,
+      "branch": 16512,
+      "horizon": 16850,
+      "source": {
+        "commit": "8388a937291765cef97c63e0c066e1fc19a29944",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "219716e35dc3d845ae63ae9db5f60543f78bcb038ed9ffdaa77b2a2a27c7312b",
+        "config": "c453fbc94c66f51f8ba86efce24916cdad751f0989af753ee179f28452676876",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "f600ccf14b305200489594692e04535ee148f0c4803b1bf8014359c3c5f0606e",
+      "results_sha256": "e48b936b83fa35bd288d8bff957b394a3a7ad16a1bb001aa1a16b5239f2d945a",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "turn-stage-b-early-lr-001",
+      "entries": 49,
+      "reserve_entries": 0,
+      "branch": 16534,
+      "horizon": 16850,
+      "source": {
+        "commit": "3022450d9fa46449c8300bfc50b419f4b826b424",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "a1092b3bb06279e14770bdcf2b57cf41352a5a16c50d3acb277fae7bb93497bd",
+        "config": "76b5ab8c0fab4f3e549f30aae5583c7174cb85b5a3c68ef76d2628ade8a98333",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "af75e0e458e54cc01c6004a162823df78a818287053c3dbea5140ba9ef1b5d6a",
+      "results_sha256": "a71ee7ab43777ea53539793dbd316a043615cafcd48e98d05f4f34e933fc364d",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "turn-stage-b-early-r-001",
+      "entries": 49,
+      "reserve_entries": 0,
+      "branch": 16534,
+      "horizon": 16850,
+      "source": {
+        "commit": "3022450d9fa46449c8300bfc50b419f4b826b424",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "34663b3808b4286a84c9b8aeb7bcedbfd0355a1adb1e095f1734a99022573029",
+        "config": "981b4c280976f03eb983bf1958f65465cd68a9c88e455d1399aa846548f211c8",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "9204001e0faceedaa9eac9fc77a9449f9174696987b7e5ebdcbd4f5a896bab2c",
+      "results_sha256": "422adb60f4e4158bc165ef2936acb3e9d5b5f60fdf7faae2afadcca360f225b2",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "turn-stage-b-late-r-001",
+      "entries": 49,
+      "reserve_entries": 0,
+      "branch": 16535,
+      "horizon": 16850,
+      "source": {
+        "commit": "3022450d9fa46449c8300bfc50b419f4b826b424",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "2a9d605110bbcccdb29438345ef3db308415b92798b080d725ba0c83a03bf275",
+        "config": "4caf6576492718bc506e52125c07dbaa6e5e31ceea18432a6e30f17f5af68a4d",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "77b0a01815b6706bd454cb0ec1a879af566d6d523d6ebfdab13651e8e8dd783f",
+      "results_sha256": "d559363cb9a29a95c2d30afb26f0dffa7521998856b6866968ce0efc9ecd1b4b",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "wall-airborne-001",
+      "entries": 841,
+      "reserve_entries": 0,
+      "branch": 16160,
+      "horizon": 16420,
+      "source": {
+        "commit": "8388a937291765cef97c63e0c066e1fc19a29944",
+        "dirty": false
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "3deb496c2c01354af14c87061a14b0353a3a5bbe8d32997fa7cb44365246d639",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "64b64025bfb48be1545186cb3daf5895bf6bad858d5217083121ac91d00b3e84",
+      "results_sha256": "b8b66b7c7912ff30e29f2c02334a693da0d95111f4e693df70d9f8f1a74f1a8a",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "wall-early-ground-001",
+      "entries": 901,
+      "reserve_entries": 0,
+      "branch": 16174,
+      "horizon": 16420,
+      "source": {
+        "commit": "8388a937291765cef97c63e0c066e1fc19a29944",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "f2d9021247881dff3c8127697104fef60ea7839a4678bbbdba3903ed3c3c321d",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "dbea806e9ddf0bd3bc90f4fcc2000a6f441b6f2c852198e5ef698a6307936107",
+      "results_sha256": "b3ea9debeff6afbbdc045fd80b27901c3b196f440143892a7940bceefbe03868",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "wall-early-ground-002",
+      "entries": 901,
+      "reserve_entries": 0,
+      "branch": 16174,
+      "horizon": 16420,
+      "source": {
+        "commit": "8388a937291765cef97c63e0c066e1fc19a29944",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "899ec6445e000318e67b52c19a4e5a3eff404b3535e59c69e47c5f03861a330c",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "c695f1ef3bdc12564de0bd69d2be12e189c63f0e2295265e3e43d0d47a11ea5a",
+      "results_sha256": "e5488deb9bf250de65af14d66088cc4343e98de9f5d48a59e7ea369d558db497",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "wall-early-ground-003",
+      "entries": 901,
+      "reserve_entries": 0,
+      "branch": 16174,
+      "horizon": 16420,
+      "source": {
+        "commit": "8388a937291765cef97c63e0c066e1fc19a29944",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "0e952f28304147239de1aa2745e7ad958a36fb9d5f47f37c36ad8b2f5a1e6b6c",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "5447e3f85ae338b8c2bc75c5043584dbc24449a6c398f0d93871bd1d881d6da8",
+      "results_sha256": "602cf80064b1813ea3ab58bb7c3ed1f88ad6512e8b7f03966bb5864206748e46",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "wall-early-ground-004",
+      "entries": 901,
+      "reserve_entries": 0,
+      "branch": 16174,
+      "horizon": 16420,
+      "source": {
+        "commit": "3022450d9fa46449c8300bfc50b419f4b826b424",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "833ade18c00a76733bc8d90fd842946c86ffbd59cb8cd132aa371c8041b5401d",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "0858fa7887e7b136ec092361fa332b801337b3a8e18c36f0411ab32111004c67",
+      "results_sha256": "15b87e2b91afe6274322256717fb0af3b49122dd9a50a38791140b382c35147a",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "wall-early-ground-005",
+      "entries": 497,
+      "reserve_entries": 0,
+      "branch": 16174,
+      "horizon": 16420,
+      "source": {
+        "commit": "3022450d9fa46449c8300bfc50b419f4b826b424",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "cdc2507ec5286f5402423768e9ad17c0680e74b02dde8d41a4d762417da8db24",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "38132c4fd01e8014205c6269a5e8a85f782f31ab50e0bb1208fe251cd915d793",
+      "results_sha256": "dd224a8566b337025996da7f5080f13177ae5bae3a02831b65428164655b7940",
+      "no_op_controls": "passed"
+    },
+    {
+      "run": "wall-upstream-001",
+      "entries": 290,
+      "reserve_entries": 0,
+      "branch": 16070,
+      "horizon": 16420,
+      "source": {
+        "commit": "3022450d9fa46449c8300bfc50b419f4b826b424",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "cf7180755204976cc8cece48b6538d2451d0b22c1a3832d56c1584287cf9316c",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "run_sha256": "7db74fcf8b68cad92508f7b13e2a0f8aa3e98303dc39fb4a61dffaae82a4140a",
+      "results_sha256": "13dadcaf4fef0b021a88c8c6698649473b80443adb459bc7005520eafdb4e405",
+      "no_op_controls": "passed"
+    }
+  ],
+  "retained_movie_sha256": {
+    "camera/candidates/early-middle-pipe.fm2": "748a36b6c9b7a4559d55aba95394240be114d0f9ad3528992c75b3c218b79b67",
+    "camera/candidates/early-two-force-repaired.fm2": "ebc40ddbff680f074b17dda016c1837c50decf57c50fd4e70dccb043135f6fca",
+    "camera/candidates/edge-early_four.fm2": "5d89e92206dcbfa47b51e7ef1c4141a0303d335553e02abcac828a3c0f20a2f5",
+    "camera/candidates/edge-early_two.fm2": "664a45e0eeb5bccb881dcbba9483c14e5b702bed07e09f6c7ec45000df10bb6b",
+    "camera/candidates/edge-nominal.fm2": "30b9727b66c429f1a5b3b3fe95a0503edba15e1bdc9a2e93daee25928847d695",
+    "camera/candidates/edge-threshold_loss.fm2": "51652c7352201950bd8fc154a015353cb88b9e08eb96c51aad8d652fc7e107c8",
+    "camera/candidates/force-class-complete.fm2": "3281e6871c52f5dcc62136702a051f6a707111ce24273127e6268e5d2da3e3ed",
+    "camera/candidates/force-class-pilot.fm2": "d206a2b1eee94810a4b411d2c5ab34cd3137e73159a83aaab5ed2293b87c4eb7",
+    "turn/candidates/early-lr-first-hop.fm2": "a1092b3bb06279e14770bdcf2b57cf41352a5a16c50d3acb277fae7bb93497bd",
+    "turn/candidates/early-r-first-hop.fm2": "34663b3808b4286a84c9b8aeb7bcedbfd0355a1adb1e095f1734a99022573029",
+    "turn/candidates/late-r-first-hop.fm2": "2a9d605110bbcccdb29438345ef3db308415b92798b080d725ba0c83a03bf275",
+    "turn/candidates/late-water.fm2": "08ebd67d75c2272e6887b8f4cbfbf916bd35e45118368b8a516578be8fcc3d22",
+    "wall/candidates/airborne-entry-tie.fm2": "a547ff76b3a051863ca132382ab7f59cbf4c835b48ef14662dc293610aa1bb30",
+    "wall/candidates/higher-arc-near-miss.fm2": "be832ddd28086a5444d3cbd5ebaf65b611d9ceedaffb9ced78929644ee4d0640"
+  },
+  "note": "Configured controls and repeated horizons count. Automatic baseline/restoration, read-only observers and independent verification do not create new candidate input entries. Model-selected new movies do consume entries. Diagnostic RAM hashes are not full emulator state equivalence."
+}

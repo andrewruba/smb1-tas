@@ -1,0 +1,465 @@
+{
+  "status": "complete",
+  "scope": "independent original-start section and mechanism verification; not full-run candidate timing",
+  "new_emulator_runs_by_archive": 0,
+  "archived_e018_runs": 4,
+  "reused_e017_controls": 2,
+  "emulator": {
+    "version": "2.8.0",
+    "sha256": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+    "PAL": 0,
+    "NewPPU": 0
+  },
+  "evidence": {
+    "airborne": {
+      "local_run": "local/experiments/E018/fceux-airborne-001",
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E018-transition-gains/wall/candidates/airborne-entry-tie.fm2",
+        "start_frame": 16160,
+        "end_frame": 16360,
+        "hashes": {
+          "movie": "a547ff76b3a051863ca132382ab7f59cbf4c835b48ef14662dc293610aa1bb30",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+          "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E018-transition-gains/wall/candidates/airborne-entry-tie.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "2d5b141e81769feb080fc0587cbd39504045ccbeb788e61d3554ae6036d34e1f",
+        "internal_victory": null,
+        "hooks_sha256": "1033bd6f186ade8eff190940ada959efffa562028297a1993e53c675b54fe457",
+        "screenshots_sha256": {}
+      },
+      "validation_sha256": "efe91605e4dd7f21698c1c46d8827d765238d01079905e38573dab0d0c41c11f",
+      "complete_sha256": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+      "current_files_verified": {
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E018-transition-gains/wall/candidates/airborne-entry-tie.fm2",
+        "rom": "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes",
+        "emulator": "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+        "worker": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.lua",
+        "driver": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.py"
+      },
+      "trace_rows": 201,
+      "instruction_rows": 116,
+      "input_rows": 17868
+    },
+    "force_pilot": {
+      "local_run": "local/experiments/E018/fceux-force-pilot-001",
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E018-transition-gains/camera/candidates/force-class-pilot.fm2",
+        "start_frame": 7066,
+        "end_frame": 7109,
+        "hashes": {
+          "movie": "d206a2b1eee94810a4b411d2c5ab34cd3137e73159a83aaab5ed2293b87c4eb7",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+          "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E018-transition-gains/camera/candidates/force-class-pilot.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "5e8368358059b762453997a4d4d9ace4fc7e6fea678f42e1783878ef77a89c24",
+        "internal_victory": null,
+        "hooks_sha256": "81632ef7c4c0df4e10a4d22d6b4cb2a2b4e612b7d82b1b28cc9447af48363991",
+        "screenshots_sha256": {}
+      },
+      "validation_sha256": "d08664189a7075a846f400bc58c6d59db08ba94a09652f25cd5e5eada563d737",
+      "complete_sha256": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+      "current_files_verified": {
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E018-transition-gains/camera/candidates/force-class-pilot.fm2",
+        "rom": "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes",
+        "emulator": "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+        "worker": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.lua",
+        "driver": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.py"
+      },
+      "trace_rows": 44,
+      "instruction_rows": 0,
+      "input_rows": 17868
+    },
+    "turn_hop": {
+      "local_run": "local/experiments/E018/fceux-turn-hop-001",
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E018-transition-gains/turn/candidates/early-r-first-hop.fm2",
+        "start_frame": 16512,
+        "end_frame": 16540,
+        "hashes": {
+          "movie": "34663b3808b4286a84c9b8aeb7bcedbfd0355a1adb1e095f1734a99022573029",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+          "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E018-transition-gains/turn/candidates/early-r-first-hop.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "2cd8bfad7777d4ab1c0cb152e06f0788051d1f29c0f74da35de0809b3e73f183",
+        "internal_victory": null,
+        "hooks_sha256": "81632ef7c4c0df4e10a4d22d6b4cb2a2b4e612b7d82b1b28cc9447af48363991",
+        "screenshots_sha256": {}
+      },
+      "validation_sha256": "958c135d8a616cf0753f26e998234d34f58cbb05cff684c3e62100656706fd38",
+      "complete_sha256": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+      "current_files_verified": {
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E018-transition-gains/turn/candidates/early-r-first-hop.fm2",
+        "rom": "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes",
+        "emulator": "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+        "worker": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.lua",
+        "driver": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.py"
+      },
+      "trace_rows": 29,
+      "instruction_rows": 0,
+      "input_rows": 17868
+    },
+    "turn_water": {
+      "local_run": "local/experiments/E018/fceux-turn-water-001",
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E018-transition-gains/turn/candidates/late-water.fm2",
+        "start_frame": 16512,
+        "end_frame": 16745,
+        "hashes": {
+          "movie": "08ebd67d75c2272e6887b8f4cbfbf916bd35e45118368b8a516578be8fcc3d22",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+          "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E018-transition-gains/turn/candidates/late-water.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "b120e98079e6c2bb7f976fdcc083ccdfe6e87a8db52007a6b41d1c02baa7a6a4",
+        "internal_victory": null,
+        "hooks_sha256": "81632ef7c4c0df4e10a4d22d6b4cb2a2b4e612b7d82b1b28cc9447af48363991",
+        "screenshots_sha256": {}
+      },
+      "validation_sha256": "2eba09c7e28740b9090e3820cdc71710ff348a6f18ee38e64cf2a6ce31ed728c",
+      "complete_sha256": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+      "current_files_verified": {
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E018-transition-gains/turn/candidates/late-water.fm2",
+        "rom": "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes",
+        "emulator": "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+        "worker": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.lua",
+        "driver": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.py"
+      },
+      "trace_rows": 234,
+      "instruction_rows": 0,
+      "input_rows": 17868
+    },
+    "camera_control": {
+      "local_run": "local/experiments/E017/physics-camera-nine-001",
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-local.fm2",
+        "start_frame": 6700,
+        "end_frame": 8000,
+        "hashes": {
+          "movie": "6550aed18e37b3edd61326edebd36cd5212c7ce662443a80a0624e4690020695",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+          "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-local.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "d421d47cc89321e156abde1366e535e8573a5f32b6ef391ea6dea97b5a4f4b2d",
+        "internal_victory": null,
+        "hooks_sha256": "b67f0a1ce719d7ee5b0f6fc8871108dfac3781168bc4e7044ec1746ff617d3a7",
+        "screenshots_sha256": {}
+      },
+      "validation_sha256": "1365fd13bed056e2b618230ba5bfd63781ea1b24d35e322277c9afd214511401",
+      "complete_sha256": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+      "current_files_verified": {
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-local.fm2",
+        "rom": "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes",
+        "emulator": "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+        "worker": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.lua",
+        "driver": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.py"
+      },
+      "trace_rows": 1301,
+      "instruction_rows": 502,
+      "input_rows": 17868
+    },
+    "r000_control": {
+      "local_run": "local/experiments/E017/physics-baseline-001",
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/movies/reference/happylee-smb-warps-1715M.fm2",
+        "start_frame": 1,
+        "end_frame": 17868,
+        "hashes": {
+          "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+          "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/movies/reference/happylee-smb-warps-1715M.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "551204508b9b531f15a69e2222653daab85caa1a2b6a32d34d6af648e37aced1",
+        "internal_victory": 17867,
+        "hooks_sha256": "ca1d35ec0c66cce70d42dbd114f91f3306e37881fc01371a4e7a42616bb105f2",
+        "screenshots_sha256": {}
+      },
+      "validation_sha256": "7739f61e184a82e98578b188ab96eaf0fb49b47c64b96e34e11ef2344b04f90e",
+      "complete_sha256": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+      "current_files_verified": {
+        "movie": "/Users/andrewruba/code/smb1-tas/movies/reference/happylee-smb-warps-1715M.fm2",
+        "rom": "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes",
+        "emulator": "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+        "worker": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.lua",
+        "driver": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.py"
+      },
+      "trace_rows": 17868,
+      "instruction_rows": 1567,
+      "input_rows": 17868
+    }
+  },
+  "measured": {
+    "airborne_entry": {
+      "physics_frame": 16184,
+      "pre_collision_state": 1,
+      "retained_lr": 1,
+      "retained_ud": 4,
+      "after_state": 0,
+      "after_engine": 3,
+      "after_y": 64,
+      "pipe_entry": 16184,
+      "baseline_pipe_entry": 16184,
+      "next_room_ready": 16354,
+      "baseline_next_room_ready": 16354,
+      "next_room_gain": 0,
+      "full_run_gain": null,
+      "interpretation": "Airborne Down+Right survives input filtering and enters on the landing frame; this selected route ties the room."
+    },
+    "force_class_pilot": {
+      "equal_reference_frame": 7066,
+      "verified_force_frames": [
+        7067,
+        7109
+      ],
+      "verified_frame_count": 43,
+      "force_delta_mod256": 28,
+      "force_only_difference_except": {
+        "frame": 7067,
+        "field": "saved_pad",
+        "baseline": 193,
+        "candidate": 192
+      },
+      "equal_fields": [
+        "frame",
+        "world",
+        "level",
+        "mode",
+        "task",
+        "engine",
+        "state",
+        "area_type",
+        "area_pointer",
+        "entrance_page",
+        "x_page",
+        "x",
+        "x_sub",
+        "x_speed",
+        "x_absolute",
+        "facing",
+        "moving",
+        "friction_high",
+        "friction_low",
+        "running_speed",
+        "running_timer",
+        "cap_left",
+        "cap_right",
+        "y",
+        "y_high",
+        "y_speed",
+        "y_fraction",
+        "y_dummy",
+        "vertical_force",
+        "collision",
+        "side_timer",
+        "camera_page",
+        "camera_x",
+        "scroll",
+        "ab",
+        "lr",
+        "ud",
+        "previous_ab",
+        "swimming",
+        "interval",
+        "screen_timer",
+        "screen_task",
+        "end_timer"
+      ],
+      "deliberate_input_change": {
+        "frame": 7067,
+        "operation": "omit only Right; preserve A+B"
+      },
+      "parent": "camera_control",
+      "full_run_gain": null,
+      "interpretation": "Reachable hidden acceleration remainder changes without changing the other recorded movement, camera, destination or timer fields. The comparison is not complete emulator-state equality."
+    },
+    "turn_hop": {
+      "preparation_frame": 16513,
+      "prepared_speed": 0,
+      "prepared_force": 208,
+      "retained_running_speed": 40,
+      "airborne_friction": 416,
+      "airborne_speed_cap": 24,
+      "verified_air_frames": [
+        16514,
+        16533
+      ],
+      "first_landing": 16534,
+      "landing_x": 3436.9375,
+      "landing_y": 128,
+      "landing_speed": -24,
+      "landing_force": 176,
+      "landing_camera": 3345,
+      "full_run_gain": null,
+      "interpretation": "The preserved fast-walking state and facing mismatch are independently reproduced; geometry and later timing still determine usefulness."
+    },
+    "late_water": {
+      "qualified_running_jump": 16541,
+      "airborne_friction": 456,
+      "airborne_speed_cap": 40,
+      "first_side_collision": 16545,
+      "collision_y": 104,
+      "actual_speed_after_collision": 0,
+      "cached_absolute_after_collision": 37,
+      "pipe_entry": 16570,
+      "water_ready": 16740,
+      "baseline_water_ready": 16719,
+      "water_frames_later": 21,
+      "water_gain": -21,
+      "full_run_gain": null,
+      "interpretation": "The tested return recovers and enters the correct water area 21 frames late. This section trace does not measure a full-run finish or establish full-run failure."
+    }
+  },
+  "instruction_scope": "Only airborne entry and its R000 control fall inside the unchanged observer hook windows. Pilot and turn traces have header-only hooks.csv; their claims use after-frame observations, not invented instruction samples.",
+  "limitations": [
+    "Four selected movies are checked; this is not an exhaustive input-space result.",
+    "No earlier room or level transition is demonstrated by these four checks.",
+    "No E018 candidate full finish is measured or certified here; no record promotion is supported.",
+    "Equal listed trace fields do not prove full RAM, PPU, APU or complete emulator-state equality."
+  ],
+  "provenance": {
+    "archive_script_sha256": "32716bbfb07c354f4ce871b30b7142738443c92d92857b40b963420137cb4161",
+    "toolchain_sha256": "29d7fd852e82462351de2fa673e058bc508b8175da29da53c16485e1321dff83",
+    "source": "external/smb1-disassembly/src/prg.asm",
+    "source_sha256": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137"
+  },
+  "compact_outputs_sha256": {
+    "checkpoints.csv": "da2502bfdeb6bb23bf0ff0e3c4b0a849dbbea028ac44460b58fa3e0be8aa4cbb",
+    "instruction-checkpoints.csv": "7d056b40424210171aba314a7bb403c7f2f2db8f87e2001658f60d0d981435f2"
+  }
+}

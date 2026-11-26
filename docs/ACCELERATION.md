@@ -134,3 +134,27 @@ The [post-E017 test plan](../experiments/E017-acceleration-physics/NEXT_TESTS.md
 separates tested bounds from the next landing/input-filter, force-phase and
 return-geometry hypotheses. Its 4-2 timing target is conditional on the observed
 loading path; no earlier frame rule has yet been achieved.
+
+## E018 follow-up: verified mechanisms without a transition gain
+
+[E018](../experiments/E018-transition-gains/README.md) tested the delayed payoffs
+of these states. Omitting Right on 7067 changes force by 28 for the next 43 frames
+without changing the other recorded movement/camera/timer fields; the deliberate
+input byte differs on 7067. The new residue class still ties playable 8-1 at 7933.
+
+Grounded Down+Right clears LR and UD before movement. When the input frame starts
+airborne, both survive to physics; landing can then call pipe entry before setting
+the grounded state. FCEUX instruction snapshots confirm this path at 16184, but
+the selected movie ties the next room at 16354. End-of-frame LR is cleared by the
+engine, so an after-frame zero does not prove input filtering occurred earlier.
+
+The short-hop reversal preserves RunningSpeed 40 through a grounded skid reset,
+then uses walking acceleration416/256 in air. All144 tested second jumps qualify
+for the running cap, but return-pipe collisions erase the advantage; best changed
+water readiness is16740, versus 16719. Geometry remains part of the setup.
+
+At the raised-pipe side collision on16168, holds 3–8 all give Y72; the small-player
+side probe adds24 and samples tile row96. More A holding cannot reach the needed
+Y≤71 in time. Change the earlier launch/contact state before repeating that idea.
+The joint early/late ground model also closes only its explicit flat-ground
+prefixes and masks; it does not establish global optimality.

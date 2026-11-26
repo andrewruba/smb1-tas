@@ -1,0 +1,421 @@
+{
+  "explicit_entries": 5232,
+  "distinct_movie_hashes": 5152,
+  "harness_runs": 7,
+  "arm_ceiling": 5232,
+  "shared_reserve_used": 0,
+  "model_cases": 493776,
+  "finite_model": {
+    "status": "validated",
+    "observed_prefixes": 4096,
+    "eligible_prefixes": 4096,
+    "excluded_nonflat_prefixes": 0,
+    "compared_frames": 20480,
+    "distinct_model_states": 381,
+    "model_cases": 493776,
+    "best_predicted_x": 2435.9375,
+    "predicted_distinct_endstate_leaders": 0,
+    "predicted_paths_above_previous_near": 0,
+    "executed_emulator_entries": 0,
+    "shared_reserve_used": 0,
+    "source_hashes_sha256": {
+      "local/experiments/E018/wall-early-ground-001-observed/checkpoints.csv": "08ba8924aa9bd62b76cb85840251482cf27b9f0cd64121e68e9b165400b29251",
+      "local/experiments/E018/wall-early-ground-002-observed/checkpoints.csv": "e1e5e9f01cee455740c2b20a9530d7b48e66a4a1fc42d079fa661249154b1841",
+      "local/experiments/E018/wall-early-ground-003-observed/checkpoints.csv": "5a92601e5bfefea5d43752e22b17370e339871d857940bc5ae8de613ef84b561",
+      "local/experiments/E018/wall-early-ground-004-observed/checkpoints.csv": "2095de9606be3e73f619829fe84867ae1d55c5d2244c7d52f6d56503ca3ba83a",
+      "local/experiments/E018/wall-early-ground-005-observed/checkpoints.csv": "5587a200b17d5b2c01156b0f781c0f263e90e843df20e58649635c606d600a37"
+    },
+    "prior_model_sha256": "78e13ae2b1fd0b1108f485b89bd233c683c6520a1e327114ec024b2e6ce01db3",
+    "driver_sha256": "5fa3a9978400271771c2704ecefda9b692a39a4fd3e73cbbc66fc7bfdccec6f0",
+    "outputs_sha256": {
+      "seed-members.csv": "237589f2e2d3c410fee9665ca1a567a5758a330dcc192199b18de63b6d2613db",
+      "ranking.csv": "71358a224937436bf3589c2b2917ce18e0a82d2a6ac0bba8a4c36cb9a23e94a8"
+    },
+    "note": "Only fixed-tail flat-ground states were eligible. Model-state merging does not establish full game-state equivalence; all real-prefix members are preserved. Other tails may encounter unmodeled collisions; predicted gains require actual room verification. No new emulator trials were executed."
+  },
+  "runs": [
+    {
+      "name": "wall-airborne-001",
+      "entries": 841,
+      "branch": 16160,
+      "horizon": 16420,
+      "source": {
+        "commit": "8388a937291765cef97c63e0c066e1fc19a29944",
+        "dirty": false
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "3deb496c2c01354af14c87061a14b0353a3a5bbe8d32997fa7cb44365246d639",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "64b64025bfb48be1545186cb3daf5895bf6bad858d5217083121ac91d00b3e84",
+      "results_sha256": "b8b66b7c7912ff30e29f2c02334a693da0d95111f4e693df70d9f8f1a74f1a8a",
+      "config_reproduction": "exact",
+      "no_op_ram_control": "passed",
+      "target_distribution": {
+        "16354": 57,
+        "none": 720,
+        "16355": 64
+      },
+      "pipe_distribution": {
+        "16184": 57,
+        "none": 720,
+        "16185": 64
+      },
+      "airborne_entry_count": 48,
+      "observer_path": "local/experiments/E018/wall-airborne-001-observed",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E018/wall-airborne-001",
+        "source_run_sha256": "64b64025bfb48be1545186cb3daf5895bf6bad858d5217083121ac91d00b3e84",
+        "job_sha256": "41d2e88ad4e6028be3acc31363065baee9e4126b297200e1b5b7cc44aa75510f",
+        "driver_sha256": "07a87963b68aa7d9d1235616b30dc3819e9719196d6c4bfa2489d99feaeb76b2",
+        "worker_sha256": "12a1944290cd4c1650eee2be9f6ba4eb1476e35d2635da71363d43cc231d9aa6",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "51a9c2ac410290e4e2f28d503868be54fa7d3920c7948483d96bbdd094cc0617",
+          "checkpoints.csv": "24cdb329c956657a719dafb35a761ba262b622fa46c48b0265932d96a211caa3"
+        },
+        "note": "Read-only before/after-frame movement and retained filtered LR/UD; full RAM/frame restoration and repeated baseline trace controls passed. Scratch foot bytes are not observed; blank death alone does not establish survival."
+      }
+    },
+    {
+      "name": "wall-early-ground-001",
+      "entries": 901,
+      "branch": 16174,
+      "horizon": 16420,
+      "source": {
+        "commit": "8388a937291765cef97c63e0c066e1fc19a29944",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "f2d9021247881dff3c8127697104fef60ea7839a4678bbbdba3903ed3c3c321d",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "dbea806e9ddf0bd3bc90f4fcc2000a6f441b6f2c852198e5ef698a6307936107",
+      "results_sha256": "b3ea9debeff6afbbdc045fd80b27901c3b196f440143892a7940bceefbe03868",
+      "config_reproduction": "exact",
+      "no_op_ram_control": "passed",
+      "target_distribution": {
+        "16354": 1,
+        "none": 900
+      },
+      "pipe_distribution": {
+        "16184": 1,
+        "none": 900
+      },
+      "airborne_entry_count": 0,
+      "observer_path": "local/experiments/E018/wall-early-ground-001-observed",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E018/wall-early-ground-001",
+        "source_run_sha256": "dbea806e9ddf0bd3bc90f4fcc2000a6f441b6f2c852198e5ef698a6307936107",
+        "job_sha256": "1c665fe3455bf0dbb0d20cadae6317a40eba6610f396bc2cf58103eecc9b466a",
+        "driver_sha256": "07a87963b68aa7d9d1235616b30dc3819e9719196d6c4bfa2489d99feaeb76b2",
+        "worker_sha256": "12a1944290cd4c1650eee2be9f6ba4eb1476e35d2635da71363d43cc231d9aa6",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "08dd61af2d4859b352109565ce9f3685b47b850e1e3c6a0092309d6a751661ac",
+          "checkpoints.csv": "08ba8924aa9bd62b76cb85840251482cf27b9f0cd64121e68e9b165400b29251"
+        },
+        "note": "Read-only before/after-frame movement and retained filtered LR/UD; full RAM/frame restoration and repeated baseline trace controls passed. Scratch foot bytes are not observed; blank death alone does not establish survival."
+      }
+    },
+    {
+      "name": "wall-early-ground-002",
+      "entries": 901,
+      "branch": 16174,
+      "horizon": 16420,
+      "source": {
+        "commit": "8388a937291765cef97c63e0c066e1fc19a29944",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "899ec6445e000318e67b52c19a4e5a3eff404b3535e59c69e47c5f03861a330c",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "c695f1ef3bdc12564de0bd69d2be12e189c63f0e2295265e3e43d0d47a11ea5a",
+      "results_sha256": "e5488deb9bf250de65af14d66088cc4343e98de9f5d48a59e7ea369d558db497",
+      "config_reproduction": "exact",
+      "no_op_ram_control": "passed",
+      "target_distribution": {
+        "16354": 1,
+        "none": 900
+      },
+      "pipe_distribution": {
+        "16184": 1,
+        "none": 900
+      },
+      "airborne_entry_count": 0,
+      "observer_path": "local/experiments/E018/wall-early-ground-002-observed",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E018/wall-early-ground-002",
+        "source_run_sha256": "c695f1ef3bdc12564de0bd69d2be12e189c63f0e2295265e3e43d0d47a11ea5a",
+        "job_sha256": "b987dc390e226c96435a525dd3903715683137bb556cfe34634fd2eb29796819",
+        "driver_sha256": "07a87963b68aa7d9d1235616b30dc3819e9719196d6c4bfa2489d99feaeb76b2",
+        "worker_sha256": "12a1944290cd4c1650eee2be9f6ba4eb1476e35d2635da71363d43cc231d9aa6",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "8143471d4c3239bbcda9355656db49132183a96537650666ef04f043194f1384",
+          "checkpoints.csv": "e1e5e9f01cee455740c2b20a9530d7b48e66a4a1fc42d079fa661249154b1841"
+        },
+        "note": "Read-only before/after-frame movement and retained filtered LR/UD; full RAM/frame restoration and repeated baseline trace controls passed. Scratch foot bytes are not observed; blank death alone does not establish survival."
+      }
+    },
+    {
+      "name": "wall-early-ground-003",
+      "entries": 901,
+      "branch": 16174,
+      "horizon": 16420,
+      "source": {
+        "commit": "8388a937291765cef97c63e0c066e1fc19a29944",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "0e952f28304147239de1aa2745e7ad958a36fb9d5f47f37c36ad8b2f5a1e6b6c",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "5447e3f85ae338b8c2bc75c5043584dbc24449a6c398f0d93871bd1d881d6da8",
+      "results_sha256": "602cf80064b1813ea3ab58bb7c3ed1f88ad6512e8b7f03966bb5864206748e46",
+      "config_reproduction": "exact",
+      "no_op_ram_control": "passed",
+      "target_distribution": {
+        "16354": 1,
+        "none": 900
+      },
+      "pipe_distribution": {
+        "16184": 1,
+        "none": 900
+      },
+      "airborne_entry_count": 0,
+      "observer_path": "local/experiments/E018/wall-early-ground-003-observed",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E018/wall-early-ground-003",
+        "source_run_sha256": "5447e3f85ae338b8c2bc75c5043584dbc24449a6c398f0d93871bd1d881d6da8",
+        "job_sha256": "0900baed805d30f2736534cfcc20f7a8116c702938480038a59eac2439887f74",
+        "driver_sha256": "07a87963b68aa7d9d1235616b30dc3819e9719196d6c4bfa2489d99feaeb76b2",
+        "worker_sha256": "12a1944290cd4c1650eee2be9f6ba4eb1476e35d2635da71363d43cc231d9aa6",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "fc611dc7c731891f990b68e9ddeac829cb24a56fe2d0292b0fc8ced698b4f8f9",
+          "checkpoints.csv": "5a92601e5bfefea5d43752e22b17370e339871d857940bc5ae8de613ef84b561"
+        },
+        "note": "Read-only before/after-frame movement and retained filtered LR/UD; full RAM/frame restoration and repeated baseline trace controls passed. Scratch foot bytes are not observed; blank death alone does not establish survival."
+      }
+    },
+    {
+      "name": "wall-early-ground-004",
+      "entries": 901,
+      "branch": 16174,
+      "horizon": 16420,
+      "source": {
+        "commit": "3022450d9fa46449c8300bfc50b419f4b826b424",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "833ade18c00a76733bc8d90fd842946c86ffbd59cb8cd132aa371c8041b5401d",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "0858fa7887e7b136ec092361fa332b801337b3a8e18c36f0411ab32111004c67",
+      "results_sha256": "15b87e2b91afe6274322256717fb0af3b49122dd9a50a38791140b382c35147a",
+      "config_reproduction": "exact",
+      "no_op_ram_control": "passed",
+      "target_distribution": {
+        "16354": 1,
+        "none": 900
+      },
+      "pipe_distribution": {
+        "16184": 1,
+        "none": 900
+      },
+      "airborne_entry_count": 0,
+      "observer_path": "local/experiments/E018/wall-early-ground-004-observed",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E018/wall-early-ground-004",
+        "source_run_sha256": "0858fa7887e7b136ec092361fa332b801337b3a8e18c36f0411ab32111004c67",
+        "job_sha256": "50ace97b755cf377d55ef74b29ed6bab408050991d7ff45c776f17c99fc52f0d",
+        "driver_sha256": "07a87963b68aa7d9d1235616b30dc3819e9719196d6c4bfa2489d99feaeb76b2",
+        "worker_sha256": "12a1944290cd4c1650eee2be9f6ba4eb1476e35d2635da71363d43cc231d9aa6",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "300dea50f2c4c346ad025b4970308153f5f59286827d87d8fcfdec19fcfc95df",
+          "checkpoints.csv": "2095de9606be3e73f619829fe84867ae1d55c5d2244c7d52f6d56503ca3ba83a"
+        },
+        "note": "Read-only before/after-frame movement and retained filtered LR/UD; full RAM/frame restoration and repeated baseline trace controls passed. Scratch foot bytes are not observed; blank death alone does not establish survival."
+      }
+    },
+    {
+      "name": "wall-early-ground-005",
+      "entries": 497,
+      "branch": 16174,
+      "horizon": 16420,
+      "source": {
+        "commit": "3022450d9fa46449c8300bfc50b419f4b826b424",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "cdc2507ec5286f5402423768e9ad17c0680e74b02dde8d41a4d762417da8db24",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "38132c4fd01e8014205c6269a5e8a85f782f31ab50e0bb1208fe251cd915d793",
+      "results_sha256": "dd224a8566b337025996da7f5080f13177ae5bae3a02831b65428164655b7940",
+      "config_reproduction": "exact",
+      "no_op_ram_control": "passed",
+      "target_distribution": {
+        "16354": 1,
+        "none": 496
+      },
+      "pipe_distribution": {
+        "16184": 1,
+        "none": 496
+      },
+      "airborne_entry_count": 0,
+      "observer_path": "local/experiments/E018/wall-early-ground-005-observed",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E018/wall-early-ground-005",
+        "source_run_sha256": "38132c4fd01e8014205c6269a5e8a85f782f31ab50e0bb1208fe251cd915d793",
+        "job_sha256": "bd3abcda1bd63a6ebd75e59eb4a5d0d18d89d5e9dbb7066d3222da6aea102c4c",
+        "driver_sha256": "07a87963b68aa7d9d1235616b30dc3819e9719196d6c4bfa2489d99feaeb76b2",
+        "worker_sha256": "12a1944290cd4c1650eee2be9f6ba4eb1476e35d2635da71363d43cc231d9aa6",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "d8e34a4811d6abe1b71499a060888ea3cbffdc1119d165621147818022550e93",
+          "checkpoints.csv": "5587a200b17d5b2c01156b0f781c0f263e90e843df20e58649635c606d600a37"
+        },
+        "note": "Read-only before/after-frame movement and retained filtered LR/UD; full RAM/frame restoration and repeated baseline trace controls passed. Scratch foot bytes are not observed; blank death alone does not establish survival."
+      }
+    },
+    {
+      "name": "wall-upstream-001",
+      "entries": 290,
+      "branch": 16070,
+      "horizon": 16420,
+      "source": {
+        "commit": "3022450d9fa46449c8300bfc50b419f4b826b424",
+        "dirty": true
+      },
+      "hashes": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "cf7180755204976cc8cece48b6538d2451d0b22c1a3832d56c1584287cf9316c",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "manifest_sha256": "7db74fcf8b68cad92508f7b13e2a0f8aa3e98303dc39fb4a61dffaae82a4140a",
+      "results_sha256": "13dadcaf4fef0b021a88c8c6698649473b80443adb459bc7005520eafdb4e405",
+      "config_reproduction": "exact",
+      "no_op_ram_control": "passed",
+      "target_distribution": {
+        "16354": 25,
+        "none": 265
+      },
+      "pipe_distribution": {
+        "16184": 25,
+        "none": 265
+      },
+      "airborne_entry_count": 0,
+      "observer_path": "local/experiments/E018/wall-upstream-001-observed",
+      "observer": {
+        "status": "complete",
+        "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E018/wall-upstream-001",
+        "source_run_sha256": "7db74fcf8b68cad92508f7b13e2a0f8aa3e98303dc39fb4a61dffaae82a4140a",
+        "job_sha256": "d301c9eedea7a67eb38aa0c67ad057fcd4cd140f82a3e31cd5e5c219ad6e5c32",
+        "driver_sha256": "07a87963b68aa7d9d1235616b30dc3819e9719196d6c4bfa2489d99feaeb76b2",
+        "worker_sha256": "12a1944290cd4c1650eee2be9f6ba4eb1476e35d2635da71363d43cc231d9aa6",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "outputs_sha256": {
+          "summary.csv": "159bdac0e41888817734ff6ffac105602904d6f3ab0c52d4cc1c7cef710e8539",
+          "checkpoints.csv": "e507193c7ebc02cd69f1a3a722f9610cd91bc931f5cced85390838d0e335c266"
+        },
+        "note": "Read-only before/after-frame movement and retained filtered LR/UD; full RAM/frame restoration and repeated baseline trace controls passed. Scratch foot bytes are not observed; blank death alone does not establish survival."
+      }
+    }
+  ],
+  "retained_movies": {
+    "candidates/airborne-entry-tie.fm2": {
+      "sha256": "a547ff76b3a051863ca132382ab7f59cbf4c835b48ef14662dc293610aa1bb30",
+      "provenance": [
+        {
+          "run": "wall-airborne-001",
+          "trial_id": "air-h6-s16174-d16184-RD"
+        }
+      ]
+    },
+    "candidates/higher-arc-near-miss.fm2": {
+      "sha256": "be832ddd28086a5444d3cbd5ebaf65b611d9ceedaffb9ced78929644ee4d0640",
+      "provenance": [
+        {
+          "run": "wall-airborne-001",
+          "trial_id": "air-h3-s16180-d16183-D"
+        },
+        {
+          "run": "wall-upstream-001",
+          "trial_id": "hold3-near-control"
+        },
+        {
+          "run": "wall-upstream-001",
+          "trial_id": "r000-h3-s16180-d16183-D"
+        }
+      ]
+    }
+  },
+  "early_ground_state_classes": {
+    "observed_entries": 4096,
+    "distinct_observed_field_tuples": 647,
+    "flat_ground_candidates": 647,
+    "note": "Every distinct post16178 observed field tuple is preserved, including slower states; these are not complete emulator-state equivalence classes. Representatives reconstruct through real input prefixes."
+  },
+  "shared_harness_sha256": {
+    "try_inputs.py": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+    "try_inputs.lua": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+  },
+  "scripts_sha256": {
+    "airborne.py": "e8255fff21eaf5ebe68c5da96ebd528b2e562528cd635803dca933556a18506a",
+    "catalog.py": "f43979778ce4bd015296016c89d9ef67f136d4f81fa0abb1fbd0b8f725b93224",
+    "common.py": "29bd90fae3e85d592aa7da1627e52cb633f2e0bc9ecd7ae93b1faba95e6252dd",
+    "early_ground.py": "25910cc2a90283e05712f18349dcba279d8d280887ec0f27ed0d7ff68748d4f7",
+    "observe.py": "07a87963b68aa7d9d1235616b30dc3819e9719196d6c4bfa2489d99feaeb76b2",
+    "prepare.py": "9ac6d0509161e4f73167a93719095dc52c164b4387e9de158b1d806795bc6d0d",
+    "tail_model.py": "5fa3a9978400271771c2704ecefda9b692a39a4fd3e73cbbc66fc7bfdccec6f0",
+    "upstream.py": "675a70278aa1021ec34cc5d37286635c452a7c6f58c645fb9d9b8041973566ef"
+  },
+  "observer_worker_sha256": "12a1944290cd4c1650eee2be9f6ba4eb1476e35d2635da71363d43cc231d9aa6",
+  "evidence_sha256": {
+    "evidence/early-ground-state-classes.csv": "2090f4a741a54a000859d2b21ad998e55cca67ed8b3f2600ce3eafec193da534",
+    "evidence/selected-checkpoints.csv": "9f2e70720aeaa8ff6d74f5597e2077675a73bb33eab734c2bfa5fc064df504aa",
+    "evidence/tail-model-report.json": "b116219cd6a233c74979cce749148cb292f6663fa15d79189af4089fd5318364",
+    "evidence/tail-ranking.csv": "71358a224937436bf3589c2b2917ce18e0a82d2a6ac0bba8a4c36cb9a23e94a8",
+    "evidence/tail-seed-members.csv": "237589f2e2d3c410fee9665ca1a567a5758a330dcc192199b18de63b6d2613db"
+  },
+  "screening_sha256": "5cb50434d2aefb1ec5d4fa7cc6a412a9ddcc5119a341834bf8a82b2a7dfc20d3",
+  "observation_correction": "LR is cleared at end of normal engine (prg.asm4143); the observer logs end-of-frame LR, not retained post-filter LR. Its initial manifest wording is overbroad. Before-frame state/UD/raw input are retained; direct LR and foot evidence use root FCEUX instruction snapshots.",
+  "note": "Explicit controls and repeated horizons count. Baseline restoration and read-only observer replays do not count as new candidates. No local position or tied room is an actual timing gain. Root independently verifies selected decisive behavior in FCEUX; no shared tool or record changes."
+}

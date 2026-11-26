@@ -1,5 +1,9 @@
 # Next tests after E017
 
+Execution follow-up: [E018](../E018-transition-gains/README.md) ran this queue
+within its bounds. No earlier correct transition was found; consult its results
+and geometric limits before reusing the original plan below.
+
 Planning snapshot after commit `7730c88ca13a5d51658ee5c8c90b9ae5fe7a31dc`.
 This is a proposed queue, not an executed experiment. No new candidate inputs
 were tested during this review. One existing retained movie was replayed with
