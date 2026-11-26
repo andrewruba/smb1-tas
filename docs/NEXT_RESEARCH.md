@@ -182,7 +182,11 @@ coverage accounting are the current infrastructure questions.
   records the explicit position/camera writers and existing 4-2 roof evidence.
   It found no new affordable setup and ran no input trials. Its conclusions are
   conditional on the audited paths; a solid map alone is not a universal route
-  impossibility proof.
+  impossibility proof. A later [8-4 entrance prerequisite check](../experiments/E033-position-geometry-audit/entrance-prerequisites.md)
+  finds that the earlier usable pipes are behind the camera by the time their
+  required destinations can load. The nearer second-room pipe is decorative;
+  entering an earlier pipe before selection cannot scroll far enough during
+  its ordinary animation. This source/evidence check adds no input histories.
 - [E034 first entrance](../experiments/E034-first-room-departure/README.md)
   and [E035 final entrance](../experiments/E035-grounded-final-startup/README.md)
   tested 99 and 254 fixed controller policies respectively. Neither produces

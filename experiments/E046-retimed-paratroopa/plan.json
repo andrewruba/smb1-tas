@@ -1,0 +1,21 @@
+{
+  "id": "E046",
+  "parent_record": "R000",
+  "parent_movie": "movies/reference/happylee-smb-warps-1715M.fm2",
+  "purpose": "Measure an ascending paratroopa stomp retaining gravity40 after a minimal plant-clearing jump and fresh floor jump, preserving any subsequent support state",
+  "branch_frame": 16035,
+  "mutation_start_frame": 16036,
+  "mutation_end_frame": 16133,
+  "end_frame": 16420,
+  "explicit_entries": ["noop", "j16036-h1-j16065-h32", "j16037-h1-j16066-h32"],
+  "bounds": {"logical_episodes": 4, "control_replays": 1, "emulated_frames": 17960},
+  "input_policy": "Noop is exact R000. Other entries replace only L/R/A/B with RB plus their two declared A holds on16036..16133, preserving U/D/Start/Select, P2, commands and all remaining original rows. No RAM edits or mid-run resets.",
+  "starting_state_observed": {"frame":16035,"x":2101.0625,"y":144,"state":0,"speed":40,"force":232,"facing":1,"camera":1989},
+  "trace_windows": [[16035,16135],[16160,16185]],
+  "expected_trace_snapshots": 508,
+  "success_policy": "Retain both changed full original-start histories as mechanism witnesses even if the inherited suffix misses. Measure retained-gravity stomp, first floor, pipeY128/interiorY144 support and checkpoints16069/16099. Score only the exact correct-room section predicate against independent R000 frame16354; diagnostic contact alone is not a timing gain.",
+  "rejected_before_trials": "The original eight-entry no-hop run-off proposal was not frozen or executed: historical plant bbox and source injury branch predict death16039. The two revised clearing jumps address that prerequisite. No no-hop input history was run.",
+  "continuation_policy": "No children in this pilot. Any new continuation requires observed checkpoint, bounded definition and separate review/commit/GO.",
+  "launch_policy": "Frozen checks and reviewed committed definition required before gameplay; fresh local/experiments/E046/pilot-001 output",
+  "timing_scope": "Native section/contact diagnostics; no calibrated displayed-finish or record claim"
+}
