@@ -19,3 +19,15 @@ Run generator to a fresh local path, then `run.py --config PATH --out FRESH`.
 Movie, ROM, runner, worker, driver and config hashes plus git provenance are saved.
 Outputs and full trial traces stay under ignored local/experiments/E019/vine*.
 No emulator-confirmed new effect or time gain has yet been established.
+
+## Approach family, defined before execution
+
+Observation: native baseline/noop activate the vine at7039 with count2; height26
+at7090, then despawn before7100 while scrolling away. No climb tile/attachment.
+`approach` keeps the original spawn prefix through7039, then replaces7040..7190.
+Hold Left from7040 for20,28,36,44,52 frames, neutral afterward. Override a single
+jump starting7072..7144 step4, duration8 or24, with Left+A or Right+A. This is
+380 combinations plus explicit no-op; direct/restored baseline are automatic.
+Objective is a controllable high foothold/attachment setup while preserving vine,
+not a time gain. All masks and horizons are explicit; no adaptive emulator policy.
+A later family may extend a selected grounded foothold into a second jump.
