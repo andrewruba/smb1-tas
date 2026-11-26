@@ -17,3 +17,18 @@ their original worker hashes. The diagnostic does not claim a changed route.
 
 Per-vine ceiling4096 entries from the root plan. Adaptive approach, attachment,
 teleport and landing families will be specified and committed separately.
+
+## Hidden-step approach family, before trials
+
+The diagnostic completed with matching controls. At35348 the branch tile map
+has question blocks1248..1312/Y144 and an invisible block1344/Y144 below the
+vine1360/Y80. The normal movie passes underneath and appears to bump the
+invisible block before35410; this is an approach hypothesis to check in the
+new branch snapshot. The first step is to land on that block, not assume a
+floor jump can reach the vine block directly.
+
+Parent remains the published movie. Branch35410/end35610. One noop and
+Left+B+A jumps after delay0..36 step4, held12/24/40, Left+B on all other suffix
+frames:31 entries. Inspect actual block activation, first groundedY112 landing,
+vine count and camera. Select a measured foothold for a separate vine-hit jump.
+Cumulative 5-2 entries32 including the diagnostic. Commit before running.
