@@ -122,7 +122,7 @@ validation before emulator launch and did not consume a trial.
 Both routes clear the staircase and run over the roof using `second-d00-h24`.
 Normal crosses X784 at8196 and X928 at8254; teleport crosses at8147 and8204.
 Both eventually drop beyond the roof toX978/Y176: normal8305, teleport8264,
-a41-frame lead. The teleport's different camera phase caused an extra landing
+a41-frame lead. The teleport's different camera phase coincided with an extra landing
 atX980/Y48 on8225 before its final drop; world-X crossing gains therefore did
 not transfer unchanged to this grounded comparison.
 
@@ -190,3 +190,50 @@ simultaneous directions remain intact. Score actual mode1/task3/engine8,
 world7/level0, area type1, destination48, entrance0 as correct8-1 readiness,
 not merely a pipe animation or new world-number value. Compare first readiness
 on the original movie clock and preserve the paired Down-only route if valid.
+
+## Final result: verified next-area saving
+
+All 328 explicit continuation entries completed across 14 native batches
+(316 distinct input-movie hashes). Every restored baseline and inherited noop
+matched its direct baseline. In the entry family, Down-only delays 0..5 reach
+correct 8-1 at the same frame for their route; delay 6 and all sampled combined
+horizontal+Down masks fail to enter within the horizon. Six successful entries
+per route do not mean six different arrival times.
+
+The retained pair uses `entry-d00-d`: immediate Down for 32 frames after the
+left-pipe landing, then Right+B. Original-start pinned FCEUX replay through 8700
+confirms the complete selected paths and correct destination:
+
+| Event | Normal | Teleport | Local lead |
+| --- | ---: | ---: | ---: |
+| Shared warp-area arrival | 7885 | 7885 | 0 |
+| First X600 | 8123 | 8073 | 50 |
+| First selected stair landing | 8159 | 8110 | 49 |
+| Far-side floor | 8305 | 8264 | 41 |
+| Left-pipe landing | 8429 | 8388 | 41 |
+| Correct 8-1 control-ready | 8647 | 8605 | **42** |
+
+At both 8-1 arrivals: world7/level0, mode1/task3/engine8, area type1,
+area pointer48/entrance0, X40.0/Y176, horizontal speed/force0, camera0,
+interval1. Thus the 41-frame pipe-approach lead becomes a two-frame-rule,
+42-frame next-area saving. This includes the teleport's 10-frame setup cost.
+These selected comparable fields do not imply identical full emulator state
+or prove either route is optimal. The teleport itself skips horizontal distance
+over ordinary ground; staircase and pipes are passed using ordinary jumps.
+
+R000's calibrated corresponding arrival is 7933. The teleport route is still
+672 frames later, so this is **not a full-run improvement or record candidate**.
+No continuation beyond the verified 8700 horizon is claimed, even though the
+full FM2 retains an inherited suffix. No record promotion occurred.
+
+Retained movies: [normal](candidates/normal-to-8-1.fm2) and
+[teleport](candidates/teleport-to-8-1.fm2). See the appended
+[FCEUX summary](../verification/evidence/continuation-summary.json) and
+[checkpoints](../verification/evidence/continuation-checkpoints.csv).
+They preserve the original mechanism/media evidence without replacement.
+
+`python3 experiments/E020-teleport-control/continuation/summarize.py` rechecks
+all native manifests, traces, controls and movies before regenerating the
+cumulative compact catalog. Its extension from 148 to 328 entries is explicitly
+committed with these final results. `verification/continuation.py` rechecks the
+separate immutable FCEUX evidence. Neither command runs new trials.

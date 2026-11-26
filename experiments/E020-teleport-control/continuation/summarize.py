@@ -57,7 +57,9 @@ def main():
                 record['first_x' + str(threshold)] = match['frame'] if match else ''
                 if match:
                     chosen_frames.add(int(match['frame']))
-            ready = next((row for row in rows if row['world'] == '7' and row['level'] == '0' and row['engine'] == '8' and row['mode'] == '1' and row['task'] == '3'), None)
+            ready = next((row for row in rows if all(row[key] == value for key, value in
+                dict(world='7', level='0', engine='8', mode='1', task='3',
+                     area_type='1', destination='48', entrance='0').items())), None)
             record['first_8_1_ready'] = ready['frame'] if ready else ''
             if ready:
                 chosen_frames.add(int(ready['frame']))
@@ -78,7 +80,7 @@ def main():
     (HERE / 'evidence').mkdir(exist_ok=True)
     for path, rows in [(HERE / 'results.csv', summaries), (HERE / 'evidence/checkpoints.csv', checkpoints)]:
         with path.open('w', newline='') as output:
-            writer = csv.DictWriter(output, fieldnames=list(rows[0]))
+            writer = csv.DictWriter(output, fieldnames=list(rows[0]), lineterminator='\n')
             writer.writeheader()
             writer.writerows(rows)
     summary = dict(status='native_screening', explicit_entries=sum(run['manifest']['explicit_trials'] for run in runs),

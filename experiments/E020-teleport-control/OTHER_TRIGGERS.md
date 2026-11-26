@@ -42,6 +42,11 @@ The screen clamp still exists. A smaller displacement can survive by remaining
 inside the current viewport; it need not disable that code. The right clamp
 writes camera-right minus16, while the left clamp writes camera-left
 (4217–4247). Camera position and post-placement collision still need observation.
+Facing 0 must also survive the earlier left-edge guard (11433–11439): if the
+unsigned low-byte difference `(Player_X_Position - ScreenLeft_X_Pos) & 255`
+is below 16, placement forces facing 2 before the table lookup. The confirmed
+X71/camera0 contact passes that guard. The other-vine calculations assume it
+passes too; column geometry alone is insufficient.
 
 ## Shortest existing setup: return to the warp-area entrance vine
 

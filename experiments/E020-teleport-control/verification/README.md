@@ -42,3 +42,25 @@ ffmpeg -hide_banner -loglevel error -n -framerate 12 -start_number 7890 -i local
 evidence. Its `--write` mode creates fresh evidence and refuses replacement.
 These bounded replays are separate from input trial counts and do not establish
 a full-run timing improvement.
+
+## Appended matched-route verification
+
+Two additional original-start FCEUX runs verify the selected normal and teleport
+continuations from frame 7885 through 8700. The normal route reaches correct
+playable 8-1 at 8647; the teleport route at 8605, saving 42 frames including setup.
+Destination, player position/speed, camera and interval phase match at arrival.
+The selected entry-family native traces agree with all 38 common fields over
+271 normal and 312 teleport frames. R000 reaches the same event at 7933, leaving
+this exploratory teleport route 672 frames slower overall.
+
+The appended [summary](evidence/continuation-summary.json) and
+[checkpoints](evidence/continuation-checkpoints.csv) are separate from the
+original mechanism and media evidence. `continuation.py` checks them by default;
+`--write` only creates fresh files. This is bounded section verification, not
+full-run completion, equality of every emulator byte, or optimality evidence.
+
+```sh
+python3 experiments/E020-teleport-control/verification/trace.py --movie experiments/E020-teleport-control/continuation/candidates/normal-to-8-1.fm2 --out local/experiments/E020/fceux-continuation-normal-NEW --start 7885 --end 8700
+python3 experiments/E020-teleport-control/verification/trace.py --movie experiments/E020-teleport-control/continuation/candidates/teleport-to-8-1.fm2 --out local/experiments/E020/fceux-continuation-teleport-NEW --start 7885 --end 8700
+python3 experiments/E020-teleport-control/verification/continuation.py
+```

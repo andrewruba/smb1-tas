@@ -1,0 +1,435 @@
+{
+  "status": "verified_local_section_gain",
+  "new_input_trials": 0,
+  "original_start_fceux_replays": 2,
+  "local_gain_frames": 42,
+  "normal_ready_frame": 8647,
+  "teleport_ready_frame": 8605,
+  "shared_arrival_frame": 7885,
+  "teleport_setup_included": true,
+  "baseline_ready_frame": 7933,
+  "teleport_later_than_R000_frames": 672,
+  "baseline_trace_sha256": "246a944d4053bf040c174ee5ddcfb4c272f45ea528cc734aa757b742b1097201",
+  "comparable_arrival_fields": [
+    "world",
+    "level",
+    "mode",
+    "task",
+    "engine",
+    "area_type",
+    "area_pointer",
+    "entrance_page",
+    "x_page",
+    "x",
+    "x_sub",
+    "x_speed",
+    "x_force",
+    "y",
+    "camera_page",
+    "camera_x",
+    "interval"
+  ],
+  "runs": [
+    {
+      "route": "normal",
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E020-teleport-control/continuation/candidates/normal-to-8-1.fm2",
+        "start_frame": 7885,
+        "end_frame": 8700,
+        "hashes": {
+          "movie": "39455ba4c1ca99ec426f8639a2ff47ab693d843045f90a76d02b380d9356cf44",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "2d2908efc19507b849a6609d75c7abba462ddeb07a14df4d745775ee15d6ab4c",
+          "driver": "7939d2aa7f04e307eb2a74e27dad19a7098166be90840a6e74b22e8ecd051102"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E020-teleport-control/continuation/candidates/normal-to-8-1.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E020-teleport-control/verification/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "capture_all": false,
+        "trace_sha256": "eb47a866212434ebd403b2f8e89c99e8b043f47471a3d2f97f4643eda35813f7",
+        "internal_victory": null,
+        "hooks_sha256": "784b0fe8dcbc6b82133c210be3867b2ad600757a50fc7826e5ba0ec8ecf0ec17",
+        "screenshots_sha256": {
+          "frame-7885.png": "3b113e768e59b4b726251e6d947339916c6e217e440bc89cfa717f882052075f",
+          "frame-8700.png": "090ac5712ff23a687b214f540b4464c1e1801bd28a29dbfc5bc1734f35bfb008"
+        }
+      },
+      "first_8_1_ready": 8647,
+      "native_matching_frames": 271,
+      "native_matching_fields": [
+        [
+          "frame",
+          "frame"
+        ],
+        [
+          "world",
+          "world"
+        ],
+        [
+          "level",
+          "level"
+        ],
+        [
+          "mode",
+          "mode"
+        ],
+        [
+          "task",
+          "task"
+        ],
+        [
+          "engine",
+          "engine"
+        ],
+        [
+          "state",
+          "state"
+        ],
+        [
+          "area_type",
+          "area_type"
+        ],
+        [
+          "area_pointer",
+          "destination"
+        ],
+        [
+          "entrance_page",
+          "entrance"
+        ],
+        [
+          "x_page",
+          "x_page"
+        ],
+        [
+          "x",
+          "x"
+        ],
+        [
+          "x_sub",
+          "x_sub"
+        ],
+        [
+          "x_speed",
+          "speed"
+        ],
+        [
+          "x_force",
+          "force"
+        ],
+        [
+          "facing",
+          "facing"
+        ],
+        [
+          "moving",
+          "moving"
+        ],
+        [
+          "y",
+          "y"
+        ],
+        [
+          "y_high",
+          "y_high"
+        ],
+        [
+          "y_speed",
+          "y_speed"
+        ],
+        [
+          "collision",
+          "collision"
+        ],
+        [
+          "side_timer",
+          "side_timer"
+        ],
+        [
+          "camera_page",
+          "camera_page"
+        ],
+        [
+          "camera_x",
+          "camera_x"
+        ],
+        [
+          "saved_pad",
+          "saved_pad"
+        ],
+        [
+          "pause",
+          "pause"
+        ],
+        [
+          "frame_counter",
+          "frame_counter"
+        ],
+        [
+          "vine_count",
+          "vine_count"
+        ],
+        [
+          "vine_height",
+          "vine_height"
+        ],
+        [
+          "climb_timer",
+          "climb_timer"
+        ],
+        [
+          "current_page",
+          "current_page"
+        ],
+        [
+          "area_offset",
+          "area_offset"
+        ],
+        [
+          "enemy_offset",
+          "enemy_offset"
+        ],
+        [
+          "area_parser_task",
+          "area_parser_task"
+        ],
+        [
+          "scroll_lock",
+          "scroll_lock"
+        ],
+        [
+          "bb_0574",
+          "bb_0574"
+        ],
+        [
+          "bb_0584",
+          "bb_0584"
+        ],
+        [
+          "bb_0594",
+          "bb_0594"
+        ]
+      ]
+    },
+    {
+      "route": "teleport",
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E020-teleport-control/continuation/candidates/teleport-to-8-1.fm2",
+        "start_frame": 7885,
+        "end_frame": 8700,
+        "hashes": {
+          "movie": "082ca1e62b13945ec53881975ea2eb73f91a8c2cb8f1fd968dd53d50b8b107fb",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "2d2908efc19507b849a6609d75c7abba462ddeb07a14df4d745775ee15d6ab4c",
+          "driver": "7939d2aa7f04e307eb2a74e27dad19a7098166be90840a6e74b22e8ecd051102"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E020-teleport-control/continuation/candidates/teleport-to-8-1.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E020-teleport-control/verification/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "capture_all": false,
+        "trace_sha256": "a57e4c10f8c62e933c47656ecca05080232bf314eb2deb8de21e7f361a88d4d4",
+        "internal_victory": null,
+        "hooks_sha256": "2482b2d5c3365816cba6b82b212c8d0c8b2323ee3d5b73be9da60c0b0113300b",
+        "screenshots_sha256": {
+          "frame-7885.png": "3b113e768e59b4b726251e6d947339916c6e217e440bc89cfa717f882052075f",
+          "frame-8700.png": "835cf346e57b7db602eb7d4db75a8c3ec69202cb168ac00b2f05abee45a1ace3"
+        }
+      },
+      "first_8_1_ready": 8605,
+      "native_matching_frames": 312,
+      "native_matching_fields": [
+        [
+          "frame",
+          "frame"
+        ],
+        [
+          "world",
+          "world"
+        ],
+        [
+          "level",
+          "level"
+        ],
+        [
+          "mode",
+          "mode"
+        ],
+        [
+          "task",
+          "task"
+        ],
+        [
+          "engine",
+          "engine"
+        ],
+        [
+          "state",
+          "state"
+        ],
+        [
+          "area_type",
+          "area_type"
+        ],
+        [
+          "area_pointer",
+          "destination"
+        ],
+        [
+          "entrance_page",
+          "entrance"
+        ],
+        [
+          "x_page",
+          "x_page"
+        ],
+        [
+          "x",
+          "x"
+        ],
+        [
+          "x_sub",
+          "x_sub"
+        ],
+        [
+          "x_speed",
+          "speed"
+        ],
+        [
+          "x_force",
+          "force"
+        ],
+        [
+          "facing",
+          "facing"
+        ],
+        [
+          "moving",
+          "moving"
+        ],
+        [
+          "y",
+          "y"
+        ],
+        [
+          "y_high",
+          "y_high"
+        ],
+        [
+          "y_speed",
+          "y_speed"
+        ],
+        [
+          "collision",
+          "collision"
+        ],
+        [
+          "side_timer",
+          "side_timer"
+        ],
+        [
+          "camera_page",
+          "camera_page"
+        ],
+        [
+          "camera_x",
+          "camera_x"
+        ],
+        [
+          "saved_pad",
+          "saved_pad"
+        ],
+        [
+          "pause",
+          "pause"
+        ],
+        [
+          "frame_counter",
+          "frame_counter"
+        ],
+        [
+          "vine_count",
+          "vine_count"
+        ],
+        [
+          "vine_height",
+          "vine_height"
+        ],
+        [
+          "climb_timer",
+          "climb_timer"
+        ],
+        [
+          "current_page",
+          "current_page"
+        ],
+        [
+          "area_offset",
+          "area_offset"
+        ],
+        [
+          "enemy_offset",
+          "enemy_offset"
+        ],
+        [
+          "area_parser_task",
+          "area_parser_task"
+        ],
+        [
+          "scroll_lock",
+          "scroll_lock"
+        ],
+        [
+          "bb_0574",
+          "bb_0574"
+        ],
+        [
+          "bb_0584",
+          "bb_0584"
+        ],
+        [
+          "bb_0594",
+          "bb_0594"
+        ]
+      ]
+    }
+  ],
+  "limitations": "Bounded through 8700. Same destination and listed arrival fields; not identical full emulator state. No wall/gap bypass, ending teleport, full-run completion, or R000 improvement claimed."
+}

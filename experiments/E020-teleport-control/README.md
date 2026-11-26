@@ -1,27 +1,58 @@
 # E020 — Controlling vine displacement
 
-**Confirmed in original-start FCEUX: a different vine makes the displacement
-persist.** At the warp-area entrance vine, LR while attached on the left moves
-Mario fromX57 toX202 without changing his page. He lands normally and remains
-there through8250. This is a145-pixel position change (131 beyond the normal
-side-switch), not the transient multi-page E019 jump. The landing is on ordinary
-floor; route continuation is evaluated separately below.
+**Confirmed in original-start FCEUX: a persistent 145-pixel vine teleport and
+a 42-frame saving to the next playable area.** At the warp-area entrance vine,
+LR while attached on the left moves Mario from X57 to X202 without changing his
+page. A neutral continuation lands normally and remains there through 8250.
+The displacement is 131 pixels beyond the normal side switch. The landing is
+on ordinary floor; this does not demonstrate teleporting through a wall or gap.
 
 The [placement arm](placement/README.md) retains selected movies, precise height
 bounds and native evidence. [Independent FCEUX checks and video](verification/README.md)
 confirm persistent placement, the pause limitation and flagpole normalization.
-All256 next-frame gameplay-mask probes on the original large displacements
-clamp immediately; four pause controls merely defer the clamp45 real frames.
-The [ending arm](ending/README.md) tests386 pole entries: every reached contact
-uses facing1, with no earlier contact in the tested windows.
+All 256 next-frame gameplay-mask probes on the original large displacements
+clamp immediately; four pause controls merely defer the clamp 45 real frames.
+The [ending arm](ending/README.md) tests 386 near-ending input variants: 370
+enter an ending routine on the baseline event frame, with facing 1. The other
+16 do not enter an ending routine within the tested horizon.
 [Other-trigger audit](OTHER_TRIGGERS.md) separates other stock vine geometries
 from unverified routes and explains why this is not a freely aimed ability.
 
 The [continuation arm](continuation/README.md) compares direct normal movement
 from the same area arrival against the teleport route, counting its setup cost.
-Native screening preserves a50-frame lead toX600 and49 to a stair landing;
-later obstacle/pipe transitions remain under investigation. No R000 improvement
-or full-run completion is claimed.
+Pinned FCEUX confirms that the lead survives ordinary jumps over the staircase,
+roof traversal, the return to the left warp pipe, and loading into correct 8-1:
+normal movement reaches control at frame 8647; teleport movement at 8605.
+Both have the same destination, player position/speed, camera and interval phase.
+This is a matched local route comparison, not a claim of optimal play or identical
+full emulator state. R000 reaches that event at 7933, so the teleport route is
+still 672 frames slower than R000. No full-run improvement is claimed.
+
+## Completed scope and retained result
+
+| Arm | Explicit input entries | Bounded result |
+| --- | ---: | --- |
+| Arrival and placement height | 41 | Three sampled heights retain X202; lowest setup independently verified |
+| Large-teleport clamp | 264 | All 256 active-input variants clamp; pause only defers |
+| Ending windows | 386 | No malformed placement or earlier ending event in the two windows |
+| Matched continuation | 328 | Correct 8-1 at 8605 versus 8647, independently verified |
+| Total | 1019 | Includes configured noops and duplicate movies; automatic controls are additional |
+
+[Results](results.csv) records the matched route timing. The selected
+[normal movie](continuation/candidates/normal-to-8-1.fm2) and
+[teleport movie](continuation/candidates/teleport-to-8-1.fm2) retain their original
+start sequences. [Verification evidence](verification/evidence/continuation-summary.json)
+records hashes, matching native/FCEUX observations, and the comparable arrival
+fields. Replay stops at 8700; the later inherited movie suffix is unvalidated.
+
+The smaller effect is controlled by vine geometry, facing and camera placement;
+it is not freely aimed. Four other stock vines have promising calculated
+destinations, but those setups are not replayed. No direct ending teleport was
+found. This bounded experiment stops with a verified local gain and clear
+remaining route hypotheses; R000 stays unchanged and no record is promoted.
+
+The plans below and in each arm were committed before their respective trials.
+Their future-tense language records the original plan, not unfinished catalog work.
 
 Parent record R000; setup parents are the full original-start E019 selected
 movies. User requests preserving the teleport, invoking it elsewhere to skip

@@ -1,8 +1,3586 @@
 {
   "status": "native_screening",
-  "explicit_entries": 148,
-  "distinct_explicit_movie_hashes": 144,
+  "explicit_entries": 328,
+  "distinct_explicit_movie_hashes": 316,
   "runs": [
+    {
+      "batch": "continuation-bridge-normal-001",
+      "manifest": {
+        "status": "complete",
+        "explicit_trials": 19,
+        "automatic_controls": 2,
+        "branch_frame": 8353,
+        "end_frame": 8850,
+        "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E020/continuation-return-normal-001/candidates/return-d12-h24.fm2",
+        "hashes": {
+          "movie": "7ce9d2863588847ac9eba47a5314e4164ad4882c4294bbf949d4f538672da9bc",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "worker": "8afa831a593ccbd0611b83793f7c5083598bd11439d80ed2d5af716a3aa3bb32",
+          "driver": "6960ecf6c99dd31bf34919d06e5be03e5f9a509b39aa7f33debb4ad635d61a51",
+          "config": "06f97871bf450adaf038e7ea7e8d736d52578912dac65c26285b90dc4e1b5b55"
+        },
+        "git": {
+          "commit": "b03fbe4da24370f7d064c11f272fed1ada662e66",
+          "dirty": false
+        },
+        "results_sha256": "0c219c039512b047669f31600a2e75809004dfe0b4d649e9305939651f661716",
+        "trace_sha256": "a7456d49bb19afae15aa8f48f0788e4e17a7fded0a9fe7cfcc6933f208899ba7"
+      },
+      "config": {
+        "branch_frame": 8353,
+        "end_frame": 8850,
+        "trials": [
+          {
+            "id": "noop",
+            "edits": []
+          },
+          {
+            "id": "bridge-d00-h12",
+            "edits": [
+              {
+                "frame": 8354,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8366,
+                "length": 485,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d00-h24",
+            "edits": [
+              {
+                "frame": 8354,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8378,
+                "length": 473,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d00-h40",
+            "edits": [
+              {
+                "frame": 8354,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8394,
+                "length": 457,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d01-h12",
+            "edits": [
+              {
+                "frame": 8354,
+                "length": 1,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8355,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8367,
+                "length": 484,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d01-h24",
+            "edits": [
+              {
+                "frame": 8354,
+                "length": 1,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8355,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8379,
+                "length": 472,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d01-h40",
+            "edits": [
+              {
+                "frame": 8354,
+                "length": 1,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8355,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8395,
+                "length": 456,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d02-h12",
+            "edits": [
+              {
+                "frame": 8354,
+                "length": 2,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8356,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8368,
+                "length": 483,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d02-h24",
+            "edits": [
+              {
+                "frame": 8354,
+                "length": 2,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8356,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8380,
+                "length": 471,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d02-h40",
+            "edits": [
+              {
+                "frame": 8354,
+                "length": 2,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8356,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8396,
+                "length": 455,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d03-h12",
+            "edits": [
+              {
+                "frame": 8354,
+                "length": 3,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8357,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8369,
+                "length": 482,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d03-h24",
+            "edits": [
+              {
+                "frame": 8354,
+                "length": 3,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8357,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8381,
+                "length": 470,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d03-h40",
+            "edits": [
+              {
+                "frame": 8354,
+                "length": 3,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8357,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8397,
+                "length": 454,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d06-h12",
+            "edits": [
+              {
+                "frame": 8354,
+                "length": 6,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8360,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8372,
+                "length": 479,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d06-h24",
+            "edits": [
+              {
+                "frame": 8354,
+                "length": 6,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8360,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8384,
+                "length": 467,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d06-h40",
+            "edits": [
+              {
+                "frame": 8354,
+                "length": 6,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8360,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8400,
+                "length": 451,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d09-h12",
+            "edits": [
+              {
+                "frame": 8354,
+                "length": 9,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8363,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8375,
+                "length": 476,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d09-h24",
+            "edits": [
+              {
+                "frame": 8354,
+                "length": 9,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8363,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8387,
+                "length": 464,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d09-h40",
+            "edits": [
+              {
+                "frame": 8354,
+                "length": 9,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8363,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8403,
+                "length": 448,
+                "buttons": ".L....B."
+              }
+            ]
+          }
+        ]
+      },
+      "controls": "Restored baseline and explicit no-op match direct baseline."
+    },
+    {
+      "batch": "continuation-bridge-teleport-001",
+      "manifest": {
+        "status": "complete",
+        "explicit_trials": 19,
+        "automatic_controls": 2,
+        "branch_frame": 8312,
+        "end_frame": 8850,
+        "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E020/continuation-return-teleport-001/candidates/return-d12-h24.fm2",
+        "hashes": {
+          "movie": "4f4b8c5580cc354415d23cc7b209ec2e05c82914df8108ec67672030a5d60b8b",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "worker": "8afa831a593ccbd0611b83793f7c5083598bd11439d80ed2d5af716a3aa3bb32",
+          "driver": "6960ecf6c99dd31bf34919d06e5be03e5f9a509b39aa7f33debb4ad635d61a51",
+          "config": "03728b373111b763d6fb03796c22ddd634943c4205019e0aed1ea224e4a40181"
+        },
+        "git": {
+          "commit": "b03fbe4da24370f7d064c11f272fed1ada662e66",
+          "dirty": false
+        },
+        "results_sha256": "c3f1122ffbef2cfd368a7f456da4ac1e459b1641a58365d8d6a25554eee0bf9a",
+        "trace_sha256": "a4912b9b139d9d7b175b76523b570450e20e3ba5817bbc21a31a56bb05a36d63"
+      },
+      "config": {
+        "branch_frame": 8312,
+        "end_frame": 8850,
+        "trials": [
+          {
+            "id": "noop",
+            "edits": []
+          },
+          {
+            "id": "bridge-d00-h12",
+            "edits": [
+              {
+                "frame": 8313,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8325,
+                "length": 526,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d00-h24",
+            "edits": [
+              {
+                "frame": 8313,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8337,
+                "length": 514,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d00-h40",
+            "edits": [
+              {
+                "frame": 8313,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8353,
+                "length": 498,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d01-h12",
+            "edits": [
+              {
+                "frame": 8313,
+                "length": 1,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8314,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8326,
+                "length": 525,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d01-h24",
+            "edits": [
+              {
+                "frame": 8313,
+                "length": 1,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8314,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8338,
+                "length": 513,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d01-h40",
+            "edits": [
+              {
+                "frame": 8313,
+                "length": 1,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8314,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8354,
+                "length": 497,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d02-h12",
+            "edits": [
+              {
+                "frame": 8313,
+                "length": 2,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8315,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8327,
+                "length": 524,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d02-h24",
+            "edits": [
+              {
+                "frame": 8313,
+                "length": 2,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8315,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8339,
+                "length": 512,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d02-h40",
+            "edits": [
+              {
+                "frame": 8313,
+                "length": 2,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8315,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8355,
+                "length": 496,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d03-h12",
+            "edits": [
+              {
+                "frame": 8313,
+                "length": 3,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8316,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8328,
+                "length": 523,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d03-h24",
+            "edits": [
+              {
+                "frame": 8313,
+                "length": 3,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8316,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8340,
+                "length": 511,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d03-h40",
+            "edits": [
+              {
+                "frame": 8313,
+                "length": 3,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8316,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8356,
+                "length": 495,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d06-h12",
+            "edits": [
+              {
+                "frame": 8313,
+                "length": 6,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8319,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8331,
+                "length": 520,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d06-h24",
+            "edits": [
+              {
+                "frame": 8313,
+                "length": 6,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8319,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8343,
+                "length": 508,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d06-h40",
+            "edits": [
+              {
+                "frame": 8313,
+                "length": 6,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8319,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8359,
+                "length": 492,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d09-h12",
+            "edits": [
+              {
+                "frame": 8313,
+                "length": 9,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8322,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8334,
+                "length": 517,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d09-h24",
+            "edits": [
+              {
+                "frame": 8313,
+                "length": 9,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8322,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8346,
+                "length": 505,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "bridge-d09-h40",
+            "edits": [
+              {
+                "frame": 8313,
+                "length": 9,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8322,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8362,
+                "length": 489,
+                "buttons": ".L....B."
+              }
+            ]
+          }
+        ]
+      },
+      "controls": "Restored baseline and explicit no-op match direct baseline."
+    },
+    {
+      "batch": "continuation-entry-normal-001",
+      "manifest": {
+        "status": "complete",
+        "explicit_trials": 29,
+        "automatic_controls": 2,
+        "branch_frame": 8429,
+        "end_frame": 9100,
+        "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E020/continuation-leftpipe-normal-001/candidates/leftpipe-d00-h12.fm2",
+        "hashes": {
+          "movie": "038f701f40d96be118e12d2012c18cfffe6096b421359e957799e393e50c5f66",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "worker": "8afa831a593ccbd0611b83793f7c5083598bd11439d80ed2d5af716a3aa3bb32",
+          "driver": "6960ecf6c99dd31bf34919d06e5be03e5f9a509b39aa7f33debb4ad635d61a51",
+          "config": "7ca7520e639d4fc797cc499a60b85657da577a00cde2dab4fde72df507684539"
+        },
+        "git": {
+          "commit": "efc2fc778f8c4ca71434ddf9e4dce162f51cc258",
+          "dirty": false
+        },
+        "results_sha256": "7f23ac0ecc412ec363a7f8cc2a04d9b46adebb3ec99412d6be46294dee093b5e",
+        "trace_sha256": "046e030ea71c8eb09a0f4410e02691cf0085621607408e20dd13229bd138cf9f"
+      },
+      "config": {
+        "branch_frame": 8429,
+        "end_frame": 9100,
+        "trials": [
+          {
+            "id": "noop",
+            "edits": []
+          },
+          {
+            "id": "entry-d00-d",
+            "edits": [
+              {
+                "frame": 8430,
+                "length": 32,
+                "buttons": "..D....."
+              },
+              {
+                "frame": 8462,
+                "length": 639,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d00-ld",
+            "edits": [
+              {
+                "frame": 8430,
+                "length": 32,
+                "buttons": ".LD....."
+              },
+              {
+                "frame": 8462,
+                "length": 639,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d00-rd",
+            "edits": [
+              {
+                "frame": 8430,
+                "length": 32,
+                "buttons": "R.D....."
+              },
+              {
+                "frame": 8462,
+                "length": 639,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d00-lrd",
+            "edits": [
+              {
+                "frame": 8430,
+                "length": 32,
+                "buttons": "RLD....."
+              },
+              {
+                "frame": 8462,
+                "length": 639,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d01-d",
+            "edits": [
+              {
+                "frame": 8430,
+                "length": 1,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8431,
+                "length": 32,
+                "buttons": "..D....."
+              },
+              {
+                "frame": 8463,
+                "length": 638,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d01-ld",
+            "edits": [
+              {
+                "frame": 8430,
+                "length": 1,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8431,
+                "length": 32,
+                "buttons": ".LD....."
+              },
+              {
+                "frame": 8463,
+                "length": 638,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d01-rd",
+            "edits": [
+              {
+                "frame": 8430,
+                "length": 1,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8431,
+                "length": 32,
+                "buttons": "R.D....."
+              },
+              {
+                "frame": 8463,
+                "length": 638,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d01-lrd",
+            "edits": [
+              {
+                "frame": 8430,
+                "length": 1,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8431,
+                "length": 32,
+                "buttons": "RLD....."
+              },
+              {
+                "frame": 8463,
+                "length": 638,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d02-d",
+            "edits": [
+              {
+                "frame": 8430,
+                "length": 2,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8432,
+                "length": 32,
+                "buttons": "..D....."
+              },
+              {
+                "frame": 8464,
+                "length": 637,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d02-ld",
+            "edits": [
+              {
+                "frame": 8430,
+                "length": 2,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8432,
+                "length": 32,
+                "buttons": ".LD....."
+              },
+              {
+                "frame": 8464,
+                "length": 637,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d02-rd",
+            "edits": [
+              {
+                "frame": 8430,
+                "length": 2,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8432,
+                "length": 32,
+                "buttons": "R.D....."
+              },
+              {
+                "frame": 8464,
+                "length": 637,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d02-lrd",
+            "edits": [
+              {
+                "frame": 8430,
+                "length": 2,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8432,
+                "length": 32,
+                "buttons": "RLD....."
+              },
+              {
+                "frame": 8464,
+                "length": 637,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d03-d",
+            "edits": [
+              {
+                "frame": 8430,
+                "length": 3,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8433,
+                "length": 32,
+                "buttons": "..D....."
+              },
+              {
+                "frame": 8465,
+                "length": 636,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d03-ld",
+            "edits": [
+              {
+                "frame": 8430,
+                "length": 3,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8433,
+                "length": 32,
+                "buttons": ".LD....."
+              },
+              {
+                "frame": 8465,
+                "length": 636,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d03-rd",
+            "edits": [
+              {
+                "frame": 8430,
+                "length": 3,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8433,
+                "length": 32,
+                "buttons": "R.D....."
+              },
+              {
+                "frame": 8465,
+                "length": 636,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d03-lrd",
+            "edits": [
+              {
+                "frame": 8430,
+                "length": 3,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8433,
+                "length": 32,
+                "buttons": "RLD....."
+              },
+              {
+                "frame": 8465,
+                "length": 636,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d04-d",
+            "edits": [
+              {
+                "frame": 8430,
+                "length": 4,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8434,
+                "length": 32,
+                "buttons": "..D....."
+              },
+              {
+                "frame": 8466,
+                "length": 635,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d04-ld",
+            "edits": [
+              {
+                "frame": 8430,
+                "length": 4,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8434,
+                "length": 32,
+                "buttons": ".LD....."
+              },
+              {
+                "frame": 8466,
+                "length": 635,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d04-rd",
+            "edits": [
+              {
+                "frame": 8430,
+                "length": 4,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8434,
+                "length": 32,
+                "buttons": "R.D....."
+              },
+              {
+                "frame": 8466,
+                "length": 635,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d04-lrd",
+            "edits": [
+              {
+                "frame": 8430,
+                "length": 4,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8434,
+                "length": 32,
+                "buttons": "RLD....."
+              },
+              {
+                "frame": 8466,
+                "length": 635,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d05-d",
+            "edits": [
+              {
+                "frame": 8430,
+                "length": 5,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8435,
+                "length": 32,
+                "buttons": "..D....."
+              },
+              {
+                "frame": 8467,
+                "length": 634,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d05-ld",
+            "edits": [
+              {
+                "frame": 8430,
+                "length": 5,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8435,
+                "length": 32,
+                "buttons": ".LD....."
+              },
+              {
+                "frame": 8467,
+                "length": 634,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d05-rd",
+            "edits": [
+              {
+                "frame": 8430,
+                "length": 5,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8435,
+                "length": 32,
+                "buttons": "R.D....."
+              },
+              {
+                "frame": 8467,
+                "length": 634,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d05-lrd",
+            "edits": [
+              {
+                "frame": 8430,
+                "length": 5,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8435,
+                "length": 32,
+                "buttons": "RLD....."
+              },
+              {
+                "frame": 8467,
+                "length": 634,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d06-d",
+            "edits": [
+              {
+                "frame": 8430,
+                "length": 6,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8436,
+                "length": 32,
+                "buttons": "..D....."
+              },
+              {
+                "frame": 8468,
+                "length": 633,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d06-ld",
+            "edits": [
+              {
+                "frame": 8430,
+                "length": 6,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8436,
+                "length": 32,
+                "buttons": ".LD....."
+              },
+              {
+                "frame": 8468,
+                "length": 633,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d06-rd",
+            "edits": [
+              {
+                "frame": 8430,
+                "length": 6,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8436,
+                "length": 32,
+                "buttons": "R.D....."
+              },
+              {
+                "frame": 8468,
+                "length": 633,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d06-lrd",
+            "edits": [
+              {
+                "frame": 8430,
+                "length": 6,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8436,
+                "length": 32,
+                "buttons": "RLD....."
+              },
+              {
+                "frame": 8468,
+                "length": 633,
+                "buttons": "R.....B."
+              }
+            ]
+          }
+        ]
+      },
+      "controls": "Restored baseline and explicit no-op match direct baseline."
+    },
+    {
+      "batch": "continuation-entry-teleport-001",
+      "manifest": {
+        "status": "complete",
+        "explicit_trials": 29,
+        "automatic_controls": 2,
+        "branch_frame": 8388,
+        "end_frame": 9100,
+        "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E020/continuation-leftpipe-teleport-001/candidates/leftpipe-d00-h12.fm2",
+        "hashes": {
+          "movie": "f290aaff3e4b34e175a4fbc3c28281a0e284b89b2c91fd8343c4ab745d3e4161",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "worker": "8afa831a593ccbd0611b83793f7c5083598bd11439d80ed2d5af716a3aa3bb32",
+          "driver": "6960ecf6c99dd31bf34919d06e5be03e5f9a509b39aa7f33debb4ad635d61a51",
+          "config": "a1168b169af1a31d9766db459fe06d4722ec72cd93900cc297bbb0dadf8a876e"
+        },
+        "git": {
+          "commit": "efc2fc778f8c4ca71434ddf9e4dce162f51cc258",
+          "dirty": false
+        },
+        "results_sha256": "475d97fdb85bbf522bf677401b5ff6e11f12f64308337ace43c0a1cf9742b13d",
+        "trace_sha256": "a0f7b1473f34204be60ec5590a72ddd5db883a9547be749ad9e8517516d764c7"
+      },
+      "config": {
+        "branch_frame": 8388,
+        "end_frame": 9100,
+        "trials": [
+          {
+            "id": "noop",
+            "edits": []
+          },
+          {
+            "id": "entry-d00-d",
+            "edits": [
+              {
+                "frame": 8389,
+                "length": 32,
+                "buttons": "..D....."
+              },
+              {
+                "frame": 8421,
+                "length": 680,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d00-ld",
+            "edits": [
+              {
+                "frame": 8389,
+                "length": 32,
+                "buttons": ".LD....."
+              },
+              {
+                "frame": 8421,
+                "length": 680,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d00-rd",
+            "edits": [
+              {
+                "frame": 8389,
+                "length": 32,
+                "buttons": "R.D....."
+              },
+              {
+                "frame": 8421,
+                "length": 680,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d00-lrd",
+            "edits": [
+              {
+                "frame": 8389,
+                "length": 32,
+                "buttons": "RLD....."
+              },
+              {
+                "frame": 8421,
+                "length": 680,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d01-d",
+            "edits": [
+              {
+                "frame": 8389,
+                "length": 1,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8390,
+                "length": 32,
+                "buttons": "..D....."
+              },
+              {
+                "frame": 8422,
+                "length": 679,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d01-ld",
+            "edits": [
+              {
+                "frame": 8389,
+                "length": 1,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8390,
+                "length": 32,
+                "buttons": ".LD....."
+              },
+              {
+                "frame": 8422,
+                "length": 679,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d01-rd",
+            "edits": [
+              {
+                "frame": 8389,
+                "length": 1,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8390,
+                "length": 32,
+                "buttons": "R.D....."
+              },
+              {
+                "frame": 8422,
+                "length": 679,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d01-lrd",
+            "edits": [
+              {
+                "frame": 8389,
+                "length": 1,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8390,
+                "length": 32,
+                "buttons": "RLD....."
+              },
+              {
+                "frame": 8422,
+                "length": 679,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d02-d",
+            "edits": [
+              {
+                "frame": 8389,
+                "length": 2,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8391,
+                "length": 32,
+                "buttons": "..D....."
+              },
+              {
+                "frame": 8423,
+                "length": 678,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d02-ld",
+            "edits": [
+              {
+                "frame": 8389,
+                "length": 2,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8391,
+                "length": 32,
+                "buttons": ".LD....."
+              },
+              {
+                "frame": 8423,
+                "length": 678,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d02-rd",
+            "edits": [
+              {
+                "frame": 8389,
+                "length": 2,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8391,
+                "length": 32,
+                "buttons": "R.D....."
+              },
+              {
+                "frame": 8423,
+                "length": 678,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d02-lrd",
+            "edits": [
+              {
+                "frame": 8389,
+                "length": 2,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8391,
+                "length": 32,
+                "buttons": "RLD....."
+              },
+              {
+                "frame": 8423,
+                "length": 678,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d03-d",
+            "edits": [
+              {
+                "frame": 8389,
+                "length": 3,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8392,
+                "length": 32,
+                "buttons": "..D....."
+              },
+              {
+                "frame": 8424,
+                "length": 677,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d03-ld",
+            "edits": [
+              {
+                "frame": 8389,
+                "length": 3,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8392,
+                "length": 32,
+                "buttons": ".LD....."
+              },
+              {
+                "frame": 8424,
+                "length": 677,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d03-rd",
+            "edits": [
+              {
+                "frame": 8389,
+                "length": 3,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8392,
+                "length": 32,
+                "buttons": "R.D....."
+              },
+              {
+                "frame": 8424,
+                "length": 677,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d03-lrd",
+            "edits": [
+              {
+                "frame": 8389,
+                "length": 3,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8392,
+                "length": 32,
+                "buttons": "RLD....."
+              },
+              {
+                "frame": 8424,
+                "length": 677,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d04-d",
+            "edits": [
+              {
+                "frame": 8389,
+                "length": 4,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8393,
+                "length": 32,
+                "buttons": "..D....."
+              },
+              {
+                "frame": 8425,
+                "length": 676,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d04-ld",
+            "edits": [
+              {
+                "frame": 8389,
+                "length": 4,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8393,
+                "length": 32,
+                "buttons": ".LD....."
+              },
+              {
+                "frame": 8425,
+                "length": 676,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d04-rd",
+            "edits": [
+              {
+                "frame": 8389,
+                "length": 4,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8393,
+                "length": 32,
+                "buttons": "R.D....."
+              },
+              {
+                "frame": 8425,
+                "length": 676,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d04-lrd",
+            "edits": [
+              {
+                "frame": 8389,
+                "length": 4,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8393,
+                "length": 32,
+                "buttons": "RLD....."
+              },
+              {
+                "frame": 8425,
+                "length": 676,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d05-d",
+            "edits": [
+              {
+                "frame": 8389,
+                "length": 5,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8394,
+                "length": 32,
+                "buttons": "..D....."
+              },
+              {
+                "frame": 8426,
+                "length": 675,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d05-ld",
+            "edits": [
+              {
+                "frame": 8389,
+                "length": 5,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8394,
+                "length": 32,
+                "buttons": ".LD....."
+              },
+              {
+                "frame": 8426,
+                "length": 675,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d05-rd",
+            "edits": [
+              {
+                "frame": 8389,
+                "length": 5,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8394,
+                "length": 32,
+                "buttons": "R.D....."
+              },
+              {
+                "frame": 8426,
+                "length": 675,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d05-lrd",
+            "edits": [
+              {
+                "frame": 8389,
+                "length": 5,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8394,
+                "length": 32,
+                "buttons": "RLD....."
+              },
+              {
+                "frame": 8426,
+                "length": 675,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d06-d",
+            "edits": [
+              {
+                "frame": 8389,
+                "length": 6,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8395,
+                "length": 32,
+                "buttons": "..D....."
+              },
+              {
+                "frame": 8427,
+                "length": 674,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d06-ld",
+            "edits": [
+              {
+                "frame": 8389,
+                "length": 6,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8395,
+                "length": 32,
+                "buttons": ".LD....."
+              },
+              {
+                "frame": 8427,
+                "length": 674,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d06-rd",
+            "edits": [
+              {
+                "frame": 8389,
+                "length": 6,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8395,
+                "length": 32,
+                "buttons": "R.D....."
+              },
+              {
+                "frame": 8427,
+                "length": 674,
+                "buttons": "R.....B."
+              }
+            ]
+          },
+          {
+            "id": "entry-d06-lrd",
+            "edits": [
+              {
+                "frame": 8389,
+                "length": 6,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8395,
+                "length": 32,
+                "buttons": "RLD....."
+              },
+              {
+                "frame": 8427,
+                "length": 674,
+                "buttons": "R.....B."
+              }
+            ]
+          }
+        ]
+      },
+      "controls": "Restored baseline and explicit no-op match direct baseline."
+    },
+    {
+      "batch": "continuation-leftpipe-normal-001",
+      "manifest": {
+        "status": "complete",
+        "explicit_trials": 19,
+        "automatic_controls": 2,
+        "branch_frame": 8391,
+        "end_frame": 8850,
+        "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E020/continuation-bridge-normal-001/candidates/bridge-d00-h12.fm2",
+        "hashes": {
+          "movie": "a44bd2c42246048425c4e6c0e405616d2cdcd7c6259bc4037c2f68c646458e0c",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "worker": "8afa831a593ccbd0611b83793f7c5083598bd11439d80ed2d5af716a3aa3bb32",
+          "driver": "6960ecf6c99dd31bf34919d06e5be03e5f9a509b39aa7f33debb4ad635d61a51",
+          "config": "736e152f0a9c2536363966279d6730513dbcc6c68efa722c525e17d5e36f2335"
+        },
+        "git": {
+          "commit": "761c02d4dc79ff2e6f8279df8d6e94c16d192faf",
+          "dirty": false
+        },
+        "results_sha256": "f63bf46bf22e4e8d4430353ce790e5e58485cf52f6cda142e164076c97e19e4e",
+        "trace_sha256": "865124261bdb3ff19005573bb19c16ed4f993e4a450727b72fcf9720e628bc74"
+      },
+      "config": {
+        "branch_frame": 8391,
+        "end_frame": 8850,
+        "trials": [
+          {
+            "id": "noop",
+            "edits": []
+          },
+          {
+            "id": "leftpipe-d00-h12",
+            "edits": [
+              {
+                "frame": 8392,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8404,
+                "length": 447,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d00-h24",
+            "edits": [
+              {
+                "frame": 8392,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8416,
+                "length": 435,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d00-h40",
+            "edits": [
+              {
+                "frame": 8392,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8432,
+                "length": 419,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d01-h12",
+            "edits": [
+              {
+                "frame": 8392,
+                "length": 1,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8393,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8405,
+                "length": 446,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d01-h24",
+            "edits": [
+              {
+                "frame": 8392,
+                "length": 1,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8393,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8417,
+                "length": 434,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d01-h40",
+            "edits": [
+              {
+                "frame": 8392,
+                "length": 1,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8393,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8433,
+                "length": 418,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d02-h12",
+            "edits": [
+              {
+                "frame": 8392,
+                "length": 2,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8394,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8406,
+                "length": 445,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d02-h24",
+            "edits": [
+              {
+                "frame": 8392,
+                "length": 2,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8394,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8418,
+                "length": 433,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d02-h40",
+            "edits": [
+              {
+                "frame": 8392,
+                "length": 2,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8394,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8434,
+                "length": 417,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d03-h12",
+            "edits": [
+              {
+                "frame": 8392,
+                "length": 3,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8395,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8407,
+                "length": 444,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d03-h24",
+            "edits": [
+              {
+                "frame": 8392,
+                "length": 3,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8395,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8419,
+                "length": 432,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d03-h40",
+            "edits": [
+              {
+                "frame": 8392,
+                "length": 3,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8395,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8435,
+                "length": 416,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d06-h12",
+            "edits": [
+              {
+                "frame": 8392,
+                "length": 6,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8398,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8410,
+                "length": 441,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d06-h24",
+            "edits": [
+              {
+                "frame": 8392,
+                "length": 6,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8398,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8422,
+                "length": 429,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d06-h40",
+            "edits": [
+              {
+                "frame": 8392,
+                "length": 6,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8398,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8438,
+                "length": 413,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d09-h12",
+            "edits": [
+              {
+                "frame": 8392,
+                "length": 9,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8401,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8413,
+                "length": 438,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d09-h24",
+            "edits": [
+              {
+                "frame": 8392,
+                "length": 9,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8401,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8425,
+                "length": 426,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d09-h40",
+            "edits": [
+              {
+                "frame": 8392,
+                "length": 9,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8401,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8441,
+                "length": 410,
+                "buttons": ".L....B."
+              }
+            ]
+          }
+        ]
+      },
+      "controls": "Restored baseline and explicit no-op match direct baseline."
+    },
+    {
+      "batch": "continuation-leftpipe-teleport-001",
+      "manifest": {
+        "status": "complete",
+        "explicit_trials": 19,
+        "automatic_controls": 2,
+        "branch_frame": 8350,
+        "end_frame": 8850,
+        "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E020/continuation-bridge-teleport-001/candidates/bridge-d00-h12.fm2",
+        "hashes": {
+          "movie": "7dd82e9b88f8fd0669ce5472da1f6028e40fa4cb1b12a15570764a0ea8bc2113",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "worker": "8afa831a593ccbd0611b83793f7c5083598bd11439d80ed2d5af716a3aa3bb32",
+          "driver": "6960ecf6c99dd31bf34919d06e5be03e5f9a509b39aa7f33debb4ad635d61a51",
+          "config": "8570f8293c0363085a6cbda14eed62a1439aa00d362c1508cc9520f611d78ee9"
+        },
+        "git": {
+          "commit": "761c02d4dc79ff2e6f8279df8d6e94c16d192faf",
+          "dirty": false
+        },
+        "results_sha256": "011bf67d4f3fdea6e3a5ba84f951acf8869f0bcb4e9840aa0accc9b593bb42f7",
+        "trace_sha256": "5e45ca58bffacfbd6f9a17121066e1393ff2838296eba024cc4a28c7bdc18168"
+      },
+      "config": {
+        "branch_frame": 8350,
+        "end_frame": 8850,
+        "trials": [
+          {
+            "id": "noop",
+            "edits": []
+          },
+          {
+            "id": "leftpipe-d00-h12",
+            "edits": [
+              {
+                "frame": 8351,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8363,
+                "length": 488,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d00-h24",
+            "edits": [
+              {
+                "frame": 8351,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8375,
+                "length": 476,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d00-h40",
+            "edits": [
+              {
+                "frame": 8351,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8391,
+                "length": 460,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d01-h12",
+            "edits": [
+              {
+                "frame": 8351,
+                "length": 1,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8352,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8364,
+                "length": 487,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d01-h24",
+            "edits": [
+              {
+                "frame": 8351,
+                "length": 1,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8352,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8376,
+                "length": 475,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d01-h40",
+            "edits": [
+              {
+                "frame": 8351,
+                "length": 1,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8352,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8392,
+                "length": 459,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d02-h12",
+            "edits": [
+              {
+                "frame": 8351,
+                "length": 2,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8353,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8365,
+                "length": 486,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d02-h24",
+            "edits": [
+              {
+                "frame": 8351,
+                "length": 2,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8353,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8377,
+                "length": 474,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d02-h40",
+            "edits": [
+              {
+                "frame": 8351,
+                "length": 2,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8353,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8393,
+                "length": 458,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d03-h12",
+            "edits": [
+              {
+                "frame": 8351,
+                "length": 3,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8354,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8366,
+                "length": 485,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d03-h24",
+            "edits": [
+              {
+                "frame": 8351,
+                "length": 3,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8354,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8378,
+                "length": 473,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d03-h40",
+            "edits": [
+              {
+                "frame": 8351,
+                "length": 3,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8354,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8394,
+                "length": 457,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d06-h12",
+            "edits": [
+              {
+                "frame": 8351,
+                "length": 6,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8357,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8369,
+                "length": 482,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d06-h24",
+            "edits": [
+              {
+                "frame": 8351,
+                "length": 6,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8357,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8381,
+                "length": 470,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d06-h40",
+            "edits": [
+              {
+                "frame": 8351,
+                "length": 6,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8357,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8397,
+                "length": 454,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d09-h12",
+            "edits": [
+              {
+                "frame": 8351,
+                "length": 9,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8360,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8372,
+                "length": 479,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d09-h24",
+            "edits": [
+              {
+                "frame": 8351,
+                "length": 9,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8360,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8384,
+                "length": 467,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "leftpipe-d09-h40",
+            "edits": [
+              {
+                "frame": 8351,
+                "length": 9,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8360,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8400,
+                "length": 451,
+                "buttons": ".L....B."
+              }
+            ]
+          }
+        ]
+      },
+      "controls": "Restored baseline and explicit no-op match direct baseline."
+    },
+    {
+      "batch": "continuation-return-normal-001",
+      "manifest": {
+        "status": "complete",
+        "explicit_trials": 23,
+        "automatic_controls": 2,
+        "branch_frame": 8305,
+        "end_frame": 8700,
+        "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E020/continuation-second-normal-001/candidates/second-d00-h24.fm2",
+        "hashes": {
+          "movie": "ac12ec572664de383d24d126c6752303a81995abb1b8d97c3f965badad138fc4",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "worker": "8afa831a593ccbd0611b83793f7c5083598bd11439d80ed2d5af716a3aa3bb32",
+          "driver": "6960ecf6c99dd31bf34919d06e5be03e5f9a509b39aa7f33debb4ad635d61a51",
+          "config": "8ba481a8faaa69415d303f9cccbb7c165ca52404531691247459381bb518f883"
+        },
+        "git": {
+          "commit": "b15a4428a7bd2c6084eef9f873bd0ac47abf1d60",
+          "dirty": false
+        },
+        "results_sha256": "ef0055891100a46dafa01901ab9ce7f075a2558042d4172779bd1ef67acd8e4f",
+        "trace_sha256": "3d6ce25f7bfc97229b5753dcf7dd87effd1d3821b4b16601d8e41b21c62e7db0"
+      },
+      "config": {
+        "branch_frame": 8305,
+        "end_frame": 8700,
+        "trials": [
+          {
+            "id": "noop",
+            "edits": []
+          },
+          {
+            "id": "left-b",
+            "edits": [
+              {
+                "frame": 8306,
+                "length": 395,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d00-h12",
+            "edits": [
+              {
+                "frame": 8306,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8318,
+                "length": 383,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d00-h24",
+            "edits": [
+              {
+                "frame": 8306,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8330,
+                "length": 371,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d00-h40",
+            "edits": [
+              {
+                "frame": 8306,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8346,
+                "length": 355,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d03-h12",
+            "edits": [
+              {
+                "frame": 8306,
+                "length": 3,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8309,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8321,
+                "length": 380,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d03-h24",
+            "edits": [
+              {
+                "frame": 8306,
+                "length": 3,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8309,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8333,
+                "length": 368,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d03-h40",
+            "edits": [
+              {
+                "frame": 8306,
+                "length": 3,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8309,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8349,
+                "length": 352,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d06-h12",
+            "edits": [
+              {
+                "frame": 8306,
+                "length": 6,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8312,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8324,
+                "length": 377,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d06-h24",
+            "edits": [
+              {
+                "frame": 8306,
+                "length": 6,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8312,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8336,
+                "length": 365,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d06-h40",
+            "edits": [
+              {
+                "frame": 8306,
+                "length": 6,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8312,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8352,
+                "length": 349,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d09-h12",
+            "edits": [
+              {
+                "frame": 8306,
+                "length": 9,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8315,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8327,
+                "length": 374,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d09-h24",
+            "edits": [
+              {
+                "frame": 8306,
+                "length": 9,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8315,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8339,
+                "length": 362,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d09-h40",
+            "edits": [
+              {
+                "frame": 8306,
+                "length": 9,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8315,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8355,
+                "length": 346,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d12-h12",
+            "edits": [
+              {
+                "frame": 8306,
+                "length": 12,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8318,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8330,
+                "length": 371,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d12-h24",
+            "edits": [
+              {
+                "frame": 8306,
+                "length": 12,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8318,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8342,
+                "length": 359,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d12-h40",
+            "edits": [
+              {
+                "frame": 8306,
+                "length": 12,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8318,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8358,
+                "length": 343,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d15-h12",
+            "edits": [
+              {
+                "frame": 8306,
+                "length": 15,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8321,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8333,
+                "length": 368,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d15-h24",
+            "edits": [
+              {
+                "frame": 8306,
+                "length": 15,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8321,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8345,
+                "length": 356,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d15-h40",
+            "edits": [
+              {
+                "frame": 8306,
+                "length": 15,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8321,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8361,
+                "length": 340,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d18-h12",
+            "edits": [
+              {
+                "frame": 8306,
+                "length": 18,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8324,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8336,
+                "length": 365,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d18-h24",
+            "edits": [
+              {
+                "frame": 8306,
+                "length": 18,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8324,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8348,
+                "length": 353,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d18-h40",
+            "edits": [
+              {
+                "frame": 8306,
+                "length": 18,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8324,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8364,
+                "length": 337,
+                "buttons": ".L....B."
+              }
+            ]
+          }
+        ]
+      },
+      "controls": "Restored baseline and explicit no-op match direct baseline."
+    },
+    {
+      "batch": "continuation-return-teleport-001",
+      "manifest": {
+        "status": "complete",
+        "explicit_trials": 23,
+        "automatic_controls": 2,
+        "branch_frame": 8264,
+        "end_frame": 8700,
+        "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E020/continuation-second-teleport-001/candidates/second-d00-h24.fm2",
+        "hashes": {
+          "movie": "130f2df00c9220c866478afb59f23bac4a9bbaf3cb084eb3bdcaa7ef0a863224",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "worker": "8afa831a593ccbd0611b83793f7c5083598bd11439d80ed2d5af716a3aa3bb32",
+          "driver": "6960ecf6c99dd31bf34919d06e5be03e5f9a509b39aa7f33debb4ad635d61a51",
+          "config": "6a48eef26c5458ea625dbe6b59fda5ec3840518d176019f86ad8cd45c90db62a"
+        },
+        "git": {
+          "commit": "b15a4428a7bd2c6084eef9f873bd0ac47abf1d60",
+          "dirty": false
+        },
+        "results_sha256": "827aae46be9777c61f9433018e8fb0ebdf10334891040ab2fcff18231e63b10f",
+        "trace_sha256": "215cf85755f384cd005514652910f00f0fb04de45e3d4fbcccefb2fcbc658d5a"
+      },
+      "config": {
+        "branch_frame": 8264,
+        "end_frame": 8700,
+        "trials": [
+          {
+            "id": "noop",
+            "edits": []
+          },
+          {
+            "id": "left-b",
+            "edits": [
+              {
+                "frame": 8265,
+                "length": 436,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d00-h12",
+            "edits": [
+              {
+                "frame": 8265,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8277,
+                "length": 424,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d00-h24",
+            "edits": [
+              {
+                "frame": 8265,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8289,
+                "length": 412,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d00-h40",
+            "edits": [
+              {
+                "frame": 8265,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8305,
+                "length": 396,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d03-h12",
+            "edits": [
+              {
+                "frame": 8265,
+                "length": 3,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8268,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8280,
+                "length": 421,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d03-h24",
+            "edits": [
+              {
+                "frame": 8265,
+                "length": 3,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8268,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8292,
+                "length": 409,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d03-h40",
+            "edits": [
+              {
+                "frame": 8265,
+                "length": 3,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8268,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8308,
+                "length": 393,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d06-h12",
+            "edits": [
+              {
+                "frame": 8265,
+                "length": 6,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8271,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8283,
+                "length": 418,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d06-h24",
+            "edits": [
+              {
+                "frame": 8265,
+                "length": 6,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8271,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8295,
+                "length": 406,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d06-h40",
+            "edits": [
+              {
+                "frame": 8265,
+                "length": 6,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8271,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8311,
+                "length": 390,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d09-h12",
+            "edits": [
+              {
+                "frame": 8265,
+                "length": 9,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8274,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8286,
+                "length": 415,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d09-h24",
+            "edits": [
+              {
+                "frame": 8265,
+                "length": 9,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8274,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8298,
+                "length": 403,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d09-h40",
+            "edits": [
+              {
+                "frame": 8265,
+                "length": 9,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8274,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8314,
+                "length": 387,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d12-h12",
+            "edits": [
+              {
+                "frame": 8265,
+                "length": 12,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8277,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8289,
+                "length": 412,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d12-h24",
+            "edits": [
+              {
+                "frame": 8265,
+                "length": 12,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8277,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8301,
+                "length": 400,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d12-h40",
+            "edits": [
+              {
+                "frame": 8265,
+                "length": 12,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8277,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8317,
+                "length": 384,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d15-h12",
+            "edits": [
+              {
+                "frame": 8265,
+                "length": 15,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8280,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8292,
+                "length": 409,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d15-h24",
+            "edits": [
+              {
+                "frame": 8265,
+                "length": 15,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8280,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8304,
+                "length": 397,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d15-h40",
+            "edits": [
+              {
+                "frame": 8265,
+                "length": 15,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8280,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8320,
+                "length": 381,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d18-h12",
+            "edits": [
+              {
+                "frame": 8265,
+                "length": 18,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8283,
+                "length": 12,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8295,
+                "length": 406,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d18-h24",
+            "edits": [
+              {
+                "frame": 8265,
+                "length": 18,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8283,
+                "length": 24,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8307,
+                "length": 394,
+                "buttons": ".L....B."
+              }
+            ]
+          },
+          {
+            "id": "return-d18-h40",
+            "edits": [
+              {
+                "frame": 8265,
+                "length": 18,
+                "buttons": ".L....B."
+              },
+              {
+                "frame": 8283,
+                "length": 40,
+                "buttons": ".L....BA"
+              },
+              {
+                "frame": 8323,
+                "length": 378,
+                "buttons": ".L....B."
+              }
+            ]
+          }
+        ]
+      },
+      "controls": "Restored baseline and explicit no-op match direct baseline."
+    },
     {
       "batch": "continuation-second-normal-001",
       "manifest": {
@@ -2390,6 +5968,6 @@
       "controls": "Restored baseline and explicit no-op match direct baseline."
     }
   ],
-  "summarizer_sha256": "c89ee09a9d498d71e20d4520ac377e1069d9f21810525b4871aad2ecf9d3f143",
+  "summarizer_sha256": "6fbd213ee83eda149dc04a1c03f9b0e9ec49fd7e677f6aa784626fa4480168d2",
   "limitations": "After-frame native evidence; independent FCEUX verification and full-run timing are separate."
 }

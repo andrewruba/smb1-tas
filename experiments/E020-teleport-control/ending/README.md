@@ -1,9 +1,9 @@
 # E020 — Ending triggers and flagpole direction controls
 
-**Native bounded test complete: no new teleport or earlier ending contact.**
+**Native bounded test complete: no new teleport or earlier ending event.**
 The two batches contain 386 explicit entries and 379 distinct movie hashes.
 Both automatic baseline/restoration checks and explicit no-op checks passed.
-All 370 entries that entered an ending routine did so on the baseline contact
+All 370 entries that entered an ending routine did so on the baseline event
 frame with facing1. The other 16 entries missed the 1-1 ending within the
 100-frame horizon. No next-level or full-run time saving is claimed.
 
@@ -20,8 +20,8 @@ which assignment ran inside the collision routine. Many input bits are ignored
 once the ending routine takes over. A pulse identical to inherited input is
 still counted as a configured entry, which is why distinct movie counts differ.
 
-The retained [1-1 LR contact](candidates/one-LR-contact.fm2) presses LR on1288.
-Its raw saved pad is3 at contact, but after-frame facing is1 and engine5.
+The retained [1-1 LR ending input](candidates/one-LR-contact.fm2) presses LR on1288.
+Its raw saved pad is3 at the event, but after-frame facing is1 and engine5.
 The [8-3 LR contact](candidates/eight-LR-contact.fm2) presses LR on14489:
 the preceding sample has facing2/engine8, then contact has raw pad3,
 facing1/engine4. These are useful selections for root's independent read-only

@@ -59,10 +59,11 @@ specific timings, not every possible higher contact or reattachment sequence.
 ## What this establishes
 
 This is a durable in-screen relocation and a live continuation on the floor.
-It does **not** yet establish a landing on top of the first platform, a level
-ending, or a downstream/full-run time gain. The first platform is near X192;
-all three retained height-family placements land on the floor at Y176. Further
-obstacle and route continuations are separate families owned by the root agent.
+This placement arm alone does not establish a landing on top of the first
+platform, a level ending, or a downstream/full-run time gain. The first platform
+is near X192; all three retained height-family placements land on the floor at
+Y176. The subsequent [continuation arm](../continuation/README.md) independently
+verifies a 42-frame local gain to correct 8-1, with ordinary obstacle traversal.
 
 The 41 explicit entries include two inherited noops; two automatic direct
 baselines and two restoration repeats are additional controls. All restoration
