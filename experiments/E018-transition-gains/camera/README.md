@@ -92,3 +92,60 @@ Keep runs under ignored `local/experiments/E018/camera-*`. Exact config counts,
 no-op/restored-baseline checks, selected movie and tool hashes, and downstream
 outcomes will be cataloged here after execution. Read-only observation replays
 are distinct from new input entries. Root owns serialized FCEUX verification.
+
+## First three completed families
+
+Plan commit: `8388a937291765cef97c63e0c066e1fc19a29944`.
+
+The two-entry pilot passes its 43-frame motion invariant: force changes by +28
+modulo 256; all other fields recorded by the reused E017 observer match exactly.
+Root's independent FCEUX replay also confirms the invariant, with the expected
+raw saved-input difference on 7067. This is a real input-derived hidden-state
+change, not a time saving by itself.
+
+The 769-entry new-residue screen has eight changed correct warp arrivals at
+7238, all still entering 8-1 at 7933. Together with the no-op, nine entries hit
+the target; 760 miss by 8000. The eight successful changes all converge to the
+baseline ending RAM hash after the area reset. All new phases have force
+4 modulo 8 before braking. No earlier first warp was found in this bounded grid.
+
+The 295-entry edge screen has two 7933 hits (no-op and nominal edge timing with
+expanded Down); 293 miss the 8-1 target. Useful earlier landings nevertheless
+exist at 7660 and 7658, versus baseline 7662. Their position, force, grounding
+and running-threshold states differ, so they are retained for the planned
+joint refinement rather than rejected from their immediate X alone.
+
+`t7627-g6-s6` enters a pipe at 7709, but it is the middle physical pipe at
+X875.625, low byte 107. Warp control 6 selects world 7 (stored world 6/pointer 51),
+not 8-1. The desired pipe is 64 pixels left. This is not a one-frame destination
+repair or an improvement; the diagnostic movie is retained to make that limit
+explicit. All three runs pass no-op and restored-baseline controls.
+
+## Conditional refinement, defined before its trials
+
+The retained parents and SHA256 values are in `refine-parents.json`:
+
+- `nominal`: the correct tied route, providing a force/geometry control.
+- `early_two`: first landing 7660; the return qualifies for running speed but
+  reaches only 39 before steering releases, then misses final alignment.
+- `threshold_loss`: first landing 7660; the facing-preparation Right changes
+  speed magnitude 25 to 24 before jumping, selecting the walking-air cap.
+- `early_four`: first landing 7658; preserve this earlier vertical phase even
+  though its current position and return threshold are worse. New force can
+  change the edge/landing timing as well as the later acceleration remainder.
+
+For each parent `refine.py --seed NAME` uses branch 7543 and horizon 8000.
+Overlay Right on the first 0–18 frames beginning 7544 while preserving all
+other buttons. Vary return-hop A hold 1–4 beginning at `b+2`, clearing A through
+`b+9`; preserve horizontal input. Clear final-hop A at `b+27..b+32` and place
+three A frames beginning `b+28+delta`, with delta −1/0/+1. Preserve horizontal
+input, the three pre-boost neutral frames, all other route inputs and the
+existing Down window. Here `b` is each parent's recorded boost frame.
+
+This is 19 × 4 × 3 plus no-op = 229 per parent, **916 total**, bringing the arm
+to 1,982 entries if all four complete. The zero-preparation/hold-3/zero-offset
+anchor is asserted to reproduce each parent exactly. Generate and commit this
+precise follow-up before trials. Observe capped motion, landing time, actual
+speed threshold before jumping, complete destination and 8-1 timing; stop broad
+search immediately on an earlier correct transition. The remaining 1,018
+entries retain the approved combination/repair bounds.

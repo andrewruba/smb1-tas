@@ -1,0 +1,34 @@
+{
+  "nominal": {
+    "movie": "candidates/edge-nominal.fm2",
+    "sha256": "30b9727b66c429f1a5b3b3fe95a0503edba15e1bdc9a2e93daee25928847d695",
+    "source_run": "local/experiments/E018/camera-edge-001",
+    "source_trial": "t7625-g10-s0",
+    "boost": 7663,
+    "selection_reason": "Correct tied continuation; source force and jump-phase control."
+  },
+  "early_two": {
+    "movie": "candidates/edge-early_two.fm2",
+    "sha256": "664a45e0eeb5bccb881dcbba9483c14e5b702bed07e09f6c7ec45000df10bb6b",
+    "source_run": "local/experiments/E018/camera-edge-001",
+    "source_trial": "t7626-g7-s2",
+    "boost": 7661,
+    "selection_reason": "Lands7660, qualifies for running-air cap, but reaches only39 before release and misses final alignment."
+  },
+  "threshold_loss": {
+    "movie": "candidates/edge-threshold_loss.fm2",
+    "sha256": "51652c7352201950bd8fc154a015353cb88b9e08eb96c51aad8d652fc7e107c8",
+    "source_run": "local/experiments/E018/camera-edge-001",
+    "source_trial": "t7626-g7-s1",
+    "boost": 7662,
+    "selection_reason": "Lands7660; Right preparation changes25 to24 before the hop, losing the running-air threshold."
+  },
+  "early_four": {
+    "movie": "candidates/edge-early_four.fm2",
+    "sha256": "5d89e92206dcbfa47b51e7ef1c4141a0303d335553e02abcac828a3c0f20a2f5",
+    "source_run": "local/experiments/E018/camera-edge-001",
+    "source_trial": "t7627-g4-s4",
+    "boost": 7659,
+    "selection_reason": "Lands7658 with different position/force; current return loses running threshold. Preserve this earlier landing despite worse instantaneous X."
+  }
+}
