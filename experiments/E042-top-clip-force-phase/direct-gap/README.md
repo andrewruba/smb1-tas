@@ -3,8 +3,9 @@
 Exactly eight histories from the verified earliest-ground `j6853-h3` parent,
 branch after6889. Edits stop at6940; primary comparison is6940 and the original
 suffix then plays unchanged through8000 with the full correct8-1 target. No
-trials have run. Root reviews, commits and gives GO before execution. Exact
-bounds are in [plan.json](plan.json).
+trials were run before definition commit `81f58cf` and root GO. All eight
+entries and exact observers have now completed. Original bounds are in
+[plan.json](plan.json).
 
 The branch is X721.8125/Y112, grounded, raw/cached40, force144, facing1/moving1,
 collision255, camera609, separation112.8125, Yfraction0 and Ydummy16. The earlier
@@ -82,3 +83,50 @@ python3 experiments/E042-top-clip-force-phase/direct-gap/observe.py --run local/
 
 This definition owns only `direct-gap/`; root owns git, global metadata and
 serialized FCEUX, and other authors own their separate arms.
+
+
+## Result: upper passage preserves the fast route
+
+The normal `upper-a6901` control lands on the first platform6921 atX801.8125,
+Y112/raw40. Its inherited A6923 works, and at6940 it is X849.3125/Y101/raw40,
+47.875px ahead of E017 at the same frame. That exact horizontal lead and raw40
+persist through7055. The first later speed reset occurs at the tall pipe7056:
+pre-contactX1139.3125/Y176, thenX1138.3125/raw0/timer16. The saved upper movie
+is the useful forward-route continuation even though its unchanged later inputs
+fail to reach the source warp.
+
+All six contact histories produce the intended6916 foot-impede atY118(H2) or
+Y117(H1), then land on the lower floor6931/Y176. Both flip variants match their
+predicted landingX793.625/793.8125, cached16 and timer5. A6932 is accepted in the
+hop variants and retains facing2, but uses the walking cap. The largest measured
+separation is121.9375, still below132. The contacts lose the upper foothold and
+spend much of the earlier position lead recovering:
+
+| Retained state | X6940 | Delta from E017 | Separation | Y | Raw speed |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| upper-a6901 | 849.3125 | +47.875 | 112.3125 | 101 | 40 |
+| h1-rb | 808.25 | +6.8125 | 119.25 | 176 | 28 |
+| h2-flip | 805.6875 | +4.25 | 121.6875 | 176 | 25 |
+| h1-flip-hop | 806.4375 | +5 | 121.4375 | 151 | 24 |
+
+These selected full movies preserve distinct position/speed/height/offset tradeoffs.
+No history reaches the intended source-pipe entry, loaded warp or correct8-1 by
+8000. This remains partial route/contact evidence, not a section or run-time gain.
+
+All56661 historical and56661 full noop trace values match, as do the original
+branch snapshot,27 old full snapshot pairs,71 baseline/noop full pairs, all639
+snapshots and nine complete terminal/target pairs. `catalog.py` checks23
+historical/current pins, eight exact movies, same-frame E017 comparison, contact
+states and four selected histories. The original README/results are checked at
+the committed definition; full logs and snapshots remain ignored locally.
+
+Root independently replayed the upper control from the original start through
+7056, matching8517 watched values and72 full RAM snapshots. The actual pipe
+impede was hooked before/after; see [upper verification](../evidence/verification-upper.json).
+That verification covers the selected upper movie, not the six contact histories.
+Further pipe/Piranha observations and any new inputs need their own recorded
+bounds; none is silently included in these eight trials.
+
+```sh
+python3 experiments/E042-top-clip-force-phase/direct-gap/catalog.py
+```

@@ -1,0 +1,137 @@
+{
+  "experiment": "E042",
+  "status": "verified_fast_pipe_approach",
+  "new_input_trials": 0,
+  "original_start": true,
+  "movie": "experiments/E042-top-clip-force-phase/direct-gap/candidates/upper-a6901.fm2",
+  "movie_sha256": "b064c054df99490da00db4b0c70efa9636bce9168c457aaa465e7a1cc3345a1e",
+  "compared_updates": 167,
+  "fields_per_update": 51,
+  "matching_values": 8517,
+  "matching_full_ram_snapshots": 72,
+  "bytes_per_snapshot": 2048,
+  "mismatches": 0,
+  "checkpoints": [
+    {
+      "frame": 6921,
+      "x": 801.8125,
+      "camera": 689,
+      "separation": 112.8125,
+      "y": 112,
+      "speed": 40,
+      "state": 0,
+      "side_timer": 0,
+      "facing": 1,
+      "ram_sha256": "89d00cde034a8a06fd6042bc8ba09f41a45384b88b3514e89e1c25385642809a"
+    },
+    {
+      "frame": 6940,
+      "x": 849.3125,
+      "camera": 737,
+      "separation": 112.3125,
+      "y": 101,
+      "speed": 40,
+      "state": 1,
+      "side_timer": 0,
+      "facing": 1,
+      "ram_sha256": "9e0ef02e7b70b9f7801e4da9dd6d4931086c6029a063043b223442c28a29d180"
+    },
+    {
+      "frame": 7045,
+      "x": 1111.8125,
+      "camera": 999,
+      "separation": 112.8125,
+      "y": 176,
+      "speed": 40,
+      "state": 0,
+      "side_timer": 0,
+      "facing": 1,
+      "ram_sha256": "e6a48d7dc6592f36abce600c46b9f65dfd3ff893835e3625e928e3defcb1087c"
+    },
+    {
+      "frame": 7055,
+      "x": 1136.8125,
+      "camera": 1024,
+      "separation": 112.8125,
+      "y": 176,
+      "speed": 40,
+      "state": 0,
+      "side_timer": 0,
+      "facing": 1,
+      "ram_sha256": "538acec28bfe9830ceb370564ad9e58d70691e32fc8981989c318a1b5ef1836f"
+    },
+    {
+      "frame": 7056,
+      "x": 1138.3125,
+      "camera": 1027,
+      "separation": 111.3125,
+      "y": 176,
+      "speed": 0,
+      "state": 0,
+      "side_timer": 16,
+      "facing": 1,
+      "ram_sha256": "ea559a49e64d934ca94b477fd6336e611812cf8b87a0cdfda0fc27527e7d237b"
+    }
+  ],
+  "pipe_hook": {
+    "frame": 7056,
+    "pre_x": 1139.3125,
+    "post_x": 1138.3125,
+    "y": 176
+  },
+  "fceux_provenance": {
+    "status": "complete",
+    "movie": "experiments/E042-top-clip-force-phase/direct-gap/candidates/upper-a6901.fm2",
+    "first": 6889,
+    "last": 7056,
+    "original_start": true,
+    "new_input_trials": 0,
+    "command": [
+      "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+      "--sound",
+      "0",
+      "--pal",
+      "0",
+      "--newppu",
+      "0",
+      "--no-config",
+      "1",
+      "--playmov",
+      "/Users/andrewruba/code/smb1-tas/experiments/E042-top-clip-force-phase/direct-gap/candidates/upper-a6901.fm2",
+      "--loadlua",
+      "/Users/andrewruba/code/smb1-tas/experiments/E042-top-clip-force-phase/verify.lua",
+      "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+    ],
+    "settings": {
+      "PAL": 0,
+      "NewPPU": 0
+    },
+    "source": {
+      "commit": "81f58cfcedc58ced6330bb090754e278e48cabe9",
+      "dirty": true
+    },
+    "hashes": {
+      "movie": "b064c054df99490da00db4b0c70efa9636bce9168c457aaa465e7a1cc3345a1e",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "driver": "5a600bcd5de863fa88d7986b1ebac2ad5f61783b7c80cd97eb2d198d3b4c902f",
+      "worker": "129519ca52909d4161c89876ace80dd2a8c07da52e9b09abe6b8b52b908167c4",
+      "game_source": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+      "game_listing": "7632fbed440361dad1e447dbbdc9bd3896b1540e541504e7de195b6a1084eee3",
+      "toolchain": "29d7fd852e82462351de2fa673e058bc508b8175da29da53c16485e1321dff83",
+      "harness": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+    },
+    "outputs": {
+      "trace.csv": "cb85e7b73c97ffc908d7fd21b822b95b433f974352db9e66d43eaaa0cc7c1c0d",
+      "hooks.csv": "80c7b3cac501fc46c0b071124e2f04912f6fc450b84db3b21ac5bb8837cc07ba"
+    }
+  },
+  "evidence_sha256": {
+    "experiments/E042-top-clip-force-phase/verification-upper-plan.json": "44b6c6cc55346561014ff25d52fb07568f2798aab983193a45b557cf579783bb",
+    "experiments/E042-top-clip-force-phase/verification_hop.py": "dd56af29818c346608b67e4a0764d77da268c554845d122109c46f434671805c",
+    "local/experiments/E042/fceux-upper-001/validation.json": "2d8ab949058beebae71da7be7d6ee9b25154d666cd74362c44c14084cd818f37",
+    "local/experiments/E042/fceux-upper-001/trace.csv": "cb85e7b73c97ffc908d7fd21b822b95b433f974352db9e66d43eaaa0cc7c1c0d",
+    "local/experiments/E042/fceux-upper-001/hooks.csv": "80c7b3cac501fc46c0b071124e2f04912f6fc450b84db3b21ac5bb8837cc07ba"
+  },
+  "scope": "Original-start FCEUX confirms the upper crossing and preserved47.875px local lead to the later pipe. A held button prevents a timely fresh jump; the inherited route hits the pipe. No earlier correct section or full-run saving is established."
+}

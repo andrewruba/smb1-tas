@@ -126,6 +126,16 @@ the established parser-avoidance setup, not a global bound on every possible
 parser state. An earlier correct8-1 must continue through the calibrated
 finish before promotion.
 
+The eight first-gap cases are now measured. Their contact recoveries attain
+at most121.9375 separation, but the ordinary crossing preserves the whole
+47.875px lead to the solid pipe atX1152. Original-start FCEUX confirms8,517
+watched values and72 full RAM snapshots for that upper continuation. At7045,
+Mario is groundedX1111.8125/Y176, speed/cache40 and force128; the inherited held
+A prevents a timely fresh jump, producing a wall hit7056. Continue from this
+useful approach. The later pipe has a potentialY144 foothold beneath itsY160
+top, unlike the single-row floating platform. Actual Piranha phase and contact
+height must be checked before a finite pipe-contact/recovery family is run.
+
 Read-only leads outside4-2 remain hypotheses. At8-1 frame10216, R000 has
 X5703.4375/Y144, speed40 and force248. Right instead of neutral10217 predicts
 force220 without moving farther that frame, so neutral10218 would retain40

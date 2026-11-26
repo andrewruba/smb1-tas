@@ -114,6 +114,23 @@ See [evidence/verification-hop.json](evidence/verification-hop.json).
 Total executed entries are1784 including both one-entry suffix repairs.
 No earlier correct next-section or full-run saving has been established.
 
+The eight-entry `direct-gap/` family then measures the first floating-platform
+contact. All six contact histories reach the planned foot contact6916 and lower
+floor6931; their best separation is121.9375, short of132. The normal crossing
+control instead preserves the entire47.875px forward lead through7055. It lands
+the first platform6921 atX801.8125/Y112/raw40, then reaches the later solid pipe
+while still running. Its inherited A remains held through7050, so the later
+fresh jump comes too late and it hits the pipe on7056. This useful upper route
+and three complementary partial-offset states are retained.
+
+Original-start FCEUX independently confirms this upper continuation:8,517
+watched values and72 complete RAM snapshots match. The pre-pipe state7045 is
+X1111.8125/Y176, raw/cached40 and force128. The actual7056 collision moves Mario
+fromX1139.3125 to1138.3125 and sets speed0/timer16. See
+[evidence/verification-upper.json](evidence/verification-upper.json).
+Executed entries now total1792. The later pipe's approach, geometry and enemy
+phase are the next investigation; no new timing gain is claimed.
+
 ## Definition before execution
 
 The original plan below defined nine fixed controller histories, branch after

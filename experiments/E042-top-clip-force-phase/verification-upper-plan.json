@@ -1,0 +1,28 @@
+{
+  "experiment": "E042",
+  "kind": "Unchanged original-start fast pipe approach verification",
+  "new_input_trials": 0,
+  "movie": "experiments/E042-top-clip-force-phase/direct-gap/candidates/upper-a6901.fm2",
+  "movie_sha256": "b064c054df99490da00db4b0c70efa9636bce9168c457aaa465e7a1cc3345a1e",
+  "first": 6889,
+  "last": 7056,
+  "native": "local/experiments/E042/direct-gap-observed-001",
+  "trial": "upper-a6901",
+  "checks": [
+    "167 updates with51 watched fields:8517 values",
+    "Full6889 branchRAM and71 fullRAM snapshots6890..6960",
+    "First upper landing6921 X801.8125/Y112/raw40",
+    "Preserved47.875px lead:7045 X1111.8125/Y176/raw40/cache40/force128",
+    "First pipe side reset7056 X1138.3125/Y176/raw0/timer16"
+  ],
+  "scope": "Local route verification only. No earlier correct8-1 transition or full-run saving.",
+  "files_sha256": {
+    "experiments/E042-top-clip-force-phase/direct-gap/candidates/upper-a6901.fm2": "b064c054df99490da00db4b0c70efa9636bce9168c457aaa465e7a1cc3345a1e",
+    "experiments/E042-top-clip-force-phase/verify_upper.py": "5a600bcd5de863fa88d7986b1ebac2ad5f61783b7c80cd97eb2d198d3b4c902f",
+    "experiments/E042-top-clip-force-phase/verify.lua": "129519ca52909d4161c89876ace80dd2a8c07da52e9b09abe6b8b52b908167c4",
+    "local/experiments/E042/direct-gap-observed-001/observation.json": "12929433e0bbc1b5971f93b91b06679eb6062725df91b0f0dbf76f2e32d3ff57",
+    "local/experiments/E042/direct-gap-observed-001/checkpoints.csv": "03d8ac5898090afd18ce3bf4a2605fdfb3a7311d0c7f22db8c31110a16dddea2",
+    "local/experiments/E042/direct-gap-observed-001/branch-ram.hex": "34c79efd0afcdd74c2d80ab55df933e58e38b7bdc56f9c5ab63ab270f5ef2ab9",
+    "local/experiments/E042/direct-gap-observed-001/geometry-ram.csv": "a3197c6e8cdf562c58bbd845376c69629571e0a994b57960b66569d8b3058ac4"
+  }
+}
