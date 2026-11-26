@@ -2,7 +2,7 @@
 """Finite E019 vine family definitions; no emulator launches."""
 import argparse,json
 from pathlib import Path
-p=argparse.ArgumentParser();p.add_argument('family',choices=['observe','approach','step','attach','corner','roof']);p.add_argument('--out',type=Path,required=True);a=p.parse_args()
+p=argparse.ArgumentParser();p.add_argument('family',choices=['observe','approach','step','attach','corner','roof','touch']);p.add_argument('--out',type=Path,required=True);a=p.parse_args()
 if a.family=='observe':c={'branch_frame':6980,'end_frame':7140,'trials':[{'id':'noop','edits':[]}]}
 if a.family=='approach':
  trials=[{'id':'noop','edits':[]}]
@@ -83,4 +83,18 @@ if a.family=='roof':
      if value!=last:edits.append({'frame':start,'length':frame-start,'buttons':last});start=frame;last=value
     trials.append({'id':f'roof-j{jump}-d{delay}-h{hold}','edits':edits})
  c={'branch_frame':7300,'end_frame':7460,'trials':trials}
+if a.family=='touch':
+ trials=[{'id':'noop','edits':[]},{'id':'touch-left','edits':[{'frame':7461,'length':100,'buttons':'.L......'}]}]
+ for pulse in range(7470,7502):
+  for jump in [False,True]:
+   masks={f:'.L......' for f in range(7461,7561)}
+   masks[pulse]='RL......'
+   if jump:
+    for f in range(pulse+1,pulse+9):masks[f]='.L.....A'
+   edits=[];start=7461;last=masks[start]
+   for frame in range(start+1,7562):
+    value=masks.get(frame)
+    if value!=last:edits.append({'frame':start,'length':frame-start,'buttons':last});start=frame;last=value
+   trials.append({'id':f'touch-p{pulse}-j{int(jump)}','edits':edits})
+ c={'branch_frame':7460,'end_frame':7560,'trials':trials}
 a.out.parent.mkdir(parents=True,exist_ok=True);a.out.write_text(json.dumps(c,indent=2)+'\n');print(len(c['trials']))

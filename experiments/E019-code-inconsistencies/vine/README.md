@@ -75,3 +75,15 @@ inclusive, hold A24/40, reverse to Left at jump+8/16/24/32 for20 frames, then
 neutral. Horizon7460 and branch7300 are unchanged. 128 combinations plus noop.
 The head probe is X+8,Y+18; clearing the right roof edge1072 before rising
 into it may allow landing on the roof at playerY48. This is a setup hypothesis.
+
+## Roof-to-vine contact, defined before execution
+
+Six of129 roof entries reach and retain the roof atY48. Select
+`roof-j7309-d8-h40.fm2`, X1063/Y48 at7460. Branch7460/end7560. The ordinary
+control holds Left throughout7461..7560. Variants insert one LR frame at
+7470..7501, with either no jump or Left+A on the next8 frames, then Left.
+64 combinations plus explicit left control and inherited noop =66 entries.
+Objective: observe actual attachment with facing2/3 and the page-table lookup,
+then the following screen clamp. A transient page rewrite is not sustained
+world traversal. The small player's side probe Y+24 now samples row64,
+which contains the grown vine metatile at column0.
