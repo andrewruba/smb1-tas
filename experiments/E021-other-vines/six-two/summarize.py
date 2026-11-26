@@ -11,7 +11,7 @@ def xpos(r):return int(r['x_page'])*256+int(r['x'])+int(r['x_sub'])/256
 
 def main():
     records=[];checkpoints=[];runs=[]
-    for family in ['contact','height','earlier','fall-a','fall-b','continue','repair']:
+    for family in ['contact','height','earlier','fall-a','fall-b','continue','repair','align-h07','align-h11','align-h12']:
         d=LOCAL/f'six-two-{family}-001'
         if not (d/'run.json').exists():continue
         m=json.loads((d/'run.json').read_text());assert m['status']=='complete'
@@ -23,6 +23,8 @@ def main():
         with (d/'results.csv').open() as f:ends={r['id']:r for r in csv.DictReader(f)}
         assert ends['noop']['ram_hex']==ends['baseline']['ram_hex']
         assert sha(d/'candidates/noop.fm2')==m['hashes']['movie']
+        if family.startswith('align-'):
+            assert sha(d/'candidates'/f'{family}-p0.fm2')==m['hashes']['movie']
         seen=[]
         with (d/'trace.csv').open() as f:
             for ident,group in itertools.groupby(csv.DictReader(f),key=lambda r:r['id']):

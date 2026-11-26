@@ -6,9 +6,10 @@ import json
 from pathlib import Path
 
 p=argparse.ArgumentParser()
-p.add_argument('family', choices=['contact', 'height', 'earlier', 'fall', 'continue', 'repair'])
+p.add_argument('family', choices=['contact', 'height', 'earlier', 'fall', 'continue', 'repair', 'align'])
 p.add_argument('--out',type=Path,required=True)
 p.add_argument('--part',type=int,choices=[0,1])
+p.add_argument('--seed',type=int,choices=[7,11,12])
 a=p.parse_args()
 trials=[{'id':'noop','edits':[]}]
 if a.family == 'contact':
@@ -58,6 +59,20 @@ elif a.family == 'repair':
                           {'frame':jump+32,'length':43081-jump-32,'buttons':'......B.'}])
             trials.append({'id':f'repair-h{hold:02d}-j{jump}','edits':edits})
     c={'branch_frame':43006,'end_frame':44400,'trials':trials}
+elif a.family == 'align':
+    if a.seed is None:p.error('align requires --seed 7, 11 or 12')
+    parent=Path(__file__).resolve().parents[3]/f'local/experiments/E021/six-two-repair-001/candidates/repair-h{a.seed:02d}-j43046.fm2'
+    masks=[line.split('|')[2] for line in parent.read_text().splitlines() if line.startswith('|')]
+    for offset in range(-4,5):
+        start=43081;current=masks[start+offset-1];edits=[]
+        for frame in range(start+1,44402):
+            value=masks[frame+offset-1] if frame<=44400 else None
+            if value!=current:
+                edits.append({'frame':start,'length':frame-start,'buttons':current})
+                start,current=frame,value
+        sign='m' if offset<0 else 'p'
+        trials.append({'id':f'align-h{a.seed:02d}-{sign}{abs(offset)}','edits':edits})
+    c={'branch_frame':43080,'end_frame':44400,'trials':trials}
 else:
     if a.part is None:p.error('fall requires --part 0 or 1')
     choices=[('r','R.......'),('rb','R.....B.'),('n','........'),

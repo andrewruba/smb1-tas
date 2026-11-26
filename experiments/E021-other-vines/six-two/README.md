@@ -86,7 +86,7 @@ The205 height entries completed.127 explicit entries produce facing0/X1434;
 pipes. The high boundary `height-u14-lrud` places atY31 on42826, starts forced
 auto-climb, and later loads ordinary cloud area35. An Up16 ordinary-Right
 control starts auto-climb at the same frame. Cloud travel is distinct from an
-ending. Most held-Right+B continuations eventually die against later geometry;
+ending. Most held-Right+B continuations eventually die without repair;
 the verified section comparison remains the preserved reference suffix.
 
 Read-only branch RAM before the contact family confirms both actual pipes:
@@ -186,3 +186,33 @@ first frame then B+A for31 frames, B on other rows43043..43080. Original suffix
 resumes outside those two windows.45 variants plus noop=46 entries, cumulative
 2515/4096. Score a recovered landing, correct6-3 readiness and any gain against
 44322; leave full-run timing unmeasured. This changes only controller rows.
+
+## Repaired edge and downstream alignment plan
+
+The46 repair entries do not reach6-3 by44400. However, `repair-h07-j43046`,
+`repair-h11-j43046`, and `repair-h12-j43046` successfully repair the narrow
+landing and jump on43046; they subsequently stall atX2482.875. Thus the original
+missed edge was repairable, and the remaining fixed-suffix failure is treated
+as a continuation problem rather than a proof against the leading setup.
+
+Commit an `align` family before trials. Each of those three movies under
+`six-two-repair-001/candidates/` is its own complete parent. Branch43080,
+horizon44400. For each offset -4..4, replace controller1 rows43081..44400 with
+that parent's controller1 rows at frame+offset. Positive offsets advance the
+later input schedule; negative offsets delay it. Reset, controller2, and the
+prefix through43080 stay unchanged. Add inherited noop to each nine-variant
+batch:10 entries per parent,30 total, cumulative2545/4096. Zero shift is an
+explicit duplicate control. Generate `align --seed 7|11|12`, with output names
+`six-two-align-h07`, `six-two-align-h11`, `six-two-align-h12`.
+
+This is a finite ordinary-input resynchronization test; no emulator state is
+reconstructed. Score actual correct6-3 readiness against44322 and record where
+remaining changed continuations stall. No full-run saving is presumed.
+
+Alignment parent SHA256 values:
+
+| Seed | Movie SHA256 |
+| --- | --- |
+| h07 | `ff547d1019838518bf0db5100a4ae193500f25c010283cd17080b9314295c51c` |
+| h11 | `2668cf49b86f47801d54e1e378ef32442dc0fa3871acab326e5f920186f613ea` |
+| h12 | `556c2a738b2418f962016b1906b6da447a1d205c07d95b7c343c51e82dae6d61` |
