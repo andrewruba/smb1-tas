@@ -40,7 +40,8 @@ def main():
             for hold in [24, 40]:
                 start = anchor + offset
                 assert branch < start and start + hold - 1 <= END
-                trials.append({'id': f'stair-o{offset:+03d}-h{hold}', 'edits': [
+                sign = 'm' if offset < 0 else 'p'
+                trials.append({'id': f'stair-o{sign}{abs(offset):02d}-h{hold}', 'edits': [
                     {'frame': start, 'length': hold, 'buttons': 'R.....BA'}]})
     config = {'branch_frame': branch, 'end_frame': END, 'trials': trials}
     args.out.parent.mkdir(parents=True, exist_ok=True)
