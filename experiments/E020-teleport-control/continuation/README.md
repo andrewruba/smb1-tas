@@ -175,3 +175,18 @@ horizon8850; Left+B throughout except a Left+B+A jump after delay0/1/2/3/6/9,
 held12/24/40 frames.18 variants and inherited noop per route,38 entries,
 cumulative270/800. Record actual left-pipe landing before selecting a separate
 Down-input family. No pipe-entry or correct-destination result is assumed.
+
+## Left-pipe landing and entry plan
+
+Both19-entry leftpipe batches completed. The immediate12-frame jump lands on
+the left pipe at8429/X813/Y128 normal and8388/X814/Y128 teleport. Select
+`leftpipe-d00-h12.fm2` from each batch as the entry parent.
+
+Commit before execution: `entry` branches at8429/8388, horizon9100. After
+0..6 frames of Left+B, hold Down, Left+Down, Right+Down, or Left+Right+Down
+for32 frames, then Right+B through9100.28 variants plus inherited noop per
+route,58 entries, cumulative328/800. These are ordinary controller masks;
+simultaneous directions remain intact. Score actual mode1/task3/engine8,
+world7/level0, area type1, destination48, entrance0 as correct8-1 readiness,
+not merely a pipe animation or new world-number value. Compare first readiness
+on the original movie clock and preserve the paired Down-only route if valid.
