@@ -27,9 +27,12 @@ The requested breakpoint [harness review](HARNESS_REVIEW.md) now prioritizes
 three small additions: index existing contact states with complete movie
 provenance; check narrow geometry/input prerequisites and exact margins before
 grids; and retain bounded before/after context around declared events. E044–E047
-provide acceptance fixtures for each. These additions are proposed, not yet
-implemented. The immediate payoff is less repeated analysis and better retention
-of useful ties, rather than a larger number of trials.
+provide acceptance fixtures for each. The initial V2-only offline index is now
+implemented: it recovers 1,292 distinct episode/frame snapshots from 1,411 stored
+observations, preserving the known useful states and all movie provenance.
+Automatic contact classification, older-run adapters, prerequisite checking and
+event-context capture remain proposed. The immediate payoff is less repeated
+analysis and better retention of useful ties, rather than more trials.
 
 [E046](../experiments/E046-retimed-paratroopa/README.md) is its first new
 gameplay pilot: two short plant-clearing jumps followed by fresh floor jumps

@@ -98,6 +98,39 @@ conditions precisely for a scored section milestone.
 
 ## Development API
 
+### Offline observation index
+
+`scripts/index_contact_states.py` reads completed V2 runs without launching an
+emulator. It checks the recorded CSV and candidate-movie hashes, requires the
+verified SMB1 ROM identity, and emits deterministic JSONL with run/movie
+provenance, source row locations, RAM hashes and decoded movement, room and clock
+state. X positions use exact 1/256-pixel integers; signed speed and the original
+byte remain available separately. Recorded milestone scores remain distinct
+from decoded state.
+
+```sh
+python3 scripts/index_contact_states.py \
+  local/experiments/E045/regression-001 \
+  local/experiments/E046/pilot-001 \
+  local/experiments/E047/pilot-001 \
+  --out local/contact-states.jsonl
+```
+
+Omit `--out` to write only to stdout. An output file must be new and outside the
+input run directories. Multiple observations of the same episode/frame share
+one index row only when their RAM agrees; all source locations are retained.
+Different episodes and runs remain separate, including identical movies or RAM.
+This is observation indexing, not search pruning or full-machine equivalence.
+
+The helper reports recorded bytes, not inferred terrain, collision causes or
+unobserved contacts. File hashes establish internal integrity; they do not
+independently validate the original run. The first offline check recovers 1,292
+distinct episode/frame snapshots from 1,411 observations across E045–E047,
+including the failed parent's useful landing and E047's differing flag states.
+No new input histories or emulator updates are needed to build this index.
+
+### Runner interface
+
 The Python module exports `validate_config(config, inputs)`, returning a
 normalized Lua-ready job with `bounds`; `export_episode(lines, row_indices,
 root_trial, child_trial=None)`, returning byte-exact composed FM2 contents;

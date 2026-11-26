@@ -1,8 +1,8 @@
 # Testing priorities after E045–E047
 
-Review date: 2026-11-26. This is a proposed tooling plan, not an input-search
-definition or implementation. The review used existing source and evidence;
-it added no gameplay histories. R000 remains the 17,868-frame benchmark.
+Review date: 2026-11-26. This review separates implemented tooling from the next
+proposed additions. It used existing source and evidence and added no gameplay
+histories. R000 remains the 17,868-frame benchmark.
 
 ## Already implemented and verified
 
@@ -28,6 +28,15 @@ frames; the useful history carrying moving direction 1 completes a verified
 17,868-frame tie.
 
 ## Priority 1 — Index existing contact and continuation states
+
+The initial V2-only [offline index](HARNESS_V2.md#offline-observation-index) is
+implemented and checked against E045–E047: 1,411 stored observations produce
+1,292 distinct episode/frame rows. It preserves source locations and full-movie
+provenance, exact movement/room/clock fields and recorded milestone scores.
+Hash failures or conflicting RAM for the same episode/frame stop indexing.
+The checks retrieve the known recovery landing, rising stomps, pipe speed resets
+and differing flag states without new gameplay. Automatic contact classification,
+terrain comparison and adapters for older E038 archives remain proposed below.
 
 **Expected benefit:** recover useful state diversity already present in retained
 data and avoid repeating manual cross-experiment comparisons. Begin with
@@ -127,7 +136,7 @@ regression must be separately declared; this document authorizes no replay.
 
 ## Boundaries and success measures
 
-Implement and review these as separate small tooling changes. No larger beam,
+Implement the remaining additions as separate small tooling changes. No larger beam,
 new input family, persistence mechanism or native hook change is part of this
 plan. Complete live savestates remain the restoration mechanism; RAM signatures
 remain diagnostics. A future beam that merges machine states needs separate
