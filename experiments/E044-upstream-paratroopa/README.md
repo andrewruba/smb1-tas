@@ -14,8 +14,21 @@ The separately defined [31-entry fresh-jump recovery](recovery/RESULTS.md) has
 also completed. Five histories reach the correct next room at16354, tying R000.
 They provide full-speed pipe-top landings and ground after the gap up to two
 frames earlier; the fixed later wall approach consumes that local advantage.
-No earlier room or calibrated finish has been achieved. A jump from the higher
-pipe support is being assessed before any further input family is defined.
+No earlier room or calibrated finish has been achieved.
+
+The [higher-pipe coast audit](coast-audit.md) now checks a specific continuation
+in source arithmetic. A negative-speed coast can avoid an extra wall ejection,
+but all 36 defined arithmetic cases remain too slow; even a generous later
+acceleration bound falls 2.125 pixels short of the earlier entry. The isolated
+block near the destination remains hidden and cannot provide the assumed
+intermediate landing. No additional controller histories ran for this audit.
+
+The [earlier-floor comparison](earlier-floor-audit.md) retains a distinct,
+unexecuted force-residue proposal. Its ordinary restart loses the potential
+advantage. Compact prior archives do not establish exhaustive coverage of that
+state space, so this is a bounded result, not a proof that every continuation
+fails. The verified stomp and higher/earlier support states remain available
+for a new mechanism that can use them.
 
 The parent is R000. The executed pilot branches after16036, changes only A on
 16041–16043, and observes through16420. Its full pretrial scope, source rationale,

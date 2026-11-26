@@ -14,12 +14,18 @@ and post-gap ground up to two frames earlier. Five complete histories reach
 the correct room16354, tying R000; their terminal RAM also matches. The current
 total is35 fixed entries, with no frame-rule or calibrated finish saving.
 
-The next useful state is the high pipe support through16114, allowing a fresh
-jump fromY128 instead of the floor. The isolated block atX2400/Y144 remains
-hidden tile$5f and cannot be assumed to support a descending landing. Inspect
-the direct raised-pipe contact, its actual cached speed and a fresh wall jump;
-define any additional family before running it. Retain the early floor state,
-but do not repeat a prior floor-launch grid without a distinct state advantage.
+The high pipe support through16114 allows a fresh jump fromY128 instead of the
+floor, but its [specific negative-coast recovery](../experiments/E044-upstream-paratroopa/coast-audit.md)
+does not reach the earlier entry. Negative speed avoids an extra backward
+correction, yet even generously accelerated continuation falls2.125px short.
+The isolated X2400/Y144 tile is hidden$5f and cannot provide an intermediate
+landing. These are source calculations, with no new input histories.
+
+The [earlier-floor comparison](../experiments/E044-upstream-paratroopa/earlier-floor-audit.md)
+retains an unexecuted residue4 wall-contact tuple; its ordinary restart fails
+to retain a lead. Existing compact archives do not prove exhaustive coverage.
+Keep the measured supports and full movies, but require a changed contact or
+recovery mechanism before repeating a floor-launch or force grid.
 
 ## Published screen-edge ending: scoped transfer closed
 
