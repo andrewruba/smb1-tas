@@ -53,3 +53,16 @@ Left for8..40 frames in steps of4 beginning7310. Neutral afterward.
 bytes are preserved. The same custom read-only vine worker supplies attachment,
 page and buffer observations. Objective: reach a climb tile from the foothold,
 comparing ordinary facing2 against grounded LR-facing3. No gain is assumed.
+
+## Ceiling-corner family, defined before execution
+
+The 55 attachment entries produce no climbing. Both facing2 and3 are reached,
+but jumping immediately from X1058 hits the bricks above (headY80) before
+approaching the vine. The side probe then remains below the climb tiles.
+`corner` uses the same step parent, branch7300/end7460. Hold Left starting7301;
+jump at7305..7324 inclusive with A held24/40 frames; hold Left until
+jump+8/16/24/40, then neutral horizontal. The frame immediately before jumping
+uses Left or LR. There are320 combinations plus noop. Objective: leave the
+foothold near its left edge with enough leftward speed to clear the ceiling
+corner, while retaining facing2 or3 through airborne contact. This is bounded
+setup work; attachment and page displacement remain unconfirmed.
