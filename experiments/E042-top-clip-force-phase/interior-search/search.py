@@ -4,6 +4,7 @@ import argparse
 import csv
 import hashlib
 import json
+import math
 import os
 import subprocess
 from pathlib import Path
@@ -13,6 +14,29 @@ from common import HERE, ROOT, PARENT, actions, configuration, movie_for_masks, 
 
 def outputs(out):
     return {p.name:sha(p) for p in sorted(out.glob('*.csv'))}
+
+
+def lua_job_value(value,h):
+    """Preserve shared scalar encoding while permitting finite ranking fractions."""
+    if isinstance(value,float):
+        assert math.isfinite(value),'Nonfinite Lua job number'
+        return repr(value)
+    if isinstance(value,(list,tuple)):
+        return '{'+','.join(lua_job_value(v,h) for v in value)+'}'
+    if isinstance(value,dict):
+        return '{'+','.join('['+lua_job_value(k,h)+']='+lua_job_value(v,h) for k,v in value.items())+'}'
+    return h.lua_value(value)
+
+
+def make_job(plan,rom,out,inputs,prior_ram,parent,reference):
+    keys=('branch','last','width','keep_final','maximum_expansions','actions','phases',
+          'phase_progress','phase_offset','phase_quota','region_boundaries','height_targets',
+          'separation_goal','offset_rank_cap','strong_x7141','watches')
+    job={k:plan[k] for k in keys}
+    job.update(rom=str(rom),out=str(out),inputs=inputs,prior_ram=prior_ram,
+        parent_watches={f:{k:int(v) for k,v in row.items() if k not in ('trial_id','frame')}
+                        for f,row in parent.items()},reference=reference)
+    return job
 
 
 def finish(out,plan,h,lines,indices):
@@ -77,6 +101,12 @@ def main():
         # Byte-level round trip of the entire protected editable prefix.
         protected=bytes(r[1] for r in inputs[7065:7141])
         assert movie_for_masks(h,lines,indices,7065,protected)==(ROOT/PARENT).read_bytes()
+        # Check the exact job shape, including fractional ranking/reference values,
+        # without opening an output directory or invoking the emulator.
+        rendered=lua_job_value(make_job(plan,rom,ROOT/'local/experiments/E042/check-only',
+            inputs,prior_ram,parent,reference),h)
+        assert '['+h.lua_value('strong_x7141')+']=1305.5' in rendered
+        assert '['+h.lua_value('x')+']=1303.875' in rendered
         print('E042 interior definition checked:64 masks,76 frames,width256,max1,245,184 branches,32 final exports; no gameplay.')
         return
     assert args.out is not None,'Root commit and GO are required before --out execution'
@@ -94,14 +124,8 @@ def main():
         (out/'search.json').write_text(json.dumps(meta,indent=2)+'\n')
     save()
     try:
-        keys=('branch','last','width','keep_final','maximum_expansions','actions','phases',
-              'phase_progress','phase_offset','phase_quota','region_boundaries','height_targets',
-              'separation_goal','offset_rank_cap','strong_x7141','watches')
-        job={k:plan[k] for k in keys}
-        job.update(rom=str(rom),out=str(out),inputs=inputs,prior_ram=prior_ram,
-            parent_watches={f:{k:int(v) for k,v in row.items() if k not in ('trial_id','frame')}
-                            for f,row in parent.items()},reference=reference)
-        (out/'job.lua').write_text('return '+h.lua_value(job)+'\n')
+        job=make_job(plan,rom,out,inputs,prior_ram,parent,reference)
+        (out/'job.lua').write_text('return '+lua_job_value(job,h)+'\n')
         meta['job_sha256']=sha(out/'job.lua');save()
         with (out/'run.log').open('w') as log:
             subprocess.run([str(runner),str(worker)],cwd=ROOT,

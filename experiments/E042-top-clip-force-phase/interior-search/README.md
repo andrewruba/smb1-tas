@@ -2,6 +2,8 @@
 
 This definition starts from the measured inside-pipe landing and asks whether mixed controller inputs can recover useful speed while preserving enough camera separation for the later wrong warp. It has **not run**. The four-entry direct-pipe pilot established the mechanism; its slower inherited continuation is not a time saving.
 
+The first launch from definition commit `b564fba` stopped while constructing the Lua job, before invoking the emulator. The shared fixed-input serializer does not accept floating-point ranking data. The failed attempt remains at `local/experiments/E042/interior-search-001/search.json`; no adaptive input was emulated. A local serializer now accepts finite fractional numbers while preserving the shared scalar encoding, and `--check` serializes the entire actual job shape. Inputs, ranking, scope and bounds are unchanged. A new execution still requires root review, commit and GO; the failed directory will not be reused.
+
 The complete parent is `../direct-pipe/candidates/contact-a.fm2`, SHA256 `687e85ae95d3e85c9d6a5f33736d22f42c863888e46ee4bcdfda114c22809471`. Replay its original start through7065 before saving a complete native state. Actual7065 RAM gives X1151.25, camera1034, separation117.25, Y144/grounded, current/cached speed0, force252, facing/moving2, collision253 and side timer16. The pinned source trace and compact branch/control evidence reconstruct this state. Contact-b has a different full history and is not transplanted into this branch.
 
 The verified disassembly, workflow, scoring, acceleration, WR setup, toolchain, E006 hypotheses and bounded-harness guidance were consulted. A custom worker adapted from E039 is needed because `try_inputs.py` accepts fixed histories; this experiment chooses one-frame children adaptively and retains complete emulator savestates. Shared tools and emulator code are unchanged.
@@ -41,9 +43,9 @@ The worker archives every retained final's RAM/masks and all useful event prefix
 ```sh
 python3 experiments/E042-top-clip-force-phase/interior-search/search.py --check
 # Only after root review, commit and GO:
-python3 experiments/E042-top-clip-force-phase/interior-search/search.py --out local/experiments/E042/interior-search-001
+python3 experiments/E042-top-clip-force-phase/interior-search/search.py --out local/experiments/E042/interior-search-002
 # Recover an archived prefix without gameplay:
-python3 experiments/E042-top-clip-force-phase/interior-search/export_prefix.py --run local/experiments/E042/interior-search-001 --source events --id 1 --out local/experiments/E042/recovered-event-1.fm2
+python3 experiments/E042-top-clip-force-phase/interior-search/export_prefix.py --run local/experiments/E042/interior-search-002 --source events --id 1 --out local/experiments/E042/recovered-event-1.fm2
 ```
 
 Root owns Git, global metadata and FCEUX. This arm owns only `interior-search/`.
