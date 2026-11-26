@@ -60,3 +60,15 @@ FM2s and compact results here, bulk output under ignored local/experiments/E020.
 
 No trials have run at this plan stage. See the subsequent arm notes and evidence
 for bounded results; untested paths are not ruled out.
+
+## Alternate-vine height family, before execution
+
+The6 arrival entries reproduce attachment at7890. `left-8.fm2` gives a stable
+left-side attachment at7894: X57,Y154,facing1,state3,ClimbSideTimer0, camera0.
+Use that full parent from local/experiments/E020/arrival-001/candidates/.
+Branch7894/end8250. Hold Up for0..128 frames in steps of8 from7895, then
+one frame of LR (predicted facing0/X202) or Right (normal side switch),
+neutral afterward.34 combinations plus inherited noop =35 entries.
+Score actual position persistence, vine detachment height, landing/death and
+camera/area state. This compares the same climb timing with a normal switch;
+it does not assume the displaced Mario is high enough to land on the platform.
