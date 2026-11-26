@@ -38,7 +38,7 @@ retain attribution and hashes with selected modified movies.
 ## Initial observation and bounded search policy
 
 First commit this plan, then replay the unchanged parent with the E021 native
-observer: branch2/end67130, one explicit inherited noop plus automatic direct
+observer: branch3/end67130, one explicit inherited noop plus automatic direct
 and restored controls. Log actual level arrivals, vine activation/contact,
 camera and player state, player size/status, and ending events. This is one
 configured observation entry, not a changed controller trial.
@@ -85,3 +85,6 @@ All bulk movies, traces, states and media remain in ignored
 `local/experiments/E021/`. Selected modified FM2s, compact evidence, scripts,
 source facts and bounded conclusions belong here. No experiments have run at
 this initial plan stage.
+
+The initial branch2 observer request was rejected by harness validation before
+emulator launch. Corrected to its minimum branch3; no input trial ran.
