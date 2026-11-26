@@ -41,3 +41,15 @@ with the vine alive. `step` branches7190 and overrides7191..7300 to neutral
 except A at7200 for24/40 frames and Left beginning7200+delay for4/8/12/16 frames;
 delay=0..36 step3. 104 combinations plus noop. Objective: land on the revealed
 Y144 block (playerY112) while retaining the vine. Added two read-only buffer watches.
+
+## Attachment family, defined before execution
+
+The 105-entry step family produced no attachment, but several grounded footholds
+at playerY112. Select `step-d18-l16-h40.fm2` from step-001: X1058, Y112,
+facing2, vine count2 at7300. Branch7300/end7460; neutral7301..7308,
+set Left or Left+Right at7309, jump7310 with A held8/24/40 frames, and hold
+Left for8..40 frames in steps of4 beginning7310. Neutral afterward.
+54 combinations plus noop; original-start parent prefix and command/controller2
+bytes are preserved. The same custom read-only vine worker supplies attachment,
+page and buffer observations. Objective: reach a climb tile from the foothold,
+comparing ordinary facing2 against grounded LR-facing3. No gain is assumed.
