@@ -1,0 +1,57 @@
+{
+  "id": "E043",
+  "arm": "unchanged-donor-observation",
+  "changed_input_histories": 0,
+  "parents": {
+    "donor": {
+      "path": "experiments/E043-screen-edge-ending/source/mars608-happylee-10180S.fm2",
+      "sha256": "5c0e6031e36509fc0638dfd0ff440162459a49a742441e3cdb9f02f602c3b59a",
+      "input_rows": 24429,
+      "authors": [
+        "Mars608",
+        "HappyLee"
+      ],
+      "port1": 0
+    },
+    "r000": {
+      "path": "movies/reference/happylee-smb-warps-1715M.fm2",
+      "sha256": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+      "input_rows": 17868,
+      "authors": [
+        "HappyLee"
+      ],
+      "port1": 1
+    }
+  },
+  "end_frame": 13000,
+  "per_parent_original_start_replays": 1,
+  "per_parent_restored_section_repeats": 1,
+  "rom": "roms/Super Mario Bros. (Japan, USA).nes",
+  "runner": "external/nesl/build/nesl",
+  "branch": "First world3/level0/mode1/task3/engine8/area1/page0/X40/Y176/Yhigh1 after original-start replay.",
+  "target": "First world3/level1/mode1/task3/engine8/area2/page0/X40/Y48/Yhigh1/pointer65, or fixed frame13000 if absent.",
+  "r000_calibration": {
+    "branch_frame": 3981,
+    "target_frame": 6584,
+    "engine5_first": 5424,
+    "star_task2_first": 5550
+  },
+  "input_policy": "Every original command and P1 mask, with LR/UD preserved. Original P2 mask for R000; disconnected empty P2 maps to neutral for the donor. No input edits or candidate exports.",
+  "observations": "Every frame from branch through target/bound, including all2048RAMbytes, player/camera/ending watches, and seven after-frame reconstructed probe samples.",
+  "controls": [
+    "All pinned files checked before native process.",
+    "Full native savestate at first4-1control.",
+    "Repeat unchanged section after full savestate restoration; RAM and frame counter checked at restoration.",
+    "Require every watched value, all2048RAMbytes per frame, reconstructed probe rows, target/terminal frame and terminal RAM to match.",
+    "R000 additionally must match known3981 and6584 section predicates."
+  ],
+  "interpretation": "After-frame timer16 observations are candidate collision refreshes; reconstructed probes are not instruction-hook evidence. Full RAM preserves decisive before/after states for later independent FCEUX hooks.",
+  "failure_policy": "Fresh output directory, status failed and error retained. No wider horizon or input changes after failure.",
+  "source_gates": {
+    "ScrollHandler": "prg.asm4165\u20134244: side timer inhibits camera and edge clamps depend on offscreen bits.",
+    "PlayerEndLevel": "prg.asm4654 onward: forcedRight; bit0 of collision bits gates StarFlagTask, not a castle-coordinate test.",
+    "PlayerBGCollision": "prg.asm11132\u201311335: size-specific probes and side/foot order.",
+    "BlockBufferCollision": "prg.asm12295\u201312359: adder tables and modulo row/column mapping.",
+    "ImpedePlayerMove": "prg.asm11547\u201311589: speed/direction collision response and side timer16."
+  }
+}

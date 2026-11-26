@@ -1,5 +1,31 @@
 # Next TAS research plan
 
+## Published screen-edge ending setup under investigation
+
+[E043](../experiments/E043-screen-edge-ending/README.md) inspects Mars608 and
+HappyLee's unchanged [2026 walkathon movie](https://tasvideos.org/10180S), which
+reports a 21-frame 4-1 improvement by skipping castle entry. The authors had
+already described repeated rightward camera separation and a marginal flagpole
+contact in [their 2014 submission](https://tasvideos.org/4409S).
+[MrWint's mechanics explanation](https://tasvideos.org/5862S) connects this type
+of ending to a screen wrap and collision with a block on the left.
+
+This is a published setup newly added to our research catalog, not a newly
+discovered game mechanism or a demonstrated transfer to the running category.
+First measure the donor's actual offset-building contacts, wrap, ending trigger,
+and complete setup cost. Only a concrete transferable state earns a separately
+defined input family. R000 remains the benchmark; no saving is claimed.
+
+Two other read-only prerequisite checks supplied no new trial. Earlier title
+Start is predicted to catch the same loading tick and first-control frame196;
+Start41 instead of42 can change the separate game-frame counter, but no useful
+contact was identified. In the 1-1 bonus room, E028's faster falling entrance
+cannot jump before690 and hits the first wall693. The omitted nine-frame jump
+hold needs to surrender its lead to clear the wall. The same-path earlier ending
+timer threshold is1816 instead of1817, predicting1-2 readiness2465 instead of2486
+only if the remaining route/loading and music gates are satisfied. These are
+source/evidence audits with zero new emulator trials, not global exclusions.
+
 ## Goal-mode pass: underwater limits and broader entrance inputs
 
 R000 remains **17,868 displayed frames**, with no verified saving. The active
