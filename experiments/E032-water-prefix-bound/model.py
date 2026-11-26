@@ -91,7 +91,7 @@ def initial():
     ram = bytes.fromhex(path.read_text().strip())
     assert len(ram) == 2048
     key = tuple(ram[WATCH[k]] for k in FIELDS)
-    assert key == (0, 0, 0, 1, 1, 0)
+    assert key == (0, 0, 0, 1, 0, 0)
     assert ram[0x1d] == 0 and ram[0x490] == 255
     position = (ram[0x6d] * 256 + ram[0x86]) * 256 + ram[0x400]
     assert position == 56 * 256

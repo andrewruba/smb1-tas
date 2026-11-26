@@ -1,0 +1,96 @@
+{
+  "status": "no_gain",
+  "definition_commit": "9e6b46f020f575a62eb75e227e63c55b93545a02",
+  "source_dirty": true,
+  "entries": 99,
+  "distinct_movies": 99,
+  "changed_from_parent": 98,
+  "changed_startups": 97,
+  "configured_controls": 2,
+  "automatic_native_controls": 2,
+  "conditional_entries": 0,
+  "exact_history_reobservations": 99,
+  "automatic_observer_controls": 2,
+  "original_start_fceux_replays": 1,
+  "new_replay_input_trials": 0,
+  "next_room_control_frame": 15917,
+  "changed_startups_reaching_target_by_15980": 0,
+  "changed_startups_with_positive_x_delta_15224_15320": 0,
+  "delayed_hops_accepted_on_upper_ledge": 72,
+  "delayed_hop_entries_landing_on_middle_ledge": 18,
+  "earliest_delayed_hop_middle_landing": 15264,
+  "optimistic_catch_bound": {
+    "frame": 15251,
+    "x_strict_upper_bound": 61,
+    "granted_speed": 24,
+    "actual_plain_speed": 21,
+    "per_frame_raw_speed_gain": 2,
+    "normal_speed_cap": 40,
+    "endpoint": 15263,
+    "next_twelve_raw_speeds": [
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      40,
+      40,
+      40,
+      40
+    ],
+    "endpoint_x_strict_upper_bound": 87.5,
+    "baseline_endpoint_x": 90.0625,
+    "baseline_lead_strict_lower_bound": 2.5625,
+    "earlier_pipe_required_lead": 2.4375,
+    "scope": "Ordinary acceleration after this ledge contact, no additional collision displacement; not universal startup optimality."
+  },
+  "fceux_comparison": {
+    "first": 15224,
+    "last": 15305,
+    "frames": 82,
+    "ram_fields": 72,
+    "compared_values": 5904,
+    "mismatches": 0,
+    "scope": "Selected no-hop witness only; watched fields, not all RAM or whole-run timing."
+  },
+  "native_hashes": {
+    "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+    "config": "6f2a9fd76dc2d113fa97943081b1db3ea832c3f7be15a2d177186ca817c87c3a",
+    "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+    "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+    "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+  },
+  "observation": {
+    "status": "complete",
+    "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E034/departure-001",
+    "source_run_sha256": "3aa91d339371bae301fdd99df2830d05498777d1157fb5bfbd16b6a4d567a797",
+    "job_sha256": "fcf1121dce6c0293eec11ba614ae93324dcbbb4ea123d7308c0ab3e5a1cedfef",
+    "driver_sha256": "cc42123afaef5d3b08cddeb3f6d0081e5d079e0bce18342301cae332bb39e99c",
+    "worker_sha256": "d5c9f8b5951bc065d68b0f5f1197ac543f5607772f077f5d260897276f99ef1a",
+    "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+    "end_frame": 15980,
+    "outputs_sha256": {
+      "summary.csv": "319b6e2696888dccca767cff2ef5111c31d99d263c90d8bece5bca82ce7e42eb",
+      "checkpoints.csv": "5eb4ea7c933a4abf350c941cacbbac0d541b596fcc68bc09d0bf68127380566d"
+    },
+    "note": "Read-only exact input replay to diagnostic horizon; initial RAM/counter restoration and full baseline trace/RAM repeat pass. No new trials or memory writes."
+  },
+  "local_sources_sha256": {
+    "local/experiments/E034/departure-001/run.json": "3aa91d339371bae301fdd99df2830d05498777d1157fb5bfbd16b6a4d567a797",
+    "local/experiments/E034/departure-001/results.csv": "5f90ea8d61a49f7b15724867fd47430353df18be54d587829f38f9ab3968a3bb",
+    "local/experiments/E034/departure-001/observations.csv": "04a3abc76cf4883436e59eefe5fe82ecbe725c5b864dc2d04a469e96f07e2ca8",
+    "local/experiments/E034/observed-001/observation.json": "f3c857159b2754c43c1413d455b10e5aadaef07a506072682e3d5b72b935630f",
+    "local/experiments/E034/fceux-ground-001/validation.json": "dfa9338528130169e22cb9c65579e373646cf51a69d13fb21c56c603391257fd"
+  },
+  "outputs_sha256": {
+    "screening.csv": "9878b074568c840b00878473b56134e24b90895ab28a9b2276abac62226dac23",
+    "checkpoints.csv": "6315a41e03071f9c64cc64bbaa687b576a6081a11a940f9a6a5ab3c8a7450cf4",
+    "fceux-trace.csv": "0a8949091c486a695144d23742832375e52d54684fbe94262b819e00a8dd8089",
+    "fceux-hooks.csv": "6f2c759b0625ba238ba6c051741c032829eb6d54e522da8ae753305e7951465b",
+    "fceux-validation.json": "dfa9338528130169e22cb9c65579e373646cf51a69d13fb21c56c603391257fd"
+  }
+}

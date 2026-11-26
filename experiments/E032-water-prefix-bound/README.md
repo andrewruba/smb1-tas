@@ -1,11 +1,54 @@
 # E032 — Bound underwater startup steering beyond fixed stroke timings
 
+## Result: the broader horizontal bound ties R000
+
+The completed finite relaxation matches R000's exact X on **every frame from
+16720 through 16760**, with zero maximum lead. It expanded 120,897 transitions,
+evaluated 156,672 raw choices over 2,448 cached keys, and retained at most 2,632
+states in one frontier. Neither computational limit was reached. This covers
+arbitrary sequences of the declared horizontal controller/filter classes,
+including first-stroke timing gaps left by E030, within the model's scope.
+
+The 17 distinct actual controller movies also completed. Only the inherited
+no-op reaches the axe, at 17867; all 16 changed histories have no positive
+same-frame initial-water X lead and no axe by 17950. No conditional entries
+were run. Full-state restoration and repeated baseline controls passed in both
+the harness and the unchanged observer.
+
+The byte model matches **731 real-game horizontal updates with zero mismatches**
+across the automatic baseline plus the 17 explicit histories. These include
+362 ground and 369 swimming updates, 35 with negative starting speed, 43 with
+Down filtering, 130 low-speed skid cases and 163 with no horizontal direction.
+Those coverage categories overlap. Seven updates fall outside the stated
+collision/clamp/control scope and are explicitly excluded; they are not counted
+as matches. Accepted jumps come from observed vertical state, so this validates
+horizontal order and byte arithmetic rather than a vertical movement model.
+
+Two original-start pinned FCEUX replays independently check the retained
+`sustained-l.fm2` and `sustained-rda.fm2` histories over 16719–16760. Each initial
+branch matches all 2048 RAM bytes; all 82 subsequent frames match all 52 native
+RAM watches. Frame numbers are not counted as RAM fields. Read-only instruction
+snapshots retain the negative-speed and filtered-input physics order. These are
+diagnostics of failed routes, not full-run improvements.
+
+The upper-bound result does not exclude a new collision, object displacement,
+room transition or different entrance state. It does establish that the missing
+3/16 pixel cannot come from another noncolliding steering/facing/stroke timing
+sequence in this defined startup model. In the modeled system, speed cannot
+bootstrap from at most 24 to the cached-25 running branch: both reachable caps
+are at most 24, neutral preserves speed, and skid clears it. R000 already travels
+at that cap after 16748, so a later noncolliding physics-only catch-up has no
+remaining faster-speed branch. Geometry and extra position writers remain
+outside this conclusion.
+
 ## Defined before execution
 
 Parent R000, SHA256
 `66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b`.
-No model search, new emulator input trial, or gain has been executed at this
-definition stage. Root commits this exact finite plan before execution.
+The original definition below was committed at `0270f6d` before execution.
+At that stage no model search, new emulator input trial, or gain had been
+executed. The later initial-tuple assertion correction is recorded separately
+at the end of this document.
 
 E030 tested 101 policies, including only 12 first-stroke times and four sustained
 LR switch times. It did not exhaust arbitrary facing, neutral, filtering or
@@ -13,7 +56,7 @@ stroke histories. This experiment asks the broader horizontal question with a
 finite state model, then checks its calculation against real controller inputs.
 
 R000 starts water control at frame 16719, X 56, speed/force/cached speed 0,
-facing/moving 1, grounded. It first reaches speed 24 at 16748 and retains it
+facing 1 / moving 0, grounded. It first reaches speed 24 at 16748 and retains it
 through 17414. At 17414 its X is 1074.8125, only 3/16 pixel short of the side
 probe's integer X >=1075 gate. Pipe entry is 17415, final control 17589, internal
 axe 17867 and calibrated displayed finish 17868. A real startup lead could
@@ -143,3 +186,31 @@ python3 experiments/E032-water-prefix-bound/validate.py --run local/experiments/
 Bulk outputs remain ignored. Retain compact deterministic bounds, validation,
 source hashes and selected actual FM2s with honest outcomes. A relaxed model
 witness is never labeled a controller movie.
+
+The completed compact catalog is checked without launching emulators:
+
+```sh
+python3 experiments/E032-water-prefix-bound/catalog.py
+python3 experiments/E032-water-prefix-bound/verification.py
+```
+
+[bounds.csv](evidence/bounds.csv) records all 41 exact maxima against R000;
+[maximum-witness.json](evidence/maximum-witness.json) retains the final relaxed
+maximizer. [screening.csv](evidence/screening.csv) has all 17 actual input movies,
+initial-water leads, transition outcomes and terminal RAM hashes.
+[native-model-summary.json](evidence/native-model-summary.json) retains all model,
+validation, control, failed-preflight and source provenance. Selected native
+[checkpoints](evidence/checkpoints.csv), independent
+[verification](evidence/verification.json) and
+[instruction checkpoints](evidence/instruction-checkpoints.csv) retain the
+decisive state. No conditional input trial or record promotion was warranted.
+
+## Initial model preflight correction
+
+The first model launch stopped before expanding any state: its checked initial
+tuple incorrectly expected moving direction 1. The actual recorded 16719 branch
+has moving direction 0, while facing is 1. The source leaves movement direction
+untouched when speed is zero. The assertion and prose were corrected to match
+that original RAM; the start state, frame bounds and inputs were not changed.
+The failed `model-001` output directory is preserved; the completed search uses
+a fresh directory. This is an implementation correction, not a gameplay result.

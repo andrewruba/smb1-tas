@@ -1,0 +1,110 @@
+{
+  "status": "passed",
+  "original_start_replays": 2,
+  "first": 16719,
+  "last": 16760,
+  "after_frame_comparisons": 82,
+  "watched_ram_fields": 52,
+  "full_branch_matching_bytes_per_replay": 2048,
+  "replays": [
+    {
+      "trial_id": "sustained-l",
+      "manifest": {
+        "status": "complete",
+        "movie": "experiments/E032-water-prefix-bound/candidates/sustained-l.fm2",
+        "first": 16719,
+        "last": 16760,
+        "original_start": true,
+        "new_input_trials": 0,
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E032-water-prefix-bound/candidates/sustained-l.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E032-water-prefix-bound/verify.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "hashes": {
+          "movie": "33bed8e2e0ecf4da74d0dff1b93e54e9a8ff39f7ed8968d529094b9dd5e9c845",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "driver": "70b1f6eff1d54597e66fed1d971f684757089434886323a5115dfbdf297c92b2",
+          "worker": "ee291126367fe5bdf21b25d3b2a48f4ec59db362f183065af438726b7cdab756",
+          "game_source": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137"
+        },
+        "outputs": {
+          "trace.csv": "d3ecb8b72ee7f2105cced3e891cc11cdc205ee7621b1139ff32faab7b201b8aa",
+          "hooks.csv": "44287fba5ff7a6cb8b325dcfa715232ada3afb10eae9dd2189ec03a5837c18a0"
+        }
+      },
+      "manifest_sha256": "edaa21ecf726155420e9480ea931fe249a88fe1b635bc797785ec467edbe75f1",
+      "original_start": true,
+      "full_branch_matching_bytes": 2048,
+      "compared_frames": 41,
+      "watched_ram_fields": 52,
+      "frame_counter_excluded_from_ram_fields": true
+    },
+    {
+      "trial_id": "sustained-rda",
+      "manifest": {
+        "status": "complete",
+        "movie": "experiments/E032-water-prefix-bound/candidates/sustained-rda.fm2",
+        "first": 16719,
+        "last": 16760,
+        "original_start": true,
+        "new_input_trials": 0,
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E032-water-prefix-bound/candidates/sustained-rda.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E032-water-prefix-bound/verify.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "hashes": {
+          "movie": "f6b74de8d27b058b2881d6c477ce4b57fd2d4fef3cfc2669a6bed60fe1861d23",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "driver": "70b1f6eff1d54597e66fed1d971f684757089434886323a5115dfbdf297c92b2",
+          "worker": "ee291126367fe5bdf21b25d3b2a48f4ec59db362f183065af438726b7cdab756",
+          "game_source": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137"
+        },
+        "outputs": {
+          "trace.csv": "cc682f76b95fbf5e6f35764568f0c52a9af907475a5e52580beae631bc7d3e4a",
+          "hooks.csv": "8193398fe1785dbf07476dddbeae71f5957ec24bc7c5bec58b540b9ef00173f3"
+        }
+      },
+      "manifest_sha256": "6b3d915362abd0061e513b3dc06e05bce04ab842e6cf95610967c36b50a4d135",
+      "original_start": true,
+      "full_branch_matching_bytes": 2048,
+      "compared_frames": 41,
+      "watched_ram_fields": 52,
+      "frame_counter_excluded_from_ram_fields": true
+    }
+  ],
+  "scope": "Independent diagnostic replay validates selected negative-speed and Down-filtered water histories. No changed movie completion or record gain is claimed."
+}

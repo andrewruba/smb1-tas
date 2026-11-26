@@ -1,0 +1,211 @@
+{
+  "status": "no_gain",
+  "initial_entries": 17,
+  "distinct_movies": 17,
+  "changed_histories": 16,
+  "conditional_entries": 0,
+  "automatic_harness_controls": 2,
+  "unchanged_reobservations": 17,
+  "automatic_observer_controls": 2,
+  "positive_water_x_leads": 0,
+  "changed_axe_completions": 0,
+  "no_axe_by17950": 16,
+  "model": {
+    "status": "complete",
+    "first": 16720,
+    "requested_last": 16760,
+    "completed_last": 16760,
+    "per_frame_state_limit": 200000,
+    "expansion_limit": 20000000,
+    "expanded_transitions": 120897,
+    "raw_transition_evaluations": 156672,
+    "cached_states": 2448,
+    "controller_classes": 16,
+    "relaxed_choices": 64,
+    "maximum_lead_ticks": 0,
+    "model_sha256": "4888d3e6fdc88df165c69b4cca0f3d1310bd30fe53c9ba00acad3ba97ef047a5",
+    "source_trace_sha256": "859d8b98410118c2c94081d01e56212ffd93c9e210da1a50df95cfe4201f78b9",
+    "branch_ram_sha256": "7355ddf56f5644991f09280c9f8ca88b7714afb4a2927736f7c26030cfc03c33",
+    "scope": "Collision-free water horizontal relaxation only; freely selected filter/physics ground states. No geometric or global optimality claim.",
+    "outputs_sha256": {
+      "bounds.csv": "c75a4e54c4ff6c5367dc7c33a8922d189733def3d891d626b27ce83aad14ebce",
+      "witnesses.json": "cefb2d62e8da86460e2c90dede08e04e79226ae8e8339b7e22bbb36d148e44d1"
+    }
+  },
+  "model_validation": {
+    "status": "passed",
+    "model_sha256": "4888d3e6fdc88df165c69b4cca0f3d1310bd30fe53c9ba00acad3ba97ef047a5",
+    "validator_sha256": "0e66984eaa42aef222a785844df1a8f704166c6be2fdde256c831f8ab8b16be7",
+    "run_sha256": "9f0913a77bca9044df8e5a561f48618f9d5dc1ec6bf56801b807c3714f165dcc",
+    "observed_sha256": "b1f521e45f112aa9c519bdd8c02246cae7866e68833ceec0cff377c70e5a1efd",
+    "fields": [
+      "speed",
+      "force",
+      "abs_speed",
+      "facing",
+      "moving",
+      "running_speed",
+      "friction_hi",
+      "friction_lo",
+      "max_left",
+      "max_right",
+      "position_ticks"
+    ],
+    "branch_ram_sha256": "7355ddf56f5644991f09280c9f8ca88b7714afb4a2927736f7c26030cfc03c33",
+    "coverage": {
+      "ground": 362,
+      "low_speed_skid": 130,
+      "swimming": 369,
+      "neutral_direction": 163,
+      "negative_speed": 35,
+      "down_filter": 43
+    },
+    "comparisons": [
+      {
+        "trial_id": "baseline",
+        "compared": 41,
+        "excluded": 0,
+        "movie_sha256": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b"
+      },
+      {
+        "trial_id": "inherited-noop",
+        "compared": 41,
+        "excluded": 0,
+        "movie_sha256": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b"
+      },
+      {
+        "trial_id": "sustained-r",
+        "compared": 39,
+        "excluded": 2,
+        "movie_sha256": "f8a22e83affa08dc3fdd77a837b4d2a4c24f28dde544a4b72375082e5620658d"
+      },
+      {
+        "trial_id": "sustained-lr",
+        "compared": 41,
+        "excluded": 0,
+        "movie_sha256": "ea41ef1551d363b9cab9881bf8bb2962734622e899d157a3856fd5392faa02f5"
+      },
+      {
+        "trial_id": "sustained-l",
+        "compared": 36,
+        "excluded": 5,
+        "movie_sha256": "33bed8e2e0ecf4da74d0dff1b93e54e9a8ff39f7ed8968d529094b9dd5e9c845"
+      },
+      {
+        "trial_id": "sustained-rd",
+        "compared": 41,
+        "excluded": 0,
+        "movie_sha256": "4d9c774fdce89b5be169083bdad720d89e7c75cd81840268be5af4bb7df4d0d6"
+      },
+      {
+        "trial_id": "sustained-rda",
+        "compared": 41,
+        "excluded": 0,
+        "movie_sha256": "f6b74de8d27b058b2881d6c477ce4b57fd2d4fef3cfc2669a6bed60fe1861d23"
+      },
+      {
+        "trial_id": "sustained-b",
+        "compared": 41,
+        "excluded": 0,
+        "movie_sha256": "6c0265c0839a4348c873e53e8c5b3d111e5891f8513a097ee9632bd2a1432659"
+      },
+      {
+        "trial_id": "alternating-a16720",
+        "compared": 41,
+        "excluded": 0,
+        "movie_sha256": "03e0b4a0bcce251cfb25d21657bae46d6fed7bd716c4a4306c5e60a407450e26"
+      },
+      {
+        "trial_id": "alternating-a16742",
+        "compared": 41,
+        "excluded": 0,
+        "movie_sha256": "b5b24659fc5ef23f29a51049fb0a1d5871197dc86c2bf19c02348cf5ea4559d5"
+      },
+      {
+        "trial_id": "gap-stroke-16721",
+        "compared": 41,
+        "excluded": 0,
+        "movie_sha256": "fed3bb0693b8555e24392d1566abfb728074e8200e34287d76904c5a9d8a1252"
+      },
+      {
+        "trial_id": "gap-stroke-16725",
+        "compared": 41,
+        "excluded": 0,
+        "movie_sha256": "af7b7a64e4b0277427087fd553bb8705dac966f66ac4e218e0b80651cd90d55a"
+      },
+      {
+        "trial_id": "gap-stroke-16729",
+        "compared": 41,
+        "excluded": 0,
+        "movie_sha256": "d130d5f6c5ff13d160437ed3dc15eb353cfb717ae3648ef6aeb2e0f5096c438a"
+      },
+      {
+        "trial_id": "gap-stroke-16731",
+        "compared": 41,
+        "excluded": 0,
+        "movie_sha256": "734f86b245899e2ee17414c1f20a519868e8c250563b3dfca3cac7fcec898fc4"
+      },
+      {
+        "trial_id": "gap-stroke-16735",
+        "compared": 41,
+        "excluded": 0,
+        "movie_sha256": "33bf5b5644463feb23d8d8a2f858490ceb687fc3f73a5722c56c4d119e0ed34b"
+      },
+      {
+        "trial_id": "threshold-rd",
+        "compared": 41,
+        "excluded": 0,
+        "movie_sha256": "0fda2747c6feb729007675bed335a3bcb44b5cfdcb52fc5c6f472a09a3bb39fe"
+      },
+      {
+        "trial_id": "threshold-b",
+        "compared": 41,
+        "excluded": 0,
+        "movie_sha256": "10ca0d030163fa3f3a45bd58d8f353214a586c1bf2384f73dcf7783be6477c0d"
+      },
+      {
+        "trial_id": "threshold-neutral",
+        "compared": 41,
+        "excluded": 0,
+        "movie_sha256": "e544a9cab676758ff16d199bf6e9a9626e84b8c727c981f943dbfaae38eac14e"
+      }
+    ],
+    "failures": [],
+    "scope": "Per-frame horizontal update from real pre-frame state and observed jump acceptance; collision/left-clamp frames excluded explicitly. No vertical model claim."
+  },
+  "failed_preflight": {
+    "status": "failed_before_expansion",
+    "expected_moving_direction": 1,
+    "actual_moving_direction": 0,
+    "branch_ram_sha256": "7355ddf56f5644991f09280c9f8ca88b7714afb4a2927736f7c26030cfc03c33",
+    "expanded_transitions": 0,
+    "note": "Initial checked tuple assertion failed; no model bound computed. Corrected to actual original branch RAM; rerun uses fresh directory."
+  },
+  "witness_scope": "Every per-frame maximum has a checked relaxed witness; witnesses are not actual controller movies.",
+  "source_commit": {
+    "commit": "0270f6df3378fc5c5959d18879c70d552a1b60e2",
+    "dirty": true
+  },
+  "tool_hashes": {
+    "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+    "config": "e87fe9ec0eaad1f733fe1bd53c0635a149ae813fa22d04640ec4df319090a9ca",
+    "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+    "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+    "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+  },
+  "provenance": {
+    "experiments/E032-water-prefix-bound/plan.json": "3fa6e05e3c3d712d726020a07c1ce30b787c968a295db90ff4485e426bb2793c",
+    "experiments/E032-water-prefix-bound/generate.py": "def4a04423509d27646144340fd01305cf6962f8661fb9fc4c88da4d6c697546",
+    "experiments/E032-water-prefix-bound/model.py": "4888d3e6fdc88df165c69b4cca0f3d1310bd30fe53c9ba00acad3ba97ef047a5",
+    "experiments/E032-water-prefix-bound/validate.py": "0e66984eaa42aef222a785844df1a8f704166c6be2fdde256c831f8ab8b16be7",
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "local/experiments/E025/fresh-r000-001/columns.csv": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "local/experiments/E032/validation-001/run.json": "9f0913a77bca9044df8e5a561f48618f9d5dc1ec6bf56801b807c3714f165dcc",
+    "local/experiments/E032/validation-observed-001/observation.json": "b1f521e45f112aa9c519bdd8c02246cae7866e68833ceec0cff377c70e5a1efd",
+    "local/experiments/E032/model-002/model.json": "bbf167cbc9cd447c5d061d578cf4f25a87093513b010997f19ddd4c7d430c155",
+    "local/experiments/E032/model-validation-001.json": "afbdbd555346fd29777801cb15045e27109f3465963415c3ad0b66d8f0eaad9c",
+    "local/experiments/E032/model-001/failure.json": "36f5a978a46b31ffeb37a9ba3f7854149f3128739fa3058d455dfd0ab68a2ca8"
+  },
+  "conclusion": "The completed validated collision-free water horizontal relaxation matches R000 every frame through 16760. No changed controller history leads or reaches the axe by 17950. Geometry/global optimality is not claimed."
+}

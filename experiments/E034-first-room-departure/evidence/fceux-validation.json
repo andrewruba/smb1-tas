@@ -1,0 +1,40 @@
+{
+  "status": "complete",
+  "movie": "experiments/E034-first-room-departure/candidates/ground-rb-no-hop.fm2",
+  "first": 15224,
+  "last": 15305,
+  "original_start": true,
+  "new_input_trials": 0,
+  "command": [
+    "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+    "--sound",
+    "0",
+    "--pal",
+    "0",
+    "--newppu",
+    "0",
+    "--no-config",
+    "1",
+    "--playmov",
+    "/Users/andrewruba/code/smb1-tas/experiments/E034-first-room-departure/candidates/ground-rb-no-hop.fm2",
+    "--loadlua",
+    "/Users/andrewruba/code/smb1-tas/experiments/E034-first-room-departure/verify.lua",
+    "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+  ],
+  "settings": {
+    "PAL": 0,
+    "NewPPU": 0
+  },
+  "hashes": {
+    "movie": "d376481266609cb874af07b888d982fb3770c8599c14b0998bf4a9ff2c30a459",
+    "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+    "driver": "61923a8dd731b8d2ecefb443c84b5283521958a8fb67396617e61a5e3e3db0ea",
+    "worker": "49e06b2240152b723ac2e030fcd9a545a5e1d33150c5b55a01ff0aecffe363f7",
+    "game_source": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137"
+  },
+  "outputs": {
+    "trace.csv": "587225b6d2e6efff47c7895bd73cc6868f4e134a656315d46d66683413723a74",
+    "hooks.csv": "c772db73bd54d5928edb23e3a2dc15f893240593ff82c9f355472449b1f6dad7"
+  }
+}
