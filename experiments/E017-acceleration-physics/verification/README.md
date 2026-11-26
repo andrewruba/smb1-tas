@@ -38,3 +38,11 @@ reaches the next room at the unchanged 16354. Avoiding the second ejection gains
 Rebuild this compact evidence with `python3 experiments/E017-acceleration-physics/verification/continuation_archive.py`.
 The ignored original traces are hash-pinned in the report; reproduction requires
 the local ROM and pinned emulator listed in the toolchain.
+
+## Planning timing observation
+
+[Planning timing](planning-timing.json) and [selected frames](planning-timing-checkpoints.csv)
+record an original-start section replay of the existing retimed nine-frame movie.
+No new candidate inputs were searched. The measured timer load misses the useful
+prior tick; four additional local frames are a conditional next-test target,
+not an achieved improvement. Rebuild with `python3 experiments/E017-acceleration-physics/verification/planning_timing_archive.py`.

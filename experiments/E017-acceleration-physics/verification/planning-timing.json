@@ -1,0 +1,111 @@
+{
+  "scope": "Planning observation of retained input movies. Zero new candidate trials. This is not a full-run verification of the retimed variant.",
+  "runs": [
+    {
+      "local_run": "local/experiments/E017/physics-baseline-001",
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/movies/reference/happylee-smb-warps-1715M.fm2",
+        "start_frame": 1,
+        "end_frame": 17868,
+        "hashes": {
+          "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+          "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/movies/reference/happylee-smb-warps-1715M.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "551204508b9b531f15a69e2222653daab85caa1a2b6a32d34d6af648e37aced1",
+        "internal_victory": 17867,
+        "hooks_sha256": "ca1d35ec0c66cce70d42dbd114f91f3306e37881fc01371a4e7a42616bb105f2",
+        "screenshots_sha256": {}
+      },
+      "measured": {
+        "final_warp_pipe_entry": 7723,
+        "screen_timer_load": 7779,
+        "first_screen_timer_decrement": 7788,
+        "world8_1_ready": 7933
+      }
+    },
+    {
+      "local_run": "local/experiments/E017/planning-retimed-timing-001",
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-retimed.fm2",
+        "start_frame": 7700,
+        "end_frame": 7940,
+        "hashes": {
+          "movie": "d813704d3a11cb7390bf602802cd8e031aa4c0f646188796a4c1d7f54eb1215d",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+          "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-retimed.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E017-acceleration-physics/physics/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "f2b0d5df79ed366edd629eeb424f22149e9c7891d19bc9cb1ddb835353551a1c",
+        "internal_victory": null,
+        "hooks_sha256": "81632ef7c4c0df4e10a4d22d6b4cb2a2b4e612b7d82b1b28cc9447af48363991",
+        "screenshots_sha256": {}
+      },
+      "measured": {
+        "final_warp_pipe_entry": 7714,
+        "screen_timer_load": 7770,
+        "first_screen_timer_decrement": 7788,
+        "world8_1_ready": 7933
+      }
+    }
+  ],
+  "source": {
+    "path": "external/smb1-disassembly/src/prg.asm",
+    "sha256": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "timer_order_lines": "117-139",
+    "screen_load_lines": "947-969 and 1210-1220"
+  },
+  "conditional_prediction": {
+    "additional_local_frames": 4,
+    "final_pipe_at_or_before": 7710,
+    "screen_timer_load_at_or_before": 7766,
+    "next_interval_tick": 7767,
+    "predicted_world8_1_ready": 7912,
+    "assumptions": "Same loading path, +56 pipe-to-screen-load latency, timer phase and remaining setup cost. NMI decrements timers before screen logic, so loading on the tick itself is too late. No input-reachable candidate meeting this target has been demonstrated."
+  }
+}

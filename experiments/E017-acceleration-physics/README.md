@@ -54,6 +54,9 @@ Promising follow-ups are earlier 8-4 contact/approach state to supply the missin
 1/16 pixel, and carrying the improved 4-2 recovery through a genuinely earlier
 level boundary. Neither is claimed achievable from these measurements alone.
 
+See the [proposed next tests](NEXT_TESTS.md) for the post-experiment synthesis,
+a new read-only check of the 4-2 timing gate, and bounded follow-up families.
+
 ## Plan before trials
 
 The user asks for a deep search for general acceleration changes: reach running

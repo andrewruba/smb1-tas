@@ -129,3 +129,8 @@ Source anchors in `external/smb1-disassembly/src/prg.asm`: input/update order
 4357–4420; ground/air movement 4735–4802; jump and `X_Physics` 4886–5048;
 skid/friction 5058–5135; horizontal movement 6487–6537; collision ejection
 11547–11589. The pinned build and source hashes are in `toolchain.json`.
+
+The [post-E017 test plan](../experiments/E017-acceleration-physics/NEXT_TESTS.md)
+separates tested bounds from the next landing/input-filter, force-phase and
+return-geometry hypotheses. Its 4-2 timing target is conditional on the observed
+loading path; no earlier frame rule has yet been achieved.
