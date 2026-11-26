@@ -91,3 +91,25 @@ The ordinary R pulse is the corresponding side-switch control. The grid
 records actual placement, first active persistence, terrain landing/death,
 cloud transitions and any ending, without assuming the vine remains attached
 during longer preparations. `placement.py five-two` generates the exact config.
+
+## Placement result and bounded route continuation
+
+The197 placement entries completed. Selected `place-n00-lr.fm2` SHA256
+`8dbdf11a1087c58f64644ea6983e4248659445b46a2fed8aea69cb6e33664770`
+uses the observed persistent placement and reaches the far-side floor at
+frame35672. Ordinary later inputs encounter further enemies/terrain, so
+continue with a defined repair instead of calling a failed inherited suffix
+impossible. The original reference at35472 has comparable worldX but
+not identical speed/height/player state; this is a candidate transfer, not
+a claim of synchronized state.
+
+Commit `continuation.py five-two` before execution: branch35672/end37500,
+copy controller1 reference rows relative to source anchor35472. Offsets-8..8 give17 suffixes plusnoop=18 entries.
+Cumulative547. Score real next-level readiness/ending, with
+original reset/controller2 preserved. All bulk inputs stay local.
+
+Also commit the higher release control: same placementparent/branch35631,
+horizon36150, same neutral/Left/neutral preparation, then Up18/20/24/32/48/64
+and R/LR/LRUD pulse followed byRight+B.18 variants+noop=19; cumulative566
+including plannedcontinuation. This deliberately tests engine1/cloud ascent
+above the active-placement height range, separately from an ending.

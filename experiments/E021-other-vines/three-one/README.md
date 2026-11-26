@@ -99,3 +99,22 @@ The ordinary R pulse is the corresponding side-switch control. The grid
 records actual placement, first active persistence, terrain landing/death,
 cloud transitions and any ending, without assuming the vine remains attached
 during longer preparations. `placement.py three-one` generates the exact config.
+
+## Placement result and bounded route continuation
+
+The197 placement entries completed. Selected `place-n00-ldr.fm2` SHA256
+`2cb86e1a8c7988c9f20cfb8fcb362d4824de8dba588efd62b288b817ac1ea74b`
+uses the observed persistent placement and reaches the far-side floor at
+frame18665. Ordinary later inputs encounter further enemies/terrain, so
+continue with a defined repair instead of calling a failed inherited suffix
+impossible. The original reference at18199 has comparable worldX but
+not identical speed/height/player state; this is a candidate transfer, not
+a claim of synchronized state.
+
+Commit `continuation.py three-one` before execution: branch18665/end20100,
+copy controller1 reference rows relative to source anchor18199. Offsets-4..4 give9 plain suffixes; each also has a fresh Right+B+A
+jump after0/2/4 Right+B frames, held16/24/40, then resumes that copied suffix:
+81 jump variants plus9 plain andnoop=91 entries. The selected setup is small
+Mario after ordinary enemy damage in its long controller prefix.
+Cumulative569. Score real next-level readiness/ending, with
+original reset/controller2 preserved. All bulk inputs stay local.
