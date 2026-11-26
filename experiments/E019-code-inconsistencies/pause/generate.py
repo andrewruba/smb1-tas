@@ -13,8 +13,8 @@ def edits(rows):
  return out
 def generate(family):
  _,_,_,inputs=h.read_movie(ROOT/'movies/reference/happylee-smb-warps-1715M.fm2')
- pairs=[(12210,d) for d in (45,46,64)] if family=='pilot' else [(p,d) for p in (12080,12190) for d in range(45,173)]
- end=12600
+ pairs=([(12210,d) for d in (45,46,64)] if family=='pilot' else ([(12190,32767)] if family=='cycle' else [(p,d) for p in (12080,12190) for d in range(45,173)]))
+ end=44960 if family=='cycle' else 12600
  trials=[dict(id='noop',edits=[])]
  for p,d in pairs:
   # Pause row p contributes no gameplay; unpause row p+d consumes original row p.
@@ -23,4 +23,4 @@ def generate(family):
   trials.append(dict(id=f'p{p}-d{d}',edits=edits(rows)))
  return dict(branch_frame=min(p for p,d in pairs)-1,end_frame=end,trials=trials)
 if __name__=='__main__':
- p=argparse.ArgumentParser();p.add_argument('family',choices=['pilot','grid']);p.add_argument('out',type=Path);a=p.parse_args();a.out.parent.mkdir(parents=True,exist_ok=True);a.out.write_text(json.dumps(generate(a.family),indent=2)+'\n')
+ p=argparse.ArgumentParser();p.add_argument('family',choices=['pilot','grid','cycle']);p.add_argument('out',type=Path);a=p.parse_args();a.out.parent.mkdir(parents=True,exist_ok=True);a.out.write_text(json.dumps(generate(a.family),indent=2)+'\n')
