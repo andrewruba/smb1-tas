@@ -1,6 +1,33 @@
 # Next TAS research plan
 
-## Latest discovery pass: E026–E029
+## Latest directed pass: E030–E031
+
+[E030 underwater acceleration](../experiments/E030-underwater-acceleration/README.md)
+tested101 first-stroke, facing and input-filter entries through the axe horizon.
+None produced a positive same-frame horizontal lead in the observed normal water
+segment. Three changed movies tie the native axe time; one was independently
+replayed through the full ending in pinned FCEUX and visually checked at the
+17,868 displayed-frame endpoint. Moving the first stroke one frame earlier
+causes an earlier floor landing and a1/16-pixel loss, not an acceleration gain.
+The baseline already reaches speed24 on16748 and holds it through17414.
+
+[E031 position/camera discovery](../experiments/E031-position-camera-discovery/README.md)
+tested44 spring-contact entries. A real spring contact produces12 frames with
+stationary MarioX and18 pixels of camera advance; the movement routine returns
+the spring phase as scroll displacement. Original-start FCEUX confirms the
+mechanism. Ordinary baseline movement covers30 pixels in those same12 frames,
+so this effect does not put either Mario or the camera ahead of the baseline.
+The changed spring routes do not reach8-3 by13250 with their inherited suffixes.
+
+These145 entries include controls and repeated histories; diagnostic replays
+are counted separately. No record was promoted. Retain the complete selected
+movies and the spring effect for different geometry or a demonstrated loader
+payoff. A broader water-start grid needs a different reachable starting state or
+movement mechanism; earlier A alone does not bypass the swimming skid logic.
+No conditional expansion is justified solely by the camera moving while Mario
+is stationary or by a changed vertical phase with no surviving route lead.
+
+## Previous discovery pass: E026–E029
 
 The broad controller-only pass tested **1,123 explicit entries** across four
 experiments:407 collision,286 object,250 transition and180 projectile entries.

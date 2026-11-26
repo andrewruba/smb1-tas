@@ -1,0 +1,1192 @@
+{
+  "experiment": "E031",
+  "status": "no_gain",
+  "explicit_entries": 44,
+  "distinct_movies": 43,
+  "changed_movies": 42,
+  "parent_input_entries": 2,
+  "spring_entries": 29,
+  "changed_no_spring_ties": 2,
+  "automatic_harness_controls": 2,
+  "unchanged_observer_entries": 44,
+  "automatic_observer_controls": 2,
+  "original_start_fceux_replays": 1,
+  "matched_full_ram_frames": 176,
+  "matched_bytes_per_frame": 2048,
+  "measured_effect": {
+    "frozen_x": 693.0625,
+    "first": 11257,
+    "last": 11269,
+    "stationary_frames": 12,
+    "camera_gain": 18,
+    "baseline_x_gain_same_frames": 30,
+    "baseline_camera_gain_same_frames": 30
+  },
+  "source_sha256": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+  "provenance": {
+    "harness": {
+      "status": "complete",
+      "started_at": "2026-11-26T13:02:33.421871+00:00",
+      "input_policy": "unrestricted_opposite_directions_allowed",
+      "hashes_sha256": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "c733320e06e875f285ae29471499a96b31f53bed1a6d33e197a7fbd9597d2627",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "source": {
+        "commit": "94e080559752723bcf32afd2d305f8b32750d4a5",
+        "dirty": true
+      },
+      "config": {
+        "branch_frame": 11245,
+        "end_frame": 13250,
+        "trials": [
+          {
+            "id": "inherited-noop",
+            "edits": []
+          },
+          {
+            "id": "no-jump",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 7,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11253,
+                "length": 13,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11247-h1",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 1,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11247,
+                "length": 1,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11248,
+                "length": 5,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11253,
+                "length": 13,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11247-h2",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 1,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11247,
+                "length": 2,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11249,
+                "length": 4,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11253,
+                "length": 13,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11247-h3",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 1,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11247,
+                "length": 3,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11250,
+                "length": 3,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11253,
+                "length": 13,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11247-h4",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 1,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11247,
+                "length": 4,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11251,
+                "length": 2,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11253,
+                "length": 13,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11247-h5",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 1,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11247,
+                "length": 5,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11252,
+                "length": 1,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11253,
+                "length": 13,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11247-h6",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 1,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11247,
+                "length": 6,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11253,
+                "length": 13,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11248-h1",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 2,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11248,
+                "length": 1,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11249,
+                "length": 4,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11253,
+                "length": 13,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11248-h2",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 2,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11248,
+                "length": 2,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11250,
+                "length": 3,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11253,
+                "length": 13,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11248-h3",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 2,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11248,
+                "length": 3,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11251,
+                "length": 2,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11253,
+                "length": 13,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11248-h4",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 2,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11248,
+                "length": 4,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11252,
+                "length": 1,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11253,
+                "length": 13,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11248-h5",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 2,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11248,
+                "length": 5,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11253,
+                "length": 13,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11248-h6",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 2,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11248,
+                "length": 5,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11253,
+                "length": 1,
+                "buttons": ".......A"
+              },
+              {
+                "frame": 11254,
+                "length": 12,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11249-h1",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 3,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11249,
+                "length": 1,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11250,
+                "length": 3,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11253,
+                "length": 13,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11249-h2",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 3,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11249,
+                "length": 2,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11251,
+                "length": 2,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11253,
+                "length": 13,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11249-h3",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 3,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11249,
+                "length": 3,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11252,
+                "length": 1,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11253,
+                "length": 13,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11249-h4",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 3,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11249,
+                "length": 4,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11253,
+                "length": 13,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11249-h5",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 3,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11249,
+                "length": 4,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11253,
+                "length": 1,
+                "buttons": ".......A"
+              },
+              {
+                "frame": 11254,
+                "length": 12,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11249-h6",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 3,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11249,
+                "length": 4,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11253,
+                "length": 2,
+                "buttons": ".......A"
+              },
+              {
+                "frame": 11255,
+                "length": 11,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11250-h1",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 4,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11250,
+                "length": 1,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11251,
+                "length": 2,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11253,
+                "length": 13,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11250-h2",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 4,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11250,
+                "length": 2,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11252,
+                "length": 1,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11253,
+                "length": 13,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11250-h3",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 4,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11250,
+                "length": 3,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11253,
+                "length": 13,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11250-h4",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 4,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11250,
+                "length": 3,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11253,
+                "length": 1,
+                "buttons": ".......A"
+              },
+              {
+                "frame": 11254,
+                "length": 12,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11250-h5",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 4,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11250,
+                "length": 3,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11253,
+                "length": 2,
+                "buttons": ".......A"
+              },
+              {
+                "frame": 11255,
+                "length": 11,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11250-h6",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 4,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11250,
+                "length": 3,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11253,
+                "length": 3,
+                "buttons": ".......A"
+              },
+              {
+                "frame": 11256,
+                "length": 10,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11251-h1",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 5,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11251,
+                "length": 1,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11252,
+                "length": 1,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11253,
+                "length": 13,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11251-h2",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 5,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11251,
+                "length": 2,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11253,
+                "length": 13,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11251-h3",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 5,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11251,
+                "length": 2,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11253,
+                "length": 1,
+                "buttons": ".......A"
+              },
+              {
+                "frame": 11254,
+                "length": 12,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11251-h4",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 5,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11251,
+                "length": 2,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11253,
+                "length": 2,
+                "buttons": ".......A"
+              },
+              {
+                "frame": 11255,
+                "length": 11,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11251-h5",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 5,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11251,
+                "length": 2,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11253,
+                "length": 3,
+                "buttons": ".......A"
+              },
+              {
+                "frame": 11256,
+                "length": 10,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11251-h6",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 5,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11251,
+                "length": 2,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11253,
+                "length": 4,
+                "buttons": ".......A"
+              },
+              {
+                "frame": 11257,
+                "length": 9,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11252-h1",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 6,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11252,
+                "length": 1,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11253,
+                "length": 13,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11252-h2",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 6,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11252,
+                "length": 1,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11253,
+                "length": 1,
+                "buttons": ".......A"
+              },
+              {
+                "frame": 11254,
+                "length": 12,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11252-h3",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 6,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11252,
+                "length": 1,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11253,
+                "length": 2,
+                "buttons": ".......A"
+              },
+              {
+                "frame": 11255,
+                "length": 11,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11252-h4",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 6,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11252,
+                "length": 1,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11253,
+                "length": 3,
+                "buttons": ".......A"
+              },
+              {
+                "frame": 11256,
+                "length": 10,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11252-h5",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 6,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11252,
+                "length": 1,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11253,
+                "length": 4,
+                "buttons": ".......A"
+              },
+              {
+                "frame": 11257,
+                "length": 9,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11252-h6",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 6,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11252,
+                "length": 1,
+                "buttons": "R......A"
+              },
+              {
+                "frame": 11253,
+                "length": 5,
+                "buttons": ".......A"
+              },
+              {
+                "frame": 11258,
+                "length": 8,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11253-h1",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 7,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11253,
+                "length": 1,
+                "buttons": ".......A"
+              },
+              {
+                "frame": 11254,
+                "length": 12,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11253-h2",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 7,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11253,
+                "length": 2,
+                "buttons": ".......A"
+              },
+              {
+                "frame": 11255,
+                "length": 11,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11253-h3",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 7,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11253,
+                "length": 3,
+                "buttons": ".......A"
+              },
+              {
+                "frame": 11256,
+                "length": 10,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11253-h4",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 7,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11253,
+                "length": 4,
+                "buttons": ".......A"
+              },
+              {
+                "frame": 11257,
+                "length": 9,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11253-h5",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 7,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11253,
+                "length": 5,
+                "buttons": ".......A"
+              },
+              {
+                "frame": 11258,
+                "length": 8,
+                "buttons": "........"
+              }
+            ]
+          },
+          {
+            "id": "jump-11253-h6",
+            "edits": [
+              {
+                "frame": 11246,
+                "length": 7,
+                "buttons": "R......."
+              },
+              {
+                "frame": 11253,
+                "length": 6,
+                "buttons": ".......A"
+              },
+              {
+                "frame": 11259,
+                "length": 7,
+                "buttons": "........"
+              }
+            ]
+          }
+        ],
+        "target": {
+          "0x075f": 7,
+          "0x075c": 2,
+          "0x0770": 1,
+          "0x0772": 3,
+          "0x000e": 8,
+          "0x074e": 1,
+          "0x006d": 0
+        }
+      },
+      "movie": "/Users/andrewruba/code/smb1-tas/movies/reference/happylee-smb-warps-1715M.fm2",
+      "rom": "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes",
+      "runner": "/Users/andrewruba/code/smb1-tas/external/nesl/build/nesl",
+      "note": "Uncalibrated headless observations and candidates, not verified timing improvements.",
+      "candidate_sha256": {
+        "inherited-noop.fm2": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "jump-11247-h1.fm2": "1b4eea2a3e7fa3176bb2b5c7fc5c0c6bf42b41f3ef03ebccd46ae9c14a81841a",
+        "jump-11247-h2.fm2": "3c82ce7204e49cb42c31df33343374830614d5a0239aa924ecae1025ee4a1d42",
+        "jump-11247-h3.fm2": "df08c9b7639c68b5e5bd86fbd4b4ec6867746e007b448faa9fc02de1fca7fb0d",
+        "jump-11247-h4.fm2": "7a61dbf82b2faaba6781ba2cca8dc79c713fa3e8572a0c210ac41593b0616321",
+        "jump-11247-h5.fm2": "c20a333abc98c45471e8ca1c8f8cf24847744f23f83c74601a3849c0f3781cb1",
+        "jump-11247-h6.fm2": "bb2540998f314c74e2956ef9125675961823456dae78a76e0a59813122de9b95",
+        "jump-11248-h1.fm2": "499147c5fa72841012248efebb418e042abf43d8147fe41597f4a15e5823bc10",
+        "jump-11248-h2.fm2": "748ce897f0a28d76182b15d8ce7e52dffaa5b84c6798e91d2402adba944ca2e8",
+        "jump-11248-h3.fm2": "fbe5a87fe980a82c67d7ca988a96b5b81dd69e3fd8b5bc7ed94307543e7507d8",
+        "jump-11248-h4.fm2": "02a573d8bd7eea2ade51a9f0ba9bae11f521cb1caa8013a586a625a7e5d984f7",
+        "jump-11248-h5.fm2": "5fa3834b7549fcf4691f877c21ac303858198f63f16976db196a296d8a02a088",
+        "jump-11248-h6.fm2": "f5c9911f1bb53a6d7cbfead64cb1c7455b3bcce954500acd0ea4583c068b2f22",
+        "jump-11249-h1.fm2": "8031a2d3fb02fbf17940dae93afecee91534a463024f472dd8158dcd02d09da3",
+        "jump-11249-h2.fm2": "1b9d9b6237509412ccdf9a8674bd04e3b1d88b90537253798e7b58cbb2b39b8e",
+        "jump-11249-h3.fm2": "6e5e54b9e83dd38671f20951f9eeec2104475b55fee223107628dfd7b03cf6ad",
+        "jump-11249-h4.fm2": "b385d350ffe7afb4db7f95c19ce0698d49b52f8db3b15d2d86cf1158c535d870",
+        "jump-11249-h5.fm2": "6d6722355151518ac36266e4f9a427ae793cc3f07de4be0d9b48719dc099fdc5",
+        "jump-11249-h6.fm2": "6dc1cc4509d5b626547877888576554aee1f356662e35c8d7d00dc899ea6fb36",
+        "jump-11250-h1.fm2": "4fc7c4cb1ffe37885dfee2065065210c5b2963f875012bd60a47742fec51078a",
+        "jump-11250-h2.fm2": "e8aafe70991c89c6a9e48da408b789193da64745ed8d67d9594b591cc837a7b2",
+        "jump-11250-h3.fm2": "669e8adca52cd919f8d3921d8125ca58bf1605b87a3924034113ecc5786fd9cf",
+        "jump-11250-h4.fm2": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "jump-11250-h5.fm2": "46dc49e98eff4f865c2312e9c316a6925c7892fcb172a5763b14f54db62f6181",
+        "jump-11250-h6.fm2": "af1e2693513b43a2386769168b3fddf41027fbc5867e15da7ec7e4c24dea1879",
+        "jump-11251-h1.fm2": "4bcdf045975731e3381690685550c9294bf69c4c8be0703abf551066574a849f",
+        "jump-11251-h2.fm2": "7ed94e3aec677c743fa39b9cdb2a21fe4473ea04ce50224dfd6d21aa509178b7",
+        "jump-11251-h3.fm2": "3d1b87055f8b54dcb3c34b5e5ae694c8ee4f427f8cb995e28e6c4033eba24850",
+        "jump-11251-h4.fm2": "52a3d4b218c6036ccb19f304b0981040edda2fd50c95b046806cea395ff7b0d9",
+        "jump-11251-h5.fm2": "91ca2039d99d9613dd83d1944601c0068dc34ccc5beea27074a825cef35abea3",
+        "jump-11251-h6.fm2": "961ddb524e1b0f5cc4bc1cf3f6dfbcf6feed4e2299e5e4e38477cf225bf2490e",
+        "jump-11252-h1.fm2": "325c2a6a42d86efc45af9b6740c4022065c484bd715936648fb54f95b1cbad97",
+        "jump-11252-h2.fm2": "ac109136c72b5ba8ed4836846e88ed1792cfe66a5aabf5af980d1867cbb73df3",
+        "jump-11252-h3.fm2": "db870673890f20830c4202a9c554635cd7d1b59b67c25985aac4c6ce4f840e43",
+        "jump-11252-h4.fm2": "5987da9a1fb47bdfad83ec2119820872ae18f35fc7613f6a7c86a732c348fac2",
+        "jump-11252-h5.fm2": "29964405545b752bcbaf76dc010022b5e5d24d447fd05315198a274a16217187",
+        "jump-11252-h6.fm2": "ed1b75961f26b3c4054c8e0145a61e07d8fe47b35ce9982d4ea9a85a67209a58",
+        "jump-11253-h1.fm2": "98643a54f60eabf095ed60392d8f268f90b4ca48b8193b4f89c64c4a076d0682",
+        "jump-11253-h2.fm2": "581103619dd2d0e87ebf0f9dcd759d439d116d5785504f779461ead87b8e7c64",
+        "jump-11253-h3.fm2": "b20d18b7b75dc4cbbf753187398f7a8da6ac9fe6d9f1331239052784c03e5709",
+        "jump-11253-h4.fm2": "8189b85770d3b757fae349d02740414586ae8563b0037b013ad13dc873b5ad91",
+        "jump-11253-h5.fm2": "be6e06493a8903da53b69d91c5d9c428777d5d0ae2e75ea91e55ee17ea5b7cfc",
+        "jump-11253-h6.fm2": "1195db0a45b9439b363fe7e30e71b3a4af03443ccad78edc99958f7046d2333d",
+        "no-jump.fm2": "5ee86816f9a48af0564f54c776e71e292acf4d95c1b26555f0ae572f3b2df91f"
+      },
+      "finished_at": "2026-11-26T13:02:36.781826+00:00",
+      "wall_seconds": 3.307113
+    },
+    "observer": {
+      "status": "complete",
+      "source_run": "/Users/andrewruba/code/smb1-tas/local/experiments/E031/spring-contact-001",
+      "source_run_sha256": "60bb5d21077fc95d1364c78fec8e9a00183876fb925b5caf28dca0b865eab8f8",
+      "job_sha256": "2646092818b0d93c8ae9831350dde6ddd13001da6bedb8acfbf656b00f4f4a4f",
+      "driver_sha256": "ad298908d749d8f69b0724317755b76adc11dcf89f5efdec1db2f3bf8a6a9e9e",
+      "worker_sha256": "d58871205d76b731c68dd532694b98a3f4b78ceafdd6435792c602ecbbbd2627",
+      "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+      "branch_frame": 11245,
+      "end_frame": 13250,
+      "explicit_reobservations": 44,
+      "new_input_trials": 0,
+      "automatic_controls": 2,
+      "outputs_sha256": {
+        "summary.csv": "2c08710121e93faaa373d599c01b12d60a65056773741ecd185d13040e9a2f1d",
+        "ram-window.csv": "0700dc0354d2251040d9a34a064f216adeb0cd42b4963b2c30978ad685aa02fd",
+        "terminal.csv": "855515401db51ffdcac95cc6f86704ce3790ffbb0e87ccdb63175451a3d2e6b9",
+        "checkpoints.csv": "63154a71aa57674c3bd48638e36f700bfb0eb53320fd45a185d60249b4cc1d29"
+      },
+      "branch_ram_sha256": "ed976d49bf717c9bb54a866e48207adf95d7a8f161041ed33ea3090d424270e8",
+      "note": "Exact completed inputs and original horizons; no game-memory writes; full savestate restoration plus baseline trace/RAM repeat."
+    },
+    "verification": {
+      "status": "complete",
+      "movie": "experiments/E031-position-camera-discovery/candidates/spring-camera.fm2",
+      "first": 11245,
+      "last": 11420,
+      "original_start": true,
+      "new_input_trials": 0,
+      "command": [
+        "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+        "--sound",
+        "0",
+        "--pal",
+        "0",
+        "--newppu",
+        "0",
+        "--no-config",
+        "1",
+        "--playmov",
+        "/Users/andrewruba/code/smb1-tas/experiments/E031-position-camera-discovery/candidates/spring-camera.fm2",
+        "--loadlua",
+        "/Users/andrewruba/code/smb1-tas/experiments/E031-position-camera-discovery/verify.lua",
+        "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+      ],
+      "settings": {
+        "PAL": 0,
+        "NewPPU": 0
+      },
+      "hashes": {
+        "movie": "1b4eea2a3e7fa3176bb2b5c7fc5c0c6bf42b41f3ef03ebccd46ae9c14a81841a",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "driver": "852fe4253abf86c6c41ec6f30365405fc7e396425a858c1af3d58cfc859d5316",
+        "worker": "b7425454170bb6faf061c2db9c0bb9ea2fb2e37457d9ac304d91c0d5da3aea2b",
+        "game_source": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137"
+      },
+      "outputs": {
+        "trace.csv": "6593483f5fdd7a8b2e2441afd13304d6ee2837a5f60b6c34005733917d233256",
+        "hooks.csv": "2bd2e4cc9cc088b8d886a76026e9561d09f982f60a6333c3813db8458bcea466"
+      }
+    }
+  },
+  "refs_sha256": {
+    "experiments/E031-position-camera-discovery/plan.json": "e5b33d31129ecda31701c655622a9ea055a267486e4e2b220313a2bb0f749191",
+    "experiments/E031-position-camera-discovery/selected.json": "e80f46d422165d515af41a7b5e5e52dec77d5a27c34509a03cf8087ffa52428a",
+    "local/experiments/E031/spring-contact-001/run.json": "60bb5d21077fc95d1364c78fec8e9a00183876fb925b5caf28dca0b865eab8f8",
+    "local/experiments/E031/spring-observed-001/observation.json": "be7f00d9156aeb40b07e0f343789cee0ac8bc9f5c9561f77b98d336b2c4c7692",
+    "local/experiments/E031/fceux-spring-001/validation.json": "60cb333c1a05b4203dc94c03806246c638d5db0d795a8cf64be8a1473499b869",
+    "experiments/E031-position-camera-discovery/catalog.py": "ae11cc8bc852e220d4a5f59dfbc18f5bbc3923b1c1ed70f6446a0e275f07b2ac"
+  },
+  "interpretation": "Stationary-X camera movement confirmed; no earlier8-3. Frozen movement costs30px relative to R000, with only18px scrolling. No affordable route/loader payoff observed; conditional allocation unused."
+}

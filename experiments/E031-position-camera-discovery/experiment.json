@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "E031",
   "title": "Discover camera movement during jumpspring compression",
-  "status": "planned",
+  "status": "no_gain",
   "baseline_record": "R000",
   "created_at": "2026-11-26",
-  "summary": "Source/geometry audit identifies an untested jumpspring early return that may supply camera displacement while playerX is frozen. Define44 controller-only contact trials at8-2 X704; score actual8-3 readiness and setup cost. No new emulator result yet.",
+  "summary": "44 controller-only entries produced 29 spring contacts. Selected contact advances the camera 18px during 12 frozen-X frames; R000 advances Mario and camera 30px in that interval. Original-start FCEUX matches all 2048 RAM bytes on 176 frames and confirms spring phases 1–4 return as scroll displacement. No spring policy reaches 8-3 within the inherited horizon; two changed non-spring policies tie. Mechanism retained, no affordable route payoff or conditional expansion, no record.",
   "record_ids": []
 }

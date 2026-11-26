@@ -1,12 +1,74 @@
 # E031 — Position and camera updates outside ordinary movement
 
+## Completed result: camera movement, no route gain
+
+**A controller-reachable spring contact advances the camera while Mario's world
+X stays fixed.** In selected trial `jump-11247-h1`, Mario remains at X693.0625
+for 12 movement frames (11258–11269), while the camera advances 18 pixels.
+During the same interval R000 advances both Mario and the camera by 30 pixels.
+The effect therefore loses 30 pixels of player progress and 12 pixels of camera
+progress relative to R000. It does not load the next geometry earlier.
+
+The exact 44-entry family ran after definition commit `94e0805` and root GO.
+It contains 43 distinct complete movies, 42 changed movies, and two entries
+that reproduce R000. Of 29 spring-contact entries, none reaches correct 8-3
+readiness by the original horizon 13250; their inherited continuation later
+enters death. Two changed policies that avoid the spring (`jump-11247-h6` and
+`jump-11249-h5`) tie R000's 8-3 readiness at 13122. The two parent-input entries
+also tie. There is no section improvement and no promoted record.
+
+The selected spring movie was independently replayed from its original start
+in pinned FCEUX. **All 2,048 RAM bytes match native observation on all 176 frames
+11245–11420.** CPU hooks confirm 12 horizontal-return/scroll-entry pairs: spring
+phases 1–4 return in A from `MovePlayerHorizontally`, then become
+`Player_X_Scroll`. The camera follows this value despite frozen world X.
+Below relative X112, scroll normally subtracts one from values of two or more,
+which explains why the observed camera gain is not the sum of all phase values.
+The FCEUX replay verifies this mechanism window; it is not a successful full-run
+finish or independent verification of every family member.
+
+This gate is closed with status `no_gain`. A source follow-up found no concrete
+affordable way in this setup to prolong the effect while preserving progress;
+the details and limits are in [SOURCE_AUDIT.md](SOURCE_AUDIT.md). The conditional
+allocation was not used. The mechanism and exact replay remain available if
+future geometry supplies a specific benefit. No global impossibility is claimed.
+
+## Evidence and reproduction
+
+- [Complete selected movie](candidates/spring-camera.fm2) and
+  [selection provenance](selected.json).
+- [Summary and pinned provenance](evidence/summary.json),
+  [all 44 results](evidence/screening.csv),
+  [FCEUX state checkpoints](evidence/checkpoints.csv), and
+  [decisive instruction observations](evidence/instruction.csv).
+- [Local media manifest](media.json): captures 11248–11315 from the verified
+  replay, rendered at 15 fps and integer 3× scale. This is approximately 4× slow
+  motion, not real-time playback. The MP4 stays under ignored
+  `local/experiments/E031/spring-camera-slow.mp4`.
+
+The shared harness adds two automatic controls. The diagnostic observer repeats
+the 44 already completed entries plus two automatic controls without changing
+inputs or horizons. Complete watched-state sequences and terminal RAM reproduce
+after full restoration. One original-start FCEUX replay adds no input entries.
+The experiment-local observer was needed for spring controls, instruction-level
+diagnosis and bounded full-RAM comparison that the standard harness does not
+record; shared tools are unchanged.
+
+The following commands check the frozen definition and compact evidence without
+running gameplay:
+
+```sh
+python3 experiments/E031-position-camera-discovery/generate.py
+python3 experiments/E031-position-camera-discovery/catalog.py
+```
+
 ## Pretrial scope
 
 User-authorized discovery arm alongside E030 underwater acceleration. All
 gameplay interventions are controller inputs, including opposing directions.
 Root owns commits, generated history and serialized original-start FCEUX runs.
 No ROM, RAM or register writes; no shared tool changes. R000 remains the
-17,868-frame benchmark. This file defines a finite first gate, not a result.
+17,868-frame benchmark. The following sections retain the finite pretrial plan.
 
 Initial ceiling128 explicit entries; conditional ceiling256 only after an
 observed useful state and a separately defined, committed continuation. Controls,
@@ -82,12 +144,18 @@ earlier correct section is pursued to the calibrated finish and original-start
 FCEUX verification before promotion.
 
 Bulk files remain under ignored `local/experiments/E031/`. Selected movies,
-compact evidence and bounded negative results belong here. No trial has run yet.
+compact evidence and bounded negative results belong here.
 
-After root commit and GO:
+Commands used after root commit and GO:
 
 ```sh
 python3 experiments/E031-position-camera-discovery/generate.py
 python3 scripts/try_inputs.py --config experiments/E031-position-camera-discovery/spring-contact.json --out local/experiments/E031/spring-contact-001 --timeout 180
 python3 experiments/E031-position-camera-discovery/observe.py --run local/experiments/E031/spring-contact-001 --out local/experiments/E031/spring-observed-001
+```
+
+Root then ran the unchanged selected movie from its original start:
+
+```sh
+python3 experiments/E031-position-camera-discovery/verify.py --movie experiments/E031-position-camera-discovery/candidates/spring-camera.fm2 --out local/experiments/E031/fceux-spring-001 --start 11245 --end 11420 --capture
 ```

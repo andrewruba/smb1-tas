@@ -48,3 +48,47 @@ collision or rendering changes, record those separately. The first pilot uses
 the full8-3 target horizon, and any later repair must have a measured reason.
 The purpose is to identify a real controller-reachable interaction and test its
 route consequence, not assume the effect is globally new or useful.
+
+## Posttrial lifetime and pause follow-up
+
+The selected contact confirms the early-return mechanism, but does not identify
+a reachable way to keep its handler inactive while useful scrolling continues.
+This follow-up is a bounded source audit, with no new controller trials.
+
+- **Ordinary pause:** NMI lines 186–190 skip the operation-mode execution tree
+  while paused. This stops both spring handling and normal gameplay scrolling.
+- **Timer-control freeze:** `JumpspringHandler` 5519–5568 skips the bounce/motion
+  body when `TimerControl` is nonzero, but still executes its draw, offscreen and
+  timer tail. NMI 122–139 also stops frame/interval timer decrements while this
+  control remains nonzero. Thus freezing the bounce does not let its phase timer
+  run freely. If the timer is already zero, the tail can increment the phase
+  once and set the timer to four; it then stays there until timers resume.
+  `PlayerInjuryBlink` 4562–4568 can run player control during part of the injury
+  freeze, but that is a conditional code path, not a demonstrated small-Mario
+  setup here. It still supplies no bypass of the relative-position scroll gate.
+- **Active-object dispatch:** `EnemiesAndLoopsCore` 6727–6733 dispatches active
+  ordinary slots, and `RunEnemyObjectsCore` 8037–8084 dispatches ID `$32` to the
+  spring handler. Merely being visually offscreen does not skip that handler.
+- **Object lifetime:** `OffscreenBoundsCheck` 10169–10216 erases objects far to
+  the left, but explicitly preserves springs far to the right. `ScrollHandler`
+  4165–4189 stops camera advance when saved player-relative X is below 80;
+  `RenderPlayerSub` 13893–13896 refreshes that saved position. For the selected
+  spring at X704 and stationary Mario at X693.0625, this cap leaves the spring
+  roughly 90 pixels right of the camera's left edge, far from its left erase
+  boundary. The observed 18-pixel advance only reaches camera X599.
+- **Erasure and replacement:** `EraseEnemyObject` 8208–8218 does not clear the
+  global spring phase, so disappearance during compression is a conditional
+  source concern worth retaining. The current spring occupies slot 2;
+  `FindEmptyEnemySlot` 3472–3483 searches for empty slots, while `SetupPowerUp`
+  6050–6066 writes slot 5. Neither gives this observed spring an affordable
+  replacement path. Area initialization 2135–2143 clears the phase along with
+  the corresponding low RAM, so an ordinary area transition does not preserve
+  it. No different allocation or erasure setup has been demonstrated here.
+
+Even if a future setup could hold the phase without its handler, fixed player X
+still consumes the approximately 32-pixel margin between the normal relative
+position near 112 and the scroll gate near 80. A useful continuation would need
+measured player movement, a changed gate, or a specific loading/collision payoff.
+The present 44 entries supply none. This closes this finite geometry gate and
+does not claim every possible spring, injury or object-lifetime interaction is
+impossible.

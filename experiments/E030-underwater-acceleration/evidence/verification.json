@@ -1,0 +1,125 @@
+{
+  "selected_movie": "candidates/early-stroke-tie.fm2",
+  "movie_sha256": "dac76d6c309cb0460948b1a37cbe56c2d4a6a3546d60226f97156a4ad17d0524",
+  "original_start_replays": 2,
+  "diagnostic_frame_window": [
+    16719,
+    16820
+  ],
+  "branch_full_ram_matching_bytes": 2048,
+  "after_frame_matches": 101,
+  "watched_ram_fields": 52,
+  "frame_counter_excluded_from_ram_field_count": true,
+  "diagnostic_manifest": {
+    "status": "complete",
+    "movie": "experiments/E030-underwater-acceleration/candidates/early-stroke-tie.fm2",
+    "first": 16719,
+    "last": 16820,
+    "original_start": true,
+    "new_input_trials": 0,
+    "command": [
+      "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+      "--sound",
+      "0",
+      "--pal",
+      "0",
+      "--newppu",
+      "0",
+      "--no-config",
+      "1",
+      "--playmov",
+      "/Users/andrewruba/code/smb1-tas/experiments/E030-underwater-acceleration/candidates/early-stroke-tie.fm2",
+      "--loadlua",
+      "/Users/andrewruba/code/smb1-tas/experiments/E030-underwater-acceleration/verify.lua",
+      "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+    ],
+    "settings": {
+      "PAL": 0,
+      "NewPPU": 0
+    },
+    "hashes": {
+      "movie": "dac76d6c309cb0460948b1a37cbe56c2d4a6a3546d60226f97156a4ad17d0524",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "driver": "6696885d1a0e30ee8f71c3d3ad93dec3b16272b41bd30ba04ed2ca5d3f37a9c8",
+      "worker": "8dd4c9c191287afa22d656923f75f88b44545aba4f56c4817c189a06816cc573",
+      "game_source": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137"
+    },
+    "outputs": {
+      "trace.csv": "dca1f572d5208a049da1662196dda4c68b9b8cd7656ac9856707d0983f3ac230",
+      "hooks.csv": "f42c88ce8106efc34e5763f6eeca6456ad644bd3b7664ca43b3c4a6af801d0d4"
+    }
+  },
+  "diagnostic_manifest_sha256": "e375d7c2ca310a855b23f71ead4f4fc2543c1bf012b9efc695e7cacc4ebe13d1",
+  "full_timing": {
+    "status": "complete",
+    "movie": "/Users/andrewruba/code/smb1-tas/experiments/E030-underwater-acceleration/candidates/early-stroke-tie.fm2",
+    "input_rows": 17868,
+    "last_active_row": 17849,
+    "hashes": {
+      "movie": "dac76d6c309cb0460948b1a37cbe56c2d4a6a3546d60226f97156a4ad17d0524",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "worker": "6d9871aaf122bff46c11a7533e473ab40eb470b2d04f9c08ab6a596bbf0adfc0",
+      "driver": "51d8271b7f94a5de58e4eee326cdee414dafa9850e140dfb92ce66ca5da9bb8d"
+    },
+    "source": {
+      "commit": "94e080559752723bcf32afd2d305f8b32750d4a5",
+      "dirty": true
+    },
+    "settings": {
+      "PAL": 0,
+      "NewPPU": 0
+    },
+    "command": [
+      "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+      "--sound",
+      "0",
+      "--pal",
+      "0",
+      "--newppu",
+      "0",
+      "--no-config",
+      "1",
+      "--playmov",
+      "/Users/andrewruba/code/smb1-tas/experiments/E030-underwater-acceleration/candidates/early-stroke-tie.fm2",
+      "--loadlua",
+      "/Users/andrewruba/code/smb1-tas/scripts/measure_timing.lua",
+      "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+    ],
+    "events": {
+      "lua_start": 0,
+      "axe_handler": 17867,
+      "victory_transition": 17867,
+      "late_ending": 18757
+    },
+    "full_completion": true,
+    "underwater_ready_frame": 16719,
+    "published_convention_frame": 17868,
+    "note": "Published convention is the first display frame after the axe trigger. Check captured images; raw counters and input length are separate.",
+    "trace_sha256": "a9120495f7cfa6222347a03990f6b765c955ee7d35137b6f8b41e6bf89e7b4e0",
+    "wall_seconds": 10.097
+  },
+  "first_final_room_control": 17589,
+  "full_timing_manifest_sha256": "0c405ae50317a98f941daef0476d66d39779020e3af0e1c0f6feeb10069bb7b4",
+  "preserved_timing_artifacts": {
+    "events.csv": "1a7c2d7c37c46f2f360591abfde78b085289b1b6d845cee0bf024bb38c484709",
+    "frame-17865.png": "250a2cddac7214572bb8654f2471df93ebbbb2b9bce11126631708ce6c49f5fd",
+    "frame-17866.png": "a3e169d4bc4aaa73fd05295f549b57dbfa4cbc709e7b159aa862ecf5ca4572ff",
+    "frame-17867.png": "5f5744260a964718a96a93ffdcadfdd012e6f436dd95183c8a121c9342955b47",
+    "frame-17868.png": "4732eb77d81fb2488eb63ab2d74c2b5822c0bca2650e32b1e8b276f070c77318",
+    "frame-17869.png": "fc080ba8664a490d1d6163f0d20a3edd9730bbd367777fea1c0cfaf93794f768",
+    "frame-17870.png": "fc080ba8664a490d1d6163f0d20a3edd9730bbd367777fea1c0cfaf93794f768",
+    "trace.csv": "a9120495f7cfa6222347a03990f6b765c955ee7d35137b6f8b41e6bf89e7b4e0"
+  },
+  "visual_review": {
+    "reviewer": "root",
+    "frames": [
+      17867,
+      17868,
+      17869
+    ],
+    "observation": "Root visually inspected the captured playfield: sprites are present at 17867, disappear at 17868, and return at 17869, matching E001 calibration."
+  },
+  "scope": "Diagnostic RAM fields are compared for 101 frames plus full branch RAM. Full timing replay reaches calibrated 17868 and later ending; no record gain."
+}
