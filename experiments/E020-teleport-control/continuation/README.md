@@ -146,3 +146,18 @@ family aims to land on a pipe and records leftward obstacle/landing states;
 it makes no Down input and cannot itself establish8-1 entry. Generate
 `return ROUTE` and use the selected parent above with output
 `continuation-return-ROUTE-001`. No return-family trials have run yet.
+
+## Return results and next pipe-top jump
+
+Both23-entry return batches completed. `return-d12-h24` lands on the right
+pipe at8353/X927/Y128 (normal) or8312/X928/Y128 (teleport), retaining41 frames.
+Their original-start parents are the correspondingly named movies under
+`continuation-return-ROUTE-001/candidates/`. No pipe entry is claimed yet.
+
+The next `bridge` family branches at those two landings, with horizon8850.
+Hold Left+B throughout except a Left+B+A jump starting branch+1 plus
+delay0/1/2/3/6/9, held12/24/40 frames.18 variants plus inherited noop per
+route,38 entries; cumulative continuation count232. The nearby overhead roof
+can shorten the jump, so measure actual middle/left pipe landings rather than
+assuming one jump crosses both. No Down input is included. This family is
+committed before execution and uses the unchanged native observer.
