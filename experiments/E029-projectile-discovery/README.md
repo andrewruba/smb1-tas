@@ -5,6 +5,12 @@ R000 remains the 17,868-frame warps benchmark. These prefixes descend from the
 HappyLee/Mars608 warpless movie 3728M, credited in E021; they are research setups,
 not competitive R000 routes or a new power-up acquisition claim.
 
+**Result:** two unusual leftward projectile speeds are confirmed from original
+start in pinned FCEUX, including the exact table-index instructions and subsequent
+motion. Bowser follow-ups did not produce two damage points from one projectile.
+No faster Mario/camera motion or R000 timing improvement is claimed. Status is
+`no_gain`; the reusable mechanics and complete selected movies are retained.
+
 ## Source facts and hypotheses
 
 The verified source loads fireball speed from a two-entry table indexed by
@@ -71,6 +77,82 @@ mechanism receives original-start pinned FCEUX replay and instruction hooks.
 No timing claim is made from the external research movie, and no R000 record
 promotion is possible without a repaired original-start competitive full run.
 
-All bulk traces and movies stay in ignored `local/experiments/E029/`. Retain
-selected movies, source attribution and compact evidence here. No trials have
-run at this definition stage.
+All bulk traces and movies stay in ignored `local/experiments/E029/`. The initial
+definitions above were committed before execution; the completed results follow.
+
+## Completed firing results
+
+Grounded at35672, release buttons for one frame, then use these inputs on35674:
+
+| Input | Facing at spawn | Actual projectile X step | Result |
+| --- | ---: | ---: | --- |
+| B |0|−5.4375px/frame|Table index255 reads `$a9`; explodes35688, clears35695|
+| Right+B |1|+4px/frame|Normal index0 reads `$40`; clears35690|
+| Left+B |2|−4px/frame|Normal index1 reads `$c0`; explodes35693, clears35700|
+| Left+Right+B |3|−7.625px/frame|Index2 reads `$86`; explodes35684, clears35691|
+| Left+Right+B+A |0|−5.4375px/frame|Jump ordering retains old facing for the shot|
+| Down+B |0|No shot|Crouching prevents the throw|
+
+The first, second and fourth rows each have39 consecutive after-frame full-RAM
+matches between native and FCEUX. Read-only hooks confirm the index and stored
+speed. While active, measured fractional X steps are exactly the table values
+above:13,15 and9 consecutive steps respectively, not just inferred from a speed
+byte. The leftward shots enter ordinary explosion states near the terrain at
+X1460–1462. There is no enemy-hit hook in these ground trials. Faster projectiles
+do not transfer speed to Mario, and the different movement masks make endpoint
+Mario comparisons unsuitable as evidence of a projectile-induced gain.
+
+The air family also spawns facing0 shots with all four tested fresh-B masks.
+Importantly, the inherited movie already throws such a shot at35636. Our variants
+delay that birth to35637; they do not establish a previously impossible shot.
+The air results and the grounded jump/crouch/ordinary-left controls are native
+evidence, not additional independently replayed cases.
+
+## Bowser geometry and bounded negative result
+
+The unchanged observation located Bowser's two collision objects and a normal
+one-HP hit. [BOWSER.md](BOWSER.md) defines68 single-pulse entries. Clearing B after
+the throw also removes the running input: by67006 the representative is at
+X4524.625 with speed24 instead of baselineX4529.75/speed40. That changes Bowser
+loading and the meeting geometry. Those misses alone do not isolate the hit loop.
+
+[BOWSER_HOLD.md](BOWSER_HOLD.md) therefore defines42 separate entries which keep
+B held after the fresh shot. Only`hold-66977` hits, once at67044, HP5→4. It has
+one shot instead of the inherited three shots during this branch. Original-start
+FCEUX confirms all182 frames66949–67130, with exactly one enemy-hit call and one
+HP decrement. The projectile hits Bowser's left object before reaching the seam.
+
+Nearby shots66974/66976/66978 reach the seam horizontally while vertically below
+both objects. [BOWSER_HEIGHT.md](BOWSER_HEIGHT.md) defines57 jump-height/shot-phase
+continuations. Only height28/shot66977 and repeated height32/shot66977 hit, both
+once at67044. There is no two-HP event in the tested families. This is a bounded
+negative, not proof that the source-permitted same-loop double hit is impossible.
+Reopen for a concrete projectile/box overlap or a competitive Fire Mario route,
+not another unfocused timing expansion.
+
+## Counts, provenance and retained movies
+
+180 explicit entries =123 initial +57 conditional. This includes controls,
+repeated histories, and the one unchanged Bowser observation. There are168 unique
+full movies, plus12 automatic direct/restored control executions across six
+families. Four original-start FCEUX replays match all2048 CPU RAM bytes on299
+captured frames. No native restored state is substituted for the independent
+original-start replay.
+
+- [Facing0 left shot](candidates/facing0-left.fm2)
+- [Facing3 left shot](candidates/facing3-left.fm2)
+- [Ordinary right control](candidates/ordinary-right.fm2)
+- [Isolated Bowser hit](candidates/bowser-single-hit.fm2)
+
+The [compact catalog](evidence/catalog.json) contains one entry per configured
+trial, exact movie hashes, births/steps/state changes, HP events, source artifacts,
+run commit/manifests and decisive FCEUX hooks. [results.csv](results.csv) keeps
+timing-saving fields blank because no comparable route gain was measured.
+All selected files are complete original-start movies with unvalidated inherited
+continuations after their stated diagnostic horizon. Fire Mario acquisition and
+its route cost have not been solved for R000.
+
+```sh
+python3 experiments/E029-projectile-discovery/catalog.py --write
+python3 experiments/E029-projectile-discovery/catalog.py
+```
