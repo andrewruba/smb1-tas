@@ -67,3 +67,34 @@ requires its own declared bounds and is counted separately. Retain selected
 movies and compact evidence here; full traces and other bulk artifacts stay in
 ignored `local/experiments/E024/`. No record promotion without full original-start
 timing verification against R000 and the calibrated displayed finish event.
+
+## Landing-phase return grid, committed before execution
+
+The waiting family completed550 explicit entries with restoration controls.
+Spot checks confirm stable neutral attachment and a one-pixel correction after
+a full lift pass. Full-family auditing is recorded separately. Choose among
+waits>=273 by closest first genuine lift-landing height to64,80,96, breaking
+ties by earliest landing then trial ID. All selected states have camera979,
+X979.0625, state0 and speed0. The selected local parents are:
+
+| Target | `wait-001/candidates/` | Branch | Actual Y / lift Y | SHA256 |
+| --- | --- | ---: | --- | --- |
+|64|w292.fm2|8041|63 /95|49d19e70f8e56c468f10b34501b87f40c63b08947cd0a51b9b5768b3ef34c9b5|
+|80|w306.fm2|8059|80 /112|edb8d2750cdf07ed775c1547ee548d1eec325251d64dbee7d0c7e7800a11c6f3|
+|96|w319.fm2|8076|96 /128|b85a956dc7cba1c22af6bf3c0da82d461ca80c31774f1cc6693e00f28f1da4c2|
+
+Each search ends160 frames after its branch. Apply R or RB for a lead of each
+integer0..12 frames, then start A. Independently choose A hold8/16/24/32/40
+frames and horizontal hold8/16/24/32/40 frames after the lead. Release each input
+when its duration ends; remaining input is neutral. Exactly650 modified entries
+plus one inherited noop per seed,1953 explicit entries and6 automatic controls.
+These use1953 of the4096 reserved return entries. Observe every intermediate
+frame, so a useful vine attachment before subsequent input is retained. Goal
+setup: same area/engine, X1017, climbing/facing1, saved scroll1..3. Also track
+actual jumps, lift catches, high footholds and any already-realized correction.
+Do not score a normal attachment as a third step. A later trigger/wait requires
+its own pinned parent and predeclared plan.
+
+Generate with `generate.py return --branch FRAME --out CONFIG` and run the
+unchanged E023 native driver with the corresponding parent above. Output names
+are `return-64-001`, `return-80-001`, and `return-96-001` in local E024 evidence.
