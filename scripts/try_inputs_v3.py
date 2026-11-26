@@ -142,8 +142,27 @@ def validate_context(job, inputs, episodes, events, rows, links, overrides, coun
     require(counters['context_snapshots'] == len(rows) <= job['bounds']['max_context_snapshots']
             <= ctx['max_snapshots'], 'Context count/budget mismatch')
     require(counters['context_events'] == len(links), 'Context event count mismatch')
+    for episode in episodes:
+        failure_frame = episode['first_failure_frame']
+        if ctx['first_failure'] and failure_frame:
+            data = observed[(episode['episode_id'], int(failure_frame))]
+            require(data[0x770] == 1 and data[0x772] == 3 and data[0xe] in {6, 11}
+                    and data[0xe] == int(episode['first_failure_engine']),
+                    'Failure signal contradicts captured RAM')
+    definitions = {m['id']: m for m in job['milestones']}
+    def matches(data, conditions):
+        return all(lo <= data[address] <= hi for address, lo, hi in conditions)
     for event in events:
         key = (event['episode_id'], int(event['frame']))
+        data = bytes.fromhex(event['ram_hex'])
+        definition = definitions[event['milestone_id']]
+        require(matches(data, definition['when']), 'Milestone predicate contradicts RAM')
+        for name, address in job['watches']:
+            if name in event:
+                require(int(event[name]) == data[address], 'Watched value contradicts RAM')
+        previous = observed.get((key[0], key[1]-1))
+        if previous is not None:
+            require(matches(previous, definition['previous']), 'Previous predicate contradicts RAM')
         if key in observed:
             require(observed[key] == bytes.fromhex(event['ram_hex']), 'Context/event RAM mismatch')
     for episode in episodes:
@@ -151,6 +170,34 @@ def validate_context(job, inputs, episodes, events, rows, links, overrides, coun
         if key in observed:
             require(observed[key] == bytes.fromhex(episode['terminal_ram_hex']), 'Context/terminal RAM mismatch')
     return observed
+
+
+def validate_episode_schedule(job, episodes, events, families):
+    event_times = {(r['episode_id'], r['milestone_id']): int(r['frame']) for r in events}
+    require(len(event_times) == len(events), 'Duplicate milestone event')
+    expected = {'baseline': ('', '', job['branch_frame'], job['end_frame'])}
+    expected.update({t['id']: ('baseline', '', job['branch_frame'], job['end_frame'])
+                     for t in job['trials']})
+    require(len(families) == len(job['continuations']), 'Family inventory mismatch')
+    for family, actual in zip(job['continuations'], families):
+        source, milestone = family['from_trial'], family['at_milestone']
+        checkpoint = event_times.get((source, milestone))
+        require((actual['family_id'], actual['parent_episode'], actual['milestone_id']) ==
+                (family['id'], source, milestone), 'Family source mismatch')
+        require(actual['status'] == ('hit' if checkpoint is not None else 'skipped'),
+                'Family status contradicts checkpoint event')
+        require(actual['checkpoint_frame'] == (str(checkpoint) if checkpoint is not None else ''),
+                'Family checkpoint mismatch')
+        require(int(actual['children']) == (len(family['trials']) if checkpoint is not None else 0),
+                'Family child count mismatch')
+        if checkpoint is not None:
+            for trial in family['trials']:
+                expected[trial['episode_id']] = (source, milestone, checkpoint, family['end_frame'])
+    require([r['episode_id'] for r in episodes] == list(expected), 'Episode schedule mismatch')
+    for episode in episodes:
+        require((episode['parent_episode'], episode['checkpoint_id'], int(episode['branch_frame']),
+                 int(episode['end_frame'])) == expected[episode['episode_id']],
+                'Episode boundaries/source contradict configuration')
 
 
 def validate_update_counts(job, episodes, counters):
@@ -225,6 +272,7 @@ def run(args):
         require(counters['episodes']==len(expected)<=job['bounds']['max_episodes'],'Episode counter mismatch')
         require(counters['control_replays']==1+len(expected)-(len(config['trials'])+1)<=job['bounds']['max_control_replays'],'Control counter mismatch')
         require(counters['emulated_frames']<=job['bounds']['max_emulated_frames'],'Frame counter exceeds derived bound')
+        validate_episode_schedule(job, episodes, events, families)
         validate_update_counts(job, episodes, counters)
         validate_context(job, inputs, episodes, events, read_rows(args.out/'context.csv'),
             read_rows(args.out/'context-events.csv'), episode_overrides(config), counters)

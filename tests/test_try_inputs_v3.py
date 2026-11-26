@@ -52,7 +52,9 @@ class ContextTests(unittest.TestCase):
 
     def fixture(self):
         config=self.config();job=h.validate_config(config,self.inputs())
-        ram=bytes(2048).hex()
+        data=bytearray(2048);data[0xe]=8;data[0x770]=1;data[0x772]=3
+        ram=bytes(data).hex()
+        failure=bytearray(data);failure[0xe]=11;failure[0x1d]=1;failure=bytes(failure).hex()
         episode=dict(episode_id='baseline',parent_episode='',checkpoint_id='',branch_frame='3',end_frame='10',
             first_failure_frame='9',first_failure_engine='11',history_branch_failure_frame='',
             history_terminal_failure_frame='9',terminal_ram_hex=ram)
@@ -61,7 +63,7 @@ class ContextTests(unittest.TestCase):
             start_frame=str(f-2),end_frame='10',history_first_failure_frame='9',failure_phase=phase)
             for kind,eid,f,phase in [('first_failure','first_failure',9,'at_first_observed_failure'),
                 ('milestone','contact',10,'after_first_observed_failure')]]
-        rows=[dict(episode_id='baseline',frame=str(f),command='0',p1='128',p2='48',ram_hex=ram)
+        rows=[dict(episode_id='baseline',frame=str(f),command='0',p1='128',p2='48',ram_hex=failure if f==9 else ram)
             for f in range(7,11)]
         return [job,self.inputs(),[episode],events,rows,links,{'baseline':{}},
                 dict(context_snapshots=4,context_events=2)]
@@ -76,7 +78,7 @@ class ContextTests(unittest.TestCase):
         self.assertEqual(h.validate_context(*fixture),{})
 
     def test_incomplete_corrupt_duplicate_or_wrong_input_rows_fail(self):
-        for change in ('missing','extra','duplicate','ram','input','event','history','count'):
+        for change in ('missing','extra','duplicate','ram','input','event','history','count','failure_engine','predicate','previous','watch'):
             f=self.fixture()
             if change=='missing':f[4].pop()
             elif change=='extra':f[4].append(dict(f[4][0],frame='6'))
@@ -85,7 +87,11 @@ class ContextTests(unittest.TestCase):
             elif change=='input':f[4][0]['p2']='0'
             elif change=='event':f[5].pop()
             elif change=='history':f[5][-1].update(history_first_failure_frame='8')
-            else:f[-1]['context_snapshots']=5
+            elif change=='count':f[-1]['context_snapshots']=5
+            elif change=='failure_engine':f[2][0]['first_failure_engine']='6'
+            elif change=='predicate':f[0]['milestones'][0]['when']=[[14,7,7]]
+            elif change=='previous':f[0]['milestones'][0]['previous']=[[29,2,2]]
+            else:f[3][0]['engine']='7'
             with self.subTest(change=change),self.assertRaises(ValueError):h.validate_context(*f)
 
     def test_opposite_masks_and_parent_input_inheritance(self):
@@ -105,6 +111,27 @@ class ContextTests(unittest.TestCase):
         self.assertEqual(len(h.validate_context(*f)),4)
         f[5][0].update(history_first_failure_frame='9',failure_phase='at_first_observed_failure')
         with self.assertRaises(ValueError):h.validate_context(*f)
+
+    def test_reported_episode_boundaries_and_checkpoint_are_not_trusted(self):
+        config=self.config()
+        config['continuations']=[dict(id='tail',from_trial='route',at_milestone='contact',
+            end_frame=14,trials=[dict(id='child',edits=[])])]
+        config['limits']=dict(max_episodes=3,max_emulated_frames=44)
+        config['event_context']['max_snapshots']=26
+        job=h.validate_config(config,self.inputs())
+        episodes=[dict(episode_id=e,parent_episode=p,checkpoint_id=c,branch_frame=str(b),end_frame=str(l))
+            for e,p,c,b,l in [('baseline','','',3,10),('route','baseline','',3,10),
+                ('route--tail--child','route','contact',5,14)]]
+        events=[dict(episode_id='route',milestone_id='contact',frame='5')]
+        families=[dict(family_id='tail',parent_episode='route',milestone_id='contact',
+            status='hit',checkpoint_frame='5',children='1')]
+        h.validate_episode_schedule(job,episodes,events,families)
+        for key,value in [('branch_frame','6'),('end_frame','13'),('parent_episode','baseline')]:
+            wrong=copy.deepcopy(episodes);wrong[-1][key]=value
+            with self.assertRaises(ValueError):h.validate_episode_schedule(job,wrong,events,families)
+        wrong=copy.deepcopy(families);wrong[0].update(status='skipped',checkpoint_frame='',children='0')
+        with self.assertRaises(ValueError):h.validate_episode_schedule(job,episodes[:2],events,wrong)
+        h.validate_episode_schedule(job,episodes[:2],[],wrong)
 
     def test_exact_runtime_update_counts_include_controls_but_no_capture_cost(self):
         job=h.validate_config(self.config(),self.inputs())
