@@ -1,0 +1,50 @@
+{
+  "id": "E043",
+  "arm": "running-pipe",
+  "status": "defined_not_run",
+  "branch_frame": 4797,
+  "end_frame": 4900,
+  "mutation_first": 4798,
+  "mutation_last": 4900,
+  "explicit_entries": 4,
+  "unique_histories": 4,
+  "conditional_entries": 0,
+  "launches": [
+    4807,
+    4808,
+    4809
+  ],
+  "hold_A_frames": 11,
+  "approach": "RB4798..j-2;LBj-1;RBAj..j+10;RBj+11..j+16;LBj+17;B-onlyj+18..j+32;RBj+33..4900",
+  "editable_P1_bits": [
+    "L",
+    "R",
+    "B",
+    "A"
+  ],
+  "preserved": "All other bits, commands, P2, header, original full prefix through4797 and suffix after4900.",
+  "target": null,
+  "objective": "Measure a running-compatible invalid-foot contact and lower pipe landing, paired position/separation and recovery. No full-route or timing claim.",
+  "primary_predicted_gate": {
+    "trial": "jump-4808",
+    "first_foot_frame": 4824,
+    "first_lower_ground_frame": 4831,
+    "predicted_ground_x": 2111.375,
+    "predicted_ground_y": 128
+  },
+  "comparison_frames": [
+    4824,
+    4831,
+    4841,
+    4860,
+    4900
+  ],
+  "automatic_harness_controls": 2,
+  "automatic_observer_controls": 2,
+  "observer_snapshot_count": 515,
+  "historical_branch_pairs": 1,
+  "historical_frame_pairs": 103,
+  "noop_frame_pairs": 103,
+  "terminal_pairs": 5,
+  "stop": "Only these four entries and their exact observation. Root review/commit/GO required before execution; any followup needs a separate definition."
+}
