@@ -98,3 +98,50 @@ its own pinned parent and predeclared plan.
 Generate with `generate.py return --branch FRAME --out CONFIG` and run the
 unchanged E023 native driver with the corresponding parent above. Output names
 are `return-64-001`, `return-80-001`, and `return-96-001` in local E024 evidence.
+
+## Bounded lift-phase chaining policy, before execution
+
+The return grids produce both direct large contacts and normal vine attachments.
+For example, `return-64-001/candidates/l00-a16-r24-r.fm2` produces a third
+correction at8076 (+2 pixels); it is retained as `candidates/third-step.fm2`,
+SHA256 `d4a06bd867ca133334b9ba8e1bef39c3e80cbee4ae57c89fa74d0c5cd546ec9c`.
+Its independent original-start replay is recorded in the verification evidence.
+
+Start the recurrence instead from normal attachment at8080 in
+`return-64-001/candidates/l09-a16-r32-rb.fm2` (also `candidates/chain-parent.fm2`),
+SHA256 `7f7751122752bd406f89f8971afd6b662dd54d14b8086441b523dd019af70785`.
+Mario is X1017/Y34, climbing/facing1, saved scroll1, camera979, side timer24.
+This route has two corrections so far. Waiting must clear the side timer before
+another LR pulse. No camera advance is assumed from a normal attachment.
+
+Run at most8 sequential rounds, stopping at the first round without a confirmed
+normal return. This is a new explicit finite policy, expanding the initial
+return reserve: at most2304 wait entries and14400 return entries in this stage.
+Each round evaluates neutral waits1..288, LR1, then up to96 neutral frames after
+LR, stopping at the first real same-area lift landing. The wait must preserve
+attachment, facing, height, saved scroll and camera; correction must be a real
+positive step. Select three distinct landings nearest Y64,80,96, in that order,
+breaking ties by earliest landing and wait number, requiring Y32..176.
+
+From each selected full landing state, run600 returns: lead1..12, R/RB, A holds
+8/16/24/32/40 and horizontal durations8/16/24/32/40 after the lead, neutral to a
+160-frame horizon. Lead0 is omitted because it preserves facing0 and can make
+another immediate large placement, whereas this policy seeks an attachment on
+which Mario can wait. On first normal X1017/climbing/facing1/saved-scroll1..3
+contact at Y>=32, test two neutral frames and require stable attachment, height,
+camera and saved scroll, with cleared side timer. Reject intervening unexpected
+large placements or area/engine exits. Rank confirmed returns by saved scroll
+ascending (prefer one-pixel increments), earliest confirmation frame, distance
+of Y from48, wait number, then controller-mask byte path. The winner becomes
+the next round's complete state and original-start movie prefix.
+
+All candidates use complete savestate restoration. A direct and restored
+inherited-suffix baseline comparison covers the fixed initial branch plus
+8*(288+1+96+162) frames. These two controls are separate from finite entry counts.
+Keep compact per-entry wait/return outcomes, round selections, hashes, selected
+movies and exact replayed input prefixes; bulk states remain local. If no landing
+or return exists in a round, retain a representative failed continuation and
+state precisely the tested bound. A later overlap limit is specific to this
+lift-assisted method. The custom worker avoids logging hundreds of fields for
+every branch and implements the declared state-dependent neutral confirmation,
+which the fixed-input harness cannot do directly.
