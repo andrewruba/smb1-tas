@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "experiment": "E042-second-ledge-repair",
+  "status": "defined_not_run",
+  "branch_frame": 6982,
+  "end_frame": 8000,
+  "target": {
+    "0x075f": 7,
+    "0x075c": 0,
+    "0x0770": 1,
+    "0x0772": 3,
+    "0x000e": 8,
+    "0x074e": 1,
+    "0x0750": 48,
+    "0x0751": 0
+  },
+  "families": 2,
+  "explicit_entries": 4,
+  "changed_entries": 2,
+  "unchanged_controls": 2,
+  "repair": "Move only the one-frame A pulse from 6984 to 6983 separately on each full parent history",
+  "source_pins": {
+    "experiments/E042-top-clip-force-phase/ledge/candidates/k1-a6951.fm2": "dad69be1bf37488769bd93e1e501132074fd10757ac9776c28a1a5db91054766",
+    "experiments/E042-top-clip-force-phase/ledge/candidates/k2-a6951.fm2": "abb31ca9dd2140c1b93713a6e21fe35c1fc715806ed887e6ce253ff3e8164ee7",
+    "scripts/try_inputs.py": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+  },
+  "generator_sha256": "e66451983206114a509ad11ea36122168cb6bf7b728142f811fcfa9edf005817",
+  "parents": [
+    {
+      "family": "k1",
+      "path": "experiments/E042-top-clip-force-phase/ledge/candidates/k1-a6951.fm2",
+      "sha256": "dad69be1bf37488769bd93e1e501132074fd10757ac9776c28a1a5db91054766",
+      "inherited_inputs": {
+        "6983": "R.....B.",
+        "6984": "R.....BA"
+      }
+    },
+    {
+      "family": "k2",
+      "path": "experiments/E042-top-clip-force-phase/ledge/candidates/k2-a6951.fm2",
+      "sha256": "abb31ca9dd2140c1b93713a6e21fe35c1fc715806ed887e6ce253ff3e8164ee7",
+      "inherited_inputs": {
+        "6983": "R.....B.",
+        "6984": "R.....BA"
+      }
+    }
+  ],
+  "configs": [
+    {
+      "family": "k1",
+      "path": "configs/k1.json",
+      "sha256": "8a1472bde2039a1ba992af4c80d42063609580a7a35e3ab765f0ba2059920fb6",
+      "parent": "experiments/E042-top-clip-force-phase/ledge/candidates/k1-a6951.fm2",
+      "explicit_entries": 2
+    },
+    {
+      "family": "k2",
+      "path": "configs/k2.json",
+      "sha256": "8a1472bde2039a1ba992af4c80d42063609580a7a35e3ab765f0ba2059920fb6",
+      "parent": "experiments/E042-top-clip-force-phase/ledge/candidates/k2-a6951.fm2",
+      "explicit_entries": 2
+    }
+  ],
+  "movies": [
+    {
+      "family": "k1",
+      "trial_id": "noop",
+      "sha256": "dad69be1bf37488769bd93e1e501132074fd10757ac9776c28a1a5db91054766",
+      "changed_frames": [],
+      "changed_input_rows": 0
+    },
+    {
+      "family": "k1",
+      "trial_id": "a6983",
+      "sha256": "122c0f2dc0517a824022754923f1fd373c14ec9ed8f811a93c45e671a57b7b86",
+      "changed_frames": [
+        6983,
+        6984
+      ],
+      "changed_input_rows": 2
+    },
+    {
+      "family": "k2",
+      "trial_id": "noop",
+      "sha256": "abb31ca9dd2140c1b93713a6e21fe35c1fc715806ed887e6ce253ff3e8164ee7",
+      "changed_frames": [],
+      "changed_input_rows": 0
+    },
+    {
+      "family": "k2",
+      "trial_id": "a6983",
+      "sha256": "f7beb0a28fad47d8d3f2625ca788fa08f39c65bd106bddca4c69dce2fb79d556",
+      "changed_frames": [
+        6983,
+        6984
+      ],
+      "changed_input_rows": 2
+    }
+  ],
+  "preservation": "Only the controller-one A bit at 6983 and 6984 changes in each repair. Right, B, every other button, headers, commands, controller two, original-start prefix and all other rows remain byte-identical to that parent. Parent histories stay separate; no emulator is invoked."
+}

@@ -59,6 +59,14 @@ historical pins; executable definitions and inputs remain unchanged. The origina
 E042 remains active for separately defined repairs; no further trial is implied
 by the pilot outcome. The minimal k1/k2 ledge repair is defined in `ledge/`.
 
+The first four-entry ledge repair has now completed: A6951 starts both jumps,
+and their fractional forward leads/raw40 survive through6983. Both then step
+off the second ledge before inherited A6984, hit the wall6991 and fail to reach
+the source pipe. All408 historical values and six full RAM/target pairs match.
+`ledge/catalog.py` preserves that stage; `ledge2/` defines the next exact A-only
+repair. The separate `height/` family investigates the earlier k6 contact height;
+its inputs are not combined with either ledge repair.
+
 ## Definition before execution
 
 The original plan below defined nine fixed controller histories, branch after

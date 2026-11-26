@@ -1,0 +1,59 @@
+{
+  "status": "first_ledge_fixed_second_ledge_unrepaired",
+  "source_commit": "112ecbb9281af65009a395efe4b0e067aa71bafe",
+  "source_dirty": false,
+  "definition_pins": 18,
+  "explicit_entries": 4,
+  "changed_entries": 2,
+  "unchanged_reobservations": 4,
+  "harness_controls": 4,
+  "observer_controls": 4,
+  "historical_values": 408,
+  "historical_mismatches": 0,
+  "full_terminal_ram_pairs": 6,
+  "target_frame_pairs": 6,
+  "source_reference_trace_sha256": "19669b15fe18c45226db0a3ffd4d94350cf0325811f915c6af58da4336a89c8f",
+  "sources": [
+    {
+      "family": "k1",
+      "source": {
+        "commit": "112ecbb9281af65009a395efe4b0e067aa71bafe",
+        "dirty": false
+      },
+      "files_sha256": {
+        "local/experiments/E042/ledge-k1-001/run.json": "56f2626096246a7dfe1f01b7c5198dcf225b6598ec026038ea39b7bea265337e",
+        "local/experiments/E042/ledge-k1-001/job.lua": "27c3f6e95d2d40555684155656a2239291feee2fac85fd2d6575ca5f1b1db5e0",
+        "local/experiments/E042/ledge-k1-001/results.csv": "09213f28723913906baa83e5d19eb49739f07e539d3b5bf676b8a5fcdedd823c",
+        "local/experiments/E042/ledge-k1-001/observations.csv": "a1be1e680f488faac46a8d2788788c2e6fb4b6abc3eff0354bae4fc9e4aa0dd3",
+        "local/experiments/E042/ledge-k1-001/complete.txt": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+        "local/experiments/E042/ledge-k1-observed-001/observation.json": "9e680b125bfa6d469276b63e890dfa3090efade8a9bbc85dee32ea2014658ee4",
+        "local/experiments/E042/ledge-k1-observed-001/checkpoints.csv": "71f4359c304af9af2f4e3e0cef054eb1374753b8e9d09179c3a74ead48382e0e",
+        "local/experiments/E042/ledge-k1-observed-001/terminal.csv": "6578c4d7a2ba5974ee4ef57e9787c81175ecbf9b99fdecc77b6f869969143b8b",
+        "local/experiments/E042/ledge-k1-observed-001/summary.csv": "859515c3ebd04f433de0ced659a0fa9403015ae97b160359e82365cdc8d7a62e",
+        "local/experiments/E042/ledge-k1-observed-001/branch-ram.hex": "a7146d8acbb8f94b20d7f36914b1b09602bdbfd70edc494abd6587f394aa29cd",
+        "local/experiments/E042/ledge-k1-observed-001/complete.txt": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22"
+      }
+    },
+    {
+      "family": "k2",
+      "source": {
+        "commit": "112ecbb9281af65009a395efe4b0e067aa71bafe",
+        "dirty": false
+      },
+      "files_sha256": {
+        "local/experiments/E042/ledge-k2-001/run.json": "4656935e28e045db14592364467f8a706b50dc68cfdda5bd7c3fa7b534808381",
+        "local/experiments/E042/ledge-k2-001/job.lua": "b00df1cdd5c3d77d892508a59dc05009f9d437700d6abf0ebbe3ba00330c6cb7",
+        "local/experiments/E042/ledge-k2-001/results.csv": "09213f28723913906baa83e5d19eb49739f07e539d3b5bf676b8a5fcdedd823c",
+        "local/experiments/E042/ledge-k2-001/observations.csv": "a1be1e680f488faac46a8d2788788c2e6fb4b6abc3eff0354bae4fc9e4aa0dd3",
+        "local/experiments/E042/ledge-k2-001/complete.txt": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+        "local/experiments/E042/ledge-k2-observed-001/observation.json": "ee77ca38981b75e8c9c95c008bd46b438fb754dd82f809175f810c634d6ea0c8",
+        "local/experiments/E042/ledge-k2-observed-001/checkpoints.csv": "94f607af18693006aa4861ab3b7d42848a8767ceedf296591a68205df6982a2a",
+        "local/experiments/E042/ledge-k2-observed-001/terminal.csv": "6578c4d7a2ba5974ee4ef57e9787c81175ecbf9b99fdecc77b6f869969143b8b",
+        "local/experiments/E042/ledge-k2-observed-001/summary.csv": "859515c3ebd04f433de0ced659a0fa9403015ae97b160359e82365cdc8d7a62e",
+        "local/experiments/E042/ledge-k2-observed-001/branch-ram.hex": "daad3b4912ed2f87a4ce68ba7dc9626ff7313f59f91963107cb323c6f7099dac",
+        "local/experiments/E042/ledge-k2-observed-001/complete.txt": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22"
+      }
+    }
+  ],
+  "conclusion": "A6951 starts both jumps and preserves original fractional X leads/raw40 through6983. Both then step off the next ledge before inherited A6984 and hit the wall6991. Neither reaches the source pipe or8-1 by8000. No additional input trial or runtime gain."
+}

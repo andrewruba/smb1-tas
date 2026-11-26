@@ -1,10 +1,37 @@
 # E042 ledge repair — advance one fresh jump
 
+## Completed result
+
+All four entries completed from clean commit `112ecbb`. The earlier A6951 is
+accepted in both changed movies: Y107/state1/raw40, versus the inherited falling
+state atY112. The0.125/0.3125px leads and raw40 survive through6983. Both land on
+6971, one frame earlier than E017, but step off the next ledge on6983 before the
+inherited A6984. That jump is rejected; side collision follows6991. Neither
+changed movie reaches the source pipe or correct8-1 by8000.
+
+All408 historical values, six complete terminal RAM pairs and six independent
+target comparisons match. `candidates/k1-a6951.fm2` and `k2-a6951.fm2` retain the
+repaired prefixes. The original first-ledge definition remains intact; only
+this README adds outcomes. `catalog.py` checks its18 pins against commit112ecbb,
+reconstructs all four histories and verifies the retained lead through6983.
+Compact results, checkpoints and source hashes are under `evidence/`.
+
+```sh
+python3 experiments/E042-top-clip-force-phase/ledge/catalog.py
+```
+
+The separate `../ledge2/` definition addresses only the next observed jump edge.
+No second-ledge trial was included in this first-ledge run. The reproduction
+commands below describe the original pre-execution checkout; its original
+`check_definition.py` intentionally rejects later README outcome edits.
+
+## Original definition
+
 Four entries only: the complete retained k1 and k2 parents each supply a separate
 original-start branch after6950. For each, test an inherited noop and move only
 the A press from6952 to6951, retaining Right/B and every other input bit and byte.
-End at8000 with the same correct playable8-1 predicate as the pilot. No ledge
-repair trials have run; root reviews and commits this definition before GO.
+End at8000 with the same correct playable8-1 predicate as the pilot. Root
+reviewed and committed this definition before the first-ledge GO.
 
 This is a measured failure, not a generic retiming grid. At6951 the original
 E017 parent is X828.9375 and grounded; k1 is829.0625 and k2 is829.25, already

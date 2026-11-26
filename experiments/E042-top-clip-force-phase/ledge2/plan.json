@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "id": "E042",
+  "stage": "ledge2",
+  "status": "defined_not_run",
+  "branch_frame": 6982,
+  "end_frame": 8000,
+  "explicit_entries": 4,
+  "maximum_explicit_entries": 4,
+  "changed_entries": 2,
+  "conditional_entries": 0,
+  "automatic_harness_controls": 4,
+  "automatic_observer_controls": 4,
+  "parents": [
+    {
+      "id": "k1",
+      "path": "experiments/E042-top-clip-force-phase/ledge/candidates/k1-a6951.fm2",
+      "sha256": "dad69be1bf37488769bd93e1e501132074fd10757ac9776c28a1a5db91054766"
+    },
+    {
+      "id": "k2",
+      "path": "experiments/E042-top-clip-force-phase/ledge/candidates/k2-a6951.fm2",
+      "sha256": "abb31ca9dd2140c1b93713a6e21fe35c1fc715806ed887e6ce253ff3e8164ee7"
+    }
+  ],
+  "policy": "Each retained first-repair full parent supplies its separate original-start state after6982. Two entries each: noop; set ONLY A6983 and clear ONLY A6984. Preserve all other input bits, rows, commands, controller2 and headers.",
+  "target": {
+    "0x075f": 7,
+    "0x075c": 0,
+    "0x0770": 1,
+    "0x0772": 3,
+    "0x000e": 8,
+    "0x074e": 1,
+    "0x0750": 48,
+    "0x0751": 0
+  },
+  "reference_target_frame": 7933,
+  "observed_trigger": {
+    "frame": 6983,
+    "baseline": {
+      "x": 908.9375,
+      "state": 0
+    },
+    "k1": {
+      "x": 909.0625,
+      "state": 2
+    },
+    "k2": {
+      "x": 909.25,
+      "state": 2
+    },
+    "result": "First repair starts A6951 and preserves raw40/fractional X lead. It lands6971, one frame before baseline, but the next inherited A6984 is rejected after stepping off the second ledge. Both hit side collision6991."
+  },
+  "local_gate": {
+    "first_jump_frame": 6983,
+    "observe_acceptance": true,
+    "later_comparison_frame": 7141,
+    "e017_x7141": 1303.875,
+    "reference_pipe_entry": 7163,
+    "reference_correct_warp_ready": 7238,
+    "policy": "Report exact X/fraction, speed, Y/state, camera separation and saved scroll. Compare useful repaired route states with E017, not only the failing parent; retain distinct positive states even if a later brake needs repair.",
+    "e017_y7141": 84
+  },
+  "observer": {
+    "worker": "experiments/E026-collision-discovery/observe.lua",
+    "fields": 51,
+    "replays_exact_jobs": true,
+    "historical_frames_per_parent": [
+      6983,
+      6984,
+      6991,
+      8000
+    ],
+    "historical_values_per_parent": 204,
+    "terminal_ram_pairs_per_parent": 3,
+    "new_inputs": 0
+  },
+  "source_evidence": {
+    "source_commit": "112ecbb9281af65009a395efe4b0e067aa71bafe",
+    "source_dirty": false,
+    "files": [
+      {
+        "path": "local/experiments/E042/ledge-k1-001/run.json",
+        "sha256": "56f2626096246a7dfe1f01b7c5198dcf225b6598ec026038ea39b7bea265337e"
+      },
+      {
+        "path": "local/experiments/E042/ledge-k1-observed-001/observation.json",
+        "sha256": "9e680b125bfa6d469276b63e890dfa3090efade8a9bbc85dee32ea2014658ee4"
+      },
+      {
+        "path": "local/experiments/E042/ledge-k1-observed-001/checkpoints.csv",
+        "sha256": "71f4359c304af9af2f4e3e0cef054eb1374753b8e9d09179c3a74ead48382e0e"
+      },
+      {
+        "path": "local/experiments/E042/ledge-k2-001/run.json",
+        "sha256": "4656935e28e045db14592364467f8a706b50dc68cfdda5bd7c3fa7b534808381"
+      },
+      {
+        "path": "local/experiments/E042/ledge-k2-observed-001/observation.json",
+        "sha256": "ee77ca38981b75e8c9c95c008bd46b438fb754dd82f809175f810c634d6ea0c8"
+      },
+      {
+        "path": "local/experiments/E042/ledge-k2-observed-001/checkpoints.csv",
+        "sha256": "94f607af18693006aa4861ab3b7d42848a8767ceedf296591a68205df6982a2a"
+      }
+    ]
+  },
+  "source_anchors": {
+    "path": "external/smb1-disassembly/src/prg.asm",
+    "ranges": [
+      [
+        4910,
+        4933
+      ],
+      [
+        11197,
+        11235
+      ]
+    ]
+  },
+  "stop": "Stop after exactly4 entries and unchanged observations. Score actual A6983 acceptance, surviving route/pipe states and correct8-1. Any later failure needs read-only diagnosis and a separately committed finite repair; an earlier correct8-1 earns full finish and original-start timing. No new trial is included automatically.",
+  "constraints": [
+    "No emulation before root review, commit and GO.",
+    "Root owns git, generated progress and FCEUX.",
+    "No changes to frozen pilot or root verification files."
+  ]
+}
