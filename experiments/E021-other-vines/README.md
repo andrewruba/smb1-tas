@@ -11,7 +11,7 @@ parent visits levels omitted by R000.
 
 | Vine | Persistent placement and obstacle result | Next playable level | Arrival versus research parent |
 | --- | --- | --- | --- |
-| 2-1 | X1321→1466, landing on the overhead bridge edge; subsequent walking crosses the pit and a jump clears later terrain | 2-2 at10716 | 231 frames later than10485 |
+| 2-1 | X1321→1466, landing on the overhead bridge edge; subsequent movement crosses the pit and an ordinary jump clears later terrain | 2-2 at10716 | 231 frames later than10485 |
 | 3-1 | X2089→2234, landing on the upper staircase; selected setup has taken ordinary damage and uses small Mario | 3-2 at19855 | 643 frames later than19212 |
 | 5-2 | X1353→1498, past a brick row and over the pit; Right+B reaches its far bank | 5-3 at37157 | 231 frames later than36926 |
 | 6-2 | X1289→1434, past two solid pipes; the published route already uses this trick | 6-3 at44322 | Tie |

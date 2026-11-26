@@ -1,11 +1,12 @@
 # E021 — 6-2 vine across two pipes
 
-**Native screening complete: the known teleport passes two real pipes and has
+**Verified result: the known teleport passes two real pipes and has
 a valid repaired continuation, but no earlier 6-3 arrival.** The 2585 configured
-entries include a new 1/8-pixel intermediate lead; preserving completion requires
-surrendering that lead before a narrow floor edge. The selected repaired movie
+entries include a new 1/8-pixel intermediate lead; the tested completion repairs
+surrender that lead before a narrow floor edge. The selected repaired movie
 reaches playable 6-3 at44322, tying the published research parent. Independent
-FCEUX verification is a separate root check. This is not an R000 improvement.
+original-start FCEUX [verification](../verification/README.md) confirms the
+known placement and the repaired completion. This is not an R000 improvement.
 
 ## Established reference and initial plan
 
