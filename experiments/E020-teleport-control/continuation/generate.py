@@ -13,7 +13,7 @@ END = 8300
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument('family', choices=['walk', 'stair', 'second', 'return', 'bridge'])
+    parser.add_argument('family', choices=['walk', 'stair', 'second', 'return', 'bridge', 'leftpipe'])
     parser.add_argument('route', choices=BRANCHES)
     parser.add_argument('--out', required=True, type=Path)
     args = parser.parse_args()
@@ -21,8 +21,9 @@ def main():
     end = END
     trials = [{'id': 'noop', 'edits': []}]
     anchor = None
-    if args.family == 'bridge':
-        branch = {'normal':8353,'teleport':8312}[args.route]
+    if args.family in ('bridge', 'leftpipe'):
+        branch = ({'normal':8353,'teleport':8312} if args.family == 'bridge'
+                  else {'normal':8391,'teleport':8350})[args.route]
         end = 8850
         for delay in [0,1,2,3,6,9]:
             for hold in [12,24,40]:
@@ -31,7 +32,7 @@ def main():
                 if delay:edits.append({'frame':branch+1,'length':delay,'buttons':'.L....B.'})
                 edits.append({'frame':start,'length':hold,'buttons':'.L....BA'})
                 edits.append({'frame':start+hold,'length':end-start-hold+1,'buttons':'.L....B.'})
-                trials.append({'id':f'bridge-d{delay:02d}-h{hold}','edits':edits})
+                trials.append({'id':f'{args.family}-d{delay:02d}-h{hold}','edits':edits})
     elif args.family in ('second', 'return'):
         if args.family == 'second':
             branch = {'normal': 8159, 'teleport': 8110}[args.route]

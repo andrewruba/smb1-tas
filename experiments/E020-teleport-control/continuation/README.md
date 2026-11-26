@@ -161,3 +161,17 @@ route,38 entries; cumulative continuation count232. The nearby overhead roof
 can shorten the jump, so measure actual middle/left pipe landings rather than
 assuming one jump crosses both. No Down input is included. This family is
 committed before execution and uses the unchanged native observer.
+
+## Middle-pipe result and left-pipe hop plan
+
+The38 bridge entries completed. The paired `bridge-d00-h12` reaches the
+middle pipe at8391/X870/Y128 normal and8350/X871/Y128 teleport, still41
+frames apart. Later jump delays diverge, so this comparison uses the matched
+immediate jump. These two original-start movies, under their respective
+`continuation-bridge-ROUTE-001/candidates/`, are the next parents.
+
+Commit the `leftpipe` family before trials: branch8391 normal or8350 teleport,
+horizon8850; Left+B throughout except a Left+B+A jump after delay0/1/2/3/6/9,
+held12/24/40 frames.18 variants and inherited noop per route,38 entries,
+cumulative270/800. Record actual left-pipe landing before selecting a separate
+Down-input family. No pipe-entry or correct-destination result is assumed.
