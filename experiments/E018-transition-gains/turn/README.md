@@ -130,3 +130,44 @@ Use LF line endings explicitly in all compact CSV writers. Keep raw logs and
 exhaustive trial movies under the ignored local prefix. Final catalog must
 separate explicit entries, unique movies, observer replays, local mechanisms,
 correct room arrival, and calibrated full-run timing. There is no gain claim yet.
+
+## Stage A measured result and conditional continuation plan
+
+The initial plan was committed as `8388a937291765cef97c63e0c066e1fc19a29944`.
+All 27 entries completed. The no-op reaches water at 16728 and matches the
+automatic parent baseline's final RAM. All 26 changed entries miss water by
+16850; no engine11 death was observed. The changed suffixes eventually encounter
+the return pipe's side, so their failure does not reject a repair beginning at
+an earlier, alive landing.
+
+The predicted hidden-state mechanism is observed. Prep R/LR16513 leaves speed0,
+force208, RunningSpeed40 and moving left with facing right/both. LA16514 uses
+friction416 and the walking cap24. An A hold of one frame lands16534 at
+X3436.9375/Y128, speed-24, force176. Prep16514 instead permits LB16513 to clear
+RunningSpeed; its one-frame hop lands16535 at X3440.6875, speed-24, force168,
+RunningSpeed0. This later, farther-right state is retained for its different
+force and extra pipe clearance, not discarded because it has less local progress.
+The no-facing-prep control lands16536 with speed-17 and fails the gate.
+
+Four changed entries meet the planned floor/time/speed/destination/survival gate:
+the one-frame-hold R and LR versions at each preparation time. Retain three:
+
+| Seed | Source trial | Landing G | X | Force | Facing | RunningSpeed |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| early-r | p16513-R-h1 | 16534 | 3436.9375 | 176 | 1 | 40 |
+| early-lr | p16513-LR-h1 | 16534 | 3436.9375 | 176 | 3 | 40 |
+| late-r | p16514-R-h1 | 16535 | 3440.6875 | 168 | 1 | 0 |
+
+All three are grounded Y128/high1, speed-24, camera3345, destination2/0,
+engine8, collision255, side timer0, and have no earlier observed side collision
+or death. [stage-b-seeds.json](stage-b-seeds.json) pins their exact full-movie
+hashes and landing observations; the retained FM2s are under `candidates/`.
+The excluded late-LR state is still fully cataloged in Stage A evidence; the
+three-seed limit is a budgeted selection, not proof of full-state equivalence.
+
+The exact conditional configs are `stage-b-early-r.json`,
+`stage-b-early-lr.json` and `stage-b-late-r.json`. Each has the predeclared
+48 variants plus one no-op. The generator `return.py --seed NAME --check`
+verifies them without running an emulator. These 147 additional entries bring
+the maximum episode count to174. They will run only after root commits these
+conditional configs and sends GO. No new dimensions or repair allowance were added.

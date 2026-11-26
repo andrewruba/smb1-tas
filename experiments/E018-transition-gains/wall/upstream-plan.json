@@ -1,0 +1,90 @@
+{
+  "status": "prepared_not_executed",
+  "entries": 290,
+  "branch": 16070,
+  "horizon": 16420,
+  "trigger": "Hold3 from air-h3-s16180-d16183-D lands16178 and matches hold2 X2435.9375 afterDown16183 with a higher earlier arc.",
+  "holds": [
+    2,
+    3
+  ],
+  "prefixes": {
+    "r000": {
+      "prefix_sha256": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+      "input_differences": []
+    },
+    "restore16162": {
+      "prefix_sha256": "8834678c9005bebddc3af2ec076629089b8ce495fa9858fb6ab48630e6ae31da",
+      "input_differences": [
+        {
+          "frame": 16162,
+          "before": "........",
+          "after": "R......."
+        }
+      ]
+    },
+    "firsthop16075": {
+      "prefix_sha256": "92c6061603c7f79ee78579359851a21aeb442ff2cc68c34d7a86560f05a0b829",
+      "input_differences": [
+        {
+          "frame": 16075,
+          "before": "........",
+          "after": ".......A"
+        },
+        {
+          "frame": 16076,
+          "before": "R.......",
+          "after": "R......A"
+        },
+        {
+          "frame": 16107,
+          "before": ".......A",
+          "after": "........"
+        },
+        {
+          "frame": 16108,
+          "before": ".......A",
+          "after": "........"
+        }
+      ]
+    },
+    "residue-o1-n15": {
+      "prefix_sha256": "a7dd947f5b83ef406e26b552157fdc2599b16bbf636f6b2bb10470ad7ef4d926",
+      "input_differences": [
+        {
+          "frame": 16133,
+          "before": "........",
+          "after": "R......."
+        },
+        {
+          "frame": 16146,
+          "before": ".......A",
+          "after": "R......A"
+        },
+        {
+          "frame": 16147,
+          "before": ".......A",
+          "after": "R......A"
+        },
+        {
+          "frame": 16148,
+          "before": ".......A",
+          "after": "R......A"
+        },
+        {
+          "frame": 16149,
+          "before": ".......A",
+          "after": "R......A"
+        }
+      ]
+    }
+  },
+  "config_sha256": "cf7180755204976cc8cece48b6538d2451d0b22c1a3832d56c1584287cf9316c",
+  "generator_sha256": "675a70278aa1021ec34cc5d37286635c452a7c6f58c645fb9d9b8041973566ef",
+  "control_ids": [
+    "noop",
+    "hold3-near-control"
+  ],
+  "shared_reserve_allocated": 0,
+  "note": "Four controller-derived prefixes; no RAM changes. Prefix FM2s retain baseline tails for provenance and are not new emulator trials. Root must commit and authorize before execution."
+}

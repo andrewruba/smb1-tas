@@ -84,3 +84,40 @@ early-ground generator also takes `--part 0..4`. All configs are below1000 entri
 No ROM, emulator, shared harness, earlier experiment or record files are edited.
 Root commits the plan before execution. Completed evidence will record exact
 counts and hashes, restored/no-op controls, selected movies and bounded limits.
+
+## First-family result
+
+The committed841-entry airborne family produced57 room ties at16354,64 arrivals
+at16355 and720 missing targets by16420. No pipe entry precedes16184. All harness
+and observer target observations agree. There are48 entries that begin the pipe
+frame airborne and end grounded in engine3: hold6 enters16184; hold7 enters16185.
+This demonstrates the landing-entry path but not a timing gain.
+
+Hold3 is a potentially useful geometry seed: it lands16178 instead of16174 yet
+reproduces the best grounded Down16183 position2435.9375. Its higher earlier arc
+may avoid the extra wall collision caused by a shifted approach. This is the
+specific reason to consider the already-bounded conditional holds2/3 family,
+subject to root approval of exact prefixes/configs; no new trials yet.
+
+Observation correction: `SaveAB` at `prg.asm:4138–4143` clears LR at the end of
+each normal engine frame. The observer's `lr` column therefore records the
+end-of-frame value, not LR immediately after filtering. UD, raw saved input and
+before-frame state remain useful evidence, but direct LR/foot claims require
+instruction-site FCEUX observations. The initial observer manifest's wording
+"retained filtered LR/UD" is overbroad; this explicit correction applies to it.
+
+## Conditional family now prepared, not executed
+
+Root accepted hold3's matched near-miss position and higher arc as the concrete
+trigger for the preallocated290-entry family. `upstream.py` now fixes holds2/3,
+branch16070/end16420, four controller-derived prefixes and the already-stated
+switch/entry/mask dimensions. The two explicit controls are R000 and the measured
+hold3 near-miss. `upstream-plan.json` pins every prefix movie hash and exact input
+differences; `local/experiments/E018/wall-upstream-configs-001/upstream-001.json`
+is the validated290-entry config. These prepared prefix movies are provenance
+artifacts, not additional executed trials. Await root's commit and GO for this
+family; no shared reserve is used.
+
+The requested hold6/RD same-frame landing entry is retained as
+`candidates/airborne-entry-tie.fm2` for root's instruction-site FCEUX check. Native
+entry16184/next-room16354 tie R000; no full-run gain is claimed.
