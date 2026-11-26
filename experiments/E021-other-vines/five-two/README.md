@@ -32,3 +32,17 @@ Left+B+A jumps after delay0..36 step4, held12/24/40, Left+B on all other suffix
 frames:31 entries. Inspect actual block activation, first groundedY112 landing,
 vine count and camera. Select a measured foothold for a separate vine-hit jump.
 Cumulative 5-2 entries32 including the diagnostic. Commit before running.
+
+## Foothold result and vine-block jump plan
+
+The31 step entries completed. The branch confirms hidden tile1344/Y144 became
+solid$23. Three timings land on it atY112. Select `step-d36-h24.fm2` from
+`local/experiments/E021/five-two-step-001/candidates/`: first landing35478,
+X1354/Y112, leftward speed24, A already released. A second jump must brake or
+redirect enough to hit the vine block overhead.
+
+Commit `vine` family before execution: branch35478/end35900, inherited noop,
+or Right+B for delay0..20 step2, then jump for8/16/24 frames with Right+B+A,
+Left+Right+B+A, or B+A, then neutral to35900.99 variants plus noop=100 entries;
+cumulative132. Score actual vine spawn, attachment and height; direct/restored
+baseline controls remain additional. This is preparation, not a teleport claim.
