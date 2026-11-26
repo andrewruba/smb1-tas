@@ -23,6 +23,14 @@ machine fingerprints, persistent checkpoints, instruction-hook conformance and
 the geometry prerequisite checker remain future work. Native milestones do not
 replace original-start FCEUX or the displayed-finish promotion gate.
 
+The requested breakpoint [harness review](HARNESS_REVIEW.md) now prioritizes
+three small additions: index existing contact states with complete movie
+provenance; check narrow geometry/input prerequisites and exact margins before
+grids; and retain bounded before/after context around declared events. E044–E047
+provide acceptance fixtures for each. These additions are proposed, not yet
+implemented. The immediate payoff is less repeated analysis and better retention
+of useful ties, rather than a larger number of trials.
+
 [E046](../experiments/E046-retimed-paratroopa/README.md) is its first new
 gameplay pilot: two short plant-clearing jumps followed by fresh floor jumps
 confirm ascending paratroopa stomps on16069 with gravity40 retained. Both
