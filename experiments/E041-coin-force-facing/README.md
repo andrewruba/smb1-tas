@@ -1,10 +1,31 @@
 # E041 — Couple free force preparation with right-facing countersteering
 
-## Definition before trials
+## Verified pilot result
+
+The six-entry pilot at commit `4713df3` reached the new contact exactly. The
+combined case grounds at **X472.0/Y176 on6789**; force alone reaches471.625,
+facing/countersteer alone471.875, and the old and matched late-Right controls
+471.25. All17 predicted combined checkpoints match native observations. All1683
+historical control values and seven full harness/observer terminal RAM pairs match.
+
+Original-start FCEUX independently matches33 updates across51 fields and both
+2048-byte snapshots. Its instruction hooks confirm the6790 head probe reads
+brick82 at X472/Y172 while rising at−4, then calls `PlayerHeadCollision`. The
+brick becomes35, BlockBounceTimer becomes16 and vertical speed becomes0.
+The force-only prefix change is also confirmed: among the51 watched fields,
+6759 changes only force and saved input;6760–6764 change only force.
+See `evidence/pilot-summary.json`, `evidence/pilot-checkpoints.csv` and
+`evidence/verification.json`.
+
+This is a verified local contact, not a route gain. The inherited next frames
+still eject left, ending6790 at X471 and6791 at X470. The195-entry continuation
+defined below tests how to retain this new state and turn it into passage.
+
+## Original six-entry definition
 
 Six fixed controller-input entries, branch after6758 through6791, from the
-complete E026 `priornone-j6767-h2-inherit.fm2`. No E041 gameplay has run.
-Root reviews and commits the definition before GO. The unchanged bounded input
+complete E026 `priornone-j6767-h2-inherit.fm2`. This definition preceded execution
+and was committed at `4713df3` before GO. The unchanged bounded input
 harness runs these entries; the unchanged E026 Lua observer replays their exact
 job and horizon, with an E041 wrapper that validates provenance and output paths.
 No RAM, ROM, registers, shared tools or emulator changes are part of this pilot.
@@ -94,7 +115,12 @@ playable8-1 at7933. Full-run promotion requires original-start pinned FCEUX and
 the calibrated displayed finish before17868. Stop this six-entry pilot at6791;
 do not silently expand the controls, steering or horizon.
 
-## Reproduction after root review, commit and GO
+## Pilot reproduction and evidence checking
+
+The first two commands below check the original frozen definition at commit
+`4713df3`; use that checkout to repeat its original run. In the results checkout,
+`python3 experiments/E041-coin-force-facing/catalog_pilot.py` checks the historical
+pins against that commit, current executed dependencies and all saved results.
 
 ```sh
 python3 experiments/E041-coin-force-facing/generate.py
@@ -107,3 +133,52 @@ Definition/source hashes are pinned before execution. Large logs and exported
 trial movies stay in ignored `local/experiments/E041/`; selected evidence remains
 with this experiment. Root owns git, generated progress and FCEUX. No timing gain
 or new record is claimed by this definition.
+
+## Bounded continuation, defined before execution
+
+From the exact verified `candidates/combined.fm2`, branch after6790 and end6843.
+No continuation trials have run. The three controls retain the inherited suffix,
+with no edit, only Left6791, or only Left6792. The other192 entries are exactly:
+
+`2 Left times × 2 first-A times × 2 A holds × 2 A periods × 3 releases × 2 release styles × 2 first-jump directions`.
+
+The fixed choices are Left6791/6792; first A6796/6797; A hold1/2; period4/5;
+release6803/6804/6807; immediate RB or one LR frame followed by RB; and A-only
+versus Left+A on the first fresh jump. All grid rows6791–6843 start neutral.
+Add the selected one-frame Left, then A pulses only before release, truncating
+a hold at release. In the Left+A variant, add Left only on that first A frame.
+Release applies RB through6843, optionally preceded by its single LR frame.
+The complete prefix through6790 and suffix from6844 remain untouched.
+
+There are **195 explicit entries and195 distinct complete movies**, plus two
+harness and two observer controls. No conditional extension or recovery hop is
+included. `continuation.py` reconstructs and pins every complete movie.
+
+The first brick bump sets vertical speed0, unlike the later solid-bonk branch
+that sets1. Its temporary tile35 is still solid to player collision. With the
+earliest Left, source arithmetic predicts the next landing6795 and a fresh
+jump6796;6797 and period5 guard the phase. Left delayed to6792 is predicted to
+cost2px. Around6803, the predicted left probe X+2 reaches the next column, so
+release6803/6804 brackets the resulting correction tradeoff;6807 permits another
+cycle. These continuation predictions are not measured outcomes.
+
+The continuation observer retains the E026 observer logic and adds the read-only
+BlockBounceTimer byte `$0784`, totaling52 RAM fields. It checks the inherited
+6791 sample against the pilot and all196 full terminal RAM states against the
+harness, as well as full-state restoration and repeated-baseline controls. The
+original pilot observer, source pins and verification evidence remain unchanged.
+
+Score fresh-A acceptance, landings, ejection direction, passage, recovery speed
+and camera separation together. At6843, E017 is X558.9375, camera426,
+separation132.9375, speed40, groundedY112. Retain strict fractional Pareto gains
+within comparable viable geometry and distinct useful contact states separately.
+A positive state must earn a separately committed whole-route continuation;
+this horizon alone cannot establish the correct warp or a time saving.
+
+```sh
+python3 experiments/E041-coin-force-facing/continuation.py
+python3 experiments/E041-coin-force-facing/check_continuation.py
+# Only after the frozen continuation is committed and root gives GO:
+python3 scripts/try_inputs.py --movie experiments/E041-coin-force-facing/candidates/combined.fm2 --config experiments/E041-coin-force-facing/continuation-config.json --out local/experiments/E041/continuation-001 --timeout 180
+python3 experiments/E041-coin-force-facing/continuation_observe.py --run local/experiments/E041/continuation-001 --out local/experiments/E041/continuation-observed-001
+```

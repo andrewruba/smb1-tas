@@ -63,14 +63,21 @@ frame earlier instead loses the cached-speed25 gate; jumping with Left skips
 the grounded facing update. These source/trace comparisons are not a replay
 of a new route or an exhaustive third-entrance search.
 
-The next concrete hypothesis concerns E026's early coin contact. Its low-floor
-route stops short of the X472 head-probe threshold. Force preparation alone on
-the existing left-facing trajectory cannot close that gap. A different coupled
-sequence prepares fractional force during capped motion, then changes facing
-and approach speed before the coin. Source arithmetic predicts a safe coin
-contact followed by grounded X472 at6789, but this is untested until E041's
-matched controller-only pilot. Confirm the state and fresh jump before planning
-any clip recovery. A head contact alone is not a route improvement.
+[E041](../experiments/E041-coin-force-facing/README.md) closes E026's local
+3/4px head-contact deficit by combining capped-motion force preparation with
+right-facing countersteering. Its six matched histories show that the combined
+policy reaches grounded X472 at6789; either factor alone misses. Original-start
+FCEUX matches 1,683 field values and both complete branch/terminal RAM snapshots,
+and observes the actual brick-head handler on6790. The subsequent inherited
+inputs still eject Mario backward. This is a new reachable contact, not a route
+or timing gain.
+
+The next committed family tests195 recoveries through6843, varying the first
+Left, fresh-jump cadence and release into running. The first brick bump sets
+vertical speed0; its temporary blank-looking tile remains solid, so subsequent
+contacts can have a different cycle. Observe actual passage, speed and camera
+separation before allocating a full-route continuation. Compare against E017's
+retained nine-frame local gain, not only R000's slower early contact route.
 
 The later roof-route arm remains parked. Any new family must be defined and
 committed before execution; carry any earlier correct section through the finish.

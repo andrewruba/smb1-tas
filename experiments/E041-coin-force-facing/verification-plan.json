@@ -1,0 +1,13 @@
+{
+  "kind": "Read-only independent verification of an already tested exact controller history",
+  "movie": "experiments/E041-coin-force-facing/candidates/combined.fm2",
+  "movie_sha256": "65d4a9e259318b8ccb53454e5b4f0403e4675a89e1c0b7b1e156c26c2b5c0d49",
+  "original_start": true,
+  "first_observed_frame": 6758,
+  "last_frame": 6791,
+  "new_input_trials": 0,
+  "purpose": "Compare original-start FCEUX branch and terminal RAM plus all 51 native fields on 33 updates; verify the actual head probe and head-collision instruction path on frame6790.",
+  "expected_native_contact": {"ground_frame": 6789, "x": 472, "y": 176, "force": 148, "cached_speed": 2, "running_speed": 39},
+  "head_sites": {"head_probe_result": "0xdcc4", "head_collision": "0xbced", "head_speed_reset": "0xdcf2"},
+  "scope": "This observation neither extends the input search nor establishes a completed passage, earlier warp or full-run saving. Driver and worker hashes are recorded at execution."
+}

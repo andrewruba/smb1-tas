@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "id": "E041",
+  "stage": "continuation",
+  "status": "defined_not_run",
+  "parent_movie": "experiments/E041-coin-force-facing/candidates/combined.fm2",
+  "parent_sha256": "65d4a9e259318b8ccb53454e5b4f0403e4675a89e1c0b7b1e156c26c2b5c0d49",
+  "branch_frame": 6790,
+  "end_frame": 6843,
+  "explicit_entries": 195,
+  "maximum_explicit_entries": 195,
+  "unique_explicit_histories": 195,
+  "conditional_entries": 0,
+  "automatic_harness_controls": 2,
+  "automatic_observer_controls": 2,
+  "controls": [
+    "inherited-control",
+    "only-l6791",
+    "only-l6792"
+  ],
+  "bounds": {
+    "first_left": [
+      6791,
+      6792
+    ],
+    "first_a": [
+      6796,
+      6797
+    ],
+    "a_hold": [
+      1,
+      2
+    ],
+    "a_period": [
+      4,
+      5
+    ],
+    "release": [
+      6803,
+      6804,
+      6807
+    ],
+    "release_style": [
+      "rb",
+      "lr-rb"
+    ],
+    "first_jump": [
+      "a",
+      "la"
+    ]
+  },
+  "policy": "Grid: replace6791\u20136843 with neutral; add one Left at selected first_left; one/two-frame A pulses start at first_a and repeat by a_period only before release, truncating holds at release. In la cases, add Left only on first_a. At release either RB immediately or one LR frame then RB through6843. Controls retain all other inherited inputs. Every history preserves full original-start prefix through6790 and inherited suffix from6844.",
+  "observed_branch": {
+    "frame": 6790,
+    "x": 471,
+    "y": 172,
+    "yspeed": 0,
+    "state": 1,
+    "speed": 0,
+    "force": 148,
+    "abs_speed": 2,
+    "facing": 1,
+    "moving": 1,
+    "collision": 254,
+    "side_timer": 16,
+    "camera": 359,
+    "running_speed": 39,
+    "brick176": 35,
+    "block_bounce": 16
+  },
+  "source_rationale": [
+    "The observed first brick bump sets vertical speed0 and BlockBounceTimer16 and changes brick82 to35.",
+    "Temporary metatile35 is still solid to player collision, so a later aligned head contact may select NYSpd1 rather than restart the brick animation.",
+    "With L6791 then neutral, gravity predicts landing6795;6796 is the first subsequent fresh-A target,6797 a guard. These continuation predictions remain unmeasured.",
+    "The early Left is predicted to set moving2 and convert airborne foot correction to+1. Delaying Left to6792 costs2px and provides an edge/negative comparison.",
+    "A four-frame solid-bonk cycle is source-supported; period5 tests the contact/landing guard.",
+    "At predicted6803 prelanding X478.9375, the left side probe X+2 reaches column480; releases6803/6804 bracket that possible ejection change,6807 permits another cycle.",
+    "First-jump LA tests its direction/ejection tradeoff while preserving the already-observed6790 head contact; it does not rely on the temporary tile being passable."
+  ],
+  "observer": {
+    "worker": "continuation_observe.lua",
+    "change": "Exact E026 observer plus read-only BlockBounceTimer at0x0784; original pilot observer and pins untouched.",
+    "ram_fields": 52,
+    "pilot_overlap": {
+      "trial": "inherited-control",
+      "frame": 6791,
+      "fields": 51
+    },
+    "terminal_ram_pairs": 196
+  },
+  "screening": {
+    "frame": 6843,
+    "reference": {
+      "experiment": "E017",
+      "x": 558.9375,
+      "camera": 426,
+      "separation": 132.9375,
+      "speed": 40,
+      "y": 112,
+      "state": 0
+    },
+    "viable_context": {
+      "world": 3,
+      "level": 1,
+      "mode": 1,
+      "task": 3,
+      "engine": 8,
+      "area_type": 2,
+      "pointer": 47,
+      "entrance": 0,
+      "yhigh": 1,
+      "player_size": 1,
+      "player_status": 0
+    },
+    "comparison": "Compare X, camera separation and signed speed within viable geometry; retain all strict fractional Pareto improvements and distinct useful vertical/contact states. Do not equate different height/landing geometry with a gain.",
+    "diagnostics": [
+      "first grounded frames and fresh-A acceptance",
+      "head-contact vertical interruption and brick/bounce state",
+      "left/right ejection transitions",
+      "speed recovery and first40",
+      "camera separation and passage geometry"
+    ],
+    "followup": "A competitive positive state or concrete useful new contact earns a separately defined bounded full-route continuation. No recovery-hop extension or full-route trial is included here."
+  },
+  "later_scoring": {
+    "correct_warp_before": 7238,
+    "eight_one_ready_before": 7933,
+    "displayed_finish_before": 17868
+  },
+  "stop": "Stop after195 entries and unchanged observations through6843. No other prefixes, repairs, release timings, hops or longer horizons without a separately committed definition.",
+  "source_anchors": {
+    "path": "external/smb1-disassembly/src/prg.asm",
+    "ranges": [
+      [
+        4398,
+        4419
+      ],
+      [
+        4735,
+        4802
+      ],
+      [
+        4886,
+        5135
+      ],
+      [
+        6151,
+        6260
+      ],
+      [
+        6487,
+        6537
+      ],
+      [
+        6664,
+        6730
+      ],
+      [
+        11149,
+        11281
+      ],
+      [
+        11547,
+        11583
+      ]
+    ]
+  }
+}
