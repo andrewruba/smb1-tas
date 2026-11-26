@@ -1,0 +1,636 @@
+{
+  "schema_version": 1,
+  "experiment": "E040-offset-recovery-coupling",
+  "status": "defined_not_run",
+  "generator_sha256": "7cc63725c9d9c14e36323017355daa45f94825ab110abb474042a63edd56e930",
+  "bounds": {
+    "branch_frame": 6814,
+    "end_frame": 6843,
+    "exit_frames": [
+      6799,
+      6800,
+      6801,
+      6802
+    ],
+    "prep_delays": [
+      17,
+      18,
+      19
+    ],
+    "prep_buttons": ".L....B.",
+    "prep_length": 1,
+    "stroke_buttons": "R.....BA",
+    "stroke_holds": [
+      1,
+      2,
+      4
+    ]
+  },
+  "counts": {
+    "families": 4,
+    "explicit_entries": 40,
+    "changed_entries": 36,
+    "inherited_noops": 4,
+    "additional_harness_baselines": 4,
+    "unique_explicit_movie_hashes": 40
+  },
+  "source_pins": [
+    {
+      "path": "scripts/try_inputs.py",
+      "sha256": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+    },
+    {
+      "path": "experiments/E008-4-2-top-route/clip_sweep.py",
+      "sha256": "42e11871112bbcde8ea07b77fc615f335775dcb39ed241c80c7373923ff62bb2"
+    },
+    {
+      "path": "experiments/E008-4-2-top-route/source.json",
+      "sha256": "8684c7d3cc4f2d28319b10447fee33f5c024fcfe033fa93a30e8fc01ff141a7d"
+    },
+    {
+      "path": "experiments/E008-4-2-top-route/candidates/top-route-seven-frame-local.fm2",
+      "sha256": "aed5180ce71abff6821f486e744a179df40cc44e9b6365571597132d685e81ef"
+    },
+    {
+      "path": "experiments/E017-acceleration-physics/camera/candidates/recovery-hop-fast.fm2",
+      "sha256": "515fd8c3a2e54d98acc071031e758d4d6f8721da35d6414c63d265fdc8aa1474"
+    }
+  ],
+  "original_e008_run": {
+    "path": "local/experiments/E008/clip-003/run.json",
+    "sha256": "fb7234bc917b34f6d55a7fe14bb7c45bdc88e39ec7461749c2fc0f65494786e6",
+    "source": {
+      "commit": "d7c35d8f2daee48b40b33148a7a9d92530e1afdb",
+      "dirty": true
+    },
+    "configuration_sha256": "2751be26f70c2cbcbbe9ed2ba732bf6ec92187ee4427f11e331b07e55a894ee0",
+    "branch_frame": 6768,
+    "end_frame": 6843,
+    "note": "Original run provenance reports a dirty checkout; the commit alone does not identify all executed files. Exact copied parents are independently reconstructed from pinned committed input bytes and the specialized corrected macro above. Ignored source files are optional, but checked when present."
+  },
+  "parents": [
+    {
+      "family": "exit6799",
+      "exit_frame": 6799,
+      "path": "parents/exit6799.fm2",
+      "sha256": "ebbef30667f3dee81bdfa7e1f12edac39b5fcd39c318b6d4468b9b00ea2ce218",
+      "original_candidate_path": "local/experiments/E008/clip-003/candidates/j6774-h11-b8-t6791-e6799.fm2",
+      "original_candidate_sha256": "ebbef30667f3dee81bdfa7e1f12edac39b5fcd39c318b6d4468b9b00ea2ce218",
+      "source_trial": {
+        "id": "j6774-h11-b8-t6791-e6799",
+        "edits": [
+          {
+            "frame": 6771,
+            "length": 2,
+            "buttons": "R.....B."
+          },
+          {
+            "frame": 6773,
+            "length": 1,
+            "buttons": ".L....B."
+          },
+          {
+            "frame": 6774,
+            "length": 2,
+            "buttons": "......BA"
+          },
+          {
+            "frame": 6776,
+            "length": 8,
+            "buttons": ".L....BA"
+          },
+          {
+            "frame": 6784,
+            "length": 1,
+            "buttons": "R.....BA"
+          },
+          {
+            "frame": 6785,
+            "length": 6,
+            "buttons": "R.....B."
+          },
+          {
+            "frame": 6791,
+            "length": 2,
+            "buttons": ".L....B."
+          },
+          {
+            "frame": 6793,
+            "length": 6,
+            "buttons": "......B."
+          },
+          {
+            "frame": 6799,
+            "length": 1,
+            "buttons": "R.....BA"
+          },
+          {
+            "frame": 6800,
+            "length": 6,
+            "buttons": "R.....B."
+          }
+        ]
+      },
+      "source_parameters": {
+        "jump": 6774,
+        "hold": 11,
+        "backward": 8,
+        "tap": 6791,
+        "exit": 6799,
+        "withhold_resume_right": false
+      }
+    },
+    {
+      "family": "exit6800",
+      "exit_frame": 6800,
+      "path": "parents/exit6800.fm2",
+      "sha256": "3ac2c48145faf3c5a6bae1b904e9f056739edb9c8ed64dfce482191f3b5b3dbd",
+      "original_candidate_path": "local/experiments/E008/clip-003/candidates/j6774-h11-b8-t6791-e6800.fm2",
+      "original_candidate_sha256": "3ac2c48145faf3c5a6bae1b904e9f056739edb9c8ed64dfce482191f3b5b3dbd",
+      "source_trial": {
+        "id": "j6774-h11-b8-t6791-e6800",
+        "edits": [
+          {
+            "frame": 6771,
+            "length": 2,
+            "buttons": "R.....B."
+          },
+          {
+            "frame": 6773,
+            "length": 1,
+            "buttons": ".L....B."
+          },
+          {
+            "frame": 6774,
+            "length": 2,
+            "buttons": "......BA"
+          },
+          {
+            "frame": 6776,
+            "length": 8,
+            "buttons": ".L....BA"
+          },
+          {
+            "frame": 6784,
+            "length": 1,
+            "buttons": "R.....BA"
+          },
+          {
+            "frame": 6785,
+            "length": 6,
+            "buttons": "R.....B."
+          },
+          {
+            "frame": 6791,
+            "length": 2,
+            "buttons": ".L....B."
+          },
+          {
+            "frame": 6793,
+            "length": 7,
+            "buttons": "......B."
+          },
+          {
+            "frame": 6800,
+            "length": 1,
+            "buttons": "R.....BA"
+          },
+          {
+            "frame": 6801,
+            "length": 5,
+            "buttons": "R.....B."
+          }
+        ]
+      },
+      "source_parameters": {
+        "jump": 6774,
+        "hold": 11,
+        "backward": 8,
+        "tap": 6791,
+        "exit": 6800,
+        "withhold_resume_right": false
+      }
+    },
+    {
+      "family": "exit6801",
+      "exit_frame": 6801,
+      "path": "parents/exit6801.fm2",
+      "sha256": "c4ebf38d58df3ae442962061531c4138fb654f333779854519249a99d6d03939",
+      "original_candidate_path": "local/experiments/E008/clip-003/candidates/j6774-h11-b8-t6791-e6801.fm2",
+      "original_candidate_sha256": "c4ebf38d58df3ae442962061531c4138fb654f333779854519249a99d6d03939",
+      "source_trial": {
+        "id": "j6774-h11-b8-t6791-e6801",
+        "edits": [
+          {
+            "frame": 6771,
+            "length": 2,
+            "buttons": "R.....B."
+          },
+          {
+            "frame": 6773,
+            "length": 1,
+            "buttons": ".L....B."
+          },
+          {
+            "frame": 6774,
+            "length": 2,
+            "buttons": "......BA"
+          },
+          {
+            "frame": 6776,
+            "length": 8,
+            "buttons": ".L....BA"
+          },
+          {
+            "frame": 6784,
+            "length": 1,
+            "buttons": "R.....BA"
+          },
+          {
+            "frame": 6785,
+            "length": 6,
+            "buttons": "R.....B."
+          },
+          {
+            "frame": 6791,
+            "length": 2,
+            "buttons": ".L....B."
+          },
+          {
+            "frame": 6793,
+            "length": 8,
+            "buttons": "......B."
+          },
+          {
+            "frame": 6801,
+            "length": 1,
+            "buttons": "R.....BA"
+          },
+          {
+            "frame": 6802,
+            "length": 4,
+            "buttons": "R.....B."
+          }
+        ]
+      },
+      "source_parameters": {
+        "jump": 6774,
+        "hold": 11,
+        "backward": 8,
+        "tap": 6791,
+        "exit": 6801,
+        "withhold_resume_right": false
+      }
+    },
+    {
+      "family": "exit6802",
+      "exit_frame": 6802,
+      "path": "parents/exit6802.fm2",
+      "sha256": "feacaa741fdcf661401553856a552908b8a702e9173d13a605f3e31f3bc95bf6",
+      "original_candidate_path": "local/experiments/E008/clip-003/candidates/j6774-h11-b8-t6791-e6802.fm2",
+      "original_candidate_sha256": "feacaa741fdcf661401553856a552908b8a702e9173d13a605f3e31f3bc95bf6",
+      "source_trial": {
+        "id": "j6774-h11-b8-t6791-e6802",
+        "edits": [
+          {
+            "frame": 6771,
+            "length": 2,
+            "buttons": "R.....B."
+          },
+          {
+            "frame": 6773,
+            "length": 1,
+            "buttons": ".L....B."
+          },
+          {
+            "frame": 6774,
+            "length": 2,
+            "buttons": "......BA"
+          },
+          {
+            "frame": 6776,
+            "length": 8,
+            "buttons": ".L....BA"
+          },
+          {
+            "frame": 6784,
+            "length": 1,
+            "buttons": "R.....BA"
+          },
+          {
+            "frame": 6785,
+            "length": 6,
+            "buttons": "R.....B."
+          },
+          {
+            "frame": 6791,
+            "length": 2,
+            "buttons": ".L....B."
+          },
+          {
+            "frame": 6793,
+            "length": 9,
+            "buttons": "......B."
+          },
+          {
+            "frame": 6802,
+            "length": 1,
+            "buttons": "R.....BA"
+          },
+          {
+            "frame": 6803,
+            "length": 3,
+            "buttons": "R.....B."
+          }
+        ]
+      },
+      "source_parameters": {
+        "jump": 6774,
+        "hold": 11,
+        "backward": 8,
+        "tap": 6791,
+        "exit": 6802,
+        "withhold_resume_right": false
+      }
+    }
+  ],
+  "configs": [
+    {
+      "family": "exit6799",
+      "path": "configs/exit6799.json",
+      "sha256": "3ed2ed6c697914cdfdaedb8da9d5d819a0d634f0676bc855ac25afe9aa8f51e7",
+      "parent": "parents/exit6799.fm2",
+      "explicit_trial_count": 10
+    },
+    {
+      "family": "exit6800",
+      "path": "configs/exit6800.json",
+      "sha256": "59ad573d87a91cd0b77f1cc7128e05f8c40ccb77229804235dca8ae98d0a53d2",
+      "parent": "parents/exit6800.fm2",
+      "explicit_trial_count": 10
+    },
+    {
+      "family": "exit6801",
+      "path": "configs/exit6801.json",
+      "sha256": "15bd6fb51eff6cddc84175792f5116abf9a35eb15f9e0249e44cc8f1f1d73cb6",
+      "parent": "parents/exit6801.fm2",
+      "explicit_trial_count": 10
+    },
+    {
+      "family": "exit6802",
+      "path": "configs/exit6802.json",
+      "sha256": "89d4f82220838fd5d6d98049ae05a0f1d29724d312593c3fab7de0d5fa436989",
+      "parent": "parents/exit6802.fm2",
+      "explicit_trial_count": 10
+    }
+  ],
+  "trial_movies": [
+    {
+      "family": "exit6799",
+      "trial_id": "noop",
+      "sha256": "ebbef30667f3dee81bdfa7e1f12edac39b5fcd39c318b6d4468b9b00ea2ce218"
+    },
+    {
+      "family": "exit6799",
+      "trial_id": "p6816-h1",
+      "sha256": "888f75da6dee5af75ab9c42562e26f4e9dea5051408490bc83cac0ce12c63292"
+    },
+    {
+      "family": "exit6799",
+      "trial_id": "p6816-h2",
+      "sha256": "6fe2ead7ce9038cba7e88e6b494a4f0e5b1ddd0bf44f185a6b2a5a9efe1c077c"
+    },
+    {
+      "family": "exit6799",
+      "trial_id": "p6816-h4",
+      "sha256": "08a05b96f165c8f4b5897433afa27973aa8d9924e929d680438eb325054b5476"
+    },
+    {
+      "family": "exit6799",
+      "trial_id": "p6817-h1",
+      "sha256": "515fd8c3a2e54d98acc071031e758d4d6f8721da35d6414c63d265fdc8aa1474"
+    },
+    {
+      "family": "exit6799",
+      "trial_id": "p6817-h2",
+      "sha256": "0d27ca59a09d004a60bc871374799fbd74940836fdc430ea153db91fd761c9f9"
+    },
+    {
+      "family": "exit6799",
+      "trial_id": "p6817-h4",
+      "sha256": "d3766c6c972e88f9ce9172e7d0206b311cf69d3d234a930787e483ca35ba5bc1"
+    },
+    {
+      "family": "exit6799",
+      "trial_id": "p6818-h1",
+      "sha256": "01a416f626f1ecfd669d39fdcff7968e606450c94fdbebc8586f9bb0321415c0"
+    },
+    {
+      "family": "exit6799",
+      "trial_id": "p6818-h2",
+      "sha256": "667ee66d27d6eee5cc0670e65ff68ee6009f162787066c12119e96f1e047d3d3"
+    },
+    {
+      "family": "exit6799",
+      "trial_id": "p6818-h4",
+      "sha256": "8196ba0be9a6b7d21fd6fcd4473475f41904438bc5c0b79458863c0d6acf5280"
+    },
+    {
+      "family": "exit6800",
+      "trial_id": "noop",
+      "sha256": "3ac2c48145faf3c5a6bae1b904e9f056739edb9c8ed64dfce482191f3b5b3dbd"
+    },
+    {
+      "family": "exit6800",
+      "trial_id": "p6817-h1",
+      "sha256": "9f6d51d98284f0ec7f9edfd34bd6db81323fe20ece05a71b8e2234ec9c1f70b2"
+    },
+    {
+      "family": "exit6800",
+      "trial_id": "p6817-h2",
+      "sha256": "24dc42b3740cd94ecc010f2c1217df86bd647962ad382fa160eb016356c5b6db"
+    },
+    {
+      "family": "exit6800",
+      "trial_id": "p6817-h4",
+      "sha256": "05b8135c177de2cf1891d341f17a44a629e0f2fc03213988788becc3eb3c7e3e"
+    },
+    {
+      "family": "exit6800",
+      "trial_id": "p6818-h1",
+      "sha256": "9e27bd6307021360ba07bac92312162115f02b2633931751608ef58928ebdbf6"
+    },
+    {
+      "family": "exit6800",
+      "trial_id": "p6818-h2",
+      "sha256": "702ab9b3e5a3b0e87f8d6368a273d080edf7a61ebeef222bd8b1917e9ced9082"
+    },
+    {
+      "family": "exit6800",
+      "trial_id": "p6818-h4",
+      "sha256": "3d29b903d6484ddd19540f61c5cf40f8204bf5427e5e1e3bda0adfcb72b7ed6e"
+    },
+    {
+      "family": "exit6800",
+      "trial_id": "p6819-h1",
+      "sha256": "985176a6e064255929723119edf4adc98a4bce87e47fcb05a91207414b31dada"
+    },
+    {
+      "family": "exit6800",
+      "trial_id": "p6819-h2",
+      "sha256": "344492387b051f861897ab339491e2e4bc18649ff48678a443c2279dc3d47b7f"
+    },
+    {
+      "family": "exit6800",
+      "trial_id": "p6819-h4",
+      "sha256": "0c8ac94310a12b2286ed30696cfb89f9724b61db988a657f22a2d54c74502358"
+    },
+    {
+      "family": "exit6801",
+      "trial_id": "noop",
+      "sha256": "c4ebf38d58df3ae442962061531c4138fb654f333779854519249a99d6d03939"
+    },
+    {
+      "family": "exit6801",
+      "trial_id": "p6818-h1",
+      "sha256": "afd956552590eafaa8ca96dfe3f4eb6ada2337b77171a37c591fa4c4c92d4560"
+    },
+    {
+      "family": "exit6801",
+      "trial_id": "p6818-h2",
+      "sha256": "33e5ac3fd7a0b383d1ecb6748706471afc1060d9eff2aa545e9fc883cae4078b"
+    },
+    {
+      "family": "exit6801",
+      "trial_id": "p6818-h4",
+      "sha256": "6afc3e3de14aba65585745d7ab616a9379cd42a1f1861f017b8526f473321ed1"
+    },
+    {
+      "family": "exit6801",
+      "trial_id": "p6819-h1",
+      "sha256": "b9535b6c1dfdb5689cd0369c4f3f33de535173e279675a4e0c88f9ae705ae8e1"
+    },
+    {
+      "family": "exit6801",
+      "trial_id": "p6819-h2",
+      "sha256": "d3a47a83018995bbba3a410c61ef5bcb1d5b1a6a633689022929822dbf102c1c"
+    },
+    {
+      "family": "exit6801",
+      "trial_id": "p6819-h4",
+      "sha256": "59007e5fd0ae6cd821bc47335e8d310ffa92072a78272694664108b65ba65f55"
+    },
+    {
+      "family": "exit6801",
+      "trial_id": "p6820-h1",
+      "sha256": "e622cdfe1f14df83874e66bbf5740fc346d0e4114eac994eaf9393b4635ab037"
+    },
+    {
+      "family": "exit6801",
+      "trial_id": "p6820-h2",
+      "sha256": "7ee96851cbfe1c74504dbebe7917321b39e9c61bb7ac1c28bb668f72a3272522"
+    },
+    {
+      "family": "exit6801",
+      "trial_id": "p6820-h4",
+      "sha256": "a2f6ac3419bd06517ff40dc2f3ca8be19a6c70b67a6c9e500bc96768a773145c"
+    },
+    {
+      "family": "exit6802",
+      "trial_id": "noop",
+      "sha256": "feacaa741fdcf661401553856a552908b8a702e9173d13a605f3e31f3bc95bf6"
+    },
+    {
+      "family": "exit6802",
+      "trial_id": "p6819-h1",
+      "sha256": "5c387ea6aafdf9bb81ca1a2da58644d07a827cc9f2f542c0ba63ee64c0970fb6"
+    },
+    {
+      "family": "exit6802",
+      "trial_id": "p6819-h2",
+      "sha256": "eeef880b5d03130573d8a6a306f5812915b1746de4c69304ba878d08635b488a"
+    },
+    {
+      "family": "exit6802",
+      "trial_id": "p6819-h4",
+      "sha256": "3a64008ef0e31ed622db301896a5c398d1757e9dc53ad2ad4e227f8a51998e5d"
+    },
+    {
+      "family": "exit6802",
+      "trial_id": "p6820-h1",
+      "sha256": "6dee0c353adfc55181cb8fe84164a91593c1cb6cae8fd8148b2893b12351f538"
+    },
+    {
+      "family": "exit6802",
+      "trial_id": "p6820-h2",
+      "sha256": "e80bc81fdfea15a3736e5f1db181d5fca50d17c8d30aca2f6c02fca5549a8e63"
+    },
+    {
+      "family": "exit6802",
+      "trial_id": "p6820-h4",
+      "sha256": "8085cbdd26446cc4526fd20e8ed2e6550e0802915e7eaaa6fed1cc3e7dc5487f"
+    },
+    {
+      "family": "exit6802",
+      "trial_id": "p6821-h1",
+      "sha256": "c3302c9ce031802cc2bc60c2e23e01d19fa721b02c60af7501b4262d20264d60"
+    },
+    {
+      "family": "exit6802",
+      "trial_id": "p6821-h2",
+      "sha256": "f546797e703e03de8cd2596d6353f8ad49eefc24c25c449f14d17f1bf11b6160"
+    },
+    {
+      "family": "exit6802",
+      "trial_id": "p6821-h4",
+      "sha256": "8c9b1957a2a845a01f6754e246eb9b55625b328d4b428280a7e334237989f631"
+    }
+  ],
+  "benchmark": {
+    "path": "experiments/E017-acceleration-physics/camera/candidates/recovery-hop-fast.fm2",
+    "sha256": "515fd8c3a2e54d98acc071031e758d4d6f8721da35d6414c63d265fdc8aa1474",
+    "family": "exit6799",
+    "trial_id": "p6817-h1",
+    "full_movie_byte_equal": true,
+    "controller_prefix_equal_through": 6843,
+    "commands_equal_entire_movie": true,
+    "controller_two_equal_entire_movie": true,
+    "headers_equal": true,
+    "additional_benchmark_entry": false
+  },
+  "preservation": "Only controller-one fields in declared edits change. Every other byte, including header, reset/power commands, controller two, original-start prefix, suffix and inherited Up inputs, is preserved. No RAM writes or emulator execution occur in this generator.",
+  "generated_files": [
+    {
+      "path": "configs/exit6799.json",
+      "sha256": "3ed2ed6c697914cdfdaedb8da9d5d819a0d634f0676bc855ac25afe9aa8f51e7"
+    },
+    {
+      "path": "configs/exit6800.json",
+      "sha256": "59ad573d87a91cd0b77f1cc7128e05f8c40ccb77229804235dca8ae98d0a53d2"
+    },
+    {
+      "path": "configs/exit6801.json",
+      "sha256": "15bd6fb51eff6cddc84175792f5116abf9a35eb15f9e0249e44cc8f1f1d73cb6"
+    },
+    {
+      "path": "configs/exit6802.json",
+      "sha256": "89d4f82220838fd5d6d98049ae05a0f1d29724d312593c3fab7de0d5fa436989"
+    },
+    {
+      "path": "parents/exit6799.fm2",
+      "sha256": "ebbef30667f3dee81bdfa7e1f12edac39b5fcd39c318b6d4468b9b00ea2ce218"
+    },
+    {
+      "path": "parents/exit6800.fm2",
+      "sha256": "3ac2c48145faf3c5a6bae1b904e9f056739edb9c8ed64dfce482191f3b5b3dbd"
+    },
+    {
+      "path": "parents/exit6801.fm2",
+      "sha256": "c4ebf38d58df3ae442962061531c4138fb654f333779854519249a99d6d03939"
+    },
+    {
+      "path": "parents/exit6802.fm2",
+      "sha256": "feacaa741fdcf661401553856a552908b8a702e9173d13a605f3e31f3bc95bf6"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "id": "E040",
+  "status": "defined_not_run",
+  "baseline_record": "R000",
+  "hypothesis": "Pair existing higher-offset E008 contact states with the known E017 cached-speed/facing recovery hop; measure progress and separation together.",
+  "branch_frame": 6814,
+  "end_frame": 6843,
+  "parent_exits": [
+    6799,
+    6800,
+    6801,
+    6802
+  ],
+  "prep_offsets": [
+    17,
+    18,
+    19
+  ],
+  "prep_mask": ".L....B.",
+  "prep_duration": 1,
+  "jump_mask": "R.....BA",
+  "jump_holds": [
+    1,
+    2,
+    4
+  ],
+  "explicit_entries": 40,
+  "maximum_explicit_entries": 40,
+  "conditional_entries": 0,
+  "extra_benchmark_policy": "Resolved before execution: exit6799/p6817-h1 is byte-identical to the complete E017 recovery-hop-fast.fm2, so no extra benchmark entry is needed.",
+  "input_policy": "Edit only listed controller-1 rows. Preserve all other masks, including opposite directions and Up, headers, commands, controller 2 and original suffix. Restore a separate original-start state for each parent.",
+  "harness": "scripts/try_inputs.py",
+  "harness_controls": 8,
+  "observer": "observe.py",
+  "observer_controls": 8,
+  "observer_policy": "Replay exact completed jobs at the original 6814\u20136843 horizon. Check full RAM/counter restoration, repeated baseline traces and terminal RAM; no new inputs.",
+  "benchmark": {
+    "movie": "experiments/E017-acceleration-physics/camera/candidates/recovery-hop-fast.fm2",
+    "sha256": "515fd8c3a2e54d98acc071031e758d4d6f8721da35d6414c63d265fdc8aa1474",
+    "trace": "evidence/benchmark.csv",
+    "first": 6815,
+    "last": 6843,
+    "ram_fields": 27,
+    "expected_x": 558.9375,
+    "expected_camera": 426,
+    "expected_separation": 132.9375,
+    "expected_speed": 40,
+    "expected_y": 112,
+    "expected_state": 0
+  },
+  "viable_context": {
+    "world": 3,
+    "level": 1,
+    "mode": 1,
+    "task": 3,
+    "engine": 8,
+    "area_type": 2,
+    "pointer": 47,
+    "entrance": 0,
+    "yhigh": 1,
+    "player_size": 1,
+    "player_status": 0
+  },
+  "screening": {
+    "frame": 6843,
+    "comparators": [
+      "x",
+      "camera_separation",
+      "signed_speed",
+      "viable_geometry"
+    ],
+    "comparable_geometry": "Correct normal control and grounded Y112 upper passage; compare other live vertical/contact states in separate geometry classes.",
+    "pareto_retention": "Retain every strict Pareto improvement over E017 in X/separation/signed speed with comparable viable geometry, including any positive fraction. Also archive nondominated states within separate exact vertical/contact classes as diagnostic opportunities; do not treat incomparable geometry as a gain.",
+    "strong_progress_gate": {
+      "x_min": 561.4375,
+      "separation_min": 132.9375,
+      "speed_min": 40
+    },
+    "strong_offset_gate": {
+      "x_min": 558.9375,
+      "separation_min": 135.4375,
+      "speed_min": 40
+    },
+    "followup": "Strong gates justify preparing a bounded whole-route continuation. Weaker distinct positive states require a finite source-backed followup definition. No followup trial is included or automatically executed by this plan. A slower higher-offset state alone is not enough.",
+    "stop": "After 40 entries and unchanged observations, stop without a competitive positive state or a new source-backed mechanism. Do not expand the hold/prep grid or change early contact here."
+  },
+  "later_scoring": {
+    "correct_warp_ready_before": 7238,
+    "final_warp_pipe_target": 7710,
+    "screen_timer_load_by": 7766,
+    "eight_one_ready_before": 7933,
+    "conditional_predicted_eight_one": 7912,
+    "displayed_finish_before": 17868,
+    "note": "The boundary estimate assumes the same loading path, interval phase and setup cost; no achieved timing gain is claimed.",
+    "optimistic_progress_bound": {
+      "comparison_frame": 7141,
+      "e017_x": 1303.875,
+      "target_entry_frame": 7159,
+      "preceding_frame_required_integer_x": 1348,
+      "max_pixels_per_frame": 2.5,
+      "required_x": 1305.5,
+      "necessary_gain": 1.625,
+      "scope": "Necessary distance bound for the same source-pipe route, ignoring braking cost; not a sufficient controller setup or achieved result."
+    }
+  },
+  "source_facts": [
+    {
+      "path": "external/smb1-disassembly/src/prg.asm",
+      "lines": [
+        4910,
+        5048
+      ],
+      "fact": "Fresh jump uses cached speed before friction; cached >=25 selects the running-air branch, and a facing/moving mismatch doubles friction."
+    },
+    {
+      "path": "external/smb1-disassembly/src/prg.asm",
+      "lines": [
+        4735,
+        4802
+      ],
+      "fact": "Grounded directions overwrite facing; air retains it. A on the preparation frame would skip the needed grounded facing update."
+    },
+    {
+      "path": "external/smb1-disassembly/src/prg.asm",
+      "lines": [
+        11547,
+        11589
+      ],
+      "fact": "Early contact ejection resets actual speed and side timer but preserves force; offset was purchased by contact."
+    },
+    {
+      "path": "external/smb1-disassembly/src/prg.asm",
+      "lines": [
+        4493,
+        4506
+      ],
+      "fact": "Vertical pipe entry keeps calling ScrollHandler with saved movement; extra offset does not make nonzero entry scroll harmless."
+    }
+  ],
+  "constraints": [
+    "No emulator runs before definition review, commit and GO.",
+    "Only E040 files; root owns git, generated progress, FCEUX and promotion.",
+    "No parked late-roof investigation.",
+    "Preserve E008/E017 attribution and the dirty-source qualification."
+  ]
+}

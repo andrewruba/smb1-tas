@@ -1,0 +1,27 @@
+{
+  "kind": "Existing evidence only; no E040 trials",
+  "hashes": {
+    "local/experiments/E017/camera-fast-001-observed/checkpoints.csv": "58110fa3b8f4c3dbafc8b8e6d46b0fe7d5f0f3221c10d024a886d16f36d75020",
+    "local/experiments/E017/camera-fast-001-observed/observation.json": "b8d9af43d3b86f87881a8d88c3736771e8b553596c83a9ab5daa22e636d2a692",
+    "experiments/E017-acceleration-physics/camera/candidates/recovery-hop-fast.fm2": "515fd8c3a2e54d98acc071031e758d4d6f8721da35d6414c63d265fdc8aa1474",
+    "experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-retimed.fm2": "d813704d3a11cb7390bf602802cd8e031aa4c0f646188796a4c1d7f54eb1215d",
+    "local/experiments/E008/clip-003/results.csv": "844742bf2ea30f0c09208074d147bfc26f42001a46e28bc443603073ed0371a6",
+    "local/experiments/E008/clip-003/run.json": "fb7234bc917b34f6d55a7fe14bb7c45bdc88e39ec7461749c2fc0f65494786e6",
+    "experiments/E008-4-2-top-route/source.json": "8684c7d3cc4f2d28319b10447fee33f5c024fcfe033fa93a30e8fc01ff141a7d"
+  },
+  "benchmark_source_trial": "p6817-n1-L-h1",
+  "benchmark_first": 6815,
+  "benchmark_last": 6843,
+  "benchmark_ram_fields": 27,
+  "benchmark_output_sha256": "678091d067e920dd98a4829ee8c201838e8bf6c8c4d01c2c10c8cc89cf8a22a9",
+  "e017_reference": {
+    "frame": 6843,
+    "x": 558.9375,
+    "camera": 426,
+    "separation": 132.9375,
+    "speed": 40,
+    "y": 112,
+    "state": 0
+  },
+  "source_provenance_note": "E008 clip-003 recorded source commit d7c35d8f2daee48b40b33148a7a9d92530e1afdb and dirty=true; exact original inputs/config/tool hashes identify those runs."
+}
