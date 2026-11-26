@@ -116,3 +116,33 @@ trials have run at this plan stage. First-jump generator identifiers were fixed
 from literal plus/minus to filename-safe p/m before trials; input windows did
 not change. A mistaken config-as-movie invocation was rejected by header
 validation before emulator launch and did not consume a trial.
+
+## Second-jump results; return-to-pipes plan
+
+Both routes clear the staircase and run over the roof using `second-d00-h24`.
+Normal crosses X784 at8196 and X928 at8254; teleport crosses at8147 and8204.
+Both eventually drop beyond the roof toX978/Y176: normal8305, teleport8264,
+a41-frame lead. The teleport's different camera phase caused an extra landing
+atX980/Y48 on8225 before its final drop; world-X crossing gains therefore did
+not transfer unchanged to this grounded comparison.
+
+The selected parents are `second-d00-h24.fm2` under each
+`local/experiments/E020/continuation-second-ROUTE-001/candidates/` directory.
+Normal SHA256: `ac12ec572664de383d24d126c6752303a81995abb1b8d97c3f965badad138fc4`.
+Teleport SHA256: `130f2df00c9220c866478afb59f23bac4a9bbaf3cb084eb3bdcaa7ef0a863224`.
+
+Source (`prg.asm`:1104–1107,11515–11537) says this ground warp's pipes lead
+left-to-right to8,7,6. Correct8-1 therefore requires returning to the left pipe
+nearX800. The camera has reached the warp region (normal770, teleport769)
+before these selected branches. WarpZoneControl is not logged by this observer;
+the actual next world/level must confirm correct destination.
+
+Commit before running the `return` family. Branch8305 normal or8264 teleport;
+horizon8700. Two controls per route: inherited no-op and Left+B throughout.
+Test Left+B+A beginning branch+1+delay for delay0,3,6,9,12,15,18, held12,24 or40
+frames, with Left+B on all other rows through8700. These21 jump variants plus
+two controls are23 per route, cumulative194/800 entries. This first return
+family aims to land on a pipe and records leftward obstacle/landing states;
+it makes no Down input and cannot itself establish8-1 entry. Generate
+`return ROUTE` and use the selected parent above with output
+`continuation-return-ROUTE-001`. No return-family trials have run yet.

@@ -13,7 +13,7 @@ END = 8300
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument('family', choices=['walk', 'stair', 'second'])
+    parser.add_argument('family', choices=['walk', 'stair', 'second', 'return'])
     parser.add_argument('route', choices=BRANCHES)
     parser.add_argument('--out', required=True, type=Path)
     args = parser.parse_args()
@@ -21,20 +21,25 @@ def main():
     end = END
     trials = [{'id': 'noop', 'edits': []}]
     anchor = None
-    if args.family == 'second':
-        branch = {'normal': 8159, 'teleport': 8110}[args.route]
-        end = 8500
-        trials.append({'id': 'right-b', 'edits': [
-            {'frame': branch + 1, 'length': end - branch, 'buttons': 'R.....B.'}]})
-        for delay in range(0, 37, 3):
+    if args.family in ('second', 'return'):
+        if args.family == 'second':
+            branch = {'normal': 8159, 'teleport': 8110}[args.route]
+            end, maximum, direction = 8500, 36, 'R.'
+        else:
+            branch = {'normal': 8305, 'teleport': 8264}[args.route]
+            end, maximum, direction = 8700, 18, '.L'
+        running, jumping = direction + '....B.', direction + '....BA'
+        trials.append({'id': 'right-b' if args.family == 'second' else 'left-b', 'edits': [
+            {'frame': branch + 1, 'length': end - branch, 'buttons': running}]})
+        for delay in range(0, maximum + 1, 3):
             for hold in [12, 24, 40]:
                 start = branch + 1 + delay
                 edits = []
                 if delay:
-                    edits.append({'frame': branch + 1, 'length': delay, 'buttons': 'R.....B.'})
-                edits.append({'frame': start, 'length': hold, 'buttons': 'R.....BA'})
-                edits.append({'frame': start + hold, 'length': end - start - hold + 1, 'buttons': 'R.....B.'})
-                trials.append({'id': f'second-d{delay:02d}-h{hold}', 'edits': edits})
+                    edits.append({'frame': branch + 1, 'length': delay, 'buttons': running})
+                edits.append({'frame': start, 'length': hold, 'buttons': jumping})
+                edits.append({'frame': start + hold, 'length': end - start - hold + 1, 'buttons': running})
+                trials.append({'id': f'{args.family}-d{delay:02d}-h{hold}', 'edits': edits})
     elif args.family == 'walk':
         trials.append({'id': 'right-b', 'edits': [
             {'frame': branch + 1, 'length': END - branch, 'buttons': 'R.....B.'}]})
