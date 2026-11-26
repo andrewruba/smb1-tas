@@ -1,0 +1,363 @@
+{
+  "experiment": "E025",
+  "arm": "wall",
+  "original_start_fceux_replays": 2,
+  "total_matching_frames": 98,
+  "common_fields": [
+    {
+      "native": "world",
+      "fceux": "world",
+      "address": "0x075f"
+    },
+    {
+      "native": "level",
+      "fceux": "level",
+      "address": "0x075c"
+    },
+    {
+      "native": "mode",
+      "fceux": "mode",
+      "address": "0x0770"
+    },
+    {
+      "native": "task",
+      "fceux": "task",
+      "address": "0x0772"
+    },
+    {
+      "native": "engine",
+      "fceux": "engine",
+      "address": "0x000e"
+    },
+    {
+      "native": "state",
+      "fceux": "state",
+      "address": "0x001d"
+    },
+    {
+      "native": "area_type",
+      "fceux": "area_type",
+      "address": "0x074e"
+    },
+    {
+      "native": "area_pointer",
+      "fceux": "area_pointer",
+      "address": "0x0750"
+    },
+    {
+      "native": "entrance_page",
+      "fceux": "entrance_page",
+      "address": "0x0751"
+    },
+    {
+      "native": "facing",
+      "fceux": "facing",
+      "address": "0x0033"
+    },
+    {
+      "native": "moving",
+      "fceux": "moving",
+      "address": "0x0045"
+    },
+    {
+      "native": "xpage",
+      "fceux": "x_page",
+      "address": "0x006d"
+    },
+    {
+      "native": "x",
+      "fceux": "x",
+      "address": "0x0086"
+    },
+    {
+      "native": "xsub",
+      "fceux": "x_sub",
+      "address": "0x0400"
+    },
+    {
+      "native": "speed",
+      "fceux": "x_speed",
+      "address": "0x0057"
+    },
+    {
+      "native": "force",
+      "fceux": "x_force",
+      "address": "0x0705"
+    },
+    {
+      "native": "absolute",
+      "fceux": "x_absolute",
+      "address": "0x0700"
+    },
+    {
+      "native": "friction_hi",
+      "fceux": "friction_high",
+      "address": "0x0701"
+    },
+    {
+      "native": "friction_lo",
+      "fceux": "friction_low",
+      "address": "0x0702"
+    },
+    {
+      "native": "running_speed",
+      "fceux": "running_speed",
+      "address": "0x0703"
+    },
+    {
+      "native": "running_timer",
+      "fceux": "running_timer",
+      "address": "0x0783"
+    },
+    {
+      "native": "max_right",
+      "fceux": "cap_right",
+      "address": "0x0456"
+    },
+    {
+      "native": "y",
+      "fceux": "y",
+      "address": "0x00ce"
+    },
+    {
+      "native": "yhigh",
+      "fceux": "y_high",
+      "address": "0x00b5"
+    },
+    {
+      "native": "yspeed",
+      "fceux": "y_speed",
+      "address": "0x009f"
+    },
+    {
+      "native": "yforce",
+      "fceux": "y_fraction",
+      "address": "0x0433"
+    },
+    {
+      "native": "ydummy",
+      "fceux": "y_dummy",
+      "address": "0x0416"
+    },
+    {
+      "native": "collision",
+      "fceux": "collision",
+      "address": "0x0490"
+    },
+    {
+      "native": "side_timer",
+      "fceux": "side_timer",
+      "address": "0x0785"
+    },
+    {
+      "native": "camera_page",
+      "fceux": "camera_page",
+      "address": "0x071a"
+    },
+    {
+      "native": "camera_x",
+      "fceux": "camera_x",
+      "address": "0x071c"
+    },
+    {
+      "native": "scroll_lock",
+      "fceux": "scroll_lock",
+      "address": "0x0723"
+    },
+    {
+      "native": "saved_pad",
+      "fceux": "saved_pad",
+      "address": "0x06fc"
+    },
+    {
+      "native": "ab",
+      "fceux": "ab",
+      "address": "0x000a"
+    },
+    {
+      "native": "lr",
+      "fceux": "lr",
+      "address": "0x000c"
+    },
+    {
+      "native": "ud",
+      "fceux": "ud",
+      "address": "0x000b"
+    },
+    {
+      "native": "previous_ab",
+      "fceux": "previous_ab",
+      "address": "0x000d"
+    },
+    {
+      "native": "interval",
+      "fceux": "interval",
+      "address": "0x077f"
+    },
+    {
+      "native": "change_timer",
+      "fceux": "change_timer",
+      "address": "0x06de"
+    }
+  ],
+  "excluded_native_fields": [
+    "trial_id",
+    "input_mask",
+    "before_state",
+    "before_engine",
+    "before_y",
+    "before_yspeed",
+    "warp_control"
+  ],
+  "exclusion_reason": "Before-frame observations and external input masks are not after-frame RAM fields; unmatched watches lack a FCEUX counterpart.",
+  "instruction_sites": {
+    "jump_check": "0xb479",
+    "proc_jump": "0xb48b",
+    "jump_start": "0xb4a0",
+    "bg_collision": "0xdc64",
+    "ground_land": "0xdd44"
+  },
+  "static_source_sha256": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+  "native_observation_manifest_sha256": "a1f3c7d018f7b6378e7b8aac1eebd05524ed7362ee923de35abef223514e7101",
+  "cases": {
+    "grounded": {
+      "manifest": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E025-next-route-tests/wall/candidates/grounded-approach-walljump-miss.fm2",
+        "start_frame": 16128,
+        "end_frame": 16175,
+        "hashes": {
+          "movie": "99acfdfb5b32c50ab549e2952e8c822d3a361e7b12dea374b5e1d1a6723950e1",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "5c396b2e63b396aaa28ad2a39c9867a1344b5ba59f7f050753fd526f2a8c8a37",
+          "driver": "31e98e57be2f9314ebb143909309642f05716b3d6eaa6c19a3c848962eefea20"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E025-next-route-tests/wall/candidates/grounded-approach-walljump-miss.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E023-vine-camera-recovery/verification/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "capture_all": false,
+        "playback": "original reset/power; no savestate; movie inputs unchanged",
+        "added_hooks": {
+          "scroll_entry": "0xAF93",
+          "bg_collision": "0xDC64",
+          "platform_test": "0xDB5F",
+          "platform_collision": "0xDBBC",
+          "platform_top_check": "0xDBCF",
+          "platform_land": "0xDBEB",
+          "platform_position": "0xDC21",
+          "jump_check": "0xB479",
+          "proc_jump": "0xB48B",
+          "jump_start": "0xB4A0",
+          "foot_check": "0xDCF6",
+          "foot_tiles": "0xDD1D",
+          "ground_land": "0xDD44"
+        },
+        "trace_sha256": "bc2d7276d685da85f37b3e732663262bdf00b7fead9f00c1d7a59f1097c68538",
+        "internal_victory": null,
+        "hooks_sha256": "a115f335d01c0ecd7c35fd9c538248f6b564c171091b57906bba0f8bb58d117f",
+        "screenshots_sha256": {
+          "frame-16175.png": "46e47f3a45eb7f1a1892a9c7b5df640519fb32dea07413161b7bbf4d9aec4f3b",
+          "frame-16128.png": "e3917378399aa2c9c3de2a12af3b6b32ed8e35fe1915f938381d10b7d5fc7e79"
+        }
+      },
+      "manifest_sha256": "6b79c34c625b25b7c5e11445fff0109f810b7dac19dcebfdfc7f741315519f95",
+      "native_trial": "f16075-j16133-h26-L",
+      "matching_frames": 48,
+      "matching_fields": 39,
+      "assertions": {
+        "grounded_facing_preparation16132": true,
+        "accepted_approach_jump16133": true,
+        "no_wall_grounding16140_through16162": true,
+        "airborne_jump_rejected16163": true,
+        "background_collision16163_moves_left_one_pixel_and_zeros_speed": true
+      }
+    },
+    "airborne": {
+      "manifest": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E025-next-route-tests/wall/candidates/airborne-facing-miss.fm2",
+        "start_frame": 16126,
+        "end_frame": 16175,
+        "hashes": {
+          "movie": "3960b3bcedb75e996898d01c85e3b619ee1f1234d53efcb801fd723f0d499f00",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "5c396b2e63b396aaa28ad2a39c9867a1344b5ba59f7f050753fd526f2a8c8a37",
+          "driver": "31e98e57be2f9314ebb143909309642f05716b3d6eaa6c19a3c848962eefea20"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E025-next-route-tests/wall/candidates/airborne-facing-miss.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E023-vine-camera-recovery/verification/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "capture_all": false,
+        "playback": "original reset/power; no savestate; movie inputs unchanged",
+        "added_hooks": {
+          "scroll_entry": "0xAF93",
+          "bg_collision": "0xDC64",
+          "platform_test": "0xDB5F",
+          "platform_collision": "0xDBBC",
+          "platform_top_check": "0xDBCF",
+          "platform_land": "0xDBEB",
+          "platform_position": "0xDC21",
+          "jump_check": "0xB479",
+          "proc_jump": "0xB48B",
+          "jump_start": "0xB4A0",
+          "foot_check": "0xDCF6",
+          "foot_tiles": "0xDD1D",
+          "ground_land": "0xDD44"
+        },
+        "trace_sha256": "729033d5f383b17ba5949721002cd9f0a967ac18a03d2656ddefef577d4c75cd",
+        "internal_victory": null,
+        "hooks_sha256": "b66c4193a6fe1a3574407b6ea8567367afb69fb13abc53e61b587c2ab4035843",
+        "screenshots_sha256": {
+          "frame-16175.png": "a0ba0cc53981cd59ee2c1dbe67d5ca40f0abcfb9a87507be0930f51290042674",
+          "frame-16126.png": "a5731224fc0d77c5e31a143e535e0a6705d307ef5ad773ba4b32523d83920269"
+        }
+      },
+      "manifest_sha256": "ceab38dc8feff2ee25b806b4c029ed7ac271b5a5a29e88b53256e17321670d6e",
+      "native_trial": "f16074-j16132-h24-L",
+      "matching_frames": 50,
+      "matching_fields": 39,
+      "assertions": {
+        "airborne_facing_pulse16131_does_not_turn": true,
+        "airborne_approach_jump_rejected16132": true,
+        "below_visible_vertical_page16150": true
+      }
+    }
+  },
+  "limit": "Section-only original-start replays through16175; failed pilot gate, no earlier room/run claim, no validation of inherited later suffix."
+}

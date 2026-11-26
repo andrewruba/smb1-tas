@@ -7,6 +7,18 @@ directions, original reset and controller2. Observers only read game state;
 branches restore complete emulator savestates. No shared tools, ROM, emulator
 or prior evidence changes are required.
 
+## Execution status
+
+The [wall pilot](wall/README.md) is complete: all 14 entries ran, and none of
+12 new approaches passed the earlier-contact gate. Two original-start FCEUX
+replays confirm the failure mechanisms and match the native traces. No wall
+repairs were run; water and full-run timing were not measured.
+
+The [roof map](roof/README.md) matches between emulators over 140 complete RAM
+snapshots. Its exact 28-entry contact/drop pilot was committed before execution.
+Fresh castle and coin observations are in progress. The bounds below are the
+original pretrial plan, not claimed results.
+
 ## Bounds and decisions before execution
 
 - **Wall:**14 entries (12 paired launch/contact variants plus R000 and E018

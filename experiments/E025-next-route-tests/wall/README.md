@@ -1,5 +1,57 @@
 # E025 — Earlier 8-4 wall contact: 14-entry pilot
 
+## Completed result: stop after the pilot
+
+**None of the12 changed approaches passes the earlier-contact gate.** All14
+explicit entries completed, with14 distinct movie hashes and passing restoration
+controls. Only the R000 no-op reaches the correct room, tying16354; neither the
+E018 higher-arc control nor any new input reaches it by16420. No recovery entry
+from the conditional256 allocation was used.
+
+| First / second jump | New entries | Decisive native observation |
+| --- | ---: | --- |
+|16073 /16131|4|Facing pulse16130 is airborne; A16131 cannot start the second jump. Vertical high byte exceeds1 at16149.|
+|16074 /16132|4|Facing pulse16131 is airborne; A16132 cannot start the second jump. Vertical high byte exceeds1 at16150.|
+|16075 /16133|4|Facing pulse16132 is grounded and jump16133 starts, but no raised-wall grounding occurs by16162. A16163 is rejected while airborne; engine11 begins16223.|
+
+The early16073/16074 trajectories do not share the usable16131 landing previously
+observed for16075. Small-looking after-frame Y values later in those failed
+trajectories have Y-high2 and are not useful upper-screen contact states.
+
+The closest vertical diagnostic, `f16075-j16133-h26-L`, is X2417.5/Y96 after16162,
+still airborne. On16163, the fresh A does not jump; the background collision
+moves Mario one pixel left, zeroes speed38, and leaves Y97. A second collision
+at16165 prevents recovery; Y is112 at16168. The earlier facing preparation works,
+but the temporary floor contact needed for a walljump does not occur in time.
+
+Two original-start pinned FCEUX2.8.0 replays verify the selected failures through
+16175. The grounded approach accepts `InitJS` on16133, then reaches `ProcJumping`
+with state1 on16163 without entering `InitJS`. The airborne-facing diagnostic
+retains facing1 on16131 and similarly rejects A16132. All98 overlapping frames
+match all39 common native/FCEUX RAM watches. Native before-frame fields and raw
+input masks are explicitly excluded from after-frame comparisons.
+
+Retained diagnostics:
+
+- [grounded-approach-walljump-miss.fm2](candidates/grounded-approach-walljump-miss.fm2),
+  SHA256 `99acfdfb5b32c50ab549e2952e8c822d3a361e7b12dea374b5e1d1a6723950e1`;
+  FCEUX interval16128–16175.
+- [airborne-facing-miss.fm2](candidates/airborne-facing-miss.fm2),
+  SHA256 `3960b3bcedb75e996898d01c85e3b619ee1f1234d53efcb801fd723f0d499f00`;
+  FCEUX interval16126–16175.
+
+These are unsuccessful diagnostics. Native screening continues through16420;
+FCEUX verifies only the stated section intervals, not inherited later suffixes.
+No next-room gain is observed; water and full-run timing are unmeasured. This
+does not establish global impossibility.
+The original definitions below remain the committed pretrial plan.
+
+`catalog.py` audits all14 exact FM2s, provenance, native before/after fields and
+controls. `verification.py` audits the two independent FCEUX manifests, all common
+fields and decisive instruction snapshots. Default mode checks existing evidence
+byte-for-byte; `--write` initially creates it without overwriting. Compact files
+are in [evidence](evidence/summary.json); full traces remain local and ignored.
+
 ## Exact family before trials
 
 Parent R000: `movies/reference/happylee-smb-warps-1715M.fm2`, SHA256
