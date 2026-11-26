@@ -7,10 +7,29 @@ from pathlib import Path
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument('family', choices=['return', 'placement'])
+    parser.add_argument('family', choices=['return', 'placement', 'bridge'])
     parser.add_argument('--setup', choices=['near', 'far'])
     parser.add_argument('--out', type=Path, required=True)
     args = parser.parse_args()
+    if args.family == 'bridge':
+        branch, end = 8753, 9300
+        trials = [dict(id='noop', edits=[]), dict(id='run', edits=[
+            dict(frame=branch+1, length=end-branch, buttons='R.....B.')])]
+        for delay in range(0, 101, 4):
+            for hold in [12, 24, 40]:
+                start = branch + 1 + delay
+                edits = []
+                if delay:
+                    edits.append(dict(frame=branch+1, length=delay, buttons='R.....B.'))
+                edits.append(dict(frame=start, length=hold, buttons='R.....BA'))
+                edits.append(dict(frame=start+hold, length=end-start-hold+1, buttons='R.....B.'))
+                trials.append(dict(id=f'jump-d{delay:03d}-h{hold}', edits=edits))
+        config = dict(branch_frame=branch, end_frame=end, trials=trials)
+        args.out.parent.mkdir(parents=True, exist_ok=True)
+        with args.out.open('x') as output:
+            output.write(json.dumps(config, indent=2)+'\n')
+        print(json.dumps(dict(family=args.family, explicit_entries=len(trials))))
+        return
     if args.family == 'placement':
         assert args.setup is not None
         branch, end = {'near':8751, 'far':8759}[args.setup], 9300

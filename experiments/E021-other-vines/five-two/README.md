@@ -46,3 +46,11 @@ or Right+B for delay0..20 step2, then jump for8/16/24 frames with Right+B+A,
 Left+Right+B+A, or B+A, then neutral to35900.99 variants plus noop=100 entries;
 cumulative132. Score actual vine spawn, attachment and height; direct/restored
 baseline controls remain additional. This is preparation, not a teleport claim.
+
+The100 first vine-jump entries produce no vine. Frame inspection shows Mario
+passes left of the vine underside while rising: even delay20 has insufficient
+rightward alignment at the required head height. Extend the same parent and
+branch/horizon with `vine-fine`: Right+B delay20..32 step1, then Right+B+A
+held12/24/40, then neutral.39 variants plus noop=40, cumulative172. This is a
+specified later-alignment family, committed before running. The foothold
+parent hash is `294842e56aab21e62759da60c3fa03a808b0b8d5c90e10e4d10d2c9604ffde95`.

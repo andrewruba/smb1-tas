@@ -80,3 +80,38 @@ Generate `placement --setup near` / `placement --setup far`, with configs
 observer with the matching parent above and fresh output directory
 `two-one-placement-near-001` / `two-one-placement-far-001`. This plan awaits
 root's commit before running either batch.
+
+## Placement result and bridge continuation plan
+
+Both165-entry placement batches completed. Each has90 changed entries that
+reach X1466 and retain it through9300,30 ordinary-side controls that do not,
+and44 entries that take the high auto-climb path. The inherited noop is
+additional. Near `u00-lr` gives X1321→1466 at8752/Y48, then state0 at8753;
+its camera remains1234. The destination's right foot overlaps the raised
+brick row at1472–1535/Y80, so this landing is at that bridge's left edge.
+It is not yet a demonstrated crossing of the entire floor gap1472–1535.
+Up preparations through18 frames retain engine8; the later sampled Up holds
+start auto-climb before the pulse. Down preparations cannot descend belowY48
+in this setup because of the supporting block row. Source terrain is confirmed
+in the captured branch RAM, not inferred only from sprites.
+
+Next `bridge` family compares the immediate LR relocation to its ordinary
+Right-side control. Both derive from the same frame8751 setup; each gets one
+pulse on8752 and neutral on8753. Parents in
+`two-one-placement-near-001/candidates/`:
+
+- teleport `u00-lr.fm2`, SHA256
+  `3845f4627fdffdc2b6d9cc382c6eab0b02ef8cbc3af31697950403077510c458`;
+- normal `u00-r.fm2`, SHA256
+  `633771a814970f692427e99f85535e0cd6282c8e62d62201bda4e3b5b58fee74`.
+
+Branch8753/end9300. Inherited noop and continuous Right+B are controls.
+Other variants hold Right+B except one Right+B+A jump starting8754+delay,
+delay0..100 step4, held12/24/40.78 jump variants plus two controls are80
+per route,160 total; cumulative566/4096. The same finite family is applied to
+both parents. Score actual landing past X1536, subsequent collision obstacles,
+alive playable state and any real ending event. A local win against the
+already-attached normal control does not include the return-to-vine cost;
+compare reference trajectory at each diagnostic crossing separately. The
+unchanged warpless movie reaches playable2-2 at10485; no new next-level gain
+is yet claimed. Commit this definition before running either bridge batch.

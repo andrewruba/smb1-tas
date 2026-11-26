@@ -44,3 +44,18 @@ python3 experiments/E021-other-vines/native/run.py --config local/experiments/E0
 
 No changed-controller trials have run at this plan stage. Further families
 require exact parents, bounds and a separate plan commit before execution.
+
+## Approach result and staircase return jump
+
+All21 approach entries completed, with no vine attachment. The camera can
+remain in range and vine_count2 reaches height96, but lower ground near the
+vine gives limited jump height. The unchanged published route has a useful
+higher foothold at18144: X2202/Y128, grounded, speed40, camera2060; A released.
+The prior helper stopped after the completed approach family; root continues
+from these preserved ordinary-controller observations.
+
+Commit the next family before trials: original published parent, branch18144,
+end18500. Left+B for delay0..36 step2, then Left+B+A for12/24/40 frames,
+Left+B afterward.57 variants plus inherited noop=58; cumulative79. Aim for
+an actual attachment from the higher stair, retain camera/height and distinguish
+engine1 cloud ascent from engine8 placement. No LR pulse is inserted yet.
