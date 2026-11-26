@@ -108,6 +108,12 @@ state. X positions use exact 1/256-pixel integers; signed speed and the original
 byte remain available separately. Recorded milestone scores remain distinct
 from decoded state.
 
+The decoded state also exposes `internal_frame_counter` (`$0009`) and all seven
+`rng_bytes` (`$07a7–$07ad`) separately from the movie frame and interval timer.
+E042's tied 8-1 entries motivated this distinction: equal arrival time and RNG
+can conceal a different counter parity, which the enemy-collision code reads.
+These fields describe recorded bytes, not a prediction that a collision occurs.
+
 ```sh
 python3 scripts/index_contact_states.py \
   local/experiments/E045/regression-001 \

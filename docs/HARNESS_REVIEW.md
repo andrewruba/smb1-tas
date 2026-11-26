@@ -34,6 +34,8 @@ implemented and checked against E045–E047: 1,411 stored observations produce
 1,292 distinct episode/frame rows. It preserves source locations and full-movie
 provenance, exact movement/room/clock fields and recorded milestone scores.
 Hash failures or conflicting RAM for the same episode/frame stop indexing.
+The decoded view now includes the internal frame counter and all seven RNG
+bytes, so tied entries can be compared without overlooking collision parity.
 The checks retrieve the known recovery landing, rising stomps, pipe speed resets
 and differing flag states without new gameplay. Automatic contact classification,
 terrain comparison and adapters for older E038 archives remain proposed below.

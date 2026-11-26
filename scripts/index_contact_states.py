@@ -30,7 +30,8 @@ FIELDS = {
     'fall_force': 0x70a, 'jump_origin_y': 0x708, 'jump_origin_y_high': 0x707,
     'minimum_jump_height': 0x706, 'previous_ab': 0xd, 'saved_pad': 0x6fc,
     'collision': 0x490, 'side_timer': 0x785, 'running_speed': 0x703,
-    'running_timer': 0x783, 'interval': 0x77f, 'star_task': 0x746,
+    'running_timer': 0x783, 'interval': 0x77f, 'internal_frame_counter': 0x09,
+    'star_task': 0x746,
     'clock_hundreds': 0x7f8, 'clock_tens': 0x7f9, 'clock_ones': 0x7fa,
     'clock_timer': 0x787,
 }
@@ -85,6 +86,9 @@ def decode_ram(ram):
     values = {key: ram[address] for key, address in FIELDS.items()}
     values['x_256'] = ((values['x_page'] * 256 + values['x']) * 256 + values['x_sub'])
     values['camera_pixels'] = ram[0x71a] * 256 + ram[0x71c]
+    # These are separate from the movie frame and interval timer. In particular,
+    # equal arrival times/RNG do not establish equal enemy-collision parity.
+    values['rng_bytes'] = list(ram[0x7a7:0x7ae])
     values['speed'] = values['speed_raw'] if values['speed_raw'] < 128 else values['speed_raw'] - 256
     values['y_speed'] = values['y_speed_raw'] if values['y_speed_raw'] < 128 else values['y_speed_raw'] - 256
     values['previous_a'] = bool(values['previous_ab'] & 0x80)

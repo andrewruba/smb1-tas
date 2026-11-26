@@ -127,6 +127,25 @@ class ContactIndexTests(unittest.TestCase):
         self.assertEqual(observations[1]['recorded_scores'],
                          dict(reference_frames_earlier='-21', parent_frames_earlier='0', reference_label='Recorded comparison'))
 
+    def test_tied_arrival_preserves_internal_counter_and_all_rng_bytes(self):
+        # Equal movie frames and movement can hide different collision parity.
+        # Keep the byte itself: parity alone would discard other timer phases.
+        first = self.ram.copy(); first[0x09] = 227; first[0x77f] = 18
+        first[0x7a7:0x7ae] = bytes([1, 2, 4, 8, 16, 128, 255])
+        second = first.copy(); second[0x09] = 236
+        self.add_episode('phase227', first, b'phase227 movie')
+        self.add_episode('phase236', second, b'phase236 movie')
+        self.write()
+        rows = {row['episode_id']: row for row in indexer.index_run(self.run) if row['frame'] == 10}
+        a, b = rows['phase227'], rows['phase236']
+        self.assertEqual(a['frame'], b['frame'])
+        self.assertEqual(a['decoded']['x_256'], b['decoded']['x_256'])
+        self.assertEqual(a['decoded']['interval'], b['decoded']['interval'])
+        self.assertEqual(a['decoded']['rng_bytes'], [1, 2, 4, 8, 16, 128, 255])
+        self.assertEqual(a['decoded']['rng_bytes'], b['decoded']['rng_bytes'])
+        self.assertEqual([r['decoded']['internal_frame_counter'] for r in (a, b)], [227, 236])
+        self.assertNotEqual(a['ram_sha256'], b['ram_sha256'])
+
     def test_moving_direction_and_early_y160_are_preserved(self):
         moving2 = self.ram.copy(); moving2[0x45] = 2
         early = self.ram.copy(); early[0xce] = 160; early[0xe] = 4
