@@ -159,3 +159,33 @@ path/config/worker/tool hashes and direct/restored baseline checks. No extra
 tail controller trials are implicit in this definition. A further repeat cycle
 requires another explicit bound and plan. Selected outcomes must receive
 original-start pinned FCEUX verification.
+
+## Repeated step and bounded consecutive-cycle extension, before execution
+
+Both return searches find another facing0 placement with saved scroll1. The
+fast seed uses43696 action expansions: placement7692 atcamera977, correction7693
+atcamera978/Y48/state2. The slow seed uses65264: placement7737 atcamera978,
+correction7738 atcamera979/Y35/state0. These are second positive placement-driven
+camera steps after the earlier951→953 step. Intermediate movement accounts for
+the remainder of the camera advance and must not be credited to teleportation.
+The original-start FCEUX checks are being recorded separately.
+
+The slow path's correction also lands on the now-cycled descending lift,
+providing a new immediately grounded setup. Extend only that selected state:
+parent `local/experiments/E023/recovery-slow-001/candidate.fm2`, SHA256
+`7fedceafb037e480d9cf5eca9852718223fcfadc7f130e7f135064c108cc298f`, branch7738,
+X979.0625/Y35, state0, camera979. Run at most three consecutive additional
+beam rounds, each with the same16 masks, two-frame chunks,192 layers, width96,
+two-per-bucket pruning, eligibility, goal and ordering defined above. The initial
+state assertion changes from groundedY112 to the pinned state's actual Y/state;
+no gameplay state is modified. `recovery/cycle.py` and its separate worker keep
+the original search's source/hash provenance intact.
+
+Each successful round's selected full FM2 at its measured goal correction is
+the next round's parent; record/hash its movie and exact frame/Y/state before
+launching the next round. Stop at the first round without a positive camera
+step or after three rounds. Per-round maximum294912 action expansions; total
+additional ceiling884736. These counts are separate from grid input entries,
+automatic direct/restored controls and unchanged movie observations. Preserve
+the resulting routes even if repeated steps are slow, lose lift access later,
+or cannot approach a level ending. No timing improvement is assumed.
