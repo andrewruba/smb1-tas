@@ -1,0 +1,315 @@
+{
+  "schema_version": 1,
+  "id": "E042",
+  "arm": "direct-gap",
+  "status": "defined_not_run",
+  "parent": {
+    "path": "experiments/E042-top-clip-force-phase/direct-hop/candidates/j6853-h3.fm2",
+    "sha256": "3cf43869edff19f9d1d6a99162b3c8cd38eab1808cfb71e669feede520a07e8c"
+  },
+  "branch_frame": 6889,
+  "mutation_end": 6940,
+  "primary_gate": 6940,
+  "end_frame": 8000,
+  "explicit_entries": 8,
+  "unique_histories": 8,
+  "contact_entries": 6,
+  "upper_control": 1,
+  "explicit_noop": 1,
+  "automatic_harness_controls": 2,
+  "automatic_observer_controls": 2,
+  "conditional_entries": 0,
+  "parameters": [
+    {
+      "trial_id": "noop",
+      "kind": "inherited"
+    },
+    {
+      "trial_id": "upper-a6901",
+      "kind": "upper_control",
+      "jump": 6901,
+      "hold": 1,
+      "preserve_a6923": true
+    },
+    {
+      "trial_id": "h2-rb",
+      "kind": "contact",
+      "left_prep": 6892,
+      "jump": 6893,
+      "hold": 2,
+      "recovery": "rb",
+      "flip_frames": [],
+      "recovery_a": null
+    },
+    {
+      "trial_id": "h2-flip",
+      "kind": "contact",
+      "left_prep": 6892,
+      "jump": 6893,
+      "hold": 2,
+      "recovery": "flip",
+      "flip_frames": [
+        6917,
+        6918
+      ],
+      "recovery_a": null
+    },
+    {
+      "trial_id": "h2-flip-hop",
+      "kind": "contact",
+      "left_prep": 6892,
+      "jump": 6893,
+      "hold": 2,
+      "recovery": "flip-hop",
+      "flip_frames": [
+        6917,
+        6918
+      ],
+      "recovery_a": 6932
+    },
+    {
+      "trial_id": "h1-rb",
+      "kind": "contact",
+      "left_prep": 6894,
+      "jump": 6895,
+      "hold": 1,
+      "recovery": "rb",
+      "flip_frames": [],
+      "recovery_a": null
+    },
+    {
+      "trial_id": "h1-flip",
+      "kind": "contact",
+      "left_prep": 6894,
+      "jump": 6895,
+      "hold": 1,
+      "recovery": "flip",
+      "flip_frames": [
+        6917,
+        6918
+      ],
+      "recovery_a": null
+    },
+    {
+      "trial_id": "h1-flip-hop",
+      "kind": "contact",
+      "left_prep": 6894,
+      "jump": 6895,
+      "hold": 1,
+      "recovery": "flip-hop",
+      "flip_frames": [
+        6917,
+        6918
+      ],
+      "recovery_a": 6932
+    }
+  ],
+  "policy": "Noop; upper control adds onlyA6901 and retainsA6923. Six contacts clearA6890\u20136940, defaultRight, preserveB/otherbits: H2L6892,A6893\u201394 orH1L6894,A6895; RB orL6917\u201318\u2192RB, optionallyA6932. All other rows, full suffix after6940, commands, controller2 and headers remain identical to the full parent.",
+  "target": {
+    "0x075f": 7,
+    "0x075c": 0,
+    "0x0770": 1,
+    "0x0772": 3,
+    "0x000e": 8,
+    "0x074e": 1,
+    "0x0750": 48,
+    "0x0751": 0
+  },
+  "target_observer_predicate": {
+    "world": 7,
+    "level": 0,
+    "mode": 1,
+    "task": 3,
+    "engine": 8,
+    "area_type": 1,
+    "pointer": 48,
+    "entrance": 0
+  },
+  "source_entry_predicate": {
+    "world": 3,
+    "level": 1,
+    "mode": 1,
+    "task": 3,
+    "engine": 3,
+    "area_type": 2,
+    "pointer": 47,
+    "entrance": 0,
+    "xpage": 5,
+    "y": 128
+  },
+  "correct_warp_predicate": {
+    "world": 3,
+    "level": 1,
+    "mode": 1,
+    "task": 3,
+    "engine": 8,
+    "area_type": 1,
+    "pointer": 47,
+    "entrance": 0
+  },
+  "normal_room_predicate": {
+    "world": 3,
+    "level": 1,
+    "mode": 1,
+    "task": 3,
+    "engine": 8,
+    "area_type": 2,
+    "pointer": 47,
+    "entrance": 0
+  },
+  "reference_correct_warp": 7238,
+  "reference_correct_8_1": 7933,
+  "source_observer": "local/experiments/E042/direct-hop-observed-001",
+  "branch_state": {
+    "x": 721.8125,
+    "y": 112,
+    "state": 0,
+    "raw_speed": 40,
+    "force": 144,
+    "cached_absolute": 40,
+    "facing": 1,
+    "moving": 1,
+    "collision": 255,
+    "camera": 609,
+    "separation": 112.8125,
+    "y_fraction": 0,
+    "y_dummy": 16,
+    "vertical_force": 144
+  },
+  "geometry": {
+    "head": [
+      8,
+      18
+    ],
+    "feet": [
+      [
+        3,
+        32
+      ],
+      [
+        12,
+        32
+      ]
+    ],
+    "sides": [
+      [
+        2,
+        24
+      ],
+      [
+        13,
+        24
+      ]
+    ],
+    "left_floor_y": 144,
+    "left_support_end": 767,
+    "gap": [
+      768,
+      799
+    ],
+    "floating_right_support": [
+      800,
+      831
+    ],
+    "right_top_y": 144,
+    "right_top_metatile": 192,
+    "empty_below_top_rows": [
+      160,
+      176,
+      192
+    ],
+    "lower_floor_y": 208,
+    "lower_player_land_y": 176,
+    "side_clear_max_y": 119,
+    "right_foot_sample_integer_x": 788
+  },
+  "predictions": {
+    "status": "source_arithmetic_unmeasured",
+    "first_foot_impede": {
+      "frame": 6916,
+      "pre_ejection_x": 789.25,
+      "y": {
+        "h2": 118,
+        "h1": 117
+      },
+      "raw_before": 40,
+      "raw_after": 0,
+      "facing": 2,
+      "side_timer": 16
+    },
+    "flip_sequence": {
+      "left": [
+        6917,
+        6918
+      ],
+      "foot_refresh": [
+        6917,
+        6918
+      ],
+      "side_refresh": [
+        6919,
+        6920
+      ],
+      "first_unmasked_accel": 6922,
+      "lower_landing": 6931,
+      "landing_timer": 5,
+      "landing_cached": 16,
+      "landing_x": {
+        "h2": 793.625,
+        "h1": 793.8125
+      },
+      "landing_force": {
+        "h2": 144,
+        "h1": 200
+      },
+      "optional_recovery_jump": 6932,
+      "recovery_jump_category": "walking",
+      "recovery_cap": 24,
+      "first_timer_zero_scroll": 6936,
+      "integer_separation6935": 121
+    },
+    "normal_upper": {
+      "jump": 6901,
+      "hold": 1,
+      "expected_first_platform_landing": 6921,
+      "preserve_a6923": true
+    },
+    "scope": "Predicted contact and partial offset, not a complete solution. Expected separation120\u2013122 remains below132 ordinary-pipe requirement. Observe actual offsets, states and timer; preserve any better state without adding cases."
+  },
+  "gate": {
+    "primary_frame": 6940,
+    "e017": {
+      "x": 801.4375,
+      "camera": 669,
+      "separation": 132.4375,
+      "y": 101,
+      "speed": 40,
+      "state": 1
+    },
+    "comparison": "Compare exact same-frame X/camera/separation/Y/state/speed using saved E017 observations; quantify horizontal cost and geometry rather than equating X alone with runtime.",
+    "contact": "Actual foot-impede atY117\u2013119, moving/facing/cached speed and timer progression; lower-floor176 landing and optional freshA acceptance.",
+    "retention": "Preserve the normal upper passage and best useful partial contact/recovery histories even if the inherited suffix fails.",
+    "later": "Original suffix after6940 continues unchanged through8000. Score actual source/destination and correct8-1; earlierengine3 alone does not qualify."
+  },
+  "observer": {
+    "worker": "experiments/E042-top-clip-force-phase/direct-gap/observe.lua",
+    "source_worker": "experiments/E042-top-clip-force-phase/direct-recovery/geometry/observe.lua",
+    "worker_change": "Only full-RAM window changes from6843\u20136916 to6890\u20136960; checker requires byte-identical remainder.",
+    "full_ram_branch": 6889,
+    "full_ram_window": [
+      6890,
+      6960
+    ],
+    "full_snapshots": 639,
+    "prior_branch_ram_match": true,
+    "prior_full_snapshot_pairs": 27,
+    "full_noop_snapshot_pairs": 71,
+    "historical_trace_values": 56661,
+    "noop_trace_values": 56661,
+    "terminal_ram_pairs": 9,
+    "target_frame_pairs": 9,
+    "new_input_trials": 0
+  },
+  "stop": "Exactly8 entries and exact observers. No further direction variant, retiming, recovery, later contact or full-finish extension. Definition review/commit/GO before execution.",
+  "ownership": "Only direct-gap/. Root owns git/global/FCEUX; other authors own other arms."
+}

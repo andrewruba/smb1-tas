@@ -113,3 +113,11 @@ definition, preserving the pretrial provenance.
 ```sh
 python3 experiments/E042-top-clip-force-phase/direct-hop/catalog.py
 ```
+
+
+Root subsequently replayed the earliest retained `j6853-h3` movie from the
+original start:8058 watched values through6916 and76 full RAM snapshots match.
+This confirms the changed recovery, middle-Goomba stomp and6889 landing; see
+[the independent verification](../evidence/verification-hop.json). The original
+pretrial definition remains preserved and the verification applies to this
+selected movie, not every retained variant or any later gap experiment.

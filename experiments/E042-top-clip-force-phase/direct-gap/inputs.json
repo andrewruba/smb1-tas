@@ -1,0 +1,201 @@
+{
+  "id": "E042",
+  "arm": "direct-gap",
+  "status": "defined_not_run",
+  "parent": {
+    "path": "experiments/E042-top-clip-force-phase/direct-hop/candidates/j6853-h3.fm2",
+    "sha256": "3cf43869edff19f9d1d6a99162b3c8cd38eab1808cfb71e669feede520a07e8c"
+  },
+  "branch_frame": 6889,
+  "end_frame": 8000,
+  "mutation_end": 6940,
+  "primary_gate": 6940,
+  "explicit_entries": 8,
+  "unique_histories": 8,
+  "contact_entries": 6,
+  "upper_control": 1,
+  "explicit_noop": 1,
+  "automatic_harness_controls": 2,
+  "automatic_observer_controls": 2,
+  "conditional_entries": 0,
+  "parameters": [
+    {
+      "trial_id": "noop",
+      "kind": "inherited"
+    },
+    {
+      "trial_id": "upper-a6901",
+      "kind": "upper_control",
+      "jump": 6901,
+      "hold": 1,
+      "preserve_a6923": true
+    },
+    {
+      "trial_id": "h2-rb",
+      "kind": "contact",
+      "left_prep": 6892,
+      "jump": 6893,
+      "hold": 2,
+      "recovery": "rb",
+      "flip_frames": [],
+      "recovery_a": null
+    },
+    {
+      "trial_id": "h2-flip",
+      "kind": "contact",
+      "left_prep": 6892,
+      "jump": 6893,
+      "hold": 2,
+      "recovery": "flip",
+      "flip_frames": [
+        6917,
+        6918
+      ],
+      "recovery_a": null
+    },
+    {
+      "trial_id": "h2-flip-hop",
+      "kind": "contact",
+      "left_prep": 6892,
+      "jump": 6893,
+      "hold": 2,
+      "recovery": "flip-hop",
+      "flip_frames": [
+        6917,
+        6918
+      ],
+      "recovery_a": 6932
+    },
+    {
+      "trial_id": "h1-rb",
+      "kind": "contact",
+      "left_prep": 6894,
+      "jump": 6895,
+      "hold": 1,
+      "recovery": "rb",
+      "flip_frames": [],
+      "recovery_a": null
+    },
+    {
+      "trial_id": "h1-flip",
+      "kind": "contact",
+      "left_prep": 6894,
+      "jump": 6895,
+      "hold": 1,
+      "recovery": "flip",
+      "flip_frames": [
+        6917,
+        6918
+      ],
+      "recovery_a": null
+    },
+    {
+      "trial_id": "h1-flip-hop",
+      "kind": "contact",
+      "left_prep": 6894,
+      "jump": 6895,
+      "hold": 1,
+      "recovery": "flip-hop",
+      "flip_frames": [
+        6917,
+        6918
+      ],
+      "recovery_a": 6932
+    }
+  ],
+  "movies": [
+    {
+      "trial_id": "noop",
+      "sha256": "3cf43869edff19f9d1d6a99162b3c8cd38eab1808cfb71e669feede520a07e8c",
+      "changed_frames": []
+    },
+    {
+      "trial_id": "upper-a6901",
+      "sha256": "b064c054df99490da00db4b0c70efa9636bce9168c457aaa465e7a1cc3345a1e",
+      "changed_frames": [
+        6901
+      ]
+    },
+    {
+      "trial_id": "h2-rb",
+      "sha256": "fd95de91ee96c73467b3769deaedafadec245000e2abc52a90ab8777bba16fd3",
+      "changed_frames": [
+        6892,
+        6893,
+        6894,
+        6923
+      ]
+    },
+    {
+      "trial_id": "h2-flip",
+      "sha256": "b464fca93f4fee252b60d1da8630e68f45b208dbfe688820e5db71546bfed655",
+      "changed_frames": [
+        6892,
+        6893,
+        6894,
+        6917,
+        6918,
+        6923
+      ]
+    },
+    {
+      "trial_id": "h2-flip-hop",
+      "sha256": "81689e45053c044c9539408ffcb8e3ed4a0e67b49447feb151dc5cc356d142d1",
+      "changed_frames": [
+        6892,
+        6893,
+        6894,
+        6917,
+        6918,
+        6923,
+        6932
+      ]
+    },
+    {
+      "trial_id": "h1-rb",
+      "sha256": "41aa8c3d4b52776893a59ed589d9a9f0514c578f2870da9491e2810baa035b68",
+      "changed_frames": [
+        6894,
+        6895,
+        6923
+      ]
+    },
+    {
+      "trial_id": "h1-flip",
+      "sha256": "ad25fc94201603ceed1adea514e41659a4db8c809c2144894cc2ce965f56a16b",
+      "changed_frames": [
+        6894,
+        6895,
+        6917,
+        6918,
+        6923
+      ]
+    },
+    {
+      "trial_id": "h1-flip-hop",
+      "sha256": "a0e0cd786c360675a20c0893daa28d592e5d1c27970a602429544d576318b187",
+      "changed_frames": [
+        6894,
+        6895,
+        6917,
+        6918,
+        6923,
+        6932
+      ]
+    }
+  ],
+  "target": {
+    "0x075f": 7,
+    "0x075c": 0,
+    "0x0770": 1,
+    "0x0772": 3,
+    "0x000e": 8,
+    "0x074e": 1,
+    "0x0750": 48,
+    "0x0751": 0
+  },
+  "generator_sha256": "e7c93856d35defe26e70b6313c4beea9e4d08902678e7ea33d86793419c2d01b",
+  "harness_sha256": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+  "config_sha256": "5b5f326fc07949386a85228de9320a491a79855284fa7cf392780e9127c2a3f4",
+  "policy": "Noop; upper control adds onlyA6901 and retainsA6923. Six contacts clearA6890\u20136940, defaultRight, preserveB/otherbits: H2L6892,A6893\u201394 orH1L6894,A6895; RB orL6917\u201318\u2192RB, optionallyA6932. All other rows, full suffix after6940, commands, controller2 and headers remain identical to the full parent."
+}
