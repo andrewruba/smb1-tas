@@ -1,0 +1,44 @@
+[
+  {
+    "revision": 1,
+    "reason": "Initial catalog of completed native batches.",
+    "previous_hashes": {},
+    "result_hashes": {
+      "results.csv": "93fef8b37b175bf283fc0555ed7e72ac3c38af689b6e122e9d9685412f44b40d",
+      "evidence/checkpoints.csv": "8d25f520ef3228fab3f572ee60980355d933c1b2e5263ed112a50056ca6ac9db",
+      "evidence/native-summary.json": "940a2fb95219c86722ff8384451982db8efdb84d07e1501ab46a3617896302f9"
+    },
+    "explicit_entries": 569,
+    "batches": [
+      "three-one-approach-001",
+      "three-one-attach-001",
+      "three-one-continuation-001",
+      "three-one-ground-001",
+      "three-one-placement-001",
+      "three-one-return-001"
+    ]
+  },
+  {
+    "revision": 2,
+    "reason": "Add explicit native toolchain hash and automatic-control count verification; observed results unchanged.",
+    "previous_hashes": {
+      "results.csv": "93fef8b37b175bf283fc0555ed7e72ac3c38af689b6e122e9d9685412f44b40d",
+      "evidence/checkpoints.csv": "8d25f520ef3228fab3f572ee60980355d933c1b2e5263ed112a50056ca6ac9db",
+      "evidence/native-summary.json": "940a2fb95219c86722ff8384451982db8efdb84d07e1501ab46a3617896302f9"
+    },
+    "result_hashes": {
+      "results.csv": "93fef8b37b175bf283fc0555ed7e72ac3c38af689b6e122e9d9685412f44b40d",
+      "evidence/checkpoints.csv": "8d25f520ef3228fab3f572ee60980355d933c1b2e5263ed112a50056ca6ac9db",
+      "evidence/native-summary.json": "72e1f723ddc6878d5e5f7fe76b989d018d2b85135e228d2d1619fb315a094fdb"
+    },
+    "explicit_entries": 569,
+    "batches": [
+      "three-one-approach-001",
+      "three-one-attach-001",
+      "three-one-continuation-001",
+      "three-one-ground-001",
+      "three-one-placement-001",
+      "three-one-return-001"
+    ]
+  }
+]

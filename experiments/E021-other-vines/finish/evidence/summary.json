@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "experiment": "E021",
+  "scope": "Three ordinary-controller level completions",
+  "original_start_fceux_replays": 3,
+  "total_beam_expansions": 48064,
+  "declared_expansion_ceiling": 90112,
+  "explicit_grid_entries_added": 0,
+  "record_promoted": false,
+  "common_hashes": {
+    "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+    "worker": "bd4ae6740f8eeb5de797e6223e22e091917c72502fd210b241be13574f252093",
+    "driver": "28fe2d56e8f60e4a8cd93df814944730ed6c303877c681228d41cd1990dc9151"
+  },
+  "reference": {
+    "directory": "local/experiments/E021/reference-observe-001",
+    "movie_sha256": "a9a3403b639cd30bd06d721ebb44449555ac64f979d95b3ce1c77642bc4ba423",
+    "manifest_sha256": "44b0b8851fec06725999966092fcd93d12e70c9423637a88598aea0d90ef28a8",
+    "trace_sha256": "92aa0cd095ded953d39450f7542b79c3b958cb2779b235a01e47a0b380bd0619",
+    "results_sha256": "0082c70ba29887c35b29f23e3022ddb0c06636a044fb5306edb511180c3eda5d",
+    "observation_source": "native unchanged original-start baseline"
+  },
+  "readiness_predicate": "same world; next level; mode=1; task=3; engine=8",
+  "destination_note": "AreaPointer and EntrancePage are retained diagnostics, not readiness criteria; actual entry geometry also matches the reference.",
+  "scope_note": "Ending and next-playable events agree with native results. No per-frame native beam identity or unobserved full-run completion is claimed.",
+  "runs": [
+    {
+      "arm": "two-one",
+      "selected_movie": "experiments/E021-other-vines/two-one/candidates/completed-level.fm2",
+      "movie_sha256": "4ec053c9840cd93e728cffa1eca1596321bda769d891f678d1f80d5f19cec468",
+      "parent_movie": "experiments/E021-other-vines/two-one/candidates/fast-obstacle-jump.fm2",
+      "parent_movie_sha256": "2e544085126d48a6a0f574b4f9192efad73aa4aa0bd0d919a8f9972d4320f277",
+      "beam_directory": "local/experiments/E021/finish-two-one-001",
+      "beam_manifest_sha256": "be70888789ee742d4e0325eaaf056855b81774a6f9d44f4a20a35ff6909c86ad",
+      "beam_hashes": {
+        "movie": "2e544085126d48a6a0f574b4f9192efad73aa4aa0bd0d919a8f9972d4320f277",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "worker": "6406080dfd8796048ef0c51c5d9559bda763875981f72db49b7d17acfced4475",
+        "driver": "47ffd96d7a0f28d0829e9231b3d1a9fcbdb816a6b9a1e82da3ee3aef7adef4af"
+      },
+      "beam_git": {
+        "commit": "10f19dbbe9ae7a0935222050ded97e44b0f1607e",
+        "dirty": true
+      },
+      "beam_config": {
+        "branch": 8852,
+        "world": 1,
+        "level": 0,
+        "layers": 128,
+        "chunk": 8,
+        "last": 9876,
+        "width": 32,
+        "per_bucket": 2,
+        "neutral_tail": 1600,
+        "actions": [
+          130,
+          131,
+          128,
+          129,
+          0,
+          2,
+          194,
+          195
+        ]
+      },
+      "beam_result": {
+        "expanded": 18928,
+        "layer": 83,
+        "baseline_x": 1826.1875,
+        "ending_frame": 9513,
+        "ready_frame": 10716,
+        "last_frame": 10716,
+        "best_x": 3193.3125
+      },
+      "beam_result_sha256": "3a17810960b012ec4683620cf169dfb4a30d0fc24b7fdfa91b9f2ca466ec6f44",
+      "beam_outputs_sha256": {
+        "layers.csv": "870253a1e88e11dc4c1f0d6ee8dd48a6c431e0eff4bbaf1e9f0b3e8e3bba4355"
+      },
+      "selected_path_sha256": "a0218bf19fcbbe5f1d8883b3578f9b4040e7c282c3348e6d780b805183486e7c",
+      "exact_export_reconstructed": true,
+      "prefix_reset_controller2_suffix_preserved": true,
+      "beam_restoration_assertions_completed": true,
+      "native_trajectory_comparison": "Not performed: beam exports no per-frame selected-path trajectory",
+      "replay_directory": "local/experiments/E021/fceux-two-one-finish-001",
+      "validation_sha256": "d3af4186a7d733ccc75c2c090fa6c1157de74b03f7fe8149b758bc7e537877a2",
+      "trace_sha256": "50cb3b9c8b7fc22ce392598cd63b95f4196362f2a6d624e36cb03b20472df684",
+      "hooks_sha256": "6974898f5ebf2c333b17c7b49131127a2e7a0627ec429aaf032d09c6049400c9",
+      "screenshots_sha256": {
+        "frame-8717.png": "ce8aeedb2e1ff3476d615c1fc15555735cc0b28285976a9d8a559bbecafc7581",
+        "frame-10721.png": "9e624b2edf938f315ea8cba62199a072fc95550208ae84b6163bd523059ab452"
+      },
+      "observation_window": [
+        8717,
+        10721
+      ],
+      "observed_frames": 2005,
+      "ending_frame": 9513,
+      "ending_engine": 4,
+      "first_engine5_frame": 9575,
+      "next_playable_frame": 10716,
+      "reference_next_playable_frame": 10485,
+      "slower_than_reference_frames": 231,
+      "next_entry_geometry_matches_reference": true
+    },
+    {
+      "arm": "three-one",
+      "selected_movie": "experiments/E021-other-vines/three-one/candidates/completed-level.fm2",
+      "movie_sha256": "2dd3030dc828fe31cd241aa9ce651de081312d3bf953163d1971d9d012cb2e01",
+      "parent_movie": "experiments/E021-other-vines/three-one/candidates/staircase-placement.fm2",
+      "parent_movie_sha256": "2cb86e1a8c7988c9f20cfb8fcb362d4824de8dba588efd62b288b817ac1ea74b",
+      "beam_directory": "local/experiments/E021/finish-three-one-001",
+      "beam_manifest_sha256": "9fe5d5308c775cf46bddd6964b30a5888b0ef9af9f7e36a10ad1ca35adbc1bc4",
+      "beam_hashes": {
+        "movie": "2cb86e1a8c7988c9f20cfb8fcb362d4824de8dba588efd62b288b817ac1ea74b",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "worker": "6406080dfd8796048ef0c51c5d9559bda763875981f72db49b7d17acfced4475",
+        "driver": "5edb2eefef79d892a174cc3eaa78f86b2d484bc98557b005c2c65fc6074d90e6"
+      },
+      "beam_git": {
+        "commit": "c8b660fb226997cbc91ab736479feeea4ad291a2",
+        "dirty": false
+      },
+      "beam_config": {
+        "branch": 18665,
+        "world": 2,
+        "level": 0,
+        "layers": 96,
+        "chunk": 8,
+        "last": 19433,
+        "width": 32,
+        "per_bucket": 2,
+        "neutral_tail": 1600,
+        "actions": [
+          130,
+          131,
+          128,
+          129,
+          0,
+          2,
+          194,
+          195
+        ]
+      },
+      "beam_result": {
+        "expanded": 10776,
+        "layer": 48,
+        "baseline_x": 1633.9375,
+        "ending_frame": 19043,
+        "ready_frame": 19855,
+        "last_frame": 19855,
+        "best_x": 3193.9375
+      },
+      "beam_result_sha256": "06c7ad1167aa55974b5a19949d99fd8400ddacb56bbd5378b4cbbe799337b1c4",
+      "beam_outputs_sha256": {
+        "layers.csv": "386db4e7083e09b0de7f14b1bb8170bc0142b12d2c166551f9fd0935498b24ea"
+      },
+      "selected_path_sha256": "b11b17a5fb8d6e9b4c8959570df71ed4036d047a077f4b94fd02222976b0fd6f",
+      "exact_export_reconstructed": true,
+      "prefix_reset_controller2_suffix_preserved": true,
+      "beam_restoration_assertions_completed": true,
+      "native_trajectory_comparison": "Not performed: beam exports no per-frame selected-path trajectory",
+      "replay_directory": "local/experiments/E021/fceux-three-one-finish-001",
+      "validation_sha256": "bfe8b141b9780dd8993f085a45819bcb70b611f831aceecf3a8710f8f176e34b",
+      "trace_sha256": "ac0616bd957b9b6ebe85979f8bb07efe84a2a7fa1bfa601796bd0510ae205c85",
+      "hooks_sha256": "e00f8d25021550a32210bcd45423d1518e21e92c5ba077f23e5f3c54b217cdf1",
+      "screenshots_sha256": {
+        "frame-19860.png": "59bb50dca8bdcd7f5eae93076546d7300fbdf694ab767fe7c24a286183b2e43a",
+        "frame-18600.png": "6380e968df24c41a5c9c12b75d67334aeb6beea7b9819e27167de6161b976040"
+      },
+      "observation_window": [
+        18600,
+        19860
+      ],
+      "observed_frames": 1261,
+      "ending_frame": 19043,
+      "ending_engine": 4,
+      "first_engine5_frame": 19104,
+      "next_playable_frame": 19855,
+      "reference_next_playable_frame": 19212,
+      "slower_than_reference_frames": 643,
+      "next_entry_geometry_matches_reference": true
+    },
+    {
+      "arm": "five-two",
+      "selected_movie": "experiments/E021-other-vines/five-two/candidates/completed-level.fm2",
+      "movie_sha256": "9111d24a102a19b850228146292392c4e63b6d8ec6afcd87ff8ccc5d46bfef07",
+      "parent_movie": "experiments/E021-other-vines/five-two/candidates/gap-landing.fm2",
+      "parent_movie_sha256": "8dbdf11a1087c58f64644ea6983e4248659445b46a2fed8aea69cb6e33664770",
+      "beam_directory": "local/experiments/E021/finish-five-two-001",
+      "beam_manifest_sha256": "88af553e179f7d260a6c837b6c70417860db5649ed5e84c42857961f7b33e8a8",
+      "beam_hashes": {
+        "movie": "8dbdf11a1087c58f64644ea6983e4248659445b46a2fed8aea69cb6e33664770",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "worker": "6406080dfd8796048ef0c51c5d9559bda763875981f72db49b7d17acfced4475",
+        "driver": "5edb2eefef79d892a174cc3eaa78f86b2d484bc98557b005c2c65fc6074d90e6"
+      },
+      "beam_git": {
+        "commit": "c8b660fb226997cbc91ab736479feeea4ad291a2",
+        "dirty": false
+      },
+      "beam_config": {
+        "branch": 35672,
+        "world": 4,
+        "level": 1,
+        "layers": 128,
+        "chunk": 8,
+        "last": 36696,
+        "width": 32,
+        "per_bucket": 2,
+        "neutral_tail": 1600,
+        "actions": [
+          130,
+          131,
+          128,
+          129,
+          0,
+          2,
+          194,
+          195
+        ]
+      },
+      "beam_result": {
+        "expanded": 18360,
+        "layer": 83,
+        "baseline_x": 1698,
+        "ending_frame": 36336,
+        "ready_frame": 37157,
+        "last_frame": 37157,
+        "best_x": 3193
+      },
+      "beam_result_sha256": "1661d69090bf90f7e4e0636eb125fa4bf53e2091317ef76102bcfc0809a809cd",
+      "beam_outputs_sha256": {
+        "layers.csv": "34006bae342b679b9b71f54a148895ab7b670484985fbc0114ae1e28ac43d0fd"
+      },
+      "selected_path_sha256": "be80b8952a2ba726c898493a587c51f178621ed0f2b9c2536f369da1cfabe03a",
+      "exact_export_reconstructed": true,
+      "prefix_reset_controller2_suffix_preserved": true,
+      "beam_restoration_assertions_completed": true,
+      "native_trajectory_comparison": "Not performed: beam exports no per-frame selected-path trajectory",
+      "replay_directory": "local/experiments/E021/fceux-five-two-finish-001",
+      "validation_sha256": "c269724f5153195f18bcde8304f50c7a3c0410bee24b877e801ad6610e12e834",
+      "trace_sha256": "6ff21f8dde27c815fbaf063b35640187009f63de14c07dc11b0d36dbdb0a47a0",
+      "hooks_sha256": "77a382a63df4f76d3ce420edb40e7b1d1aff610b04ed1818ea1a6498fccf9abb",
+      "screenshots_sha256": {
+        "frame-35630.png": "ce12051374fac9223f2136b511f6e31c666bf8c19c3617c32f2541965e9d3910",
+        "frame-37162.png": "918d67ed809c70a7977adc68dc480642f86193369a2ec52cbbdef0c39c40286d"
+      },
+      "observation_window": [
+        35630,
+        37162
+      ],
+      "observed_frames": 1533,
+      "ending_frame": 36336,
+      "ending_engine": 4,
+      "first_engine5_frame": 36398,
+      "next_playable_frame": 37157,
+      "reference_next_playable_frame": 36926,
+      "slower_than_reference_frames": 231,
+      "next_entry_geometry_matches_reference": true
+    }
+  ]
+}

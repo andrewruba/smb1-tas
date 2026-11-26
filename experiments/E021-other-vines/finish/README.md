@@ -1,5 +1,33 @@
 # E021 — Ordinary-controller completion after obstacle placements
 
+## Verified results
+
+All three finite beams found controller-only routes through a real flag ending
+and into the next playable level. Pinned FCEUX replay from the original reset
+confirms the native ending and next-level frames:
+
+| Route | Expanded actions | Ending engine4/5 | Next playable start | Reference start | Difference |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 2-1→2-2 | 18928 | 9513 | 10716 | 10485 | +231 |
+| 3-1→3-2 | 10776 | 19043 | 19855 | 19212 | +643 |
+| 5-2→5-3 | 18360 | 36336 | 37157 | 36926 | +231 |
+
+Total48,064 expansions, within the90,112 declared ceiling. All selected
+`completed-level.fm2` movies preserve their parent prefix, reset commands and
+controller2 stream. Their verified scope ends at next-level readiness; later
+inherited inputs are not a validated full run. This demonstrates successful
+completion after the placements, with no timing improvement or R000 promotion.
+
+`python3 experiments/E021-other-vines/finish/verify.py` checks the compact
+immutable evidence against local original run artifacts. Beam runs do not
+retain per-frame native trajectory traces, so independent FCEUX ending/start
+checks must not be described as full native/FCEUX trajectory equality.
+
+## Committed search plan and later extension
+
+The following entries preserve the pre-trial bounds and their chronological
+amendment. All planned runs are now complete.
+
 The explicit suffix transfers reached no next level: 3-1's91 entries reached
 at mostX2787; 5-2's18 reached at mostX1918. Their differing height, speed,
 player size and enemies make blind reference timing unreliable. Before giving

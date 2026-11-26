@@ -1,5 +1,66 @@
 # E021 — Four other vines, obstacle traversal and route timing
 
+## Final result
+
+**No new TAS record. R000 remains the project best at displayed axe frame
+17868.** Controller-only setups produce persistent 145-pixel frame-to-frame
+placements at all four vines, with useful obstacle continuations. Selected
+routes also reach each next level in pinned, original-start FCEUX playback.
+None improves the published research parent's next-level arrival, and that
+parent visits levels omitted by R000.
+
+| Vine | Persistent placement and obstacle result | Next playable level | Arrival versus research parent |
+| --- | --- | --- | --- |
+| 2-1 | X1321→1466, landing on the overhead bridge edge; subsequent walking crosses the pit and a jump clears later terrain | 2-2 at10716 | 231 frames later than10485 |
+| 3-1 | X2089→2234, landing on the upper staircase; selected setup has taken ordinary damage and uses small Mario | 3-2 at19855 | 643 frames later than19212 |
+| 5-2 | X1353→1498, past a brick row and over the pit; Right+B reaches its far bank | 5-3 at37157 | 231 frames later than36926 |
+| 6-2 | X1289→1434, past two solid pipes; the published route already uses this trick | 6-3 at44322 | Tie |
+
+The abnormal placement instruction itself adds 131 pixels after an ordinary
+14-pixel vine-side movement, giving 145 pixels over the whole observed frame.
+These are real persistent placements, not a transient position followed by a
+camera clamp. They do not teleport to a flag or axe: fixed destinations remain
+far short of the ending. The completed routes reach flags with later ordinary
+inputs. Higher contacts enter ordinary cloud areas and do not advance levels.
+
+Search coverage: **4,536 explicit grid entries**, including the unchanged
+reference observation, inherited noops and duplicate movies; automatic
+direct/restored controls are additional. Per-arm counts are 815, 569, 566 and 2585.
+Three separately bounded route-repair beams expanded **48,064 action branches**
+against a declared 90,112 ceiling; these expansions are not additional complete
+grid movies. Beam pruning is heuristic and these results do not prove optimality.
+6-2 briefly gained 1/8 pixel, but valid landing repairs only tied its original
+next-level arrival. No tested family produced a faster next-level start.
+
+Eight original-start FCEUX replays verify four placement mechanisms, the 6-2
+fractional repair, and three completed suffixes. The first five replays match
+all 45 common native trace fields across 3,271 overlapping frames. Beam suffixes
+have independent FCEUX event verification, not a native per-frame identity
+claim. Compact evidence and reproducible checks:
+
+- [Placement and repair validation](verification/README.md),
+  [completion validation](finish/README.md), and their immutable evidence bundles.
+- [2-1](two-one/README.md), [3-1](three-one/README.md),
+  [5-2](five-two/README.md), [6-2](six-two/README.md): plans, negative results,
+  selected attributed FM2s and native evidence catalogs.
+- [R000 route relevance](ROUTE_RELEVANCE.md): these normal detours add levels;
+  R000's faster wrong-warp entrance does not spawn the vine required by E020.
+  This is a source-supported limitation of the tested routes, not a proof that
+  every other controller strategy is impossible.
+
+The local 4.55-second slow-motion clip
+`local/experiments/E021/fceux-five-two-gap-001/gap-teleport.mp4` shows the 5-2
+placement and safe far-bank landing. Its hash, source frames and presentation
+settings are retained in `verification/evidence/summary.json`; video stays
+ignored and is not a timing artifact. Selected completed FM2s are verified only
+through the recorded next-level starts, not their later inherited suffixes.
+
+## Original pre-trial plan and historical amendments
+
+The following plan was committed before trials. Its future-tense instructions
+describe that starting point; the final results above supersede its untested
+hypotheses. No record promotion was made.
+
 ## Objective and starting evidence
 
 Parent record: R000, calibrated displayed finish 17868. E020 demonstrated a

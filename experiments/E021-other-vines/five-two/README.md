@@ -1,5 +1,30 @@
 # E021 — 5-2 vine over the gap
 
+## Final result
+
+Persistent placement is verified from the original reset in pinned FCEUX:
+frame35635 moves X1353→1498 atY47. This passes the brick row1424..1471 and
+places Mario above the gap1472..1535. Right+B then reaches the far-bank floor
+at35672 (X1537.25/Y176). The teleport does not instantly cross the entire pit
+or penetrate a solid wall; its useful trajectory clears the obstruction and
+survives. The unchanged research parent does not activate this vine.
+
+Nine native batches contain566 explicit entries. The high-contact controls
+enter an ordinary cloud route; the later destination49 ($31)/entrance8 bytes
+describe the return to5-2, not an ending. None teleports to the flag atX3200.
+Blind suffix transfers stall, but18,360 separately bounded beam expansions
+find a real flag ending at36336 and playable5-3 at37157. Original-start FCEUX
+confirms both,231 frames later than reference36926. No R000 improvement.
+
+Retained [gap landing](candidates/gap-landing.fm2) and
+[completed level](candidates/completed-level.fm2) are verified only through
+their documented observation windows. `../summarize_native.py --arm five-two`
+checks this arm's grid catalog; [completion evidence](../finish/README.md)
+records the separate beam and FCEUX check. The short local video is indexed
+with its hash in `../verification/evidence/summary.json`. Historical plans follow.
+
+## Starting evidence and committed families
+
 Research parent: HappyLee/Mars608 warpless3728M, original-start SHA256
 `a9a3403b639cd30bd06d721ebb44449555ac64f979d95b3ce1c77642bc4ba423`.
 In native reference replay, 5-2 starts34846, the normal route passes vine X1360

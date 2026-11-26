@@ -1,5 +1,28 @@
 # E021 — 3-1 vine and staircase
 
+## Final result
+
+Persistent placement is verified from the original reset in pinned FCEUX:
+frame18604 moves X2089→2234 atY35. Mario lands on the upper staircase at
+18621 (X2244/Y80), then on the far-side floor at18665 (X2339.9375/Y176).
+The selected setup is small Mario after ordinary enemy damage in its prefix;
+it does not pass through a solid wall. The vine's fixed destination remains
+well before the flag atX3200.
+
+The six native batches contain569 explicit entries. Blind reference-suffix
+transfers do not complete the level, but the separately planned controller
+beam does:10,776 expansions find the flag ending at19043 and playable3-2 at
+19855. Original-start FCEUX confirms both. This is643 frames later than the
+research parent's19212, with no R000 improvement.
+
+Retained [staircase placement](candidates/staircase-placement.fm2) and
+[completed level](candidates/completed-level.fm2) are verified only through
+their documented observation windows. `../summarize_native.py --arm three-one`
+checks this arm's grid catalog; [completion evidence](../finish/README.md)
+records the separate beam and FCEUX check. Historical plans follow.
+
+## Starting evidence and committed families
+
 Parent record R000; research setup parent is the unchanged published warpless
 movie at `local/experiments/E021/reference/happylee-mars608-warpless-3728M.fm2`,
 SHA256 `a9a3403b639cd30bd06d721ebb44449555ac64f979d95b3ce1c77642bc4ba423`.

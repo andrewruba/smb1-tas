@@ -1,11 +1,18 @@
 # E021 — 2-1 vine control
 
-**Native result: persistent 145-pixel placement at X1466, with a live route
+**Verified result: persistent 145-pixel placement at X1466, with a live route
 across the following pit using its overhead brick bridge.** The earliest
 retained placement is frame8722,30 frames earlier than the first setup. It
 still reaches the pit's far boundary41 frames later than the unchanged
-warpless reference. No ending or R000 gain was found in this bounded arm.
-Independent pinned FCEUX verification is coordinated by root; these notes and
+warpless reference. A later bounded controller beam completes the level:
+18,928 expansions find the ending at9513 and playable2-2 at10716,231 frames
+later than reference10485. Original-start pinned FCEUX confirms both the
+placement and completed route. No R000 gain was found. The retained
+[completed level](candidates/completed-level.fm2) is verified through this
+next-level start, not its later inherited suffix. See the separate
+[completion evidence](../finish/README.md).
+
+The original grid notes below predate that finishing extension; these notes and
 the per-trial catalog are native evidence unless explicitly appended later.
 
 ## First family, before trials
