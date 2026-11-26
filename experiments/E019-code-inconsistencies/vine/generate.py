@@ -2,7 +2,7 @@
 """Finite E019 vine family definitions; no emulator launches."""
 import argparse,json
 from pathlib import Path
-p=argparse.ArgumentParser();p.add_argument('family',choices=['observe','approach','step','attach','corner','roof','touch','switch']);p.add_argument('--out',type=Path,required=True);a=p.parse_args()
+p=argparse.ArgumentParser();p.add_argument('family',choices=['observe','approach','step','attach','corner','roof','touch','switch','highswitch']);p.add_argument('--out',type=Path,required=True);a=p.parse_args()
 if a.family=='observe':c={'branch_frame':6980,'end_frame':7140,'trials':[{'id':'noop','edits':[]}]}
 if a.family=='approach':
  trials=[{'id':'noop','edits':[]}]
@@ -109,4 +109,16 @@ if a.family=='switch':
     {'frame':7503,'length':hold,'buttons':buttons},
     {'frame':7503+hold,'length':7701-7503-hold,'buttons':'........'}]})
  c={'branch_frame':7499,'end_frame':7700,'trials':trials}
+if a.family=='highswitch':
+ trials=[{'id':'noop','edits':[]}]
+ for pulse in range(7515,7526):
+  for mask in ['...U....','..D.....','RL.U....','RLDU....']:
+   trials.append({'id':f'highswitch-p{pulse}-{mask.replace(".","n")}','edits':[
+    {'frame':7500,'length':1,'buttons':'........'},
+    {'frame':7501,'length':1,'buttons':'.L......'},
+    {'frame':7502,'length':1,'buttons':'........'},
+    {'frame':7503,'length':pulse-7503,'buttons':'...U....'},
+    {'frame':pulse,'length':1,'buttons':mask},
+    {'frame':pulse+1,'length':7900-pulse,'buttons':'........'}]})
+ c={'branch_frame':7499,'end_frame':7900,'trials':trials}
 a.out.parent.mkdir(parents=True,exist_ok=True);a.out.write_text(json.dumps(c,indent=2)+'\n');print(len(c['trials']))

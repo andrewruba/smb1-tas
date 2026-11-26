@@ -102,3 +102,20 @@ released.256 combinations plus noop, within the2048 vine cap. This tests
 facing0 from climbing LR, Up+Down precedence and hold-duration limits. Watch
 attachment, page rewrite, camera clamp and auto-climb/area transitions; no
 memory writes and no speed claim.
+
+## Height boundary, defined before execution
+
+The257 switch entries reach facing0 in64 LR variants. On7503 they rewrite
+to page11/X138, then clamp to the left edge7504. Source bytes explain X138:
+the byte immediately before ClimbXPosAdder is$8a (TXA), while the page adder
+at ClimbPLocAdder-1 is$07. The earlier facing3 high-contact candidate
+`touch-p7478-j1` was independently replayed in FCEUX through7900: it climbs
+automatically at X951 away from the vine, loads destination$2f, and becomes
+control-ready at7885. The page leap still lasts only one frame.
+
+`highswitch` uses the ordinary touch parent at7499 with the same neutral/Left/
+neutral setup7500..7502. Hold Up7503 until pulse7515..7525 inclusive; on the
+pulse use Up, Down, LR+Up or LR+Up+Down, then neutral through7900.44 combinations
+plus noop. This tests whether the facing0 snap can retain auto-climb at the
+Y<32 boundary and compares the ordinary directional controls. It does not
+attempt full-run optimization. Total vine entries after this family:1360.
