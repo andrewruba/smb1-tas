@@ -23,7 +23,9 @@ for _,point in ipairs(points) do
  memory.registerexec(address,function()
   local frame=emu.framecount()
   if frame<first or frame>last then return end
+  if r(0x75f)~=3 or r(0x75c)~=0 then return end
   local engine=r(0x000e);if engine~=4 and engine~=5 and engine~=8 then return end
+  if engine==8 and r(0x6d)*256+r(0x86)<3500 then return end
   hooks:write(frame..','..name..','..memory.getregister('a')..','..memory.getregister('x')..','..
    memory.getregister('y')..','..memory.getregister('p')..','..ram()..'\n')
  end)

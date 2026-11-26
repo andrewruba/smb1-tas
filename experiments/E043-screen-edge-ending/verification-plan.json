@@ -1,0 +1,22 @@
+{
+  "id": "E043",
+  "kind": "unchanged original-start FCEUX donor diagnosis and ending verification",
+  "movie": "experiments/E043-screen-edge-ending/source/mars608-happylee-10180S.fm2",
+  "first": 1,
+  "last": 13000,
+  "new_input_trials": 0,
+  "input_policy": "Original attributed donor movie bytes, no input injection or reset insertion. FCEUX power-on movie replay.",
+  "purpose": "Native donor-001 did not reach the branch predicate. Independently observe the original movie without adapting any gameplay. Full RAM each frame; instruction hooks only world3 level0 engine4/5 or engine8 atX>=3500.",
+  "native_failed_run": "local/experiments/E043/donor-001/observation.json",
+  "native_failure_sha256": "16e49b0f006e5ccbef04774dedb1facb43edbc92271f90ae8c016692182e3ef7",
+  "files_sha256": {
+    "experiments/E043-screen-edge-ending/verify.py": "a4eb5b7ff62de47305c6986cf566d1293f371f9f775273ec8be4466bce7166d0",
+    "experiments/E043-screen-edge-ending/verify.lua": "fa41fa5975ded5a171fa8e5edb244b9c79e5e8b7900d252791822a143f58f388",
+    "experiments/E043-screen-edge-ending/observe.py": "9435b178e933dbad70dcce2720fc2395b40bf8dfbe994ff4ba92bd4d43f461a7",
+    "experiments/E043-screen-edge-ending/source/mars608-happylee-10180S.fm2": "5c0e6031e36509fc0638dfd0ff440162459a49a742441e3cdb9f02f602c3b59a",
+    "scripts/try_inputs.py": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+    "toolchain.json": "29d7fd852e82462351de2fa673e058bc508b8175da29da53c16485e1321dff83",
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "local/reference/smb1-disassembly/smb1.lst": "7632fbed440361dad1e447dbbdc9bd3896b1540e541504e7de195b6a1084eee3"
+  }
+}
