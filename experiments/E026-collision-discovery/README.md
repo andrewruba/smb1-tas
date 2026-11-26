@@ -180,3 +180,46 @@ and horizon, pins all hashes and uses no savestate:
 ```sh
 python3 experiments/E026-collision-discovery/verify.py --movie experiments/E026-collision-discovery/candidates/priornone-j6767-h2-inherit.fm2 --end 6843 --out local/experiments/E026/fceux-coin-first-001
 ```
+
+## Recovery findings and remaining initial alignment pilot
+
+The124 recovery entries were committed at `63d72a3` and completed with their
+controls. Retiming Left does flip the coin seeds' moving direction after the
+speed reset. It exposes the next limit: the best first grounded contact is
+6789/X471.25. The next fresh jump's head sample at X+8 still misses the brick
+column starting480, so that jump rises freely and side checks eject Mario left.
+The desired head-bonk cycle needs at least X472 at that contact, not just an
+earlier grounded frame. All99 tested coin recoveries remain trapped by6843.
+
+The25 clip releases restore traversal in several cases. The retained
+`clip-surviving-release.fm2` uses A3586 for1 frame, LR3589 for1, then RB through3605.
+At3635 it is X2755.8125, speed40, camera2623:1.625 pixels behind R000, but with
+4.375 pixels more camera separation. This is a surviving changed setup, not a
+timing improvement. Its later inherited route has not been scored.
+
+Original-start FCEUX confirms the first coin seed:79 frames match27 common and
+aliased native fields. At6785 the left foot samples coinC2 at(471,194), while
+the right foot and both right-side samples contain brick52. The post-collection
+foot, side, landing and impediment counters all remain zero. This establishes
+the skipped collision directly; the speed40/no-side-timer observation is not
+inferred solely from a disappearing coin byte.
+
+Use19 of the28 remaining initial entries to target the measured subpixel gap.
+Parent R000, branch6764/end6843. Omit the prior hop, clear A6765–6774, choose main
+jump6767/6768/6769 and hold2/3. Independently choose one RB preparation at6765,
+one at6766, or no replacement; preserve all other non-A input. Apply the main
+A hold last. This is18 combinations plus an inherited no-op. The three no-prep
+hold2 movies deliberately repeat earlier phase controls, and all19 entries count.
+`phase.py` pins the exact masks and output hashes in `phase-plan.json`.
+
+The new hold3 and one-frame preparation target coin collection before side
+collision while putting the subsequent grounded contact atX472 or farther.
+The former sustained-RB policy reached the wall before the coin; the former
+inherited preparation reached the coin in time but landed too far left. No
+success is assumed from arithmetic alone. If a new reachable seed passes, a
+separately defined focused recovery can use the conditional allowance; otherwise
+retain the verified one-frame omission and its measured geometry limit.
+
+Root must commit/release this exact supplement before execution. Initial total
+will be183/192, conditional count remains124/512; no new whole-route continuation
+is authorized by this definition.
