@@ -11,7 +11,7 @@ The graph tracks the adopted baseline and verified project improvements. Dates
 mean adoption or promotion in this project, not the original publication date.
 Candidates and local-only gains stay in the experiment catalog until verified.
 
-**[Progress and record lineage](PROGRESS.md)** · **[Iteration workflow](docs/WORKFLOW.md)**
+**[Progress and record lineage](PROGRESS.md)** · **[Next research plan](docs/NEXT_RESEARCH.md)** · **[Iteration workflow](docs/WORKFLOW.md)**
 
 The starting benchmark is [R000: HappyLee's published run](records/R000-happylee-baseline/README.md):
 **17,868 frames / 4:57.310 TAS timing** (4:54.032 RTA). Its

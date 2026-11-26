@@ -1,0 +1,195 @@
+# Next TAS research plan
+
+Start with a **14-entry 8-4 launch/contact pilot**, then make the **earlier 4-2
+roof approach** the main route investigation. Both change geometry that the
+completed late-input searches left fixed. Keep the vine results available for
+a new interaction, and spend only small diagnostic budgets on the untested
+coin and castle-object leads.
+
+Planning baseline: E024 commit `c384dd6`, R000 at **17,868 displayed frames**.
+The [post-E017 queue](../experiments/E017-acceleration-physics/NEXT_TESTS.md)
+was executed as [E018](../experiments/E018-transition-gains/README.md); its old
+families are completed work. The priorities below reflect their actual results.
+
+## Order and decision points
+
+| Order | Work | Continue only when | Timing objective |
+| --- | --- | --- | --- |
+|1|Small 8-4 earlier-launch pilot|Earlier real wall contact supports the fresh jump and avoids the known side collision|Correct room before 16354; then preserve a displayed finish before 17868|
+|2|Rebuild the 4-2 roof approach and drop|A different reachable route or landing can physically reach the correct warp pipe in time|Playable 8-1 before 7933;7912 is a conditional target|
+|Alongside the source/trace review|Inspect castle slot occupancy and coin/solid geometry|A specific nearby controller setup and useful route consequence exist|Actual next-section time, including ending costs|
+|Deferred|More vine loops, old Bill/force grids, power-up-dependent effects|A new mechanism changes the documented constraint|Complete setup-to-payoff comparison|
+
+The initial ceiling is **686 explicit entries**: 14 + 256 for 8-4, 32 + 256 for 4-2,
+and up to 64 each for a qualifying castle or coin pilot. Counts include configured
+controls, repeated horizons and changed continuation movies. These are ceilings,
+not quotas. Read-only replays of existing movies and automatic restoration
+controls are counted separately. No beam search is proposed for this round.
+
+Before each family, allocate the next available experiment ID, pin complete
+parent movies and branch states, and commit its exact masks, horizons, scoring
+and bounds. The source/trace checks below precede final configuration. Use the
+existing bounded harness unless an instruction observer is necessary; document
+that exception in the experiment. Gameplay changes remain controller inputs,
+including simultaneous opposite directions.
+
+## First test the earlier 8-4 launch
+
+E018's higher walljump still has Y72 at 16168 for every tested A hold 3–8. The
+small-player side probe adds24, selecting solid row 96; at that same contact,
+Y71 would sample the row above. Its joint ground model also stops1/16 pixel
+short of the earlier pipe entry. Another longer A hold or late braking grid
+does not address the measured collision. [E018 wall results](../experiments/E018-transition-gains/wall/README.md)
+
+Change the earlier grounded facing preparation, horizontal launch and jump
+together. E007 changed approach A timing while preserving the horizontal
+schedule; E017's facing repair covered second jumps16134/16135. This pilot
+targets16131–16133 and a fresh walljump16163. The earlier first-hop16075 route
+already demonstrates a landing at 16131, making a16132 facing preparation and
+16133 jump worth a small test. Earlier useful wall contact remains a hypothesis.
+
+Use R000, branch after 16070, observe through 16420. First inspect the existing
+landing/contact traces and the input-filter, jump and collision branches
+(`prg.asm:4357–4420`,4910–4933,11180–11233,11547–11589). Confirm whether each
+proposed facing pulse actually runs grounded; airborne steering can leave
+facing unchanged.
+
+The proposed pilot has12 new setups plus R000 and E018's higher-arc control:
+
+- Pair the first/second jump starts as `(16073,16131)`, `(16074,16132)` or
+  `(16075,16133)`. Hold the first A for 32 frames and the second for 24 or26.
+- Prepare facing with L or LR on the frame before the second jump. Move the
+  initial Right segment to second-jump through second-jump+10 and the Left
+  brake to second-jump+22, clearing their old locations before overlaying the
+  new schedule. Preserve A/B independently while constructing complete masks.
+- Try the fresh walljump at 16163, held3 frames, with Right recovery from 16165.
+  Use RB16180–16182 and Down16183 as a provisional diagnostic tail. An inherited
+  tail failure does not erase a newly useful contact state.
+
+**Gate:** observe actual grounding by 16162, an accepted jump at 16163, and
+Y≤71 at 16168 without the extra side ejection. Compare instruction-level contact
+and speed, not just the final X coordinate. Stop this family after 14 entries if
+none passes. This does not close every possible earlier approach.
+
+If a seed passes, retain its complete state and allocate at most 256 precisely
+defined recovery/pipe-entry entries. Score the correct room before 16354, then
+repair through water and the finish; water 16719 is the baseline comparison.
+An earlier room is a checkpoint gain until the complete run preserves it.
+
+## Then change the 4-2 roof approach
+
+E017 already reaches the first correct warp area nine frames earlier than R000,
+but the final warp pipe remains7714 and playable 8-1 remains7933. Under the
+measured loading path and interval phase, final entry by 7710 and timer load by
+7766 predict8-1 at 7912. Recheck those conditions if the route changes; the
+historical author's two-frame estimate is not our remaining deficit.
+[Measured gate](../experiments/E017-acceleration-physics/verification/planning-timing.json)
+
+Use [coast-nine-frame-retimed.fm2](../experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-retimed.fm2).
+At branch7543 it has X744.5625/Y48, grounded, speed40, force56, camera632 and
+destination47/0. Its7544 jump puts Mario onto the roof. Existing observations
+first show warp control 6 at 7598, X882.0625/camera770, but the route continues
+right before dropping and returning to the left pipe.
+
+**New hypothesis:** changing that ascent, or the preceding7527 hop, may permit
+approach below the roof or another edge contact that avoids the long rightward
+excursion. A usable lower corridor has not been established. Reversing earlier
+while still on top is insufficient: Mario needs a physical path to the pipe.
+
+First map the actual loaded roof, ledges and pipes, with head/foot/side samples
+from roughly7526–7665. Inspect the scroll-lock warp activation handler
+(`prg.asm:3118–3137`), collision order and pipe-foot/destination selection
+(11497–11545). The activation handler itself has no player-height test;
+whether another reachable route can obtain its camera/parser state is the
+question. Preserve the earlier correct wrong-warp setup.
+
+After that map, define **at most 32 launch/drop probes**, including controls,
+around the7544 ascent. If the map requires changing the preceding hop, move
+the branch before 7527 and pin that full state before generating inputs. The
+initial horizon should expose route access and landing by 7665; selected
+continuations then run through 8000 with the full correct8-1 predicate.
+
+Only a distinct lower route or sufficiently earlier/leftward landing earns
+up to 256 return repairs. For a landing at frameF/worldX, an optimistic ordinary
+movement check is:
+
+`X - 2.5 * (7710 - F) <= 812.9375`
+
+Failure rules out reaching that pipe alignment by 7710 from that state using
+ordinary capped movement, even before acceleration and obstacles. Passing is
+only a necessary screen. E018's7660/X942.0625 state fails; do not repeat its
+late return repairs. A demonstrated new collision displacement would require
+its own comparison instead of this ordinary-motion bound.
+
+Require playable 8-1 before 7933 with world 7, level 0, mode 1, task 3, engine 8,
+area type 1, pointer 48 and entrance 0. An earlier entry into the middle pipe is
+7-1 and does not qualify. [E018 geometry and excluded outcomes](../experiments/E018-transition-gains/camera/README.md)
+
+## Give the fresh source leads small gates
+
+**Castle flag replacement:** inspect existing R000, E016's slot3 history and
+its direct no-fireworks route at the castle loader. Log all six object slots,
+the empty-slot search result and slot5 changes. Five occupied ordinary slots
+can make the castle star replace the pole flag; source then bypasses the pole
+slide. It still enters the castle-walk routine, so this is not automatically
+the 8-2 Bill payoff. Check R000's ordinary 8-3 ending as well, including fireworks.
+Only actual saturation or a credible one-object deficit with affordable timing
+earns a pilot of at most 64 entries. A missing flag graphic is not success.
+[Loading audit](../experiments/E019-code-inconsistencies/LOADING_AUDIT.md)
+
+**Coin collision ordering:** inspect loaded coin/solid adjacencies along the
+existing route before generating inputs. Coin handling can skip the remaining
+background checks for that collection frame; it does not disable all collision.
+If a useful corner is identified, allow at most 64 phase/height entries and
+verify the skipped instruction path plus surviving displacement in subsequent
+frames. Without concrete geometry, park the idea. A previously collected coin
+route is not automatically an otherwise identical control.
+[Collision audit](../experiments/E019-code-inconsistencies/PHYSICS_AUDIT.md)
+
+Fireball facing and Bowser multihit stay lower priority because R000 is small
+Mario and no competitive Fire Mario acquisition route is established. The
+unusual facing produces a faster leftward projectile, not faster Mario.
+Ordinary shots should be the multihit control if that setup later becomes
+useful. The duplicate-object allocation lead also waits for a real saturated
+six-slot setup and a beneficial resulting behavior; a missing source bound
+alone is not such a setup.
+
+## Keep the vine and other latent setups available
+
+The [E019–E024 evidence](../experiments/E024-vine-lift-phase/README.md) remains
+intact. E024 verifies nine corrections totaling 10 teleport pixels, with another
+25 pixels from ordinary movement; direct lift recovery stops at camera986.
+The [last usable vine setup](../experiments/E024-vine-lift-phase/candidates/last-repeatable-vine.fm2)
+is camera985 at 9719. Its verified scope ends there; later inherited inputs are
+not a validated continuation.
+
+Reopen this line for demonstrated retention of the large displacement, a
+different sustained scroll source, or a useful camera offset tied to a faster
+complete route. Extending the same one-pixel lift cycle is insufficient.
+Also retain E020's persistent145-pixel placement: it saves42 frames against its
+matched vine route but still reaches8-1 672 frames later than R000.
+[Persistent displacement](../experiments/E020-teleport-control/README.md)
+
+Keep E017's force/facing states and E016's full-run half-pixel Bill tie as
+alternative parents. Revisit them when a new route can use their downstream
+state. Defer another broad Bill slot/cooldown search, the closed late raised-pipe
+grids, uniform warp-zone shifts, and final-room startup sweeps without a newly
+reachable starting state.
+
+## Parents and verification
+
+| Parent | SHA256 |
+| --- | --- |
+|R000 reference FM2|66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b|
+|E018 `wall/candidates/higher-arc-near-miss.fm2`|be832ddd28086a5444d3cbd5ebaf65b611d9ceedaffb9ced78929644ee4d0640|
+|E017 `camera/candidates/coast-nine-frame-retimed.fm2`|d813704d3a11cb7390bf602802cd8e031aa4c0f646188796a4c1d7f54eb1215d|
+|E016 `upstream/candidates/upstream-slot3-lower-tie.fm2`|76008de0b647fb1b23c07d26a7a4f0ccede98e51020b12abf34a977a1e13c93d|
+|E016 `pace-control/candidates/direct-ordinary-no-fireworks.fm2`|f77e118c0e7719c1eea319a319cc66ef437b3ea4386b5e67d20aaf51d8191398|
+
+Retain complete input histories and full savestates, including temporarily
+slower useful states. Diagnostic RAM tuples do not establish state equivalence.
+On the first earlier correct section, stop breadth and prioritize continuation
+repair. Any additional repair allocation needs a specific finite plan based on
+that evidence. Verify decisive mechanisms from original start in pinned FCEUX;
+promote only after full completion, displayed finish measurement and the
+[record workflow](WORKFLOW.md). The target remains a verified finish below17868.
