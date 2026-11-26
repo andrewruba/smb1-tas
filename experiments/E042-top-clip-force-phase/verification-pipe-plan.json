@@ -1,0 +1,28 @@
+{
+  "experiment": "E042",
+  "kind": "Unchanged original-start repeatable pipe correction verification",
+  "new_input_trials": 0,
+  "movie": "experiments/E042-top-clip-force-phase/direct-pipe/candidates/contact-a.fm2",
+  "movie_sha256": "687e85ae95d3e85c9d6a5f33736d22f42c863888e46ee4bcdfda114c22809471",
+  "first": 7044,
+  "last": 7110,
+  "native": "local/experiments/E042/direct-pipe-observed-001",
+  "trial": "contact-a",
+  "checks": [
+    "66 updates with51 watched fields:3366 values",
+    "Full7044 branchRAM and66 fullRAM snapshots7045..7110",
+    "Actual foot reset7059 and Y144 landing7065 X1151.25/raw0",
+    "Twenty successive+1px corrections7066..7085 with fixedcamera1034 andtimer16",
+    "Accepted safe jump7086 and7110X1197.5/Y162/raw24/separation150.5"
+  ],
+  "scope": "Repeatable offset mechanism and safe exit only; slower than E017 at7110, no full-run saving.",
+  "files_sha256": {
+    "experiments/E042-top-clip-force-phase/direct-pipe/candidates/contact-a.fm2": "687e85ae95d3e85c9d6a5f33736d22f42c863888e46ee4bcdfda114c22809471",
+    "experiments/E042-top-clip-force-phase/verify_pipe.py": "2f48b9d9742d8650f9d96f02fb79a0de9835ebe4e7e49544d34bedebe06709ec",
+    "experiments/E042-top-clip-force-phase/verify.lua": "129519ca52909d4161c89876ace80dd2a8c07da52e9b09abe6b8b52b908167c4",
+    "local/experiments/E042/direct-pipe-observed-001/observation.json": "26f9d6e5c5f5493b85a2986b862f966111a8469d14df405b2998dc8c11794687",
+    "local/experiments/E042/direct-pipe-observed-001/checkpoints.csv": "8179f8e83e37a5b4e60b92e02b242df0e4540d61444ac19da48700b58baa803f",
+    "local/experiments/E042/direct-pipe-observed-001/branch-ram.hex": "ecaaa831c386831416a7251b90eafc3ebec61743b4c607119249927ef2cb9dd1",
+    "local/experiments/E042/direct-pipe-observed-001/geometry-ram.csv": "4e0765934fb493438c9d4add695f792e31f04d6d1828600df8e17f219b07293c"
+  }
+}

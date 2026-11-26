@@ -131,6 +131,21 @@ fromX1139.3125 to1138.3125 and sets speed0/timer16. See
 Executed entries now total1792. The later pipe's approach, geometry and enemy
 phase are the next investigation; no new timing gain is claimed.
 
+The four-entry `direct-pipe/` pilot establishes a repeatable offset mechanism.
+Both contacts reset speed7059 atY134 and land7065 on the pipe's body atY144.
+The selected contact-a state isX1151.25, raw/cache0, facing/moving2 andcamera1034.
+B-only input then produces exactly twenty +1px background corrections through
+7085, with the camera fixed and the side-collision timer refreshed to16 each
+frame. A fresh jump7086 safely leaves beyond the plant's horizontal hitbox.
+
+Original-start FCEUX confirms3,366 watched values and67 complete RAM snapshots,
+including every correction and the safe exit. At7110 the witness has
+X1197.5/raw24/separation150.5,28.875px behind E017. It demonstrates the mechanism
+but saves no time. A separately bounded search may trade some excess offset
+for faster acceleration from the actual7065 state. The ordinary passage control
+retains speed40 through the first pipe and next hits the taller pipe7095; its
+useful approach is also retained. Total executed entries are1796.
+
 ## Definition before execution
 
 The original plan below defined nine fixed controller histories, branch after

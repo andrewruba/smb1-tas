@@ -136,6 +136,17 @@ useful approach. The later pipe has a potentialY144 foothold beneath itsY160
 top, unlike the single-row floating platform. Actual Piranha phase and contact
 height must be checked before a finite pipe-contact/recovery family is run.
 
+That four-entry pilot now confirms the interiorY144 foothold and twenty
+repeatable +1px corrections with a fixed camera. Original-start FCEUX matches
+3,366 watched values and67 full RAM snapshots. Contact-a starts7065 at
+X1151.25/camera1034/raw0, reaches1171.25 after twenty corrections and safely
+jumps past the plant7086. It ends7110 atX1197.5/raw24/separation150.5,28.875px
+behind E017. Test a separately defined bounded mixed-input recovery from this
+actual state; the slow witness is not a timing improvement. Immediate grounded
+L+R does not accelerate past raw1 while cached speed is below11 because skid
+handling clears speed and force. The ordinary first-pipe control also retains a
+useful faster approach to the next pipe, pending a separate finite definition.
+
 Read-only leads outside4-2 remain hypotheses. At8-1 frame10216, R000 has
 X5703.4375/Y144, speed40 and force248. Right instead of neutral10217 predicts
 force220 without moving farther that frame, so neutral10218 would retain40

@@ -2,7 +2,7 @@
 
 This four-entry pilot asks whether the fast upper route can enter the lower edge of the tall pipe at X1152, land on its body at playerY144, and accumulate camera separation while staying below the Piranha. It is a mechanism witness, **not a predicted time saving**. The prior upper route retained +47.875px versus E017 until its7056 side collision; an actual new landing is the prerequisite for designing a faster recovery.
 
-No trials have run. The [plan](plan.json), exact [inputs](inputs.json), [configuration](config.json), full parent hash, historical controls, observer and dependency pins precede execution. Root reviews/commits the definition and supplies GO before gameplay.
+No trials ran before definition commit `7ebfbac`. After root and independent review, all four fixed histories and their unchanged observer completed. The [plan](plan.json), exact [inputs](inputs.json), [configuration](config.json), full parent hash, historical controls, observer and dependency pins remain the original definition.
 
 The full parent is [`upper-a6901.fm2`](../direct-gap/candidates/upper-a6901.fm2), SHA `b064c054df99490da00db4b0c70efa9636bce9168c457aaa465e7a1cc3345a1e`. Branch7044 is grounded at X1109.3125/Y176, raw/cache40, force156, facing/moving1, camera997. Its unchanged-input [full-RAM observation](../direct-gap/pipe-geometry/RESULTS.md) establishes this actual route's terrain and plant phase. Root independently [verified the upper approach in FCEUX](../evidence/verification-upper.json) through7056.
 
@@ -40,3 +40,25 @@ python3 experiments/E042-top-clip-force-phase/direct-pipe/observe.py --run local
 ```
 
 Stop at the exact defined family. A useful actual landing can justify a separately defined faster recovery, but does not authorize more trials here. Root owns Git, global metadata and FCEUX; this arm owns only `direct-pipe/`.
+
+
+## Observed outcome
+
+**Both contacts achieved the predicted body foothold and safe plant exit.** Each avoided the premature7056 side hit, took the first foot correction7059/Y134, and landed7065/Y144 at X1151.25 (`contact-a`) or1151.0625 (`contact-b`). Both had raw/cache0, force252, facing/moving2, collision253, camera1034 and sideTimer16.
+
+B-only7066–7085 supplied exactly twenty successive+1px corrections. Mario remained groundedY144, the camera remained1034 and the timer refreshed to16. At7085, separation reached137.25/137.0625, exceeding the ordinary source-pipe requirement of132 integer pixels. FreshA7086 was accepted after moving beyond the plant, and both stayed alive through7110. This demonstrates offset recovery; it does not establish an earlier destination.
+
+| History | X7110 | Camera | Separation | Y | Raw speed | Later inherited outcome |
+|---|---:|---:|---:|---:|---:|---|
+| `noop` |1159.1875|1044|115.1875|105|21|Dies7699; no correct warp.|
+| `ordinary` |1234.625|1124|110.625|112|0|Next pipe hit7095; dies7343.|
+| `contact-a` |1197.5|1047|150.5|162|24|Dies7193; no correct warp.|
+| `contact-b` |1197.3125|1048|149.3125|162|24|Dies7195; no correct warp.|
+
+The fixed contact-a witness is28.875px behind E017 at7110, with a different height and slower speed. The B-only interval deliberately proves the lower path; it is not optimized recovery. The ordinary passage retains raw40 until the next pipe7095 and lands7082 atX1204.3125/Y112, so its full movie is also retained as a useful distinct route.
+
+All controls pass:48,756 historical values,48,756 noop values, full7044 branch,66 prior and66 noop full-RAM pairs,330 snapshots, five terminal/target pairs and exact reconstruction of all four movies. [Compact results](evidence/summary.json), [landing states](evidence/landings.csv), [twenty corrections per contact](evidence/body-corrections.csv) and [selected full movies](candidates/manifest.json) are checked by `catalog.py`.
+
+The retained7065 files are diagnostic2048-byte CPU RAM, explicitly **not serialized full NES states**. Complete original-start movies are pinned so a future search can replay to7065 and save an in-memory full native savestate. The runner's `savestate.persist` is a no-op. Full RAM remains ignored under `local/experiments/E042/direct-pipe-retained-states/`.
+
+These four new histories have native evidence only. Parent FCEUX verification does not verify the changed continuation. No added recovery variants, adaptive repairs or new input trials were run. A faster exit can now be defined from the actual measured landing.
