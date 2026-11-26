@@ -4,8 +4,9 @@ Seven fixed histories from the complete `k6-h12-rba1` recovery movie, branch
 after6843 through8000. One inherited noop plus first-jump starts6853/6854/6855,
 held1/3 frames. For those six cases, clear **only A** on6848–6884 and insert the
 new hold. Preserve all other buttons, every other row, commands, controller2,
-header, original-start prefix and full suffix. No trials have run. Root reviews,
-commits and gives GO before execution. Bounds are in [plan.json](plan.json).
+header, original-start prefix and full suffix. All seven entries and exact
+observers completed from clean definition commit `b9998ca`, after root GO.
+Original bounds are in [plan.json](plan.json).
 
 The parent reaches6843 atX606.8125/Y112/raw40, camera494,47.875px ahead of E017.
 Its inherited A6848–6850 hits a ceiling brick6857, then stomps Goombas in slots0
@@ -69,3 +70,46 @@ python3 experiments/E042-top-clip-force-phase/direct-hop/observe.py --run local/
 Root owns git, global progress and serialized FCEUX. This definition owns only
 `direct-hop/`. A useful prerequisite may earn another finite definition; it
 does not automatically authorize a larger sweep or continuation.
+
+
+## Result: five earlier grounded states
+
+Five of the six retimings produce one middle-Goomba stomp, preserving every
+observed horizontal position, speed, force and camera coordinate through6906.
+Their actual normal grounded states are:
+
+| History | Middle stomp | First ground | Ground X | Ground Y/speed | Earlier than parent |
+| --- | ---: | ---: | ---: | --- | ---: |
+| j6853-h3 | 6873 | 6889 | 721.8125 | 112 / 40 | 11 frames |
+| j6854-h1 | 6873 | 6889 | 721.8125 | 112 / 40 | 11 frames |
+| j6854-h3 | 6873 | 6890 | 724.3125 | 112 / 40 | 10 frames |
+| j6855-h1 | 6873 | 6890 | 724.3125 | 112 / 40 | 10 frames |
+| j6855-h3 | 6875 | 6891 | 726.8125 | 112 / 40 | 9 frames |
+
+Full snapshots establish slot1's state0→4, collision0→1 and the vertical bounce.
+The earliest two ground states share force144, cached40, facing1/moving1,
+collision255, camera609 and separation112.8125. Their vertical dummy bytes differ
+(16 versus168), so both complete histories are retained. The other three useful
+histories and all exact landing fields are also saved. `j6853-h1` instead enters
+the death routine6873; its later state0 during reset is not a normal ground gain.
+
+This is an earlier opportunity to issue a grounded jump, not a section or full
+run-time saving. Every survivor retains the old gap input, falls6907 and hits
+the far side6916. None reaches the source pipe, correct loaded warp or8-1 by8000.
+Five full movies and their hashes are under `candidates/`; actual ground rows,
+enemy transitions and compact checkpoints are under `evidence/`. A further gap
+family must handle the floating support and empty space below it explicitly.
+
+All source controls pass:59007 historical and59007 complete noop trace values,
+584 full snapshots, the prior6843 branch snapshot,73 old baseline/noop snapshot
+pairs, eight complete terminal RAM pairs and eight independent target frames.
+`catalog.py` checks22 historical/current definition pins, all seven movies and
+five selected histories. Its normal-ground predicate requires the correct
+playable room, excluding the raw observer's7099 reset-state event for the dead
+candidate. Recovery/hop evidence here is native; root's independent verification
+is recorded separately. Original README/results pins are checked at the committed
+definition, preserving the pretrial provenance.
+
+```sh
+python3 experiments/E042-top-clip-force-phase/direct-hop/catalog.py
+```

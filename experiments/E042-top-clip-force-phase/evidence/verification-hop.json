@@ -1,0 +1,137 @@
+{
+  "experiment": "E042",
+  "status": "verified_fast_recovery_and_early_hop",
+  "new_input_trials": 0,
+  "original_start": true,
+  "movie": "experiments/E042-top-clip-force-phase/direct-hop/candidates/j6853-h3.fm2",
+  "movie_sha256": "3cf43869edff19f9d1d6a99162b3c8cd38eab1808cfb71e669feede520a07e8c",
+  "compared_updates": 158,
+  "fields_per_update": 51,
+  "matching_values": 8058,
+  "matching_full_ram_snapshots": 76,
+  "bytes_per_snapshot": 2048,
+  "mismatches": 0,
+  "checkpoints": [
+    {
+      "frame": 6843,
+      "x": 606.8125,
+      "camera": 494,
+      "separation": 112.8125,
+      "y": 112,
+      "speed": 40,
+      "state": 0,
+      "side_timer": 0,
+      "facing": 1,
+      "ram_sha256": "23018f9c3e64482d0266e624a61be08305ffdc5802105e752792bdb282809629"
+    },
+    {
+      "frame": 6873,
+      "x": 681.8125,
+      "camera": 569,
+      "separation": 112.8125,
+      "y": 108,
+      "speed": 40,
+      "state": 1,
+      "side_timer": 0,
+      "facing": 1,
+      "ram_sha256": "f95429a1817a1c86894be0b138b70a7cb0038995359281341e5f319411ff6cb2"
+    },
+    {
+      "frame": 6889,
+      "x": 721.8125,
+      "camera": 609,
+      "separation": 112.8125,
+      "y": 112,
+      "speed": 40,
+      "state": 0,
+      "side_timer": 0,
+      "facing": 1,
+      "ram_sha256": "7eecfc7b8e312870edbb8ea3b2d781a598548a2ea128c84d183bc1249eb10204"
+    },
+    {
+      "frame": 6907,
+      "x": 766.8125,
+      "camera": 654,
+      "separation": 112.8125,
+      "y": 112,
+      "speed": 40,
+      "state": 2,
+      "side_timer": 0,
+      "facing": 1,
+      "ram_sha256": "f8071ad1ea50a192a12bdf4bf86e1696c94e1bfe2b056fe7c01255af339d330b"
+    },
+    {
+      "frame": 6916,
+      "x": 788.3125,
+      "camera": 677,
+      "separation": 111.3125,
+      "y": 131,
+      "speed": 0,
+      "state": 2,
+      "side_timer": 16,
+      "facing": 1,
+      "ram_sha256": "b0cbfca3f49e022436349f80d5c1482bd52db6536d6f258630e14c49fa1404db"
+    }
+  ],
+  "first_ground": 6889,
+  "enemy_stomps": [
+    {
+      "frame": 6873,
+      "slot": 1
+    }
+  ],
+  "fceux_provenance": {
+    "status": "complete",
+    "movie": "experiments/E042-top-clip-force-phase/direct-hop/candidates/j6853-h3.fm2",
+    "first": 6758,
+    "last": 6916,
+    "original_start": true,
+    "new_input_trials": 0,
+    "command": [
+      "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+      "--sound",
+      "0",
+      "--pal",
+      "0",
+      "--newppu",
+      "0",
+      "--no-config",
+      "1",
+      "--playmov",
+      "/Users/andrewruba/code/smb1-tas/experiments/E042-top-clip-force-phase/direct-hop/candidates/j6853-h3.fm2",
+      "--loadlua",
+      "/Users/andrewruba/code/smb1-tas/experiments/E042-top-clip-force-phase/verify.lua",
+      "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+    ],
+    "settings": {
+      "PAL": 0,
+      "NewPPU": 0
+    },
+    "source": {
+      "commit": "b9998cadeaea0187490db9efaa9617655966a8eb",
+      "dirty": true
+    },
+    "hashes": {
+      "movie": "3cf43869edff19f9d1d6a99162b3c8cd38eab1808cfb71e669feede520a07e8c",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "driver": "02648b6f9d651a9610637da313452d152e42e749f63a56851fe13e2d417f3308",
+      "worker": "129519ca52909d4161c89876ace80dd2a8c07da52e9b09abe6b8b52b908167c4",
+      "game_source": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+      "game_listing": "7632fbed440361dad1e447dbbdc9bd3896b1540e541504e7de195b6a1084eee3",
+      "toolchain": "29d7fd852e82462351de2fa673e058bc508b8175da29da53c16485e1321dff83",
+      "harness": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+    },
+    "outputs": {
+      "trace.csv": "1fedb2d7ad5d1b4568316c1df9612cea0f7e735731c0494be6517219c0bd1353",
+      "hooks.csv": "9a261c20096b598de442e6e6c1f9a692eaa28e740c7f4e35f6fff5b44d4a44e4"
+    }
+  },
+  "evidence_sha256": {
+    "experiments/E042-top-clip-force-phase/verification-hop-plan.json": "dc951be666491f6faa10ff4b2df78193bc187932e2a1b43da14dd9974314a8ea",
+    "local/experiments/E042/fceux-hop-001/validation.json": "652ee86907a6bd322e8727c96a871c66e586874e5cde6d2e4067d201e2b83bc9",
+    "local/experiments/E042/fceux-hop-001/trace.csv": "1fedb2d7ad5d1b4568316c1df9612cea0f7e735731c0494be6517219c0bd1353",
+    "local/experiments/E042/fceux-hop-001/hooks.csv": "9a261c20096b598de442e6e6c1f9a692eaa28e740c7f4e35f6fff5b44d4a44e4"
+  },
+  "scope": "Original-start FCEUX confirms the fast recovery, one middle-Goomba stomp and ground eleven frames earlier without X loss. The inherited gap continuation still blocks. No correct earlier section or full-run saving is established."
+}

@@ -100,12 +100,19 @@ This is a verified full-run tie, with both earlier failures preserved.
 The12-entry `direct-recovery/` family also completed. Removing inherited braking
 gives bestX606.8125 at6843, speed40/Y112, camera494/separation112.8125. That is
 47.875px ahead of E017, but the missing camera separation remains unresolved.
-Its old suffix fails at the first gap after earlier enemy bounces. The new
-recovery has native evidence only; the original-start FCEUX verification above
-applies to its unchanged direct-landing parent. The geometry observation adds
-no new controller history. Total executed entries are1777 including both
-one-entry suffix repairs; no earlier correct next-section or full-run saving
-has been established.
+Its old suffix fails at the first gap after earlier enemy bounces. Seven
+`direct-hop/` entries retime that first jump. Five replace the two Goomba
+stomps with one middle-Goomba stomp; the earliest lands6889, eleven frames
+earlier, atX721.8125/Y112/raw40 without losing X or camera separation.
+All five useful full histories are retained even though their inherited gap
+continuations still fail. The geometry observations add no new inputs.
+
+Original-start FCEUX now verifies the fast recovery and selected early hop:
+8,058 watched values and76 complete RAM snapshots match the native evidence.
+The middle stomp occurs6873, ground6889, gap fall6907 and blocking contact6916.
+See [evidence/verification-hop.json](evidence/verification-hop.json).
+Total executed entries are1784 including both one-entry suffix repairs.
+No earlier correct next-section or full-run saving has been established.
 
 ## Definition before execution
 

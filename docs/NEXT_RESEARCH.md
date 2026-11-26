@@ -113,11 +113,18 @@ camera457 leaves only112.0625px separation (20.875px less than E017). Original-
 start FCEUX matches4,335 watched values and both full RAM snapshots, including
 the empty overhead probe and actual top landing. Twelve native recovery entries
 remove unnecessary inherited braking: bestX606.8125 at6843 is47.875px ahead of
-E017, with speed40/Y112 but only112.8125px camera separation. The old tail fails
-after earlier enemy bounces and a gap. Use actual loaded geometry and corrected
-small-player probes to define the next passage/offset test; the recovery itself
-has native validation only. An earlier correct8-1 must continue through the
-calibrated finish before promotion.
+E017, with speed40/Y112 but only112.8125px camera separation. Seven first-hop
+retimings produce five useful earlier grounded states; the best lands6889,
+eleven frames earlier without X loss, after one middle-Goomba stomp. Original-
+start FCEUX confirms the fast recovery and selected hop with8,058 watched
+values and76 complete RAM snapshots. Their inherited gap continuations fail.
+Use this earlier ground and the actual loaded lower floor for a finite gap
+contact/recovery test. The ordinary wrong-warp setup needs pipe feet atinteger
+X1348..1356 whilecamera stays<=1216 through loading: at least132integer pixels
+of separation at the earliest entry,20 more than the direct route. This is
+the established parser-avoidance setup, not a global bound on every possible
+parser state. An earlier correct8-1 must continue through the calibrated
+finish before promotion.
 
 Read-only leads outside4-2 remain hypotheses. At8-1 frame10216, R000 has
 X5703.4375/Y144, speed40 and force248. Right instead of neutral10217 predicts

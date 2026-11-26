@@ -1,0 +1,52 @@
+{
+  "experiment": "E042",
+  "kind": "Unchanged original-start fast recovery and early hop verification",
+  "new_input_trials": 0,
+  "movie": "experiments/E042-top-clip-force-phase/direct-hop/candidates/j6853-h3.fm2",
+  "movie_sha256": "3cf43869edff19f9d1d6a99162b3c8cd38eab1808cfb71e669feede520a07e8c",
+  "first": 6758,
+  "last": 6916,
+  "sources": [
+    {
+      "path": "local/experiments/E042/height2-observed-001",
+      "trial": "k6-j6773-d3-h12",
+      "first": 6759,
+      "last": 6790
+    },
+    {
+      "path": "local/experiments/E042/direct-k6-h12-observed-001",
+      "trial": "rba1",
+      "first": 6791,
+      "last": 6843
+    },
+    {
+      "path": "local/experiments/E042/direct-hop-observed-001",
+      "trial": "j6853-h3",
+      "first": 6844,
+      "last": 6916
+    }
+  ],
+  "checks": [
+    "158 updates with51 watched fields:8058 matchingvalues",
+    "Full6758/6790/6843 branchRAM and73 fullRAM snapshots6844..6916",
+    "Fast recovery endpoint6843 X606.8125/camera494/Y112/raw40",
+    "Middle-Goomba stomp6873 and earlyground6889 X721.8125/Y112/raw40",
+    "Unchanged later gapfall6907 and blocking sidecontact6916"
+  ],
+  "scope": "Local mechanism verification only; neither an earlier correct8-1 transition nor a full-run saving is claimed.",
+  "files_sha256": {
+    "experiments/E042-top-clip-force-phase/direct-hop/candidates/j6853-h3.fm2": "3cf43869edff19f9d1d6a99162b3c8cd38eab1808cfb71e669feede520a07e8c",
+    "experiments/E042-top-clip-force-phase/verify_hop.py": "02648b6f9d651a9610637da313452d152e42e749f63a56851fe13e2d417f3308",
+    "experiments/E042-top-clip-force-phase/verify.lua": "129519ca52909d4161c89876ace80dd2a8c07da52e9b09abe6b8b52b908167c4",
+    "local/experiments/E042/height2-observed-001/observation.json": "406dcab6ef96c212a83a950685fd86f8f5e650c07655558cc8d71e015f402611",
+    "local/experiments/E042/height2-observed-001/checkpoints.csv": "fdc3cef5095b33d069161d9d86ae209dc5de81201e5139bbe4f9ad8ef7df0ae0",
+    "local/experiments/E042/height2-observed-001/branch-ram.hex": "8224a8d70b979dc9747ba78e74ce554d380a157aa1f6d5c68af5bac0bc230c70",
+    "local/experiments/E042/direct-k6-h12-observed-001/observation.json": "a4446b04c71b265aab207e4f22aa013ec88327ba998914412721174ad3d32cc0",
+    "local/experiments/E042/direct-k6-h12-observed-001/checkpoints.csv": "08b9e87d5cf0d6b3e3733d0a0e350a944634080348a8b4bb61f4c26d3f1564c5",
+    "local/experiments/E042/direct-k6-h12-observed-001/branch-ram.hex": "97bac3fd5a1ffadff1f47eda7d28a367902870a61c0b4023ee6fef4f81becfab",
+    "local/experiments/E042/direct-hop-observed-001/observation.json": "0806155f1e5526f0a17e7c7d95ef9eb19388bb8ac7f4a209f21848dab010dd2f",
+    "local/experiments/E042/direct-hop-observed-001/checkpoints.csv": "63ae8604973f54b9f2122fdc22a0ee8322dec3319ee811a9d31cfec4a8bd7353",
+    "local/experiments/E042/direct-hop-observed-001/branch-ram.hex": "0073d49ada8559cada656d96750ceb0be8d9148ea8818b91eea8284afdf72a13",
+    "local/experiments/E042/direct-hop-observed-001/geometry-ram.csv": "33fe957405a9de7feb0a508f677d8b1e53d7af9c7d3e9b8dec26964564835405"
+  }
+}
