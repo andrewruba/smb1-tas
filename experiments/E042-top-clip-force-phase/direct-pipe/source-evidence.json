@@ -1,0 +1,42 @@
+{
+  "source_movie": {
+    "path": "experiments/E042-top-clip-force-phase/direct-gap/candidates/upper-a6901.fm2",
+    "sha256": "b064c054df99490da00db4b0c70efa9636bce9168c457aaa465e7a1cc3345a1e"
+  },
+  "source_input_commit": "81f58cfcedc58ced6330bb090754e278e48cabe9",
+  "source_result_commit": "db5acb7",
+  "source_observer": "local/experiments/E042/direct-pipe-geometry-001",
+  "files_sha256": {
+    "local/experiments/E042/direct-pipe-geometry-001/observation.json": "f773c451aa56a5d8af03a4355055d91a05fb58f3488a283b67b42710d4f1e941",
+    "local/experiments/E042/direct-pipe-geometry-001/checkpoints.csv": "03d8ac5898090afd18ce3bf4a2605fdfb3a7311d0c7f22db8c31110a16dddea2",
+    "local/experiments/E042/direct-pipe-geometry-001/geometry-ram.csv": "58862171ad1aab9ec553967bc5dd5e045634e5c8727bde73352eaea7caf7ee47",
+    "local/experiments/E042/direct-pipe-geometry-001/terminal.csv": "5bd4ff236d4b8ea3369984fdd790131a3ad88c6f34bae504db572ba63c2ace39",
+    "local/experiments/E017/physics-camera-nine-001/validation.json": "1365fd13bed056e2b618230ba5bfd63781ea1b24d35e322277c9afd214511401",
+    "local/experiments/E017/physics-camera-nine-001/trace.csv": "d421d47cc89321e156abde1366e535e8573a5f32b6ef391ea6dea97b5a4f4b2d",
+    "experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-local.fm2": "6550aed18e37b3edd61326edebd36cd5212c7ce662443a80a0624e4690020695",
+    "experiments/E042-top-clip-force-phase/evidence/verification-upper.json": "0d773d97b54c653dbda3e382c3042aa9e1ac823c2a2b2c1a6c3a0240ab96230c"
+  },
+  "compact_control_frames": [
+    7045,
+    7046,
+    7055,
+    7056,
+    7059,
+    7065,
+    7077,
+    7078,
+    7085,
+    7093,
+    7099,
+    7102,
+    7105,
+    7110,
+    8000
+  ],
+  "historical_full_trace_values": 48756,
+  "e017_frames": [
+    7044,
+    7110
+  ],
+  "qualification": "Parent is the measured normal upper passage and is independently FCEUX-verified through7056. New launch/contact/exit histories are unmeasured. Exact unchanged-job fullRAM7040\u20137110 establishes terrain and plant phase; source predictions are separate from emulator outcomes."
+}

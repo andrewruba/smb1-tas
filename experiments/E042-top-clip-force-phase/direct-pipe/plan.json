@@ -1,0 +1,267 @@
+{
+  "id": "E042",
+  "arm": "direct-pipe",
+  "status": "defined_not_run",
+  "parent": {
+    "path": "experiments/E042-top-clip-force-phase/direct-gap/candidates/upper-a6901.fm2",
+    "sha256": "b064c054df99490da00db4b0c70efa9636bce9168c457aaa465e7a1cc3345a1e"
+  },
+  "branch_frame": 7044,
+  "end_frame": 8000,
+  "mutation_end": 7110,
+  "primary_gate": 7110,
+  "explicit_entries": 4,
+  "unique_histories": 4,
+  "contact_entries": 2,
+  "ordinary_control": 1,
+  "explicit_noop": 1,
+  "automatic_harness_controls": 2,
+  "automatic_observer_controls": 2,
+  "conditional_entries": 0,
+  "parameters": [
+    {
+      "trial_id": "noop",
+      "kind": "inherited"
+    },
+    {
+      "trial_id": "ordinary",
+      "kind": "ordinary",
+      "launch": "A-release7046;freshA7047\u20137072;A-clear7073\u20137110;all other bits preserved",
+      "contact_tail": null
+    },
+    {
+      "trial_id": "contact-a",
+      "kind": "contact",
+      "launch": "LB7045\u201346;RBA7047;LBA7048;RBA7049\u201351",
+      "contact_tail": "RB7052\u201359;LB7060\u201361;B-only7062\u20137085;RBA7086;RB7087\u20137110"
+    },
+    {
+      "trial_id": "contact-b",
+      "kind": "contact",
+      "launch": "LB7045\u201346;LBA7047;RBA7048\u201351",
+      "contact_tail": "RB7052\u201359;LB7060\u201361;B-only7062\u20137085;RBA7086;RB7087\u20137110"
+    }
+  ],
+  "target": {
+    "0x075f": 7,
+    "0x075c": 0,
+    "0x0770": 1,
+    "0x0772": 3,
+    "0x000e": 8,
+    "0x074e": 1,
+    "0x0750": 48,
+    "0x0751": 0
+  },
+  "policy": "Four fixed histories. Noop; ordinary preserves7045, releasesA7046, holdsA7047\u20137072 and clearsA7073\u20137110, preserving every other bit. Two contacts use two groundLeft prepframes7045\u201346; launchA addsL7048, launchB addsL7047; both holdA7047\u201351, thenRB7052\u201359,LB7060\u201361,B-only7062\u20137085,RBA7086,RB7087\u20137110. Only L/R/A may change in contacts. Preserve B, all other bits, commands, controller2, full prefix through7044 and full suffix after7110. No adaptation if predicted contact fails.",
+  "schema_version": 1,
+  "target_observer_predicate": {
+    "world": 7,
+    "level": 0,
+    "mode": 1,
+    "task": 3,
+    "engine": 8,
+    "area_type": 1,
+    "pointer": 48,
+    "entrance": 0
+  },
+  "source_entry_predicate": {
+    "world": 3,
+    "level": 1,
+    "mode": 1,
+    "task": 3,
+    "engine": 3,
+    "area_type": 2,
+    "pointer": 47,
+    "entrance": 0,
+    "xpage": 5,
+    "y": 128
+  },
+  "correct_warp_predicate": {
+    "world": 3,
+    "level": 1,
+    "mode": 1,
+    "task": 3,
+    "engine": 8,
+    "area_type": 1,
+    "pointer": 47,
+    "entrance": 0
+  },
+  "normal_room_predicate": {
+    "world": 3,
+    "level": 1,
+    "mode": 1,
+    "task": 3,
+    "engine": 8,
+    "area_type": 2,
+    "pointer": 47,
+    "entrance": 0
+  },
+  "reference_correct_warp": 7238,
+  "reference_correct_8_1": 7933,
+  "source_observer": "local/experiments/E042/direct-pipe-geometry-001",
+  "branch_state": {
+    "frame": 7044,
+    "x": 1109.3125,
+    "camera": 997,
+    "separation": 112.3125,
+    "y": 176,
+    "state": 0,
+    "raw_speed": 40,
+    "force": 156,
+    "cached_absolute": 40,
+    "facing": 1,
+    "moving": 1,
+    "collision": 255,
+    "side_timer": 0,
+    "y_fraction": 0,
+    "y_dummy": 40,
+    "previous_ab": 192
+  },
+  "geometry": {
+    "head": [
+      8,
+      18
+    ],
+    "feet": [
+      [
+        3,
+        32
+      ],
+      [
+        12,
+        32
+      ]
+    ],
+    "sides": [
+      [
+        2,
+        24
+      ],
+      [
+        13,
+        24
+      ]
+    ],
+    "pipe_columns": [
+      1152,
+      1168
+    ],
+    "pipe_top": 160,
+    "pipe_body": [
+      176,
+      192
+    ],
+    "side_clear_max_y": 135,
+    "near_apex_foot_band": [
+      133,
+      135
+    ],
+    "body_player_land_y": 144,
+    "plant_x": 1160,
+    "plant_up": 136,
+    "plant_down": 160,
+    "measured_plant_y136_through": 7077,
+    "measured_first_descent": 7078,
+    "plant_collision_offsets": [
+      3,
+      14,
+      13,
+      20
+    ],
+    "plant_collision_frame_parity": "odd movie frames / even FrameCounter"
+  },
+  "predictions": {
+    "status": "source_arithmetic_unmeasured",
+    "first_side_gate": {
+      "frame": 7056,
+      "y": 137,
+      "require_x_less_than": 1139,
+      "contact_a_x": 1138.875,
+      "contact_b_x": 1138.6875
+    },
+    "first_foot_reset": {
+      "frame": 7059,
+      "y": 134,
+      "contact_a_pre_x": 1146.375,
+      "contact_b_pre_x": 1146.1875,
+      "raw_after": 0,
+      "timer": 16
+    },
+    "negative_flip": {
+      "left_frames": [
+        7060,
+        7061
+      ],
+      "neutral_from": 7062,
+      "description": "FirstLeft creates negative raw speed and rightward foot correction; secondLeft is masked. Neutral keeps moving2 and repeated positive foot corrections until actual left-side-supported landing."
+    },
+    "landing": {
+      "frame": 7065,
+      "y": 144,
+      "contact_a_x": 1151.25,
+      "contact_b_x": 1151.0625,
+      "raw_speed": 0,
+      "cached_absolute": 0,
+      "facing": 2,
+      "moving": 2,
+      "collision": 253,
+      "side_timer": 16
+    },
+    "body_traverse": {
+      "first": 7066,
+      "last": 7085,
+      "inputs": "B-only",
+      "predicted_corrections": 20,
+      "delta_x": 20,
+      "contact_a_x7085": 1171.25,
+      "contact_b_x7085": 1171.0625,
+      "plant_y7085": 140
+    },
+    "exit": {
+      "frame": 7086,
+      "inputs": "freshRBA hold1 thenRB",
+      "hypothesis": "Player integerX1171 lies beyond plant horizontal overlap before ascending. Grounded support and accepted freshA must be measured, not assumed."
+    },
+    "scope": "Fixed mechanism witness, not a predicted time saving. If earlier contact or landing differs, do not adapt the declared macro during execution."
+  },
+  "gate": {
+    "primary_frame": 7110,
+    "e017": {
+      "x": 1226.375,
+      "camera": 1094,
+      "separation": 132.375,
+      "y": 84,
+      "state": 1,
+      "speed": 40
+    },
+    "required_measures": [
+      "No premature7056 side hit; actual7059 near-apex foot reset",
+      "Actual7065 Y144 support/grounded state and loaded side tile",
+      "Each7066\u20137085 X correction, side timer/camera and plant collision state",
+      "Accepted freshA7086 and survival past plant",
+      "Actual X/camera/separation/Y/state/raw/cache/facing7110 vs E017",
+      "Correct source pipe/destination/8-1 under inherited suffix through8000"
+    ],
+    "retention": "Preserve useful actual landing and inward-offset states even if fixed exit or inherited suffix fails. Preserve ordinary passage if useful. A slower mechanism witness is not a run improvement."
+  },
+  "observer": {
+    "worker": "experiments/E042-top-clip-force-phase/direct-pipe/observe.lua",
+    "source_worker": "experiments/E042-top-clip-force-phase/direct-recovery/geometry/observe.lua",
+    "worker_change": "Only snapshot window changes from6843\u20136916 to7045\u20137110; exact remainder checked.",
+    "full_ram_branch": 7044,
+    "full_ram_window": [
+      7045,
+      7110
+    ],
+    "full_snapshots": 330,
+    "prior_full_snapshot_pairs": 66,
+    "full_noop_snapshot_pairs": 66,
+    "historical_trace_values": 48756,
+    "noop_trace_values": 48756,
+    "terminal_ram_pairs": 5,
+    "target_frame_pairs": 5,
+    "new_input_trials": 0
+  },
+  "stop": "Exactly4 fixed entries and unchanged observers. No adaptive landing repair, LR recovery, extra launch/hold grid or full-finish continuation. Root review/commit/GO required before execution.",
+  "ownership": "Only direct-pipe/. Root owns Git/global metadata/FCEUX. Other authors own other arms."
+}

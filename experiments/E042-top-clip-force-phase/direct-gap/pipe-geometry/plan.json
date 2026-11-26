@@ -1,0 +1,33 @@
+{
+  "id": "E042",
+  "arm": "direct-gap-pipe-geometry",
+  "status": "defined_not_run",
+  "source_run": "local/experiments/E042/direct-gap-001",
+  "reference_observer": "local/experiments/E042/direct-gap-observed-001",
+  "branch_frame": 6889,
+  "end_frame": 8000,
+  "snapshot_first": 7040,
+  "snapshot_last": 7110,
+  "histories": [
+    "baseline",
+    "noop",
+    "upper-a6901",
+    "h2-rb",
+    "h2-flip",
+    "h2-flip-hop",
+    "h1-rb",
+    "h1-flip",
+    "h1-flip-hop"
+  ],
+  "explicit_unchanged_reobservations": 8,
+  "automatic_controls": 2,
+  "new_input_trials": 0,
+  "policy": "Replay the exact completed job.lua with all eight tested entries and automatic full-state baseline/repeat controls. Change only the full-RAM observation window to7040\u20137110. Compare original51-field traces, branch snapshot and full terminal snapshots exactly. Root authorized this read-only observation after saving exact plan and worker pins; no new input-search commit is required.",
+  "purpose": "Establish actual loaded pipe top/body geometry and every Piranha slot phase before defining a new controller contact/recovery family.",
+  "source_ranges": [
+    "prg.asm:3917\u20133940",
+    "prg.asm:10535\u201310711",
+    "prg.asm:12295\u201312359"
+  ],
+  "observations_only": true
+}

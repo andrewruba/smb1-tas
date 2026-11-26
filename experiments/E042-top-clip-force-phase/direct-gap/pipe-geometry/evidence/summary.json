@@ -1,0 +1,382 @@
+{
+  "id": "E042",
+  "arm": "direct-gap-pipe-geometry",
+  "status": "complete_observation",
+  "new_input_trials": 0,
+  "explicit_unchanged_reobservations": 8,
+  "automatic_controls": 2,
+  "full_snapshots": 639,
+  "prior_watched_values": 509949,
+  "terminal_ram_pairs": 9,
+  "noop_full_snapshot_pairs": 71,
+  "selected_history": "upper-a6901",
+  "source_run": "local/experiments/E042/direct-gap-001",
+  "observation": "local/experiments/E042/direct-pipe-geometry-001",
+  "geometry": {
+    "pipe_columns": [
+      1152,
+      1168
+    ],
+    "top_y": 160,
+    "top_metatiles": [
+      18,
+      19
+    ],
+    "body_rows": [
+      176,
+      192
+    ],
+    "body_metatiles": [
+      20,
+      21
+    ],
+    "floor_rows": [
+      208,
+      224
+    ],
+    "floor_metatile": 84,
+    "empty_row144": true,
+    "small_probe_offsets": {
+      "head": [
+        8,
+        18
+      ],
+      "feet": [
+        [
+          3,
+          32
+        ],
+        [
+          12,
+          32
+        ]
+      ],
+      "sides": [
+        [
+          2,
+          24
+        ],
+        [
+          13,
+          24
+        ]
+      ]
+    },
+    "predicted_side_clear_max_y": 135,
+    "predicted_near_apex_foot_band": [
+      133,
+      135
+    ],
+    "predicted_body_foothold_player_y": 144
+  },
+  "measured_plant": {
+    "slot": 0,
+    "id": 13,
+    "x": 1160,
+    "up_y": 136,
+    "down_y": 160,
+    "paused_through": 7077,
+    "pause_y": 136,
+    "first_descending_frame": 7078,
+    "descending_pixels_per_two_frames": 1,
+    "samples": {
+      "7044": {
+        "y": 136,
+        "speed": -1,
+        "move_flag": 0,
+        "timer": 34,
+        "bbox": "166,150,176,156"
+      },
+      "7045": {
+        "y": 136,
+        "speed": -1,
+        "move_flag": 0,
+        "timer": 33,
+        "bbox": "164,150,174,156"
+      },
+      "7056": {
+        "y": 136,
+        "speed": -1,
+        "move_flag": 0,
+        "timer": 22,
+        "bbox": "136,150,146,156"
+      },
+      "7059": {
+        "y": 136,
+        "speed": -1,
+        "move_flag": 0,
+        "timer": 19,
+        "bbox": "136,150,146,156"
+      },
+      "7065": {
+        "y": 136,
+        "speed": -1,
+        "move_flag": 0,
+        "timer": 13,
+        "bbox": "136,150,146,156"
+      },
+      "7077": {
+        "y": 136,
+        "speed": -1,
+        "move_flag": 0,
+        "timer": 1,
+        "bbox": "136,150,146,156"
+      },
+      "7078": {
+        "y": 137,
+        "speed": 1,
+        "move_flag": 1,
+        "timer": 0,
+        "bbox": "136,150,146,156"
+      },
+      "7085": {
+        "y": 140,
+        "speed": 1,
+        "move_flag": 1,
+        "timer": 0,
+        "bbox": "136,154,146,160"
+      },
+      "7091": {
+        "y": 143,
+        "speed": 1,
+        "move_flag": 1,
+        "timer": 0,
+        "bbox": "136,157,146,163"
+      },
+      "7093": {
+        "y": 144,
+        "speed": 1,
+        "move_flag": 1,
+        "timer": 0,
+        "bbox": "135,158,145,164"
+      },
+      "7099": {
+        "y": 147,
+        "speed": 1,
+        "move_flag": 1,
+        "timer": 0,
+        "bbox": "131,161,141,167"
+      },
+      "7102": {
+        "y": 149,
+        "speed": 1,
+        "move_flag": 1,
+        "timer": 0,
+        "bbox": "128,162,138,168"
+      },
+      "7105": {
+        "y": 150,
+        "speed": 1,
+        "move_flag": 1,
+        "timer": 0,
+        "bbox": "125,164,135,170"
+      },
+      "7110": {
+        "y": 153,
+        "speed": 1,
+        "move_flag": 1,
+        "timer": 0,
+        "bbox": "119,166,129,172"
+      }
+    },
+    "enemy_collision_movie_frame_parity": "odd (FrameCounter even)",
+    "movement_movie_frame_parity": "even (FrameCounter odd)",
+    "bbox_source_offsets": [
+      3,
+      14,
+      13,
+      20
+    ],
+    "bbox_note": "Saved boxes are screen-relative and computed before movement/background correction; even-frame plant boxes can reflect the priorY. Collision occurs on odd frames. Do not compare post-background playerX to a saved pre-background box without the source-order correction."
+  },
+  "measured_approach": {
+    "7044": {
+      "frame": 7044,
+      "x": 1109.3125,
+      "camera": 997,
+      "separation": 112.3125,
+      "y": 176,
+      "state": 0,
+      "raw_speed": 40,
+      "force": 156,
+      "cached": 40,
+      "facing": 1,
+      "moving": 1,
+      "y_speed": 0,
+      "y_dummy": 40,
+      "collision": 255,
+      "side_timer": 0,
+      "saved_pad": 193,
+      "previous_ab": 192,
+      "frame_counter": 245,
+      "player_bbox": "115,196,125,208"
+    },
+    "7045": {
+      "frame": 7045,
+      "x": 1111.8125,
+      "camera": 999,
+      "separation": 112.8125,
+      "y": 176,
+      "state": 0,
+      "raw_speed": 40,
+      "force": 128,
+      "cached": 40,
+      "facing": 1,
+      "moving": 1,
+      "y_speed": 0,
+      "y_dummy": 40,
+      "collision": 255,
+      "side_timer": 0,
+      "saved_pad": 193,
+      "previous_ab": 192,
+      "frame_counter": 246,
+      "player_bbox": "115,196,125,208"
+    },
+    "7046": {
+      "frame": 7046,
+      "x": 1114.3125,
+      "camera": 1002,
+      "separation": 112.3125,
+      "y": 176,
+      "state": 0,
+      "raw_speed": 40,
+      "force": 100,
+      "cached": 40,
+      "facing": 1,
+      "moving": 1,
+      "y_speed": 0,
+      "y_dummy": 40,
+      "collision": 255,
+      "side_timer": 0,
+      "saved_pad": 193,
+      "previous_ab": 192,
+      "frame_counter": 247,
+      "player_bbox": "115,196,125,208"
+    },
+    "7047": {
+      "frame": 7047,
+      "x": 1116.8125,
+      "camera": 1004,
+      "separation": 112.8125,
+      "y": 176,
+      "state": 0,
+      "raw_speed": 40,
+      "force": 72,
+      "cached": 40,
+      "facing": 1,
+      "moving": 1,
+      "y_speed": 0,
+      "y_dummy": 40,
+      "collision": 255,
+      "side_timer": 0,
+      "saved_pad": 193,
+      "previous_ab": 192,
+      "frame_counter": 248,
+      "player_bbox": "115,196,125,208"
+    },
+    "7055": {
+      "frame": 7055,
+      "x": 1136.8125,
+      "camera": 1024,
+      "separation": 112.8125,
+      "y": 176,
+      "state": 0,
+      "raw_speed": 40,
+      "force": 104,
+      "cached": 40,
+      "facing": 1,
+      "moving": 1,
+      "y_speed": 0,
+      "y_dummy": 40,
+      "collision": 255,
+      "side_timer": 0,
+      "saved_pad": 65,
+      "previous_ab": 64,
+      "frame_counter": 0,
+      "player_bbox": "115,196,125,208"
+    },
+    "7056": {
+      "frame": 7056,
+      "x": 1138.3125,
+      "camera": 1027,
+      "separation": 111.3125,
+      "y": 176,
+      "state": 0,
+      "raw_speed": 0,
+      "force": 76,
+      "cached": 40,
+      "facing": 1,
+      "moving": 1,
+      "y_speed": 0,
+      "y_dummy": 40,
+      "collision": 254,
+      "side_timer": 16,
+      "saved_pad": 65,
+      "previous_ab": 64,
+      "frame_counter": 1,
+      "player_bbox": "115,196,125,208"
+    },
+    "7102": {
+      "frame": 7102,
+      "x": 1150.125,
+      "camera": 1035,
+      "separation": 115.125,
+      "y": 128,
+      "state": 0,
+      "raw_speed": 15,
+      "force": 80,
+      "cached": 15,
+      "facing": 1,
+      "moving": 1,
+      "y_speed": 0,
+      "y_dummy": 112,
+      "collision": 255,
+      "side_timer": 0,
+      "saved_pad": 65,
+      "previous_ab": 64,
+      "frame_counter": 47,
+      "player_bbox": "118,148,128,160"
+    },
+    "7105": {
+      "frame": 7105,
+      "x": 1153.0625,
+      "camera": 1038,
+      "separation": 115.0625,
+      "y": 124,
+      "state": 1,
+      "raw_speed": 16,
+      "force": 204,
+      "cached": 16,
+      "facing": 2,
+      "moving": 1,
+      "y_speed": -4,
+      "y_dummy": 0,
+      "collision": 255,
+      "side_timer": 0,
+      "saved_pad": 193,
+      "previous_ab": 192,
+      "frame_counter": 50,
+      "player_bbox": "118,144,128,156"
+    }
+  },
+  "scope": "These are exact unchanged-history observations. New near-apex launch, inward ejections and lower-foothold traversal remain source-derived hypotheses requiring a separately committed controller test. Plant initial descent is not prevented by proximity while already raised; proximity guards starting ascent from the lower endpoint.",
+  "source_anchors": [
+    "prg.asm:7836\u20137850",
+    "prg.asm:9717\u20139774",
+    "prg.asm:10467\u201310518",
+    "prg.asm:12025\u201312040",
+    "prg.asm:12117\u201312148",
+    "prg.asm:12295\u201312359",
+    "ram.asm:387",
+    "ram.asm:418\u2013420",
+    "ram.asm:476\u2013479"
+  ],
+  "files_sha256": {
+    "local/experiments/E042/direct-pipe-geometry-001/observation.json": "f773c451aa56a5d8af03a4355055d91a05fb58f3488a283b67b42710d4f1e941",
+    "local/experiments/E042/direct-pipe-geometry-001/geometry-ram.csv": "58862171ad1aab9ec553967bc5dd5e045634e5c8727bde73352eaea7caf7ee47",
+    "local/experiments/E042/direct-pipe-geometry-001/checkpoints.csv": "03d8ac5898090afd18ce3bf4a2605fdfb3a7311d0c7f22db8c31110a16dddea2",
+    "local/experiments/E042/direct-pipe-geometry-001/terminal.csv": "5bd4ff236d4b8ea3369984fdd790131a3ad88c6f34bae504db572ba63c2ace39",
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164"
+  }
+}
