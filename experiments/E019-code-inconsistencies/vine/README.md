@@ -31,3 +31,13 @@ jump starting7072..7144 step4, duration8 or24, with Left+A or Right+A. This is
 Objective is a controllable high foothold/attachment setup while preserving vine,
 not a time gain. All masks and horizons are explicit; no adaptive emulator policy.
 A later family may extend a selected grounded foothold into a second jump.
+
+## Step family, defined before execution
+
+Approach381 entries: no attachment;84 variants reveal the lowest hidden block
+(X1056,Y144). Select `approach-b44-j7100-h24-L.fm2` from approach-001 (SHA256
+`191fa5a812e498df181178156100a62e8497c32c2a49fbc3632d5f49b52f3a79`), which is stopped at X1069,Y176 at7190, facing2,
+with the vine alive. `step` branches7190 and overrides7191..7300 to neutral
+except A at7200 for24/40 frames and Left beginning7200+delay for4/8/12/16 frames;
+delay=0..36 step3. 104 combinations plus noop. Objective: land on the revealed
+Y144 block (playerY112) while retaining the vine. Added two read-only buffer watches.
