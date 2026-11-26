@@ -260,3 +260,41 @@ with insufficient camera offset is not a valid wrong-warp improvement. Preserve
 both useful states and limits; only an actually competitive surviving setup earns
 a separate complete4-2 continuation. These50 entries use the conditional allowance
 (124→174 of512); initial count stays183 of192. Root commits/releases first.
+
+
+## Higher foothold result and final 50-entry gate
+
+The 50-entry ledge family was committed at `a385106` and completed with controls.
+All 48 changed entries accept the fresh jump: first-frame Y155, state1, signed
+vertical speed-5, vertical force40. The 32 entries with A hold8 or16 land on the
+upper structure at Y112; hold4 falls short. This is a controller-reachable upper
+passage, not merely a source-derived jump possibility.
+
+The fastest retained passage, `candidates/foothold-top-passage.fm2`, uses the second
+seed and `h8-neutral-r8`. At6843 it has X552.4375/Y112/speed40, camera438 and
+separation114.4375. That is17.8125px ahead of R000 locally, but6.5px behind E017
+and18.5px short of its camera separation. `foothold-larger-offset.fm2` uses
+`h16-neutral-r6`: X548, camera429, separation119. No tested state combines E017's
+progress with its separation132.9375, so no wrong-warp or run-time gain is claimed.
+
+The second seed's Right at6793 produces another side contact at6794, resetting
+side timer16; Right at6795 avoids it. Earlier input trades acceleration against
+camera suppression. The first grid left delays0..5 and the shortest top-clearing
+A holds untested, which provides a specific finite final gate.
+
+Define 50 conditional entries using both observed Y160 seeds and the same full
+state branches6785/6786: one no-op plus A holds6/7/8 × Right delays0..7. Neutral
+until fresh-jump-frame+delay, RB thereafter through6843; A overlays its hold.
+Resume the parent from6844. `early.py` and `early-plan.json` pin both exact configs,
+parent and candidate hashes. The no-op and h8/delay6 repeat the prior ledge grid;
+all four repetitions count toward50. Score accepted jump, top landing, contact
+refresh, signed speed, X and camera separation together. Stop unless a surviving
+state approaches E017 closely enough on both progress and separation to justify
+one separately defined full4-2 continuation. Root must commit/release before run.
+Conditional allocation after execution would224/512, initial remains183/192.
+
+The surviving1-2 clip also completed original-start FCEUX replay through3635:
+76 frames ×27 common fields match native evidence. `catalog_clip.py` verifies
+movie/output hashes and that match, archiving `evidence/clip-fceux-summary.json`.
+Its endpoint is1.625px behind R000, with camera separation4.375px greater; no
+next-section or full-run timing is established.
