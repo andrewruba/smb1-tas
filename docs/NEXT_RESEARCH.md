@@ -103,6 +103,14 @@ final warp entry changes the internal frame-counter phase despite tied 8-1
 readiness and identical later inputs. Existing logs omit the decisive collision
 state, so an unchanged-movie observation is the next check before new inputs.
 
+A newly located [August 2026 submission by Destroyer3886](https://tasvideos.org/10643S)
+reports a controller-played full flagpole glitch in 1-1 as part of an 8:05.750
+"No Walk to Castle" route. Its explanation uses an enemy bounce or an approach
+from below the floor; it does not support the rejected upper-probe idea. The
+submitted whole route is slower than R000. Inspecting its unchanged input movie
+and measuring the 1-1 setup cost is a future source of concrete geometry, not a
+claimed transferable gain or locally verified result. No donor replay has run.
+
 ## New upstream stomp and higher pipe support
 
 [E044](../experiments/E044-upstream-paratroopa/README.md) tests a contact before

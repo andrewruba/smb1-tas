@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "id": "E048",
+  "kind": "unchanged original-start FCEUX observation",
+  "end_frame": 8050,
+  "trace_window": [
+    7932,
+    8050
+  ],
+  "input_frames": 17868,
+  "common_full_rows": [
+    7933,
+    17868
+  ],
+  "bounds": {
+    "replays": 3,
+    "frame_advances": 24150,
+    "after_frame_ram_snapshots": 357,
+    "new_input_histories": 0
+  },
+  "movies": [
+    {
+      "id": "r000",
+      "path": "movies/reference/happylee-smb-warps-1715M.fm2",
+      "sha256": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+      "reference_trace": "local/experiments/E001/calibration-001/baseline-a/trace.csv",
+      "reference_trace_sha256": "246a944d4053bf040c174ee5ddcfb4c272f45ea528cc734aa757b742b1097201"
+    },
+    {
+      "id": "failed-splice",
+      "path": "experiments/E042-top-clip-force-phase/finish/candidates/k2-complete.fm2",
+      "sha256": "d2c38490696bedf91f4cb9fc4149c72bec68a7791a8fa184ec731cfbbade0701",
+      "reference_trace": "local/experiments/E042/fceux-spliced-finish-001/trace.csv",
+      "reference_trace_sha256": "6b4532f0cc678b2988c85607f1c9f47c4195db032b8865b0c6e6b0d76bf6e990"
+    },
+    {
+      "id": "verified-suffix",
+      "path": "experiments/E042-top-clip-force-phase/finish2/candidates/k2-verified-warp-suffix.fm2",
+      "sha256": "7d9fcab9617ceb8606811c228c6433f7c6ecda11c69acc0c9483edb46c2b9abf",
+      "reference_trace": "local/experiments/E042/fceux-local-suffix-finish-001/trace.csv",
+      "reference_trace_sha256": "50381e3040597f4b7dd40f1ca178c1ebb5e11ccd284b1473cc8348186ea57efe"
+    }
+  ],
+  "runtime": {
+    "binary": "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+    "binary_sha256": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+    "rom": "roms/Super Mario Bros. (Japan, USA).nes",
+    "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "settings": {
+      "SDL.PAL": 0,
+      "SDL.NewPPU": 0
+    },
+    "timeout_seconds": 180
+  },
+  "hooks": [
+    {
+      "address": "8fe4",
+      "site": "initialize_before",
+      "opcode": "a0 4b",
+      "window": [
+        7650,
+        7800
+      ]
+    },
+    {
+      "address": "8fe9",
+      "site": "initialize_after_clear",
+      "opcode": "a2 21",
+      "window": [
+        7650,
+        7800
+      ]
+    },
+    {
+      "address": "d853",
+      "site": "collision_entry",
+      "opcode": "a5 09",
+      "window": [
+        8020,
+        8040
+      ]
+    },
+    {
+      "address": "d858",
+      "site": "collision_parity_pass",
+      "opcode": "20 41 dc",
+      "window": [
+        8020,
+        8040
+      ]
+    },
+    {
+      "address": "d969",
+      "site": "stomp_entry",
+      "opcode": "b5 16",
+      "window": [
+        8020,
+        8040
+      ]
+    },
+    {
+      "address": "d9f1",
+      "site": "bounce_before",
+      "opcode": "a9 fc",
+      "window": [
+        8020,
+        8040
+      ]
+    },
+    {
+      "address": "d9f5",
+      "site": "bounce_after",
+      "opcode": "60",
+      "window": [
+        8020,
+        8040
+      ]
+    }
+  ],
+  "reference_fields": {
+    "world": "0x075f",
+    "level": "0x075c",
+    "mode": "0x0770",
+    "task": "0x0772",
+    "engine": "0x000e",
+    "area_type": "0x074e",
+    "area_pointer": "0x0750",
+    "entrance_page": "0x0751",
+    "x_page": "0x006d",
+    "x": "0x0086",
+    "x_sub": "0x0400",
+    "x_speed": "0x0057",
+    "x_force": "0x0705",
+    "y": "0x00ce",
+    "camera_page": "0x071a",
+    "camera_x": "0x071c",
+    "interval": "0x077f",
+    "end_timer": "0x07a1",
+    "saved_pad": "0x06fc"
+  },
+  "target": {
+    "0x075f": 7,
+    "0x075c": 0,
+    "0x0770": 1,
+    "0x0772": 3,
+    "0x000e": 8,
+    "0x074e": 1,
+    "0x0750": 48,
+    "0x0751": 0
+  },
+  "predictions": {
+    "collision_frames": {
+      "r000": 8027,
+      "failed-splice": 8026,
+      "verified-suffix": 8027
+    },
+    "status": "source-supported hypothesis; not asserted by runtime validation"
+  },
+  "stop": "Only these three unchanged movies. Preserve failures; no new inputs, repairs, or additional replays without another definition."
+}
