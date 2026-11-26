@@ -1,5 +1,78 @@
 # E024 — Wait for the lift before repeating the vine camera step
 
+## Result
+
+**Waiting for the lift fixes the third step and supports a longer chain.** The
+selected original-start FCEUX replay has nine positive camera corrections:
+**+2, then eight +1 steps**. Six new wait–land–jump cycles return Mario safely to
+the vine; the following correction advances the camera once more but leaves
+the lift beyond Mario's reach. All gameplay changes are controller inputs.
+
+The earlier third-step failure was a lift-phase/return-trajectory problem, not
+a repetition counter. Waiting292 frames before the second placement moves the
+lift landing to8041 atY63. A fresh jump at8042 retains facing0; the vine contact
+at8075 and correction8076 add another2 pixels. This separate
+[third-step movie](candidates/third-step.fm2) is verified through8110. For a
+longer chain, a short grounded Right approach restores normal facing before
+the jump, allowing Mario to attach and wait on the vine again.
+
+The [camera-chain movie](candidates/camera-chain.fm2) includes the two initial
+corrections and these additional cycles. Times are consumed input frames.
+
+| Cycle after the second correction | Neutral wait | Correction | Camera | Lift landing Y | Confirmed vine return |
+| --- | ---: | ---: | ---: | ---: | ---: |
+|1|220|8302|980|63|8355|
+|2|219|8576|981|63|8627|
+|3|220|8849|982|64|8901|
+|4|221|9124|983|64|9173|
+|5|219|9394|984|64|9446|
+|6|222|9670|985|64|9719|
+|7, failed recovery|1 in retained diagnostic|9722|986|none in288 waits|none|
+
+The final limit is horizontal overlap. At camera985, FCEUX verifies the last
+landing at9680 with Mario's left hitbox edge and the lift's right edge both at
+screenX3 (world988). At camera986, Mario's left edge is screenX3/world989 and the
+lift ends at screenX2/world988. At9746 his feet exactly reach the lift's top at
+Y157, but the one-pixel horizontal gap prevents landing. All288 waits in this
+round produce a positive correction and none reaches a valid lift landing.
+Waiting changes lift height, so it cannot repair this horizontal gap. This is
+a limit of direct recovery onto this lift, not proof that every other route is
+impossible. The [last repeatable vine setup](candidates/last-repeatable-vine.fm2)
+is retained at9719, camera985.
+
+Camera951→986 is35 pixels total: **10 teleport-correction pixels and25 ordinary
+movement pixels**. The new chain stage contributes7 correction pixels and no
+ordinary camera movement. Each large placement still snaps back on its next
+frame; no flag, axe, distant destination or next-level gain was reached. R000
+remains17868 displayed frames; no record promotion or run-time saving is claimed.
+
+## Coverage and verification
+
+- Waiting:550 explicit entries (549 modified plus inherited noop),2 automatic
+  controls. All549 waits preserve attachment and produce+1. Of these,285 catch
+  the lift within the horizon. Some other post-release tails die and reload;
+  no automatic vine entry or ending occurs in this family.
+- Landing returns:1953 explicit entries,6 automatic controls. There are440
+  stable normal-return entries and26 valid same-area immediate camera steps.
+  Another58 large placements enter automatic climbing and are excluded.
+- Chaining:2016 wait entries and10800 return entries,2 automatic controls.
+  Six rounds confirm normal returns; round7 has no valid landing and stops
+  the policy. This is a finite phase/grid policy, not an exhaustive input search.
+- Two separate unchanged native movie observations have four automatic
+  controls. Two pinned FCEUX2.8.0 NTSC/original-PPU replays from original reset
+  match **2781 frames across156 common fields**, with instruction-level checks
+  for fresh jumps, corrections, the last edge landing and the final miss.
+
+[Wait evidence](evidence/wait-summary.json), [return evidence](evidence/returns-summary.json),
+[chain evidence](evidence/chain-summary.json), and
+[FCEUX verification](verification/summary.json) include hashes, bounds and scope.
+`camera-chain.fm2` is verified through9777 and `third-step.fm2` through8110.
+`chain-parent.fm2` through8080 and `last-repeatable-vine.fm2` through9719 are
+prefix-identical to the verified chain; their separate inherited later suffixes
+are not validated continuations. Full traces and raw per-trial data remain
+local-only under `local/experiments/E024/`. The plans below preserve the bounds
+committed before each trial stage.
+
 ## Question and starting evidence
 
 What stops a third positive camera correction, and can waiting on the vine for

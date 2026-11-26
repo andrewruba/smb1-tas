@@ -1,0 +1,1547 @@
+{
+  "experiment": "E024",
+  "cases": {
+    "third-step": {
+      "manifest": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E024-vine-lift-phase/candidates/third-step.fm2",
+        "start_frame": 7554,
+        "end_frame": 8110,
+        "hashes": {
+          "movie": "d4a06bd867ca133334b9ba8e1bef39c3e80cbee4ae57c89fa74d0c5cd546ec9c",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "5c396b2e63b396aaa28ad2a39c9867a1344b5ba59f7f050753fd526f2a8c8a37",
+          "driver": "31e98e57be2f9314ebb143909309642f05716b3d6eaa6c19a3c848962eefea20"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E024-vine-lift-phase/candidates/third-step.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E023-vine-camera-recovery/verification/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "capture_all": false,
+        "playback": "original reset/power; no savestate; movie inputs unchanged",
+        "added_hooks": {
+          "scroll_entry": "0xAF93",
+          "bg_collision": "0xDC64",
+          "platform_test": "0xDB5F",
+          "platform_collision": "0xDBBC",
+          "platform_top_check": "0xDBCF",
+          "platform_land": "0xDBEB",
+          "platform_position": "0xDC21",
+          "jump_check": "0xB479",
+          "proc_jump": "0xB48B",
+          "jump_start": "0xB4A0",
+          "foot_check": "0xDCF6",
+          "foot_tiles": "0xDD1D",
+          "ground_land": "0xDD44"
+        },
+        "trace_sha256": "dd8840ddaf9447142860df1cae2a2a63f1a659af59d4fa9298f6948ad3c11c2c",
+        "internal_victory": null,
+        "hooks_sha256": "ec2a3f4b8d60fc6cc6a8d1e06eaf440661d00376a040b8cdbf1beae6ecd2d369",
+        "screenshots_sha256": {
+          "frame-8110.png": "213c41fe004cf969dd216d7bfd7f225187db2f1f03281b4bc9b195c0877b7d60",
+          "frame-7554.png": "267b977f98090d9f851657dda868797f4b3a7e52204d35b13ccf9c165f9ab121"
+        }
+      },
+      "native_manifest": {
+        "status": "complete",
+        "explicit_trials": 1,
+        "automatic_controls": 2,
+        "branch_frame": 7553,
+        "end_frame": 8110,
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E024-vine-lift-phase/candidates/third-step.fm2",
+        "hashes": {
+          "movie": "d4a06bd867ca133334b9ba8e1bef39c3e80cbee4ae57c89fa74d0c5cd546ec9c",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "worker": "cf1426c9ce1b8ba4e95d9043e08051a872886b69f0f3231f170618fe87fa0993",
+          "driver": "933b642bdf8a864738db0ca6be705239199cf98ed402735a10dc0af02fc80b9a",
+          "config": "4e9b68cdf555aa951de0d6d0196f51556f5cd0d32d8e51d45548988e4024a58d"
+        },
+        "git": {
+          "commit": "db6c69d2be78443fb3194e8958435e102b186db7",
+          "dirty": true
+        },
+        "results_sha256": "9055900362cdc474684ebc63f87a6330a5516649c961c41760b6bc810533bd9a",
+        "trace_sha256": "8780254dc8eb71d163c6d8a1679553a69aa80294fc902f51133c2dd1a7a4d5d4"
+      },
+      "matching_frames": 557,
+      "common_fields": [
+        [
+          "world",
+          "world"
+        ],
+        [
+          "level",
+          "level"
+        ],
+        [
+          "mode",
+          "mode"
+        ],
+        [
+          "task",
+          "task"
+        ],
+        [
+          "engine",
+          "engine"
+        ],
+        [
+          "state",
+          "state"
+        ],
+        [
+          "area_type",
+          "area_type"
+        ],
+        [
+          "area_pointer",
+          "destination"
+        ],
+        [
+          "entrance_page",
+          "entrance"
+        ],
+        [
+          "x_page",
+          "x_page"
+        ],
+        [
+          "x",
+          "x"
+        ],
+        [
+          "x_sub",
+          "x_sub"
+        ],
+        [
+          "x_speed",
+          "speed"
+        ],
+        [
+          "x_force",
+          "force"
+        ],
+        [
+          "facing",
+          "facing"
+        ],
+        [
+          "moving",
+          "moving"
+        ],
+        [
+          "y",
+          "y"
+        ],
+        [
+          "y_high",
+          "y_high"
+        ],
+        [
+          "y_speed",
+          "y_speed"
+        ],
+        [
+          "y_fraction",
+          "y_fraction"
+        ],
+        [
+          "y_dummy",
+          "y_dummy"
+        ],
+        [
+          "vertical_force",
+          "vertical_force"
+        ],
+        [
+          "collision",
+          "collision"
+        ],
+        [
+          "side_timer",
+          "side_timer"
+        ],
+        [
+          "camera_page",
+          "camera_page"
+        ],
+        [
+          "camera_x",
+          "camera_x"
+        ],
+        [
+          "scroll",
+          "player_scroll"
+        ],
+        [
+          "pos_for_scroll",
+          "pos_for_scroll"
+        ],
+        [
+          "platform_scroll",
+          "platform_scroll"
+        ],
+        [
+          "scroll_amount",
+          "scroll_amount"
+        ],
+        [
+          "saved_pad",
+          "saved_pad"
+        ],
+        [
+          "ab",
+          "ab"
+        ],
+        [
+          "lr",
+          "lr"
+        ],
+        [
+          "ud",
+          "ud"
+        ],
+        [
+          "previous_ab",
+          "previous_ab"
+        ],
+        [
+          "interval",
+          "interval"
+        ],
+        [
+          "pause",
+          "pause"
+        ],
+        [
+          "frame_counter",
+          "frame_counter"
+        ],
+        [
+          "vine_count",
+          "vine_count"
+        ],
+        [
+          "vine_height",
+          "vine_height"
+        ],
+        [
+          "right_page",
+          "screen_right_page"
+        ],
+        [
+          "climb_timer",
+          "climb_timer"
+        ],
+        [
+          "current_page",
+          "current_page"
+        ],
+        [
+          "area_offset",
+          "area_offset"
+        ],
+        [
+          "enemy_offset",
+          "enemy_offset"
+        ],
+        [
+          "area_parser_task",
+          "area_parser_task"
+        ],
+        [
+          "scroll_lock",
+          "scroll_lock"
+        ],
+        [
+          "bb_0574",
+          "bb_0574"
+        ],
+        [
+          "bb_0584",
+          "bb_0584"
+        ],
+        [
+          "bb_0594",
+          "bb_0594"
+        ],
+        [
+          "player_size",
+          "player_size"
+        ],
+        [
+          "player_status",
+          "player_status"
+        ],
+        [
+          "primary_hard",
+          "primary_hard"
+        ],
+        [
+          "secondary_hard",
+          "secondary_hard"
+        ],
+        [
+          "vertical_force_down",
+          "vertical_force_down"
+        ],
+        [
+          "player_bbox_ctrl",
+          "player_bbox_ctrl"
+        ],
+        [
+          "player_bbox_left",
+          "player_bbox_left"
+        ],
+        [
+          "player_bbox_top",
+          "player_bbox_top"
+        ],
+        [
+          "player_bbox_right",
+          "player_bbox_right"
+        ],
+        [
+          "player_bbox_bottom",
+          "player_bbox_bottom"
+        ],
+        [
+          "enemy_flag0",
+          "enemy_flag0"
+        ],
+        [
+          "enemy_id0",
+          "enemy_id0"
+        ],
+        [
+          "enemy_state0",
+          "enemy_state0"
+        ],
+        [
+          "enemy_page0",
+          "enemy_page0"
+        ],
+        [
+          "enemy_x0",
+          "enemy_x0"
+        ],
+        [
+          "enemy_y0",
+          "enemy_y0"
+        ],
+        [
+          "enemy_y_high0",
+          "enemy_y_high0"
+        ],
+        [
+          "enemy_y_speed0",
+          "enemy_y_speed0"
+        ],
+        [
+          "enemy_y_force0",
+          "enemy_y_force0"
+        ],
+        [
+          "enemy_y_dummy0",
+          "enemy_y_dummy0"
+        ],
+        [
+          "platform_collision0",
+          "platform_collision0"
+        ],
+        [
+          "enemy_bbox_ctrl0",
+          "enemy_bbox_ctrl0"
+        ],
+        [
+          "enemy_bbox_left0",
+          "enemy_bbox_left0"
+        ],
+        [
+          "enemy_bbox_top0",
+          "enemy_bbox_top0"
+        ],
+        [
+          "enemy_bbox_right0",
+          "enemy_bbox_right0"
+        ],
+        [
+          "enemy_bbox_bottom0",
+          "enemy_bbox_bottom0"
+        ],
+        [
+          "enemy_flag1",
+          "enemy_flag1"
+        ],
+        [
+          "enemy_id1",
+          "enemy_id1"
+        ],
+        [
+          "enemy_state1",
+          "enemy_state1"
+        ],
+        [
+          "enemy_page1",
+          "enemy_page1"
+        ],
+        [
+          "enemy_x1",
+          "enemy_x1"
+        ],
+        [
+          "enemy_y1",
+          "enemy_y1"
+        ],
+        [
+          "enemy_y_high1",
+          "enemy_y_high1"
+        ],
+        [
+          "enemy_y_speed1",
+          "enemy_y_speed1"
+        ],
+        [
+          "enemy_y_force1",
+          "enemy_y_force1"
+        ],
+        [
+          "enemy_y_dummy1",
+          "enemy_y_dummy1"
+        ],
+        [
+          "platform_collision1",
+          "platform_collision1"
+        ],
+        [
+          "enemy_bbox_ctrl1",
+          "enemy_bbox_ctrl1"
+        ],
+        [
+          "enemy_bbox_left1",
+          "enemy_bbox_left1"
+        ],
+        [
+          "enemy_bbox_top1",
+          "enemy_bbox_top1"
+        ],
+        [
+          "enemy_bbox_right1",
+          "enemy_bbox_right1"
+        ],
+        [
+          "enemy_bbox_bottom1",
+          "enemy_bbox_bottom1"
+        ],
+        [
+          "enemy_flag2",
+          "enemy_flag2"
+        ],
+        [
+          "enemy_id2",
+          "enemy_id2"
+        ],
+        [
+          "enemy_state2",
+          "enemy_state2"
+        ],
+        [
+          "enemy_page2",
+          "enemy_page2"
+        ],
+        [
+          "enemy_x2",
+          "enemy_x2"
+        ],
+        [
+          "enemy_y2",
+          "enemy_y2"
+        ],
+        [
+          "enemy_y_high2",
+          "enemy_y_high2"
+        ],
+        [
+          "enemy_y_speed2",
+          "enemy_y_speed2"
+        ],
+        [
+          "enemy_y_force2",
+          "enemy_y_force2"
+        ],
+        [
+          "enemy_y_dummy2",
+          "enemy_y_dummy2"
+        ],
+        [
+          "platform_collision2",
+          "platform_collision2"
+        ],
+        [
+          "enemy_bbox_ctrl2",
+          "enemy_bbox_ctrl2"
+        ],
+        [
+          "enemy_bbox_left2",
+          "enemy_bbox_left2"
+        ],
+        [
+          "enemy_bbox_top2",
+          "enemy_bbox_top2"
+        ],
+        [
+          "enemy_bbox_right2",
+          "enemy_bbox_right2"
+        ],
+        [
+          "enemy_bbox_bottom2",
+          "enemy_bbox_bottom2"
+        ],
+        [
+          "enemy_flag3",
+          "enemy_flag3"
+        ],
+        [
+          "enemy_id3",
+          "enemy_id3"
+        ],
+        [
+          "enemy_state3",
+          "enemy_state3"
+        ],
+        [
+          "enemy_page3",
+          "enemy_page3"
+        ],
+        [
+          "enemy_x3",
+          "enemy_x3"
+        ],
+        [
+          "enemy_y3",
+          "enemy_y3"
+        ],
+        [
+          "enemy_y_high3",
+          "enemy_y_high3"
+        ],
+        [
+          "enemy_y_speed3",
+          "enemy_y_speed3"
+        ],
+        [
+          "enemy_y_force3",
+          "enemy_y_force3"
+        ],
+        [
+          "enemy_y_dummy3",
+          "enemy_y_dummy3"
+        ],
+        [
+          "platform_collision3",
+          "platform_collision3"
+        ],
+        [
+          "enemy_bbox_ctrl3",
+          "enemy_bbox_ctrl3"
+        ],
+        [
+          "enemy_bbox_left3",
+          "enemy_bbox_left3"
+        ],
+        [
+          "enemy_bbox_top3",
+          "enemy_bbox_top3"
+        ],
+        [
+          "enemy_bbox_right3",
+          "enemy_bbox_right3"
+        ],
+        [
+          "enemy_bbox_bottom3",
+          "enemy_bbox_bottom3"
+        ],
+        [
+          "enemy_flag4",
+          "enemy_flag4"
+        ],
+        [
+          "enemy_id4",
+          "enemy_id4"
+        ],
+        [
+          "enemy_state4",
+          "enemy_state4"
+        ],
+        [
+          "enemy_page4",
+          "enemy_page4"
+        ],
+        [
+          "enemy_x4",
+          "enemy_x4"
+        ],
+        [
+          "enemy_y4",
+          "enemy_y4"
+        ],
+        [
+          "enemy_y_high4",
+          "enemy_y_high4"
+        ],
+        [
+          "enemy_y_speed4",
+          "enemy_y_speed4"
+        ],
+        [
+          "enemy_y_force4",
+          "enemy_y_force4"
+        ],
+        [
+          "enemy_y_dummy4",
+          "enemy_y_dummy4"
+        ],
+        [
+          "platform_collision4",
+          "platform_collision4"
+        ],
+        [
+          "enemy_bbox_ctrl4",
+          "enemy_bbox_ctrl4"
+        ],
+        [
+          "enemy_bbox_left4",
+          "enemy_bbox_left4"
+        ],
+        [
+          "enemy_bbox_top4",
+          "enemy_bbox_top4"
+        ],
+        [
+          "enemy_bbox_right4",
+          "enemy_bbox_right4"
+        ],
+        [
+          "enemy_bbox_bottom4",
+          "enemy_bbox_bottom4"
+        ],
+        [
+          "enemy_flag5",
+          "enemy_flag5"
+        ],
+        [
+          "enemy_id5",
+          "enemy_id5"
+        ],
+        [
+          "enemy_state5",
+          "enemy_state5"
+        ],
+        [
+          "enemy_page5",
+          "enemy_page5"
+        ],
+        [
+          "enemy_x5",
+          "enemy_x5"
+        ],
+        [
+          "enemy_y5",
+          "enemy_y5"
+        ],
+        [
+          "enemy_y_high5",
+          "enemy_y_high5"
+        ],
+        [
+          "enemy_y_speed5",
+          "enemy_y_speed5"
+        ],
+        [
+          "enemy_y_force5",
+          "enemy_y_force5"
+        ],
+        [
+          "enemy_y_dummy5",
+          "enemy_y_dummy5"
+        ],
+        [
+          "platform_collision5",
+          "platform_collision5"
+        ],
+        [
+          "enemy_bbox_ctrl5",
+          "enemy_bbox_ctrl5"
+        ],
+        [
+          "enemy_bbox_left5",
+          "enemy_bbox_left5"
+        ],
+        [
+          "enemy_bbox_top5",
+          "enemy_bbox_top5"
+        ],
+        [
+          "enemy_bbox_right5",
+          "enemy_bbox_right5"
+        ],
+        [
+          "enemy_bbox_bottom5",
+          "enemy_bbox_bottom5"
+        ]
+      ],
+      "corrections": [
+        {
+          "placement_frame": 7558,
+          "correction_frame": 7559,
+          "placement_x": 2954,
+          "placement_y": 48,
+          "before": 951,
+          "after": 953,
+          "delta": 2
+        },
+        {
+          "placement_frame": 8029,
+          "correction_frame": 8030,
+          "placement_x": 2954,
+          "placement_y": 38,
+          "before": 978,
+          "after": 979,
+          "delta": 1
+        },
+        {
+          "placement_frame": 8075,
+          "correction_frame": 8076,
+          "placement_x": 2954,
+          "placement_y": 42,
+          "before": 979,
+          "after": 981,
+          "delta": 2
+        }
+      ],
+      "causal_checks": {
+        "retimed_lift_landing": 8041,
+        "fresh_jump_preserves_facing_zero": 8042
+      },
+      "flag_or_axe_hooks": 0
+    },
+    "camera-chain": {
+      "manifest": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E024-vine-lift-phase/candidates/camera-chain.fm2",
+        "start_frame": 7554,
+        "end_frame": 9777,
+        "hashes": {
+          "movie": "2f7cbc1514f48e793801c39da8cb53b3959794497615984ab6b74e0eccbf96c2",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "5c396b2e63b396aaa28ad2a39c9867a1344b5ba59f7f050753fd526f2a8c8a37",
+          "driver": "31e98e57be2f9314ebb143909309642f05716b3d6eaa6c19a3c848962eefea20"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E024-vine-lift-phase/candidates/camera-chain.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E023-vine-camera-recovery/verification/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "capture_all": false,
+        "playback": "original reset/power; no savestate; movie inputs unchanged",
+        "added_hooks": {
+          "scroll_entry": "0xAF93",
+          "bg_collision": "0xDC64",
+          "platform_test": "0xDB5F",
+          "platform_collision": "0xDBBC",
+          "platform_top_check": "0xDBCF",
+          "platform_land": "0xDBEB",
+          "platform_position": "0xDC21",
+          "jump_check": "0xB479",
+          "proc_jump": "0xB48B",
+          "jump_start": "0xB4A0",
+          "foot_check": "0xDCF6",
+          "foot_tiles": "0xDD1D",
+          "ground_land": "0xDD44"
+        },
+        "trace_sha256": "92c132e3d14931998b7bfd2b12cdbb5cacf79b29b13aeb6d7dc3bbddb0f3421b",
+        "internal_victory": null,
+        "hooks_sha256": "64b5846434b4ff53100cc53c16c6ba69ef6344d1a4c53ba780f4c886d2cc27b5",
+        "screenshots_sha256": {
+          "frame-9777.png": "1ce33c16005d7ea2ea1617e02177fee45116400c97d9a7829a063bdcdd7c6490",
+          "frame-7554.png": "267b977f98090d9f851657dda868797f4b3a7e52204d35b13ccf9c165f9ab121"
+        }
+      },
+      "native_manifest": {
+        "status": "complete",
+        "explicit_trials": 1,
+        "automatic_controls": 2,
+        "branch_frame": 7553,
+        "end_frame": 9777,
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E024-vine-lift-phase/candidates/camera-chain.fm2",
+        "hashes": {
+          "movie": "2f7cbc1514f48e793801c39da8cb53b3959794497615984ab6b74e0eccbf96c2",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "worker": "cf1426c9ce1b8ba4e95d9043e08051a872886b69f0f3231f170618fe87fa0993",
+          "driver": "933b642bdf8a864738db0ca6be705239199cf98ed402735a10dc0af02fc80b9a",
+          "config": "831a56b6e7a3824fe0189d26b47e60e7ddd64fd85e661ba36f2e82214a2d0b1f"
+        },
+        "git": {
+          "commit": "075ae62fe258cf260f4ced7b4999aaaa13cda839",
+          "dirty": true
+        },
+        "results_sha256": "560ce8f56b8a5c31a19545cfd5e0c21cb8780af5147ffc0532920fd1466b6ed0",
+        "trace_sha256": "3f601c2ce8b4c560795ba49e69b60f58eddff7c8496a0d42537da2ec4cfa1fe7"
+      },
+      "matching_frames": 2224,
+      "common_fields": [
+        [
+          "world",
+          "world"
+        ],
+        [
+          "level",
+          "level"
+        ],
+        [
+          "mode",
+          "mode"
+        ],
+        [
+          "task",
+          "task"
+        ],
+        [
+          "engine",
+          "engine"
+        ],
+        [
+          "state",
+          "state"
+        ],
+        [
+          "area_type",
+          "area_type"
+        ],
+        [
+          "area_pointer",
+          "destination"
+        ],
+        [
+          "entrance_page",
+          "entrance"
+        ],
+        [
+          "x_page",
+          "x_page"
+        ],
+        [
+          "x",
+          "x"
+        ],
+        [
+          "x_sub",
+          "x_sub"
+        ],
+        [
+          "x_speed",
+          "speed"
+        ],
+        [
+          "x_force",
+          "force"
+        ],
+        [
+          "facing",
+          "facing"
+        ],
+        [
+          "moving",
+          "moving"
+        ],
+        [
+          "y",
+          "y"
+        ],
+        [
+          "y_high",
+          "y_high"
+        ],
+        [
+          "y_speed",
+          "y_speed"
+        ],
+        [
+          "y_fraction",
+          "y_fraction"
+        ],
+        [
+          "y_dummy",
+          "y_dummy"
+        ],
+        [
+          "vertical_force",
+          "vertical_force"
+        ],
+        [
+          "collision",
+          "collision"
+        ],
+        [
+          "side_timer",
+          "side_timer"
+        ],
+        [
+          "camera_page",
+          "camera_page"
+        ],
+        [
+          "camera_x",
+          "camera_x"
+        ],
+        [
+          "scroll",
+          "player_scroll"
+        ],
+        [
+          "pos_for_scroll",
+          "pos_for_scroll"
+        ],
+        [
+          "platform_scroll",
+          "platform_scroll"
+        ],
+        [
+          "scroll_amount",
+          "scroll_amount"
+        ],
+        [
+          "saved_pad",
+          "saved_pad"
+        ],
+        [
+          "ab",
+          "ab"
+        ],
+        [
+          "lr",
+          "lr"
+        ],
+        [
+          "ud",
+          "ud"
+        ],
+        [
+          "previous_ab",
+          "previous_ab"
+        ],
+        [
+          "interval",
+          "interval"
+        ],
+        [
+          "pause",
+          "pause"
+        ],
+        [
+          "frame_counter",
+          "frame_counter"
+        ],
+        [
+          "vine_count",
+          "vine_count"
+        ],
+        [
+          "vine_height",
+          "vine_height"
+        ],
+        [
+          "right_page",
+          "screen_right_page"
+        ],
+        [
+          "climb_timer",
+          "climb_timer"
+        ],
+        [
+          "current_page",
+          "current_page"
+        ],
+        [
+          "area_offset",
+          "area_offset"
+        ],
+        [
+          "enemy_offset",
+          "enemy_offset"
+        ],
+        [
+          "area_parser_task",
+          "area_parser_task"
+        ],
+        [
+          "scroll_lock",
+          "scroll_lock"
+        ],
+        [
+          "bb_0574",
+          "bb_0574"
+        ],
+        [
+          "bb_0584",
+          "bb_0584"
+        ],
+        [
+          "bb_0594",
+          "bb_0594"
+        ],
+        [
+          "player_size",
+          "player_size"
+        ],
+        [
+          "player_status",
+          "player_status"
+        ],
+        [
+          "primary_hard",
+          "primary_hard"
+        ],
+        [
+          "secondary_hard",
+          "secondary_hard"
+        ],
+        [
+          "vertical_force_down",
+          "vertical_force_down"
+        ],
+        [
+          "player_bbox_ctrl",
+          "player_bbox_ctrl"
+        ],
+        [
+          "player_bbox_left",
+          "player_bbox_left"
+        ],
+        [
+          "player_bbox_top",
+          "player_bbox_top"
+        ],
+        [
+          "player_bbox_right",
+          "player_bbox_right"
+        ],
+        [
+          "player_bbox_bottom",
+          "player_bbox_bottom"
+        ],
+        [
+          "enemy_flag0",
+          "enemy_flag0"
+        ],
+        [
+          "enemy_id0",
+          "enemy_id0"
+        ],
+        [
+          "enemy_state0",
+          "enemy_state0"
+        ],
+        [
+          "enemy_page0",
+          "enemy_page0"
+        ],
+        [
+          "enemy_x0",
+          "enemy_x0"
+        ],
+        [
+          "enemy_y0",
+          "enemy_y0"
+        ],
+        [
+          "enemy_y_high0",
+          "enemy_y_high0"
+        ],
+        [
+          "enemy_y_speed0",
+          "enemy_y_speed0"
+        ],
+        [
+          "enemy_y_force0",
+          "enemy_y_force0"
+        ],
+        [
+          "enemy_y_dummy0",
+          "enemy_y_dummy0"
+        ],
+        [
+          "platform_collision0",
+          "platform_collision0"
+        ],
+        [
+          "enemy_bbox_ctrl0",
+          "enemy_bbox_ctrl0"
+        ],
+        [
+          "enemy_bbox_left0",
+          "enemy_bbox_left0"
+        ],
+        [
+          "enemy_bbox_top0",
+          "enemy_bbox_top0"
+        ],
+        [
+          "enemy_bbox_right0",
+          "enemy_bbox_right0"
+        ],
+        [
+          "enemy_bbox_bottom0",
+          "enemy_bbox_bottom0"
+        ],
+        [
+          "enemy_flag1",
+          "enemy_flag1"
+        ],
+        [
+          "enemy_id1",
+          "enemy_id1"
+        ],
+        [
+          "enemy_state1",
+          "enemy_state1"
+        ],
+        [
+          "enemy_page1",
+          "enemy_page1"
+        ],
+        [
+          "enemy_x1",
+          "enemy_x1"
+        ],
+        [
+          "enemy_y1",
+          "enemy_y1"
+        ],
+        [
+          "enemy_y_high1",
+          "enemy_y_high1"
+        ],
+        [
+          "enemy_y_speed1",
+          "enemy_y_speed1"
+        ],
+        [
+          "enemy_y_force1",
+          "enemy_y_force1"
+        ],
+        [
+          "enemy_y_dummy1",
+          "enemy_y_dummy1"
+        ],
+        [
+          "platform_collision1",
+          "platform_collision1"
+        ],
+        [
+          "enemy_bbox_ctrl1",
+          "enemy_bbox_ctrl1"
+        ],
+        [
+          "enemy_bbox_left1",
+          "enemy_bbox_left1"
+        ],
+        [
+          "enemy_bbox_top1",
+          "enemy_bbox_top1"
+        ],
+        [
+          "enemy_bbox_right1",
+          "enemy_bbox_right1"
+        ],
+        [
+          "enemy_bbox_bottom1",
+          "enemy_bbox_bottom1"
+        ],
+        [
+          "enemy_flag2",
+          "enemy_flag2"
+        ],
+        [
+          "enemy_id2",
+          "enemy_id2"
+        ],
+        [
+          "enemy_state2",
+          "enemy_state2"
+        ],
+        [
+          "enemy_page2",
+          "enemy_page2"
+        ],
+        [
+          "enemy_x2",
+          "enemy_x2"
+        ],
+        [
+          "enemy_y2",
+          "enemy_y2"
+        ],
+        [
+          "enemy_y_high2",
+          "enemy_y_high2"
+        ],
+        [
+          "enemy_y_speed2",
+          "enemy_y_speed2"
+        ],
+        [
+          "enemy_y_force2",
+          "enemy_y_force2"
+        ],
+        [
+          "enemy_y_dummy2",
+          "enemy_y_dummy2"
+        ],
+        [
+          "platform_collision2",
+          "platform_collision2"
+        ],
+        [
+          "enemy_bbox_ctrl2",
+          "enemy_bbox_ctrl2"
+        ],
+        [
+          "enemy_bbox_left2",
+          "enemy_bbox_left2"
+        ],
+        [
+          "enemy_bbox_top2",
+          "enemy_bbox_top2"
+        ],
+        [
+          "enemy_bbox_right2",
+          "enemy_bbox_right2"
+        ],
+        [
+          "enemy_bbox_bottom2",
+          "enemy_bbox_bottom2"
+        ],
+        [
+          "enemy_flag3",
+          "enemy_flag3"
+        ],
+        [
+          "enemy_id3",
+          "enemy_id3"
+        ],
+        [
+          "enemy_state3",
+          "enemy_state3"
+        ],
+        [
+          "enemy_page3",
+          "enemy_page3"
+        ],
+        [
+          "enemy_x3",
+          "enemy_x3"
+        ],
+        [
+          "enemy_y3",
+          "enemy_y3"
+        ],
+        [
+          "enemy_y_high3",
+          "enemy_y_high3"
+        ],
+        [
+          "enemy_y_speed3",
+          "enemy_y_speed3"
+        ],
+        [
+          "enemy_y_force3",
+          "enemy_y_force3"
+        ],
+        [
+          "enemy_y_dummy3",
+          "enemy_y_dummy3"
+        ],
+        [
+          "platform_collision3",
+          "platform_collision3"
+        ],
+        [
+          "enemy_bbox_ctrl3",
+          "enemy_bbox_ctrl3"
+        ],
+        [
+          "enemy_bbox_left3",
+          "enemy_bbox_left3"
+        ],
+        [
+          "enemy_bbox_top3",
+          "enemy_bbox_top3"
+        ],
+        [
+          "enemy_bbox_right3",
+          "enemy_bbox_right3"
+        ],
+        [
+          "enemy_bbox_bottom3",
+          "enemy_bbox_bottom3"
+        ],
+        [
+          "enemy_flag4",
+          "enemy_flag4"
+        ],
+        [
+          "enemy_id4",
+          "enemy_id4"
+        ],
+        [
+          "enemy_state4",
+          "enemy_state4"
+        ],
+        [
+          "enemy_page4",
+          "enemy_page4"
+        ],
+        [
+          "enemy_x4",
+          "enemy_x4"
+        ],
+        [
+          "enemy_y4",
+          "enemy_y4"
+        ],
+        [
+          "enemy_y_high4",
+          "enemy_y_high4"
+        ],
+        [
+          "enemy_y_speed4",
+          "enemy_y_speed4"
+        ],
+        [
+          "enemy_y_force4",
+          "enemy_y_force4"
+        ],
+        [
+          "enemy_y_dummy4",
+          "enemy_y_dummy4"
+        ],
+        [
+          "platform_collision4",
+          "platform_collision4"
+        ],
+        [
+          "enemy_bbox_ctrl4",
+          "enemy_bbox_ctrl4"
+        ],
+        [
+          "enemy_bbox_left4",
+          "enemy_bbox_left4"
+        ],
+        [
+          "enemy_bbox_top4",
+          "enemy_bbox_top4"
+        ],
+        [
+          "enemy_bbox_right4",
+          "enemy_bbox_right4"
+        ],
+        [
+          "enemy_bbox_bottom4",
+          "enemy_bbox_bottom4"
+        ],
+        [
+          "enemy_flag5",
+          "enemy_flag5"
+        ],
+        [
+          "enemy_id5",
+          "enemy_id5"
+        ],
+        [
+          "enemy_state5",
+          "enemy_state5"
+        ],
+        [
+          "enemy_page5",
+          "enemy_page5"
+        ],
+        [
+          "enemy_x5",
+          "enemy_x5"
+        ],
+        [
+          "enemy_y5",
+          "enemy_y5"
+        ],
+        [
+          "enemy_y_high5",
+          "enemy_y_high5"
+        ],
+        [
+          "enemy_y_speed5",
+          "enemy_y_speed5"
+        ],
+        [
+          "enemy_y_force5",
+          "enemy_y_force5"
+        ],
+        [
+          "enemy_y_dummy5",
+          "enemy_y_dummy5"
+        ],
+        [
+          "platform_collision5",
+          "platform_collision5"
+        ],
+        [
+          "enemy_bbox_ctrl5",
+          "enemy_bbox_ctrl5"
+        ],
+        [
+          "enemy_bbox_left5",
+          "enemy_bbox_left5"
+        ],
+        [
+          "enemy_bbox_top5",
+          "enemy_bbox_top5"
+        ],
+        [
+          "enemy_bbox_right5",
+          "enemy_bbox_right5"
+        ],
+        [
+          "enemy_bbox_bottom5",
+          "enemy_bbox_bottom5"
+        ]
+      ],
+      "corrections": [
+        {
+          "placement_frame": 7558,
+          "correction_frame": 7559,
+          "placement_x": 2954,
+          "placement_y": 48,
+          "before": 951,
+          "after": 953,
+          "delta": 2
+        },
+        {
+          "placement_frame": 8029,
+          "correction_frame": 8030,
+          "placement_x": 2954,
+          "placement_y": 38,
+          "before": 978,
+          "after": 979,
+          "delta": 1
+        },
+        {
+          "placement_frame": 8301,
+          "correction_frame": 8302,
+          "placement_x": 2954,
+          "placement_y": 34,
+          "before": 979,
+          "after": 980,
+          "delta": 1
+        },
+        {
+          "placement_frame": 8575,
+          "correction_frame": 8576,
+          "placement_x": 2954,
+          "placement_y": 37,
+          "before": 980,
+          "after": 981,
+          "delta": 1
+        },
+        {
+          "placement_frame": 8848,
+          "correction_frame": 8849,
+          "placement_x": 2954,
+          "placement_y": 36,
+          "before": 981,
+          "after": 982,
+          "delta": 1
+        },
+        {
+          "placement_frame": 9123,
+          "correction_frame": 9124,
+          "placement_x": 2954,
+          "placement_y": 44,
+          "before": 982,
+          "after": 983,
+          "delta": 1
+        },
+        {
+          "placement_frame": 9393,
+          "correction_frame": 9394,
+          "placement_x": 2954,
+          "placement_y": 32,
+          "before": 983,
+          "after": 984,
+          "delta": 1
+        },
+        {
+          "placement_frame": 9669,
+          "correction_frame": 9670,
+          "placement_x": 2954,
+          "placement_y": 43,
+          "before": 984,
+          "after": 985,
+          "delta": 1
+        },
+        {
+          "placement_frame": 9721,
+          "correction_frame": 9722,
+          "placement_x": 2954,
+          "placement_y": 46,
+          "before": 985,
+          "after": 986,
+          "delta": 1
+        }
+      ],
+      "causal_checks": {
+        "last_edge_overlapping_landing": 9680,
+        "vertical_crossing_without_horizontal_overlap": 9746,
+        "player_left_world": 989,
+        "lift_right_world": 988,
+        "scope": "Direct recovery onto this fixed-X lift; not a bound on every possible route."
+      },
+      "flag_or_axe_hooks": 0
+    }
+  },
+  "scope": "Original-start section replays; no validation of inherited later suffixes or run-time gain."
+}
