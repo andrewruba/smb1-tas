@@ -1,0 +1,396 @@
+{
+  "provenance": "Re-analysis of previous-session artifacts; no emulator rerun in this audit.",
+  "explicit_entries": 263,
+  "changed_entries": 260,
+  "explicit_noops": 3,
+  "distinct_movie_hashes": 262,
+  "automatic_harness_controls": {
+    "direct_baselines": 3,
+    "restored_baselines": 3
+  },
+  "native_observer_replays": {
+    "already_counted_entries": 261,
+    "direct_baselines": 2,
+    "restored_baselines": 2
+  },
+  "original_start_fceux_replays": 2,
+  "native_grid": {
+    "modified_entries": 256,
+    "accepted_lower_right": 138,
+    "earliest_game_relative_shot": 12223,
+    "earliest_real_shot": 12271,
+    "baseline_real_shot": 12225,
+    "best_game_relative_count": 13
+  },
+  "observed_freeze": {
+    "short_pause_rows": 52,
+    "short_frame_range": [
+      12190,
+      12241
+    ],
+    "cycle_tail_rows": 7,
+    "cycle_tail_range": [
+      44950,
+      44956
+    ],
+    "unchanged_fields": [
+      "world",
+      "level",
+      "mode",
+      "task",
+      "engine",
+      "state",
+      "area_type",
+      "area_pointer",
+      "entrance_page",
+      "x_page",
+      "x",
+      "x_sub",
+      "x_speed",
+      "x_force",
+      "x_absolute",
+      "facing",
+      "moving",
+      "friction_high",
+      "friction_low",
+      "running_speed",
+      "running_timer",
+      "cap_left",
+      "cap_right",
+      "y",
+      "y_high",
+      "y_speed",
+      "y_fraction",
+      "y_dummy",
+      "vertical_force",
+      "collision",
+      "side_timer",
+      "camera_page",
+      "camera_x",
+      "scroll",
+      "ab",
+      "lr",
+      "ud",
+      "previous_ab",
+      "swimming",
+      "interval",
+      "screen_timer",
+      "screen_task",
+      "end_timer",
+      "frame_counter",
+      "timer_divider",
+      "clock0",
+      "clock1",
+      "clock2",
+      "vine_count",
+      "vine_height",
+      "right_page",
+      "right_x",
+      "climb_timer",
+      "scratch4",
+      "scratch6",
+      "scratch7",
+      "change_timer",
+      "enemy_flag0",
+      "enemy_id0",
+      "enemy_state0",
+      "enemy_page0",
+      "enemy_x0",
+      "enemy_y0",
+      "enemy_dir0",
+      "cannon_timer0",
+      "enemy_flag1",
+      "enemy_id1",
+      "enemy_state1",
+      "enemy_page1",
+      "enemy_x1",
+      "enemy_y1",
+      "enemy_dir1",
+      "cannon_timer1",
+      "enemy_flag2",
+      "enemy_id2",
+      "enemy_state2",
+      "enemy_page2",
+      "enemy_x2",
+      "enemy_y2",
+      "enemy_dir2",
+      "cannon_timer2",
+      "enemy_flag3",
+      "enemy_id3",
+      "enemy_state3",
+      "enemy_page3",
+      "enemy_x3",
+      "enemy_y3",
+      "enemy_dir3",
+      "cannon_timer3",
+      "enemy_flag4",
+      "enemy_id4",
+      "enemy_state4",
+      "enemy_page4",
+      "enemy_x4",
+      "enemy_y4",
+      "enemy_dir4",
+      "cannon_timer4",
+      "enemy_flag5",
+      "enemy_id5",
+      "enemy_state5",
+      "enemy_page5",
+      "enemy_x5",
+      "enemy_y5",
+      "enemy_dir5",
+      "cannon_timer5"
+    ],
+    "field_count": 105,
+    "rng_changes_every_observed_paused_step": true
+  },
+  "cycle_endpoint": {
+    "reference_frame": 12189,
+    "frame": 44956,
+    "elapsed_frames": 32767,
+    "shared_original_input_prefix_rows_verified": 12189,
+    "padded_parent_original_rows_verified": 17868,
+    "padded_parent_total_rows": 44960,
+    "rng_bytes": [
+      79,
+      101,
+      251,
+      48,
+      198,
+      167,
+      42
+    ],
+    "rng_hex": "4f65fb30c6a72a",
+    "all_logged_field_differences": {
+      "frame": [
+        "12189",
+        "44956"
+      ],
+      "pause": [
+        "0",
+        "1"
+      ]
+    },
+    "limitation": "Long-run FCEUX trace logs only frames44950..44960; intervening frozen frames were not recorded."
+  },
+  "source_model": {
+    "first_full_seven_byte_return": 32767,
+    "distinct_states": 32767,
+    "scope": "Observed reference state only; model does not replace emulator evidence.",
+    "recorded_per_byte_ROR_hook_snapshots_checked": 889
+  },
+  "native_runs": [
+    {
+      "status": "complete",
+      "started_at": "2026-11-26T00:57:29.164083+00:00",
+      "finished_at": "2026-11-26T00:57:29.728510+00:00",
+      "source": {
+        "commit": "bb4d88a36224ececeaa2e7becb3b17349def7f97",
+        "dirty": true
+      },
+      "hashes_sha256": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "20db7ef144a128d95b8f96590ea4259124776d72069d58b67f0dc04eb75cb1aa",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "family": "pause-pilot",
+      "explicit_entries": 4,
+      "branch_frame": 12209,
+      "end_frame": 12600,
+      "noop_ram_equal": true,
+      "restore_check": "passed in original runner log"
+    },
+    {
+      "status": "complete",
+      "started_at": "2026-11-26T00:57:53.176489+00:00",
+      "finished_at": "2026-11-26T00:57:58.509995+00:00",
+      "source": {
+        "commit": "95a252c301f4ab069405055948112cadf6e5ca69",
+        "dirty": false
+      },
+      "hashes_sha256": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "d33db2405cc85f5ecb8512b2dc39e4759de32f8635a78289c7f131333c94ba79",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "family": "pause-grid",
+      "explicit_entries": 257,
+      "branch_frame": 12079,
+      "end_frame": 12600,
+      "noop_ram_equal": true,
+      "restore_check": "passed in original runner log"
+    },
+    {
+      "status": "complete",
+      "started_at": "2026-11-26T01:01:09.571262+00:00",
+      "finished_at": "2026-11-26T01:01:13.962264+00:00",
+      "source": {
+        "commit": "9fe809dc30a497b5bc616fd3145d910195924a19",
+        "dirty": true
+      },
+      "hashes_sha256": {
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "movie": "085407bccfd611e4a105d1fb5ceac9d753f7900c442c4dc79f703b95eb22cd25",
+        "config": "313eeaf73e967ae3ce4e09515bfb6281aa03a51b2f7987007c59d24aebb8af3f",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+        "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+      },
+      "family": "pause-cycle",
+      "explicit_entries": 2,
+      "branch_frame": 12189,
+      "end_frame": 44960,
+      "noop_ram_equal": true,
+      "restore_check": "passed in original runner log"
+    }
+  ],
+  "native_measurements": [
+    {
+      "local_path": "local/experiments/E019/pause-pilot-effects",
+      "status": "complete",
+      "run_sha256": "0ad0040f9df172b9af1748ec9231a70bfd9fb7a28328851b793978ee9457fabd",
+      "worker_sha256": "d9bf487bce97a39f5db54fedf8e517ee3def2eac0951917737fbf437b7da55dd",
+      "driver_sha256": "993f16025fc4972bb095ca946626bb8c1bdcdb58a12cae856874a449e632d6cc",
+      "hashes": {
+        "effects.csv": "314176aaec7bb82796e71f76831b777bcb17cd568c67d62d9ac8b01905a28fc8",
+        "checkpoints.csv": "4bf1f14457155d75e939b980395501da9d5cdab3df36fa7144dad27e43a86fce"
+      },
+      "note": "Read-only replay of already-counted input entries; game-frame subtracts observed paused frames, not a timing score."
+    },
+    {
+      "local_path": "local/experiments/E019/pause-grid-effects",
+      "status": "complete",
+      "run_sha256": "871141a273ff0aa205cf2150a743fb1753efddf50361faa8ec07e031fe5e3a18",
+      "worker_sha256": "d9bf487bce97a39f5db54fedf8e517ee3def2eac0951917737fbf437b7da55dd",
+      "driver_sha256": "993f16025fc4972bb095ca946626bb8c1bdcdb58a12cae856874a449e632d6cc",
+      "hashes": {
+        "effects.csv": "69957e00aaa7d1026a58833f02db19f29d50284537b3ff19d57ca5581c3e1829",
+        "checkpoints.csv": "60a086231a5b5fa074aa45590b03e0ea84028be828fb2343dbb1022c9f93cc12"
+      },
+      "note": "Read-only replay of already-counted input entries; game-frame subtracts observed paused frames, not a timing score."
+    }
+  ],
+  "fceux_validations": [
+    {
+      "local_path": "local/experiments/E019/fceux-pause-001",
+      "status": "complete",
+      "movie": "/Users/andrewruba/code/smb1-tas/experiments/E019-code-inconsistencies/candidates/pause-52-earlier-game-shot.fm2",
+      "start_frame": 12185,
+      "end_frame": 12300,
+      "hashes": {
+        "movie": "7de07683b9dd0f7c7c8cebf2b4ec528fce9ed155ca4f196eb79f2e9ed8cff980",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "74b70603dd1eb2d4ed539a84e6b77cf7599556509b0194d33f7dc0f0f2e03e8e",
+        "driver": "6bc5e6adc9e0d784c978236e58914126a58c3d04721ce88078efd3d7505686cf"
+      },
+      "command": [
+        "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+        "--sound",
+        "0",
+        "--pal",
+        "0",
+        "--newppu",
+        "0",
+        "--no-config",
+        "1",
+        "--playmov",
+        "/Users/andrewruba/code/smb1-tas/experiments/E019-code-inconsistencies/candidates/pause-52-earlier-game-shot.fm2",
+        "--loadlua",
+        "/Users/andrewruba/code/smb1-tas/experiments/E019-code-inconsistencies/verification/trace.lua",
+        "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+      ],
+      "settings": {
+        "PAL": 0,
+        "NewPPU": 0
+      },
+      "trace_sha256": "c3717477501c6e3c1b6e488200c06244a69a07ce2a03be792bc641390a0bde11",
+      "internal_victory": null,
+      "hooks_sha256": "91f37c80c444a62498c2a74702f5346ea810792ec34816eb2c330327ecca8d71",
+      "screenshots_sha256": {
+        "frame-12300.png": "3a4ec1cc424fef5c45d19854eddb9392aefe9bd8badcffe0ee5b8e839d7da28e",
+        "frame-12185.png": "3b8eb57e412fb0b83a965daacdbf729a475c2aa047561d785a2c56b21c173917"
+      }
+    },
+    {
+      "local_path": "local/experiments/E019/fceux-pause-cycle-001",
+      "status": "complete",
+      "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E019/pause-cycle/candidates/p12190-d32767.fm2",
+      "start_frame": 44950,
+      "end_frame": 44960,
+      "hashes": {
+        "movie": "39d2c4ff9219ab01a0f85081086543c99a57f2bd191f7a41e084a825b5ddec15",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "74b70603dd1eb2d4ed539a84e6b77cf7599556509b0194d33f7dc0f0f2e03e8e",
+        "driver": "6bc5e6adc9e0d784c978236e58914126a58c3d04721ce88078efd3d7505686cf"
+      },
+      "command": [
+        "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+        "--sound",
+        "0",
+        "--pal",
+        "0",
+        "--newppu",
+        "0",
+        "--no-config",
+        "1",
+        "--playmov",
+        "/Users/andrewruba/code/smb1-tas/local/experiments/E019/pause-cycle/candidates/p12190-d32767.fm2",
+        "--loadlua",
+        "/Users/andrewruba/code/smb1-tas/experiments/E019-code-inconsistencies/verification/trace.lua",
+        "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+      ],
+      "settings": {
+        "PAL": 0,
+        "NewPPU": 0
+      },
+      "trace_sha256": "f1837913bcf32eea7c41d3c0dd797a12177dbb3eda82c889897f31646074a962",
+      "internal_victory": null,
+      "hooks_sha256": "76faf5ab0151709fe2dbdebcd41a1c99e9c13fa63819b619758ac4777c26a14c",
+      "screenshots_sha256": {
+        "frame-44960.png": "8ac16a60ffde2fcfbff3c38f3ea079ec843aeb551f4fbb78a41528816ac21532",
+        "frame-44950.png": "1eddf60b8972f38fcf5b6c79085149aad54bdf43a48176d12ae50e6ab2224faa"
+      }
+    }
+  ],
+  "source_artifact_sha256": {
+    "movies/reference/happylee-smb-warps-1715M.fm2": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+    "local/experiments/E019/pause-padded-parent.fm2": "085407bccfd611e4a105d1fb5ceac9d753f7900c442c4dc79f703b95eb22cd25",
+    "experiments/E019-code-inconsistencies/pause/generate.py": "d9fe34cbeb0db3ca32119c31774e00c591a3e4d0da7dff687c813d9da8932a7a",
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "local/experiments/E019/pause-pilot/run.json": "0ad0040f9df172b9af1748ec9231a70bfd9fb7a28328851b793978ee9457fabd",
+    "local/experiments/E019/pause-pilot/results.csv": "8d7665372e2d62801ec526bc99b125b235a96c1574fd439843dc6d1cbb086392",
+    "local/experiments/E019/pause-pilot/observations.csv": "72a97aed4f906b6691271ad2292ffef79684927d211d4d3eba7535dabf4767fd",
+    "local/experiments/E019/pause-pilot/runner.log": "3d997cdf7dfb20378346d2612671f91d8f21dce78e933d14c6ec3bba4891f9a3",
+    "local/experiments/E019/pause-grid/run.json": "871141a273ff0aa205cf2150a743fb1753efddf50361faa8ec07e031fe5e3a18",
+    "local/experiments/E019/pause-grid/results.csv": "c62497631a6e663153d1895621b0dacadab0b9983bba723e61b468a960a72156",
+    "local/experiments/E019/pause-grid/observations.csv": "4c55f394a02d78cf27ac435f94d8336639a29d934ce532a348f75487743d6cdb",
+    "local/experiments/E019/pause-grid/runner.log": "2e35b888eacd871ae080c1667b8b57b642ff85270d342a420bc55710c1b98d51",
+    "local/experiments/E019/pause-cycle/run.json": "9a7d30301af0388fffaae08526fd83a9fa80411044919472c66e539b813aec8f",
+    "local/experiments/E019/pause-cycle/results.csv": "8389b547c2077154208590a17c089b9dbb48112971ad6c1a5b2873fb0b8003fd",
+    "local/experiments/E019/pause-cycle/observations.csv": "ad7c0ce07ced1c083bceef75587d0bbdb02adb2948e42bb9efcdc26921b33322",
+    "local/experiments/E019/pause-cycle/runner.log": "372dda0f1ed41182bdbcf21d64ed6667001b61b73d1b773d0f9fadf6abbc83de",
+    "local/experiments/E019/pause-pilot-effects/measurement.json": "dffb4b7e592d2ef4750a965a5470fc7e8519e290826f0be87942f350558ca4e8",
+    "local/experiments/E019/pause-pilot-effects/effects.csv": "314176aaec7bb82796e71f76831b777bcb17cd568c67d62d9ac8b01905a28fc8",
+    "local/experiments/E019/pause-pilot-effects/checkpoints.csv": "4bf1f14457155d75e939b980395501da9d5cdab3df36fa7144dad27e43a86fce",
+    "local/experiments/E019/pause-pilot-effects/runner.log": "1a8befc8350f72648b243190b547bb74812c0c15847b16a1c039f0db6b5ccff2",
+    "local/experiments/E019/pause-grid-effects/measurement.json": "fbe78126786217fb66c6c68ba72b01cde902c17f3587963f985c1b8afd064e02",
+    "local/experiments/E019/pause-grid-effects/effects.csv": "69957e00aaa7d1026a58833f02db19f29d50284537b3ff19d57ca5581c3e1829",
+    "local/experiments/E019/pause-grid-effects/checkpoints.csv": "60a086231a5b5fa074aa45590b03e0ea84028be828fb2343dbb1022c9f93cc12",
+    "local/experiments/E019/pause-grid-effects/runner.log": "1a8befc8350f72648b243190b547bb74812c0c15847b16a1c039f0db6b5ccff2",
+    "local/experiments/E019/fceux-pause-001/validation.json": "e29c00453e4b2e1ec1bc80cf0eaaeeac2cd6163c97a9ae7538e4689a4f48eabf",
+    "local/experiments/E019/fceux-pause-001/trace.csv": "c3717477501c6e3c1b6e488200c06244a69a07ce2a03be792bc641390a0bde11",
+    "local/experiments/E019/fceux-pause-001/hooks.csv": "91f37c80c444a62498c2a74702f5346ea810792ec34816eb2c330327ecca8d71",
+    "local/experiments/E019/fceux-pause-001/complete.txt": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+    "local/experiments/E019/fceux-pause-cycle-001/validation.json": "ffbefe0ea1e5262e4a16f21e0d5d4b8cfb04ee462d60081e7f5032eba538c030",
+    "local/experiments/E019/fceux-pause-cycle-001/trace.csv": "f1837913bcf32eea7c41d3c0dd797a12177dbb3eda82c889897f31646074a962",
+    "local/experiments/E019/fceux-pause-cycle-001/hooks.csv": "76faf5ab0151709fe2dbdebcd41a1c99e9c13fa63819b619758ac4777c26a14c",
+    "local/experiments/E019/fceux-pause-cycle-001/complete.txt": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22"
+  }
+}

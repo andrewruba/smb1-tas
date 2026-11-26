@@ -1,0 +1,516 @@
+{
+  "status": "verified_bounded_gameplay_effects",
+  "successful_original_start_replays": 9,
+  "new_input_trial_entries": 0,
+  "game_memory_writes": false,
+  "full_run_improvement_claimed": false,
+  "runs": [
+    {
+      "run": "vine-page-002",
+      "local_output": "local/experiments/E019/fceux-vine-page-002",
+      "first_entry_or_auto_climb_in_window": null,
+      "first_correct_room_control_in_window": null,
+      "target": {
+        "world": "3",
+        "level": "1",
+        "mode": "1",
+        "task": "3",
+        "engine": "8",
+        "area_type": "1",
+        "area_pointer": "47",
+        "entrance_page": "0"
+      },
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E019/vine-touch-001/candidates/touch-p7499-j0.fm2",
+        "start_frame": 7498,
+        "end_frame": 7502,
+        "hashes": {
+          "movie": "4b9725eca59207802b5d614576370d5a101db59f787ab2a568c100029443a505",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "74b70603dd1eb2d4ed539a84e6b77cf7599556509b0194d33f7dc0f0f2e03e8e",
+          "driver": "6bc5e6adc9e0d784c978236e58914126a58c3d04721ce88078efd3d7505686cf"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/local/experiments/E019/vine-touch-001/candidates/touch-p7499-j0.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E019-code-inconsistencies/verification/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "921486a0cc095dc26fe544f9a8e83714b080c94ea0f6352bfeefcea10f1d2d27",
+        "internal_victory": null,
+        "hooks_sha256": "6bd9827979ed0fa89a236a8544f082c2263b2701d789808605813406743a4089",
+        "screenshots_sha256": {
+          "frame-7498.png": "1485b30408a1cbd5eb6028b2be1eb8f0ffc869fb5d105a0b4ea9abd40d7ac118",
+          "frame-7502.png": "5268dd5d3e69084cab33e268b559e3be9484f49479f1172036653700e9698ecb"
+        }
+      }
+    },
+    {
+      "run": "vine-high-001",
+      "local_output": "local/experiments/E019/fceux-vine-high-001",
+      "first_entry_or_auto_climb_in_window": 7497,
+      "first_correct_room_control_in_window": 7885,
+      "target": {
+        "world": "3",
+        "level": "1",
+        "mode": "1",
+        "task": "3",
+        "engine": "8",
+        "area_type": "1",
+        "area_pointer": "47",
+        "entrance_page": "0"
+      },
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E019/vine-touch-001/candidates/touch-p7478-j1.fm2",
+        "start_frame": 7496,
+        "end_frame": 7900,
+        "hashes": {
+          "movie": "e28efff0e07b0362575287a1cff34e00df86562cf9f7a883a3ca2772a9fd5902",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "74b70603dd1eb2d4ed539a84e6b77cf7599556509b0194d33f7dc0f0f2e03e8e",
+          "driver": "6bc5e6adc9e0d784c978236e58914126a58c3d04721ce88078efd3d7505686cf"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/local/experiments/E019/vine-touch-001/candidates/touch-p7478-j1.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E019-code-inconsistencies/verification/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "55bcd7d12af8d5687f8b45a9b07a7d87a7f5259c4a61a817918f4f463adeac38",
+        "internal_victory": null,
+        "hooks_sha256": "9a951f7fb495f8e9538b6104a969c4c212fdb13b138d84c12a97ee06d08364be",
+        "screenshots_sha256": {
+          "frame-7900.png": "c84a3bb14d7604d375d88c97dc9dcab08d56bc3872c56f1a2a8a985fcb9fd3e9",
+          "frame-7496.png": "4c393d80cd71c45f3fae6d1d45906d8dac69525967713375e5d73ff716a4c580"
+        }
+      }
+    },
+    {
+      "run": "vine-zero-001",
+      "local_output": "local/experiments/E019/fceux-vine-zero-001",
+      "first_entry_or_auto_climb_in_window": null,
+      "first_correct_room_control_in_window": null,
+      "target": {
+        "world": "3",
+        "level": "1",
+        "mode": "1",
+        "task": "3",
+        "engine": "8",
+        "area_type": "1",
+        "area_pointer": "47",
+        "entrance_page": "0"
+      },
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E019/vine-switch-001/candidates/switch-m03-h1.fm2",
+        "start_frame": 7499,
+        "end_frame": 7510,
+        "hashes": {
+          "movie": "ee52dbd0a947dee769d7b059563a4ea098865dc936c694ffc40ac766165136f7",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "74b70603dd1eb2d4ed539a84e6b77cf7599556509b0194d33f7dc0f0f2e03e8e",
+          "driver": "6bc5e6adc9e0d784c978236e58914126a58c3d04721ce88078efd3d7505686cf"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/local/experiments/E019/vine-switch-001/candidates/switch-m03-h1.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E019-code-inconsistencies/verification/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "f7c83ff55f3380113d08f8003c1959255a2357334e9da0eb06375dec33bc15c5",
+        "internal_victory": null,
+        "hooks_sha256": "793d64a97da890e66336623dc9a92e068da0a081f3576bb4787076b44e9131f6",
+        "screenshots_sha256": {
+          "frame-7510.png": "299605301763f4e1b6ccfe3d5d003395bff0df71ad65f03b4b0539894c52ba5c",
+          "frame-7499.png": "9fcf39857d2fd0ebddcabd73730b1888920bd54ed30acc19cd2266867453c0e0"
+        }
+      }
+    },
+    {
+      "run": "vine-zero-high-001",
+      "local_output": "local/experiments/E019/fceux-vine-zero-high-001",
+      "first_entry_or_auto_climb_in_window": 7522,
+      "first_correct_room_control_in_window": 7933,
+      "target": {
+        "world": "3",
+        "level": "1",
+        "mode": "1",
+        "task": "3",
+        "engine": "8",
+        "area_type": "1",
+        "area_pointer": "47",
+        "entrance_page": "0"
+      },
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E019/vine-highswitch-001/candidates/highswitch-p7522-RLnUnnnn.fm2",
+        "start_frame": 7521,
+        "end_frame": 7950,
+        "hashes": {
+          "movie": "7291959eb94b2d8617edcc0f99ef371375b6b44953af1dba399bc29de1af1e77",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "74b70603dd1eb2d4ed539a84e6b77cf7599556509b0194d33f7dc0f0f2e03e8e",
+          "driver": "6bc5e6adc9e0d784c978236e58914126a58c3d04721ce88078efd3d7505686cf"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/local/experiments/E019/vine-highswitch-001/candidates/highswitch-p7522-RLnUnnnn.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E019-code-inconsistencies/verification/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "2d754ff1987553c09cc53b24d5c00b7685e42725c29a937678e0028d9548605b",
+        "internal_victory": null,
+        "hooks_sha256": "4e12bc6d2789cff55077dd808da630c7bc299ce97edd3cb6a96bda5fd94d9b78",
+        "screenshots_sha256": {
+          "frame-7950.png": "aa850014dd0ced99902bdbac0367c4f44373503b8d6896373815f2990a66ea7c",
+          "frame-7521.png": "a6200cd9f50b565c8c72df9b4f3bbeddab27018f40fb082c2f86f820745b86da"
+        }
+      }
+    },
+    {
+      "run": "vine-up-control-001",
+      "local_output": "local/experiments/E019/fceux-vine-up-control-001",
+      "first_entry_or_auto_climb_in_window": 7522,
+      "first_correct_room_control_in_window": 7933,
+      "target": {
+        "world": "3",
+        "level": "1",
+        "mode": "1",
+        "task": "3",
+        "engine": "8",
+        "area_type": "1",
+        "area_pointer": "47",
+        "entrance_page": "0"
+      },
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E019/vine-highswitch-001/candidates/highswitch-p7522-nnnUnnnn.fm2",
+        "start_frame": 7521,
+        "end_frame": 7950,
+        "hashes": {
+          "movie": "ecb5622c9ca39b887d0b28a214b473072d6440d74899d783f5dabd08737dc2f2",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "74b70603dd1eb2d4ed539a84e6b77cf7599556509b0194d33f7dc0f0f2e03e8e",
+          "driver": "6bc5e6adc9e0d784c978236e58914126a58c3d04721ce88078efd3d7505686cf"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/local/experiments/E019/vine-highswitch-001/candidates/highswitch-p7522-nnnUnnnn.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E019-code-inconsistencies/verification/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "daca8440260d17db9388b1a29c7fa02978fb8bc8fad56669f64595e388bc296d",
+        "internal_victory": null,
+        "hooks_sha256": "a9274c1787107cdbe26df98cfdeb9c3c9c61adbe4917833db42cb930a76db487",
+        "screenshots_sha256": {
+          "frame-7950.png": "aa850014dd0ced99902bdbac0367c4f44373503b8d6896373815f2990a66ea7c",
+          "frame-7521.png": "a6200cd9f50b565c8c72df9b4f3bbeddab27018f40fb082c2f86f820745b86da"
+        }
+      }
+    },
+    {
+      "run": "vine-height-negative-001",
+      "local_output": "local/experiments/E019/fceux-vine-height-negative-001",
+      "first_entry_or_auto_climb_in_window": null,
+      "first_correct_room_control_in_window": null,
+      "target": {
+        "world": "3",
+        "level": "1",
+        "mode": "1",
+        "task": "3",
+        "engine": "8",
+        "area_type": "1",
+        "area_pointer": "47",
+        "entrance_page": "0"
+      },
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E019/vine-highswitch-001/candidates/highswitch-p7521-RLnUnnnn.fm2",
+        "start_frame": 7520,
+        "end_frame": 7560,
+        "hashes": {
+          "movie": "d32ca177483aa5c5308442d70410d301b7e853c2fe5b93d49412af708cbec882",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "74b70603dd1eb2d4ed539a84e6b77cf7599556509b0194d33f7dc0f0f2e03e8e",
+          "driver": "6bc5e6adc9e0d784c978236e58914126a58c3d04721ce88078efd3d7505686cf"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/local/experiments/E019/vine-highswitch-001/candidates/highswitch-p7521-RLnUnnnn.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E019-code-inconsistencies/verification/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "e062f709856c29d082a643490ff7e85022e30e671f33fc8c47030aec111551d0",
+        "internal_victory": null,
+        "hooks_sha256": "0fdc6f6bc2998f1879ca450ac64d8f29ed50eeac1b64bba66a9ccd4716a64063",
+        "screenshots_sha256": {
+          "frame-7560.png": "ce00f15b29fe1443fc2031c8c57441dc8ac14a7cce421d445ceb69f5e442af39",
+          "frame-7520.png": "0fbed9581c5f1dc91c56166cb2cc63cdcd06869e82aad2290649a208dc93a3d5"
+        }
+      }
+    },
+    {
+      "run": "underwater-early-four-001",
+      "local_output": "local/experiments/E019/fceux-underwater-early-four-001",
+      "first_entry_or_auto_climb_in_window": 17434,
+      "first_correct_room_control_in_window": 17608,
+      "target": {
+        "world": "7",
+        "level": "3",
+        "mode": "1",
+        "task": "3",
+        "engine": "8",
+        "area_type": "3",
+        "x_page": "16"
+      },
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E019-code-inconsistencies/underwater/candidates/early-four.fm2",
+        "start_frame": 17425,
+        "end_frame": 18000,
+        "hashes": {
+          "movie": "eed544d7e1ace4b475cd6206a33f3a6eb04dd0894d20c22f83fcb8278a89d5a5",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "74b70603dd1eb2d4ed539a84e6b77cf7599556509b0194d33f7dc0f0f2e03e8e",
+          "driver": "6bc5e6adc9e0d784c978236e58914126a58c3d04721ce88078efd3d7505686cf"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E019-code-inconsistencies/underwater/candidates/early-four.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E019-code-inconsistencies/verification/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "ae723ebe9765c750497b96eab98088e11844320e899b97d93804457b01c47310",
+        "internal_victory": null,
+        "hooks_sha256": "ff231383c7ceea694f29b913452ed4f55621a0a90e84d4926772f1157e5db47a",
+        "screenshots_sha256": {
+          "frame-18000.png": "96eadb40794f111955a64b4e5bed56df0be7383b7ae1cd2945cab657695a526c",
+          "frame-17425.png": "bbca807395b4ae1d90770130d1985580db67f35da38a92fda6ccfca87f9cb5cc"
+        }
+      }
+    },
+    {
+      "run": "underwater-early-one-001",
+      "local_output": "local/experiments/E019/fceux-underwater-early-one-001",
+      "first_entry_or_auto_climb_in_window": null,
+      "first_correct_room_control_in_window": null,
+      "target": {
+        "world": "7",
+        "level": "3",
+        "mode": "1",
+        "task": "3",
+        "engine": "8",
+        "area_type": "3",
+        "x_page": "16"
+      },
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E019-code-inconsistencies/underwater/candidates/early-one.fm2",
+        "start_frame": 17425,
+        "end_frame": 18000,
+        "hashes": {
+          "movie": "66c34e236eb223fa017b6c4fe940842cd1afbcc4f6164bd912681d4a6af0d73d",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "74b70603dd1eb2d4ed539a84e6b77cf7599556509b0194d33f7dc0f0f2e03e8e",
+          "driver": "6bc5e6adc9e0d784c978236e58914126a58c3d04721ce88078efd3d7505686cf"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E019-code-inconsistencies/underwater/candidates/early-one.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E019-code-inconsistencies/verification/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "6aede943ccfbc0b7b7da57f65e4ddc6d639ee816c3d0a3d58bbd3555e74b00c1",
+        "internal_victory": null,
+        "hooks_sha256": "6ae98f7a71a10ad51f8b2e3c42c44ce152264c54ce0aa3f3483bd3f7f92df152",
+        "screenshots_sha256": {
+          "frame-18000.png": "ab107e6253002b4ec9a82c3b3d79098b4aae65fe3fdb07c63e86f2fafd3358ec",
+          "frame-17425.png": "bbca807395b4ae1d90770130d1985580db67f35da38a92fda6ccfca87f9cb5cc"
+        }
+      }
+    },
+    {
+      "run": "underwater-late-eight-001",
+      "local_output": "local/experiments/E019/fceux-underwater-late-eight-001",
+      "first_entry_or_auto_climb_in_window": 17595,
+      "first_correct_room_control_in_window": 17769,
+      "target": {
+        "world": "7",
+        "level": "3",
+        "mode": "1",
+        "task": "3",
+        "engine": "8",
+        "area_type": "3",
+        "x_page": "16"
+      },
+      "validation": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E019-code-inconsistencies/underwater/candidates/late-eight.fm2",
+        "start_frame": 17585,
+        "end_frame": 18000,
+        "hashes": {
+          "movie": "e4f70fbdf51eb4006a02d37ad60be9f0a7213a92c49fa3b265c0340a58450b59",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "74b70603dd1eb2d4ed539a84e6b77cf7599556509b0194d33f7dc0f0f2e03e8e",
+          "driver": "6bc5e6adc9e0d784c978236e58914126a58c3d04721ce88078efd3d7505686cf"
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E019-code-inconsistencies/underwater/candidates/late-eight.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/experiments/E019-code-inconsistencies/verification/trace.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "trace_sha256": "4404b97a815d3303f27fe7b8661ed88a666a72b633f742927b34f625903b0f1c",
+        "internal_victory": null,
+        "hooks_sha256": "190c2a129bccfa1e07374ed193401d975f0cc58186fcab2a1638bbb8fde3b9b7",
+        "screenshots_sha256": {
+          "frame-18000.png": "3ab84134e8d44f887910ace15fc2abfdf589c011bb842c2804fee73fd2d7dbc4",
+          "frame-17585.png": "f8d5407f31096241f7d3b7f4efba6c6b795458e7e614060e48e931cfac91fe52"
+        }
+      }
+    }
+  ],
+  "failed_initial_launch": {
+    "local_output": "local/experiments/E019/fceux-vine-page-001",
+    "reason": "Sandbox could not initialize SDL display; rerun in fresh directory succeeded.",
+    "validation_sha256": "d96c53ed8ae6e167f45ddc74eea35a93a3254fb98a3d5be89c443340b5f4df04"
+  },
+  "limitations": "Selected trace/hook fields and bounded horizons; no whole-emulator equivalence, complete-run finish, or global glitch optimality claim. Pause verification is catalogued separately."
+}

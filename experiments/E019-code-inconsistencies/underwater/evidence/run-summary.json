@@ -1,0 +1,397 @@
+{
+  "status": "native_complete",
+  "arm_entry_cap": 512,
+  "explicit_entries": 12,
+  "modified_entries": 10,
+  "explicit_inherited_noops": 2,
+  "distinct_explicit_movie_hashes": 11,
+  "automatic_direct_baselines": 2,
+  "automatic_restoration_repeats": 2,
+  "read_only_original_start_native_replays": 5,
+  "fceux_validation": "Coordinated separately by root; not included here",
+  "runs": [
+    {
+      "local_output": "local/experiments/E019/underwater-17430-001",
+      "manifest": {
+        "status": "complete",
+        "started_at": "2026-11-26T01:01:44.674691+00:00",
+        "input_policy": "unrestricted_opposite_directions_allowed",
+        "hashes_sha256": {
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "movie": "e9d7b9b640b96354f4b6decbd4cb7c9cf7451a6d8f9bddf955295ee87bfd4fbe",
+          "config": "7101feb3c4b479876773f9560c02cf7500ebe7cebd589e7f8238d3995323a397",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+          "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+        },
+        "source": {
+          "commit": "a69c3100bd99ca5ec3f9adadbe9792ed0fa64f52",
+          "dirty": false
+        },
+        "config": {
+          "branch_frame": 17430,
+          "end_frame": 18000,
+          "target": {
+            "0x075f": 7,
+            "0x075c": 3,
+            "0x0770": 1,
+            "0x0772": 3,
+            "0x000e": 8,
+            "0x074e": 3,
+            "0x006d": 16
+          },
+          "trials": [
+            {
+              "id": "inherited-noop",
+              "edits": []
+            },
+            {
+              "id": "right-01-then-neutral",
+              "edits": [
+                {
+                  "frame": 17431,
+                  "length": 1,
+                  "buttons": "R......."
+                },
+                {
+                  "frame": 17432,
+                  "length": 437,
+                  "buttons": "........"
+                }
+              ]
+            },
+            {
+              "id": "right-02-then-neutral",
+              "edits": [
+                {
+                  "frame": 17431,
+                  "length": 2,
+                  "buttons": "R......."
+                },
+                {
+                  "frame": 17433,
+                  "length": 436,
+                  "buttons": "........"
+                }
+              ]
+            },
+            {
+              "id": "right-04-then-neutral",
+              "edits": [
+                {
+                  "frame": 17431,
+                  "length": 4,
+                  "buttons": "R......."
+                },
+                {
+                  "frame": 17435,
+                  "length": 434,
+                  "buttons": "........"
+                }
+              ]
+            },
+            {
+              "id": "right-08-then-neutral",
+              "edits": [
+                {
+                  "frame": 17431,
+                  "length": 8,
+                  "buttons": "R......."
+                },
+                {
+                  "frame": 17439,
+                  "length": 430,
+                  "buttons": "........"
+                }
+              ]
+            },
+            {
+              "id": "right-16-then-neutral",
+              "edits": [
+                {
+                  "frame": 17431,
+                  "length": 16,
+                  "buttons": "R......."
+                },
+                {
+                  "frame": 17447,
+                  "length": 422,
+                  "buttons": "........"
+                }
+              ]
+            }
+          ]
+        },
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E012-weird-code-effects/candidates/lr-stuck.fm2",
+        "rom": "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes",
+        "runner": "/Users/andrewruba/code/smb1-tas/external/nesl/build/nesl",
+        "note": "Uncalibrated headless observations and candidates, not verified timing improvements.",
+        "candidate_sha256": {
+          "inherited-noop.fm2": "e9d7b9b640b96354f4b6decbd4cb7c9cf7451a6d8f9bddf955295ee87bfd4fbe",
+          "right-01-then-neutral.fm2": "66c34e236eb223fa017b6c4fe940842cd1afbcc4f6164bd912681d4a6af0d73d",
+          "right-02-then-neutral.fm2": "31dcbde809404c4c654a79bb8599af523830985af0ee6d5f9da0e35dbd1fb3d9",
+          "right-04-then-neutral.fm2": "eed544d7e1ace4b475cd6206a33f3a6eb04dd0894d20c22f83fcb8278a89d5a5",
+          "right-08-then-neutral.fm2": "4ea51c2d86cff00c464c592c7e1501c7ee93cd573bf8f08cf4c6c41e9c6199fe",
+          "right-16-then-neutral.fm2": "a52c2f1bbb381bde313e6096253a1c7c96959aec16513a9ef61ea0f95b5ee275"
+        },
+        "finished_at": "2026-11-26T01:01:45.455183+00:00",
+        "wall_seconds": 0.754527
+      },
+      "results_sha256": "bd608151318d319a2fb026a832e527028ff4d5b382b4e240e0557378b1c8c596",
+      "runner_log_sha256": "df709f12087e743bb50e73566f2f32741fcc376912b4918032f54b56584cb410"
+    },
+    {
+      "local_output": "local/experiments/E019/underwater-17589-001",
+      "manifest": {
+        "status": "complete",
+        "started_at": "2026-11-26T01:01:42.960194+00:00",
+        "input_policy": "unrestricted_opposite_directions_allowed",
+        "hashes_sha256": {
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "movie": "e9d7b9b640b96354f4b6decbd4cb7c9cf7451a6d8f9bddf955295ee87bfd4fbe",
+          "config": "76bc8415efff6dac82c3b267f420d4d54741e76af2669c3fecfb2eca223633fc",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "driver": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+          "worker": "0cf9ec1de0c551d3f4eb83eac2e05a07ae383d69729355e2faf04955a8c9c1e5"
+        },
+        "source": {
+          "commit": "a69c3100bd99ca5ec3f9adadbe9792ed0fa64f52",
+          "dirty": false
+        },
+        "config": {
+          "branch_frame": 17589,
+          "end_frame": 18000,
+          "target": {
+            "0x075f": 7,
+            "0x075c": 3,
+            "0x0770": 1,
+            "0x0772": 3,
+            "0x000e": 8,
+            "0x074e": 3,
+            "0x006d": 16
+          },
+          "trials": [
+            {
+              "id": "inherited-noop",
+              "edits": []
+            },
+            {
+              "id": "right-01-then-neutral",
+              "edits": [
+                {
+                  "frame": 17590,
+                  "length": 1,
+                  "buttons": "R......."
+                },
+                {
+                  "frame": 17591,
+                  "length": 278,
+                  "buttons": "........"
+                }
+              ]
+            },
+            {
+              "id": "right-02-then-neutral",
+              "edits": [
+                {
+                  "frame": 17590,
+                  "length": 2,
+                  "buttons": "R......."
+                },
+                {
+                  "frame": 17592,
+                  "length": 277,
+                  "buttons": "........"
+                }
+              ]
+            },
+            {
+              "id": "right-04-then-neutral",
+              "edits": [
+                {
+                  "frame": 17590,
+                  "length": 4,
+                  "buttons": "R......."
+                },
+                {
+                  "frame": 17594,
+                  "length": 275,
+                  "buttons": "........"
+                }
+              ]
+            },
+            {
+              "id": "right-08-then-neutral",
+              "edits": [
+                {
+                  "frame": 17590,
+                  "length": 8,
+                  "buttons": "R......."
+                },
+                {
+                  "frame": 17598,
+                  "length": 271,
+                  "buttons": "........"
+                }
+              ]
+            },
+            {
+              "id": "right-16-then-neutral",
+              "edits": [
+                {
+                  "frame": 17590,
+                  "length": 16,
+                  "buttons": "R......."
+                },
+                {
+                  "frame": 17606,
+                  "length": 263,
+                  "buttons": "........"
+                }
+              ]
+            }
+          ]
+        },
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E012-weird-code-effects/candidates/lr-stuck.fm2",
+        "rom": "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes",
+        "runner": "/Users/andrewruba/code/smb1-tas/external/nesl/build/nesl",
+        "note": "Uncalibrated headless observations and candidates, not verified timing improvements.",
+        "candidate_sha256": {
+          "inherited-noop.fm2": "e9d7b9b640b96354f4b6decbd4cb7c9cf7451a6d8f9bddf955295ee87bfd4fbe",
+          "right-01-then-neutral.fm2": "cab0b14bba1ce22a60da453600090d22549f96fc2b40155ed2f941f5f761c168",
+          "right-02-then-neutral.fm2": "725fa5756eec43f67c872befd55b9b41acdfc691669749c0f2ed51913786a7d7",
+          "right-04-then-neutral.fm2": "e3a70ed640a123cb1962da055fb86c8cb1913518d273892c6b90f0c6fdc243ff",
+          "right-08-then-neutral.fm2": "e4f70fbdf51eb4006a02d37ad60be9f0a7213a92c49fa3b265c0340a58450b59",
+          "right-16-then-neutral.fm2": "34f62a1d784a5b7baecc111840bfefea1bd5874945aaab5fd8866545ac271047"
+        },
+        "finished_at": "2026-11-26T01:01:43.733526+00:00",
+        "wall_seconds": 0.747183
+      },
+      "results_sha256": "fc1252d9583df6978890bd7522ceec68143d6207c253ffc329f7010f83c57b65",
+      "runner_log_sha256": "406cd8191e7565ee9500b64873cf879a0ad76645f82d4e7399a64e9e444aa2ad"
+    }
+  ],
+  "selected_replays": [
+    {
+      "selection": "early-one",
+      "source_movie": "local/experiments/E019/underwater-17430-001/candidates/right-01-then-neutral.fm2",
+      "retained_movie": "candidates/early-one.fm2",
+      "local_output": "local/experiments/E019/underwater-trace-early-one-001",
+      "first_engine2": null,
+      "first_final_room_control": null,
+      "metadata": {
+        "status": "complete",
+        "movie_sha256": "66c34e236eb223fa017b6c4fe940842cd1afbcc4f6164bd912681d4a6af0d73d",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "e97f00659ea410f3a52824238ce35772ff404530702d5dda3f5fef95a4c6437c",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "a06493aa153ba5ebb298b84ee9f00f26d3b77151eb949574d63e72b9ce3302a6",
+        "start_frame": 17400,
+        "end_frame": 18000,
+        "source": {
+          "commit": "a69c3100bd99ca5ec3f9adadbe9792ed0fa64f52",
+          "dirty": false
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    },
+    {
+      "selection": "early-four",
+      "source_movie": "local/experiments/E019/underwater-17430-001/candidates/right-04-then-neutral.fm2",
+      "retained_movie": "candidates/early-four.fm2",
+      "local_output": "local/experiments/E019/underwater-trace-early-four-001",
+      "first_engine2": 17434,
+      "first_final_room_control": 17608,
+      "metadata": {
+        "status": "complete",
+        "movie_sha256": "eed544d7e1ace4b475cd6206a33f3a6eb04dd0894d20c22f83fcb8278a89d5a5",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "e97f00659ea410f3a52824238ce35772ff404530702d5dda3f5fef95a4c6437c",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "f2de9d5b50533a8afce504d556805e6d70a9f84eb529b0786d0680ebb5feb104",
+        "start_frame": 17400,
+        "end_frame": 18000,
+        "source": {
+          "commit": "a69c3100bd99ca5ec3f9adadbe9792ed0fa64f52",
+          "dirty": false
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    },
+    {
+      "selection": "late-four",
+      "source_movie": "local/experiments/E019/underwater-17589-001/candidates/right-04-then-neutral.fm2",
+      "retained_movie": "candidates/late-four.fm2",
+      "local_output": "local/experiments/E019/underwater-trace-late-four-001",
+      "first_engine2": 17596,
+      "first_final_room_control": 17770,
+      "metadata": {
+        "status": "complete",
+        "movie_sha256": "e3a70ed640a123cb1962da055fb86c8cb1913518d273892c6b90f0c6fdc243ff",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "e97f00659ea410f3a52824238ce35772ff404530702d5dda3f5fef95a4c6437c",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "6a7b5febe2da5e325ffedbe2d281cb13af8c684ef3ed71b875a99132f92b2687",
+        "start_frame": 17400,
+        "end_frame": 18000,
+        "source": {
+          "commit": "a69c3100bd99ca5ec3f9adadbe9792ed0fa64f52",
+          "dirty": false
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    },
+    {
+      "selection": "late-eight",
+      "source_movie": "local/experiments/E019/underwater-17589-001/candidates/right-08-then-neutral.fm2",
+      "retained_movie": "candidates/late-eight.fm2",
+      "local_output": "local/experiments/E019/underwater-trace-late-eight-001",
+      "first_engine2": 17595,
+      "first_final_room_control": 17769,
+      "metadata": {
+        "status": "complete",
+        "movie_sha256": "e4f70fbdf51eb4006a02d37ad60be9f0a7213a92c49fa3b265c0340a58450b59",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "e97f00659ea410f3a52824238ce35772ff404530702d5dda3f5fef95a4c6437c",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "06263c3b304ae1d88b0298e981a70ad48cb92e884085d45b19789c4f1b43fc1b",
+        "start_frame": 17400,
+        "end_frame": 18000,
+        "source": {
+          "commit": "a69c3100bd99ca5ec3f9adadbe9792ed0fa64f52",
+          "dirty": false
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    },
+    {
+      "selection": "parent",
+      "source_movie": "experiments/E012-weird-code-effects/candidates/lr-stuck.fm2",
+      "retained_movie": null,
+      "local_output": "local/experiments/E019/underwater-trace-parent-001",
+      "first_engine2": null,
+      "first_final_room_control": null,
+      "metadata": {
+        "status": "complete",
+        "movie_sha256": "e9d7b9b640b96354f4b6decbd4cb7c9cf7451a6d8f9bddf955295ee87bfd4fbe",
+        "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "script_sha256": "e97f00659ea410f3a52824238ce35772ff404530702d5dda3f5fef95a4c6437c",
+        "worker_sha256": "914ff61d0d157266d1aa795f41e4301b2073885f9c5ff23c30eeb53f5dccdd5b",
+        "trace_sha256": "d12d513bee050f0e70db018a7cf08e0a5dab6d748a04f62e4a8af10a42e23636",
+        "start_frame": 17400,
+        "end_frame": 18000,
+        "source": {
+          "commit": "a69c3100bd99ca5ec3f9adadbe9792ed0fa64f52",
+          "dirty": false
+        },
+        "note": "Headless after-frame observation; no RAM writes; not certified FCEUX timing."
+      }
+    }
+  ],
+  "limitations": "Native after-frame evidence; no collision instruction hooks, full-run finish or time gain claimed."
+}

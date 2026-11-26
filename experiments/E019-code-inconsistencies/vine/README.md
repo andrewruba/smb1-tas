@@ -1,5 +1,79 @@
 # E019 vine arm
 
+**Reproduced in pinned FCEUX from the original start: invalid facing values
+read outside the vine's two-entry placement tables.** Facing3 produces world
+X7423; facing0 produces X2954. Both snap to camera-left X951 on the next frame.
+At a high contact, automatic climbing survives the snap, letting Mario climb
+through empty air and reach the normal destination. No run improvement claimed.
+
+## Verified effect and its practical limit
+
+The ordinary direction encoding is Right1/Left2. Grounded LR can install3;
+climbing LR stores `3 XOR 3 = 0`. The attachment code uses `table-1,Y` without
+validating either value. These are specific input-reachable table reads, not
+arbitrary game-memory access.
+
+| Facing | X-adder byte / address | Page-adder byte / address | Position with camera-right page4 |
+| --- | --- | --- | --- |
+| 1 | `$f9` / `$de25` | `$ff` / `$de27` | X1017 |
+| 2 | `$07` / `$de26` | `$00` / `$de28` | X1031 |
+| 3 | `$ff` / `$de27` | `$18` / `$de29` | X7423 (page28, low255) |
+| 0 | `$8a` / `$de24`, TXA opcode | `$07` / `$de26` | X2954 (page11, low138) |
+
+The page rewrite requires block-buffer low address byte zero. The actual 4-2
+vine supplies pointer$0500. FCEUX's instruction hooks record that pointer,
+the invalid facing, table path and resulting coordinates. The low facing3
+contact changes X1033 to7423 inside frame7499, a6390-pixel coordinate jump.
+The camera remains951; its right page is4. On7500 the offscreen handler
+selects its **left** boundary and restores X951. Faraway scenery is not loaded.
+These coordinates are not thousands of pixels of useful traversal.
+
+For the facing0 route, neutral clears the side-switch timer, Left changes
+the normal attachment from facing2/X1031 to facing1/X1017, another neutral
+clears the timer, then LR changes facing to0. FCEUX confirms the page11/X138
+rewrite on7503 and the left-edge clamp on7504. The 64 gameplay-button masks
+at four hold lengths reproduce page11 in64 of256 modified switch entries.
+Longer holds in this family do not preserve the displaced page.
+
+`VineCollision` sets automatic climbing before placement when Y<32. This
+survives the next-frame horizontal clamp: the auto-climb routine forces Up
+even after Mario has left the physical vine. Original-start FCEUX verifies:
+
+| Candidate / control | Trigger | Following behavior | Correct warp-area control ready |
+| --- | --- | --- | ---: |
+| High facing3 | 7497, Y10, page28 | Climbs at camera-left X951 | 7885 |
+| High facing0 | 7522, Y31, page11 | Climbs at camera-left X951 | 7933 |
+| Ordinary Up control | 7522, Y31, X1017 | Climbs normally | 7933 |
+| Facing0 one input earlier | 7521, Y32, page11 | Clamps, then falls; no auto-climb through7560 | — |
+
+Thus high facing0 preserves the ordinary control's transition timing, with
+no gain. The high facing3 setup starts its climb earlier; it is a different
+jump setup, not evidence that the coordinate leap saves time. None is a full-run
+candidate. Native Up+Down controls use Up precedence; FCEUX validation covers
+the named Up cases, not every mask.
+
+## Evidence and bounded scope
+
+Nine native families contain1360 explicit entries, within the2048 arm cap.
+The first487 entries were already present when this work resumed;873 additional
+entries completed the setup and boundary tests. Each family checks full
+savestate restoration and repeated baseline. Explicit noops and automatic
+controls are kept distinct. Selected full movies and compact native evidence
+are under `candidates/` and `evidence/`; the provenance chain preserves all
+parent hashes. Full trial logs/movies remain ignored under local/experiments/E019.
+The experiment-local worker is used because the shared harness does not log
+vine tiles, attachment and page changes per frame; shared tooling is unchanged.
+
+Independent FCEUX manifests, compact instruction snapshots and checkpoints are
+in [verification evidence](../verification/evidence/summary.json). Six selected
+vine movies were replayed from original start: four manifestations, the ordinary
+Up control, and the Y32 negative control. These are re-observations, not new
+input-search entries. One initial sandbox launch could not initialize SDL's
+display and performed no successful verification; the fresh launch succeeded.
+No ROM/RAM writes, emulator modifications, full-run timing or novelty claims.
+
+## Original source plan and chronological trial definitions
+
 Source facts: 4-2's `$03,$85` object is at page4 column0, world X1024 Y80.
 Its collision-buffer base is `$0500`; therefore PutPlayerOnVine's low-byte-zero
 page rewrite is geometrically applicable. Underground 1-2 has no vine object.

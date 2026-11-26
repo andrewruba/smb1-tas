@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "E019",
   "title": "Controller-reachable inconsistencies in climbing, loading and paused RNG",
-  "status": "planned",
+  "status": "completed",
   "baseline_record": "R000",
   "created_at": "2026-11-25",
-  "summary": "Source audit and bounded reproduction of unusual gameplay states, followed by boundary tests. No time gain assumed.",
+  "summary": "1,635 input entries. FCEUX confirms vine facing3/0 rewrites to X7423/2954 followed by next-frame left-edge clamps; high contact keeps climbing through air but ties ordinary transition timing. Pause returns RNG after32767 real frames; underwater repair is19 late. No full-run gain; source audit retains untested fireball/collision/slot leads.",
   "record_ids": []
 }

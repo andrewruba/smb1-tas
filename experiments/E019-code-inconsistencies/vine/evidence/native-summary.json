@@ -1,0 +1,804 @@
+{
+  "status": "native_complete",
+  "arm_entry_cap": 2048,
+  "explicit_entries": 1360,
+  "modified_entries": 1351,
+  "explicit_inherited_noops": 9,
+  "distinct_explicit_movie_hashes": 1333,
+  "automatic_direct_baselines": 9,
+  "automatic_restoration_repeats": 9,
+  "native_screening_rows": 1369,
+  "native_checkpoint_rows": 62,
+  "counting_note": "A configured no-op counts as an explicit entry. Each family's direct and repeated baselines are additional controls. Shared movie hashes across families are deduplicated globally.",
+  "observed_page_threshold": "first_large_page and large_page_frames use player page >8; this is an observer diagnostic, not a destination or completion predicate",
+  "fceux_validation": "Coordinated separately by root; not included in this native catalog",
+  "limitations": "After-frame native observations. No instruction-hook evidence, calibrated finish, or time gain is claimed by this catalog. Area reset coordinates are not movement distances.",
+  "summarizer_sha256": "b0492587f2b41919ebd3ee1aa7de629af157b27eaf0d5ae62465337c9ce82db7",
+  "runs": [
+    {
+      "family": "observe",
+      "local_output": "local/experiments/E019/vine-observe-001",
+      "local_config": "local/experiments/E019/vine-observe.json",
+      "config_sha256": "3c6f7d94bd96781da67e3e8e5af3668a6179e8609f9e8d9b67863b35eb678793",
+      "manifest_sha256": "6506f7fefe6022b97fcfbfab1c8051c0d3fbd7b129847144c615d17e7de255d7",
+      "manifest": {
+        "status": "complete",
+        "explicit_trials": 1,
+        "automatic_controls": 2,
+        "branch_frame": 6980,
+        "end_frame": 7140,
+        "movie": "/Users/andrewruba/code/smb1-tas/movies/reference/happylee-smb-warps-1715M.fm2",
+        "hashes": {
+          "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "worker": "126a9a5eafcab2f2fb78464e66e5b44adafb002c379ed78af08bbd538c5fb1f2",
+          "driver": "6960ecf6c99dd31bf34919d06e5be03e5f9a509b39aa7f33debb4ad635d61a51",
+          "config": "3c6f7d94bd96781da67e3e8e5af3668a6179e8609f9e8d9b67863b35eb678793"
+        },
+        "git": {
+          "commit": "95a252c301f4ab069405055948112cadf6e5ca69",
+          "dirty": false
+        },
+        "results_sha256": "5a969bb4ee349f44ccb549ef565313903e41f3c208e57820f3340269dbae24a0",
+        "trace_sha256": "82361d50e003b21304d1f9455bd5063fbefcdd4b118180b0c65f7b595d68445a"
+      },
+      "job_sha256": "0411a2424d1f363f69aad335a090bfea4288979154da6afc94641e4ceb5fbd8e",
+      "completion_sha256": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+      "bounds": {
+        "intervention": "Explicit inherited no-op only"
+      },
+      "configured_masks": [],
+      "explicit_entries": 1,
+      "explicit_inherited_noops": 1,
+      "distinct_explicit_movie_hashes": 1,
+      "explicit_attachment_entries": 0,
+      "explicit_large_page_entries": 0,
+      "control_checks": {
+        "savestate_frame_and_full_ram_restore": "passed; asserted before every restored run by worker",
+        "automatic_repeated_baseline_final_ram": "passed; worker writes completion only after assertion",
+        "explicit_noop_final_ram_matches_direct_baseline": true,
+        "explicit_noop_movie_matches_parent": true
+      }
+    },
+    {
+      "family": "approach",
+      "local_output": "local/experiments/E019/vine-approach-001",
+      "local_config": "local/experiments/E019/vine-approach.json",
+      "config_sha256": "64188ea28eab92f012397fd4d78559cad074a0dbdeb6b113dced85bab259e0eb",
+      "manifest_sha256": "45833617849af77f759dfbdfdf351841383f85586727af31c0894ed3ed799e5d",
+      "manifest": {
+        "status": "complete",
+        "explicit_trials": 381,
+        "automatic_controls": 2,
+        "branch_frame": 7039,
+        "end_frame": 7190,
+        "movie": "/Users/andrewruba/code/smb1-tas/movies/reference/happylee-smb-warps-1715M.fm2",
+        "hashes": {
+          "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "worker": "126a9a5eafcab2f2fb78464e66e5b44adafb002c379ed78af08bbd538c5fb1f2",
+          "driver": "6960ecf6c99dd31bf34919d06e5be03e5f9a509b39aa7f33debb4ad635d61a51",
+          "config": "64188ea28eab92f012397fd4d78559cad074a0dbdeb6b113dced85bab259e0eb"
+        },
+        "git": {
+          "commit": "40d3693e1411c3bc893334cd41d0845ca74d19e0",
+          "dirty": true
+        },
+        "results_sha256": "4d984f1fceee7401f35899926f45fe9dfe88ea46f03448c2bbb75e71aa58b4d8",
+        "trace_sha256": "0b8340922f35d30ba278ee6b8f98551d16f1f37d3ec74140b275dc59cd8709d8"
+      },
+      "job_sha256": "c813a3a879c91b1d06d4efe9868404770a9f4cfedc5a007e93248a0b1ddbb8e2",
+      "completion_sha256": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+      "bounds": {
+        "left_brake_from_7040": [
+          20,
+          28,
+          36,
+          44,
+          52
+        ],
+        "jump_start": [
+          7072,
+          7076,
+          7080,
+          7084,
+          7088,
+          7092,
+          7096,
+          7100,
+          7104,
+          7108,
+          7112,
+          7116,
+          7120,
+          7124,
+          7128,
+          7132,
+          7136,
+          7140,
+          7144
+        ],
+        "jump_hold": [
+          8,
+          24
+        ],
+        "jump_direction": [
+          "L",
+          "R"
+        ]
+      },
+      "configured_masks": [
+        "........",
+        ".L......",
+        ".L.....A",
+        "R......A"
+      ],
+      "explicit_entries": 381,
+      "explicit_inherited_noops": 1,
+      "distinct_explicit_movie_hashes": 365,
+      "explicit_attachment_entries": 0,
+      "explicit_large_page_entries": 0,
+      "control_checks": {
+        "savestate_frame_and_full_ram_restore": "passed; asserted before every restored run by worker",
+        "automatic_repeated_baseline_final_ram": "passed; worker writes completion only after assertion",
+        "explicit_noop_final_ram_matches_direct_baseline": true,
+        "explicit_noop_movie_matches_parent": true
+      }
+    },
+    {
+      "family": "step",
+      "local_output": "local/experiments/E019/vine-step-001",
+      "local_config": "local/experiments/E019/vine-step.json",
+      "config_sha256": "3f3d8814b63e1cf95946172c067b707e202633d972ca4e1b817f1509c583018c",
+      "manifest_sha256": "f64710f42ce99eca703a00d720aa1fd92899e5d8c7f8f91dd4a73b25af9524b2",
+      "manifest": {
+        "status": "complete",
+        "explicit_trials": 105,
+        "automatic_controls": 2,
+        "branch_frame": 7190,
+        "end_frame": 7300,
+        "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E019/vine-approach-001/candidates/approach-b44-j7100-h24-L.fm2",
+        "hashes": {
+          "movie": "191fa5a812e498df181178156100a62e8497c32c2a49fbc3632d5f49b52f3a79",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "worker": "e6f426876ad6073045cdbf71cf7072ecaa56c81eba78fccad5d2bc39150d1606",
+          "driver": "6960ecf6c99dd31bf34919d06e5be03e5f9a509b39aa7f33debb4ad635d61a51",
+          "config": "3f3d8814b63e1cf95946172c067b707e202633d972ca4e1b817f1509c583018c"
+        },
+        "git": {
+          "commit": "a69c3100bd99ca5ec3f9adadbe9792ed0fa64f52",
+          "dirty": false
+        },
+        "results_sha256": "429c7fd80c81e67f3f0aa9e30b3f77087e2f8f348b57daaa6292e76a85c7c444",
+        "trace_sha256": "8fb6c73f42103d67b43c026927e294853cb7ebd15c68075a62695130263c8cf4"
+      },
+      "job_sha256": "e8ff17d9a35c6b43cf76745f2904fbec8f40e9f24e7c0d7860e615e2142813c1",
+      "completion_sha256": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+      "bounds": {
+        "jump_start": 7200,
+        "jump_hold": [
+          24,
+          40
+        ],
+        "left_delay": [
+          0,
+          3,
+          6,
+          9,
+          12,
+          15,
+          18,
+          21,
+          24,
+          27,
+          30,
+          33,
+          36
+        ],
+        "left_hold": [
+          4,
+          8,
+          12,
+          16
+        ]
+      },
+      "configured_masks": [
+        "........",
+        ".......A",
+        ".L......",
+        ".L.....A"
+      ],
+      "explicit_entries": 105,
+      "explicit_inherited_noops": 1,
+      "distinct_explicit_movie_hashes": 105,
+      "explicit_attachment_entries": 0,
+      "explicit_large_page_entries": 0,
+      "control_checks": {
+        "savestate_frame_and_full_ram_restore": "passed; asserted before every restored run by worker",
+        "automatic_repeated_baseline_final_ram": "passed; worker writes completion only after assertion",
+        "explicit_noop_final_ram_matches_direct_baseline": true,
+        "explicit_noop_movie_matches_parent": true
+      }
+    },
+    {
+      "family": "attach",
+      "local_output": "local/experiments/E019/vine-attach-001",
+      "local_config": "local/experiments/E019/vine-attach.json",
+      "config_sha256": "6bb13e37cc7b45c6bcffe235c4014f0025abbbe2d9b30e5b9eee0fe586bc2de8",
+      "manifest_sha256": "56fe5884ac0aba80d8395887722d68611740bb9de6a244ca9e18761f08b42393",
+      "manifest": {
+        "status": "complete",
+        "explicit_trials": 55,
+        "automatic_controls": 2,
+        "branch_frame": 7300,
+        "end_frame": 7460,
+        "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E019/vine-step-001/candidates/step-d18-l16-h40.fm2",
+        "hashes": {
+          "movie": "70356272fa35db47754d6bef7071ab19dc6629c93bd075392162f56da797954a",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "worker": "e6f426876ad6073045cdbf71cf7072ecaa56c81eba78fccad5d2bc39150d1606",
+          "driver": "6960ecf6c99dd31bf34919d06e5be03e5f9a509b39aa7f33debb4ad635d61a51",
+          "config": "6bb13e37cc7b45c6bcffe235c4014f0025abbbe2d9b30e5b9eee0fe586bc2de8"
+        },
+        "git": {
+          "commit": "e483a5e4d5106d268074ec516ba70f2ef8238647",
+          "dirty": true
+        },
+        "results_sha256": "748c6f93e497d973c46ec5445c6b9c60bf27691a1e8080a24b787e99aee66f84",
+        "trace_sha256": "3352df238a2f897a3991699400eaf71325b5914f56848fcc7e07cb61521c92ce"
+      },
+      "job_sha256": "f3975ee6f4ea3ea2e451019b767b22b22497982dbca55ac780848634e696e809",
+      "completion_sha256": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+      "bounds": {
+        "facing_pulse_frame": 7309,
+        "facing_pulse": [
+          "L",
+          "RL"
+        ],
+        "jump_start": 7310,
+        "left_hold": [
+          8,
+          12,
+          16,
+          20,
+          24,
+          28,
+          32,
+          36,
+          40
+        ],
+        "jump_hold": [
+          8,
+          24,
+          40
+        ]
+      },
+      "configured_masks": [
+        "........",
+        ".......A",
+        ".L......",
+        ".L.....A",
+        "RL......"
+      ],
+      "explicit_entries": 55,
+      "explicit_inherited_noops": 1,
+      "distinct_explicit_movie_hashes": 55,
+      "explicit_attachment_entries": 0,
+      "explicit_large_page_entries": 0,
+      "control_checks": {
+        "savestate_frame_and_full_ram_restore": "passed; asserted before every restored run by worker",
+        "automatic_repeated_baseline_final_ram": "passed; worker writes completion only after assertion",
+        "explicit_noop_final_ram_matches_direct_baseline": true,
+        "explicit_noop_movie_matches_parent": true
+      }
+    },
+    {
+      "family": "corner",
+      "local_output": "local/experiments/E019/vine-corner-001",
+      "local_config": "local/experiments/E019/vine-corner.json",
+      "config_sha256": "361de7499fb9bc24aa277792bdd910ca63141fd792d97538b0a79dd05e880577",
+      "manifest_sha256": "dafce1d2667ad465ae7db8913bfa1062e50830662265ae31af687eed7009bdbe",
+      "manifest": {
+        "status": "complete",
+        "explicit_trials": 321,
+        "automatic_controls": 2,
+        "branch_frame": 7300,
+        "end_frame": 7460,
+        "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E019/vine-step-001/candidates/step-d18-l16-h40.fm2",
+        "hashes": {
+          "movie": "70356272fa35db47754d6bef7071ab19dc6629c93bd075392162f56da797954a",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "worker": "e6f426876ad6073045cdbf71cf7072ecaa56c81eba78fccad5d2bc39150d1606",
+          "driver": "6960ecf6c99dd31bf34919d06e5be03e5f9a509b39aa7f33debb4ad635d61a51",
+          "config": "361de7499fb9bc24aa277792bdd910ca63141fd792d97538b0a79dd05e880577"
+        },
+        "git": {
+          "commit": "e7351cd1428b0fd590269a8420fb77962c88ea17",
+          "dirty": true
+        },
+        "results_sha256": "1d7c32eb26e5589b93980eff95b652fc7d7ccc27f4d5a71e1f6553e09b951ce6",
+        "trace_sha256": "c29ac22a792970792fd50869b8d1c2ea622258a00ec3ac2e75cc178bf3defc5a"
+      },
+      "job_sha256": "3be28a7ae230d15b034f3a8dc8dd5a3bd49f748005bb459ce4afd9f4f8e19dfd",
+      "completion_sha256": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+      "bounds": {
+        "left_start": 7301,
+        "jump_start": [
+          7305,
+          7306,
+          7307,
+          7308,
+          7309,
+          7310,
+          7311,
+          7312,
+          7313,
+          7314,
+          7315,
+          7316,
+          7317,
+          7318,
+          7319,
+          7320,
+          7321,
+          7322,
+          7323,
+          7324
+        ],
+        "prejump_facing": [
+          "L",
+          "RL"
+        ],
+        "postjump_left_hold": [
+          8,
+          16,
+          24,
+          40
+        ],
+        "jump_hold": [
+          24,
+          40
+        ]
+      },
+      "configured_masks": [
+        "........",
+        ".......A",
+        ".L......",
+        ".L.....A",
+        "RL......"
+      ],
+      "explicit_entries": 321,
+      "explicit_inherited_noops": 1,
+      "distinct_explicit_movie_hashes": 321,
+      "explicit_attachment_entries": 0,
+      "explicit_large_page_entries": 0,
+      "control_checks": {
+        "savestate_frame_and_full_ram_restore": "passed; asserted before every restored run by worker",
+        "automatic_repeated_baseline_final_ram": "passed; worker writes completion only after assertion",
+        "explicit_noop_final_ram_matches_direct_baseline": true,
+        "explicit_noop_movie_matches_parent": true
+      }
+    },
+    {
+      "family": "roof",
+      "local_output": "local/experiments/E019/vine-roof-001",
+      "local_config": "local/experiments/E019/vine-roof.json",
+      "config_sha256": "8077225ea5f6ce4aee04d82a0a7e9fa2be8113947966c392b76cf000d2abd2ae",
+      "manifest_sha256": "3b94c30c8542848714a00dc3a3137abbc437a95dfa70ca56e9c271b4d345535d",
+      "manifest": {
+        "status": "complete",
+        "explicit_trials": 129,
+        "automatic_controls": 2,
+        "branch_frame": 7300,
+        "end_frame": 7460,
+        "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E019/vine-step-001/candidates/step-d18-l16-h40.fm2",
+        "hashes": {
+          "movie": "70356272fa35db47754d6bef7071ab19dc6629c93bd075392162f56da797954a",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "worker": "e6f426876ad6073045cdbf71cf7072ecaa56c81eba78fccad5d2bc39150d1606",
+          "driver": "6960ecf6c99dd31bf34919d06e5be03e5f9a509b39aa7f33debb4ad635d61a51",
+          "config": "8077225ea5f6ce4aee04d82a0a7e9fa2be8113947966c392b76cf000d2abd2ae"
+        },
+        "git": {
+          "commit": "bb4e57453a495b437a30a8c98a99aa571c2baec9",
+          "dirty": true
+        },
+        "results_sha256": "d797d2d91c5f289d25d18dbfea4b5513cc11babacb1e5da2a7ca6dbe78ef2f5f",
+        "trace_sha256": "903b79781c6899982c3f15b62ad5825f0fc8155d80a44c4968afceb32729fd9d"
+      },
+      "job_sha256": "778e8129e42fc938b93da8d80826a9b444df4f74225f8e76f4a9225fd5f1c615",
+      "completion_sha256": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+      "bounds": {
+        "right_start": 7301,
+        "jump_start": [
+          7305,
+          7306,
+          7307,
+          7308,
+          7309,
+          7310,
+          7311,
+          7312,
+          7313,
+          7314,
+          7315,
+          7316,
+          7317,
+          7318,
+          7319,
+          7320
+        ],
+        "right_after_jump": [
+          8,
+          16,
+          24,
+          32
+        ],
+        "left_reversal_hold": 20,
+        "jump_hold": [
+          24,
+          40
+        ]
+      },
+      "configured_masks": [
+        "........",
+        ".......A",
+        ".L......",
+        ".L.....A",
+        "R.......",
+        "R......A"
+      ],
+      "explicit_entries": 129,
+      "explicit_inherited_noops": 1,
+      "distinct_explicit_movie_hashes": 129,
+      "explicit_attachment_entries": 0,
+      "explicit_large_page_entries": 0,
+      "control_checks": {
+        "savestate_frame_and_full_ram_restore": "passed; asserted before every restored run by worker",
+        "automatic_repeated_baseline_final_ram": "passed; worker writes completion only after assertion",
+        "explicit_noop_final_ram_matches_direct_baseline": true,
+        "explicit_noop_movie_matches_parent": true
+      }
+    },
+    {
+      "family": "touch",
+      "local_output": "local/experiments/E019/vine-touch-001",
+      "local_config": "local/experiments/E019/vine-touch.json",
+      "config_sha256": "f19c888916a88e7008671fe2cbf7b44bf2cd61d04c18dfac5c7160e143ff4fee",
+      "manifest_sha256": "9130534d384b22e157ffe6a3a5bac703f2308919f2ab9edb5e90f308c691a8aa",
+      "manifest": {
+        "status": "complete",
+        "explicit_trials": 66,
+        "automatic_controls": 2,
+        "branch_frame": 7460,
+        "end_frame": 7560,
+        "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E019/vine-roof-001/candidates/roof-j7309-d8-h40.fm2",
+        "hashes": {
+          "movie": "6f8529080c899a9838fdf7d1f624cde50885a6e48016cc9fb80c094c4963e632",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "worker": "e6f426876ad6073045cdbf71cf7072ecaa56c81eba78fccad5d2bc39150d1606",
+          "driver": "6960ecf6c99dd31bf34919d06e5be03e5f9a509b39aa7f33debb4ad635d61a51",
+          "config": "f19c888916a88e7008671fe2cbf7b44bf2cd61d04c18dfac5c7160e143ff4fee"
+        },
+        "git": {
+          "commit": "dc2d5e6c2d90a11e59ce39810a6da6acbf049690",
+          "dirty": true
+        },
+        "results_sha256": "97b87ebc1bf0e5da55897ea18136a6626b8874cef9248153bb3f5bce257612b9",
+        "trace_sha256": "1741f8b57e5f92a3b0735c1058f8af734494ca1efe008ef34c1c16a41aba3d0c"
+      },
+      "job_sha256": "9687045a47004e50d7a1ec74ed87932383c3879c13be0a0e95f1e6038988a6ba",
+      "completion_sha256": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+      "bounds": {
+        "left_start": 7461,
+        "ordinary_left_control": true,
+        "RL_pulse": [
+          7470,
+          7471,
+          7472,
+          7473,
+          7474,
+          7475,
+          7476,
+          7477,
+          7478,
+          7479,
+          7480,
+          7481,
+          7482,
+          7483,
+          7484,
+          7485,
+          7486,
+          7487,
+          7488,
+          7489,
+          7490,
+          7491,
+          7492,
+          7493,
+          7494,
+          7495,
+          7496,
+          7497,
+          7498,
+          7499,
+          7500,
+          7501
+        ],
+        "following_A_hold": [
+          0,
+          8
+        ]
+      },
+      "configured_masks": [
+        ".L......",
+        ".L.....A",
+        "RL......"
+      ],
+      "explicit_entries": 66,
+      "explicit_inherited_noops": 1,
+      "distinct_explicit_movie_hashes": 66,
+      "explicit_attachment_entries": 65,
+      "explicit_large_page_entries": 31,
+      "control_checks": {
+        "savestate_frame_and_full_ram_restore": "passed; asserted before every restored run by worker",
+        "automatic_repeated_baseline_final_ram": "passed; worker writes completion only after assertion",
+        "explicit_noop_final_ram_matches_direct_baseline": true,
+        "explicit_noop_movie_matches_parent": true
+      }
+    },
+    {
+      "family": "switch",
+      "local_output": "local/experiments/E019/vine-switch-001",
+      "local_config": "local/experiments/E019/vine-switch.json",
+      "config_sha256": "67c324ea474a8d4b469c8947950580ba82432d9b22c8a38788699ebe23214722",
+      "manifest_sha256": "cb4a548289e9529632c2b4378ea0562b016626c8975cfbd333b5c652cb5901da",
+      "manifest": {
+        "status": "complete",
+        "explicit_trials": 257,
+        "automatic_controls": 2,
+        "branch_frame": 7499,
+        "end_frame": 7700,
+        "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E019/vine-touch-001/candidates/touch-left.fm2",
+        "hashes": {
+          "movie": "0c212006a6748d91eb1959b5f5608f3e1d8ed054bb00f38b889f85b1eda7bf5a",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "worker": "e6f426876ad6073045cdbf71cf7072ecaa56c81eba78fccad5d2bc39150d1606",
+          "driver": "6960ecf6c99dd31bf34919d06e5be03e5f9a509b39aa7f33debb4ad635d61a51",
+          "config": "67c324ea474a8d4b469c8947950580ba82432d9b22c8a38788699ebe23214722"
+        },
+        "git": {
+          "commit": "55e98cb2654be07262b89be004233061d956fd08",
+          "dirty": true
+        },
+        "results_sha256": "126694f4eb40525285a5a4c65c8ec3c3932ce5d73938761e8bd89075d1438c26",
+        "trace_sha256": "1e45cc7fa2b51af654a7c075d0507255a03f23d15e087332a6d1288abbc36356"
+      },
+      "job_sha256": "54f9c7b88165317fe693a7cbbb29027dac7ca29c3047e45589973218e667cc3f",
+      "completion_sha256": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+      "bounds": {
+        "preparation": "Neutral7500, Left7501, neutral7502",
+        "mask_bits": "0..63 encode R,L,D,U,B,A; Start/Select released",
+        "mask_start": 7503,
+        "mask_holds": [
+          1,
+          2,
+          8,
+          32
+        ],
+        "continuation": "Neutral through7700"
+      },
+      "configured_masks": [
+        "........",
+        ".......A",
+        "......B.",
+        "......BA",
+        "...U....",
+        "...U...A",
+        "...U..B.",
+        "...U..BA",
+        "..D.....",
+        "..D....A",
+        "..D...B.",
+        "..D...BA",
+        "..DU....",
+        "..DU...A",
+        "..DU..B.",
+        "..DU..BA",
+        ".L......",
+        ".L.....A",
+        ".L....B.",
+        ".L....BA",
+        ".L.U....",
+        ".L.U...A",
+        ".L.U..B.",
+        ".L.U..BA",
+        ".LD.....",
+        ".LD....A",
+        ".LD...B.",
+        ".LD...BA",
+        ".LDU....",
+        ".LDU...A",
+        ".LDU..B.",
+        ".LDU..BA",
+        "R.......",
+        "R......A",
+        "R.....B.",
+        "R.....BA",
+        "R..U....",
+        "R..U...A",
+        "R..U..B.",
+        "R..U..BA",
+        "R.D.....",
+        "R.D....A",
+        "R.D...B.",
+        "R.D...BA",
+        "R.DU....",
+        "R.DU...A",
+        "R.DU..B.",
+        "R.DU..BA",
+        "RL......",
+        "RL.....A",
+        "RL....B.",
+        "RL....BA",
+        "RL.U....",
+        "RL.U...A",
+        "RL.U..B.",
+        "RL.U..BA",
+        "RLD.....",
+        "RLD....A",
+        "RLD...B.",
+        "RLD...BA",
+        "RLDU....",
+        "RLDU...A",
+        "RLDU..B.",
+        "RLDU..BA"
+      ],
+      "explicit_entries": 257,
+      "explicit_inherited_noops": 1,
+      "distinct_explicit_movie_hashes": 254,
+      "explicit_attachment_entries": 257,
+      "explicit_large_page_entries": 64,
+      "control_checks": {
+        "savestate_frame_and_full_ram_restore": "passed; asserted before every restored run by worker",
+        "automatic_repeated_baseline_final_ram": "passed; worker writes completion only after assertion",
+        "explicit_noop_final_ram_matches_direct_baseline": true,
+        "explicit_noop_movie_matches_parent": true
+      }
+    },
+    {
+      "family": "highswitch",
+      "local_output": "local/experiments/E019/vine-highswitch-001",
+      "local_config": "local/experiments/E019/vine-highswitch.json",
+      "config_sha256": "1adabe15a7f2a67139d58eb7c36c535fe253d655fb89067ab1ba788ba6b49fd0",
+      "manifest_sha256": "f730b9ec5d474d2332c5db08c89e61a6a9e860bc2baa29c0850c669ee32d6558",
+      "manifest": {
+        "status": "complete",
+        "explicit_trials": 45,
+        "automatic_controls": 2,
+        "branch_frame": 7499,
+        "end_frame": 7900,
+        "movie": "/Users/andrewruba/code/smb1-tas/local/experiments/E019/vine-touch-001/candidates/touch-left.fm2",
+        "hashes": {
+          "movie": "0c212006a6748d91eb1959b5f5608f3e1d8ed054bb00f38b889f85b1eda7bf5a",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+          "worker": "e6f426876ad6073045cdbf71cf7072ecaa56c81eba78fccad5d2bc39150d1606",
+          "driver": "6960ecf6c99dd31bf34919d06e5be03e5f9a509b39aa7f33debb4ad635d61a51",
+          "config": "1adabe15a7f2a67139d58eb7c36c535fe253d655fb89067ab1ba788ba6b49fd0"
+        },
+        "git": {
+          "commit": "b12243ee8cfa0386b552bf34560ba37471e0ffdb",
+          "dirty": true
+        },
+        "results_sha256": "7a58129c0ca6130210d03f69cc291394c784962a3ff4e5cb2a1455cf5f40410f",
+        "trace_sha256": "dec7597d2fdf63dbb0ae1b46b7b32a6f72ef0cc544cf160b8262e662fd7300d5"
+      },
+      "job_sha256": "87f228e9a486227a8dab46d0db881a3780e63616a0b4d46f6d31f2f210392944",
+      "completion_sha256": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+      "bounds": {
+        "preparation": "Neutral7500, Left7501, neutral7502; Up7503 until pulse",
+        "pulse_frame": [
+          7515,
+          7516,
+          7517,
+          7518,
+          7519,
+          7520,
+          7521,
+          7522,
+          7523,
+          7524,
+          7525
+        ],
+        "pulse_masks": [
+          "...U....",
+          "..D.....",
+          "RL.U....",
+          "RLDU...."
+        ],
+        "continuation": "Neutral after one-frame pulse through7900"
+      },
+      "configured_masks": [
+        "........",
+        "...U....",
+        "..D.....",
+        ".L......",
+        "RL.U....",
+        "RLDU...."
+      ],
+      "explicit_entries": 45,
+      "explicit_inherited_noops": 1,
+      "distinct_explicit_movie_hashes": 45,
+      "explicit_attachment_entries": 45,
+      "explicit_large_page_entries": 16,
+      "control_checks": {
+        "savestate_frame_and_full_ram_restore": "passed; asserted before every restored run by worker",
+        "automatic_repeated_baseline_final_ram": "passed; worker writes completion only after assertion",
+        "explicit_noop_final_ram_matches_direct_baseline": true,
+        "explicit_noop_movie_matches_parent": true
+      }
+    }
+  ],
+  "selected_movies": [
+    {
+      "selection": "ordinary-left",
+      "family": "touch",
+      "trial": "touch-left",
+      "source_movie": "local/experiments/E019/vine-touch-001/candidates/touch-left.fm2",
+      "retained_movie": "experiments/E019-code-inconsistencies/vine/candidates/ordinary-left.fm2",
+      "movie_sha256": "0c212006a6748d91eb1959b5f5608f3e1d8ed054bb00f38b889f85b1eda7bf5a",
+      "input_rows": 17868,
+      "full_original_start_movie": true
+    },
+    {
+      "selection": "facing3-low",
+      "family": "touch",
+      "trial": "touch-p7499-j0",
+      "source_movie": "local/experiments/E019/vine-touch-001/candidates/touch-p7499-j0.fm2",
+      "retained_movie": "experiments/E019-code-inconsistencies/vine/candidates/facing3-low.fm2",
+      "movie_sha256": "4b9725eca59207802b5d614576370d5a101db59f787ab2a568c100029443a505",
+      "input_rows": 17868,
+      "full_original_start_movie": true
+    },
+    {
+      "selection": "facing3-high",
+      "family": "touch",
+      "trial": "touch-p7478-j1",
+      "source_movie": "local/experiments/E019/vine-touch-001/candidates/touch-p7478-j1.fm2",
+      "retained_movie": "experiments/E019-code-inconsistencies/vine/candidates/facing3-high.fm2",
+      "movie_sha256": "e28efff0e07b0362575287a1cff34e00df86562cf9f7a883a3ca2772a9fd5902",
+      "input_rows": 17868,
+      "full_original_start_movie": true
+    },
+    {
+      "selection": "facing0-low",
+      "family": "switch",
+      "trial": "switch-m03-h1",
+      "source_movie": "local/experiments/E019/vine-switch-001/candidates/switch-m03-h1.fm2",
+      "retained_movie": "experiments/E019-code-inconsistencies/vine/candidates/facing0-low.fm2",
+      "movie_sha256": "ee52dbd0a947dee769d7b059563a4ea098865dc936c694ffc40ac766165136f7",
+      "input_rows": 17868,
+      "full_original_start_movie": true
+    },
+    {
+      "selection": "facing0-high",
+      "family": "highswitch",
+      "trial": "highswitch-p7522-RLnUnnnn",
+      "source_movie": "local/experiments/E019/vine-highswitch-001/candidates/highswitch-p7522-RLnUnnnn.fm2",
+      "retained_movie": "experiments/E019-code-inconsistencies/vine/candidates/facing0-high.fm2",
+      "movie_sha256": "7291959eb94b2d8617edcc0f99ef371375b6b44953af1dba399bc29de1af1e77",
+      "input_rows": 17868,
+      "full_original_start_movie": true
+    }
+  ]
+}
