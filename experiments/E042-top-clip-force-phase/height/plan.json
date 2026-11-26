@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "id": "E042",
+  "arm": "height",
+  "status": "defined_not_run",
+  "baseline_record": "R000",
+  "parent_movie": "experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-retimed.fm2",
+  "parent_sha256": "d813704d3a11cb7390bf602802cd8e031aa4c0f646188796a4c1d7f54eb1215d",
+  "branch_frame": 6758,
+  "end_frame": 6843,
+  "explicit_entries": 8,
+  "maximum_explicit_entries": 8,
+  "conditional_entries": 0,
+  "automatic_harness_controls": 2,
+  "automatic_observer_controls": 2,
+  "k_values": [
+    5,
+    6
+  ],
+  "launches": [
+    "inherited-control",
+    "j6773-h11",
+    "j6773-h12",
+    "j6773-h13"
+  ],
+  "phase_operation": "Remove only Right6759..6758+k, preserving all other bits.",
+  "launch_operation": {
+    "prep_left": 6772,
+    "direction_neutral_jump": [
+      6773,
+      6774
+    ],
+    "left_train": [
+      6775,
+      6776,
+      6777,
+      6778,
+      6779,
+      6780,
+      6781,
+      6782
+    ],
+    "right_resumes": 6783,
+    "a_start": 6773,
+    "a_holds": [
+      11,
+      12,
+      13
+    ],
+    "allowed_bit_changes": [
+      "Left",
+      "Right",
+      "A"
+    ],
+    "allowed_launch_frames": [
+      6772,
+      6785
+    ]
+  },
+  "inherited_later_inputs": {
+    "left_tap": [
+      6791,
+      6792
+    ],
+    "exit_jump": 6799,
+    "recovery_left": 6817,
+    "recovery_jump": 6818
+  },
+  "predictions": {
+    "status": "source_arithmetic_unmeasured",
+    "force_before_6772": {
+      "k5": 216,
+      "k6": 244
+    },
+    "prep_friction": 208,
+    "after_prep_raw": 40,
+    "after_prep_force": {
+      "k5": 8,
+      "k6": 36
+    },
+    "same_vertical_category": true,
+    "free_flight_y_at_6787": {
+      "h11": 119,
+      "h12": 118,
+      "h13": 117
+    },
+    "first_nonnegative_vertical_speed": {
+      "h11": {
+        "frame": 6789,
+        "y": 118
+      },
+      "h12": {
+        "frame": 6790,
+        "y": 116
+      },
+      "h13": {
+        "frame": 6791,
+        "y": 113
+      }
+    },
+    "fixed_j6774_hold_only_limit": {
+      "holds": [
+        12,
+        13,
+        14
+      ],
+      "y_at_6787": 120,
+      "upper_side_probe_y": 128,
+      "trial_allocation": 0
+    },
+    "scope": "Vertical positions assume no earlier collision changes; actual contact and landing are observation gates. No usefulness or timing is presumed."
+  },
+  "gates": {
+    "first": "Avoid the observed6787 side reset while preserving the new approach; upper side probe needsY<=119 or integerX<467.",
+    "then": "Observe first reset, side/foot correction, speed/force/moving direction, first grounded frame and height; hold13 may reach the foot-nibble landing path atY113.",
+    "endpoint": {
+      "frame": 6843,
+      "reference": "E017",
+      "x": 558.9375,
+      "camera": 426,
+      "separation": 132.9375,
+      "speed": 40,
+      "y": 112,
+      "state": 0
+    },
+    "retention": "Retain every fractional Pareto improvement in comparable viable geometry and new useful grounded/contact states even if the inherited tap/exit fails. Any repair requires a new committed finite definition."
+  },
+  "observer": {
+    "worker": "experiments/E026-collision-discovery/observe.lua",
+    "fields": 51,
+    "historical_samples": 255,
+    "historical_fields": 51,
+    "historical_values": 13005,
+    "terminal_ram_pairs": 9,
+    "policy": "Exact completed job, unchanged horizon, full native savestate restoration, repeated baseline trace/RAM controls; no new inputs."
+  },
+  "stop": "Eight entries and unchanged observations only. No later Left timing, exit timing, recovery hop, different prefix or longer horizon included.",
+  "later_objective": {
+    "correct_warp_before": 7238,
+    "eight_one_ready_before": 7933,
+    "displayed_finish_before": 17868
+  },
+  "ownership": "Only height/ files; root owns git/global/FCEUX, water author owns top-level E042 and ledge/."
+}

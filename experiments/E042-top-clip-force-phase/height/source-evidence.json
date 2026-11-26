@@ -1,0 +1,22 @@
+{
+  "kind": "Completed E042 pilot evidence; no earlier-launch trials",
+  "source_commit": "623ffb12d1b24b365e08a32dd4dc7fdb8b536fab",
+  "source_dirty": false,
+  "files_sha256": {
+    "local/experiments/E042/pilot-001/run.json": "d287f8572860062eaf31b6bc4b00e9aa20060c87891854f109019ae27d455cdd",
+    "local/experiments/E042/pilot-observed-001/observation.json": "e188b8d4f6672867078ae0c6830c895be26562c24a6e2d36fc6a4b03f9a03667",
+    "local/experiments/E042/pilot-observed-001/checkpoints.csv": "19669b15fe18c45226db0a3ffd4d94350cf0325811f915c6af58da4336a89c8f"
+  },
+  "control_extract": {
+    "first": 6759,
+    "last": 6843,
+    "source_trials": {
+      "k0": "baseline",
+      "k5": "k5-control",
+      "k6": "k6-control"
+    },
+    "samples": 255,
+    "fields": 51
+  },
+  "qualification": "Controls are existing native observations through6843. The complete pilot histories were evaluated through8000; this arm replays exactly their shorter prefixes for controls. Changed launch predictions remain unmeasured."
+}

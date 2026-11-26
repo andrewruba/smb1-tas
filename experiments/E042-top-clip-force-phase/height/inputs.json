@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "id": "E042",
+  "arm": "height",
+  "status": "defined_not_run",
+  "parent": {
+    "path": "experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-retimed.fm2",
+    "sha256": "d813704d3a11cb7390bf602802cd8e031aa4c0f646188796a4c1d7f54eb1215d"
+  },
+  "branch_frame": 6758,
+  "end_frame": 6843,
+  "explicit_entries": 8,
+  "unique_histories": 8,
+  "matched_controls": 2,
+  "changed_launch_entries": 6,
+  "automatic_harness_controls": 2,
+  "automatic_observer_controls": 2,
+  "conditional_entries": 0,
+  "parameters": [
+    {
+      "trial_id": "k5-control",
+      "k": 5,
+      "jump_start": 6774,
+      "a_hold": 11,
+      "matched_pilot_control": true
+    },
+    {
+      "trial_id": "k5-j6773-h11",
+      "k": 5,
+      "jump_start": 6773,
+      "a_hold": 11,
+      "matched_pilot_control": false
+    },
+    {
+      "trial_id": "k5-j6773-h12",
+      "k": 5,
+      "jump_start": 6773,
+      "a_hold": 12,
+      "matched_pilot_control": false
+    },
+    {
+      "trial_id": "k5-j6773-h13",
+      "k": 5,
+      "jump_start": 6773,
+      "a_hold": 13,
+      "matched_pilot_control": false
+    },
+    {
+      "trial_id": "k6-control",
+      "k": 6,
+      "jump_start": 6774,
+      "a_hold": 11,
+      "matched_pilot_control": true
+    },
+    {
+      "trial_id": "k6-j6773-h11",
+      "k": 6,
+      "jump_start": 6773,
+      "a_hold": 11,
+      "matched_pilot_control": false
+    },
+    {
+      "trial_id": "k6-j6773-h12",
+      "k": 6,
+      "jump_start": 6773,
+      "a_hold": 12,
+      "matched_pilot_control": false
+    },
+    {
+      "trial_id": "k6-j6773-h13",
+      "k": 6,
+      "jump_start": 6773,
+      "a_hold": 13,
+      "matched_pilot_control": false
+    }
+  ],
+  "movies": [
+    {
+      "trial_id": "k5-control",
+      "sha256": "54b344366ee6afecd356b6c940c1160f58906b320200a583b85c186e6bed99f3",
+      "changed_frames": [
+        6759,
+        6760,
+        6761,
+        6762,
+        6763
+      ]
+    },
+    {
+      "trial_id": "k5-j6773-h11",
+      "sha256": "4cfa3aa5c1483c3f6df158b28649eb3fa0bda1e015b1b98e95736e703df855b3",
+      "changed_frames": [
+        6759,
+        6760,
+        6761,
+        6762,
+        6763,
+        6772,
+        6773,
+        6775,
+        6783,
+        6784
+      ]
+    },
+    {
+      "trial_id": "k5-j6773-h12",
+      "sha256": "5dc7d41673d9c9566fa024fbdebf1b0d84cb8cb813d33fa49d2c6462b7ec8b6d",
+      "changed_frames": [
+        6759,
+        6760,
+        6761,
+        6762,
+        6763,
+        6772,
+        6773,
+        6775,
+        6783
+      ]
+    },
+    {
+      "trial_id": "k5-j6773-h13",
+      "sha256": "3bc21202a37a67319dfe632cc4a2e05f7fc584d967847506776b583e75de43b1",
+      "changed_frames": [
+        6759,
+        6760,
+        6761,
+        6762,
+        6763,
+        6772,
+        6773,
+        6775,
+        6783,
+        6785
+      ]
+    },
+    {
+      "trial_id": "k6-control",
+      "sha256": "93d64cddc2bc6adcf902221eb646a0af5070dde650f9488402099ca2a77b00ab",
+      "changed_frames": [
+        6759,
+        6760,
+        6761,
+        6762,
+        6763,
+        6764
+      ]
+    },
+    {
+      "trial_id": "k6-j6773-h11",
+      "sha256": "a2acd59e8dc5e2eeefb081289e6476359f5f27475e3c1553ac51b870135eebd9",
+      "changed_frames": [
+        6759,
+        6760,
+        6761,
+        6762,
+        6763,
+        6764,
+        6772,
+        6773,
+        6775,
+        6783,
+        6784
+      ]
+    },
+    {
+      "trial_id": "k6-j6773-h12",
+      "sha256": "acbb71550c46e182cf90dd34ad47289fc96ec744a957d067bfa4f76bd15e6afe",
+      "changed_frames": [
+        6759,
+        6760,
+        6761,
+        6762,
+        6763,
+        6764,
+        6772,
+        6773,
+        6775,
+        6783
+      ]
+    },
+    {
+      "trial_id": "k6-j6773-h13",
+      "sha256": "a1f17a03b2c42d361a4824d5e76fc791178632a555b3deb35a15b43b2efb2cf8",
+      "changed_frames": [
+        6759,
+        6760,
+        6761,
+        6762,
+        6763,
+        6764,
+        6772,
+        6773,
+        6775,
+        6783,
+        6785
+      ]
+    }
+  ],
+  "generator_sha256": "2773c6deb45f8b2f7a36786625cb3effed2d7c6536891d183460ce14cc32069d",
+  "harness_sha256": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+  "pilot_inputs_sha256": "8c1a742954f30da6e6ca7938abce82bc5a82bc0de2b781cc81447b0c6e6f1a42",
+  "config_sha256": "884a58098204f36c9fddde0ad794064e690e56183ba426c99d01b80472a9e1dc",
+  "policy": "Remove only Right on the k5/k6 phase rows. Earlier-launch entries change only Left/Right/A on6772\u20136785: prepL6772, neutral-direction jump6773\u201374, eight Left frames6775\u201382, Right from6783 and A hold11/12/13. All other bits/rows, tap6791\u201392, exit6799, recovery, headers, reset commands, controller2 and suffix remain unchanged."
+}
