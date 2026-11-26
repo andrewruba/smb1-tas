@@ -7,10 +7,15 @@ X/camera. Its inherited inputs then lose speed and fail the route. The longer
 extensions chain another stomp but hit the next pipe.
 
 [Results and compact evidence](RESULTS.md) preserve all four outcomes and the
-[complete selected movie](candidates/hold-5.fm2). No earlier room or calibrated
-finish has been achieved. A [31-entry fresh-jump recovery](recovery/README.md) is
-defined from the useful ground state; selected original-start FCEUX validation
-is defined in [verification-plan.json](verification-plan.json), not yet run.
+[complete selected movie](candidates/hold-5.fm2). Original-start FCEUX verifies
+85 full RAM snapshots and five executed stomp hooks for that movie.
+
+The separately defined [31-entry fresh-jump recovery](recovery/RESULTS.md) has
+also completed. Five histories reach the correct next room at16354, tying R000.
+They provide full-speed pipe-top landings and ground after the gap up to two
+frames earlier; the fixed later wall approach consumes that local advantage.
+No earlier room or calibrated finish has been achieved. A jump from the higher
+pipe support is being assessed before any further input family is defined.
 
 The parent is R000. The executed pilot branches after16036, changes only A on
 16041–16043, and observes through16420. Its full pretrial scope, source rationale,

@@ -1,0 +1,88 @@
+{
+  "id": "E044",
+  "status": "verified_selected_stomp_and_landing",
+  "original_start": true,
+  "movie": "experiments/E044-upstream-paratroopa/candidates/hold-5.fm2",
+  "movie_sha256": "a926a2d945e45865c9a21b77a3f1bbae2264c98d866dc644a48e902cd40421c8",
+  "changed_input_rows": [
+    16041
+  ],
+  "new_gameplay_executed_by_checker": 0,
+  "new_input_histories": 0,
+  "replay_source": {
+    "commit": "f3e23408fa403e6a13ad3f98de6af4a80319056e",
+    "dirty": false
+  },
+  "native_source": {
+    "commit": "40956207bf37627ee7734b5b8e2832daa20b8ffe",
+    "dirty": false
+  },
+  "settings": {
+    "PAL": 0,
+    "NewPPU": 0
+  },
+  "coverage": {
+    "first": 16036,
+    "last": 16120,
+    "full_ram_pairs": 85,
+    "bytes_per_snapshot": 2048,
+    "compared_ram_bytes": 174080,
+    "executed_hooks": 5,
+    "selected_states": 8,
+    "selected_hooks": 5
+  },
+  "mechanism": {
+    "stomp_frame": 16069,
+    "enemy_slot": 0,
+    "enemy_id_before": 14,
+    "enemy_id_after": 0,
+    "hook_order": [
+      "stomp_entry",
+      "demote_before",
+      "demote_after",
+      "bounce_before",
+      "bounce_after"
+    ],
+    "bounce_speed_raw": 252,
+    "preserved_gravity": 144,
+    "first_ground_after_stomp": 16086,
+    "ground_x": 2228.5625,
+    "ground_y": 176,
+    "ground_raw_speed": 40,
+    "ground_cached_speed": 40
+  },
+  "qualification": "Verifies this selected original-start contact and landing window only; no earlier room, full-run timing, complete machine-state equivalence or record claim.",
+  "source_files_sha256": {
+    "experiments/E044-upstream-paratroopa/verification-plan.json": "40d7e0f6bf9a35da0c13489e3063bdf072f8d45be6aa8b73aaea971d535f7898",
+    "local/experiments/E044/fceux-hold5-001/validation.json": "893743e7411073a61c5d99139e1c0e8f5856033dcda78568e932d8d5e3da591b",
+    "local/experiments/E044/fceux-hold5-001/trace.csv": "a2756cb63c85e7d934b062cbf6e5cc1cc8e0e72d210a5116595fd1a028f56650",
+    "local/experiments/E044/fceux-hold5-001/hooks.csv": "a7caa0ce50cb9c9397d126e5a73334798b104a50b9dfa9d5fa6e353b5f1bc11b",
+    "local/experiments/E044/fceux-hold5-001/complete.txt": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+    "local/experiments/E044/fceux-hold5-001/config/fceux.cfg": "dfce583dd2863b564461caca442893a24790b36a3e916e8d59737d442f9093ac",
+    "local/experiments/E044/observed-001/geometry-ram.csv": "47a62926b6b91462d2e2a8b57b1e6ec7b3e345660f37e8485371fcc67bc02554",
+    "local/experiments/E044/observed-001/branch-ram.hex": "a325ff78d22dee9e69bd17e7aece98b98e3f94f8a17725f8a19622eedbdcfd6f",
+    "local/experiments/E044/observed-001/observation.json": "9f729fc39b11987ddba13722d4c03aed0218e989a04fae70ddf4005aa0f8f4cc",
+    "local/experiments/E044/pilot-001/run.json": "d21641e120d9d4f50ce115f59ed29a28701d52d6ee1257c55a32969d4ac4d578"
+  },
+  "replay_dependency_hashes": {
+    "movie": "a926a2d945e45865c9a21b77a3f1bbae2264c98d866dc644a48e902cd40421c8",
+    "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+    "driver": "8ae66d7aba5c1bc0d36e68a6d562174de8deeb069ace7a358cf0623878bb219d",
+    "worker": "ca0cb781f2ad04ffbb9ce5f1883a9e42b658fa3f5f3da129fc95f9d85eaaa39c"
+  },
+  "checked_replay_outputs": {
+    "run.log": "08738fa0a4e938ebdb532648ccf947b1a79ef2be6ecfb4700bc9713022f0b7de",
+    "complete.txt": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+    "trace.csv": "a2756cb63c85e7d934b062cbf6e5cc1cc8e0e72d210a5116595fd1a028f56650",
+    "frame-16086.png": "6670eea67a03bc6ac78b2c0ad47c75ab9dc082a050cefe50018537f4e325f978",
+    "frame-16068.png": "2b7cf30d25132ecea48cfdf2edee6482b8c5e9ce33aa8e2231b317894cd1d010",
+    "frame-16069.png": "a6ddaab3e981f53e7ce726c70da87cad130f71f420c2a269f43d0bfc2b79c3d2",
+    "hooks.csv": "a7caa0ce50cb9c9397d126e5a73334798b104a50b9dfa9d5fa6e353b5f1bc11b"
+  },
+  "checker_sha256": "d8b0c0bbcd5f31f76f1194fb1222a3d196ec62de579924ad7661f5e4fcb9bbc2",
+  "evidence_sha256": {
+    "fceux-selected-states.csv": "288449b58e7592c1f27801763f3e5ebec3ab4920beaeb34ab24f28238706a62b",
+    "fceux-selected-hooks.csv": "18a7a3dcd0fe040d97afd8014ebc1e9aa630bb37a817fc38bd44ffdecf0e01d2"
+  }
+}

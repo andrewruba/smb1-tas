@@ -1,5 +1,26 @@
 # Next TAS research plan
 
+## New upstream stomp and higher pipe support
+
+[E044](../experiments/E044-upstream-paratroopa/README.md) tests a contact before
+the old16070 search branch. Adding A16041 to the existing jump produces a new
+paratroopa stomp16069 and full-speed ground16086 atX2228.5625/Y176, with baseline
+X/camera. Original-start FCEUX verifies85 complete RAM snapshots and five
+executed demotion/bounce hooks. A stomp preserves gravity and fractions, which
+explains why the two longer pilot holds hit the next pipe with low bounces.
+
+The31 fresh-jump recoveries produce four full-speed Y128 landings on that pipe
+and post-gap ground up to two frames earlier. Five complete histories reach
+the correct room16354, tying R000; their terminal RAM also matches. The current
+total is35 fixed entries, with no frame-rule or calibrated finish saving.
+
+The next useful state is the high pipe support through16114, allowing a fresh
+jump fromY128 instead of the floor. The isolated block atX2400/Y144 remains
+hidden tile$5f and cannot be assumed to support a descending landing. Inspect
+the direct raised-pipe contact, its actual cached speed and a fresh wall jump;
+define any additional family before running it. Retain the early floor state,
+but do not repeat a prior floor-launch grid without a distinct state advantage.
+
 ## Published screen-edge ending: scoped transfer closed
 
 [E043](../experiments/E043-screen-edge-ending/README.md) inspects Mars608 and

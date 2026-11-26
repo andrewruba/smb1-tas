@@ -9,8 +9,8 @@ tree. The detailed observer replayed the same histories without adding inputs.
 All 1,920 full-RAM snapshots passed the defined controls, including full state
 restore/frame count, unchanged/noop equality, complete baseline repeat, five
 terminal and target comparisons, and 55,440 fields from existing independent
-FCEUX traces. These are native observations of the changed histories; no
-changed movie has yet received original-start FCEUX verification.
+FCEUX traces. These pilot results are native observations; the subsequent
+selected original-start FCEUX check is recorded below.
 
 | History | New slot0 stomp | Slot1 stomp | First later ground | Correct room by 16420 |
 | --- | --- | --- | --- | --- |
@@ -62,3 +62,19 @@ hashes and event predicates, then reproduces [the compact result](evidence/pilot
 Full logs remain under `local/experiments/E044/pilot-001/` and `observed-001/`.
 Only the four original histories have been tested. Any continuation requires
 its own finite definition and execution authorization; no timing gain is claimed.
+
+## Independent selected replay
+
+Original-start pinned FCEUX now verifies hold5 from16036 through16120. All85
+complete RAM snapshots match the native observation:174,080 bytes compared.
+The five executed hooks on16069 show slot0 entering the stomp handler asID14,
+the demotion store changing only its ID byte to0, and the bounce store changing
+only Mario's Y-speed byte to252. Gravity, fractions and jump origin are preserved.
+The full-speed ground state at16086 matches exactly.
+
+The [independent verification](evidence/fceux-verification.json), selected
+[states](evidence/fceux-selected-states.csv) and
+[executed hooks](evidence/fceux-selected-hooks.csv) are checked by
+`python3 experiments/E044-upstream-paratroopa/verification.py`. The replay used
+source commitf3e2340 on a clean tree. This validates the setup and its first
+failure, not a faster room or completed run.
