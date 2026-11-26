@@ -1,0 +1,40 @@
+{
+  "kind": "defined controller-only diagnostic calibration, not a timing candidate",
+  "parent_record": "R000",
+  "parent_movie": "movies/reference/happylee-smb-warps-1715M.fm2",
+  "source_authors": [
+    "Mars608",
+    "HappyLee"
+  ],
+  "source_movie": "experiments/E043-screen-edge-ending/source/mars608-happylee-10180S.fm2",
+  "source_publication": "https://tasvideos.org/6972M",
+  "source_rows": [
+    5137,
+    7555
+  ],
+  "destination_rows": [
+    3982,
+    6400
+  ],
+  "edited_controls": "P1 whole masks only; retain all opposite directions, original P2 and all commands",
+  "explicit_new_histories": 1,
+  "automatic_baselines": 1,
+  "automatic_baseline_replays": 1,
+  "max_emulated_frames": 11238,
+  "expected_support_only": "Historical donor7469 maps6314, but native state and Lakitu/RNG can differ. Require measured grounded high stair with camera<3200 and live nonretreating Lakitu before defining waiting family.",
+  "files_sha256": {
+    "experiments/E051-castle-star-slot-overwrite/staircase-calibration/config.json": "99bb2a8dbe9d26c26d5dbd463833941e524db4356ce413397f26a3c12d1bd152",
+    "experiments/E043-screen-edge-ending/source/mars608-happylee-10180S.fm2": "5c0e6031e36509fc0638dfd0ff440162459a49a742441e3cdb9f02f602c3b59a",
+    "movies/reference/happylee-smb-warps-1715M.fm2": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+    "scripts/try_inputs_v2.py": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+    "scripts/try_inputs_v2.lua": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+    "scripts/try_inputs.py": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d",
+    "external/nesl/build/nesl": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+    "roms/Super Mario Bros. (Japan, USA).nes": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164",
+    "local/experiments/E043/fceux-donor-001/trace.csv": "de3281a716afe451ff18f4d84a9ffdd36cc55fa95be0b553cdbd38dfb8e1d64c",
+    "experiments/E051-castle-star-slot-overwrite/staircase-calibration/README.md": "a9e494d47bf7f443bf0e6374f2f798d44c1cc2e17e1a45e6df7f8120b081325f",
+    "experiments/E051-castle-star-slot-overwrite/staircase-calibration/check_definition.py": "96026abbd02a118043346f688369f9ae2dd145578fffc375dbc1268c08ecd922"
+  }
+}

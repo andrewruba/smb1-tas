@@ -59,11 +59,45 @@ Its slot-5 appendix retains five pre-star snapshots: ordinary occupancy is
 nor slot-5 replacement was observed. A second live star has no established
 ordinary creation route in the audited area records.
 
-E050's ordinary 8-2 bound excluded this changed flag-object state. Its ideal
-contact bound plus the proposed 24-update ending would leave four frames of
-slack before the earlier task-4 boundary. A corresponding 4-1 source review
-suggests a larger margin. These are conditional calculations awaiting archived
-independent review, not measured gameplay or proof of feasible construction.
+The independent [height review](nofp-height-review/README.md) confirms the
+source gate for Y149–159: climbable shaft feet skip the ordinary rounding and
+impedance paths, while forced Right climbing preserves Y until the first
+switch. The [payoff review](nofp-payoff-review/README.md) then finds a solid
+stair-foot collision before either side probe. With incoming moving direction
+1, that collision can start the castle countdown on contact frame C+24.
+
+| Conditional pre-overwrite wrap | 4-1 | 8-2 |
+| --- | ---: | ---: |
+| Ideal contact lower bound | 5487 | 12427 |
+| Ideal task-4 lower bound | 5882 | 12824 |
+| Required task-4 boundary | 5914 | 12828 |
+| Optimistic remaining margin | 32 frames | 4 frames |
+| Latest no-firework contact in this window | 5517 | 12431 |
+
+These are conditional source calculations. No history establishes the required
+occupancy, contact and camera together. Actual construction costs, music and
+survival still need observation. E050's ordinary bound excluded this changed
+flag-object state. The simpler no-wrap version remains open in 4-1, with a
+necessary clean contact deadline of 5434; its optimistic bound closes that
+pre-overwrite variant in 8-2.
+
+A later overwrite is separately interesting: one real slide update clears the
+climb-switch timer. If a pending parser update then replaces the pole flag, the
+switch can occur two updates after replacement. It requires five occupied slots
+*after* the flag grab kills cannon Bills, plus an already pending castle parse;
+these are additional prerequisites, not freely selectable timing parameters.
+
+The ordinary 4-1 alternative pole-removal audit finds no cheaper late item or
+collision trigger. The last item block is at X2368, at least 864 pixels behind
+the minimum flag-load camera. The nearby X3520 block is coin-only. This is a
+bounded writer/terrain result; it does not close new enemy-retention mechanisms.
+
+Recheck 18 pinned files, 272 retained state values, seven terrain columns and
+the conditional timing arithmetic without launching an emulator:
+
+```sh
+python3 experiments/E051-castle-star-slot-overwrite/check_evidence.py
+```
 
 Compact source/retained-state findings belong here. Exhaustive trial output,
 full traces and any local video or savestate belong under `local/experiments/E051/`.

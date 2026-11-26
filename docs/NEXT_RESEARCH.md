@@ -7,13 +7,16 @@ way around the 21-frame quantization. Wider ordinary movement grids are not the
 next step. A successful pre-final change must start the correct next section
 earlier; a final-world candidate must improve the calibrated displayed finish.
 
-The newest prerequisite is castle-star slot fallback: if all five ordinary
+The newest prerequisite is [E051 castle-star slot fallback](../experiments/E051-castle-star-slot-overwrite/README.md): if all five ordinary
 enemy slots are occupied when the castle creates its star, it overwrites slot
 5, normally the pole flag. `FlagpoleSlide` then explicitly advances to the
 ending routine without the normal slide. Reachable slot occupancy, the resulting
 contact height and a complete ending payoff still need evidence. Retained 8-2
 has three occupied ordinary slots at star creation, the closest baseline case.
-This is a source hypothesis, not an observed input setup or timing improvement.
+Independent source checks preserve the middle-height grab and find conditional
+timing margins of 32 frames in 4-1 and four in 8-2. Creating the five-slot state
+and completing the ending remain unverified. This is a source hypothesis, not
+an observed input setup or timing improvement.
 
 [E050](../experiments/E050-eight-two-screen-edge/README.md) closes the ordinary
 8-2 screen-edge replacement within its stated scope. A loaded-star low wrap

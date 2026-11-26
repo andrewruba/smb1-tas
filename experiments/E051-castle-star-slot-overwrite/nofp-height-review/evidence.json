@@ -1,0 +1,60 @@
+{
+  "kind": "source-only NoFPObj height review; zero new histories or replays",
+  "source_hashes": {
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164",
+    "external/smb1-disassembly/src/music-engine.asm": "088719007d2de968910a1031c61732423539a7ebf355fd57b729abe9900e5ecf",
+    "local/experiments/E025/fresh-r000-001/columns.csv": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "experiments/E050-eight-two-screen-edge/screen-edge-bound/README.md": "ee52c6fdf3a5d809c35af6a0187d89be24ca6607c90d6011a5736ba2b215e3e8",
+    "experiments/E050-eight-two-screen-edge/timeline-review/README.md": "bc3de4c2cbc230d322dde691d44bdd585d33f797448783b4f9c492091a15db3b"
+  },
+  "retained_columns": [
+    {
+      "frame": "12168",
+      "visit": "12",
+      "world": "7",
+      "level": "1",
+      "area_type": "1",
+      "area_pointer": "66",
+      "entrance": "8",
+      "world_column": "200",
+      "buffer_column": "8",
+      "tiles_hex": "00000000000000000061615454"
+    },
+    {
+      "frame": "12172",
+      "visit": "12",
+      "world": "7",
+      "level": "1",
+      "area_type": "1",
+      "area_pointer": "66",
+      "entrance": "8",
+      "world_column": "201",
+      "buffer_column": "9",
+      "tiles_hex": "00000000000000006161615454"
+    },
+    {
+      "frame": "12270",
+      "visit": "12",
+      "world": "7",
+      "level": "1",
+      "area_type": "1",
+      "area_pointer": "66",
+      "entrance": "8",
+      "world_column": "216",
+      "buffer_column": "24",
+      "tiles_hex": "24252525252525252525615454"
+    }
+  ],
+  "source_only_sufficient_window": {
+    "Y_min": 149,
+    "Y_max": 159,
+    "foot_Y_range": [
+      181,
+      191
+    ],
+    "climbable_foot_row": 176,
+    "first_switch_ordinary_update_offset": 24
+  },
+  "not_observed": "No combined controller history establishes slot5 overwrite, middle-height grab and camera separation."
+}

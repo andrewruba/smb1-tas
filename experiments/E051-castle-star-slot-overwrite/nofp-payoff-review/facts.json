@@ -1,0 +1,54 @@
+{
+  "kind": "conditional source feasibility, no new controller history or emulator run",
+  "source_domain": "Small Mario; ordinary timers; retained running route/phase; actual slot5 overwritten by CastleObject; moving direction1 and middle shaft height149..159; no proven reachable occupancy/approach",
+  "shared": {
+    "preoverwrite_first_switch_after_grab": 24,
+    "preoverwrite_second_switch_after_grab": 48,
+    "late_overwrite_first_switch_after_parser_write": 2,
+    "no_wrap_walk_updates_min": 59,
+    "no_wrap_preoverwrite_grab_to_task2_min": 107
+  },
+  "levels": {
+    "4-1": {
+      "start": 3981,
+      "pole_x": 3600,
+      "wrap_camera_max": 3351,
+      "required_task4": 5914,
+      "ideal_offset_contact_min": 5487,
+      "clock_at_contact_min": 338,
+      "preoverwrite_wrap_task4_min": 5882,
+      "ideal_task4_margin": 32,
+      "preoverwrite_wrap_contact_deadline_granting_no_fireworks": 5521,
+      "preoverwrite_wrap_latest_no_firework_contact": 5517,
+      "ideal_nooffset_contact_min": 5411,
+      "nowrap_ideal_task4_min_granting_no_fireworks": 5892,
+      "nowrap_preoverwrite_latest_no_firework_contact_necessary": 5434
+    },
+    "8-2": {
+      "start": 10979,
+      "pole_x": 3456,
+      "wrap_camera_max": 3207,
+      "required_task4": 12828,
+      "ideal_offset_contact_min": 12427,
+      "clock_at_contact_min": 340,
+      "preoverwrite_wrap_task4_min": 12824,
+      "ideal_task4_margin": 4,
+      "preoverwrite_wrap_contact_deadline_granting_no_fireworks": 12431,
+      "preoverwrite_wrap_latest_no_firework_contact": 12431,
+      "ideal_nooffset_contact_min": 12351,
+      "nowrap_ideal_task4_min_granting_no_fireworks": 12834,
+      "nowrap_preoverwrite_latest_no_firework_contact_necessary": 12344
+    }
+  },
+  "input_sha256": {
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164",
+    "local/reference/smb1-disassembly/smb1.lst": "7632fbed440361dad1e447dbbdc9bd3896b1540e541504e7de195b6a1084eee3",
+    "local/experiments/E025/fresh-r000-001/trace.csv": "558082d7de5a2e64159893bd3df96615c9a5f66593e85c964a45489f894a919c",
+    "local/experiments/E025/fresh-r000-001/columns.csv": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "experiments/E043-screen-edge-ending/low-contact-source.md": "cc00af8bd9d04ff21e971dff27455cfb70987891208b6fe61b5b281b52d86a33",
+    "experiments/E043-screen-edge-ending/offset-cost-bound.md": "63e2ee08b447eabc2f8b0e80d7793f598e4b9cfda3c46a8310ed016c8faf6cd2",
+    "experiments/E016-bill-synchronization/pace-control/README.md": "e1192bc09b75680c58e021967e6131e6b8a890d7d7bcebe3cedfd0c660559bb6",
+    "local/experiments/E050/screen-edge-bound/bounds.json": "9dce1d4c1e83c18b6e7509ce37e81173ec220a87aec58a733e928d21cdb5f34d"
+  }
+}
