@@ -1,0 +1,131 @@
+# E019 underwater direction repair
+
+**Planned before trials.** This source-backed pilot follows the E019 plan at
+`9e52fa1`. Its arm ceiling is 512 explicit emulator entries; this initial family
+uses **12 entries**, including two explicit no-ops. No new emulator result or
+time gain is claimed in this plan. The shared harness and observer are unchanged.
+
+## Source diagnosis and retained evidence
+
+Parent: E012's `candidates/lr-stuck.fm2`, SHA-256
+`e9d7b9b640b96354f4b6decbd4cb7c9cf7451a6d8f9bddf955295ee87bfd4fbe`,
+17,868 input rows. Preserve this artifact and the R000 baseline unchanged.
+
+`ChkPBtm` requires player state zero, facing exactly 1, and metatile `$6c`
+or `$1f` before entering the side pipe (`prg.asm:11287-11325`). The E012 LR
+perturbation retains facing 3 at its first collision, rejecting entry. Its
+existing trace has X1074.375, Y112 after frame17430 and again after17589.
+
+The later stationary Y80 state has a different explanation. WaterArea3's
+page4 object `$45,$09` places the one-column water pipe at X1088-1103. Its top
+`$6b` occupies Y112-127 and bottom `$6c` Y128-143 (`levels/objects.asm:504-509`,
+`WaterPipe`, `prg.asm:3340-3348`). For small Mario, feet sample X+3/X+12 and
+Y+32; sides sample X+2/X+13 and Y+24 (`prg.asm:12295-12308`). At Y80 the feet
+therefore sample the pipe roof, while the sides sample tile row96 rather than
+the entry tile. `LandPlyr` aligns Y and clears vertical speed/force
+(`prg.asm:11221-11235`).
+
+E012's existing native trace first records this roof landing at17629,
+X1077.6875, Y80, facing1. Later A pulses briefly bump the ceiling and land
+again. By17848 the retained trace has X1089.8125, Y80, facing2/moving2, zero
+horizontal speed/force and side timer0; its neutral tail starts17850. Thus the
+final persistence is ordinary support above the pipe after a missed entry,
+not evidence that facing3 remained locked or that Mario entered its interior.
+These are interpretations of source and existing E012 evidence, not new
+instruction-hook verification.
+
+E012's one-Right recovery can fail simply because it does not reach the pipe.
+At17430, raw speed1 and force48 precede the pulse. Source prediction: Right
+sets facing1 and gives X1074.5; subsequent neutral deceleration stops near
+X1074.625. The right probe remains at integer X+13=1087, short of column1088.
+Longer Right with Y112 preserved is the untested repair mechanism. The inherited
+A at17591 instead changes height and leads toward the roof.
+
+## Exact pilot bounds
+
+| Consumed parent rows / branch | First edited row | Right holds | Explicit control |
+| --- | --- | --- | --- |
+| 17430 | 17431 | 1, 2, 4, 8, 16 frames | Original inherited suffix |
+| 17589 | 17590 | 1, 2, 4, 8, 16 frames | Original inherited suffix |
+
+Each intervention holds only Right, then neutral input through18000. Edits end
+at the actual EOF, row17868; the unchanged harness naturally supplies neutral
+input after EOF. The generator never edits or extends the parent and preserves
+controller2 and command bytes. No-op edits are empty and retain the inherited
+suffix, including its later A inputs. Consequently each batch has six explicit
+entries; the harness's own baseline/restoration checks are additional automatic
+controls, reported separately. This is a repair diagnostic, not a search for
+the fastest full-run suffix.
+
+Predictions, to test rather than assume: facing becomes1 on the first Right
+frame, Y112 remains stable until entry, and sufficiently long holds advance
+integer X to at least1075 so the side probe reaches the pipe. The early
+four-frame hold and late eight-frame hold should be sufficient. A single Right
+may normalize facing without causing entry. Any contradicted prediction must
+be recorded rather than treated as a harness failure.
+
+Primary endpoint: first correct final-room control state through18000:
+world7, level3, mode1, task3, engine8, area type3, player page16. This follows
+E012's destination control. Secondary observations: first engine2 entry,
+X/subpixel, speed/force, Y/vertical speed, facing/moving direction, grounded
+state, side timer, camera and loaded destination. At an instruction hook,
+inspect the sampled metatile and state/facing at `ChkPBtm`; end-of-frame scratch
+RAM is not a substitute. A recovered room transition would demonstrate ordinary
+recovery from the altered state, not a faster run or a new discovery.
+
+## Generate, then run after the plan commit
+
+From the repository root, generate both explicit configs:
+
+```sh
+python3 experiments/E019-code-inconsistencies/underwater/generate.py --branch 17430 --out local/experiments/E019/underwater-17430.json
+python3 experiments/E019-code-inconsistencies/underwater/generate.py --branch 17589 --out local/experiments/E019/underwater-17589.json
+```
+
+Use the fixed E012 movie explicitly; the harness default is R000:
+
+```sh
+python3 scripts/try_inputs.py --config local/experiments/E019/underwater-17430.json --movie experiments/E012-weird-code-effects/candidates/lr-stuck.fm2 --out local/experiments/E019/underwater-17430-001 --timeout 120
+python3 scripts/try_inputs.py --config local/experiments/E019/underwater-17589.json --movie experiments/E012-weird-code-effects/candidates/lr-stuck.fm2 --out local/experiments/E019/underwater-17589-001 --timeout 120
+```
+
+All output paths must be fresh. Retain compact results, hashes and selected
+movies here after observation; full trial exports and traces stay local.
+Select the shortest successful hold in each batch, the early one-frame failure
+if reproduced, and the original parent for read-only comparison. Reuse
+`experiments/E010-cannon-history/probe.py` with the selected `--movie`,
+`--start 17400 --end 18000`, and fresh
+`local/experiments/E019/underwater-trace-*` outputs. This observer supplies
+facing/moving fields and first engine2 but does not hook collision instructions.
+Count these re-observations separately from the 12 distinct configured entries.
+Pinned original-start FCEUX replay and any instruction hooks are coordinated by
+the root agent; no FCEUX work runs concurrently from this arm.
+
+## Untested future lead: fireball direction indexing
+
+Apart from the known vine indexing, `FireballObjCore` directly indexes a
+two-entry table with facing after `DEY` (`prg.asm:5217-5220`). The existing
+byte-identical assembler listing gives these exact addresses and bytes:
+
+| Facing | Y after DEY | Read address | Byte | Signed horizontal speed |
+| --- | --- | --- | --- | --- |
+| 1 | 0 | `$b687` | `$40` | +4 pixels/frame |
+| 2 | 1 | `$b688` | `$c0` | -4 pixels/frame |
+| 3 | 2 | `$b689` | `$86`, the following STX opcode | -7.625 pixels/frame |
+| 0 | 255 | `$b786` | `$a9`, the ResGTCtrl LDA opcode | -5.4375 pixels/frame |
+
+`LDY PlayerFacingDir` is at`$b6ab`, `DEY` at`$b6ad`, the table read at`$b6ae`,
+and fireball speed store at`$b6b1`. Facing0 wraps the register to255; unlike
+the vine's `table-1,Y` expression, this does not read the preceding byte.
+Fireball vertical speed is initialized separately to4 at`$b6b3`; this table
+does not alter player vertical speed.
+
+Throwing requires Fire Mario (`PlayerStatus >= 2`), a fresh B edge, an inactive
+selected fireball slot, player Y high byte1, no crouching, and player state
+other than climbing3 (`prg.asm:5142-5171`). Movement/collision runs before
+fireball processing (`prg.asm:4084-4091`), so grounded/swimming LR+B could
+install facing3 and throw in the same frame when those gates hold. Facing0
+would have to survive leaving the vine before throwing. No flower acquisition,
+fireball experiment or controller-reachability claim for that full setup is
+part of this 12-entry pilot. No direct facing-indexed player vertical-physics
+table was found; indirect speed/contact effects remain possible.
