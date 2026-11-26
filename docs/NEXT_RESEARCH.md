@@ -1,6 +1,6 @@
 # Next TAS research plan
 
-## Published screen-edge ending setup under investigation
+## Published screen-edge ending: scoped transfer closed
 
 [E043](../experiments/E043-screen-edge-ending/README.md) inspects Mars608 and
 HappyLee's unchanged [2026 walkathon movie](https://tasvideos.org/10180S), which
@@ -26,10 +26,27 @@ that clears only bit2. The useful donorY158 contact instead clears bit0 through
 foot impedance. This is a source/observed-state restriction, not a global
 exclusion of different endings. R000 needs its same-path timer6 arm by5914,
 nine frames before5923, for predicted4-2 readiness6563 rather than6584.
-The literal donor contacts/exits are too costly; any transfer needs materially
-cheaper separation plus the actual ending/clock gates. A small running-pipe
-prerequisite is being defined from R000. R000 remains the benchmark; no saving
-is claimed.
+Four fixed running-pipe entries now confirm a full-speed interior foothold.
+The middle launch lands at4831/X2111.375/Y128; by4841 it has gained16.3125px
+of separation and lost26.6875px of progress. Its fixed recovery dies to the
+descending plant at4858. The setup and complete failed movie are retained.
+
+The [ordinary-transfer bound](../experiments/E043-screen-edge-ending/offset-cost-bound.md)
+grants ideal geometry and recovery but still places the high-grab ending's
+task4 no earlier than5920, six frames after the5914 gate. This closes further
+ordinary recovery variants for that ending. It excludes powerups/injury,
+other position/camera writers, changed startup phase and different ending
+contacts. No additional input trials ran for the bound; R000 remains the record.
+
+A separate source/geometry audit finds no affordable ordinary power-up near
+the flag for a fresh midair jump. Mushrooms emerge at their block and move
+right at1px/update; growth freezes movement for59 updates. The last upgrade
+blocks are4-1 X2368 (flag3600) and8-3 X1856 (flag3424);8-1 has none, and R000
+skips1-1's last block at1744 through the bonus route. Flag initialization also
+overwrites the same enemy slot5 used by power-ups. This closes simple transport
+from those blocks, not a different demonstrated item displacement or route.
+The source predicates are `SetupPowerUp`, `PowerUpObjHandler`, `PlayerChangeSize`,
+`HandlePowerUpCollision` and `FlagpoleObject`; no new trials ran for this audit.
 
 Two other read-only prerequisite checks supplied no new trial. Earlier title
 Start is predicted to catch the same loading tick and first-control frame196;

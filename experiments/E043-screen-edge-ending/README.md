@@ -81,7 +81,8 @@ At frame 7585 it grabs the flag at X3593.5, Y44, camera3351: separation242.5.
 At7647 the climbing switch adds14, giving separation256.5. Executed hooks show
 an offscreen mask255, a left-edge clamp to3351.5, and a collision correction to
 3350.5 with collisionbit0 cleared. StarFlagTask reaches2 on that same frame.
-This establishes the donor mechanism; no input-transfer attempt has run.
+This establishes the donor mechanism. The separate running-pipe pilot below
+tests one transfer prerequisite, not a complete transferred ending.
 
 | Event | Donor (FCEUX) | R000 (native, exact restored repeat) |
 | --- | ---: | ---: |
@@ -99,7 +100,7 @@ trajectories differ substantially. These are different-category observations,
 **not a transferable64-frame or106-frame saving**. The author's21-frame claim
 compares walkathon versions; it is not an improvement over R000.
 
-There were zero changed-input histories: one external original donor and one
+This observation stage had zero changed-input histories: one external original donor and one
 original R000 benchmark. Four native original-start attempts comprised the failed
 unadapted donor, successful R000 observation, unchanged donor prefix diagnostic,
 and failed strict power-on adapter. One restored section repeat completed for
@@ -151,3 +152,26 @@ All515 full snapshots,26,265 watched values, historical R000 comparisons and
 restoration controls pass. These are four new fixed entries (three changed
 movies), separate from the unchanged source observations above. No changed-movie
 FCEUX check, recovery expansion or faster completed section is claimed.
+
+## Scoped transfer bound
+
+The [source-derived cost bound](offset-cost-bound.md) closes further ordinary
+running-pipe recovery for this high-grab ending. It grants ideal contacts,
+friction, support and recovery, but still requires at least126 charged updates
+to build the needed camera separation. Including only a generous startup cost,
+the earliest flag grab is5487 and the earliest StarFlagTask4 is5920. That misses
+the required5914 boundary by six frames. The calculation uses the actual clock
+phase and accounts for the fact that later contact reduces the displayed clock.
+
+This is a bound on ordinary small-Mario movement with unchanged startup/timer
+phase and the donor-style high-grab ending. It does not exclude powerup/injury,
+other position or camera writers, different loading paths, or a different ending
+contact such as the165–167 band. It is not an emulator search or global optimality
+claim. The separate [low-contact audit](low-contact-source.md) covers simple
+Y162–164 substitutions. No additional controller trials ran for either audit.
+
+Run `python3 experiments/E043-screen-edge-ending/offset_bound.py` to reproduce
+the pinned source/trace and exact-arithmetic checks. The successful foothold,
+failed fixed recovery and verified published mechanism remain available as
+evidence if a different mechanism changes these assumptions. E043 closes with
+no frame-rule or calibrated finish saving; R000 remains the record.
