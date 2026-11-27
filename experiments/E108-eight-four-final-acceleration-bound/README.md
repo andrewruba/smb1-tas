@@ -19,8 +19,8 @@ Use R000's original-start pinned FCEUX trace on 17589–17867. Verify the
 trace and movie hashes against their reports. Model the game state after
 17589. On 17590–17621 apply every horizontal input combination, B,
 Down, and Up. Allow ground/air at horizontal physics independently of
-the pre-physics Down filter. This also permits every effects class of
-the A button in the modeled horizontal update. Controller inputs that
+the pre-physics Down filter. This also permits the A button's movement
+dispatch effects in the modeled horizontal update. Controller inputs that
 pause or leave normal dry-land gameplay are outside this model.
 
 Use the PRG0 implementation of `PlayerCtrlRoutine`, `X_Physics`,
@@ -52,3 +52,23 @@ python3 experiments/E108-eight-four-final-acceleration-bound/model.py
 ```
 
 Large model output, if needed, stays under `local/experiments/E108/`.
+
+## Result
+
+The model completed 2,132,704 transitions. It checked 37 updates each
+from the original R000 and the changed E037 pinned FCEUX replays.
+All 74 positions and all seven modeled movement fields on each update
+matched. The grounded filter and the physics dispatch can vary
+independently in the search, so some of the states it admits have no
+corresponding playable controller history.
+
+The lead reaches 1.25 pixels on 17620 and remains 1.25 on 17621.
+R000 covers 2.5 pixels per update from there through 17866. With the
+modeled speed cap of 40, the largest possible ordinary X on 17866 is
+4803.8125. The axe needs 4804 on that update, leaving 3/16 pixel to
+find through an earlier room arrival or a different movement interaction.
+This calculation leaves geometric collision paths outside its scope.
+
+[Evidence](evidence.json) contains the input trace hashes, state counts
+and exact X maximum for every modeled frame. No new controller movie
+or finish timing was produced.
