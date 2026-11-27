@@ -1,0 +1,338 @@
+{
+  "native": {
+    "early-turn-001": {
+      "first_event_histogram": {
+        "correct_destination": {
+          "16507": 50,
+          "16505": 25,
+          "16504": 50,
+          "16503": 75
+        },
+        "loaded_floor_turn": {
+          "16516": 25,
+          "16518": 15,
+          "16519": 35,
+          "16521": 15,
+          "16522": 15,
+          "16520": 15,
+          "16524": 10,
+          "16525": 15,
+          "16523": 15,
+          "16526": 15,
+          "16527": 4,
+          "16513": 10,
+          "16515": 10
+        }
+      },
+      "counters": {
+        "episodes": 376,
+        "control_replays": 1,
+        "emulated_frames": 123163,
+        "comparison_frames": 283,
+        "context_snapshots": 1995,
+        "context_events": 399
+      },
+      "commit": "a0d6d8270b70c50f7af92e2e90abfc029a5c703d",
+      "manifest_sha256": "85795e7f39741e611e884b520f639bb806487fcea9e8dbc55fb98ba1fe508e2b"
+    },
+    "far-turn-001": {
+      "first_event_histogram": {
+        "correct_destination": {
+          "16503": 51,
+          "16505": 25,
+          "16504": 25,
+          "16507": 20
+        },
+        "loaded_floor_turn": {
+          "16523": 1,
+          "16518": 5,
+          "16519": 5,
+          "16521": 5,
+          "16522": 5,
+          "16524": 5,
+          "16525": 5,
+          "16527": 4,
+          "16529": 4,
+          "16530": 36,
+          "16532": 3,
+          "16533": 6,
+          "16534": 9,
+          "16535": 3
+        }
+      },
+      "counters": {
+        "episodes": 126,
+        "control_replays": 1,
+        "emulated_frames": 50397,
+        "comparison_frames": 267,
+        "context_snapshots": 1085,
+        "context_events": 217
+      },
+      "commit": "a0d6d8270b70c50f7af92e2e90abfc029a5c703d",
+      "manifest_sha256": "858c08f466f5281fe45e1f0dab447566d85fc046b20382e2cef3a164c128e400"
+    }
+  },
+  "selected_loaded_turn": [
+    {
+      "frame": 16512,
+      "x": 3461.75,
+      "y": 128,
+      "state": 0,
+      "x_speed": 9,
+      "speed_cache": 9,
+      "force": 144,
+      "camera": 3349,
+      "running_speed": 40,
+      "area_pointer": 2,
+      "entrance": 0
+    },
+    {
+      "frame": 16513,
+      "x": 3461.625,
+      "y": 128,
+      "state": 0,
+      "x_speed": -2,
+      "speed_cache": 2,
+      "force": 96,
+      "camera": 3349,
+      "running_speed": 40,
+      "area_pointer": 2,
+      "entrance": 0
+    },
+    {
+      "frame": 16514,
+      "x": 3461.4375,
+      "y": 128,
+      "state": 0,
+      "x_speed": -3,
+      "speed_cache": 3,
+      "force": 124,
+      "camera": 3349,
+      "running_speed": 0,
+      "area_pointer": 2,
+      "entrance": 0
+    },
+    {
+      "frame": 16521,
+      "x": 3458.5625,
+      "y": 128,
+      "state": 0,
+      "x_speed": -9,
+      "speed_cache": 9,
+      "force": 64,
+      "camera": 3349,
+      "running_speed": 0,
+      "area_pointer": 2,
+      "entrance": 0
+    },
+    {
+      "frame": 16531,
+      "x": 3449.75,
+      "y": 128,
+      "state": 0,
+      "x_speed": -18,
+      "speed_cache": 18,
+      "force": 88,
+      "camera": 3349,
+      "running_speed": 0,
+      "area_pointer": 2,
+      "entrance": 0
+    },
+    {
+      "frame": 16533,
+      "x": 3447.3125,
+      "y": 128,
+      "state": 0,
+      "x_speed": -20,
+      "speed_cache": 20,
+      "force": 144,
+      "camera": 3349,
+      "running_speed": 0,
+      "area_pointer": 2,
+      "entrance": 0
+    },
+    {
+      "frame": 16534,
+      "x": 3446.0,
+      "y": 128,
+      "state": 0,
+      "x_speed": -21,
+      "speed_cache": 21,
+      "force": 172,
+      "camera": 3349,
+      "running_speed": 0,
+      "area_pointer": 2,
+      "entrance": 0
+    },
+    {
+      "frame": 16536,
+      "x": 3443.1875,
+      "y": 128,
+      "state": 0,
+      "x_speed": -23,
+      "speed_cache": 23,
+      "force": 228,
+      "camera": 3349,
+      "running_speed": 0,
+      "area_pointer": 2,
+      "entrance": 0
+    },
+    {
+      "frame": 16540,
+      "x": 3437.0625,
+      "y": 128,
+      "state": 0,
+      "x_speed": -26,
+      "speed_cache": 26,
+      "force": 84,
+      "camera": 3349,
+      "running_speed": 0,
+      "area_pointer": 2,
+      "entrance": 0
+    }
+  ],
+  "selected_support_fceux": {
+    "early-lip": {
+      "measurement": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E066-pipe-top-turn/candidates/early-lip.fm2",
+        "input_rows": 17868,
+        "last_active_row": 17849,
+        "hashes": {
+          "movie": "a9ac0cf2b64fe385ce51b195ddad2c4e6cd27e0be76b76d8e2fc61004438c169",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "6d9871aaf122bff46c11a7533e473ab40eb470b2d04f9c08ab6a596bbf0adfc0",
+          "driver": "51d8271b7f94a5de58e4eee326cdee414dafa9850e140dfb92ce66ca5da9bb8d"
+        },
+        "source": {
+          "commit": "a0d6d8270b70c50f7af92e2e90abfc029a5c703d",
+          "dirty": false
+        },
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E066-pipe-top-turn/candidates/early-lip.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/scripts/measure_timing.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "events": {
+          "lua_start": 0
+        },
+        "full_completion": false,
+        "underwater_ready_frame": null,
+        "published_convention_frame": null,
+        "note": "Published convention is the first display frame after the axe trigger. Check captured images; raw counters and input length are separate.",
+        "trace_sha256": "a213f4e99d5f6547f23b8d5f833b6d92bf115d46c05763f08f6cecf0cbcd9cdc",
+        "wall_seconds": 8.981
+      },
+      "support_frame": {
+        "frame": "16472",
+        "world": "7",
+        "level": "3",
+        "mode": "1",
+        "task": "3",
+        "engine": "8",
+        "area_type": "3",
+        "area_pointer": "101",
+        "entrance_page": "1",
+        "x_page": "13",
+        "x": "52",
+        "x_sub": "192",
+        "x_speed": "40",
+        "x_force": "160",
+        "y": "80",
+        "camera_page": "12",
+        "camera_x": "196",
+        "interval": "14",
+        "end_timer": "0",
+        "saved_pad": "65",
+        "oam_visible": "27"
+      }
+    },
+    "far-lip": {
+      "measurement": {
+        "status": "complete",
+        "movie": "/Users/andrewruba/code/smb1-tas/experiments/E066-pipe-top-turn/candidates/far-lip.fm2",
+        "input_rows": 17868,
+        "last_active_row": 17849,
+        "hashes": {
+          "movie": "2681c7f64fc5f38b425de8a59441f43a36456cb1224d0abb86055584c7fa066e",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "6d9871aaf122bff46c11a7533e473ab40eb470b2d04f9c08ab6a596bbf0adfc0",
+          "driver": "51d8271b7f94a5de58e4eee326cdee414dafa9850e140dfb92ce66ca5da9bb8d"
+        },
+        "source": {
+          "commit": "a0d6d8270b70c50f7af92e2e90abfc029a5c703d",
+          "dirty": false
+        },
+        "settings": {
+          "PAL": 0,
+          "NewPPU": 0
+        },
+        "command": [
+          "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+          "--sound",
+          "0",
+          "--pal",
+          "0",
+          "--newppu",
+          "0",
+          "--no-config",
+          "1",
+          "--playmov",
+          "/Users/andrewruba/code/smb1-tas/experiments/E066-pipe-top-turn/candidates/far-lip.fm2",
+          "--loadlua",
+          "/Users/andrewruba/code/smb1-tas/scripts/measure_timing.lua",
+          "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+        ],
+        "events": {
+          "lua_start": 0
+        },
+        "full_completion": false,
+        "underwater_ready_frame": null,
+        "published_convention_frame": null,
+        "note": "Published convention is the first display frame after the axe trigger. Check captured images; raw counters and input length are separate.",
+        "trace_sha256": "63cde5990dd46b137ed64e0248e6d7c2005b4f50cf6df08b19ff39b7bacfe024",
+        "wall_seconds": 8.773
+      },
+      "support_frame": {
+        "frame": "16488",
+        "world": "7",
+        "level": "3",
+        "mode": "1",
+        "task": "3",
+        "engine": "8",
+        "area_type": "3",
+        "area_pointer": "101",
+        "entrance_page": "1",
+        "x_page": "13",
+        "x": "92",
+        "x_sub": "192",
+        "x_speed": "40",
+        "x_force": "224",
+        "y": "80",
+        "camera_page": "12",
+        "camera_x": "236",
+        "interval": "19",
+        "end_timer": "0",
+        "saved_pad": "65",
+        "oam_visible": "27"
+      }
+    }
+  }
+}

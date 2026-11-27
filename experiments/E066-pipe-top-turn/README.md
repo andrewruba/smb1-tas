@@ -102,3 +102,37 @@ python3 scripts/measure_timing.py --limit 16556 \
   --movie experiments/E066-pipe-top-turn/candidates/far-lip.fm2 \
   --out local/experiments/E066/far-lip-fceux-001
 ```
+
+## Return screen and paced floor-turn refinement
+
+FCEUX independently records the left-lip state on16,472 and far-lip state on
+16,488 at the native X/Y/velocity. The 500 native continuations load
+destination2/0 as early as16,503. The selected left-lip short-jump history
+turns left on the lower floor at16,513, X3461.625/Y128, raw−2, camera3349.
+For comparison, the baseline completes its leftward floor landing at16,531.
+The earlier loaded turn needs its speed rebuilt. Holding Left+B keeps it at
+X3447.3125/raw−20 on16,533 versus R000 X3441.625/raw−26. None of the
+tested jumps enters the correct water pipe in this screen.
+[Observation evidence](evidence-turn.json)
+
+The observed Left+B brake begins16,495. Starting it on16,493 or16,494
+targets a shorter overshoot after the high pipe departure. From the selected
+`early-floor-turn.fm2` at16,480, test zero through four B-only coasting
+inputs from16,481 before resuming Right+B. Then start the Left+B brake
+on16,493/94/95. The coasting schedule varies the force remainder available
+to cross X3457 without treating equal capped X as state equivalence.
+Try leftward return jumps beginning16,531/33/35/37/39/41, immediately
+preceded by one Right preparation. Hold A for6/10/13 updates. Begin Down
+alone on16,546 or16,553 and hold through16,565. Drop cases without a
+separate Left+B update between the chosen A hold and Down request.
+Exactly390 changed histories remain. They run through16,762, with the
+automatic baseline and restoration control bringing the maximum to127,024
+updates. This is the defined final refinement for these support histories.
+
+```sh
+python3 experiments/E066-pipe-top-turn/repair.py
+python3 experiments/E066-pipe-top-turn/repair.py --check
+python3 scripts/try_inputs_v3.py --config local/experiments/E066/generated/return-refinement.json \
+  --movie experiments/E066-pipe-top-turn/candidates/early-floor-turn.fm2 \
+  --out local/experiments/E066/refinement-001
+```
