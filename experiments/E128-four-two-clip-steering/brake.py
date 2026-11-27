@@ -26,7 +26,8 @@ def config(hold):
             pads[coast] = B
         for frame in range(BRANCH + 1, BRANCH + 1 + hold):
             pads[frame] = pads[frame][:-1] + "A"
-        name = f"d{delay}-{before[0]}-b{brake}-c{coast}"
+        lead = "run" if before == RB else "neutral"
+        name = f"d{delay}-{lead}-b{brake}-c{coast}"
         distinct.setdefault(tuple(pads.items()), name)
     trials = [dict(id=name, edits=[dict(frame=f, length=1, buttons=mask) for f, mask in pads])
               for pads, name in distinct.items()]
