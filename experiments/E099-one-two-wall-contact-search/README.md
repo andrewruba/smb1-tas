@@ -128,3 +128,16 @@ budgets are 76,800 and 69,120 input expansions respectively.
 python3 experiments/E099-one-two-wall-contact-search/search.py --seed new-upper
 python3 experiments/E099-one-two-wall-contact-search/search.py --seed archived-upper
 ```
+
+The A-only observations reach Y44 still rising and do not produce the
+predicted immediate inward correction from either support. The new
+earlier Y48 seed does yield a different adaptive continuation. It reaches
+X2688.0625/Y32 on 3595, and 156 of the retained 160 paths are still walking
+at Y32 on 3662. The fastest is X2806.1875 at raw speed 40 and camera X2676.
+The original export chose only Y64 finalists. Repeat this one seed with a
+Y32 export of the same observed paths. This is a deterministic repeat
+with the same inputs, ranking, and expansion limit during the search.
+
+```sh
+python3 experiments/E099-one-two-wall-contact-search/search.py --seed new-upper --attempt 2
+```

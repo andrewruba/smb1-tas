@@ -126,7 +126,7 @@ end
 
 local rows = assert(io.open(job.out..'/roof.csv','w'))
 rows:write('frame,path_id,x,y,speed,timer,camera,state,live\n')
-local finalists = {}
+local finalists = {[32]={},[64]={}}
 for index,n in ipairs(nodes) do
   restore(n,true)
   local suffix = n.path
@@ -137,20 +137,25 @@ for index,n in ipairs(nodes) do
       local p = observation(suffix)
       rows:write(table.concat({frame,index,p.x,p.y,p.speed,p.timer,p.camera,p.state,
                                active() and 1 or 0},','),'\n')
-      if frame==job.tail and active() and p.y==64 and p.state==0 then
+      if frame==job.tail and active() and finalists[p.y] and p.state==0 then
         p.score = 2*p.camera-p.x
-        finalists[#finalists+1] = p
+        local at_height = finalists[p.y]
+        at_height[#at_height+1] = p
       end
     end
   end
 end
-table.sort(finalists,rank)
-local bins = {}
-for index,n in ipairs(finalists) do
-  local separation = math.floor(n.x)-n.camera
-  if index<=16 or (bins[separation] or 0)<2 then
-    save('roof',job.tail,index,n)
-    bins[separation] = (bins[separation] or 0)+1
+for _, height in ipairs({32,64}) do
+  local at_height = finalists[height]
+  table.sort(at_height,rank)
+  local bins = {}
+  local kind = height==32 and 'inside-roof' or 'roof'
+  for index,n in ipairs(at_height) do
+    local separation = math.floor(n.x)-n.camera
+    if index<=16 or (bins[separation] or 0)<2 then
+      save(kind,job.tail,index,n)
+      bins[separation] = (bins[separation] or 0)+1
+    end
   end
 end
 rows:close(); paths:close(); layers:close()
