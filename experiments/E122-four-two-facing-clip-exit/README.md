@@ -69,3 +69,39 @@ done
 ```
 
 Keep exhaustive logs and unselected movies in `local/experiments/E122/`.
+
+## Measured clip exits and middle-route transfer
+
+Both exits face 3 with force 208 after Left+Right+B on 6797
+and A+B on 6798. [Accelerating immediately](candidates/facing-acceleration.fm2)
+on 6799 first reaches raw 2 and gives X493.4375 with camera
+361 on 6813. It is grounded at X494.9375 with camera 362
+and force 208 on 6814, for 132 integer pixels of separation.
+
+The [extra coast](candidates/third-clip-correction.fm2) on
+6799 pushes Mario to X482 and refreshes the timer to 16.
+Right+B from 6800 reaches loaded ground at X494.4375/Y112,
+raw 24, force 48 and camera 361 on 6814, one update before
+the balanced E121 exit. This has 133 integer pixels of
+separation. The next Right+B keeps 133 at X496/camera363
+and crosses to raw 25 with force 248. These are changed
+native state observations and will be checked in FCEUX.
+
+From each exact 6814 state, use Right+B with one Left+B
+preparation on 6815–6819 and Right+B+A for one to four
+updates starting the following frame. Copy the leading
+E117 continuation starting with its 6837 input, shifted
+two or one updates earlier, unshifted, or one update later.
+Use Right+B after copying its 7152 setup through the horizon.
+This is 80 histories per seed, one direct and one restored
+parent per batch, and up to 69,060 total advances. Measure
+settled 6843 progress and actual live position, speed and
+camera at the 7152 source approach. A lead with the required
+separation earns an earlier Down test through warp-room control.
+
+```sh
+for seed in facing correction; do
+  python3 experiments/E122-four-two-facing-clip-exit/carry.py "$seed" --check
+  python3 experiments/E122-four-two-facing-clip-exit/carry.py "$seed"
+done
+```
