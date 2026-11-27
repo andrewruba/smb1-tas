@@ -42,12 +42,10 @@ local function capture(path, bytes)
   n.score = n.x + n.speed / 12 - height / 4
   if n.x >= 2688 then n.score = n.score + (n.camera-2563) / 3 - n.timer / 8 end
   if job.target_height then
+    local separation = math.floor(n.x) - n.camera
     n.score = n.x + n.speed / 12 - math.abs(n.y-job.target_height) / 3
-    if n.x >= 2686 then
-      local separation = math.floor(n.x) - n.camera
-      n.score = n.score + (n.camera-2563) / 2 - n.timer / 2
-        - math.max(separation-job.target_separation,0) * job.separation_weight
-    end
+      + (n.camera-2563) / 2 - n.timer / 6
+      - math.max(separation-job.target_separation,0) * job.separation_weight
   end
   n.bucket = table.concat({math.floor(n.x), math.floor(n.y/2), n.state,
       n.moving, math.floor(n.vy/2), math.floor(n.speed/4), math.floor(n.timer/4)}, ':')
