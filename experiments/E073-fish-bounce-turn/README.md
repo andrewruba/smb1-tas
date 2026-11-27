@@ -231,3 +231,25 @@ python3 scripts/try_inputs_v3.py --config local/experiments/E073/generated/fish-
   --movie experiments/E073-fish-bounce-turn/candidates/near-fish-far-lip.fm2 \
   --out local/experiments/E073/fish-ceiling-001
 ```
+
+The first ceiling approach completed 193 episodes. Every changed
+history met the rising fish before reaching the ceiling. The
+brake delayed the first contact from 16500 to 16502 in 18 cases.
+The other 174 still entered the death routine on 16500.
+
+A grounded facing change can increase the later airborne brake.
+Use the same far-lip input movie through 16490, apply Left+B on
+16491, then launch with Right+B+A on 16492. Test A holds 6, 7, 8,
+10 and 14, and Left+B or Left+Right+B braking from 16493–16496
+for 5, 7, 9 or 11 updates. Return to Right+B after the brake.
+The limit is 160 changed histories, two controls, 23,294
+native updates and 3,220 context snapshots. Use the same event
+predicates and 16532 endpoint. This tests the delayed overlap
+using a different grounded state carried into the jump.
+
+```sh
+python3 experiments/E073-fish-bounce-turn/ceiling_prep.py
+python3 scripts/try_inputs_v3.py --config local/experiments/E073/generated/fish-ceiling-prep.json \
+  --movie experiments/E073-fish-bounce-turn/candidates/near-fish-far-lip.fm2 \
+  --out local/experiments/E073/fish-ceiling-prep-001
+```
