@@ -111,3 +111,34 @@ FCEUX validation of the bounce and return.
 python3 experiments/E105-eight-four-nearer-fish/returning.py --check
 python3 experiments/E105-eight-four-nearer-fish/returning.py
 ```
+
+### Horizontal limit of the measured bounce
+
+The actual return grid covers fixed launch and braking patterns.
+A separate source relaxation checks whether more flexible ordinary
+steering could suffice from any of the measured 16494 stomps.
+Start from the furthest-right X and largest camera value in the
+37 contacts, granting both to the same state and using raw speed
+40. Track exact X in sixteenths of a pixel and signed raw speed.
+Every update permits a raw speed change up to two in either
+direction and a cap of 40. Also grant a direct reduction to raw
+magnitude 24 from above that cap and a free skid that can reset
+a speed of magnitude 10 or less before friction. Allow these
+reductions in air as well as on ground. Grant the camera every
+positive integer step of Mario, without the scroll-position
+threshold, collision timer or parser delays. Cap the stored
+camera at the destination threshold 3345. This allows repeated
+crossings to contribute, and keeps the highest camera value for
+each identical X and speed. The model ignores Y and grants a
+valid Down and landing for free at the deadline.
+
+Use exactly 54 updates through 16548. Compare the minimum loaded
+X with the latest legal subpixel 3404.9375. This relaxation covers
+ordinary horizontal motion from the edited bounce states. A new
+ground or wall displacement, a different scroll writer or an
+earlier starting state needs separate measurement. The model
+never supplies a claimed controller movie, split or finish.
+
+```sh
+python3 experiments/E105-eight-four-nearer-fish/bound.py
+```
