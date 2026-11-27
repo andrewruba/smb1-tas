@@ -180,3 +180,39 @@ actual entry and correct fish-room control through 16420.
 python3 experiments/E088-second-room-startup-force/wall.py --seed early
 python3 experiments/E088-second-room-startup-force/wall.py --seed e044
 ```
+
+## Verified outcomes
+
+Pinned FCEUX places the [early-floor route](candidates/early-full-speed-floor.fm2)
+on Y176 at X2043.5625 at frame **16012**, two updates before the native
+milestone begins accepting the next page. This is 13 frames ahead of
+R000's 16025 floor landing at the same raw speed. Both later plant families
+reach the far floor on 16131, two frames early, and the strongest early
+plant branch preserves that contact in FCEUX. Its second jump bypasses
+the first Paratroopa and lands on the decorative pipe at full speed.
+
+The 1,680 wall entries include 80 duplicates. Across both batches,
+20 changed histories enter the raised pipe on 16184 and reach playable
+fish control on 16354. Another 58 enter on 16185 and reach the fish room
+on 16355. No changed entry is earlier than 16184. The best observed
+grounded Down contact on 16183 repeats the 1/16-pixel miss at X2435.9375
+with force 220. A different earlier exit run-off or contact would still
+need to advance the actual entry.
+
+Three pinned FCEUX replays supply exact grounded tails at 16178.
+`ground.py` checks the E017 source model against all five updates in
+each replay, then checks all 3,888 sequences of its original six masks
+before the final Down. The maximum remains X2435.9375. These cases
+cover only the three observed starts and their grounded movement model.
+
+The [retained continuation](candidates/early-floor-room-tie.fm2) replays
+from power-on in pinned FCEUX 2.8.0. It reaches the fish room on 16354,
+water on 16719, and the internal axe on 17867. Review of the capture
+sequence confirms the displayed axe frame on 17868 and the ending
+event on 18757. R000 remains the project best.
+
+E088 completed 3,389 changed fixed trial entries and 468,000 adaptive
+controller branches. [Compact evidence](evidence.json) contains the
+counts, replay comparisons and hashes. With the local output in place,
+run `python3 experiments/E088-second-room-startup-force/catalog.py` to
+rebuild it.

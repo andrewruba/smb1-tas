@@ -1,0 +1,938 @@
+{
+  "changed": 3389,
+  "batches": {
+    "fixed": {
+      "changed": 307,
+      "distinct_movies": 308,
+      "source": {
+        "commit": "acc0cee5dda877630dad2ba49f44f310d03ca02d",
+        "dirty": false
+      },
+      "counters": {
+        "episodes": 308,
+        "control_replays": 1,
+        "emulated_frames": 166724,
+        "comparison_frames": 488
+      },
+      "milestones": {
+        "next_pipe": {
+          "15972": 1
+        }
+      },
+      "earliest_milestones": {
+        "next_pipe": {
+          "frame": 15972,
+          "episode": "air15939-128-land130-prep15941-64",
+          "x": 1941.6875,
+          "y": 128,
+          "speed": 40,
+          "force": 88,
+          "state": 0,
+          "y_speed": 0,
+          "engine": 8,
+          "facing": 2,
+          "moving": 1,
+          "pointer": 101,
+          "entrance": 1,
+          "camera": 1832
+        }
+      },
+      "furthest_correct_destination_16183": null,
+      "outputs_sha256": {
+        "runner.log": "174bcc68b86989b7da5d598c082cdb8423bb570b7a605afecfff06791bcfe1d5",
+        "complete.txt": "f3a15887d909737cf4115b9856fefcbb7ff1d3ecb80d67c11b9bcec8532a5138",
+        "trace.csv": "06df26e0b14f6e936c9f8f3aaff8b57a56a9d9fcc79f24b4887166880e11bbad",
+        "milestones-raw.csv": "443fe7166251c8851300cae27d28d413427af887dda3375dc03deda104aaa866",
+        "episodes.csv": "1fbc075e047e3374749c19ba6b4c4af80c52c6aa42fc823f886e9c46ac4c122a",
+        "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+        "job.lua": "79e46e70c0d2a83b5c32d9f11f9a942db9e2c0daf5f23cd1f28645363c498113",
+        "milestones.csv": "e7c20456cab04c33ab9a74a569821d54d47a2336badddab11dcf8d18f24ce7ab"
+      }
+    },
+    "early-transfer": {
+      "changed": 56,
+      "distinct_movies": 57,
+      "source": {
+        "commit": "43c4b2a9fa31873b1dc09a4c9079a83efbe6e677",
+        "dirty": false
+      },
+      "counters": {
+        "episodes": 57,
+        "control_replays": 1,
+        "emulated_frames": 19683,
+        "comparison_frames": 64
+      },
+      "milestones": {
+        "next_floor": {
+          "16019": 3,
+          "16021": 3,
+          "16022": 3,
+          "16024": 4,
+          "16025": 5,
+          "16014": 15,
+          "16015": 5,
+          "16020": 2,
+          "16023": 3,
+          "16016": 4,
+          "16026": 3,
+          "16017": 3,
+          "16018": 3
+        }
+      },
+      "earliest_milestones": {
+        "next_floor": {
+          "frame": 16014,
+          "episode": "j15972h6",
+          "x": 2048.5625,
+          "y": 176,
+          "speed": 40,
+          "force": 20,
+          "state": 0,
+          "y_speed": 0,
+          "engine": 8,
+          "facing": 1,
+          "moving": 1,
+          "pointer": 101,
+          "entrance": 1,
+          "camera": 1936
+        }
+      },
+      "furthest_correct_destination_16183": null,
+      "outputs_sha256": {
+        "runner.log": "def658e26952cc200c27f0cc7d689eaab9fed9155ccaa4e05169187afe6ef8b3",
+        "complete.txt": "92aa825e81ada203b0a76280f5122461fab4bad2bfd9a2e26e66f6ce1ac556ea",
+        "trace.csv": "54911f26bb62ef272a19dea8d5d6d94b001560bd98bee9a867b4d6887c87a637",
+        "milestones-raw.csv": "da421c8eaa2189a452810cb24b0c0abeab35c4a56e7917fe6cbd039e0d98b6d7",
+        "episodes.csv": "822ab43d505f95103255068cc00f91856346776610ef19f7b9d23b098fe9a696",
+        "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+        "job.lua": "a38ea10bd67f62b386b10c589018dc38c541d5d35ad1c2ceb45782692364129f",
+        "milestones.csv": "dd81130c45bdaac0a8b514cd55924523fd8c2b2fef02116db8c064e333d3cbde"
+      }
+    },
+    "plant-transfer": {
+      "changed": 576,
+      "distinct_movies": 577,
+      "source": {
+        "commit": "43c4b2a9fa31873b1dc09a4c9079a83efbe6e677",
+        "dirty": false
+      },
+      "counters": {
+        "episodes": 577,
+        "control_replays": 1,
+        "emulated_frames": 79027,
+        "comparison_frames": 109
+      },
+      "milestones": {
+        "after_plant_floor": {
+          "16064": 48,
+          "16063": 60,
+          "16059": 36,
+          "16061": 24,
+          "16062": 24,
+          "16065": 24,
+          "16066": 24,
+          "16067": 36,
+          "16060": 24,
+          "16068": 24,
+          "16069": 12
+        },
+        "ascending_stomp": {
+          "16069": 38
+        },
+        "decorative_pipe": {
+          "16108": 14,
+          "16104": 3,
+          "16105": 5,
+          "16106": 7,
+          "16107": 9
+        },
+        "far_gap_floor": {
+          "16131": 38
+        }
+      },
+      "earliest_milestones": {
+        "after_plant_floor": {
+          "frame": 16059,
+          "episode": "j16026h10-j0",
+          "x": 2161.0625,
+          "y": 176,
+          "speed": 40,
+          "force": 48,
+          "state": 0,
+          "y_speed": 0,
+          "engine": 8,
+          "facing": 1,
+          "moving": 1,
+          "pointer": 101,
+          "entrance": 1,
+          "camera": 2049
+        },
+        "ascending_stomp": {
+          "frame": 16069,
+          "episode": "j16026h8-j16065",
+          "x": 2186.0625,
+          "y": 152,
+          "speed": 40,
+          "force": 24,
+          "state": 1,
+          "y_speed": -4,
+          "engine": 8,
+          "facing": 1,
+          "moving": 1,
+          "pointer": 101,
+          "entrance": 1,
+          "camera": 2074
+        },
+        "decorative_pipe": {
+          "frame": 16104,
+          "episode": "j16026h10-j16060",
+          "x": 2273.5625,
+          "y": 128,
+          "speed": 40,
+          "force": 68,
+          "state": 0,
+          "y_speed": 0,
+          "engine": 8,
+          "facing": 1,
+          "moving": 1,
+          "pointer": 101,
+          "entrance": 1,
+          "camera": 2161
+        },
+        "far_gap_floor": {
+          "frame": 16131,
+          "episode": "j16026h9-j16064",
+          "x": 2341.0625,
+          "y": 176,
+          "speed": 40,
+          "force": 80,
+          "state": 0,
+          "y_speed": 0,
+          "engine": 8,
+          "facing": 1,
+          "moving": 1,
+          "pointer": 101,
+          "entrance": 1,
+          "camera": 2229
+        }
+      },
+      "furthest_correct_destination_16183": null,
+      "outputs_sha256": {
+        "runner.log": "ab700f697407d4db4acc85d78dd3f909fa0f4d5f65376693a193b4d3b26ed531",
+        "complete.txt": "58a574da4ca2fd77f22f5211592780fa2a031481b8f3368473cac7d4ab6933c6",
+        "trace.csv": "89625e6e25c047f6e3215d9de33f57d58d2a72760ff0f05481f26ad434c4517b",
+        "milestones-raw.csv": "e98191db976f0eabf42d14db248749677ffcbe54831deaf97c0b8412add0629a",
+        "episodes.csv": "7eb981b3f4e0a2898048ade997184352635c85d0c07cc749796b121073820e6c",
+        "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+        "job.lua": "3e8fe71352cd5094b96614a135b85f67de578933e70d79efed0c86b54eaba528",
+        "milestones.csv": "46b14a3e2f387492a1e79e7e4ee5ce0e611d464daa09d401f9f982aa189a980f"
+      }
+    },
+    "early-plant": {
+      "changed": 770,
+      "distinct_movies": 771,
+      "source": {
+        "commit": "2e67abc2ef5da521038849fa7a08bafa5aaea2f7",
+        "dirty": false
+      },
+      "counters": {
+        "episodes": 771,
+        "control_replays": 1,
+        "emulated_frames": 108654,
+        "comparison_frames": 120
+      },
+      "milestones": {
+        "after_plant_floor": {
+          "16064": 21,
+          "16059": 14,
+          "16060": 14,
+          "16063": 49,
+          "16061": 14,
+          "16062": 7,
+          "16065": 7,
+          "16066": 7
+        },
+        "ascending_stomp": {
+          "16069": 18
+        },
+        "decorative_pipe": {
+          "16104": 2,
+          "16106": 6,
+          "16108": 14
+        },
+        "far_gap_floor": {
+          "16131": 22
+        }
+      },
+      "earliest_milestones": {
+        "after_plant_floor": {
+          "frame": 16059,
+          "episode": "j16018h16-j0",
+          "x": 2161.0625,
+          "y": 176,
+          "speed": 40,
+          "force": 40,
+          "state": 0,
+          "y_speed": 0,
+          "engine": 8,
+          "facing": 1,
+          "moving": 1,
+          "pointer": 101,
+          "entrance": 1,
+          "camera": 2049
+        },
+        "ascending_stomp": {
+          "frame": 16069,
+          "episode": "j16016h16-j16066",
+          "x": 2186.0625,
+          "y": 156,
+          "speed": 40,
+          "force": 16,
+          "state": 1,
+          "y_speed": -4,
+          "engine": 8,
+          "facing": 1,
+          "moving": 1,
+          "pointer": 101,
+          "entrance": 1,
+          "camera": 2074
+        },
+        "decorative_pipe": {
+          "frame": 16104,
+          "episode": "j16018h16-j16060",
+          "x": 2273.5625,
+          "y": 128,
+          "speed": 40,
+          "force": 60,
+          "state": 0,
+          "y_speed": 0,
+          "engine": 8,
+          "facing": 1,
+          "moving": 1,
+          "pointer": 101,
+          "entrance": 1,
+          "camera": 2161
+        },
+        "far_gap_floor": {
+          "frame": 16131,
+          "episode": "j16018h16-j16060",
+          "x": 2341.0625,
+          "y": 176,
+          "speed": 40,
+          "force": 72,
+          "state": 0,
+          "y_speed": 0,
+          "engine": 8,
+          "facing": 1,
+          "moving": 1,
+          "pointer": 101,
+          "entrance": 1,
+          "camera": 2229
+        }
+      },
+      "furthest_correct_destination_16183": null,
+      "outputs_sha256": {
+        "runner.log": "511283436bff178ecebb97ef2afa54ff5b9a85e584059ce64a7642377ab2f5fd",
+        "complete.txt": "048f83866672d9222a875ec3b5d659fc896f95d78bb6af457e99dec3ff23ce6c",
+        "trace.csv": "f7d799723dea6324f8a42d0d0718c6ca8078a8cac2bef74d61c5b37fdeabc8a6",
+        "milestones-raw.csv": "f1e2d16e82e994ed9433b20b257c668729b15f452b41bf33b0ccfa28193f9b78",
+        "episodes.csv": "fb6d9cb9da4459de76d35217c9156178bd11be930a753fa37ebd5a40c542028c",
+        "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+        "job.lua": "c4e1743c524116960c825ff0684a384de1884c5ea2b54d3fd898602c1b68d405",
+        "milestones.csv": "7279ca3cdd2d07b8ddf849ae636253b83ca82f26778091421d8bc89aa8378d38"
+      }
+    },
+    "wall-early": {
+      "changed": 840,
+      "distinct_movies": 801,
+      "source": {
+        "commit": "a2a339333a2765c225d480c4c0b58150c96b4865",
+        "dirty": false
+      },
+      "counters": {
+        "episodes": 841,
+        "control_replays": 1,
+        "emulated_frames": 259469,
+        "comparison_frames": 289
+      },
+      "milestones": {
+        "wall_ground": {
+          "16163": 212,
+          "16164": 7
+        },
+        "raised_pipe": {
+          "16184": 8,
+          "16185": 29
+        },
+        "fish_room": {
+          "16354": 8,
+          "16355": 29
+        }
+      },
+      "earliest_milestones": {
+        "wall_ground": {
+          "frame": 16163,
+          "episode": "j16132p130h27-b0-near",
+          "x": 2420.0625,
+          "y": 96,
+          "speed": 0,
+          "force": 20,
+          "state": 0,
+          "y_speed": 0,
+          "engine": 8,
+          "facing": 1,
+          "moving": 1,
+          "pointer": 101,
+          "entrance": 12,
+          "camera": 2309
+        },
+        "raised_pipe": {
+          "frame": 16184,
+          "episode": "j16133p64h25-b16156-near",
+          "x": 2436.5,
+          "y": 64,
+          "speed": 25,
+          "force": 144,
+          "state": 0,
+          "y_speed": 0,
+          "engine": 3,
+          "facing": 1,
+          "moving": 1,
+          "pointer": 101,
+          "entrance": 12,
+          "camera": 2316
+        },
+        "fish_room": {
+          "frame": 16354,
+          "episode": "j16133p64h25-b16156-near",
+          "x": 3128.0,
+          "y": 144,
+          "speed": 0,
+          "force": 0,
+          "state": 0,
+          "y_speed": 0,
+          "engine": 8,
+          "facing": 1,
+          "moving": 0,
+          "pointer": 101,
+          "entrance": 12,
+          "camera": 3072
+        }
+      },
+      "furthest_correct_destination_16183": {
+        "episode": "j16133p64h21-b16158-near",
+        "x": 2435.1875,
+        "y": 176,
+        "speed": 26,
+        "force": 40,
+        "state": 0,
+        "y_speed": 0,
+        "engine": 8,
+        "facing": 1,
+        "moving": 1,
+        "pointer": 101,
+        "entrance": 12,
+        "camera": 2315
+      },
+      "outputs_sha256": {
+        "runner.log": "3ebe0ece533a5ac9d9ea4243ffc266387046ed0fa7dd656bdebd90bc222623d1",
+        "complete.txt": "dd7876d8548b53feea8cdefc035ef8d614e16060277396a0245c63929e40beba",
+        "trace.csv": "fb4b8f062b1bce703b54746cfaebd9311fc332410f4463ae3c4bd9b6ff00f326",
+        "milestones-raw.csv": "aad72d0146d618865bb5506978a78004daa97aa16e69f614e845cfc7a60db846",
+        "episodes.csv": "434d377a6690be3641e10e8744aa861c2d2290abc4c86973f6530c4e71c2127b",
+        "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+        "job.lua": "5f6a4c7ce70a0ad96ccac2da9e074318e88cbce753e9291cf90eb318f6b81fec",
+        "milestones.csv": "c03e3ca82e4c593ff13dafdea52406df68aafb0b710caf1f3b28064b4f140f20"
+      }
+    },
+    "wall-e044": {
+      "changed": 840,
+      "distinct_movies": 801,
+      "source": {
+        "commit": "a2a339333a2765c225d480c4c0b58150c96b4865",
+        "dirty": false
+      },
+      "counters": {
+        "episodes": 841,
+        "control_replays": 1,
+        "emulated_frames": 259469,
+        "comparison_frames": 289
+      },
+      "milestones": {
+        "wall_ground": {
+          "16163": 208,
+          "16164": 7
+        },
+        "raised_pipe": {
+          "16185": 29,
+          "16184": 12
+        },
+        "fish_room": {
+          "16355": 29,
+          "16354": 12
+        }
+      },
+      "earliest_milestones": {
+        "wall_ground": {
+          "frame": 16163,
+          "episode": "j16132p130h27-b0-near",
+          "x": 2420.0625,
+          "y": 96,
+          "speed": 0,
+          "force": 228,
+          "state": 0,
+          "y_speed": 0,
+          "engine": 8,
+          "facing": 1,
+          "moving": 1,
+          "pointer": 101,
+          "entrance": 12,
+          "camera": 2309
+        },
+        "raised_pipe": {
+          "frame": 16184,
+          "episode": "j16134p64h25-b16156-near",
+          "x": 2437.4375,
+          "y": 64,
+          "speed": 26,
+          "force": 68,
+          "state": 0,
+          "y_speed": 0,
+          "engine": 3,
+          "facing": 1,
+          "moving": 1,
+          "pointer": 101,
+          "entrance": 12,
+          "camera": 2316
+        },
+        "fish_room": {
+          "frame": 16354,
+          "episode": "j16134p64h25-b16156-near",
+          "x": 3128.0,
+          "y": 144,
+          "speed": 0,
+          "force": 0,
+          "state": 0,
+          "y_speed": 0,
+          "engine": 8,
+          "facing": 1,
+          "moving": 0,
+          "pointer": 101,
+          "entrance": 12,
+          "camera": 3072
+        }
+      },
+      "furthest_correct_destination_16183": {
+        "episode": "j16134p64h25-b16157-near",
+        "x": 2435.9375,
+        "y": 64,
+        "speed": 26,
+        "force": 220,
+        "state": 0,
+        "y_speed": 0,
+        "engine": 8,
+        "facing": 1,
+        "moving": 1,
+        "pointer": 101,
+        "entrance": 12,
+        "camera": 2314
+      },
+      "outputs_sha256": {
+        "runner.log": "3ebe0ece533a5ac9d9ea4243ffc266387046ed0fa7dd656bdebd90bc222623d1",
+        "complete.txt": "dd7876d8548b53feea8cdefc035ef8d614e16060277396a0245c63929e40beba",
+        "trace.csv": "97d7b89d93ba1b7add6aca04af72919ca67f218f9083f41b02c5c14176c2c73d",
+        "milestones-raw.csv": "990e161b116e5fbed7918c56d5db2914a3ba2e79a4c595bb7eb6eaf69e0b72be",
+        "episodes.csv": "007e098bf4420c9f4a35bf7f4051ed64091baa788826af10fe4880c37057803e",
+        "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+        "job.lua": "bff59b0d050f3386c317f85d592516a2f29183fcb8085ab57dc9f72fc8598a26",
+        "milestones.csv": "6e0e8836b9774190d57bf52492ba8fa92f373a563976c1f85d8d67d9d4bbb4eb"
+      }
+    }
+  },
+  "beam": {
+    "expansions": 468000,
+    "source": {
+      "commit": "acc0cee5dda877630dad2ba49f44f310d03ca02d",
+      "dirty": false
+    },
+    "positive_x": {
+      "15941": 0.0625,
+      "15942": 0.125,
+      "15943": 0.125,
+      "15944": 0.0625
+    },
+    "baseline_x": 1953.5625,
+    "terminal_x": 1953.5625,
+    "hashes": {
+      "job.lua": "70e830d474d62ebd2febf6ddb1f10823690fd653ad51e6b5ab42ebcc5eec52fc",
+      "pipe-one-sixteenth-short.fm2": "0d24eade017b1957a273c94f8c0c7e20fd8ccb439f06d2421016364c114d325a",
+      "Super Mario Bros. (Japan, USA).nes": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "nesl": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+      "search.lua": "fe516f6f76f8009e62fd9fa1240475a8f1fc01f494255f20aba6f4635ca9a87c"
+    },
+    "outputs_sha256": {
+      "useful.csv": "f650db87dd0e4ce28aa3eb4deca56a2a301010fb70e797598cbbdbd49cb855de",
+      "events.csv": "f9a201c6e2bb85f6dac8bd6285827fd50296f04def63832aec8d215cd833ef44",
+      "layers.csv": "86eb12146bca8b4235a1c1a3a8cf9933301b1a1ade6ffd3231d5858a35ef7fae",
+      "paths.csv": "93d1e0c1b87019d8e56b0fa9b96e471bc4bceb6d0a08c53f6557c85ea15d49f8"
+    }
+  },
+  "original_start_replays": {
+    "early-launch": {
+      "episode": "baseline",
+      "fields_matched": 168,
+      "checkpoints": {
+        "15971": {
+          "x": 1941.0625,
+          "y": 128,
+          "speed": 40,
+          "force": 96,
+          "state": 0,
+          "y_speed": 0,
+          "engine": 8,
+          "facing": 2,
+          "moving": 1,
+          "camera": 1833
+        },
+        "15972": {
+          "x": 1943.5625,
+          "y": 123,
+          "speed": 40,
+          "force": 96,
+          "state": 1,
+          "y_speed": -5,
+          "engine": 8,
+          "facing": 2,
+          "moving": 1,
+          "camera": 1834
+        },
+        "15976": {
+          "x": 1953.5625,
+          "y": 107,
+          "speed": 40,
+          "force": 96,
+          "state": 1,
+          "y_speed": -3,
+          "engine": 8,
+          "facing": 2,
+          "moving": 1,
+          "camera": 1841
+        }
+      },
+      "hashes": {
+        "movie": "71f003ee94ee2e84b2fdafde9d17c977f282f258ef0ca1737dbfb9f7098092d7",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+        "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+      },
+      "settings": {
+        "PAL": 0,
+        "NewPPU": 0
+      },
+      "trace_sha256": "1796dc36fc2994aaf40022e7375ffd9678b239a90c3500ce64e360d99b059c14"
+    },
+    "early-floor": {
+      "episode": "j15972h6",
+      "fields_matched": 441,
+      "checkpoints": {
+        "16012": {
+          "x": 2043.5625,
+          "y": 176,
+          "speed": 40,
+          "force": 104,
+          "state": 0,
+          "y_speed": 0,
+          "engine": 8,
+          "facing": 2,
+          "moving": 1,
+          "camera": 1931
+        },
+        "16014": {
+          "x": 2048.5625,
+          "y": 176,
+          "speed": 40,
+          "force": 20,
+          "state": 0,
+          "y_speed": 0,
+          "engine": 8,
+          "facing": 1,
+          "moving": 1,
+          "camera": 1936
+        },
+        "16019": {
+          "x": 2061.0625,
+          "y": 176,
+          "speed": 40,
+          "force": 136,
+          "state": 0,
+          "y_speed": 0,
+          "engine": 8,
+          "facing": 1,
+          "moving": 1,
+          "camera": 1949
+        },
+        "16025": {
+          "x": 2076.0625,
+          "y": 176,
+          "speed": 40,
+          "force": 224,
+          "state": 0,
+          "y_speed": 0,
+          "engine": 8,
+          "facing": 1,
+          "moving": 1,
+          "camera": 1964
+        }
+      },
+      "hashes": {
+        "movie": "063b90c61139958567b0a82cde878e46a807b6cb3f788028156dbdb0e23ebdd7",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+        "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+      },
+      "settings": {
+        "PAL": 0,
+        "NewPPU": 0
+      },
+      "trace_sha256": "b48f8a6068a4070df537cae58500d35497c7bafbc8a118ae7b13917f43070d7b"
+    },
+    "combined-hop": {
+      "episode": "j16018h16-j16060",
+      "fields_matched": 546,
+      "checkpoints": {
+        "16059": {
+          "x": 2161.0625,
+          "y": 176,
+          "speed": 40,
+          "force": 40,
+          "state": 0,
+          "y_speed": 0,
+          "engine": 8,
+          "facing": 1,
+          "moving": 1,
+          "camera": 2049
+        },
+        "16060": {
+          "x": 2163.5625,
+          "y": 171,
+          "speed": 40,
+          "force": 12,
+          "state": 1,
+          "y_speed": -5,
+          "engine": 8,
+          "facing": 1,
+          "moving": 1,
+          "camera": 2051
+        },
+        "16104": {
+          "x": 2273.5625,
+          "y": 128,
+          "speed": 40,
+          "force": 60,
+          "state": 0,
+          "y_speed": 0,
+          "engine": 8,
+          "facing": 1,
+          "moving": 1,
+          "camera": 2161
+        },
+        "16131": {
+          "x": 2341.0625,
+          "y": 176,
+          "speed": 40,
+          "force": 72,
+          "state": 0,
+          "y_speed": 0,
+          "engine": 8,
+          "facing": 1,
+          "moving": 1,
+          "camera": 2229
+        }
+      },
+      "hashes": {
+        "movie": "7578ab7bc7f9364ad18b0a426131657caeb5637d4d0a24c72144a4e5ddbe9897",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+        "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+      },
+      "settings": {
+        "PAL": 0,
+        "NewPPU": 0
+      },
+      "trace_sha256": "139457fe431d82aab2b695e113c390d86a359d1386570822fe234ee1e84f3fea"
+    },
+    "one-hop": {
+      "episode": "j16026h10-j16060",
+      "fields_matched": 546,
+      "checkpoints": {
+        "16059": {
+          "x": 2161.0625,
+          "y": 176,
+          "speed": 40,
+          "force": 48,
+          "state": 0,
+          "y_speed": 0,
+          "engine": 8,
+          "facing": 1,
+          "moving": 1,
+          "camera": 2049
+        },
+        "16104": {
+          "x": 2273.5625,
+          "y": 128,
+          "speed": 40,
+          "force": 68,
+          "state": 0,
+          "y_speed": 0,
+          "engine": 8,
+          "facing": 1,
+          "moving": 1,
+          "camera": 2161
+        },
+        "16131": {
+          "x": 2341.0625,
+          "y": 176,
+          "speed": 40,
+          "force": 80,
+          "state": 0,
+          "y_speed": 0,
+          "engine": 8,
+          "facing": 1,
+          "moving": 1,
+          "camera": 2229
+        }
+      },
+      "hashes": {
+        "movie": "701b8b6f0626104590ecaad53fa7ec5d00c297862af2417d5fc5426ce97bc904",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+        "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+      },
+      "settings": {
+        "PAL": 0,
+        "NewPPU": 0
+      },
+      "trace_sha256": "9c3b01b6d2bc389a8dc3d4a6cc9ac9e173f3e3e2de6ecbae0ea84962c0bc707d"
+    }
+  },
+  "full_run_replay": {
+    "fish_ready": 16354,
+    "screenshots_sha256": {
+      "17867": "98f796410d04ba01d295eafae12255599a867cfc8f546311fdd82b0fbf3d4c1b",
+      "17868": "d64b020309201e5c9b19cadee3945e765724591cb63e37815d94ea099c1d0f63",
+      "17869": "ecc0887b84ebc20e8ee58d78949b37e62f17d61290bb4899f9f071ff8ce9aaa3"
+    },
+    "events": {
+      "lua_start": 0,
+      "axe_handler": 17867,
+      "victory_transition": 17867,
+      "late_ending": 18757
+    },
+    "underwater_ready_frame": 16719,
+    "published_convention_frame": 17868,
+    "full_completion": true,
+    "hashes": {
+      "movie": "c9c627a1edfa72bb14dd17f86108fb76131524c54a5ca90e53967447316c6734",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "worker": "6d9871aaf122bff46c11a7533e473ab40eb470b2d04f9c08ab6a596bbf0adfc0",
+      "driver": "51d8271b7f94a5de58e4eee326cdee414dafa9850e140dfb92ce66ca5da9bb8d"
+    },
+    "trace_sha256": "866da03c7a8af5fbc203a9c99656defe5d9408eb2c4de672a264ecb96b9f5a57",
+    "settings": {
+      "PAL": 0,
+      "NewPPU": 0
+    }
+  },
+  "ground_model_sha256": "78e13ae2b1fd0b1108f485b89bd233c683c6520a1e327114ec024b2e6ce01db3",
+  "ground_model": {
+    "early-near": {
+      "movie_sha256": "3bdb39abb3175aec46b6f54a22e07b8726e77b6865fb6c033c3b112c555810bc",
+      "trace_sha256": "900fb7ec9d81ab8b3a1bf22a45b04ee5b89c6cb14901eb665d305b19ac323202",
+      "model_validation_updates": 5,
+      "model_cases": 1296,
+      "seed": {
+        "speed": 21,
+        "force": 144,
+        "absolute": 21,
+        "facing": 3,
+        "moving": 1,
+        "running_speed": 40,
+        "running_timer": 0,
+        "friction_hi": 1,
+        "friction_lo": 160,
+        "max_right": 24,
+        "x256": 621424
+      },
+      "observed_down_x": 2435.1875,
+      "best_down_x": 2435.3125,
+      "best_preceding_masks": [
+        "RL....B.",
+        "RL....B.",
+        "R.....B.",
+        "R.....B."
+      ],
+      "alignments": 0
+    },
+    "e044-near": {
+      "movie_sha256": "0326aac52084e5eaf67aa02d6844f2d1b6f922d76beed482999cc2bbca1e7d88",
+      "trace_sha256": "cf5fee299350ec7110ed9ebbbb09aa0e88900c229547d3b4e70ffd99eee95a5d",
+      "model_validation_updates": 5,
+      "model_cases": 1296,
+      "seed": {
+        "speed": 22,
+        "force": 68,
+        "absolute": 22,
+        "facing": 3,
+        "moving": 1,
+        "running_speed": 40,
+        "running_timer": 0,
+        "friction_hi": 1,
+        "friction_lo": 160,
+        "max_right": 24,
+        "x256": 621568
+      },
+      "observed_down_x": 2435.9375,
+      "best_down_x": 2435.9375,
+      "best_preceding_masks": [
+        "RL....B.",
+        "R.....B.",
+        "R.....B.",
+        "R.....B."
+      ],
+      "alignments": 0
+    },
+    "e044-surplus": {
+      "movie_sha256": "b096bb331bf65cbd7529076372d77d97d655bd1feb141b30a05130493f30862f",
+      "trace_sha256": "44309e6a5621c94bd472eff7a1d722bddaf3379a0be924a877858b711430a0a3",
+      "model_validation_updates": 5,
+      "model_cases": 1296,
+      "seed": {
+        "speed": 22,
+        "force": 68,
+        "absolute": 22,
+        "facing": 3,
+        "moving": 1,
+        "running_speed": 40,
+        "running_timer": 0,
+        "friction_hi": 1,
+        "friction_lo": 160,
+        "max_right": 24,
+        "x256": 621536
+      },
+      "observed_down_x": 2435.8125,
+      "best_down_x": 2435.8125,
+      "best_preceding_masks": [
+        "RL....B.",
+        "R.....B.",
+        "R.....B.",
+        "R.....B."
+      ],
+      "alignments": 0
+    }
+  }
+}
