@@ -119,6 +119,15 @@ as a grounded activation control. This tests whether the plant can be
 cleared while preserving middle-pipe support and enough camera motion.
 The stock grid contains 618 distinct histories.
 
+Both running continuations reproduce the predicted X2806.5625 on 3662,
+and reach X2824.0625/Y64 at camera X2700 on 3669. From the first movie
+after 3666, repeat the middle-pipe test with launch on 3667–3671 and A
+holds of zero, one, two, three, four, six or eight. Expand the brake to
+each update 3710–3721 and retain both no-brake controls. At this phase
+full speed can step from X2939 to X2941. The dense brake grid checks
+whether a lower forward speed can reach camera X2816 while the foot
+probe is still on the pipe.
+
 Observe the first warp mapping change, any grounded mapping state
 on Y128 with Mario still above the middle pipe, and the subsequent
 leftward return. A viable return still needs both feet in the World 4
@@ -126,4 +135,5 @@ mouth and a separate Down-entry and next-section measurement.
 
 ```sh
 python3 experiments/E098-one-two-grounded-warp/landing.py
+python3 experiments/E098-one-two-grounded-warp/landing.py --boost
 ```
