@@ -7,7 +7,7 @@ import json
 import subprocess
 import sys
 
-from release import END, MASKS, RIGHT_B, ROOT
+from release import END, MASKS, PLAY, RIGHT_B, ROOT
 
 
 BRANCH = 3589
@@ -42,7 +42,9 @@ def plan():
 
     return dict(
         schema_version=2, branch_frame=BRANCH, end_frame=END, trials=trials,
-        milestones=[], references={}, continuations=[],
+        milestones=[dict(id="roof_approach", kind="diagnostic", start_frame=END,
+                         end_frame=END, when={**PLAY, "0x006d": 11, "0x00ce": 64})],
+        references={}, continuations=[],
         trace_windows=[dict(start_frame=frame, end_frame=frame) for frame in (3616, 3635, END)],
         limits=dict(max_episodes=len(trials) + 1,
                     max_emulated_frames=BRANCH + (len(trials) + 2) * (END - BRANCH)),
