@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 import subprocess
 import sys
+from tempfile import TemporaryDirectory
 
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -16,6 +17,7 @@ MOVIE_SHA256 = "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b
 LEFT, RIGHT, RUN, BOTH, JUMP, NEUTRAL = (
     ".L......", "R.......", "R.....B.", "RL......", "R......A", "........",
 )
+PREP_NAMES = {RUN: "run", LEFT: "left", BOTH: "both"}
 ROOM = {"0x075f": 0, "0x075c": 0, "0x0770": 1, "0x0772": 3, "0x074e": 2,
         "0x0750": 165, "0x0751": 10, "0x006d": 0, "0x00b5": 1}
 PLAY = {**ROOM, "0x000e": 8}
@@ -41,7 +43,7 @@ def make_trial(left, coast, launch, hold, prep):
         pads[launch - 1] = prep
     for frame in range(launch, launch + hold):
         pads[frame] = JUMP
-    return dict(id=f"l{left}-c{coast}-a{launch}h{hold}-{prep}", edits=list(edits(pads)))
+    return dict(id=f"l{left}-c{coast}-a{launch}h{hold}-{PREP_NAMES[prep]}", edits=list(edits(pads)))
 
 
 def milestone(name, first, last, when, kind="diagnostic"):
@@ -91,7 +93,13 @@ def main():
     assert sha256(MOVIE.read_bytes()).hexdigest() == MOVIE_SHA256
     job = plan()
     if args.check:
-        print(job["limits"])
+        with TemporaryDirectory() as temporary:
+            path = Path(temporary) / "scout.json"
+            path.write_text(json.dumps(job, indent=2) + "\n")
+            subprocess.run([
+                sys.executable, "scripts/try_inputs_v2.py", "--movie", str(MOVIE),
+                "--config", str(path), "--check",
+            ], cwd=ROOT, check=True)
     else:
         run("scout", MOVIE, job)
 
