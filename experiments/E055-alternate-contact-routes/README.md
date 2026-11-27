@@ -43,11 +43,14 @@ committed definition and controller-only execution.
 - [Revealed hidden block](revealed-block-route/README.md): distinguish actual
   recorded activation coverage from the conditional reveal/rejump timing bound.
 
-All five source/evidence arms are frozen. Their combined reproducibility check
-will run after the definition commit:
+All five source/evidence arms are frozen. Initial definition `efa4316` exposed
+one incorrect source-table coordinate; the original evidence and failed check
+are preserved. [The correction](entrance-pose-route/CORRECTION.md), committed
+as definition version2 at `f795d0c`, is independently anchored to R00017497.
+The corrected combined check passes:
 
 ```sh
-python3 experiments/E055-alternate-contact-routes/check.py
+python3 experiments/E055-alternate-contact-routes/check_v2.py
 ```
 
 The checker verifies pins, reconstructs three generated fact files in temporary
@@ -56,3 +59,18 @@ rederives selected entrance rows and source destination records. It loads no ROM
 and does not run an emulator. Full historical traces remain ignored local-only
 prerequisites. Compact facts, scripts and bounded findings are committed here.
 R000 remains the only record; no saving or global route-optimality claim is made.
+
+## Results
+
+[RESULTS.md](RESULTS.md) records41 unique pinned inputs,875 selected entrance
+fields, eight decoded route records and64 retained entry durations, plus the
+three reproduced fact files and revealed-block check. Zero new controller
+histories or emulator updates were used. The original checker intentionally
+continues to reject its preserved incorrect table; use the version2 command.
+
+No examined route meets its prerequisite for a useful input pilot. The ordinary
+revealed-block sequence misses the earlier pipe deadline under generous bounds;
+shell routes need an unestablished higher live enemy; power/crouch and ordinary
+pipe contact supply no affordable alternative geometry or entrance mode in the
+inspected states. These bounded conclusions leave distinct position/height
+writers and earlier changed routes open. They do not complete the active goal.

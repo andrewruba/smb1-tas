@@ -1,4 +1,4 @@
-# Testing priorities after E054
+# Testing priorities after E055
 
 Review date: 2026-11-26. This review separates implemented tooling from the next
 proposed additions. It used existing source and evidence and added no gameplay
@@ -151,6 +151,22 @@ does not preserve every intermediate frontier or discarded state.
 **Expected benefit:** reject invalid couplings before expanding them, and identify
 the precise remaining sixteenth-pixel or one-frame requirement. Implement a small
 source-pinned offline checker, **not a general physics solver**.
+
+[E055](../experiments/E055-alternate-contact-routes/RESULTS.md) adds two concrete
+acceptance cases for that checker. Its source-table comparison caught a lost
+page-selection flag: the final castle destination isX4336, and R00017497 at
+camera4096 independently confirms it. Preserve page-control state when decoding
+streams and compare against actual parser observations. Its hidden-block check
+also distinguishes the returned Mario-coordinate nibble from the probe's
+coordinate; mixing them gives the wrong activation heights. A source model
+must expose these exact assumptions before it can reject a gameplay family.
+
+For future object-state experiments, use existing V3 previous-frame milestones
+and context to capture creation with the preceding occupant. The paratroopa
+initializer retains vertical physics, so an ordinary ground-hop model is not
+a general initialization bound. E055 separately checks the actual predecessor
+writers and retained arcs. This is a diagnostic authoring recommendation;
+no new hook or automatic object-lineage implementation is claimed.
 
 Initial scope: fresh-A eligibility; grounded Down/direction filtering; small-Mario
 foot/side sample coordinates and landing thresholds in known loaded terrain;

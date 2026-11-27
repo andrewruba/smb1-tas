@@ -7,6 +7,23 @@ way around the 21-frame quantization. Wider ordinary movement grids are not the
 next step. A successful pre-final change must start the correct next section
 earlier; a final-world candidate must improve the calibrated displayed finish.
 
+[E055](../experiments/E055-alternate-contact-routes/RESULTS.md) checks five
+distinct contact/route ideas without new gameplay. Powered crouch preserves the
+ordinary pipe thresholds, while the existing small route already clears the
+proposed4-2 ceiling gap. Ordinary pipe overlap does not supply a different
+emergence mode. First-pair shell transport and later-pair bounce miss their8-4
+height/deadline gates; the final8-2 paratroopa's best retainedY61 arc remains
+below the stair clearanceY59. Its inherited vertical state is real, but the
+reviewed earlier occupants supply no stronger launch.
+
+Revealing8-4's hidden block is distinct from treating it as existing support.
+The retained useful routes do not reveal it; discarded beam coverage is
+unknown. The scoped reveal→floor→block→pipe sequence nevertheless needs at
+least16184 against the earlier16183 entry goal. Reopen with a concrete earlier
+activation or different vertical contact, not another ordinary reveal/rejump
+grid. E055's combined check also caught and corrected one source-table page
+coordinate, with original evidence preserved; no historical score changed.
+
 [E054](../experiments/E054-route-prerequisite-audit/README.md) records five
 source/retained-evidence prerequisite audits, with zero new gameplay. Ordinary
 1-2 selector timing does not supply world8; ordinary pause freezes interval and
