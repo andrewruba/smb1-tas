@@ -139,6 +139,18 @@ ground or wall displacement, a different scroll writer or an
 earlier starting state needs separate measurement. The model
 never supplies a claimed controller movie, split or finish.
 
+The first relaxation reaches the mouth only with extra liberties.
+Run a second, narrower relaxation that computes each bounce's
+uninterrupted fall using its measured Y fractions and force 144.
+The first possible pipe-top height and lowest floor determine
+when an extra grounded velocity reduction can apply. Before that
+floor, compare the earliest pipe-height frames against the least
+X at full two-unit braking from the slowest-positioned contact.
+If every possible pose stays east of the pipe's X3420.9375
+support limit, permit the cap reduction and low-speed skid only
+on updates after the earliest lower floor. The camera and actual
+entry still get the generous treatment above.
+
 ```sh
 python3 experiments/E105-eight-four-nearer-fish/bound.py
 ```
