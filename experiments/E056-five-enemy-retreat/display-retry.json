@@ -1,0 +1,21 @@
+{
+  "id": "E056",
+  "kind": "Explicit recovery of display-initialization failure",
+  "prior_output": "local/experiments/E056/retreat48-001",
+  "prior_status": "failed",
+  "prior_exit_code": 255,
+  "reason": "SDL: The video driver did not add any displays. Sandbox launch could not initialize the desktop display.",
+  "verified_completed_frames": 0,
+  "observation_note": "No trace, sequence or completion artifact was produced. Zero completed frames verified; failure is not a gameplay result.",
+  "action": "One explicit root launch with required desktop/display permission, fresh output local/experiments/E056/retreat48-002, identical frozen movie/driver/worker/runtime/settings/horizon. No automatic retry.",
+  "extra_replays": 1,
+  "maximum_new_completed_frames": 7900,
+  "inputs_unchanged": true,
+  "files_sha256": {
+    "experiments/E056-five-enemy-retreat/definition.json": "507d9f5984fbe70ffaead4c28eb0d7b3d685e8635e2249d4bec28261a0b3ab13",
+    "local/experiments/E056/retreat48-001/start.json": "736649f11030119869165b36126fafdade21fb22df0473afca737aa2f50bdb23",
+    "local/experiments/E056/retreat48-001/run.json": "d904b0ed4db1917349d4aaac89a4a194125039723173cd769056a8353cd7d20a",
+    "local/experiments/E056/retreat48-001/run.log": "b359f19f989cd98bcc77356a048b9c4d1aa6326ead10bfc8c37f79c54f15283b",
+    "local/experiments/E056/retreat48-001/movie.fm2": "2701bab35a6207cbbd85af5c9e6e1f3adc6dfadcebe26f84a9b78fda46677f6c"
+  }
+}

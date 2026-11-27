@@ -67,5 +67,9 @@ review. Definition commit is recorded in each immutable run's `start.json`.
 
 ## Results
 
-Not run at definition. See `results.csv`; all saving fields remain unmeasured.
+The first launch failed during SDL display initialization (exit255), with no
+trace/sequence/completion output. It supplies no gameplay result.
+`display-retry.json` preserves that failure and defines one explicit fresh-output
+retry with desktop access and byte-identical inputs/runtime. See `results.csv`;
+all saving fields remain unmeasured.
 No record promoted. A failed bounded retreat would not rule out other routes.
