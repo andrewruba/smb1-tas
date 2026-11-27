@@ -34,4 +34,23 @@ Raw observations are under ignored `local/experiments/E100/`.
 
 ## Results
 
-Pending. [Selected measurements](results.csv).
+The first batch completes 693 changes. There are 104 Y48 supports,
+all with cached speed at least 28. The proposed 3545 launch and airborne
+trim reach X2676.4375/Y48 at 3571 with actual speed 0, cached speed 40,
+and force 104. A second seed on the same frame is X2676/Y48 with force
+160 and the same cached speed. No fixed running suffix reaches Y32.
+
+Branch from each support after 3571. Press fresh A on 3572 with any
+horizontal mask and with or without B. Continue A alone for a total
+hold of one to eight updates. Follow with neutral, Right, Left,
+Left+Right, or Right+B through 3587. The 320 histories per support
+include the proposed Left+Right+A and A-only continuation. Observe the
+first brick bump, vertical speed and Y32 landing. No pipe timings are
+claimed at this horizon.
+
+```sh
+python3 experiments/E100-one-two-running-roof-hop/hop.py --seed forward
+python3 experiments/E100-one-two-running-roof-hop/hop.py --seed aligned
+```
+
+[Selected measurements](results.csv).
