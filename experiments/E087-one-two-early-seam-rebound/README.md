@@ -125,3 +125,25 @@ and the correct warp-load state to score the result.
 python3 experiments/E087-one-two-early-seam-rebound/roof.py
 python3 experiments/E087-one-two-early-seam-rebound/roof.py --run
 ```
+
+The roof batch completed 351 changed histories and 116 right-pipe
+contacts. Thirteen first land on 3698 and 73 on 3700. The unsteered
+continuations from these early contacts die at the exposed plant on the
+next update. The retained test seeds include the first update on each
+of those landings, plus the 3702 alternative that survives the plant.
+For the early contacts, pressing A on the very next update could leave
+the plant's collision box before its collision check. A short first hop
+might then recover more quickly than R000's turnaround hop. The grounded
+brake is also tested from all three states.
+
+`turn.py` uses the 3698, 3700, and 3702 contacts with verified source movie
+hashes. Through 3740, each trial starts Right+B until its chosen action.
+For each of the first eleven possible updates test a grounded Left+B
+turn, with either zero or one preliminary update of Left, neutral or
+Left+Right. For an airborne turn, jump on any of the same eleven updates,
+using one, three or five frames of A with a brake starting zero, two,
+four or six frames after takeoff. Test preceding Right+B, Left or
+Left+Right. Steering is initially neutral after takeoff until the
+Left+B brake begins. Score the correct warp-control activation and the
+first viable leftward, grounded return with raw speed at least 24.
+Any usable landing will get a separate Down-entry test.
