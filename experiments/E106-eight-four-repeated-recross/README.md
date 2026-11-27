@@ -82,3 +82,31 @@ path earns a defined jump and pipe continuation.
 python3 experiments/E106-eight-four-repeated-recross/replay.py --check
 python3 experiments/E106-eight-four-repeated-recross/replay.py
 ```
+
+## Carry the measured crossing to the water pipe
+
+Ninety-two changed histories load water. Sixteen load it on
+16515, including grounded X3455 and actual jumps at X3455 or
+nearby. Eight reach running ground on 16536, four frames after
+R000. The earliest ground and the furthest-left later ground
+are different controller histories.
+
+Use `m01-cross`, `m02-after` and `m23-third` through 16532.
+They give two earliest running-ground routes and the furthest
+west running-ground route on 16537. For each, use Left+B
+through the return. Try a fresh A on 16533–16539 with A held
+four to eight updates. For a launch after 16533, optionally
+replace the preceding update with Right+B. For 16533 use either
+Left+B+A or Left+A so the prefix through 16532 stays exact.
+Try first Down on 16548, 16550 or 16552 and hold Down alone
+through 16560. The 630 changed inputs share the original-start
+branch after 16440 and run through 16750, at most 212,360 native
+updates with controls. Observe correct room loading, floor
+state, pipe entry and playable water. Keep the verified
+grounded recross and best actual pipe return for independent
+original-start FCEUX playback.
+
+```sh
+python3 experiments/E106-eight-four-repeated-recross/returning.py --check
+python3 experiments/E106-eight-four-repeated-recross/returning.py
+```
