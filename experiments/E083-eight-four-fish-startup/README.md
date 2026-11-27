@@ -31,10 +31,12 @@ The initial generator replaced R000's Right+B on 16423 with neutral in the jump 
 
 ## Restore the ledge control and change the first jump phase
 
-Retest the hop family with R000's 16423 mask. The furthest first-hop parents tied the cap checkpoint with the same 16356 launch. An earlier or later launch could move the landing relative to the decorative pipe's right edge and permit a different running jump. In the new phase family, select 16355, 16357, 16358 or 16359 for the first jump with LR+A, R+A or R+B+A, held for one to three updates. Use Right on subsequent airborne updates, compare neutral or Right at 16371, and retain the same second-jump pattern with a Right+B then Left preparation, a fresh input on 16377–16381, and 30 held updates. Leave 16423 and the full later input history unchanged. There are 1,007 changed histories after filtering duplicates and the inherited control, at most 403,810 updates. The furthest defensible handoff needs either more than X3165.75 at cap or a distinct clearance that survives to the outbound pipe. At 16514 the stock run is X3456.875/camera3344, so 1/8 pixel can suffice for the next scroll under the same conditions. An earlier load still needs an actual pipe latch by 16548.
+Retest the hop family with R000's 16423 mask. The furthest first-hop parents tied the cap checkpoint with the same 16356 launch. An earlier or later launch could move the landing relative to the decorative pipe's right edge and permit a different running jump. In the new phase family, select 16355, 16357, 16358 or 16359 for the first jump with LR+A, R+A or R+B+A, held for one to three updates. Use Right on subsequent airborne updates, compare neutral or Right at 16371, and retain the same second-jump pattern with a Right+B then Left preparation, a fresh input on 16377–16381, and 30 held updates. Leave 16423 and the full later input history unchanged. The two batches cover 1,007 changed histories after filtering duplicates and the inherited control. The V2 preflight rejected the combined config because it exceeds 1,000 trials. Splitting keeps the same input set with separate restorations. The furthest defensible handoff needs either more than X3165.75 at cap or a distinct clearance that survives to the outbound pipe. At 16514 the stock run is X3456.875/camera3344, so 1/8 pixel can suffice for the next scroll under the same conditions. An earlier load still needs an actual pipe latch by 16548.
 
 ```sh
 python3 experiments/E083-eight-four-fish-startup/phase.py
-python3 scripts/try_inputs_v2.py --config local/experiments/E083/generated/phase.json \
-  --out local/experiments/E083/phase-001 --timeout 240
+python3 scripts/try_inputs_v2.py --config local/experiments/E083/generated/phase-preserved.json \
+  --out local/experiments/E083/phase-preserved-001 --timeout 240
+python3 scripts/try_inputs_v2.py --config local/experiments/E083/generated/phase-new.json \
+  --out local/experiments/E083/phase-new-001 --timeout 240
 ```

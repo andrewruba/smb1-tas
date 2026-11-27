@@ -24,8 +24,8 @@ def new_phases():
         yield (f"phase-{first}-j{launch}-h{hold}-p{pulse}-s{second}", pads)
 
 
-def preserved_ledge(stock):
-    for name, pads in tuple(hop_family()) + tuple(new_phases()):
+def preserved_ledge(family, stock):
+    for name, pads in family:
         pads[LAST_EDIT] = stock
         yield name, pads
 
@@ -34,10 +34,12 @@ def main():
     assert sha256(PARENT.read_bytes()).hexdigest() == PARENT_SHA256
     masks = [line.split("|")[2] for line in PARENT.read_text().splitlines() if line.startswith("|")]
     assert masks[LAST_EDIT - 1] == RUN
-    config = configuration(preserved_ledge(RUN), tuple(masks[BRANCH:LAST_EDIT]))
-    with (OUT / "phase.json").open("x") as stream:
-        stream.write(json.dumps(config, indent=2) + "\n")
-    print(len(config["trials"]), config["limits"]["max_emulated_frames"])
+    parent = tuple(masks[BRANCH:LAST_EDIT])
+    for name, family in (("preserved", hop_family()), ("new", new_phases())):
+        config = configuration(preserved_ledge(family, RUN), parent)
+        with (OUT / f"phase-{name}.json").open("x") as stream:
+            stream.write(json.dumps(config, indent=2) + "\n")
+        print(name, len(config["trials"]), config["limits"]["max_emulated_frames"])
 
 
 if __name__ == "__main__":
