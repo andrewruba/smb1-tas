@@ -154,3 +154,48 @@ entry still get the generous treatment above.
 ```sh
 python3 experiments/E105-eight-four-nearer-fish/bound.py
 ```
+
+## Verified outcome
+
+All 900 returns reproduce the bounce and 875 load water. None
+reaches the water pipe or starts playable water. The furthest
+loaded pose to the west on 16548 is X3437.3125/Y128 at raw
+speed −22. It is 32.375 pixels east of the latest legal
+subpixel at the mouth. The other sampled returns fail to
+improve that distance.
+
+Pinned FCEUX confirms the selected fish's live birth on 16442
+at X3372/Y248 when Mario is moving at raw speed 24. On 16494
+Mario is X3414.125/Y55, the fish is X3423/Y61, and the fish's
+state changes to 32 while Mario's vertical speed changes to −3.
+In the direct-right replay the correct destination loads on
+16512. The [closest return](candidates/earlier-bounce-return.fm2)
+loads it on 16521 and stays in the castle through 16745.
+The two replays match 139,264 compared native RAM bytes.
+
+The model that grants free grounding reaches X3400.75.
+The measured fall first passes pipe-top height on 16508 and
+lower-floor height on 16520. Before that floor, its least
+possible X during a pipe-height approach is 3434.5, east of
+the top support. With grounded velocity changes deferred
+until after 16520, the generous model reaches only X3410.75
+at camera 3345 on the deadline. It misses the mouth by
+5.8125 pixels across 14,181,826 transitions. This bound uses
+the observed camera threshold and the uninterrupted post-bounce
+arc. An additional collision or different destination load
+is outside that model.
+
+The new 16494 bounce is verified. The 2,452 fixed histories
+produce no earlier transition or calibrated finish. R000
+remains the verified benchmark.
+
+```sh
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 experiments/E105-eight-four-nearer-fish/verify.py --movie local/experiments/E105/approach-001/candidates/x3372-j16470-h19-p1.fm2 --out local/experiments/E105/fceux-bounce-001 --start 16440 --end 16525
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy python3 experiments/E105-eight-four-nearer-fish/verify.py --movie experiments/E105-eight-four-nearer-fish/candidates/earlier-bounce-return.fm2 --out local/experiments/E105/fceux-return-001 --start 16440 --end 16745
+python3 experiments/E105-eight-four-nearer-fish/bound.py > local/experiments/E105/bound.json
+python3 experiments/E105-eight-four-nearer-fish/catalog.py
+```
+
+The [compact evidence](evidence.json) pins both emulator replays
+and all three native batches. Bulk observations are local-only
+under `local/experiments/E105/`.
