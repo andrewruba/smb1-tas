@@ -1,0 +1,281 @@
+{
+  "fixed": {
+    "scout": {
+      "commit": "da33435da1b6c038daaf6bae8908f1e6f92b360f",
+      "changed_histories": 144,
+      "changed_milestones": {
+        "lower_step": 36,
+        "running_lower_step": 15
+      },
+      "milestones_sha256": "7b51256a47fb4f2d53ab71e56c7de351b37a2ba09f26785f30aee8b4dc5bfc00"
+    },
+    "hop-early": {
+      "commit": "a7931795c7b28a5bc657e789f66ad757c68ba2f4",
+      "changed_histories": 882,
+      "changed_milestones": {
+        "top_stair": 132
+      },
+      "milestones_sha256": "8a12650e6f4ae790e8556ed400893b0ac9d81f23704356f066dc7402dc6461f9"
+    },
+    "hop-cached": {
+      "commit": "a7931795c7b28a5bc657e789f66ad757c68ba2f4",
+      "changed_histories": 495,
+      "changed_milestones": {
+        "top_stair": 275
+      },
+      "milestones_sha256": "5909ce243606e813228cdc66b2f3809b30779badf2a209617e97c8bb205336ea"
+    }
+  },
+  "adaptive": {
+    "early": {
+      "commit": "816b36e0f316f10570ac4c6ce29bf33210584065",
+      "expansions": 108112,
+      "control_frames": 51,
+      "chamber_states": 0,
+      "layers_sha256": "bc5017f966bf5a6601cba1c1f79024f78528f67f81522c23b0db196044512b39"
+    },
+    "cached": {
+      "commit": "816b36e0f316f10570ac4c6ce29bf33210584065",
+      "expansions": 42432,
+      "control_frames": 24,
+      "chamber_states": 0,
+      "layers_sha256": "8cff5523c61df8f18f939f57bcb0276aa10268f4a04f628800c39672307214b7"
+    }
+  },
+  "power_on_fceux": {
+    "lower-step": {
+      "movie": "candidates/lower-step.fm2",
+      "local_trace": "local/experiments/E101/fceux-lower-step-001/trace.csv",
+      "hashes": {
+        "movie": "f41f8917417f3651737a3d95828093b3cce4f7a996c7897861b730f5927ca4e2",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+        "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+      },
+      "trace_sha256": "d8cba869e78a39ba89b635c8105ad8d6f694be5a2f4e0749c92e23c0ab81f7f8",
+      "observations": [
+        {
+          "frame": 7534,
+          "x": 722.0625,
+          "y": 68,
+          "state": 1,
+          "raw_x_speed": 40,
+          "cached_x_speed": 40,
+          "raw_y_speed": -1,
+          "side_timer": 0,
+          "collision_mask": 255,
+          "camera": 610
+        },
+        {
+          "frame": 7535,
+          "x": 724.5625,
+          "y": 64,
+          "state": 0,
+          "raw_x_speed": 40,
+          "cached_x_speed": 40,
+          "raw_y_speed": 0,
+          "side_timer": 0,
+          "collision_mask": 255,
+          "camera": 612
+        },
+        {
+          "frame": 7538,
+          "x": 732.0625,
+          "y": 64,
+          "state": 0,
+          "raw_x_speed": 40,
+          "cached_x_speed": 40,
+          "raw_y_speed": 0,
+          "side_timer": 0,
+          "collision_mask": 255,
+          "camera": 620
+        },
+        {
+          "frame": 7540,
+          "x": 737.0625,
+          "y": 64,
+          "state": 0,
+          "raw_x_speed": 40,
+          "cached_x_speed": 40,
+          "raw_y_speed": 0,
+          "side_timer": 0,
+          "collision_mask": 255,
+          "camera": 625
+        }
+      ]
+    },
+    "cached-contact": {
+      "movie": "candidates/cached-contact.fm2",
+      "local_trace": "local/experiments/E101/fceux-cached-contact-001/trace.csv",
+      "hashes": {
+        "movie": "828f930b599bccd8dd0c60cec41314124fbd50d31cc5dfc8e63103fe023b35b1",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+        "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+      },
+      "trace_sha256": "9fdf6e1c80235d87e5c2ae1edc3929fc6300064627fe27f89f9a5a05a9aac8d6",
+      "observations": [
+        {
+          "frame": 7540,
+          "x": 737.0625,
+          "y": 64,
+          "state": 0,
+          "raw_x_speed": 40,
+          "cached_x_speed": 40,
+          "raw_y_speed": 0,
+          "side_timer": 0,
+          "collision_mask": 255,
+          "camera": 625
+        },
+        {
+          "frame": 7541,
+          "x": 738.5,
+          "y": 64,
+          "state": 0,
+          "raw_x_speed": 0,
+          "cached_x_speed": 39,
+          "raw_y_speed": 0,
+          "side_timer": 16,
+          "collision_mask": 254,
+          "camera": 627
+        },
+        {
+          "frame": 7542,
+          "x": 738.5,
+          "y": 59,
+          "state": 1,
+          "raw_x_speed": 0,
+          "cached_x_speed": 39,
+          "raw_y_speed": -5,
+          "side_timer": 15,
+          "collision_mask": 255,
+          "camera": 627
+        },
+        {
+          "frame": 7562,
+          "x": 755.75,
+          "y": 34,
+          "state": 1,
+          "raw_x_speed": 24,
+          "cached_x_speed": 24,
+          "raw_y_speed": 4,
+          "side_timer": 0,
+          "collision_mask": 255,
+          "camera": 636
+        },
+        {
+          "frame": 7563,
+          "x": 756.25,
+          "y": 38,
+          "state": 1,
+          "raw_x_speed": 0,
+          "cached_x_speed": 24,
+          "raw_y_speed": 4,
+          "side_timer": 16,
+          "collision_mask": 254,
+          "camera": 638
+        },
+        {
+          "frame": 7564,
+          "x": 757.125,
+          "y": 42,
+          "state": 1,
+          "raw_x_speed": 0,
+          "cached_x_speed": 2,
+          "raw_y_speed": 4,
+          "side_timer": 16,
+          "collision_mask": 253,
+          "camera": 638
+        },
+        {
+          "frame": 7565,
+          "x": 758.125,
+          "y": 46,
+          "state": 1,
+          "raw_x_speed": 0,
+          "cached_x_speed": 2,
+          "raw_y_speed": 4,
+          "side_timer": 16,
+          "collision_mask": 253,
+          "camera": 638
+        },
+        {
+          "frame": 7566,
+          "x": 757.125,
+          "y": 48,
+          "state": 0,
+          "raw_x_speed": 0,
+          "cached_x_speed": 2,
+          "raw_y_speed": 0,
+          "side_timer": 16,
+          "collision_mask": 254,
+          "camera": 638
+        }
+      ]
+    },
+    "deepest-support": {
+      "movie": "candidates/deepest-support.fm2",
+      "local_trace": "local/experiments/E101/fceux-deepest-support-001/trace.csv",
+      "hashes": {
+        "movie": "8bbb2e052adb67fd38b8b351a64d555a064c21ba342cc7490bcc3f5e7bc1c4b1",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+        "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+      },
+      "trace_sha256": "f5f6b48a78c4ceb418fdfe1191d8653120e4347b4f5cad9fea3db32dcd0059da",
+      "observations": [
+        {
+          "frame": 7563,
+          "x": 756.25,
+          "y": 38,
+          "state": 1,
+          "raw_x_speed": 0,
+          "cached_x_speed": 24,
+          "raw_y_speed": 4,
+          "side_timer": 16,
+          "collision_mask": 254,
+          "camera": 638
+        },
+        {
+          "frame": 7564,
+          "x": 757.125,
+          "y": 42,
+          "state": 1,
+          "raw_x_speed": 0,
+          "cached_x_speed": 2,
+          "raw_y_speed": 4,
+          "side_timer": 16,
+          "collision_mask": 253,
+          "camera": 638
+        },
+        {
+          "frame": 7565,
+          "x": 758.125,
+          "y": 46,
+          "state": 1,
+          "raw_x_speed": 0,
+          "cached_x_speed": 2,
+          "raw_y_speed": 4,
+          "side_timer": 16,
+          "collision_mask": 253,
+          "camera": 638
+        },
+        {
+          "frame": 7566,
+          "x": 757.1875,
+          "y": 48,
+          "state": 0,
+          "raw_x_speed": 0,
+          "cached_x_speed": 1,
+          "raw_y_speed": 0,
+          "side_timer": 16,
+          "collision_mask": 254,
+          "camera": 638
+        }
+      ]
+    }
+  }
+}

@@ -111,3 +111,26 @@ python3 experiments/E101-four-two-lower-stair-hop/adaptive.py cached --attempt 2
 The first attempts stopped before emulation because the job serializer
 does not accept a Boolean. The retry uses the same finite definition
 with an integer mode flag.
+
+The corrected runs complete 108,112 and 42,432 expansions. Neither
+enters the chamber or reaches inner support. The deepest observed
+airborne stair contact remains X758.125/Y46. The cached branch finds a
+[grounded variant](candidates/deepest-support.fm2) at X757.1875/Y48 on 7566,
+an extra 1/16 pixel after the fixed sequence recoils. It remains 8.8125
+pixels short of X766. These results bound the families tested here.
+
+Pinned FCEUX 2.8.0 confirms the first lower-step support on 7535,
+the two inward corrections and the deepest grounded pose. In the
+cached sequence, frame 7541 preserves cached speed 39 while actual
+speed is zero. A takes Mario from Y64 to Y59 on 7542. The positive
+corrections on 7564 and 7565 reach X757.125 and X758.125. The next
+grounded update moves Mario back west. No World 8 pipe continuation
+qualified. Across the three fixed batches there are 1,521 changed
+histories. The [replay evidence](evidence.json) records all batch hashes
+and the selected power-on observations.
+
+```sh
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 experiments/E017-acceleration-physics/physics/trace.py --movie experiments/E101-four-two-lower-stair-hop/candidates/lower-step.fm2 --out local/experiments/E101/fceux-lower-step-001 --start 7525 --end 7549
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 experiments/E017-acceleration-physics/physics/trace.py --movie experiments/E101-four-two-lower-stair-hop/candidates/cached-contact.fm2 --out local/experiments/E101/fceux-cached-contact-001 --start 7538 --end 7580
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 experiments/E017-acceleration-physics/physics/trace.py --movie experiments/E101-four-two-lower-stair-hop/candidates/deepest-support.fm2 --out local/experiments/E101/fceux-deepest-support-001 --start 7558 --end 7570
+```
