@@ -20,10 +20,10 @@ SEEDS = {
 }
 
 
-def plan():
+def plan(right_hold):
     trials = []
-    combinations = product(range(3661, 3665), (1, 2, 3), range(3699, 3709), (0, 2), (0, 1, 3, 5, 7))
-    for launch, launch_hold, turn, right_hold, turn_hold in combinations:
+    combinations = product(range(3661, 3665), (1, 2, 3), range(3699, 3709), (0, 1, 3, 5, 7))
+    for launch, launch_hold, turn, turn_hold in combinations:
         pads = dict.fromkeys(range(BRANCH + 1, END + 1), MASKS["n"])
         for frame in range(BRANCH + 1, launch):
             pads[frame] = RIGHT_B
@@ -64,16 +64,18 @@ def plan():
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--seed", choices=SEEDS, required=True)
-    seed = parser.parse_args().seed
-    filename, digest = SEEDS[seed]
+    parser.add_argument("--right-hold", type=int, choices=(0, 2), required=True)
+    args = parser.parse_args()
+    filename, digest = SEEDS[args.seed]
     movie = Path(__file__).with_name("candidates") / filename
     assert sha256(movie.read_bytes()).hexdigest() == digest
     OUT.mkdir(parents=True, exist_ok=True)
-    config = OUT / f"turn-{seed}.json"
-    config.write_text(json.dumps(plan(), indent=2) + "\n")
+    label = f"turn-{args.seed}-r{args.right_hold}"
+    config = OUT / f"{label}.json"
+    config.write_text(json.dumps(plan(args.right_hold), indent=2) + "\n")
     subprocess.run([
         sys.executable, "scripts/try_inputs_v2.py", "--movie", str(movie),
-        "--config", str(config), "--out", str(OUT / f"turn-{seed}-001"), "--timeout", "240",
+        "--config", str(config), "--out", str(OUT / f"{label}-001"), "--timeout", "240",
     ], cwd=ROOT, check=True)
 
 

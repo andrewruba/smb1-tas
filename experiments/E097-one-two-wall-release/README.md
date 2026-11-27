@@ -98,9 +98,11 @@ requires X2860.9375 or farther left. An optimistic deadline screen uses
 Down-entry replay through the actual 4-1 loading boundary.
 
 ```sh
-python3 experiments/E097-one-two-wall-release/turn.py --seed roof
-python3 experiments/E097-one-two-wall-release/turn.py --seed straight
+python3 experiments/E097-one-two-wall-release/turn.py --seed roof --right-hold 0
+python3 experiments/E097-one-two-wall-release/turn.py --seed roof --right-hold 2
+python3 experiments/E097-one-two-wall-release/turn.py --seed straight --right-hold 0
+python3 experiments/E097-one-two-wall-release/turn.py --seed straight --right-hold 2
 ```
 
-Each seed has 1,200 histories and both replay controls. Raw observations
-go to ignored `local/experiments/E097/turn-{roof,straight}-001/`.
+Each batch has 600 histories and both replay controls. Raw observations
+go to ignored `local/experiments/E097/turn-{roof,straight}-r{0,2}-001/`.
