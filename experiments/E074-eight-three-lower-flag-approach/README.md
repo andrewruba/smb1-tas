@@ -74,3 +74,49 @@ python3 scripts/try_inputs_v3.py --config local/experiments/E074/generated/lower
 The [definition](definition.json) pins the original movie, prior
 observations, source, generated input set and toolchain.
 Large traces and unselected movies remain in ignored local output.
+
+## Observed lower route and selected replay
+
+All 478 native episodes completed and the restoration check
+passed. Every changed history reached the final floor on 14456
+at X3332.9375/Y176 and full speed. Of the entire set, 249 reached
+playable 8-4 at 15223, 44 at 15244 and 27 at 15286. The remaining
+histories missed the horizon. No member obtained engine 5 on the
+initial flag contact at clock 244.
+
+The highest qualifying lower approach at the early deadline
+grabbed on 14489 at Y161, with raw speed 40 before attachment and
+clock 244 retained. On 14490 the Y161 route settles on the flag base
+at Y160 and waits for the flag. Its six-interval timer is set on
+14951, twelve frames after the baseline, and its 8-4 start moves to
+15244. A one-update earlier jump from the same approach grabs at
+Y158 and ties 15223 in the native replay.
+
+The lower floor lets the rising jump avoid the descending
+clip's horizontal ejections. The stock running jump still
+goes Y171, Y166, then Y161 from the Y176 floor. Starting it
+one frame later meets the lower collision face before the
+shaft; the measured contact clears speed at X3411.9375. A
+walking-speed jump goes Y172, Y168, then Y164, but its Y168
+update hits the base if X≥3411. Staying at X≤3410.9375 on
+that update leaves too little horizontal travel to reach
+the shaft's integer X3414 on the next update at walking
+air cap 24. These limits apply to that direct left-floor
+approach. They leave different supports or contact
+sequences open.
+
+Replay both selected movies from power-on in the pinned FCEUX
+timing worker. Measure the rising-Y161 movie through 15300.
+Measure the native tie through 19000 so its unchanged
+8-4 inputs can be compared at the displayed axe endpoint.
+For both, compare the shared player, input and timing fields
+across all nine samples in the native contact window.
+
+```sh
+python3 scripts/measure_timing.py --limit 15300 \
+  --movie experiments/E074-eight-three-lower-flag-approach/candidates/rising-y161.fm2 \
+  --out local/experiments/E074/rising-y161-fceux-001
+python3 scripts/measure_timing.py --limit 19000 \
+  --movie experiments/E074-eight-three-lower-flag-approach/candidates/lower-tie.fm2 \
+  --out local/experiments/E074/lower-tie-fceux-001
+```
