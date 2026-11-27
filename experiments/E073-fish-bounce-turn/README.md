@@ -69,3 +69,41 @@ python3 scripts/try_inputs_v3.py --config local/experiments/E073/generated/fish-
 The [definition](definition.json) pins original movie, verified source,
 old reference traces, harness and generated input set. Keep the full
 observations and unselected movies in ignored `local/experiments/E073/`.
+
+## Measured birth and high approach
+
+The spawn job completed 262 logical episodes and one restoration
+check. Its milestone condition used entrance 12, the ready-room
+value seen on 16354, but the prospective entrance field is already
+1 by the spawn window. The late-run diagnostic's X range also
+exceeded the possible position within its window. The milestone
+log therefore contains no rows. The fixed full-RAM trace contains
+each relevant frame. Re-read that trace with live room, slot ID,
+birth Y and rising speed checks to measure the actual births.
+
+The observed spawn changes include several new trajectories. The
+closest useful positive result is `both16435-h3`: Mario is
+X3290.25/Y96 at raw speed 24 on 16437, and slot 0 appears at
+X3402/Y248 with raw horizontal speed 12. Its birth position is 51px farther
+left than the stock fish, and it moves at 0.75px per update. At 16463 Mario is again grounded
+at speed 40, X3347.25/Y128, 11px behind R000. The nearer fish is
+a candidate for a high contact from the pipe lip rather than a
+lower-floor stomp. Birth relocation alone has no measured time gain.
+
+From unchanged R000 after 16435, test supplying the same speed class
+with a shorter later preparation. Use Left+Right+B on 16436 only,
+16436–16437 or 16437 only. Then try a fresh A on 16453–16467
+inclusive, held for 4, 6, 8, 10, 12, 14 or 16 updates. Right+B fills
+the other rows through 16491. The 315 histories and two controls
+are capped at 34,187 updates and 4,740 context snapshots.
+Observe the nearer fish birth and normal Y80 support on the near
+side of the water pipe. A support useful for contacting the
+rising fish can justify a separately defined launch and return.
+This pilot corrects the mutable entrance predicate for the actual
+observation window.
+
+```sh
+python3 experiments/E073-fish-bounce-turn/support.py
+python3 scripts/try_inputs_v3.py --config local/experiments/E073/generated/fish-support.json \
+  --out local/experiments/E073/fish-support-001
+```
