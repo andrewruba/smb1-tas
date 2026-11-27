@@ -1,0 +1,64 @@
+# E103 — Land earlier on the 1-1 bonus-room coin shelf
+
+R000 starts the bonus room after 655, lands on the bottom at 689,
+jumps onto the coin shelf on 690–707, and enters the side pipe on 766.
+Surface control follows on 1048. At the ending R000 sets the
+six-interval timer on 1817. The conditional earlier gate is 1816 and
+the actual split criterion is correct playable 1-2 by 2465
+([E047](../E047-flag-moving-direction/README.md)).
+An earlier pipe entry needs adapted surface inputs and measured ending
+timing. Promoting a record also requires a full power-on FCEUX replay.
+
+The earlier E028 screen varies six entrance directions and three hold
+lengths, then restores the inherited inputs at 707. Its immediate-Right
+history gains 8.9375 pixels before the first landing but loses speed on
+the side of the coin shelf. E069 tries initial left-wall support. This
+experiment combines adjustable first-floor position with one shorter A
+hold, grounded facing preparation before the first jump, or a later
+running launch with a different vertical profile. The continuation may
+convert earlier support into running speed without the inherited
+second jump.
+
+In the verified PRG0 source, `CheckForJumping` selects the vertical
+profile from cached horizontal speed. `JumpSwimSub` switches to the
+falling force when A is released. `DoFootCheck` checks the updated
+vertical speed and accepts a shelf landing for a descending Y sample
+with its low nibble below 5. Applying that recurrence to the R000
+Y176 launch predicts a nine-A jump touches Y131 at raw vertical speed
+zero on 706, one frame before the ten-A baseline landing. Reaching the
+shelf under those controls is an emulator question.
+
+The shelf lasts through X175. An ordinary running arc lasts another
+twelve updates from its first descending sample at Y128–131 to its
+first eligible Y176 floor sample. A finish at the pipe on 765 therefore
+needs to clear the last shelf column at integer X173 on 753 and reach
+the side probe at integer X195 by 765. Measure the actual engine-2
+entry even when those diagnostic conditions hold.
+
+## Fixed landing screen
+
+Use the exact original-start R000 input movie and branch after 655
+on the unmodified NTSC PRG0 NES game. For each prefix, start with
+Left for one to five updates, then Right. Insert one neutral at
+664 or 675, or omit it. On the bottom, use Right+B up to the
+selected jump. The short profiles launch on 690–692 with A held
+8–11 updates. A delayed short launch uses Right+B, Left, or
+Left+Right on its last grounded preparation update. The later
+profiles use Right+B up to launches on 696–702 with A held 7–11.
+On every launch, switch to Right+A, then Right through 723.
+
+This gives 945 distinct fixed edits and the direct/restored R000
+control, with at most 65,051 native updates. Observe the first Y128
+shelf support and Mario's actual speed, facing, and position before
+and after it. Keep alternatives with different collision or launch
+states. Define a separate bounded continuation from selected verified
+support states before testing the final shelf clearance and side pipe.
+
+```sh
+python3 experiments/E103-one-one-bonus-shelf/scout.py --check
+python3 experiments/E103-one-one-bonus-shelf/scout.py
+```
+
+Keep trial dumps under ignored `local/experiments/E103/`. All input
+edits are controller 1 rows. Both-port history before the branch,
+controller 2, and existing reset commands are preserved.
