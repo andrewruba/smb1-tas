@@ -1,0 +1,363 @@
+{
+  "schema_version": 1,
+  "source_commit": "308d2ba776b2174a312ac1789156820e095153b0",
+  "run_sha256": "e36b3d4c9f25b2d0ba495748566e5f60fc01c59ea791b62689fbe2b538108a43",
+  "parent_sha256": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+  "counters": {
+    "episodes": 9,
+    "control_replays": 1,
+    "emulated_frames": 25014,
+    "comparison_frames": 2501
+  },
+  "distinct_changed_movies": 8,
+  "full_ram_trace_snapshots": 486,
+  "episode_timing": {
+    "baseline": {
+      "title_accept": 42,
+      "lives_timer_load": 50,
+      "lives_timer_tick": 51,
+      "one_one_play": 196,
+      "one_two_play": 2486
+    },
+    "start34": {
+      "title_accept": 34,
+      "lives_timer_load": 42,
+      "lives_timer_tick": 51,
+      "one_one_play": 196,
+      "one_two_play": 2486
+    },
+    "start35": {
+      "title_accept": 35,
+      "lives_timer_load": 43,
+      "lives_timer_tick": 51,
+      "one_one_play": 196
+    },
+    "start36": {
+      "title_accept": 36,
+      "lives_timer_load": 44,
+      "lives_timer_tick": 51,
+      "one_one_play": 196,
+      "one_two_play": 2486
+    },
+    "start37": {
+      "title_accept": 37,
+      "lives_timer_load": 45,
+      "lives_timer_tick": 51,
+      "one_one_play": 196
+    },
+    "start38": {
+      "title_accept": 38,
+      "lives_timer_load": 46,
+      "lives_timer_tick": 51,
+      "one_one_play": 196,
+      "one_two_play": 2486
+    },
+    "start39": {
+      "title_accept": 39,
+      "lives_timer_load": 47,
+      "lives_timer_tick": 51,
+      "one_one_play": 196
+    },
+    "start40": {
+      "title_accept": 40,
+      "lives_timer_load": 48,
+      "lives_timer_tick": 51,
+      "one_one_play": 196,
+      "one_two_play": 2486
+    },
+    "start41": {
+      "title_accept": 41,
+      "lives_timer_load": 49,
+      "lives_timer_tick": 51,
+      "one_one_play": 196
+    }
+  },
+  "first_failure_records": {
+    "start35": {
+      "frame": 323,
+      "engine": 11,
+      "full_ram_snapshot_retained": false
+    },
+    "start37": {
+      "frame": 323,
+      "engine": 11,
+      "full_ram_snapshot_retained": false
+    },
+    "start39": {
+      "frame": 323,
+      "engine": 11,
+      "full_ram_snapshot_retained": false
+    },
+    "start41": {
+      "frame": 323,
+      "engine": 11,
+      "full_ram_snapshot_retained": false
+    }
+  },
+  "late_ram_equality": {
+    "retained_frames": [
+      2479,
+      2480,
+      2481,
+      2482,
+      2483,
+      2484,
+      2485,
+      2486,
+      2487,
+      2488,
+      2489,
+      2490,
+      2505
+    ],
+    "parent_group": [
+      "baseline",
+      "start34",
+      "start36",
+      "start38",
+      "start40"
+    ],
+    "other_group": [
+      "start35",
+      "start37",
+      "start39",
+      "start41"
+    ]
+  },
+  "ram_checkpoints": {
+    "196": [
+      {
+        "episodes": [
+          "baseline"
+        ],
+        "frame_counter": 152,
+        "rng_hex": "82c3c641cd4ed4",
+        "ram_sha256": "6eea25f4d2d32254d04d8f3633eb87e38bb423c5533aab44bb33ee2cd2b69936",
+        "different_bytes_from_parent": 0,
+        "different_addresses_from_parent": []
+      },
+      {
+        "episodes": [
+          "start34"
+        ],
+        "frame_counter": 160,
+        "rng_hex": "82c3c641cd4ed4",
+        "ram_sha256": "0dfaae3dd5bec96367e3a314e2717b994de551a1ccea7e7e972717e2a65b9871",
+        "different_bytes_from_parent": 1,
+        "different_addresses_from_parent": [
+          "0009"
+        ]
+      },
+      {
+        "episodes": [
+          "start35"
+        ],
+        "frame_counter": 159,
+        "rng_hex": "82c3c641cd4ed4",
+        "ram_sha256": "561876075e02dc83bd6eaf5254b11efc33e01de7646f2ac405dd544be39bfd56",
+        "different_bytes_from_parent": 11,
+        "different_addresses_from_parent": [
+          "0000",
+          "0009",
+          "0300",
+          "0307",
+          "0308",
+          "0309",
+          "030a",
+          "030b",
+          "030c",
+          "030d",
+          "06d4"
+        ]
+      },
+      {
+        "episodes": [
+          "start36"
+        ],
+        "frame_counter": 158,
+        "rng_hex": "82c3c641cd4ed4",
+        "ram_sha256": "f70ac9381351dc548e8baeeb83510c26df524cfc8a361ecacf4f5f72300d3b7c",
+        "different_bytes_from_parent": 11,
+        "different_addresses_from_parent": [
+          "0000",
+          "0009",
+          "0300",
+          "0307",
+          "0308",
+          "0309",
+          "030a",
+          "030b",
+          "030c",
+          "030d",
+          "06d4"
+        ]
+      },
+      {
+        "episodes": [
+          "start37"
+        ],
+        "frame_counter": 157,
+        "rng_hex": "82c3c641cd4ed4",
+        "ram_sha256": "321daaf1e8156cb2d989e5045f26484cdd626a6dd6bc5929a92f4d5738068f45",
+        "different_bytes_from_parent": 11,
+        "different_addresses_from_parent": [
+          "0000",
+          "0009",
+          "0300",
+          "0307",
+          "0308",
+          "0309",
+          "030a",
+          "030b",
+          "030c",
+          "030d",
+          "06d4"
+        ]
+      },
+      {
+        "episodes": [
+          "start38"
+        ],
+        "frame_counter": 156,
+        "rng_hex": "82c3c641cd4ed4",
+        "ram_sha256": "52adc947de415415bf8731e9df66b95bdb8f781c97e62b0550d5d3c62c618f35",
+        "different_bytes_from_parent": 11,
+        "different_addresses_from_parent": [
+          "0000",
+          "0009",
+          "0300",
+          "0307",
+          "0308",
+          "0309",
+          "030a",
+          "030b",
+          "030c",
+          "030d",
+          "06d4"
+        ]
+      },
+      {
+        "episodes": [
+          "start39"
+        ],
+        "frame_counter": 155,
+        "rng_hex": "82c3c641cd4ed4",
+        "ram_sha256": "bd07eb545defabd00b22403b235176d647697ce9aa7205ef2c2d7f9401d69156",
+        "different_bytes_from_parent": 11,
+        "different_addresses_from_parent": [
+          "0000",
+          "0009",
+          "0300",
+          "0307",
+          "0308",
+          "0309",
+          "030a",
+          "030b",
+          "030c",
+          "030d",
+          "06d4"
+        ]
+      },
+      {
+        "episodes": [
+          "start40"
+        ],
+        "frame_counter": 154,
+        "rng_hex": "82c3c641cd4ed4",
+        "ram_sha256": "844f8d5257c443f795e40bd3c42846a6d4832b9211b1bb850abf8156862d02ca",
+        "different_bytes_from_parent": 11,
+        "different_addresses_from_parent": [
+          "0000",
+          "0009",
+          "0300",
+          "0307",
+          "0308",
+          "0309",
+          "030a",
+          "030b",
+          "030c",
+          "030d",
+          "06d4"
+        ]
+      },
+      {
+        "episodes": [
+          "start41"
+        ],
+        "frame_counter": 153,
+        "rng_hex": "82c3c641cd4ed4",
+        "ram_sha256": "b948e52d66064440ab1840dd65cd383b314aee69974ef049a74072bc154f80b8",
+        "different_bytes_from_parent": 11,
+        "different_addresses_from_parent": [
+          "0000",
+          "0009",
+          "0300",
+          "0307",
+          "0308",
+          "0309",
+          "030a",
+          "030b",
+          "030c",
+          "030d",
+          "030e"
+        ]
+      }
+    ],
+    "2486": [
+      {
+        "episodes": [
+          "baseline",
+          "start34",
+          "start36",
+          "start38",
+          "start40"
+        ],
+        "frame_counter": 41,
+        "rng_hex": "e720eeaf722cc8",
+        "ram_sha256": "aadae0107006e8e63f1faf5c9471e4681e0dee1955d5afb9af2228dcfb32994a",
+        "different_bytes_from_parent": 0,
+        "different_addresses_from_parent": []
+      },
+      {
+        "episodes": [
+          "start35",
+          "start37",
+          "start39",
+          "start41"
+        ],
+        "frame_counter": 161,
+        "rng_hex": "7ce41dd5ee4599",
+        "ram_sha256": "0918c0f6d1cf98ceb96ef83a650e0e7c7395645a19d3984ee2a13b2a55ef37e5",
+        "different_bytes_from_parent": 420
+      }
+    ],
+    "2505": [
+      {
+        "episodes": [
+          "baseline",
+          "start34",
+          "start36",
+          "start38",
+          "start40"
+        ],
+        "frame_counter": 60,
+        "rng_hex": "184c7ce41dd5ee",
+        "ram_sha256": "6902f642d1d9641ed98014c51efdc830fe0190612e2644dc3ea10dc0d69ebd6c",
+        "different_bytes_from_parent": 0,
+        "different_addresses_from_parent": []
+      },
+      {
+        "episodes": [
+          "start35",
+          "start37",
+          "start39",
+          "start41"
+        ],
+        "frame_counter": 180,
+        "rng_hex": "43098f9c83babd",
+        "ram_sha256": "48febb3cffbc2d8f901803776ca710318d48ec781933e3e9d86caedff109423d",
+        "different_bytes_from_parent": 394
+      }
+    ]
+  }
+}

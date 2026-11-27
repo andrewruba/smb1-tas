@@ -44,3 +44,47 @@ python3 scripts/try_inputs_v2.py --config local/experiments/E079/generated/earli
 
 The generated config, full observation logs, and trial movies stay under
 ignored `local/experiments/E079/`.
+
+## Measured result
+
+All eight edited movies completed the native observation window. The
+restored parent agreed across all 2,501 comparison frames. Every earlier
+press was accepted, advancing the lives-screen timer write by one to eight
+frames. All nine movies still used frame 51 for the first interval decrement
+and reached playable 1-1 at 196.
+
+The earlier area initialization shifts the internal frame counter `$0009`.
+At 196 it is 152 in R000 and 160 through 153 in the edited histories, with
+the same seven RNG bytes. Start on an even row preserved the first Goomba
+stomp and tied playable 1-2 at frame 2486. Those four edited histories have
+the same full CPU RAM as the control at 2486 and 2505. Start on an odd row
+missed the stomp and reached the first failure signal on 323. None reached
+playable 1-2 by the observation horizon.
+
+Pinned FCEUX 2.8.0 replays from the original start confirm both outcomes.
+With Start on 34, the Goomba is stomped on frame 322 as in R000, and
+playable 1-2 starts at 2486. The full CPU RAM matches R000 on every frame
+from the bonus-room initialization at 614 through 2505. With Start on 35,
+frame 322 has odd counter 29 and skips the contact. FCEUX reaches the
+`KillPlayer` handler on 323 with Mario already grounded. The seven RNG
+bytes match R000 from 45 through this contact. The
+[native evidence](native-evidence.json) and [FCEUX replay evidence](fceux-evidence.json)
+pin the exact input histories, logs, and read-only observer.
+
+The title changes establish a separate internal counter phase at the tied
+1-1 start. The even phases reconverge after the next area initialization.
+The odd phases lose the inherited opening. No tested press crosses an
+earlier rule or supplies a full-run timing candidate.
+
+An ordinary recovery starting from the unchanged X313.0625 sample at 322
+cannot advance the first bonus-pipe entry. At 2.5 pixels per update through
+563 it reaches at most X915.5625, short of the integer X916 pipe condition.
+R000 enters on 564, and bonus-room initialization resets the internal
+counter on 614. The bound applies to a repair from that exact position
+using ordinary capped movement.
+
+Recheck the native evidence against the ignored batch with:
+
+```sh
+python3 experiments/E079-earlier-title-entry/catalog_native.py
+```

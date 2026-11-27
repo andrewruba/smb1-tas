@@ -1,0 +1,671 @@
+{
+  "scope": "Three fixed read-only diagnostic replays from original start through frame 2505.",
+  "fceux": {
+    "version": "2.8.0",
+    "binary": "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+    "sha256": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+    "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "NTSC": true,
+    "original_ppu": true
+  },
+  "original_start": true,
+  "controller_edits_during_replay": false,
+  "new_input_trials": 0,
+  "validated_total_frames": 7515,
+  "worker": {
+    "path": "experiments/E079-earlier-title-entry/fceux-observer.lua",
+    "sha256": "ffdbe4a05cdb5e4f1f3a877a983fba9cb738663ee258017eb9ed9be47477e19e",
+    "base_path": "experiments/E060-full-flagpole-donor/observe.lua",
+    "base_sha256": "d86b909380c95c88da220fefa3e9370be2d359ea69741a26fab1811c066b52fd",
+    "changes": "Limit 2505; Goomba collision, injury, and death hooks restricted to frames 319\u2013325."
+  },
+  "callback_validator": {
+    "path": "experiments/E060-full-flagpole-donor/observe.py",
+    "sha256": "36344122b797674a9cec45ef8c1f06483f54da1abc3651f0683e9ae2396a7b93",
+    "limit": 2505
+  },
+  "launch": {
+    "working_directory": "repository root",
+    "environment": {
+      "QT_QPA_PLATFORM": "offscreen",
+      "SDL_VIDEODRIVER": "dummy",
+      "E060_OUT": "{absolute new run directory}",
+      "FCEUX_CONFIG_DIR": "{E060_OUT}/config",
+      "XDG_CONFIG_HOME": "{E060_OUT}/qt-config"
+    },
+    "arguments": [
+      "--sound",
+      "0",
+      "--pal",
+      "0",
+      "--newppu",
+      "0",
+      "--no-config",
+      "1",
+      "--playmov",
+      "{movie.path}",
+      "--loadlua",
+      "experiments/E079-earlier-title-entry/fceux-observer.lua",
+      "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+    ]
+  },
+  "native_reference": {
+    "path": "local/experiments/E079/start-001",
+    "run_sha256": "e36b3d4c9f25b2d0ba495748566e5f60fc01c59ea791b62689fbe2b538108a43",
+    "milestones_sha256": "1cdfd26e0f5de4cadfdfa608f95eefada98b254e79ca3b477ef12ccbb36ce437",
+    "episodes_sha256": "c29e4fd8e9b80c10f28886bced7560586c3701f444ce0fb0ca9c38381f8f7c1d",
+    "matching_full_ram_snapshots": 17,
+    "matching_ram_bytes": 34816
+  },
+  "archived_parent_crosscheck": {
+    "path": "local/experiments/E060/r000-001/trace.csv",
+    "sha256": "a57a4de9180de4685d006811b6ae574e342d5af58f3cc345f82fb26f5156107f",
+    "matching_full_ram_frames": 2505
+  },
+  "verified_comparisons": {
+    "start34_counter_lead_through_613": 8,
+    "start34_only_changed_byte_at_196": "0x0009",
+    "start34_full_ram_convergence": 614,
+    "start34_full_ram_equal_through": 2505,
+    "start34_rng_equal_frames": [
+      45,
+      2505
+    ],
+    "start35_rng_equal_through_first_death": [
+      45,
+      323
+    ]
+  },
+  "trials": {
+    "r000": {
+      "movie": {
+        "path": "movies/reference/happylee-smb-warps-1715M.fm2",
+        "sha256": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b"
+      },
+      "local_run": "local/experiments/E079/fceux-r000-001",
+      "run_sha256": "3e5e5fea91f4fcaca6458434c06556919ff4111763beaa9c4466969115453e4c",
+      "trace_sha256": "da3a315842b3d2a5f29838fd0257168e98e0ed71de5a5bcb19b6cc7fd087ebc1",
+      "hooks_sha256": "17fe79f5383cebc0538194b9a4f2bb669b8d20194bb029b62a6a3c3a1593ac5f",
+      "callback_sequence_sha256": "ef1b8a27ea313db38ff989435a66148ceb9f6133f4b5d69ab12b5d4f13448e18",
+      "first_death": null,
+      "first_area_counter_clear": 44,
+      "native_matching_full_ram_snapshots": 6,
+      "milestones": {
+        "title_accept": {
+          "frame": 42,
+          "frame_counter": 34,
+          "mode": 1,
+          "task": 0,
+          "engine": 8,
+          "world": 0,
+          "level": 0,
+          "area_pointer": 37,
+          "interval_counter": 7,
+          "lives_screen_timer": 0,
+          "rng": "30f6977a54a000"
+        },
+        "lives_timer_load": {
+          "frame": 50,
+          "frame_counter": 6,
+          "mode": 1,
+          "task": 1,
+          "engine": 0,
+          "world": 0,
+          "level": 0,
+          "area_pointer": 37,
+          "interval_counter": 0,
+          "lives_screen_timer": 7,
+          "rng": "c661ed2ef4a940"
+        },
+        "lives_timer_tick": {
+          "frame": 51,
+          "frame_counter": 7,
+          "mode": 1,
+          "task": 1,
+          "engine": 0,
+          "world": 0,
+          "level": 0,
+          "area_pointer": 37,
+          "interval_counter": 20,
+          "lives_screen_timer": 6,
+          "rng": "e330f6977a54a0"
+        },
+        "one_one_play": {
+          "frame": 196,
+          "frame_counter": 152,
+          "mode": 1,
+          "task": 3,
+          "engine": 8,
+          "world": 0,
+          "level": 0,
+          "area_pointer": 194,
+          "interval_counter": 1,
+          "lives_screen_timer": 7,
+          "rng": "82c3c641cd4ed4"
+        },
+        "one_two_play": {
+          "frame": 2486,
+          "frame_counter": 41,
+          "mode": 1,
+          "task": 3,
+          "engine": 8,
+          "world": 0,
+          "level": 1,
+          "area_pointer": 192,
+          "interval_counter": 4,
+          "lives_screen_timer": 0,
+          "rng": "e720eeaf722cc8"
+        },
+        "terminal": {
+          "frame": 2505,
+          "frame_counter": 60,
+          "mode": 1,
+          "task": 3,
+          "engine": 8,
+          "world": 0,
+          "level": 1,
+          "area_pointer": 192,
+          "interval_counter": 6,
+          "lives_screen_timer": 0,
+          "rng": "184c7ce41dd5ee"
+        }
+      },
+      "collision_hooks": [
+        {
+          "frame": 321,
+          "hook": "player_enemy_collision",
+          "enemy_slot": 0,
+          "frame_counter": 21,
+          "player_x": 310.5625,
+          "player_y": 168,
+          "player_vy": 4,
+          "player_bounding_box": [
+            115,
+            188,
+            125,
+            200
+          ],
+          "enemy_bounding_box": [
+            128,
+            198,
+            138,
+            204
+          ]
+        },
+        {
+          "frame": 322,
+          "hook": "player_enemy_collision",
+          "enemy_slot": 0,
+          "frame_counter": 22,
+          "player_x": 313.0625,
+          "player_y": 172,
+          "player_vy": 4,
+          "player_bounding_box": [
+            115,
+            192,
+            125,
+            204
+          ],
+          "enemy_bounding_box": [
+            124,
+            198,
+            134,
+            204
+          ]
+        },
+        {
+          "frame": 322,
+          "hook": "check_injury",
+          "enemy_slot": 0,
+          "frame_counter": 22,
+          "player_x": 313.0625,
+          "player_y": 172,
+          "player_vy": 4,
+          "player_bounding_box": [
+            115,
+            192,
+            125,
+            204
+          ],
+          "enemy_bounding_box": [
+            124,
+            198,
+            134,
+            204
+          ]
+        },
+        {
+          "frame": 322,
+          "hook": "enemy_stomped",
+          "enemy_slot": 0,
+          "frame_counter": 22,
+          "player_x": 313.0625,
+          "player_y": 172,
+          "player_vy": 4,
+          "player_bounding_box": [
+            115,
+            192,
+            125,
+            204
+          ],
+          "enemy_bounding_box": [
+            124,
+            198,
+            134,
+            204
+          ]
+        },
+        {
+          "frame": 323,
+          "hook": "player_enemy_collision",
+          "enemy_slot": 0,
+          "frame_counter": 23,
+          "player_x": 315.5625,
+          "player_y": 168,
+          "player_vy": -4,
+          "player_bounding_box": [
+            115,
+            188,
+            125,
+            200
+          ],
+          "enemy_bounding_box": [
+            122,
+            198,
+            132,
+            204
+          ]
+        }
+      ]
+    },
+    "start34": {
+      "movie": {
+        "path": "local/experiments/E079/start-001/candidates/start34.fm2",
+        "sha256": "14f08e6689b1c5df2ef805b8dc274d0ce851d2588762126e22cdd0a57e0967bc"
+      },
+      "local_run": "local/experiments/E079/fceux-start34-001",
+      "run_sha256": "2d6c1b10352299963fe3f4d91d4e4dacccb6206daf4787eb974b3d5f256bfb8e",
+      "trace_sha256": "12ed3a9cc889718e0be642ee2cdbae4c58103efd3874c271e878f45bc4e9e0a7",
+      "hooks_sha256": "3ae5190cc4dab67050c5307647b2679b36c2672d005180e6920d50d7577ac87c",
+      "callback_sequence_sha256": "ef1b8a27ea313db38ff989435a66148ceb9f6133f4b5d69ab12b5d4f13448e18",
+      "first_death": null,
+      "first_area_counter_clear": 36,
+      "native_matching_full_ram_snapshots": 6,
+      "milestones": {
+        "title_accept": {
+          "frame": 34,
+          "frame_counter": 26,
+          "mode": 1,
+          "task": 0,
+          "engine": 0,
+          "world": 0,
+          "level": 0,
+          "area_pointer": 37,
+          "interval_counter": 15,
+          "lives_screen_timer": 0,
+          "rng": "f6977a54a00000"
+        },
+        "lives_timer_load": {
+          "frame": 42,
+          "frame_counter": 6,
+          "mode": 1,
+          "task": 1,
+          "engine": 0,
+          "world": 0,
+          "level": 0,
+          "area_pointer": 37,
+          "interval_counter": 8,
+          "lives_screen_timer": 7,
+          "rng": "61ed2ef4a94000"
+        },
+        "lives_timer_tick": {
+          "frame": 51,
+          "frame_counter": 15,
+          "mode": 1,
+          "task": 1,
+          "engine": 0,
+          "world": 0,
+          "level": 0,
+          "area_pointer": 37,
+          "interval_counter": 20,
+          "lives_screen_timer": 6,
+          "rng": "e330f6977a54a0"
+        },
+        "one_one_play": {
+          "frame": 196,
+          "frame_counter": 160,
+          "mode": 1,
+          "task": 3,
+          "engine": 8,
+          "world": 0,
+          "level": 0,
+          "area_pointer": 194,
+          "interval_counter": 1,
+          "lives_screen_timer": 7,
+          "rng": "82c3c641cd4ed4"
+        },
+        "one_two_play": {
+          "frame": 2486,
+          "frame_counter": 41,
+          "mode": 1,
+          "task": 3,
+          "engine": 8,
+          "world": 0,
+          "level": 1,
+          "area_pointer": 192,
+          "interval_counter": 4,
+          "lives_screen_timer": 0,
+          "rng": "e720eeaf722cc8"
+        },
+        "terminal": {
+          "frame": 2505,
+          "frame_counter": 60,
+          "mode": 1,
+          "task": 3,
+          "engine": 8,
+          "world": 0,
+          "level": 1,
+          "area_pointer": 192,
+          "interval_counter": 6,
+          "lives_screen_timer": 0,
+          "rng": "184c7ce41dd5ee"
+        }
+      },
+      "collision_hooks": [
+        {
+          "frame": 321,
+          "hook": "player_enemy_collision",
+          "enemy_slot": 0,
+          "frame_counter": 29,
+          "player_x": 310.5625,
+          "player_y": 168,
+          "player_vy": 4,
+          "player_bounding_box": [
+            115,
+            188,
+            125,
+            200
+          ],
+          "enemy_bounding_box": [
+            128,
+            198,
+            138,
+            204
+          ]
+        },
+        {
+          "frame": 322,
+          "hook": "player_enemy_collision",
+          "enemy_slot": 0,
+          "frame_counter": 30,
+          "player_x": 313.0625,
+          "player_y": 172,
+          "player_vy": 4,
+          "player_bounding_box": [
+            115,
+            192,
+            125,
+            204
+          ],
+          "enemy_bounding_box": [
+            124,
+            198,
+            134,
+            204
+          ]
+        },
+        {
+          "frame": 322,
+          "hook": "check_injury",
+          "enemy_slot": 0,
+          "frame_counter": 30,
+          "player_x": 313.0625,
+          "player_y": 172,
+          "player_vy": 4,
+          "player_bounding_box": [
+            115,
+            192,
+            125,
+            204
+          ],
+          "enemy_bounding_box": [
+            124,
+            198,
+            134,
+            204
+          ]
+        },
+        {
+          "frame": 322,
+          "hook": "enemy_stomped",
+          "enemy_slot": 0,
+          "frame_counter": 30,
+          "player_x": 313.0625,
+          "player_y": 172,
+          "player_vy": 4,
+          "player_bounding_box": [
+            115,
+            192,
+            125,
+            204
+          ],
+          "enemy_bounding_box": [
+            124,
+            198,
+            134,
+            204
+          ]
+        },
+        {
+          "frame": 323,
+          "hook": "player_enemy_collision",
+          "enemy_slot": 0,
+          "frame_counter": 31,
+          "player_x": 315.5625,
+          "player_y": 168,
+          "player_vy": -4,
+          "player_bounding_box": [
+            115,
+            188,
+            125,
+            200
+          ],
+          "enemy_bounding_box": [
+            122,
+            198,
+            132,
+            204
+          ]
+        }
+      ]
+    },
+    "start35": {
+      "movie": {
+        "path": "local/experiments/E079/start-001/candidates/start35.fm2",
+        "sha256": "c5d77045de27121480f38c070c923d62e0914735a88f6ed58b7f6c7576ae14b0"
+      },
+      "local_run": "local/experiments/E079/fceux-start35-001",
+      "run_sha256": "fba903d516ae84049bc7f0f7b4375a4ee10fb1b53c5e9cd299f2c52e5b652262",
+      "trace_sha256": "19c150d32dbebcc5b447476174188c763e88c56fa34ea83000bd7627e1838505",
+      "hooks_sha256": "edc3151962bb01afaab4c4771b9c65b6ff34f96aad783a2cf228b93ab30a2212",
+      "callback_sequence_sha256": "ef1b8a27ea313db38ff989435a66148ceb9f6133f4b5d69ab12b5d4f13448e18",
+      "first_death": 323,
+      "first_area_counter_clear": 37,
+      "native_matching_full_ram_snapshots": 5,
+      "milestones": {
+        "title_accept": {
+          "frame": 35,
+          "frame_counter": 27,
+          "mode": 1,
+          "task": 0,
+          "engine": 7,
+          "world": 0,
+          "level": 0,
+          "area_pointer": 37,
+          "interval_counter": 14,
+          "lives_screen_timer": 0,
+          "rng": "7b4bbd2a500000"
+        },
+        "lives_timer_load": {
+          "frame": 43,
+          "frame_counter": 6,
+          "mode": 1,
+          "task": 1,
+          "engine": 0,
+          "world": 0,
+          "level": 0,
+          "area_pointer": 37,
+          "interval_counter": 7,
+          "lives_screen_timer": 7,
+          "rng": "30f6977a54a000"
+        },
+        "lives_timer_tick": {
+          "frame": 51,
+          "frame_counter": 14,
+          "mode": 1,
+          "task": 1,
+          "engine": 0,
+          "world": 0,
+          "level": 0,
+          "area_pointer": 37,
+          "interval_counter": 20,
+          "lives_screen_timer": 6,
+          "rng": "e330f6977a54a0"
+        },
+        "one_one_play": {
+          "frame": 196,
+          "frame_counter": 159,
+          "mode": 1,
+          "task": 3,
+          "engine": 8,
+          "world": 0,
+          "level": 0,
+          "area_pointer": 194,
+          "interval_counter": 1,
+          "lives_screen_timer": 7,
+          "rng": "82c3c641cd4ed4"
+        },
+        "terminal": {
+          "frame": 2505,
+          "frame_counter": 180,
+          "mode": 1,
+          "task": 3,
+          "engine": 8,
+          "world": 0,
+          "level": 0,
+          "area_pointer": 194,
+          "interval_counter": 1,
+          "lives_screen_timer": 0,
+          "rng": "43098f9c83babd"
+        }
+      },
+      "collision_hooks": [
+        {
+          "frame": 321,
+          "hook": "player_enemy_collision",
+          "enemy_slot": 0,
+          "frame_counter": 28,
+          "player_x": 310.5625,
+          "player_y": 168,
+          "player_vy": 4,
+          "player_bounding_box": [
+            115,
+            188,
+            125,
+            200
+          ],
+          "enemy_bounding_box": [
+            128,
+            198,
+            138,
+            204
+          ]
+        },
+        {
+          "frame": 322,
+          "hook": "player_enemy_collision",
+          "enemy_slot": 0,
+          "frame_counter": 29,
+          "player_x": 313.0625,
+          "player_y": 172,
+          "player_vy": 4,
+          "player_bounding_box": [
+            115,
+            192,
+            125,
+            204
+          ],
+          "enemy_bounding_box": [
+            124,
+            198,
+            134,
+            204
+          ]
+        },
+        {
+          "frame": 323,
+          "hook": "player_enemy_collision",
+          "enemy_slot": 0,
+          "frame_counter": 30,
+          "player_x": 315.5625,
+          "player_y": 176,
+          "player_vy": 0,
+          "player_bounding_box": [
+            115,
+            196,
+            125,
+            208
+          ],
+          "enemy_bounding_box": [
+            122,
+            198,
+            132,
+            204
+          ]
+        },
+        {
+          "frame": 323,
+          "hook": "check_injury",
+          "enemy_slot": 0,
+          "frame_counter": 30,
+          "player_x": 315.5625,
+          "player_y": 176,
+          "player_vy": 0,
+          "player_bounding_box": [
+            115,
+            196,
+            125,
+            208
+          ],
+          "enemy_bounding_box": [
+            122,
+            198,
+            132,
+            204
+          ]
+        },
+        {
+          "frame": 323,
+          "hook": "kill_player",
+          "enemy_slot": 0,
+          "frame_counter": 30,
+          "player_x": 315.5625,
+          "player_y": 176,
+          "player_vy": 0,
+          "player_bounding_box": [
+            115,
+            196,
+            125,
+            208
+          ],
+          "enemy_bounding_box": [
+            122,
+            198,
+            132,
+            204
+          ]
+        }
+      ]
+    }
+  }
+}
