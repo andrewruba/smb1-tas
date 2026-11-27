@@ -49,3 +49,56 @@ python3 scripts/try_inputs_v3.py --config local/experiments/E066/generated/landi
 python3 scripts/try_inputs_v3.py --config local/experiments/E066/generated/landing.json \
   --out local/experiments/E066/landing-001
 ```
+
+## Initial findings and two bounded continuations
+
+The defined landing screen completed 287 logical episodes and one restoration
+control. The top-support predicate fired in 74 changed histories. The earliest
+matches are frame 16,472, X3380.75/Y80, speed40, on the left lip. Running
+directly across from there hits the plant. Four histories first reach far-lip
+support at 16,488, X3420.75/Y80, speed40, and can clear the plant. The next
+full-speed rightward step walks off the lip. These are new support geometries
+within this project. [Native checkpoints](evidence-landing.json)
+
+The continuation tests one measured representative of each lip. A fresh jump
+from the left lip can clear the plant and reach the opposite side with
+different height and facing. A short arc or a direct walk off the right lip
+can change when Mario touches the lower floor and starts the leftward run.
+One airborne turn alone cannot be expected to deliver maximum leftward
+speed: once cached magnitude falls below25, the airborne movement path
+selects walking cap24. The batch retains both airborne and short-hop/grounded
+approaches so the complete comparisons include that tradeoff.
+
+- **Left lip.** Consume `early-lip.fm2` through16,472. Launch on16,473,
+  16,474 or16,475. The latter two use a Left+B facing setup on the
+  immediately preceding grounded step. Hold A for1/5/8/16/32 updates.
+- **Right lip.** Consume `far-lip.fm2` through16,488. Walk off or jump
+  on16,489 with A held1/6/16/32 updates.
+- Both families begin Left+B on16,489/92/95/98 or16,501. Independently
+  omit the floor return jump or start it on16,528/31/34/36, inserting a
+  Right preparation the previous update and holding A for6 updates.
+  Apply Down-only on16,545–16,555. Gameplay after the defined edits uses
+  each parent's inherited rows. Evaluate both complete routes through16,755.
+
+Exactly375 left-lip and125 right-lip histories are defined. The two
+automatic baselines and restored controls bring the total ceiling to
+173,560 updates. For both parents, one original-start FCEUX observation
+through16,556 checks the unmodified history's outgoing platform contact.
+It does not verify changed return trials. No later adjustment is included.
+
+```sh
+python3 experiments/E066-pipe-top-turn/turn.py
+python3 experiments/E066-pipe-top-turn/turn.py --check
+python3 scripts/try_inputs_v3.py --config local/experiments/E066/generated/early-turn.json \
+  --movie experiments/E066-pipe-top-turn/candidates/early-lip.fm2 \
+  --out local/experiments/E066/early-turn-001
+python3 scripts/try_inputs_v3.py --config local/experiments/E066/generated/far-turn.json \
+  --movie experiments/E066-pipe-top-turn/candidates/far-lip.fm2 \
+  --out local/experiments/E066/far-turn-001
+python3 scripts/measure_timing.py --limit 16556 \
+  --movie experiments/E066-pipe-top-turn/candidates/early-lip.fm2 \
+  --out local/experiments/E066/early-lip-fceux-001
+python3 scripts/measure_timing.py --limit 16556 \
+  --movie experiments/E066-pipe-top-turn/candidates/far-lip.fm2 \
+  --out local/experiments/E066/far-lip-fceux-001
+```
