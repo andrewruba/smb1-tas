@@ -71,3 +71,39 @@ python3 experiments/E111-eight-four-left-swimming-fish/scout.py late
 ```
 
 Bulk outputs are ignored under `local/experiments/E111/`.
+
+## Contact screen from actual stationary births
+
+The scout finds 68 early and 288 late slot-3 births with
+leftward raw speed −14. Select the furthest-right zero-speed
+poses on 16453, 16454 and 16472. They place the fish at X3415,
+3424 and 3498, respectively. Try recovering from the very next
+update, including the first two to four updates still spent
+stopped in the early scout. In the selected 16454 scout the
+fish and Mario reach X3379.375 and X3378.5625 on 16505.
+The fish is at Y62 and Mario is still at Y128. A jump can
+change that vertical separation. The late fish is at X3460.375
+and Y82 on 16515.
+
+For each exact original-start seed replay through its birth.
+Resume Right+B immediately or use Left+Right on the first
+recovery update and a one-update Right+B+A hop on the next.
+Add a separate jump on 16486–16500 for the early group or
+16494–16510 for the late group, with A held 4, 8, 12 or 18
+updates. Continue Right+B, or change to Left+B on 16508,
+16514 or 16520. Preserve both scheduled A holds and use the
+unmodified game and Controller 1 only.
+
+The three batches contain 1,504 changed histories and are
+bounded at 184,993 native advances through 16550. Look for an
+actual stomp on slot 3 and destination 2/0. Check the 16548
+deadline pose of any path accomplishing both. A live leftward
+approach within reach of the mouth earns a separate pipe,
+water-entry and full-run test.
+
+```sh
+python3 experiments/E111-eight-four-left-swimming-fish/contact.py --check
+for seed in early next late; do
+  python3 experiments/E111-eight-four-left-swimming-fish/contact.py "$seed"
+done
+```
