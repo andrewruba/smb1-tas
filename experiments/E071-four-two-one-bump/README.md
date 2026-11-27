@@ -173,3 +173,54 @@ python3 scripts/try_inputs_v3.py --config local/experiments/E071/generated/tall-
   --movie experiments/E071-four-two-one-bump/candidates/first-pipe.fm2 \
   --out local/experiments/E071/tall-pipe-001
 \`\`\`
+
+Two histories landed on the tall pipe at full speed on 7122. The selected
+short jump (A7095–7108) reaches X1275.9375/Y64 with camera 1153. It then
+falls beside the source pipe on 7145 to X1332.4375/Y136, raw speed 0,
+camera 1211 and pointer 47/0. That contact falls below the pipe lip and
+cannot reach the entry window with the measured recovery. A longer
+jump (A7095–7115) lands on the source pipe on 7145 at X1333.4375/Y128
+at raw 40, still with 47/0. Its continuous run carries the camera to
+1218 on 7148, installs 66/8 on 7149 and touches the pipe's Piranha.
+The observed block route carried all its horizontal gain to the source
+pipe approach. Neither height supplies a qualifying entry.
+
+The original-start upper movie completed 7045 updates in pinned FCEUX.
+All 456 common byte comparisons matched across the 24 observed frames
+in the original verification definition. The verification covers the
+upper route through 7045. The first- and tall-pipe continuations have
+native evidence through their separate horizons.
+
+## First-bump recovery with more separation
+
+The transferred control starts preparing to face left on 6772. Its
+jump accepts on 6774, and at the first wall it has X466.8125/Y126 and
+raw 0 on 6785. During the following camera hold, it reaches
+X477.4375 on 6800 while the camera remains 355. Full speed returns on
+6812. The 4-2 source-pipe approach preserves the resulting integer
+separation of 122. A compatible increase could move the late collision
+deeper into the source pipe before the pointer changes. This pilot
+tests whether a different first-bump contact height, earlier launch or
+recovery facing carries more separation into the upper route.
+
+Use the exact transferred control from branch 6771 through 6836. Try
+fresh A 6773–6775, preceded by one or two Left+B updates where both
+fit within the branch, and coast without a direction for 0, 2, 4 or 6
+initial jump frames. Switch to Right+B+A until A release on 6788–6793.
+Every protocol then runs right, optionally with the donor's Left+B
+on 6803 and fresh Right+B+A on 6804–6806. This yields 240 specified
+histories and the automatic imported baseline, with 240 distinct
+movies because one history is the exact baseline. One additional
+restoration check runs no new history. The cap is 22,501 native
+updates and 4,820 context snapshots. Compare live, grounded speed 40
+states on 6836 by progress and camera separation. A seed must reach
+separation of at least 124 integer pixels and trail the imported
+control by at most 3px to warrant recreating the upper departure with
+this phase. No earlier entry is implied by a larger offset alone.
+
+\`\`\`sh
+python3 experiments/E071-four-two-one-bump/recover.py
+python3 scripts/try_inputs_v3.py --config local/experiments/E071/generated/first-bump-recovery.json \
+  --movie experiments/E071-four-two-one-bump/candidates/transferred-control.fm2 \
+  --out local/experiments/E071/first-bump-recovery-001
+\`\`\`
