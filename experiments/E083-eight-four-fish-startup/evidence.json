@@ -1,0 +1,873 @@
+{
+  "changed_trials": 2186,
+  "batches": {
+    "hop": {
+      "source": {
+        "commit": "f733945be7393a31f4d65ee4052016f6a7b85fcf",
+        "dirty": false
+      },
+      "counts": {
+        "episodes": 649,
+        "control_replays": 1,
+        "emulated_frames": 265954,
+        "comparison_frames": 384
+      },
+      "milestones": {},
+      "position_ties": {
+        "16376": 180,
+        "16386": 12
+      },
+      "baseline": {
+        "16376": {
+          "x": 3145.6875,
+          "y": 144,
+          "speed": 24,
+          "state": 0,
+          "camera_x": 3072
+        },
+        "16386": {
+          "x": 3165.75,
+          "y": 108,
+          "speed": 40,
+          "state": 1,
+          "camera_x": 3079
+        },
+        "16424": {
+          "x": 3260.75,
+          "y": 96,
+          "speed": 40,
+          "state": 0,
+          "camera_x": 3148
+        },
+        "16437": {
+          "x": 3293.25,
+          "y": 96,
+          "speed": 40,
+          "state": 2,
+          "camera_x": 3181
+        },
+        "16472": {
+          "x": 3380.75,
+          "y": 81,
+          "speed": 40,
+          "state": 1,
+          "camera_x": 3268
+        },
+        "16490": {
+          "x": 3425.75,
+          "y": 87,
+          "speed": 40,
+          "state": 1,
+          "camera_x": 3313
+        },
+        "16509": {
+          "x": 3454.8125,
+          "y": 102,
+          "speed": 11,
+          "state": 1,
+          "camera_x": 3342
+        },
+        "16514": {
+          "x": 3456.875,
+          "y": 93,
+          "speed": 3,
+          "state": 1,
+          "camera_x": 3344
+        },
+        "16515": {
+          "x": 3457.0,
+          "y": 92,
+          "speed": 2,
+          "state": 1,
+          "camera_x": 3345
+        },
+        "16548": {
+          "x": 3407.375,
+          "y": 80,
+          "speed": 216,
+          "state": 0,
+          "camera_x": 3345
+        },
+        "16549": {
+          "x": 3404.875,
+          "y": 80,
+          "speed": 216,
+          "state": 0,
+          "camera_x": 3345
+        }
+      },
+      "best_changed_positions": {
+        "16376": {
+          "episode": "hop-RL______-a1-pR_______-j16377-h27-tR_______",
+          "x": 3146.0,
+          "y": 144,
+          "speed": 24,
+          "state": 0,
+          "camera_x": 3072,
+          "x_delta": 0.3125
+        },
+        "16386": {
+          "episode": "hop-RL______-a1-p________-j16379-h27-t_L______",
+          "x": 3165.75,
+          "y": 108,
+          "speed": 40,
+          "state": 1,
+          "camera_x": 3079,
+          "x_delta": 0.0
+        },
+        "16424": {
+          "episode": "hop-RL______-a1-p________-j16379-h33-t_L______",
+          "x": 3259.75,
+          "y": 96,
+          "speed": 24,
+          "state": 0,
+          "camera_x": 3147,
+          "x_delta": -1.0
+        },
+        "16437": {
+          "episode": "hop-RL______-a1-p________-j16379-h30-t_L______",
+          "x": 3280.9375,
+          "y": 96,
+          "speed": 31,
+          "state": 0,
+          "camera_x": 3168,
+          "x_delta": -12.3125
+        },
+        "16472": {
+          "episode": "hop-RL______-a1-p________-j16379-h30-t_L______",
+          "x": 3352.75,
+          "y": 81,
+          "speed": 38,
+          "state": 1,
+          "camera_x": 3240,
+          "x_delta": -28.0
+        },
+        "16490": {
+          "episode": "hop-RL______-a1-pR_______-j16377-h27-t_L______",
+          "x": 3250.875,
+          "y": 95,
+          "speed": 0,
+          "state": 1,
+          "camera_x": 3140,
+          "x_delta": -174.875
+        },
+        "16509": {
+          "episode": "hop-RL______-a1-pR_______-j16377-h27-t_L______",
+          "x": 3246.125,
+          "y": 102,
+          "speed": 248,
+          "state": 1,
+          "camera_x": 3140,
+          "x_delta": -208.6875
+        },
+        "16514": {
+          "episode": "hop-RL______-a1-pR_______-j16377-h27-t_L______",
+          "x": 3242.4375,
+          "y": 94,
+          "speed": 242,
+          "state": 1,
+          "camera_x": 3140,
+          "x_delta": -214.4375
+        },
+        "16515": {
+          "episode": "hop-RL______-a1-pR_______-j16377-h27-t_L______",
+          "x": 3241.5,
+          "y": 94,
+          "speed": 241,
+          "state": 1,
+          "camera_x": 3140,
+          "x_delta": -215.5
+        },
+        "16548": {
+          "episode": "hop-RL______-a1-pR_______-j16377-h27-t_L______",
+          "x": 3193.625,
+          "y": 89,
+          "speed": 232,
+          "state": 1,
+          "camera_x": 3140,
+          "x_delta": -213.75
+        },
+        "16549": {
+          "episode": "hop-RL______-a1-pR_______-j16377-h27-t_L______",
+          "x": 3192.125,
+          "y": 89,
+          "speed": 232,
+          "state": 1,
+          "camera_x": 3140,
+          "x_delta": -212.75
+        }
+      },
+      "config_sha256": "d394c5846e0cdd7030e60121c7c596f8c7b6b1ba0fb48928e1503ca9e91dc825",
+      "trace_sha256": "4662d500eeb79317bf6cb178f33c677e833eb7e5902ab715f450046852db25fc"
+    },
+    "ground": {
+      "source": {
+        "commit": "f733945be7393a31f4d65ee4052016f6a7b85fcf",
+        "dirty": false
+      },
+      "counts": {
+        "episodes": 532,
+        "control_replays": 1,
+        "emulated_frames": 221026,
+        "comparison_frames": 384
+      },
+      "milestones": {},
+      "position_ties": {},
+      "baseline": {
+        "16376": {
+          "x": 3145.6875,
+          "y": 144,
+          "speed": 24,
+          "state": 0,
+          "camera_x": 3072
+        },
+        "16386": {
+          "x": 3165.75,
+          "y": 108,
+          "speed": 40,
+          "state": 1,
+          "camera_x": 3079
+        },
+        "16424": {
+          "x": 3260.75,
+          "y": 96,
+          "speed": 40,
+          "state": 0,
+          "camera_x": 3148
+        },
+        "16437": {
+          "x": 3293.25,
+          "y": 96,
+          "speed": 40,
+          "state": 2,
+          "camera_x": 3181
+        },
+        "16472": {
+          "x": 3380.75,
+          "y": 81,
+          "speed": 40,
+          "state": 1,
+          "camera_x": 3268
+        },
+        "16490": {
+          "x": 3425.75,
+          "y": 87,
+          "speed": 40,
+          "state": 1,
+          "camera_x": 3313
+        },
+        "16509": {
+          "x": 3454.8125,
+          "y": 102,
+          "speed": 11,
+          "state": 1,
+          "camera_x": 3342
+        },
+        "16514": {
+          "x": 3456.875,
+          "y": 93,
+          "speed": 3,
+          "state": 1,
+          "camera_x": 3344
+        },
+        "16515": {
+          "x": 3457.0,
+          "y": 92,
+          "speed": 2,
+          "state": 1,
+          "camera_x": 3345
+        },
+        "16548": {
+          "x": 3407.375,
+          "y": 80,
+          "speed": 216,
+          "state": 0,
+          "camera_x": 3345
+        },
+        "16549": {
+          "x": 3404.875,
+          "y": 80,
+          "speed": 216,
+          "state": 0,
+          "camera_x": 3345
+        }
+      },
+      "best_changed_positions": {
+        "16376": {
+          "episode": "alt68-no-a",
+          "x": 3143.5625,
+          "y": 144,
+          "speed": 22,
+          "state": 0,
+          "camera_x": 3072,
+          "x_delta": -2.125
+        },
+        "16386": {
+          "episode": "alt68-j16380-h25-t0",
+          "x": 3160.875,
+          "y": 112,
+          "speed": 32,
+          "state": 1,
+          "camera_x": 3076,
+          "x_delta": -4.875
+        },
+        "16424": {
+          "episode": "alt68-j16380-h33-t0",
+          "x": 3253.75,
+          "y": 96,
+          "speed": 40,
+          "state": 0,
+          "camera_x": 3141,
+          "x_delta": -7.0
+        },
+        "16437": {
+          "episode": "alt68-j16380-h33-t0",
+          "x": 3274.875,
+          "y": 96,
+          "speed": 30,
+          "state": 0,
+          "camera_x": 3162,
+          "x_delta": -18.375
+        },
+        "16472": {
+          "episode": "alt68-j16380-h33-t0",
+          "x": 3329.5625,
+          "y": 90,
+          "speed": 24,
+          "state": 1,
+          "camera_x": 3217,
+          "x_delta": -51.1875
+        },
+        "16490": {
+          "episode": "alt68-j16380-h33-t0",
+          "x": 3356.5625,
+          "y": 86,
+          "speed": 24,
+          "state": 1,
+          "camera_x": 3244,
+          "x_delta": -69.1875
+        },
+        "16509": {
+          "episode": "alt68-j16380-h33-t0",
+          "x": 3364.125,
+          "y": 102,
+          "speed": 246,
+          "state": 1,
+          "camera_x": 3254,
+          "x_delta": -90.6875
+        },
+        "16514": {
+          "episode": "alt68-j16380-h33-t0",
+          "x": 3359.4375,
+          "y": 94,
+          "speed": 238,
+          "state": 1,
+          "camera_x": 3254,
+          "x_delta": -97.4375
+        },
+        "16515": {
+          "episode": "alt68-j16380-h33-t0",
+          "x": 3358.1875,
+          "y": 94,
+          "speed": 236,
+          "state": 1,
+          "camera_x": 3254,
+          "x_delta": -98.8125
+        },
+        "16548": {
+          "episode": "alt68-j16380-h33-t0",
+          "x": 3308.8125,
+          "y": 89,
+          "speed": 232,
+          "state": 1,
+          "camera_x": 3254,
+          "x_delta": -98.5625
+        },
+        "16549": {
+          "episode": "alt68-j16380-h33-t0",
+          "x": 3307.3125,
+          "y": 89,
+          "speed": 232,
+          "state": 1,
+          "camera_x": 3254,
+          "x_delta": -97.5625
+        }
+      },
+      "config_sha256": "f3d5ef8d018b000f1c84443da0eab6c6e93b5373208c8f2f4e33227f41f54bf0",
+      "trace_sha256": "6deb440b60422e3c7408b2a781b7ad3afb61dc935dd928e012351f5e523ca5f7"
+    },
+    "phase-preserved": {
+      "source": {
+        "commit": "93f4358818f6732f90b9be5f3ecd9381623b7abe",
+        "dirty": false
+      },
+      "counts": {
+        "episodes": 648,
+        "control_replays": 1,
+        "emulated_frames": 265570,
+        "comparison_frames": 384
+      },
+      "milestones": {
+        "hop-RL______-a1-p______B_-j16379-h30-t_L______": {
+          "water_loaded": 16515,
+          "water_pipe": 16549,
+          "water_ready": 16719
+        },
+        "hop-RL____B_-a1-p________-j16379-h30-t_L______": {
+          "water_loaded": 16515,
+          "water_pipe": 16549,
+          "water_ready": 16719
+        },
+        "hop-RL____B_-a1-p______B_-j16379-h30-t_L______": {
+          "water_loaded": 16515,
+          "water_pipe": 16549,
+          "water_ready": 16719
+        }
+      },
+      "position_ties": {
+        "16376": 179,
+        "16386": 11,
+        "16424": 3,
+        "16437": 3,
+        "16472": 3,
+        "16490": 3,
+        "16509": 3,
+        "16514": 3,
+        "16515": 3,
+        "16548": 3
+      },
+      "baseline": {
+        "16376": {
+          "x": 3145.6875,
+          "y": 144,
+          "speed": 24,
+          "state": 0,
+          "camera_x": 3072
+        },
+        "16386": {
+          "x": 3165.75,
+          "y": 108,
+          "speed": 40,
+          "state": 1,
+          "camera_x": 3079
+        },
+        "16424": {
+          "x": 3260.75,
+          "y": 96,
+          "speed": 40,
+          "state": 0,
+          "camera_x": 3148
+        },
+        "16437": {
+          "x": 3293.25,
+          "y": 96,
+          "speed": 40,
+          "state": 2,
+          "camera_x": 3181
+        },
+        "16472": {
+          "x": 3380.75,
+          "y": 81,
+          "speed": 40,
+          "state": 1,
+          "camera_x": 3268
+        },
+        "16490": {
+          "x": 3425.75,
+          "y": 87,
+          "speed": 40,
+          "state": 1,
+          "camera_x": 3313
+        },
+        "16509": {
+          "x": 3454.8125,
+          "y": 102,
+          "speed": 11,
+          "state": 1,
+          "camera_x": 3342
+        },
+        "16514": {
+          "x": 3456.875,
+          "y": 93,
+          "speed": 3,
+          "state": 1,
+          "camera_x": 3344
+        },
+        "16515": {
+          "x": 3457.0,
+          "y": 92,
+          "speed": 2,
+          "state": 1,
+          "camera_x": 3345
+        },
+        "16548": {
+          "x": 3407.375,
+          "y": 80,
+          "speed": 216,
+          "state": 0,
+          "camera_x": 3345
+        },
+        "16549": {
+          "x": 3404.875,
+          "y": 80,
+          "speed": 216,
+          "state": 0,
+          "camera_x": 3345
+        }
+      },
+      "best_changed_positions": {
+        "16376": {
+          "episode": "hop-RL______-a1-pR_______-j16377-h27-tR_______",
+          "x": 3146.0,
+          "y": 144,
+          "speed": 24,
+          "state": 0,
+          "camera_x": 3072,
+          "x_delta": 0.3125
+        },
+        "16386": {
+          "episode": "hop-RL______-a1-p________-j16379-h27-t_L______",
+          "x": 3165.75,
+          "y": 108,
+          "speed": 40,
+          "state": 1,
+          "camera_x": 3079,
+          "x_delta": 0.0
+        },
+        "16424": {
+          "episode": "hop-RL______-a1-p______B_-j16379-h30-t_L______",
+          "x": 3260.75,
+          "y": 96,
+          "speed": 40,
+          "state": 0,
+          "camera_x": 3148,
+          "x_delta": 0.0
+        },
+        "16437": {
+          "episode": "hop-RL______-a1-p______B_-j16379-h30-t_L______",
+          "x": 3293.25,
+          "y": 96,
+          "speed": 40,
+          "state": 2,
+          "camera_x": 3181,
+          "x_delta": 0.0
+        },
+        "16472": {
+          "episode": "hop-RL______-a1-p______B_-j16379-h30-t_L______",
+          "x": 3380.75,
+          "y": 81,
+          "speed": 40,
+          "state": 1,
+          "camera_x": 3268,
+          "x_delta": 0.0
+        },
+        "16490": {
+          "episode": "hop-RL______-a1-p______B_-j16379-h30-t_L______",
+          "x": 3425.75,
+          "y": 87,
+          "speed": 40,
+          "state": 1,
+          "camera_x": 3313,
+          "x_delta": 0.0
+        },
+        "16509": {
+          "episode": "hop-RL______-a1-p______B_-j16379-h30-t_L______",
+          "x": 3454.8125,
+          "y": 102,
+          "speed": 11,
+          "state": 1,
+          "camera_x": 3342,
+          "x_delta": 0.0
+        },
+        "16514": {
+          "episode": "hop-RL______-a1-p______B_-j16379-h30-t_L______",
+          "x": 3456.875,
+          "y": 93,
+          "speed": 3,
+          "state": 1,
+          "camera_x": 3344,
+          "x_delta": 0.0
+        },
+        "16515": {
+          "episode": "hop-RL______-a1-p______B_-j16379-h30-t_L______",
+          "x": 3457.0,
+          "y": 92,
+          "speed": 2,
+          "state": 1,
+          "camera_x": 3345,
+          "x_delta": 0.0
+        },
+        "16548": {
+          "episode": "hop-RL______-a1-p______B_-j16379-h30-t_L______",
+          "x": 3407.375,
+          "y": 80,
+          "speed": 216,
+          "state": 0,
+          "camera_x": 3345,
+          "x_delta": 0.0
+        },
+        "16549": {
+          "episode": "hop-RL______-a1-pR_______-j16377-h30-t_L______",
+          "x": 3192.125,
+          "y": 89,
+          "speed": 232,
+          "state": 1,
+          "camera_x": 3140,
+          "x_delta": -212.75
+        }
+      },
+      "config_sha256": "97c25dd3a333c3bf9d4ab8e28bc700f53c93fa0224974527b20b205a40461bf8",
+      "trace_sha256": "f2f3a6f65210be19a94b2a749a9c5be18fe5a6239152ce00961a483084a86d3a"
+    },
+    "phase-new": {
+      "source": {
+        "commit": "93f4358818f6732f90b9be5f3ecd9381623b7abe",
+        "dirty": false
+      },
+      "counts": {
+        "episodes": 361,
+        "control_replays": 1,
+        "emulated_frames": 155362,
+        "comparison_frames": 384
+      },
+      "milestones": {},
+      "position_ties": {},
+      "baseline": {
+        "16376": {
+          "x": 3145.6875,
+          "y": 144,
+          "speed": 24,
+          "state": 0,
+          "camera_x": 3072
+        },
+        "16386": {
+          "x": 3165.75,
+          "y": 108,
+          "speed": 40,
+          "state": 1,
+          "camera_x": 3079
+        },
+        "16424": {
+          "x": 3260.75,
+          "y": 96,
+          "speed": 40,
+          "state": 0,
+          "camera_x": 3148
+        },
+        "16437": {
+          "x": 3293.25,
+          "y": 96,
+          "speed": 40,
+          "state": 2,
+          "camera_x": 3181
+        },
+        "16472": {
+          "x": 3380.75,
+          "y": 81,
+          "speed": 40,
+          "state": 1,
+          "camera_x": 3268
+        },
+        "16490": {
+          "x": 3425.75,
+          "y": 87,
+          "speed": 40,
+          "state": 1,
+          "camera_x": 3313
+        },
+        "16509": {
+          "x": 3454.8125,
+          "y": 102,
+          "speed": 11,
+          "state": 1,
+          "camera_x": 3342
+        },
+        "16514": {
+          "x": 3456.875,
+          "y": 93,
+          "speed": 3,
+          "state": 1,
+          "camera_x": 3344
+        },
+        "16515": {
+          "x": 3457.0,
+          "y": 92,
+          "speed": 2,
+          "state": 1,
+          "camera_x": 3345
+        },
+        "16548": {
+          "x": 3407.375,
+          "y": 80,
+          "speed": 216,
+          "state": 0,
+          "camera_x": 3345
+        },
+        "16549": {
+          "x": 3404.875,
+          "y": 80,
+          "speed": 216,
+          "state": 0,
+          "camera_x": 3345
+        }
+      },
+      "best_changed_positions": {
+        "16376": {
+          "episode": "phase-RL______-j16357-h1-pR_______-s16378",
+          "x": 3138.3125,
+          "y": 141,
+          "speed": 14,
+          "state": 1,
+          "camera_x": 3072,
+          "x_delta": -7.375
+        },
+        "16386": {
+          "episode": "phase-RL______-j16357-h1-pR_______-s16379",
+          "x": 3149.625,
+          "y": 115,
+          "speed": 23,
+          "state": 1,
+          "camera_x": 3072,
+          "x_delta": -16.125
+        },
+        "16424": {
+          "episode": "phase-RL______-j16357-h1-pR_______-s16379",
+          "x": 3206.625,
+          "y": 120,
+          "speed": 24,
+          "state": 1,
+          "camera_x": 3108,
+          "x_delta": -54.125
+        },
+        "16437": {
+          "episode": "phase-RL______-j16357-h1-pR_______-s16379",
+          "x": 3227.9375,
+          "y": 128,
+          "speed": 31,
+          "state": 0,
+          "camera_x": 3121,
+          "x_delta": -65.3125
+        },
+        "16472": {
+          "episode": "phase-RL______-j16355-h1-p________-s16378",
+          "x": 3250.875,
+          "y": 90,
+          "speed": 0,
+          "state": 1,
+          "camera_x": 3140,
+          "x_delta": -129.875
+        },
+        "16490": {
+          "episode": "phase-RL______-j16355-h1-p________-s16378",
+          "x": 3250.875,
+          "y": 95,
+          "speed": 0,
+          "state": 1,
+          "camera_x": 3140,
+          "x_delta": -174.875
+        },
+        "16509": {
+          "episode": "phase-RL______-j16355-h1-p________-s16378",
+          "x": 3246.125,
+          "y": 102,
+          "speed": 248,
+          "state": 1,
+          "camera_x": 3140,
+          "x_delta": -208.6875
+        },
+        "16514": {
+          "episode": "phase-RL______-j16355-h1-p________-s16378",
+          "x": 3242.4375,
+          "y": 94,
+          "speed": 242,
+          "state": 1,
+          "camera_x": 3140,
+          "x_delta": -214.4375
+        },
+        "16515": {
+          "episode": "phase-RL______-j16355-h1-p________-s16378",
+          "x": 3241.5,
+          "y": 94,
+          "speed": 241,
+          "state": 1,
+          "camera_x": 3140,
+          "x_delta": -215.5
+        },
+        "16548": {
+          "episode": "phase-RL______-j16355-h1-p________-s16378",
+          "x": 3193.625,
+          "y": 89,
+          "speed": 232,
+          "state": 1,
+          "camera_x": 3140,
+          "x_delta": -213.75
+        },
+        "16549": {
+          "episode": "phase-RL______-j16355-h1-p________-s16378",
+          "x": 3192.125,
+          "y": 89,
+          "speed": 232,
+          "state": 1,
+          "camera_x": 3140,
+          "x_delta": -212.75
+        }
+      },
+      "config_sha256": "8fea1627be378d32f7b54e91c08cb898ee0fc2b0a5b6d7824d213a19d3073540",
+      "trace_sha256": "f5c7be21958a425208d46583ec39fa3843b156bf9afb237cb3695effff63358c"
+    }
+  },
+  "fceux": {
+    "ground": {
+      "movie": "ground-departure.fm2",
+      "movie_sha256": "b5e2271bf6b533efc1eee79c15d936d0555423be11d9901087f65e0f476be383",
+      "compared_frames": [
+        16376,
+        16386,
+        16424,
+        16437
+      ],
+      "compared_fields": 18,
+      "events": {
+        "lua_start": 0
+      },
+      "underwater_ready": null,
+      "displayed_axe": null,
+      "screenshot_sha256": {},
+      "input_source": "alt68-j16380-h33-t0",
+      "trace_sha256": "b6eff97375f613df2dd4cce6611265ccbd1650645cd149b9f9e0308287de629c"
+    },
+    "tie": {
+      "movie": "hop-tie.fm2",
+      "movie_sha256": "2a7faa6dac9d0afb4ca91d2de452cd1a8193b3d48c6ebe7e2c92c221af523ecc",
+      "compared_frames": [
+        16376,
+        16386,
+        16424,
+        16437,
+        16472,
+        16490,
+        16509,
+        16514,
+        16515,
+        16548,
+        16549
+      ],
+      "compared_fields": 18,
+      "events": {
+        "lua_start": 0,
+        "axe_handler": 17867,
+        "victory_transition": 17867,
+        "late_ending": 18757
+      },
+      "underwater_ready": 16719,
+      "displayed_axe": 17868,
+      "screenshot_sha256": {
+        "17867": "5f5744260a964718a96a93ffdcadfdd012e6f436dd95183c8a121c9342955b47",
+        "17868": "4732eb77d81fb2488eb63ab2d74c2b5822c0bca2650e32b1e8b276f070c77318",
+        "17869": "fc080ba8664a490d1d6163f0d20a3edd9730bbd367777fea1c0cfaf93794f768"
+      },
+      "input_source": "hop-RL______-a1-p______B_-j16379-h30-t_L______",
+      "trace_sha256": "5cff3b9386d4fc9942ebdb7e9f2d8100503b1ad240a73f80cb8acf362e9125c2"
+    }
+  }
+}

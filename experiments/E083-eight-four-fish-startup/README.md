@@ -40,3 +40,22 @@ python3 scripts/try_inputs_v2.py --config local/experiments/E083/generated/phase
 python3 scripts/try_inputs_v2.py --config local/experiments/E083/generated/phase-new.json \
   --out local/experiments/E083/phase-new-001 --timeout 240
 ```
+
+## Follow-up and independent replays
+
+The 647 restored-ledge histories and 360 new first-jump histories completed. Three restored-ledge histories tied the stock water load, pipe entry, and water control. The new first-jump phase family reached no water load. Its furthest state at 16386 was X3149.625/Y115, 16.125 pixels behind R000. No changed history led R000 after the acceleration checkpoint or earned a return repair.
+
+Replay two unchanged selected exports in pinned FCEUX from the original start. The ground route omits the initial jump and later reaches the first high pipe, seven pixels behind by 16424. Verify its local checkpoint through 16445. The hop route's only changed row adds B during the stock coast on 16371. Verify its equal transitions and calibrated finish through 19000, including the ending. The hashes for the exact exports are recorded with the compact evidence.
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy python3 scripts/measure_timing.py \
+  --movie experiments/E083-eight-four-fish-startup/candidates/ground-departure.fm2 \
+  --limit 16445 --out local/experiments/E083/fceux-ground
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy python3 scripts/measure_timing.py \
+  --movie experiments/E083-eight-four-fish-startup/candidates/hop-tie.fm2 \
+  --limit 19000 --out local/experiments/E083/fceux-tie
+```
+
+Both replays completed their intended windows. All 270 shared state comparisons match the native checkpoint values. The ground departure reaches X3253.75/Y96 at speed40 on 16424. The hop route reaches playable water at 16719, the internal axe at 17867, the displayed finish at 17868, and the late ending at 18757. Its three axe-neighborhood images match the original calibration byte for byte. There is no earlier transition or full-run finish among the 2,186 changed trials.
+
+Run `python3 experiments/E083-eight-four-fish-startup/catalog.py` to rebuild the [compact evidence](evidence.json) from the local-only run directories.
