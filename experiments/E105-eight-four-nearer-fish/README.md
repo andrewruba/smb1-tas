@@ -81,3 +81,33 @@ can plausibly reach the mouth by 16548.
 python3 experiments/E105-eight-four-nearer-fish/approach.py --check
 python3 experiments/E105-eight-four-nearer-fish/approach.py
 ```
+
+## Turn back after the earlier bounce
+
+The 912 approach histories reproduce all four selected births.
+Thirty-seven stomp the fish on 16494, ten updates before E073's
+ceiling-height contact, and all 37 load water on 16512 with
+continuous rightward steering. Three selected support states
+vary the actual contact height and whether Mario is facing left.
+At the highest selected contact he is X3414.125/Y55 with
+rightward raw speed 40. The old R000 water release still requires
+both the correct destination and a return to X3396–3404 at Y80.
+
+Run 900 fixed returns from these three prefixes through their
+16494 contact. Start Left+B on 16501–16512, with Right+B up to
+that point. Either omit another jump or use a fresh Left+B+A
+on 16530–16535 for five or seven updates. In the latter case
+test with and without preceding Right+B. Apply Down alone
+every other update on 16548–16562, leaving Left+B on the
+intervening rows. Preserve controller 2, original commands,
+and all other inputs. The common harness branch is 16420 and
+horizon is 16745. The two control paths bring the bound to
+309,570 native advances. Observe actual water selection,
+leftward floor support, first water pipe entry and playable
+water. Retain the best original-start replay for independent
+FCEUX validation of the bounce and return.
+
+```sh
+python3 experiments/E105-eight-four-nearer-fish/returning.py --check
+python3 experiments/E105-eight-four-nearer-fish/returning.py
+```
