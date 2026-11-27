@@ -58,6 +58,27 @@ python3 experiments/E099-one-two-wall-contact-search/search.py --seed r000
 
 Exhaustive native output is under ignored `local/experiments/E099/`.
 
+### Side-pipe lip scout
+
+E075's upper-lift run-off is on the chamber floor at X2600.4375/Y128
+on 3540. The side-pipe top starts at X2656. Mario can reach its western
+edge with the right foot at X+12 while most of his body is still west of
+the pipe. R000 first stands at Y96 on this pipe on 3559. A shorter jump
+from the earlier floor could ground on 3558, allowing a different second
+head contact under the low ceiling. The flight calculation selects a
+one-update A press on 3547 as a probe. The solid ceiling in the observed
+block buffer means a free-flight arc is only a starting estimate.
+
+Try initial A on 3544–3552, with each hold of one to eight updates. Hold
+Right+B on all other rows through 3563, and observe the actual first
+grounded Y96 contact, camera, and speed. Branch after 3540 of the verified
+run-off movie. The 72 histories and two controls are in `lip.py`. A
+viable earlier support earns a separate wall approach.
+
+```sh
+python3 experiments/E099-one-two-wall-contact-search/lip.py
+```
+
 ## Results
 
 Pending. [Selected measurements](results.csv).
