@@ -136,3 +136,23 @@ python3 scripts/try_inputs_v3.py --config local/experiments/E066/generated/retur
   --movie experiments/E066-pipe-top-turn/candidates/early-floor-turn.fm2 \
   --out local/experiments/E066/refinement-001
 ```
+
+## Rebuilt water entry
+
+The final native refinement found 116 correct water arrivals. The earliest
+grounded snap with the water destination active is16,511 at X3457.1875,
+raw speed−2. The fastest complete local continuation jumps from the lower
+floor on16,531, enters the correct pipe on16,556 and reaches playable
+water on16,726. This is **7 frames late** relative to R000. The late
+return reproduces across three different coasting preparations. The timing
+loss is downstream of the comparatively early grounded turn.
+
+The exact `late-water-repair.fm2` witness is frozen for one additional
+original-start FCEUX observation to16,800. The purpose is to independently
+check the major contacts and water arrival. See [native evidence](evidence-refinement.json).
+
+```sh
+python3 scripts/measure_timing.py --limit 16800 \
+  --movie experiments/E066-pipe-top-turn/candidates/late-water-repair.fm2 \
+  --out local/experiments/E066/refinement-fceux-001
+```
