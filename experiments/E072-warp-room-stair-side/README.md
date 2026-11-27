@@ -71,3 +71,31 @@ The [definition](definition.json) pins the starting movie, source,
 archived observations, toolchain and generated input set. Trial
 dumps and full unselected movies stay in ignored
 `local/experiments/E072/`.
+
+## Measured outcome
+
+All 625 logical episodes and the restoration check completed.
+There were 199 refreshed side-contact events and 55 landings at the
+highest stair. No tested history reached the chamber-side milestone.
+
+The best shallow side approach used A7527–7540, followed by Left+B
+7542–7553. It reached X759.1875/Y47 at 7553 with raw speed 0 and a
+refreshed side timer. It landed another pixel left on the next
+update and remained on the highest stair. The deepest sampled
+approach with Y at least 64 reached X741.875/Y64 on 7545. It used the
+same launch with A held five updates and Left+B 7542–7547. It also
+lost all horizontal speed and retreated. The automatic control
+was on top of the roof at X837.0625/Y32, raw speed 40, at 7580.
+
+The two useful states identify separate contact faces. At shallow
+height the side probe meets the roof beginning at X768. At deeper
+height it meets the staircase beginning at X752. The tested input
+changes did not produce movement through either face, or a useful
+pipe-chamber position. The existing 7598 activation still provides
+a target for other physical routes. No new World 8 pipe entry or
+8-1 split was reached. The reported contacts are native evidence.
+
+Reproduce the contact counts, sampled positions and baseline with
+[the catalog](catalog.py). The [compact evidence](evidence.json)
+records the selected frames. The full input exports stay in the
+ignored trial output because none passed the route gate.
