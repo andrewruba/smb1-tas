@@ -1,0 +1,97 @@
+{
+  "archive": "local/experiments/E038/approach-001/useful.csv",
+  "archive_sha256": "f863a8b0c17a21721f1bd0f04bac60e4fb1ed025c739f62398c97cb39054c51e",
+  "reference": "movies/reference/happylee-smb-warps-1715M.fm2",
+  "reference_sha256": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+  "common_frame": 16070,
+  "seeds": {
+    "outer": {
+      "pose": {
+        "frame": 16163,
+        "y": 95,
+        "yspeed": 0,
+        "state": 1,
+        "signed_speed": 0,
+        "cached_speed": 40,
+        "force": 248,
+        "facing": 1,
+        "moving": 1,
+        "collision": 254,
+        "side_timer": 16,
+        "x": 2420.0625
+      },
+      "masks_hex": "8280808000800101010101010101010101010101010101010101010101010101010101010101000000000000000000000000000000000000000000000000000101010101010101010101010101010101010101010101010101010040e3",
+      "movie_sha256": "301def7f306fb2eb084bba3681d40774a562f049a519abd5c356bbf96d897453"
+    },
+    "inner-air": {
+      "pose": {
+        "frame": 16166,
+        "y": 94,
+        "yspeed": 1,
+        "state": 1,
+        "signed_speed": 0,
+        "cached_speed": 1,
+        "force": 248,
+        "facing": 1,
+        "moving": 2,
+        "collision": 253,
+        "side_timer": 16,
+        "x": 2423.0
+      },
+      "masks_hex": "828080800080010101010101010101010101010101010101010101010101010101010101010100000000000000000000000000000000000000000000000000010101010101010101010101010101010101010101010101010101010181400023",
+      "movie_sha256": "569b583ca3fda4ec938b21f51b98339b0e7043cef9e7bdae4b7dd6c3cf3449a0"
+    },
+    "inner-floor": {
+      "pose": {
+        "frame": 16167,
+        "y": 96,
+        "yspeed": 0,
+        "state": 0,
+        "signed_speed": 0,
+        "cached_speed": 2,
+        "force": 152,
+        "facing": 1,
+        "moving": 1,
+        "collision": 254,
+        "side_timer": 16,
+        "x": 2422.125
+      },
+      "masks_hex": "828080800080010101010101010101010101010101010101010101010101010101010101010100000000000000000000000000000000000000000000000000010101010101010101010101010101010101010101010101010101010181400000e3",
+      "movie_sha256": "df50de26e849d2bf9362763adfdd413c818f8e328eb3dc84f036bb3a55ff04b6"
+    },
+    "early-ground": {
+      "pose": {
+        "frame": 16163,
+        "x": 2420.0625,
+        "y": 96,
+        "state": 0,
+        "signed_speed": 0,
+        "cached_speed": 40,
+        "force": 152,
+        "facing": 1,
+        "moving": 1,
+        "collision": 254
+      },
+      "movie": "experiments/E081-eight-four-elevated-foothold/candidates/delayed-walljump.fm2",
+      "movie_sha256": "c27f62402bae30955ffeba43cfa09330f1de58a52e5b6836553d6736797434c3"
+    },
+    "long-air": {
+      "pose": {
+        "frame": 16166,
+        "y": 93,
+        "yspeed": 0,
+        "state": 1,
+        "signed_speed": 0,
+        "cached_speed": 0,
+        "force": 208,
+        "facing": 1,
+        "moving": 2,
+        "collision": 253,
+        "side_timer": 16,
+        "x": 2422.0
+      },
+      "masks_hex": "828080800080010101010101010101010101010101010101010101010101010101010101010100000000000000000000000000000000000000000000000000010101010101010101010101010101010101010101010101010101010141418100",
+      "movie_sha256": "36ca21558f5c96e815a956a3113c8f9c20c2bf3649766a3acb22ed1cbd0e0586"
+    }
+  }
+}
