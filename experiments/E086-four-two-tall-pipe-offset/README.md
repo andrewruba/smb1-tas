@@ -114,6 +114,33 @@ python3 scripts/try_inputs_v2.py --config local/experiments/E086/generated/recov
   --out local/experiments/E086/recover-west-001 --timeout 240
 QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
   python3 experiments/E017-acceleration-physics/physics/trace.py \
-  --movie local/experiments/E086/scout-001/candidates/source-ranked-contact.fm2 \
+  --movie experiments/E086-four-two-tall-pipe-offset/candidates/tall-pipe-body.fm2 \
   --out local/experiments/E086/fceux-contact-001 --start 7093 --end 7114
 ```
+
+## Measured exit and independent replay
+
+Both exit batches completed with their restoration checks. At the conditional
+7159 source deadline these are the furthest active states still carrying
+destination47/0 with camera at or below1216.
+
+| Exit | Frame | X/Y | Raw speed | Camera X | Distance to mouth X1348 |
+| --- | ---: | --- | ---: | ---: | ---: |
+| Inside, ground run | 7159 | 1329.125/128 | 40 | 1204 | 18.875 px |
+| Western, fresh jump | 7159 | 1330.5625/139 | 40 | 1207 | 17.4375 px |
+
+Nine inside exits reached the far step. Neither batch reached qualifying
+source-mouth alignment through 7165. The short western jump dies near the
+plant on descent, while a longer jump survives and recovers speed after losing
+time in the air. The actual exit deficit leaves no qualifying Down-entry
+continuation in this family.
+
+Pinned FCEUX agrees with all 572 shared field comparisons over 22 frames
+from the original start. It verifies the Y80 foothold at 7104 and ten
+successive one-pixel moves while raw speed and camera position stay fixed.
+The selected [body-contact movie](candidates/tall-pipe-body.fm2) retains
+that interaction. Across all three batches there are 1,255 changed input
+histories. No earlier 8-1 or complete run time was observed.
+
+`python3 experiments/E086-four-two-tall-pipe-offset/catalog.py`
+rebuilds the [compact evidence](evidence.json) from the ignored observations.
