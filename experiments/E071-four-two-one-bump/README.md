@@ -144,3 +144,32 @@ python3 scripts/measure_timing.py --limit 7045 \
   --movie experiments/E071-four-two-one-bump/candidates/over-block.fm2 \
   --out local/experiments/E071/over-block-fceux-001
 \`\`\`
+
+The first-pipe pilot completed 61 episodes with a passing restoration
+check. Thirty cleared the first pipe and five landed on the elevated
+bricks at full speed. The selected jump uses A7058–7083, with Right+B
+throughout. It lands at X1205.9375/Y112, raw 40, camera 1083 on 7094,
+and reaches X1218.4375/Y112 with the same speed and target on 7099.
+
+## Tall-pipe transfer
+
+The E042 ordinary route used one ground Left+B update to face away from
+the next pipe, then a 14-update running jump over the X1248/Y96 pipe and
+its plant. Its full-speed top landing was X1276.75/Y64. The E071 branch
+moves on a different plant phase. From the selected first-pipe movie
+after 7093, test fresh A on 7095–7102 inclusive, hold it for 8, 10, 12,
+14, 16, 18, 21 or 24 updates, and independently include or omit one
+Left+B update immediately before A. Use Right+B otherwise through 7152.
+This covers 128 changed histories, one automatic control and one
+restoration replay, for at most 14,763 native updates and 2,580 context
+snapshots. Observe full-speed landings, plant clearance, position and
+Y on the approach to the X1344 source pipe, and the wrong-warp pointer.
+The pass over the tall pipe must be competitive on position and Y before
+using it to test a last offset gain or earlier pipe entry.
+
+\`\`\`sh
+python3 experiments/E071-four-two-one-bump/tall.py
+python3 scripts/try_inputs_v3.py --config local/experiments/E071/generated/tall-pipe.json \
+  --movie experiments/E071-four-two-one-bump/candidates/first-pipe.fm2 \
+  --out local/experiments/E071/tall-pipe-001
+\`\`\`
