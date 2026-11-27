@@ -76,3 +76,35 @@ Run the same config for `lower-001` and `descending-001` with their
 respective parent paths. [Definition pins](definition.json) identify the
 exact inputs and source. All generated configs and exhaustive traces stay
 in ignored `local/experiments/E077/`.
+
+## Results
+
+All three native batches completed with 1,566 changed entries (1,512 distinct
+movies), three restoration controls, and 68,595 emulator updates. The traces
+logged 414 accepted rebounds in 378 distinct movies. No change produced the
+interior Y144 support at X≥1340 or the grounded X1348–1356/Y128 mouth alignment
+with destination 47/0 and camera ≤1216.
+
+| Seed | Accepted rebounds | Furthest live 47/0 pose at 7159 | Furthest grounded Y128 pose with 47/0 and camera ≤1216 through 7175 |
+| --- | ---: | --- | --- |
+| `body` | 162 | X1338.1875/Y122 | X1342.75 at 7166 |
+| `lower` | 126 | X1334.5/Y108, 113, or 120 | X1342.9375 at 7170 |
+| `descending` | 126 | X1335.3125/Y122 | X1341.75 at 7167 |
+
+The leading deadline pose (`body-001`, `j7147-both-both-h1-right`) still
+needed 9.8125 pixels to reach X1348 and was descending with raw Y speed +1.
+It held camera X1211, side-collision timer 2 and interval timer 17.
+The longest airborne approach (`body-001`, `j7147-both-right-h7-right`)
+retained 47/0 at X1346.8125/Y114 on 7167 with camera X1217. On the next
+frame it crossed X1348.3125/Y117 with camera X1219 and destination 66/8.
+The closest correct-destination grounded approach (`lower-001`,
+`j7148-left-both-h1-right`) landed at X1337.1875/Y128 on 7164 with
+camera X1211. It reached X1342.9375 on 7170, 5.0625 pixels short of the
+mouth and already eleven frames beyond the conditional gate.
+
+The tested rebounds produced a top landing west of the qualifying alignment.
+No candidate qualified for a Down-entry continuation, so the batches did
+not measure a new warp-room entry, playable 8-1 arrival or full-run timing.
+The conclusion is limited to the three E071 seeds and the fixed input
+families above. The named trial movies and observer data are local-only
+under `local/experiments/E077/{body,lower,descending}-001/`.
