@@ -300,3 +300,28 @@ python3 experiments/E073-fish-bounce-turn/observe.py
 Run the same native return configuration for `ceiling-bounce-walk.fm2`
 and `ceiling-bounce-slow.fm2` in the defined walk and slow output
 directories.
+
+## Verified bounce and return outcome
+
+Pinned original-start FCEUX reproduced the selected high contact.
+All 38,912 CPU RAM byte comparisons across 19 frames match the
+native run. On 16504 the previously live fish changes to defeated
+state32 and Mario's vertical speed is −3 at X3446.1875/Y28. The
+bounce is a demonstrated controller-only route interaction.
+
+The three return jobs completed 1,563 logical episodes and all
+three restoration checks. None supplied Y80 pipe support in the
+entry interval through 16562. The best loaded position
+at the 16548 cutoff was X3435.6875/Y94 with leftward raw speed24.
+That is 30.75px to the right of the latest subpixel in the pipe
+entry interval. The faster bounce approached from further right
+and had X3454.5 at the same cutoff. None of the tested
+continuations reached playable water by 16755. The relocated actor
+provides a new bounce route but the high outbound contact leaves
+too much return travel in these histories.
+
+The [catalog](catalog.py) reproduces the full birth and contact
+observations from the pinned local input runs, validates both
+actor and player state in the independent replay and checks
+the complete return summaries. See [compact evidence](evidence.json).
+R000 remains the only project record at 17,868 displayed frames.

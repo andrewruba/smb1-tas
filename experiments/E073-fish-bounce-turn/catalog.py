@@ -111,9 +111,65 @@ def stage(name, movies=None):
                 witnessed=observed)
 
 
+
+def independent_bounce(plan):
+    path = LOCAL / plan["directory"]
+    report = load(path / "run.json")
+    assert report["status"] == "complete" and report["original_start"]
+    assert report["last"] == plan["through"]
+    assert report["movie_sha256"] == digest(HERE / plan["movie"])
+    assert report["trace_sha256"] == digest(path / "trace.csv")
+    trace = {int(r["frame"]): bytes.fromhex(r["ram_hex"]) for r in rows(path / "trace.csv")}
+    native = {}
+    for row in rows(LOCAL / "fish-ceiling-prep-001/trace.csv"):
+        if row["episode_id"] == "j16492-h10-left16493-brake7":
+            native[int(row["frame"])] = bytes.fromhex(row["ram_hex"])
+    expected = [frame for first, last in plan["comparison_windows"]
+                for frame in range(first, last + 1)]
+    assert list(native) == expected and max(trace) == plan["through"]
+    for frame, ram in native.items():
+        assert trace[frame] == ram, frame
+    before, after = trace[16503], trace[16504]
+    assert (before[0x1E], after[0x1E], after[0x9F]) == (0, 32, 253)
+    return dict(completed_frames=max(trace), comparisons=len(native) * 2048,
+                before=dict(player=player("ceiling-bounce", 16503, before), fish=fish(before, 0)),
+                after=dict(player=player("ceiling-bounce", 16504, after), fish=fish(after, 0)),
+                trace_sha256=report["trace_sha256"])
+
+
+def return_observations(name):
+    path, report = completed(name)
+    events = list(rows(path / "milestones.csv"))
+    counts = Counter(row["milestone_id"] for row in events)
+    earliest = {}
+    for milestone in ("landing_window", "water_pipe", "correct_water"):
+        selected = min((r for r in events if r["milestone_id"] == milestone),
+                       key=lambda r: int(r["frame"]), default=None)
+        if selected:
+            ram = bytes.fromhex(selected["ram_hex"])
+            earliest[milestone] = player(selected["episode_id"], int(selected["frame"]), ram)
+    at_deadline = []
+    for row in rows(path / "trace.csv"):
+        if int(row["frame"]) != 16548:
+            continue
+        ram = bytes.fromhex(row["ram_hex"])
+        if (ram[0x0E], ram[0x750], ram[0x751]) == (8, 2, 0):
+            at_deadline.append(player(row["episode_id"], 16548, ram))
+    leftmost = min(at_deadline, key=lambda r: r["x"], default=None)
+    return dict(counters=report["counters"], distinct_movies=report["distinct_movie_count"],
+                counts=dict(counts), earliest=earliest, leftmost_loaded_on_deadline=leftmost)
+
+
+def failure_counts(name):
+    path, _ = completed(name)
+    return dict(Counter(row["first_failure_frame"] or "live"
+                        for row in rows(path / "episodes.csv")))
+
 def collect():
-    for name in ("definition.json", "definition-support.json", "definition-contact.json", "definition-corner.json"):
+    for name in ("definition.json", "definition-support.json", "definition-contact.json",
+                 "definition-corner.json", "definition-ceiling.json", "definition-ceiling-prep.json"):
         check_pins(name)
+    return_plan = check_pins("definition-return.json")
     return dict(
         spawn=spawn_observations(),
         support=stage("fish-support-001", {
@@ -122,6 +178,14 @@ def collect():
         }),
         near=stage("fish-contact-001"),
         far=stage("fish-corner-001"),
+        ceiling_fatal_contacts=failure_counts("fish-ceiling-001"),
+        facing_prep=stage("fish-ceiling-prep-001", {
+            "j16492-h10-left16493-brake7": "ceiling-bounce.fm2",
+            "j16492-h10-left16494-brake9": "ceiling-bounce-walk.fm2",
+            "j16492-h10-left16494-brake11": "ceiling-bounce-slow.fm2",
+        }),
+        independent_replay=independent_bounce(return_plan["fceux"]),
+        return_jobs={name: return_observations(name) for name in return_plan["output_directories"]},
     )
 
 
