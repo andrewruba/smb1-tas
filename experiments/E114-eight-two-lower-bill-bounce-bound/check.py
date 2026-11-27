@@ -138,7 +138,7 @@ def main():
     max_delay = max(row["updates"] for rows in envelopes.values() for row in rows
                     if row["highest_numeric_y"] >= FULL_GRAB_MIN_Y)
     launch = max((latest_launch(delay) for delay in range(max_delay + 1)),
-                 key=lambda point: point["latest_rightward_launch"])
+                 key=lambda point: (point["latest_rightward_launch"], point["post_stomp_updates"]))
     extra = latest_launch(max_delay + 1)
     for point in (launch, extra):
         limit = ordinary_x_bound(point["latest_rightward_launch"])
@@ -153,6 +153,7 @@ def main():
                            E065=donor_manifest["outputs_sha256"]["trace.csv"]),
         checked_bounce_updates=checks, rising_envelopes=envelopes,
         conditional_flag_deadline=DEADLINE, rightward_mario_x_min=RIGHTWARD_X,
+        max_rising_updates_at_grab_height=max_delay,
         airborne_bound=launch, extra_update_sensitivity=extra,
         earliest_ordinary_mario_at_rightward_x=earliest,
     )

@@ -56,3 +56,29 @@ controller experiment needs a separate committed definition.
 ```sh
 python3 experiments/E114-eight-two-lower-bill-bounce-bound/check.py
 ```
+
+## Result
+
+The byte recurrence matches all 18 checked updates across R000's
+lower bounce and the two E065 donor bounces. The relaxed model
+allows at most eight updates between an airborne stomp starting
+at or above Y176 and a still-rising Y165–167 attachment. At nine
+updates the highest still-rising Y coordinate is 164.
+
+For an attachment on 12455, eight updates of full running speed
+require the stomp on 12447 or earlier, with the Bill at integer
+X3416 or farther right. Even with the maximum launch fraction,
+this requires rightward flight by 12208. On that frame ordinary
+Mario is bounded at X3088.75, 8.25 pixels short of the cannon's
+X3097 acceptance threshold. The earliest possible qualifying X
+under the generous movement bound is 12212.
+
+Granting one additional capped movement update while holding Y
+fixed permits a shot on 12209. The corresponding Mario position
+still falls 5.75 pixels short. This leaves the earlier ordinary
+lower-Bill route without a viable launch under the modeled
+conditions. An earlier or farther-right actor, different low
+contact, or different ending would change the calculation.
+No new input movie, timing split, or finish was produced.
+
+[Compact evidence](evidence.json)
