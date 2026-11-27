@@ -135,7 +135,7 @@ trace windows. Original-start replay stops before any later inherited
 controller inputs become relevant. The caps and file pins are in
 [the continuation definition](definition-first-pipe.json).
 
-\`\`\`sh
+```sh
 python3 experiments/E071-four-two-one-bump/pipes.py
 python3 scripts/try_inputs_v3.py --config local/experiments/E071/generated/first-pipe.json \
   --movie experiments/E071-four-two-one-bump/candidates/over-block.fm2 \
@@ -143,7 +143,7 @@ python3 scripts/try_inputs_v3.py --config local/experiments/E071/generated/first
 python3 scripts/measure_timing.py --limit 7045 \
   --movie experiments/E071-four-two-one-bump/candidates/over-block.fm2 \
   --out local/experiments/E071/over-block-fceux-001
-\`\`\`
+```
 
 The first-pipe pilot completed 61 episodes with a passing restoration
 check. Thirty cleared the first pipe and five landed on the elevated
@@ -167,12 +167,12 @@ Y on the approach to the X1344 source pipe, and the wrong-warp pointer.
 The pass over the tall pipe must be competitive on position and Y before
 using it to test a last offset gain or earlier pipe entry.
 
-\`\`\`sh
+```sh
 python3 experiments/E071-four-two-one-bump/tall.py
 python3 scripts/try_inputs_v3.py --config local/experiments/E071/generated/tall-pipe.json \
   --movie experiments/E071-four-two-one-bump/candidates/first-pipe.fm2 \
   --out local/experiments/E071/tall-pipe-001
-\`\`\`
+```
 
 Two histories landed on the tall pipe at full speed on 7122. The selected
 short jump (A7095–7108) reaches X1275.9375/Y64 with camera 1153. It then
@@ -218,12 +218,12 @@ separation of at least 124 integer pixels and trail the imported
 control by at most 3px to warrant recreating the upper departure with
 this phase. No earlier entry is implied by a larger offset alone.
 
-\`\`\`sh
+```sh
 python3 experiments/E071-four-two-one-bump/recover.py
 python3 scripts/try_inputs_v3.py --config local/experiments/E071/generated/first-bump-recovery.json \
   --movie experiments/E071-four-two-one-bump/candidates/transferred-control.fm2 \
   --out local/experiments/E071/first-bump-recovery-001
-\`\`\`
+```
 
 The first-bump recovery completed 241 logical episodes and one restoration
 replay. The fast variant gave 0.4375px more X at 6836 but moved the camera
