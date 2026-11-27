@@ -46,4 +46,30 @@ Raw results and trial movies go to ignored `local/experiments/E097/release-001/`
 
 ## Results
 
-Pending. [Selected measurements](results.csv).
+The native run completed 216 changed histories with both controls. Right+B
+from 3587 onward preserves raw speed 3 and fractional force 8 on 3587 at
+X2686.6875/Y64. Its timer reaches zero on 3601 and camera X first increases
+on that update. The same prefix with the second Left+Right instead has raw
+speed 0 at X2687.5/Y64 and does not scroll until 3603. The straight release
+crosses on 3592 and reaches X2826/Y64 at camera X2696 on 3662, 1.0625 pixels
+ahead of R000 with equal camera progress. E087's earlier retimed approach
+reaches X2826.1875 at camera X2694 on that update.
+
+### Running continuation
+
+From the straight-release movie after 3589, test one or two short
+Left+Right pulses among Right+B on flat ground. The `GetXPhy2` facing check
+can double friction on a running update, and `GetPlayerAnimSpeed` can clear
+the same movement state at low speed. The preserved raw speed reaches these
+states at different times than E087's reset. Use one- and two-update pulses
+starting 3593–3606 and 3605–3616. Test distinct single pulses and pairs with
+at least one intervening Right+B. Compare X, speed, camera, and height on
+3635 and 3662 against both releases above. Keep the R000 gate at 3758 as
+the eventual success condition.
+
+```sh
+python3 experiments/E097-one-two-wall-release/approach.py
+```
+
+Native observations go to ignored `local/experiments/E097/approach-001/`.
+[Selected measurements](results.csv).
