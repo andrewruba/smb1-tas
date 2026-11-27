@@ -105,3 +105,31 @@ QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
 python3 experiments/E126-four-two-landing-direction/bound.py \
   > local/experiments/E126/acceleration-bound.json
 ```
+
+## Verified result
+
+All 1,152 changed scout histories and 300 changed transfers
+completed, with one restoration comparison per batch. The
+farthest 6813 support uses Right on the landing and leaves
+129 integer pixels of separation.
+The neutral departure from the phase-3 start stays at 132
+pixels and obtains the running support one update earlier.
+
+Pinned FCEUX confirms the selected phase-3 transfer at
+X493.125/Y112 on 6813, X562.9375 on 6843 and X1335.4375
+on 7152. Its camera separation at the source approach is 132
+pixels. The earlier wider-seed departure reaches X1334.9375
+in the native transfer. Neither transfer reaches the ordinary
+7160 source-pipe gate.
+
+The movement model agrees with all 30 observed updates from
+the phase-3 support. After 375 distinct movement transitions,
+every retained candidate matches or trails the observed
+X562.9375 projection on 6843. That is 1.1875 pixels short
+of X564.125. This closes the ordinary acceleration follow-up
+from that exact support. A different contact could still
+change the position or camera before the source pipe.
+
+[`catalog.py`](catalog.py) verifies the [compact evidence](evidence.json)
+against the input definitions, five native batches and pinned
+original-start transfer replay.
