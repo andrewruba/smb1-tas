@@ -1,0 +1,69 @@
+{
+  "kind": "read-only source and existing replay audit",
+  "new_input_histories": 0,
+  "new_emulator_runs": 0,
+  "pins": [
+    {
+      "path": "external/smb1-disassembly/src/prg.asm",
+      "sha256": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137"
+    },
+    {
+      "path": "external/smb1-disassembly/src/ram.asm",
+      "sha256": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164"
+    },
+    {
+      "path": "local/experiments/E025/fresh-r000-001/trace.csv",
+      "sha256": "558082d7de5a2e64159893bd3df96615c9a5f66593e85c964a45489f894a919c"
+    },
+    {
+      "path": "local/experiments/E025/fresh-r000-001/columns.csv",
+      "sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477"
+    },
+    {
+      "path": "experiments/E033-position-geometry-audit/README.md",
+      "sha256": "07eccc41dc2a4f7f3d3fa524bd53fb9689ac983c5ac34bce9c4b1252d615c6eb"
+    },
+    {
+      "path": "experiments/E033-position-geometry-audit/entrance-prerequisites.md",
+      "sha256": "dcb288e634e4c80b09462d95a166868ac5500edaa99a23e0e399d087a28e78fc"
+    },
+    {
+      "path": "experiments/E039-turnback-input-beam/README.md",
+      "sha256": "fe14133263153dbe7aac5bf9158619ea36a71988f97b76c65ad634cd44720ab7"
+    },
+    {
+      "path": "experiments/E048-tied-entry-phase/flag-entry-phase-audit.md",
+      "sha256": "2c61bbb9a4202f943078d01b19dd59fc789b9789c0f9fb16f337ee8a7c5cb492"
+    },
+    {
+      "path": "experiments/E048-tied-entry-phase/RESULTS.md",
+      "sha256": "7aa59bfb3f3663132f3bc4587247f0867ae52e603ed2f6481dead7108b397dd2"
+    }
+  ],
+  "observed_state_frames": [
+    14300,
+    14320,
+    15795,
+    15821,
+    15917,
+    16258,
+    16354,
+    16623,
+    16719,
+    17467,
+    17493,
+    17540,
+    17589
+  ],
+  "source_facts": {
+    "normal_enemy_and_powerup_requires_engine": 8,
+    "hammer_and_firebar_have_no_engine8_guard": true,
+    "injury_returns_engine": 8,
+    "normal_next_level_transition_owner_engine": 5,
+    "injury_timer_freeze_updates_conditional": 55,
+    "conditional_interval_phase_change_mod21": 13,
+    "vertical_entry_timer_reinitialized": 48,
+    "pipe_timer_decrements_in_engine_not_NMI": true
+  },
+  "candidate_status": "No new input pilot justified: transition interruption is source-supported, but an affordable hazard overlap plus useful resumed ending/room transition is unmeasured."
+}

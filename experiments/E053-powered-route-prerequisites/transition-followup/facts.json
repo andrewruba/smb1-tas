@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "created_at": "2026-11-26T23:57:50.200694+00:00",
+  "source_commit": "6fb07f4c7f82faf4d34e2f20b9d78e13dbc2a46b",
+  "read_only_gameplay": true,
+  "new_input_histories": 0,
+  "emulator_runs": 0,
+  "pins": {
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164",
+    "external/smb1-disassembly/src/levels/objects.asm": "b9fbea0d03404a66977e3f4f400db56e48ece23f104da5e5d383683573b3198b",
+    "external/smb1-disassembly/src/levels/enemies.asm": "6757f4541c62467555302e26135faad42ef2ecc4ae6a267b29ad20c52615efe2",
+    "local/experiments/E025/fresh-r000-001/trace.csv": "558082d7de5a2e64159893bd3df96615c9a5f66593e85c964a45489f894a919c",
+    "local/experiments/E025/fresh-r000-001/columns.csv": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "local/experiments/next-mechanisms/transition-audit/README.md": "7ed3cc3a742df23afaf0db42866c018ef60cca0176cf38178c09a4d377706187",
+    "local/experiments/next-mechanisms/transition-audit/facts.json": "aa145d9f31a879799bd47c5215c392a565ad44cc5e1bfcaad51ad14c668e6eb0",
+    "experiments/E032-water-prefix-bound/exit-timer-audit.md": "9f30fd57a3dd8678f36f2e72c3cc6863e44764c5b669cbd3fe85203c8c3f7e90",
+    "experiments/E033-position-geometry-audit/entrance-prerequisites.md": "dcb288e634e4c80b09462d95a166868ac5500edaa99a23e0e399d087a28e78fc",
+    "experiments/E043-screen-edge-ending/followup-source.md": "e1b43bbb3211f60ac946145de272841c51745c8a745fe2c3d76eff68544c6ef0",
+    "experiments/E048-tied-entry-phase/flag-entry-phase-audit.md": "2c61bbb9a4202f943078d01b19dd59fc789b9789c0f9fb16f337ee8a7c5cb492"
+  },
+  "selected_original_rows": 20,
+  "transitions": [
+    {
+      "entry": 15747,
+      "mode0": 15795,
+      "emergence": 15821,
+      "ready": 15917,
+      "entry_engine": 3,
+      "duration": 170
+    },
+    {
+      "entry": 16184,
+      "mode0": 16232,
+      "emergence": 16258,
+      "ready": 16354,
+      "entry_engine": 3,
+      "duration": 170
+    },
+    {
+      "entry": 16549,
+      "mode0": 16597,
+      "emergence": 16623,
+      "ready": 16719,
+      "entry_engine": 3,
+      "duration": 170
+    },
+    {
+      "entry": 17415,
+      "mode0": 17467,
+      "emergence": 17493,
+      "ready": 17589,
+      "entry_engine": 2,
+      "duration": 174
+    }
+  ],
+  "first_final_room_bro": {
+    "frame": 17497,
+    "slot": 4,
+    "x": 4368,
+    "y": 184
+  },
+  "source_facts": {
+    "first_injury_controller_call_after_hit": 16,
+    "normal_cleanup_after_hit": 55,
+    "first_normal_controller_after_hit": 56,
+    "vertical_reentry_timer": 48,
+    "side_reentry_requires_engine": 8,
+    "ordinary_castle_pipe_alt_entrance": 2,
+    "alternate_entry_skips_intermediate_wait": true
+  },
+  "decision": "No pilot: no supported faster transition; conditional alternative position/destination remains unmeasured."
+}

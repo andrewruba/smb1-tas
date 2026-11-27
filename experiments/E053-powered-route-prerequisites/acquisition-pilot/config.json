@@ -1,0 +1,186 @@
+{
+  "schema_version": 3,
+  "branch_frame": 11611,
+  "end_frame": 11730,
+  "trials": [
+    {
+      "id": "catch-11636",
+      "edits": [
+        {
+          "frame": 11612,
+          "length": 1,
+          "buttons": ".L......"
+        },
+        {
+          "frame": 11613,
+          "length": 4,
+          "buttons": ".L.....A"
+        },
+        {
+          "frame": 11617,
+          "length": 14,
+          "buttons": ".L......"
+        },
+        {
+          "frame": 11631,
+          "length": 4,
+          "buttons": "........"
+        },
+        {
+          "frame": 11635,
+          "length": 1,
+          "buttons": "RL......"
+        },
+        {
+          "frame": 11636,
+          "length": 16,
+          "buttons": ".......A"
+        },
+        {
+          "frame": 11652,
+          "length": 79,
+          "buttons": "R.....B."
+        }
+      ]
+    },
+    {
+      "id": "catch-11637",
+      "edits": [
+        {
+          "frame": 11612,
+          "length": 1,
+          "buttons": ".L......"
+        },
+        {
+          "frame": 11613,
+          "length": 4,
+          "buttons": ".L.....A"
+        },
+        {
+          "frame": 11617,
+          "length": 14,
+          "buttons": ".L......"
+        },
+        {
+          "frame": 11631,
+          "length": 4,
+          "buttons": "........"
+        },
+        {
+          "frame": 11635,
+          "length": 1,
+          "buttons": "RL......"
+        },
+        {
+          "frame": 11636,
+          "length": 1,
+          "buttons": "........"
+        },
+        {
+          "frame": 11637,
+          "length": 16,
+          "buttons": ".......A"
+        },
+        {
+          "frame": 11653,
+          "length": 78,
+          "buttons": "R.....B."
+        }
+      ]
+    }
+  ],
+  "milestones": [
+    {
+      "id": "mushroom_collectible",
+      "kind": "diagnostic",
+      "start_frame": 11612,
+      "end_frame": 11730,
+      "when": {
+        "0x075f": 7,
+        "0x075c": 1,
+        "0x0770": 1,
+        "0x0772": 3,
+        "0x074e": 1,
+        "0x000e": 8,
+        "0x0014": 1,
+        "0x001b": 46,
+        "0x0023": {
+          "min": 6,
+          "max": 255
+        }
+      }
+    },
+    {
+      "id": "growth_started",
+      "kind": "diagnostic",
+      "start_frame": 11612,
+      "end_frame": 11730,
+      "when": {
+        "0x075f": 7,
+        "0x075c": 1,
+        "0x0770": 1,
+        "0x0772": 3,
+        "0x074e": 1,
+        "0x000e": 9,
+        "0x0756": 1
+      }
+    },
+    {
+      "id": "powered_control",
+      "kind": "diagnostic",
+      "start_frame": 11612,
+      "end_frame": 11730,
+      "when": {
+        "0x075f": 7,
+        "0x075c": 1,
+        "0x0770": 1,
+        "0x0772": 3,
+        "0x074e": 1,
+        "0x000e": 8,
+        "0x0756": 1,
+        "0x0754": 0
+      }
+    }
+  ],
+  "references": {},
+  "continuations": [],
+  "limits": {
+    "max_episodes": 3,
+    "max_emulated_frames": 12087
+  },
+  "event_context": {
+    "before_frames": 8,
+    "after_frames": 8,
+    "first_failure": true,
+    "milestones": [
+      "mushroom_collectible",
+      "growth_started",
+      "powered_control"
+    ],
+    "max_snapshots": 204
+  },
+  "watches": {
+    "player_status": "0x0756",
+    "player_size": "0x0754",
+    "timer_control": "0x0747",
+    "internal_counter": "0x0009",
+    "powerup_type": "0x0039",
+    "slot5_flag": "0x0014",
+    "slot5_id": "0x001b",
+    "slot5_state": "0x0023"
+  },
+  "trace_windows": [
+    {
+      "start_frame": 11611,
+      "end_frame": 11622
+    },
+    {
+      "start_frame": 11634,
+      "end_frame": 11662
+    },
+    {
+      "start_frame": 11708,
+      "end_frame": 11730
+    }
+  ]
+}
