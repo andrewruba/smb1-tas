@@ -107,3 +107,52 @@ for seed in early next late; do
   python3 experiments/E111-eight-four-left-swimming-fish/contact.py "$seed"
 done
 ```
+
+## Verified result
+
+The 616 scout histories produce 356 leftward births in slot 3.
+Pinned FCEUX confirms the [early fish](candidates/early-left-fish.fm2)
+born at X3424 on 16454 and the [late fish](candidates/late-left-fish.fm2)
+born at X3498 on 16472. The replays start from power-on and
+agree with all 2,048 RAM bytes on each of 124 shared observations.
+Both fish move left at raw speed −14.
+
+The 1,504 follow-up histories record no stomp on the selected
+fish. Sixty select the water destination. The earliest does so
+on 16528 at X3458.625, with raw speed 40 to the right. Granting
+immediate full leftward speed still puts Mario at X3408.625
+on 16548, 3.6875 pixels outside the mouth. No history earns a
+pipe-entry timing continuation.
+
+Separately apply E105's horizontal relaxation to the three
+observed birth positions. It freely grants the grounded
+speed reductions, early skids, every forward integer camera
+step and a valid landing. The recurrence uses exact X
+sixteenths, raw speed and maximum camera. It runs 293,177,367
+transitions and keeps the following best loaded deadline
+positions. An ordinary stomp changes vertical velocity. The
+bound covers frames with ordinary horizontal movement and
+leaves extra horizontal position writers outside its scope.
+
+| Birth | Start X | First possible camera 3345 | Best loaded X on 16548 | Short of mouth |
+| --- | ---: | ---: | ---: | ---: |
+| 16453 | 3311.75 | 16521 | 3425 | 20.0625 px |
+| 16454 | 3312.75 | 16522 | 3425.75 | 20.8125 px |
+| 16472 | 3354.5 | 16523 | 3429 | 24.0625 px |
+
+[Native and FCEUX evidence](evidence.json) · [Horizontal results](horizontal.json)
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E111-eight-four-left-swimming-fish/candidates/early-left-fish.fm2 \
+  --out local/experiments/E111/fceux-early-birth-001 --start 16436 --end 16530
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E111-eight-four-left-swimming-fish/candidates/late-left-fish.fm2 \
+  --out local/experiments/E111/fceux-late-birth-001 --start 16442 --end 16530
+python3 experiments/E111-eight-four-left-swimming-fish/catalog.py
+for seed in early next late; do
+  python3 experiments/E111-eight-four-left-swimming-fish/horizontal.py "$seed"
+done
+```
