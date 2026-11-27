@@ -63,3 +63,43 @@ python3 scripts/try_inputs_v3.py --config local/experiments/E071/generated/under
 
 Source and starting comparison pins are in `definition.json`.
 Keep large gameplay outputs under ignored `local/experiments/E071/`.
+
+## Lower passage result and upper continuation
+
+The 99 native episodes and restoration check completed. The imported control
+reproduces the first bump at the same positions as the verified donor.
+The selected under-block route reaches X878.4375/Y176 at speed 40 on 6963,
+with 122.4375px of camera separation. It clears the gap at floor level in
+this family, but reaches X1023.6875/Y176 on 7045, trailing the transferred
+two-bump control by 25.875px. The lower passage leaves only 126.6875px
+separation on that final frame. A direct running lead did not survive.
+
+The upper contact is distinct. The transferred control is already on the
+floor after 6936 at X810.9375/Y176. Its later launch at 6940 reaches
+X850.9375/Y123 on 6952, then hits the X864 block on the next update. Pressing
+A up to three updates earlier may clear that side probe at Y119 or higher on
+screen. The blocks at X864–911 have their tops on Y144 and can support a
+grounded Y112 takeoff. A new jump from the top would cross the gap without
+dropping into the lower lift. The first update must start grounded, and the
+second A must be fresh after landing.
+
+Use the exact selected native transfer movie, branch after 6936 and end 7045.
+Hold Right+B throughout each changed history. Try the 32 combinations of
+takeoff 6937–6940 and first A duration 10, 12, 14, 16, 18, 20, 23 or 28.
+Each tests the unassisted continuation. Also try a second fresh-A takeoff on
+6964–6976 inclusive in steps of two, with holds of 9, 18 or 28, wherever one
+A-free frame separates the first hold from the second press. This makes
+680 changed histories and one automatic imported control, plus one
+restoration check. The native budget is 81,274 frame advances and 17,025
+event-context snapshots. Select an actual upper landing, a new launch and
+a competitive far-side state through 7045 before expanding either later
+pipe contact.
+
+```sh
+python3 experiments/E071-four-two-one-bump/upper.py
+python3 scripts/try_inputs_v3.py --config local/experiments/E071/generated/over-block.json \
+  --movie experiments/E071-four-two-one-bump/candidates/transferred-control.fm2 --check
+python3 scripts/try_inputs_v3.py --config local/experiments/E071/generated/over-block.json \
+  --movie experiments/E071-four-two-one-bump/candidates/transferred-control.fm2 \
+  --out local/experiments/E071/over-block-001
+```
