@@ -71,3 +71,23 @@ python3 experiments/E102-eight-four-delayed-wall-landing/landing.py 0
 python3 experiments/E102-eight-four-delayed-wall-landing/landing.py 1
 python3 experiments/E102-eight-four-delayed-wall-landing/landing.py 2
 ```
+
+### Joint ground-state check
+
+E017 tested its changed force residues with a fixed early recovery or a
+four-update late ground grid. E018 enumerated all four earliest ground
+updates from its stock 16174 landing and then modeled their late tails.
+Use the archived alternative force, facing and landing observations
+from both studies as additional ground starts. Select live, grounded
+Y64 with collision mask 255 on each archived frame 16174–16178.
+`model.py` uses the previously validated E017 movement step and tries
+all eight horizontal/B masks through 16182, then Down alone on 16183.
+Merge only identical model movement and X states within each frame.
+Discard states outside X2420–2444.9375 or those whose remaining maximum
+speed gain cannot reach the known near miss. This mathematical screen
+retains its input provenance and does not simulate new collision paths.
+Any prediction at X2436 or farther earns real emulator input verification.
+
+```sh
+python3 experiments/E102-eight-four-delayed-wall-landing/model.py
+```
