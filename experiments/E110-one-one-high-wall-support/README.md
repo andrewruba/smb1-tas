@@ -62,3 +62,41 @@ python3 experiments/E110-one-one-high-wall-support/scout.py
 
 Bulk logs and unselected input movies stay under
 `local/experiments/E110/`.
+
+## Verified result
+
+All 96 changed histories completed. The three prefixes with
+a mid-fall neutral update produce the Y112 foothold on 673
+in 72 trials. The [retained high wall jump](candidates/high-wall-jump.fm2)
+grounds at X13.9375 with raw speed zero, cached speed 19
+and collision mask 253. It accepts the next A and reaches
+X14/Y108 on 674. Holding Left on 663 in the matched control
+instead triggers a side correction on 672 and leaves Mario
+falling at Y112 on 673. The new contact is 16 pixels higher
+and four updates earlier than E069's first-fall foothold.
+
+Left+Right+B on 674 sets facing 3 and begins the longer
+rightward fall from the wall. This prefix reaches the bottom
+on 704 at X45.875/Y176, raw speed 24 and force 48. The
+[earliest shelf continuation](candidates/earliest-shelf.fm2)
+then jumps on 706 and reaches X52.25/Y128 on 719, twelve
+frames after R000's shelf landing. The furthest changed
+position on the 765 deadline was X148.9375/Y128.
+No changed history entered the side pipe through 800.
+
+Pinned FCEUX 2.8.0 replays both selected movies from
+power-on through 800 and matches 1,512 values from 108
+native observations. These replays establish the wall
+interaction and both departures. [Compact evidence](evidence.json)
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E017-acceleration-physics/physics/trace.py \
+  --movie experiments/E110-one-one-high-wall-support/candidates/high-wall-jump.fm2 \
+  --out local/experiments/E110/fceux-wall-001 --start 655 --end 800
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E017-acceleration-physics/physics/trace.py \
+  --movie experiments/E110-one-one-high-wall-support/candidates/earliest-shelf.fm2 \
+  --out local/experiments/E110/fceux-shelf-001 --start 655 --end 800
+python3 experiments/E110-one-one-high-wall-support/catalog.py
+```
