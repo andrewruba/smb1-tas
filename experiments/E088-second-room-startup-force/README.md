@@ -124,3 +124,29 @@ support earns another return through the raised pipe.
 python3 experiments/E088-second-room-startup-force/transfer.py --early
 python3 experiments/E088-second-room-startup-force/transfer.py --plant
 ```
+
+### Start before R000's first floor landing
+
+In the 56 early-launch transfers, 15 are already on the next floor at
+the first measured page-8 position on 16014. The [selected route](candidates/early-full-speed-floor.fm2)
+jumps on 15972 with A held six frames and reaches X2048.5625/Y176 at
+raw speed 40 and force 20. R000 first grounds on this floor on 16025.
+This gives an earlier place to launch a single jump over the lower pipe
+and its plant. The independent 576-history plant batch from R000's 16025
+state clears the plant directly and grounds as early as 16059, five
+frames before E046. In that batch, the first full-speed next-pipe support
+is 16104, the far-gap floor ties E044 at 16131, and all ascending stomps
+land on 16069. The earlier floor by itself does not advance those gates.
+
+Test the plant approach again from the measured 16014 floor state. Jump
+on any of 16015–16025, holding A for 1, 2, 3, 4, 5, 6, 8, 10, 12 or 16
+updates. Include the single-jump route and a second fresh jump on
+16058/60/62/64/66/68 held 32 updates. The remaining inputs are Right+B.
+Use the same plant, stomp, next-pipe and far-floor checks through 16134.
+Maximum 108,654 native updates for 770 changed histories and the controls.
+An earlier full-speed far-floor contact or a different supported approach
+can be tested through the actual raised pipe and fish-room transition.
+
+```sh
+python3 experiments/E088-second-room-startup-force/transfer.py --early-plant
+```
