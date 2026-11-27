@@ -137,3 +137,41 @@ mouth and a separate Down-entry and next-section measurement.
 python3 experiments/E098-one-two-grounded-warp/landing.py
 python3 experiments/E098-one-two-grounded-warp/landing.py --boost
 ```
+
+### Grounded activation and return
+
+The two landing batches completed 618 and 858 changed histories. All
+382 warp activations in these batches occur while grounded over the
+middle pipe. The earliest [grounded activation](candidates/grounded-warp.fm2)
+is 3716 at X2940/Y128, camera X2816 and raw horizontal speed +34.
+Applying Left+Right on the next update caps speed at +24 and moves
+Mario off the pipe at X2941.5. This establishes support at the scroll
+threshold and measures the room still needed to brake from that speed.
+
+The fastest [grounded reversal](candidates/grounded-return.fm2) applies
+Left+Right on 3713 and then Left. The warp mapping changes on 3721 at
+X2940/Y128 and raw speed +11. Two updates later, Mario is grounded at
+X2940.4375 with raw speed −2. `FrictionData` has a largest adder of
+228/256, which `GetXPhy2` can at most double. Grant a gain of two raw
+speed units on every remaining update, a cap of 40, and unobstructed
+leftward movement. This best observed grounded return still misses the
+mouth by 13.375 pixels at 3758. At comparable X and raw speed −2 it would
+need to begin by 3717 even under that generous movement assumption.
+No Down-entry continuation qualified. Actual playable 4-1 and the
+calibrated axe time were not measured for these diagnostic movies.
+
+Both selected movies reproduced these wall, scroll, and pipe observations
+from power-on in pinned FCEUX 2.8.0. The [compact evidence](evidence.json)
+records the selected frames, movie and trace hashes, and all five native
+batches. The full traces remain under ignored `local/experiments/E098/`.
+
+This turn is specific to the slower low-separation approach. A stronger
+setup would reduce camera separation before the existing side timer
+starts, or preserve an earlier landing while braking before the final
+camera advance. All findings here use original game behavior and
+controller inputs.
+
+```sh
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 experiments/E098-one-two-grounded-warp/verify.py grounded-warp
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 experiments/E098-one-two-grounded-warp/verify.py grounded-return
+```

@@ -1,0 +1,249 @@
+{
+  "native_batches": {
+    "separation-001": {
+      "commit": "7370b61a1781840859f07f63072a9f233def88ad",
+      "changed_histories": 336,
+      "restore_controls": 1,
+      "milestones_sha256": "34d99d00a68600a5b4914eb932a9f49ed217cd3ea8f19d82015e1fa4d542c569",
+      "changed_milestones": {
+        "roof": 336
+      }
+    },
+    "stock-001": {
+      "commit": "00a4f2e6f209f615357957bb50127ad760ed2865",
+      "changed_histories": 750,
+      "restore_controls": 1,
+      "milestones_sha256": "a2346a4b3812b817cc028c27bd2dece71879bd5a63f63fd351e7d01bd9eecdb6",
+      "changed_milestones": {
+        "roof": 750
+      }
+    },
+    "boost-001": {
+      "commit": "534dc90f52d945a99a214a4ac43cae0292a37160",
+      "changed_histories": 2,
+      "restore_controls": 1,
+      "milestones_sha256": "b22232bef43dd813a5f13737d95f323e70a28005b66682ed6ea768decbec45d5",
+      "changed_milestones": {
+        "roof": 2
+      }
+    },
+    "landing-001": {
+      "commit": "534dc90f52d945a99a214a4ac43cae0292a37160",
+      "changed_histories": 618,
+      "restore_controls": 1,
+      "milestones_sha256": "6fce3528e50c736cde0f0aadca7ac1302f8ca2b5605b7d32701aba334dbc1eff",
+      "changed_milestones": {
+        "warp4": 208,
+        "grounded_warp": 208,
+        "left_return": 16
+      }
+    },
+    "landing-boost-001": {
+      "commit": "0642db27fe5223768bf83fd3726e5927ea521602",
+      "changed_histories": 858,
+      "restore_controls": 1,
+      "milestones_sha256": "da91c3ed54f9c2a3585c3aece7b617a26f6edeb7875140fbb122619bfb77042a",
+      "changed_milestones": {
+        "warp4": 174,
+        "grounded_warp": 174,
+        "left_return": 6
+      }
+    }
+  },
+  "power_on_fceux": {
+    "grounded-warp": {
+      "movie": "candidates/grounded-warp.fm2",
+      "local_trace": "local/experiments/E098/fceux-grounded-warp-001/trace.csv",
+      "hashes": {
+        "movie": "0d8c0756a764db1ae662aa108b95c98ad4e9ee94af702c8564df7c877aa25bcc",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "observer": "3c96c6aca182c66385a33ca72b26632adbcfc242c42b82b343cbfdeaa287ad77",
+        "trace": "b70e8e8f2a0a3ae50a434f695bf63b7d581cdf623bddedef3f753f4d08cfed97"
+      },
+      "observations": [
+        {
+          "frame": 3586,
+          "x": 2686.375,
+          "y": 64,
+          "state": 0,
+          "raw_x_speed": 1,
+          "side_timer": 15,
+          "camera": 2563,
+          "warp": 1,
+          "world": 0,
+          "level": 1
+        },
+        {
+          "frame": 3601,
+          "x": 2688.3125,
+          "y": 64,
+          "state": 0,
+          "raw_x_speed": 6,
+          "side_timer": 0,
+          "camera": 2564,
+          "warp": 1,
+          "world": 0,
+          "level": 1
+        },
+        {
+          "frame": 3662,
+          "x": 2806.5625,
+          "y": 64,
+          "state": 0,
+          "raw_x_speed": 40,
+          "side_timer": 0,
+          "camera": 2682,
+          "warp": 1,
+          "world": 0,
+          "level": 1
+        },
+        {
+          "frame": 3709,
+          "x": 2924.0625,
+          "y": 128,
+          "state": 0,
+          "raw_x_speed": 40,
+          "side_timer": 0,
+          "camera": 2800,
+          "warp": 1,
+          "world": 0,
+          "level": 1
+        },
+        {
+          "frame": 3715,
+          "x": 2937.875,
+          "y": 128,
+          "state": 0,
+          "raw_x_speed": 35,
+          "side_timer": 0,
+          "camera": 2813,
+          "warp": 1,
+          "world": 0,
+          "level": 1
+        },
+        {
+          "frame": 3716,
+          "x": 2940.0,
+          "y": 128,
+          "state": 0,
+          "raw_x_speed": 34,
+          "side_timer": 0,
+          "camera": 2816,
+          "warp": 4,
+          "world": 0,
+          "level": 1
+        },
+        {
+          "frame": 3717,
+          "x": 2941.5,
+          "y": 128,
+          "state": 2,
+          "raw_x_speed": 24,
+          "side_timer": 0,
+          "camera": 2816,
+          "warp": 4,
+          "world": 0,
+          "level": 1
+        },
+        {
+          "frame": 3758,
+          "x": 2942.8125,
+          "y": 176,
+          "state": 0,
+          "raw_x_speed": 0,
+          "side_timer": 16,
+          "camera": 2816,
+          "warp": 4,
+          "world": 0,
+          "level": 1
+        }
+      ]
+    },
+    "grounded-return": {
+      "movie": "candidates/grounded-return.fm2",
+      "local_trace": "local/experiments/E098/fceux-grounded-return-001/trace.csv",
+      "hashes": {
+        "movie": "3034ad7643d010ec768be46c59576c0323f6d01933e718a8e94603b9d5e4280b",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "observer": "3c96c6aca182c66385a33ca72b26632adbcfc242c42b82b343cbfdeaa287ad77",
+        "trace": "e1df29ebfcd28684005d5b25471ae20815e5fc76a51bf776191ee05aca46738d"
+      },
+      "observations": [
+        {
+          "frame": 3713,
+          "x": 2931.875,
+          "y": 128,
+          "state": 0,
+          "raw_x_speed": 24,
+          "side_timer": 0,
+          "camera": 2807,
+          "warp": 1,
+          "world": 0,
+          "level": 1
+        },
+        {
+          "frame": 3720,
+          "x": 2939.3125,
+          "y": 128,
+          "state": 0,
+          "raw_x_speed": 12,
+          "side_timer": 0,
+          "camera": 2815,
+          "warp": 1,
+          "world": 0,
+          "level": 1
+        },
+        {
+          "frame": 3721,
+          "x": 2940.0,
+          "y": 128,
+          "state": 0,
+          "raw_x_speed": 11,
+          "side_timer": 0,
+          "camera": 2816,
+          "warp": 4,
+          "world": 0,
+          "level": 1
+        },
+        {
+          "frame": 3722,
+          "x": 2940.5625,
+          "y": 128,
+          "state": 0,
+          "raw_x_speed": 9,
+          "side_timer": 0,
+          "camera": 2816,
+          "warp": 4,
+          "world": 0,
+          "level": 1
+        },
+        {
+          "frame": 3723,
+          "x": 2940.4375,
+          "y": 128,
+          "state": 0,
+          "raw_x_speed": -2,
+          "side_timer": 0,
+          "camera": 2816,
+          "warp": 4,
+          "world": 0,
+          "level": 1
+        },
+        {
+          "frame": 3758,
+          "x": 2911.9375,
+          "y": 128,
+          "state": 0,
+          "raw_x_speed": -23,
+          "side_timer": 0,
+          "camera": 2816,
+          "warp": 4,
+          "world": 0,
+          "level": 1
+        }
+      ]
+    }
+  }
+}
