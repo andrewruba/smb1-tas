@@ -59,3 +59,43 @@ done
 ```
 
 Bulk trial output stays under ignored `local/experiments/E112/`.
+
+## Verified result
+
+All 2,304 changed histories clear the side mask on the first
+jump update, 16164. In the [retained early landing](candidates/early-pipe-top.fm2),
+Mario is X2418.875/Y91, raw speed −2 and collision mask 255
+on that update. Sixty-eight histories first stand on the
+pipe top on 16173, one frame before R000. The farthest of
+those reaches X2420.5625/Y64 at raw speed 9. The faster
+[late approach](candidates/closest-flight.fm2) reaches
+X2432.1875/Y64 at raw speed 24 on 16183. It began the
+Down+Right update grounded, so the game filtered Down.
+No changed history records a pipe entry through 16185.
+
+The grounded analysis matches 7,938 real movement updates.
+Across 1,392 distinct grounded starts, the largest projected
+X on 16183 is 2433.1875, even granting two raw speed units
+on every advance before the final Down and no deceleration
+on Down. That is 2.8125 pixels short of the mouth. Every
+observed state falls below the cut for expanding a full
+controller tail. The model does not extend to another
+landing, collision or approach geometry.
+
+Pinned FCEUX 2.8.0 replays both selected movies from
+power-on and matches 660 observed values across their
+scout windows. The recordings verify the changed wall
+contact and pipe-top movements through 16185.
+[Compact evidence](evidence.json)
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E017-acceleration-physics/physics/trace.py \
+  --movie experiments/E112-eight-four-west-edge-walljump/candidates/early-pipe-top.fm2 \
+  --out local/experiments/E112/fceux-early-001 --start 16161 --end 16185
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E017-acceleration-physics/physics/trace.py \
+  --movie experiments/E112-eight-four-west-edge-walljump/candidates/closest-flight.fm2 \
+  --out local/experiments/E112/fceux-closest-001 --start 16161 --end 16185
+python3 experiments/E112-eight-four-west-edge-walljump/catalog.py
+```
