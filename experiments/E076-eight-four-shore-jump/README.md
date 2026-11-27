@@ -89,3 +89,17 @@ python3 scripts/measure_timing.py --limit 19000 \
   --movie experiments/E076-eight-four-shore-jump/candidates/direct-shore.fm2 \
   --out local/experiments/E076/direct-shore-fceux-001
 ```
+
+FCEUX 2.8.0 agrees with all 2,033 native comparisons over the crossing and
+first pipe. The movie reaches second-room control on 15917, water control on
+16719, the internal axe on 17867, the displayed finish on 17868 and the later
+ending on 18757. The images on 17867–17869 are byte-for-byte identical to the
+calibrated E001 baseline. The direct route is usable at the project best's
+timing. The tested alternatives produce no earlier arrival or finish.
+
+The [compact evidence](evidence.json) can be reproduced from the ignored
+diagnostic recordings.
+
+```sh
+python3 experiments/E076-eight-four-shore-jump/catalog.py
+```
