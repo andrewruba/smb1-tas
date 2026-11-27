@@ -54,3 +54,35 @@ done
 
 Exhaustive traces and unselected movies stay in ignored
 `local/experiments/E128/`.
+
+## Earlier braking and a faster corner approach
+
+The first screen matches the wider parent. The floor trace
+shows why advancing directly from 6782 is difficult. When
+Mario is at Y121 on 6786, the right probe at X+13/Y+24 can
+hit the X480 block if integer X reaches 467. The parent is
+already at X466.9375 with raw speed 32. On 6787 its side
+sample clears above the block. Braking earlier and returning
+to Right sooner could approach the 6786 limit with higher
+speed. A longer A hold can also change the height of the
+right probe. Test actual contacts before inferring recovery.
+
+Use the same original-start movie through 6772. Start the
+existing jump on 6773. Before braking, hold Right+B or B
+alone for zero to three updates. Use Left+B for six to
+nine updates, then Right+B through 6789. Independently
+replace one update from 6778–6788 with B alone or keep the
+schedule. Hold A for 11–14 updates in separate batches.
+Use the inherited recovery beginning on 6790, and observe
+the stable floor through 6820. Deduplication gives 315 input
+histories per hold. With direct and restored parent controls,
+the four batches use at most 87,952 native advances. A more
+advanced live foothold with adequate
+separation earns an original-start replay and a separately
+defined transfer to the source approach.
+
+```sh
+for hold in 11 12 13 14; do
+  python3 experiments/E128-four-two-clip-steering/brake.py "$hold"
+done
+```
