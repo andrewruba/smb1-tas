@@ -13,7 +13,9 @@ The initial combined check found a report-format mismatch after two arm checks
 passed. See [CORRECTION.md](CORRECTION.md); the original definition and data are
 preserved. Use `check_v2.py` for the corrected collector.
 
-The corrected combined check is pending. A negative prerequisite
+The corrected combined check passes21 distinct source pins and all three
+byte-exact artifact reproductions. See [RESULTS.md](RESULTS.md). No gameplay or
+timing saving was added. A negative prerequisite
 does not prove that all controller histories or other mechanisms are impossible.
 Any next gameplay experiment must name the new interaction that changes the
 specific constraint rather than widening the same wait or steering grid.

@@ -6,6 +6,14 @@
       "exit_code": 1,
       "reason": "Report collector assumed every successful arm prints JSON; cadence prints a plain PASS line. json.loads failed after the turns and cadence artifact checks passed. Finalroom was not reached. Empty combined-check.json is not a successful report.",
       "gameplay_frames": 0
+    },
+    {
+      "definition_commit": "72432e1956a3373807e0e866a78855b2c007da53",
+      "checker": "check_v2.py",
+      "exit_code": 0,
+      "unique_source_pins": 21,
+      "completed_arms": 3,
+      "gameplay_frames": 0
     }
   ],
   "correction": "Separate check_v2.py retains exact stdout as a string; arm artifact checks and all source facts remain unchanged."
