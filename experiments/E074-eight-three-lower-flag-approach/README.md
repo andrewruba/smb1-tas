@@ -120,3 +120,19 @@ python3 scripts/measure_timing.py --limit 19000 \
   --movie experiments/E074-eight-three-lower-flag-approach/candidates/lower-tie.fm2 \
   --out local/experiments/E074/lower-tie-fceux-001
 ```
+
+Both original-start FCEUX observations match all 342 compared native
+values across the two contact windows. The Y161 movie starts playable
+8-4 on 15244. The lower-route tie starts it on 15223, executes the
+axe handler on 17867 and first loses the playfield sprites on 17868.
+The sprites return on 17869 as in the timing calibration. Compared
+with E001's R000 captures, all pixel differences on these three
+frames are confined to the score digits in the HUD. The changed
+score reflects the different flag height.
+
+The [catalog](catalog.py) validates the selected original-start
+movie hashes, native episode counts, FCEUX contact comparisons and
+completed timing. [Compact evidence](evidence.json) records the
+selected positions, split histogram, screenshot hashes and finish.
+The lower corridor is verified. The tested contacts did not
+produce an earlier split or displayed finish.

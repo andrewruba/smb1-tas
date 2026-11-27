@@ -1,0 +1,227 @@
+{
+  "counters": {
+    "episodes": 478,
+    "control_replays": 1,
+    "emulated_frames": 438808,
+    "comparison_frames": 886,
+    "context_snapshots": 7835,
+    "context_events": 1567
+  },
+  "milestones": {
+    "flag_contact": 477,
+    "star_timer_set": 293,
+    "correct_8_4": 320,
+    "lower_floor": 477
+  },
+  "next_level_histogram": {
+    "15223": 249,
+    "15286": 27,
+    "15244": 44
+  },
+  "checkpoints": {
+    "baseline": {
+      "flag_contact": {
+        "frame": 14489,
+        "x": 3417.9375,
+        "y": 17,
+        "vertical_speed": 4,
+        "speed": 0,
+        "engine": 4,
+        "pose": 3,
+        "clock": [
+          2,
+          4,
+          4
+        ],
+        "star_task": 0
+      },
+      "star_timer_set": {
+        "frame": 14939,
+        "x": 3554.6875,
+        "y": 176,
+        "vertical_speed": 0,
+        "speed": 3,
+        "engine": 5,
+        "pose": 0,
+        "clock": [
+          0,
+          0,
+          0
+        ],
+        "star_task": 4
+      },
+      "correct_8_4": {
+        "frame": 15223,
+        "x": 40.0,
+        "y": 80,
+        "vertical_speed": 0,
+        "speed": 0,
+        "engine": 8,
+        "pose": 0,
+        "clock": [
+          4,
+          0,
+          0
+        ],
+        "star_task": 0
+      }
+    },
+    "j14486-h1-run": {
+      "lower_floor": {
+        "frame": 14456,
+        "x": 3332.9375,
+        "y": 176,
+        "vertical_speed": 0,
+        "speed": 40,
+        "engine": 8,
+        "pose": 0,
+        "clock": [
+          2,
+          4,
+          5
+        ],
+        "star_task": 0
+      },
+      "flag_contact": {
+        "frame": 14489,
+        "x": 3417.4375,
+        "y": 158,
+        "vertical_speed": -4,
+        "speed": 0,
+        "engine": 4,
+        "pose": 3,
+        "clock": [
+          2,
+          4,
+          4
+        ],
+        "star_task": 0
+      },
+      "star_timer_set": {
+        "frame": 14945,
+        "x": 3554.1875,
+        "y": 176,
+        "vertical_speed": 0,
+        "speed": 1,
+        "engine": 5,
+        "pose": 0,
+        "clock": [
+          0,
+          0,
+          0
+        ],
+        "star_task": 4
+      },
+      "correct_8_4": {
+        "frame": 15223,
+        "x": 40.0,
+        "y": 80,
+        "vertical_speed": 0,
+        "speed": 0,
+        "engine": 8,
+        "pose": 0,
+        "clock": [
+          4,
+          0,
+          0
+        ],
+        "star_task": 0
+      }
+    },
+    "j14487-h1-run": {
+      "lower_floor": {
+        "frame": 14456,
+        "x": 3332.9375,
+        "y": 176,
+        "vertical_speed": 0,
+        "speed": 40,
+        "engine": 8,
+        "pose": 0,
+        "clock": [
+          2,
+          4,
+          5
+        ],
+        "star_task": 0
+      },
+      "flag_contact": {
+        "frame": 14489,
+        "x": 3417.4375,
+        "y": 161,
+        "vertical_speed": -4,
+        "speed": 0,
+        "engine": 4,
+        "pose": 3,
+        "clock": [
+          2,
+          4,
+          4
+        ],
+        "star_task": 0
+      },
+      "star_timer_set": {
+        "frame": 14951,
+        "x": 3554.125,
+        "y": 176,
+        "vertical_speed": 0,
+        "speed": 0,
+        "engine": 5,
+        "pose": 0,
+        "clock": [
+          0,
+          0,
+          0
+        ],
+        "star_task": 4
+      },
+      "correct_8_4": {
+        "frame": 15244,
+        "x": 40.0,
+        "y": 80,
+        "vertical_speed": 0,
+        "speed": 0,
+        "engine": 8,
+        "pose": 0,
+        "clock": [
+          4,
+          0,
+          0
+        ],
+        "star_task": 0
+      }
+    }
+  },
+  "independent_replays": [
+    {
+      "episode": "j14486-h1-run",
+      "completed_frames": 19000,
+      "playable_8_4": 15223,
+      "comparisons": 171,
+      "displayed_finish": 17868,
+      "endpoint_image_hashes": {
+        "17867": {
+          "candidate": "097bc36c56dade869581df79527d41d26d3bf3f9752be623c6e24b216583d1a3",
+          "baseline": "5f5744260a964718a96a93ffdcadfdd012e6f436dd95183c8a121c9342955b47"
+        },
+        "17868": {
+          "candidate": "c593dab7731f05935d1e9736334ea412dedc465b34c1bf0da8314e2e28582247",
+          "baseline": "4732eb77d81fb2488eb63ab2d74c2b5822c0bca2650e32b1e8b276f070c77318"
+        },
+        "17869": {
+          "candidate": "81420a13ac283f7563e602709e8418b430cbfeadc32dff8ce1489a314c60481e",
+          "baseline": "fc080ba8664a490d1d6163f0d20a3edd9730bbd367777fea1c0cfaf93794f768"
+        }
+      },
+      "trace_sha256": "87393311e661fa5c93292049f66525bbba5fd71417992bcff3fc11f58ba69173"
+    },
+    {
+      "episode": "j14487-h1-run",
+      "completed_frames": 15300,
+      "playable_8_4": 15244,
+      "comparisons": 171,
+      "displayed_finish": null,
+      "endpoint_image_hashes": {},
+      "trace_sha256": "4c5a8656f2762254d48bddd93b82db8b1bb4f5fff183a53ae13ace5f67ad82cb"
+    }
+  ]
+}
