@@ -46,6 +46,8 @@ QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy python3 scripts/measure_timing.p
   --limit 19000 --out local/experiments/E084/fceux-tie
 ```
 
+Pinned FCEUX confirms the altered force and all 187 shared checkpoint fields. The movie reaches playable water on 16719, the internal axe on 17867, the displayed axe endpoint on 17868 and the ending on 18757. Its calibrated endpoint images match R000 byte for byte.
+
 ## Shorten the intermediate turn jump
 
 The closest earlier-loading native approach is phase27 with the one-frame-later initial brake. On 16548 it is X3409.625/Y80 with effective Down and needs another 4.6875 pixels to enter. Phases31/04/08 provide comparable loaded heights and force variants. The stock phase09 tie is a control branch and phase00 exercises the earliest destination load. These are six fixed native prefixes beginning at the same original R000 start.
