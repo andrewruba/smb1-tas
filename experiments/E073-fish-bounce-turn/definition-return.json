@@ -1,0 +1,43 @@
+{
+  "branch": 16504,
+  "through": 16755,
+  "changed_policies_per_branch": 520,
+  "distinct_movies_per_branch": 495,
+  "controls_per_branch": 2,
+  "max_context_snapshots": 39075,
+  "max_emulated_frames": 442578,
+  "output_directories": [
+    "fish-return-fast-001",
+    "fish-return-walk-001",
+    "fish-return-slow-001"
+  ],
+  "fceux": {
+    "movie": "candidates/ceiling-bounce.fm2",
+    "through": 16532,
+    "directory": "fish-bounce-fceux-001",
+    "comparison_windows": [
+      [
+        16497,
+        16515
+      ]
+    ],
+    "timeout_seconds": 90
+  },
+  "sha256": {
+    "experiments/E073-fish-bounce-turn/definition-ceiling-prep.json": "695f9d0285f6353d8d89a8d42c891f99b4bd76bc8de18ee4e7b008832f5553f4",
+    "experiments/E073-fish-bounce-turn/returning.py": "c62f57e5b53bbab3af0a3f02b2b63e78e8bb5ca3daf91fe182bf5ef9abeb9d70",
+    "experiments/E073-fish-bounce-turn/contact.py": "df9a037f97b09a9ad6b407f181bb1c853dfd0d65dad0a23ee0ad4ea943c1c86e",
+    "experiments/E073-fish-bounce-turn/candidates/ceiling-bounce.fm2": "67962860d24a4bad404dfc95fd041db9df21c6cf4840d175bd2b0d37e88232d8",
+    "experiments/E073-fish-bounce-turn/candidates/ceiling-bounce-walk.fm2": "163d04c287ca2e42f47aeda67850d33cd783d3c27e41c4d31c6e3a7cdaed2fb9",
+    "experiments/E073-fish-bounce-turn/candidates/ceiling-bounce-slow.fm2": "94fd6162607ea3b9bbfcd60787df4440d1207dee12c2de99a0149a2c99455408",
+    "local/experiments/E073/generated/fish-return.json": "8a0537e19222c7b43490278be8ba08ce65982080deb74ead260bd751962b77f9",
+    "local/experiments/E073/fish-ceiling-prep-001/run.json": "b0b3b9af1c0fc6f86bfed3985b283c5c93864c8dfcd18c9957e6f8237a4f1811",
+    "local/experiments/E073/fish-ceiling-prep-001/trace.csv": "318e951ce9e6e53d1e26b7bc178ddf2fa773bdeee68e97d9f4c2eb54c79c86d5",
+    "scripts/try_inputs_v3.py": "1ab9e86bf1e11e6fec418d1fbc13a1d2b9087711c33415e5bdf5e1631bf9fe31",
+    "scripts/measure_timing.py": "51d8271b7f94a5de58e4eee326cdee414dafa9850e140dfb92ce66ca5da9bb8d",
+    "scripts/measure_timing.lua": "6d9871aaf122bff46c11a7533e473ab40eb470b2d04f9c08ab6a596bbf0adfc0",
+    "toolchain.json": "29d7fd852e82462351de2fa673e058bc508b8175da29da53c16485e1321dff83",
+    "experiments/E073-fish-bounce-turn/observe.py": "e426c8d909386770a565e474b54ca4dbae87508f3d43839e6865d107f0a84e75",
+    "experiments/E028-transition-discovery/replay.lua": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d"
+  }
+}

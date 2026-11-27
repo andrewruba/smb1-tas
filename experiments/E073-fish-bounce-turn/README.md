@@ -253,3 +253,50 @@ python3 scripts/try_inputs_v3.py --config local/experiments/E073/generated/fish-
   --movie experiments/E073-fish-bounce-turn/candidates/near-fish-far-lip.fm2 \
   --out local/experiments/E073/fish-ceiling-prep-001
 ```
+
+The facing-prepared family completed 161 episodes with its
+restoration check. Ten changed inputs stomped slot0 at 16504.
+The fastest-X contact is X3446.1875/Y28, rightward raw speed36,
+camera3334, in the 16492 launch with A held ten updates and the
+16493–16499 brake. The fish is X3453.5/Y32 when its state changes
+to 32 and Mario's vertical speed changes to −3. Mario's head
+then meets the ceiling again. The other retained cases hit on the
+same update at X3444.4375/raw24 and X3444.0625/raw20.
+All three select water if they keep moving right, first on
+16509 or 16513. These are new original-start transition states,
+with later return still to verify.
+
+## Measure the return and independently replay the bounce
+
+Use all three retained movies through their common contact at 16504.
+Coast with B or hold Right+B before a Left+B turn on
+16505–16514 inclusive. Then either let the rebound fall without a
+new jump, or try a return jump on 16530–16534 or 16536 with A held
+5 or 8 updates. Include one Right+B preparation immediately
+before each new jump. Use either the observed crossing with no
+Down edit, or Down+B alone from 16548 through 16562. All other
+edited rows through 16562 are Left+B. The horizon is 16755.
+This gives 520 explicit entries, 495 distinct movies including
+the automatic control, and one restoration replay per starting
+movie. The combined native caps are 442,578 advances and
+39,075 event-context snapshots.
+
+Observe actual water-pointer selection and leftward motion, the
+Y80 near-center support interval, pipe entry, and correct playable
+water. Contact before 16549 and water before 16719 warrant a
+full-run repair and displayed-finish verification. The companion
+pinned FCEUX replay uses the exact retained highest-speed bounce
+through 16532. It verifies the fish state and player bounce across
+19 native comparison frames using the pinned E028 read-only observer.
+
+```sh
+python3 experiments/E073-fish-bounce-turn/returning.py
+python3 scripts/try_inputs_v3.py --config local/experiments/E073/generated/fish-return.json \
+  --movie experiments/E073-fish-bounce-turn/candidates/ceiling-bounce.fm2 \
+  --out local/experiments/E073/fish-return-fast-001
+python3 experiments/E073-fish-bounce-turn/observe.py
+```
+
+Run the same native return configuration for `ceiling-bounce-walk.fm2`
+and `ceiling-bounce-slow.fm2` in the defined walk and slow output
+directories.
