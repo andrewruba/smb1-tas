@@ -192,3 +192,42 @@ python3 scripts/measure_timing.py \
   --movie experiments/E063-fish-room-camera-recross/candidates/grounded-recross.fm2 \
   --limit 16800 --out local/experiments/E063/fceux-grounded-001
 ```
+
+## Running-state result and earlier skid setup
+
+All774 native changes preserved running-state flag40 at the re-cross, which
+loaded the correct destination at16,513, two frames before R000. Sixteen
+changed histories reached correct water. The fastest reached16,728, nine late.
+Pinned FCEUX verified the grounded witness at16,514/Y128 with water at16,730.
+It also reproduced Maru's published route in the neutral-second-port adapter:
+X3456.0625 → 3455.9375 on16,517 with camera3344, then back to X3456.0625 on
+16,519 with camera3345 and destination2/0. Maru reaches water at16,727.
+
+A different earlier brake schedule has a source-predicted skid at16,510
+and re-cross at16,512 while retaining running flag40. Use the later pilot
+witness as the parent through16,469. Replace its four-frame brake/coast at
+16,489–16,492 with B-only, and add Right to all20 capped coast updates
+16,470–16,489, preserving A. The existing Left brake resumes at16,493.
+Based on the original trace's capped speed40 and doubled friction456,
+those20 Right inputs turn force96 to0. With the removed brake sequence this
+predicts X3456.000/speed10 on16,509, X3455.875 after the next skid, and an
+exact rightward re-cross to3456.000 on16,512. All of these are predictions
+through an already loaded passage. The engine still has to deliver the new
+position and destination.
+
+Set L+R+B at16,511, R+B+A at16,512, then Left+B. Independently test no coast
+or two B-only updates starting16,528–16,530, second jump16,533–16,537 with
+A held5/7/9/11/13, with or without a one-frame Right preparation, and held
+Down-only starting16,546–16,550 through16,560. Overlapping choices are
+removed. Exactly896 changed histories and one automatic baseline run through
+16,755, with one restoration control and at most273,297 total updates.
+The project scores actual water control. Ordinary pipe side and height
+checks are expected to remain limiting even when the second hop is earlier.
+
+```sh
+python3 experiments/E063-fish-room-camera-recross/skid_prefix.py
+python3 experiments/E063-fish-room-camera-recross/skid_prefix.py --check
+python3 scripts/try_inputs_v3.py --config local/experiments/E063/generated/skid-prefix.json \
+  --movie experiments/E063-fish-room-camera-recross/candidates/o4-setup0-turn3-r.fm2 \
+  --out local/experiments/E063/skid-prefix-001
+```
