@@ -151,3 +151,41 @@ python3 scripts/measure_timing.py --limit 3595 \
   --movie experiments/E075-one-two-upper-lift/candidates/early-roof.fm2 \
   --out local/experiments/E075/early-roof-fceux-001
 ```
+
+All 505 native episodes and the restored control completed. The direct jump
+grid produced 415 qualifying speed-zero collisions and no grounded Y64 or
+X2688 crossing through 3596. Many direct trajectories first hit at 3570,
+when the right side probe reaches the wall and the feet are still a pixel
+short. Some are already descending at Y60–64. The roof candidate separately
+replays from power-on in pinned FCEUX through 3595.
+
+## Test a feet-first seam contact on the new low path
+
+Move the initial wall overlap one frame later. At uninterrupted speed the
+low route reaches X2675.4375 on 3570, so the collision sample at X+13 reaches
+2688 a frame before the right foot at X+12. A brief Left input can shift the
+previous sample left of X2675, then cross both thresholds in a single update.
+For a descending jump near Y64, the `LandPlyr` branch can then snap to grounded
+Y64 before the side collision. This could shorten R000's contact sequence by
+using the low path's different descent. The side collision may still eject
+Mario out of the wall and erase the benefit.
+
+Use the run-off movie through 3540. Keep twelve fixed direct-jump timings
+from the first grid, each recorded near the right height while descending
+at 3570. Apply Left+B beginning on 3563–3568 for 3, 4, or 5 updates, keeping
+A where it overlaps the original jump hold. For each of the resulting 216
+approaches, either resume Right+B immediately, or press Left+Right on 3572
+and stay neutral until Right+B resumes on 3577 or 3582. Continue through 3635.
+The 648 trials cover 624 distinct histories. Two resume choices override the
+last frame of the longest, latest brake, yielding 24 repeated trials. Include
+the two controls for a native budget of 65,290 updates. Compare the first
+contact, grounded Y64, and surviving X and camera
+progress at 3635 to R000. If a state can support a faster arrival, score an
+actual entry through playable 4-1 under a separate finite continuation.
+
+```sh
+python3 experiments/E075-one-two-upper-lift/seam.py
+python3 scripts/try_inputs_v3.py --config local/experiments/E075/generated/seam.json \
+  --movie experiments/E075-one-two-upper-lift/candidates/upper-runoff.fm2 \
+  --out local/experiments/E075/seam-001
+```
