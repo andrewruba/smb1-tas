@@ -1,0 +1,79 @@
+{
+  "id": "E056",
+  "arm": "active-brake",
+  "kind": "One fixed controller-only braking fixture; no timing candidate",
+  "source": {
+    "path": "experiments/E043-screen-edge-ending/source/mars608-happylee-10180S.fm2",
+    "sha256": "5c0e6031e36509fc0638dfd0ff440162459a49a742441e3cdb9f02f602c3b59a",
+    "input_rows": 24429,
+    "attribution": "Canonical walkathon donor by Mars608 and HappyLee, TASVideos10180S /6972M. Local diagnostic only; not a speed improvement or publication claim.",
+    "provenance": "experiments/E043-screen-edge-ending/source/provenance.json"
+  },
+  "hypothesis": "Right7711\u20137730 replaces the last7Left frames and13neutral frames, braking the measured falling descent. A scoped source model predicts a stop aroundX3372.25/Y112; actual landing and later Spiny contact must be measured. Static holding is not assumed safe.",
+  "bounds": {
+    "waits": [
+      512
+    ],
+    "insert_after": 7469,
+    "left_only_frames": [
+      7670,
+      7710
+    ],
+    "frames_each": 7900,
+    "replays": 1,
+    "completed_frames_total": 7900,
+    "trace_windows": [
+      [
+        1,
+        32
+      ],
+      [
+        7300,
+        7900
+      ]
+    ],
+    "snapshots_each": 633,
+    "snapshots_total": 633,
+    "changed_input_histories": 1,
+    "prefix_comparison_end": 7710,
+    "prefix_comparison_snapshots_each": 443,
+    "historical_full_ram_pairs_total": 443,
+    "timeout_seconds": 180,
+    "extra_yields_each": 8,
+    "bootstrap_after_callbacks_each": 2,
+    "right_only_frames": [
+      7711,
+      7730
+    ]
+  },
+  "movies": [
+    {
+      "wait": 512,
+      "input_rows": 24941,
+      "sha256": "4bcb8592f3c1e0788034c984f7ecdde727d4cb41bd6e86e699084e9ad803f146",
+      "resume_original_row7470_at": 7982
+    }
+  ],
+  "references": {
+    "512": {
+      "old_wait": 512,
+      "run": "local/experiments/E056/retreat48-002/run.json",
+      "start": "local/experiments/E056/retreat48-002/start.json",
+      "trace": "local/experiments/E056/retreat48-002/trace.csv"
+    }
+  },
+  "runtime": {
+    "binary": "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+    "binary_sha256": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+    "rom": "roms/Super Mario Bros. (Japan, USA).nes",
+    "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "settings": {
+      "SDL.PAL": 0,
+      "SDL.NewPPU": 0
+    },
+    "callback_basis": "experiments/E048-tied-entry-phase/observer-v2/observe.lua"
+  },
+  "input_policy": "Preserve complete donor bytes; insert512rows after7469: Left7670\u20137710; Right7711\u20137730; all other insertion rowsneutral. NoA/B/reset/feedback/statewrites; originalsuffix7982beyondhorizon.",
+  "measurement_policy": "Same pinned original-start FCEUX and633fullRAMsnapshots;443sharedprefixpairs through7710 against E056retreat48-002. Measure living high-stair stop, enemy turnover and firstfailure; exclude postfailureinventory.",
+  "launch_policy": "One root launch from clean committeddefinition with required desktop display access, to fresh local/experiments/E056/active-brake-001. No automatic retry/adaptive continuation. A laterhistory needs separate definition."
+}
