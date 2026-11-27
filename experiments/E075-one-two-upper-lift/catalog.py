@@ -12,7 +12,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 LOCAL = ROOT / "local/experiments/E075"
-STAGES = ("approach", "transfer", "departure", "low", "seam", "rebound")
+STAGES = ("approach", "transfer", "departure", "low", "seam", "rebound", "return")
 COMMON = {
     "world": 0x75F, "level": 0x75C, "mode": 0x770, "task": 0x772, "engine": 0x0E,
     "area_type": 0x74E, "area_pointer": 0x750, "entrance_page": 0x751,
@@ -102,33 +102,36 @@ def upper_transfers():
             "selected": route}
 
 
-def verify_roof():
-    native = LOCAL / "departure-001"
-    replay = LOCAL / "early-roof-fceux-001"
+def verify_replay(native_stage, filename, episode, through, count):
+    native = LOCAL / f"{native_stage}-001"
+    replay = LOCAL / f"{filename}-fceux-001"
     report = load(replay / "measurement.json")
     assert report["status"] == "complete" and report["events"]["lua_start"] == 0
-    movie = HERE / "candidates/early-roof.fm2"
+    movie = HERE / "candidates" / f"{filename}.fm2"
     assert report["hashes"]["movie"] == digest(movie)
-    assert digest(movie) == load(native / "run.json")["candidate_sha256"]["roof-3487-24.fm2"]
+    assert digest(movie) == load(native / "run.json")["candidate_sha256"][f"{episode}.fm2"]
     trace = replay / "trace.csv"
     assert digest(trace) == report["trace_sha256"]
     fceux_frames = {int(row["frame"]): row for row in read_rows(trace)}
     matched = []
     for row in read_rows(native / "trace.csv"):
-        if row["episode_id"] != "roof-3487-24":
+        if row["episode_id"] != episode:
             continue
         frame = int(row["frame"])
         state = ram(row)
         assert all(int(fceux_frames[frame][key]) == state[address]
                    for key, address in COMMON.items()), frame
         matched.append(frame)
-    assert max(fceux_frames) == 3595 and len(matched) == 56
+    assert max(fceux_frames) == through and len(matched) == count
+    assert all(row["world"] != "3" for row in fceux_frames.values())
     return {"through": max(fceux_frames), "shared_frames": len(matched), "fields": len(COMMON),
             "trace_sha256": digest(trace)}
 
 
 def collect():
     runs = {stage: batch(stage) for stage in STAGES}
+    for path, expected in load(HERE / "definition-validation.json")["sha256"].items():
+        assert digest(ROOT / path) == expected, path
     baseline = next(player(row) for row in read_rows(ROOT / "local/experiments/E060/r000-001/trace.csv")
                     if row["frame"] == "3635")
     comparisons = []
@@ -147,7 +150,12 @@ def collect():
                          "farthest": max(comparisons, key=lambda p: (p["x"], p["camera"])),
                          "fastest_screen": max((p for p in comparisons if p["x_speed"] == 40),
                                                key=lambda p: p["optimistic_distance_gain"], default=None)},
-        "fceux": verify_roof(),
+        "roof_return": {row["frame"]: {**player(row), "warp_control": ram(row)[0x6D6]}
+                        for row in read_rows(LOCAL / "return-001/trace.csv")
+                        if row["episode_id"] == "turn-3694-run" and
+                        row["frame"] in ("3696", "3732", "3734", "3758", "3830")},
+        "fceux": {"roof": verify_replay("departure", "early-roof", "roof-3487-24", 3595, 56),
+                   "return": verify_replay("return", "roof-return", "turn-3694-run", 3830, 137)},
     }
 
 

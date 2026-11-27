@@ -248,3 +248,18 @@ python3 scripts/try_inputs_v3.py --config local/experiments/E075/generated/retur
   --movie experiments/E075-one-two-upper-lift/candidates/early-roof.fm2 \
   --out local/experiments/E075/return-001
 ```
+
+All 23 native episodes and the restored control completed. Every changed
+history left the roof on 3696. None reached the left pipe alignment by 3830.
+The [selected return](candidates/roof-return.fm2) descends east of the right
+pipe, reaches falling Y128 at X3006.125 on 3732 and hits the pipe's side on
+3734. It is on the floor at X3006.3125/Y176 at the 3758 entry deadline.
+Control4 is already active throughout these contacts. The planned Down
+continuation has no aligned seed. Replay the selected blocked return to
+verify how this tested route misses the warp deadline.
+
+```sh
+python3 scripts/measure_timing.py --limit 3830 \
+  --movie experiments/E075-one-two-upper-lift/candidates/roof-return.fm2 \
+  --out local/experiments/E075/roof-return-fceux-001
+```
