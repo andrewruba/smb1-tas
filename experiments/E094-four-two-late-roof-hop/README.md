@@ -89,3 +89,29 @@ clearance, right-pipe support, and lower support. Apply the same
 python3 experiments/E094-four-two-late-roof-hop/no_hop.py early
 python3 experiments/E094-four-two-late-roof-hop/no_hop.py late
 ```
+
+## Verified run-off result
+
+All 1,696 changed run-offs match the predicted capped position and
+force at the update before their first Left+Right brake. The best
+return begins its fall on 7633 and clears the roof on 7643 at
+X958.4375/Y56 and raw −5. It lands on the right pipe on 7661 at
+X937.75/Y128 and raw −24. The E017 parent lands on 7662 at
+X935.5625 with the same raw speed. Granting the changed landing
+immediate full leftward speed puts Mario at X815.25 on 7710,
+2.3125 pixels short of the rightmost acceptable pipe position.
+No changed support qualifies for the World 8 continuation.
+
+Pinned FCEUX replays the [selected drop](candidates/roof-drop.fm2)
+from power-on and matches all 364 native comparison values.
+The replay stops on 7670. The first launch with the minimal Qt
+backend timed out before recording the window. The rerun used
+the offscreen backend. [Compact evidence](evidence.json)
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E017-acceleration-physics/physics/trace.py \
+  --movie experiments/E094-four-two-late-roof-hop/candidates/roof-drop.fm2 \
+  --out local/experiments/E094/fceux-drop-002 --start 7610 --end 7670
+python3 experiments/E094-four-two-late-roof-hop/catalog.py
+```

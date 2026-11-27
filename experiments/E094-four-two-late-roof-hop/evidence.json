@@ -1,0 +1,194 @@
+{
+  "run": {
+    "commit": "f11164f4678eb87a174f9c6d0bf3d2f5e32a0650",
+    "counters": {
+      "episodes": 562,
+      "control_replays": 1,
+      "emulated_frames": 38018,
+      "comparison_frames": 54
+    },
+    "trace_sha256": "a42d6f038439eadd55d1f0c0891529b87746f9a05bc3b96ddc41811d6d41a047",
+    "milestone_counts": {
+      "lower": 3,
+      "right_pipe": 253,
+      "under_left": 25
+    },
+    "best_support": {
+      "trial": "j7619-h1-b16",
+      "frame": 7663,
+      "x": 950.125,
+      "y": 128,
+      "signed_speed": -24,
+      "optimistic_x_on_7710": 832.625
+    }
+  },
+  "left": {
+    "commit": "f11164f4678eb87a174f9c6d0bf3d2f5e32a0650",
+    "counters": {
+      "episodes": 562,
+      "control_replays": 1,
+      "emulated_frames": 38018,
+      "comparison_frames": 54
+    },
+    "trace_sha256": "ba383e0c98bf617954f320877f2d37806903b04800e26af558dd97213d5d1a95",
+    "milestone_counts": {
+      "under_left": 59,
+      "right_pipe": 150,
+      "lower": 2
+    },
+    "best_support": {
+      "trial": "j7618-h1-b1",
+      "frame": 7662,
+      "x": 945.75,
+      "y": 128,
+      "signed_speed": -18,
+      "optimistic_x_on_7710": 825.75
+    }
+  },
+  "both": {
+    "commit": "f11164f4678eb87a174f9c6d0bf3d2f5e32a0650",
+    "counters": {
+      "episodes": 562,
+      "control_replays": 1,
+      "emulated_frames": 38018,
+      "comparison_frames": 54
+    },
+    "trace_sha256": "7416e04d9a27c439277c713212c9cfa4ed267401471b04aa0b684e075923f564",
+    "milestone_counts": {
+      "under_left": 215,
+      "right_pipe": 130
+    },
+    "best_support": {
+      "trial": "j7619-h1-b12",
+      "frame": 7665,
+      "x": 938.5625,
+      "y": 128,
+      "signed_speed": -24,
+      "optimistic_x_on_7710": 826.0625
+    }
+  },
+  "no-hop-early": {
+    "commit": "43cf1d583644dd8ac0385fef8ca264763c117c38",
+    "counters": {
+      "episodes": 805,
+      "control_replays": 1,
+      "emulated_frames": 65630,
+      "comparison_frames": 72
+    },
+    "trace_sha256": "f28f25e6d450c600a4a054601205b58f2b80d12e5913f8518260489af8caedb1",
+    "milestone_counts": {
+      "left_clearance": 20,
+      "right_pipe": 20
+    },
+    "best_support": {
+      "trial": "f8-b7624-w5-p7631",
+      "frame": 7663,
+      "x": 944.625,
+      "y": 128,
+      "signed_speed": -19,
+      "optimistic_x_on_7710": 827.125
+    },
+    "confirmed_phase_predictions": 804
+  },
+  "no-hop-late": {
+    "commit": "43cf1d583644dd8ac0385fef8ca264763c117c38",
+    "counters": {
+      "episodes": 893,
+      "control_replays": 1,
+      "emulated_frames": 71966,
+      "comparison_frames": 72
+    },
+    "trace_sha256": "4b23500c6462b3d32d125b7764e708a94c5ae0bd8df4435c4cd71ae234d62209",
+    "milestone_counts": {
+      "left_clearance": 114,
+      "right_pipe": 482,
+      "lower": 399
+    },
+    "best_support": {
+      "trial": "f208-b7625-w9-p0",
+      "frame": 7661,
+      "x": 937.75,
+      "y": 128,
+      "signed_speed": -24,
+      "optimistic_x_on_7710": 815.25
+    },
+    "confirmed_phase_predictions": 892
+  },
+  "fceux": {
+    "hashes": {
+      "movie": "fcd681b7e2fcf056bb0c687b90a7afd0e4546f03959f7b84a73ec2f598eef329",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+      "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+    },
+    "trace_sha256": "82e657b2ed0be56653ad9784a38380499279b6d3c1b6a44f86186b04adb6cd6b",
+    "comparisons": 364,
+    "samples": {
+      "7624": {
+        "x_page": 3,
+        "x": 179,
+        "x_sub": 16,
+        "x_speed": 40,
+        "x_force": 208,
+        "x_absolute": 40,
+        "facing": 1,
+        "moving": 1,
+        "state": 0,
+        "y": 32,
+        "area_pointer": 47,
+        "entrance_page": 0,
+        "camera_page": 3,
+        "camera_x": 2
+      },
+      "7633": {
+        "x_page": 3,
+        "x": 189,
+        "x_sub": 0,
+        "x_speed": 11,
+        "x_force": 160,
+        "x_absolute": 11,
+        "facing": 3,
+        "moving": 1,
+        "state": 2,
+        "y": 32,
+        "area_pointer": 47,
+        "entrance_page": 0,
+        "camera_page": 3,
+        "camera_x": 2
+      },
+      "7643": {
+        "x_page": 3,
+        "x": 190,
+        "x_sub": 112,
+        "x_speed": 251,
+        "x_force": 96,
+        "x_absolute": 5,
+        "facing": 3,
+        "moving": 2,
+        "state": 2,
+        "y": 56,
+        "area_pointer": 47,
+        "entrance_page": 0,
+        "camera_page": 3,
+        "camera_x": 2
+      },
+      "7661": {
+        "x_page": 3,
+        "x": 169,
+        "x_sub": 192,
+        "x_speed": 232,
+        "x_force": 32,
+        "x_absolute": 24,
+        "facing": 3,
+        "moving": 2,
+        "state": 0,
+        "y": 128,
+        "area_pointer": 47,
+        "entrance_page": 0,
+        "camera_page": 3,
+        "camera_x": 2
+      }
+    }
+  }
+}
