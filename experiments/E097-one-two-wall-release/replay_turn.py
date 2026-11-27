@@ -24,18 +24,12 @@ def digest(path):
     return sha256(path.read_bytes()).hexdigest()
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("movie", choices=MOVIES)
-    parser.add_argument("--attempt", type=int, default=1)
-    args = parser.parse_args()
-    movie = HERE / f"candidates/{args.movie}.fm2"
-    out = ROOT / f"local/experiments/E097/fceux-{args.movie}-{args.attempt:03d}"
+def replay(movie, expected_digest, out, first, last):
     toolchain = json.loads((ROOT / "toolchain.json").read_text())
     binary = Path(toolchain["fceux"]["binary_path"])
     rom = ROOT / toolchain["baseline"]["local_rom_path"]
     observer = ROOT / "experiments/E025-next-route-tests/roof/map.lua"
-    assert digest(movie) == MOVIES[args.movie]
+    assert digest(movie) == expected_digest
     assert digest(rom) == ROMSHA and digest(binary) == toolchain["fceux"]["binary_sha256"]
 
     out.mkdir(parents=True)
@@ -46,7 +40,6 @@ def main():
     qt.mkdir(parents=True)
     (qt / "fceux.ini").write_text("[Application]\nLanguage=en\nNativeSettingsMigrated=true\n")
     job = out / "job.lua"
-    first, last = 3694, 3758
     job.write_text(f"return {{first={first}, last={last}, out={json.dumps(str(out))}}}\n")
     command = [str(binary), "--sound", "0", "--pal", "0", "--newppu", "0", "--no-config", "1",
                "--playmov", str(movie), "--loadlua", str(observer), str(rom)]
@@ -65,7 +58,17 @@ def main():
                     hashes={label: digest(path) for label, path in
                             dict(movie=movie, rom=rom, emulator=binary, observer=observer, trace=trace).items()})
     (out / "validation.json").write_text(json.dumps(evidence, indent=2) + "\n")
-    print(json.dumps(evidence, indent=2))
+    return evidence
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("movie", choices=MOVIES)
+    parser.add_argument("--attempt", type=int, default=1)
+    args = parser.parse_args()
+    movie = HERE / f"candidates/{args.movie}.fm2"
+    out = ROOT / f"local/experiments/E097/fceux-{args.movie}-{args.attempt:03d}"
+    print(json.dumps(replay(movie, MOVIES[args.movie], out, 3694, 3758), indent=2))
 
 
 if __name__ == "__main__":
