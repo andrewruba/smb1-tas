@@ -66,3 +66,43 @@ python3 experiments/E107-four-two-roof-corner/search.py
 ```
 
 Large observations stay under `local/experiments/E107/`.
+
+## Result
+
+The search completed 473,760 controller branches and matched all 54
+restored parent observations. It counted 3,584 leftward clearance states,
+648 first lower supports and zero states meeting the westward correction
+marker. The earliest leftward clearance matched E017 on 7644 at
+X957.5625/Y56 with raw speed −7. It was one frame later than E094.
+The E094 path changes four inputs before the fixed E107 branch,
+so this search does not cover its starting force phase.
+
+The [closest landing](candidates/right-pipe-landing.fm2) reached
+X935.5625/Y128 on 7662 at raw speed −24. It matched E017's position,
+speed and landing frame with a different fractional acceleration byte
+(128 instead of 0). At immediate full leftward speed, its projected
+position on 7710 is X815.5625, 2.625 pixels east of the threshold.
+No first support met the position test, so this run did not advance
+any path to a World 8 pipe or playable 8-1 timing trial.
+
+A different [corner descent](candidates/corner-descent.fm2) reached
+X957/Y37 at raw speed −1 on 7655. For the next four updates it stayed
+against the roof side with raw speed +1 and the side collision bit
+clear. It resumed leftward motion on 7660 at X957.1875/Y58 with raw
+speed −1. This was 16 updates later than the inherited clearance.
+
+Pinned FCEUX 2.8.0 replayed both movies from power-on through 7666
+and matched 429 values from 39 native observations, including
+both reported branches. [Compact evidence](evidence.json)
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E017-acceleration-physics/physics/trace.py \
+  --movie experiments/E107-four-two-roof-corner/candidates/corner-descent.fm2 \
+  --out local/experiments/E107/fceux-corner-001 --start 7612 --end 7666
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E017-acceleration-physics/physics/trace.py \
+  --movie experiments/E107-four-two-roof-corner/candidates/right-pipe-landing.fm2 \
+  --out local/experiments/E107/fceux-support-001 --start 7612 --end 7666
+python3 experiments/E107-four-two-roof-corner/catalog.py
+```

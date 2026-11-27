@@ -1,0 +1,114 @@
+{
+  "source": {
+    "commit": "b417a0c85a2960a0a20310104870a8a90e5c836c",
+    "dirty": false
+  },
+  "hashes": {
+    "movie": "d813704d3a11cb7390bf602802cd8e031aa4c0f646188796a4c1d7f54eb1215d",
+    "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+    "driver": "97446a6851e62202aa4cc0ac79711b400ba9b0f29ddfedeffe4d26ca834ce7b1",
+    "worker": "bde2a3ddb55aff7402805ba120021153a85512f0919c81574a1d3569f9778502",
+    "prior_plan": "4394f1177856aeb120f59089465c5be4a8b17cde03e3b62d1064ed8dfd5a2301",
+    "job": "5201a3b365ee5d0eea584986843a899f415b4351e499d7202069ca7314ac4007"
+  },
+  "csv_sha256": {
+    "layers.csv": "73000870c0c9b1954b14b31f10095117d0c1a41b6f9fb4d77f9cb140d2575c75",
+    "paths.csv": "14b480fc67f8fbe9c7977e5ec4c46ea7e32247802bf96fcbf6b21bf5f9e2fe68",
+    "observations.csv": "1f284d3f639dc91f1491a1234489a3a9f5b8dbb0b62ec8783281fa0505a901ba"
+  },
+  "expansions": 473760,
+  "parent_restore_comparisons": 54,
+  "observations": {
+    "eligible_unique": 179612,
+    "clearances": 3584,
+    "corrections": 0,
+    "supports": 648,
+    "conditional_supports": 0
+  },
+  "exported_movies": 91,
+  "best_optimistic_x_7710": 815.5625,
+  "gate_max_x": 812.9375,
+  "replays": {
+    "support": {
+      "hashes": {
+        "movie": "64be5534e0d64f9c98479abf0f3eb79af60b2742bbd63ec5275713767a7c6e6d",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+        "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+      },
+      "trace_sha256": "5dd13c73119fd0bc013c292b2b14557c245ececc7be4a9279cf5531bb140f325",
+      "compared_observations": 31,
+      "compared_values": 341,
+      "clearance": {
+        "frame": 7644,
+        "x": 957.5625,
+        "y": 56,
+        "raw_x": -7,
+        "raw_y": 4,
+        "state": 2,
+        "facing": 3,
+        "moving": 2,
+        "force": 96,
+        "cache": 7,
+        "collision": 255,
+        "side_timer": 0
+      },
+      "selected": {
+        "frame": 7662,
+        "x": 935.5625,
+        "y": 128,
+        "raw_x": -24,
+        "raw_y": 0,
+        "state": 0,
+        "facing": 3,
+        "moving": 2,
+        "force": 128,
+        "cache": 24,
+        "collision": 255,
+        "side_timer": 0
+      }
+    },
+    "corner": {
+      "hashes": {
+        "movie": "76245eaf46bfff0e3f33164bc72e833bb17e6d065a800c59010561cc1baa6a0f",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+        "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+      },
+      "trace_sha256": "b06d836f7d8adbb59282a18c9b03cf060cd39b2d62704335d0797a65d94237fd",
+      "compared_observations": 8,
+      "compared_values": 88,
+      "clearance": {
+        "frame": 7660,
+        "x": 957.1875,
+        "y": 58,
+        "raw_x": -1,
+        "raw_y": 4,
+        "state": 1,
+        "facing": 3,
+        "moving": 2,
+        "force": 224,
+        "cache": 1,
+        "collision": 255,
+        "side_timer": 0
+      },
+      "selected": {
+        "frame": 7660,
+        "x": 957.1875,
+        "y": 58,
+        "raw_x": -1,
+        "raw_y": 4,
+        "state": 1,
+        "facing": 3,
+        "moving": 2,
+        "force": 224,
+        "cache": 1,
+        "collision": 255,
+        "side_timer": 0
+      }
+    }
+  }
+}
