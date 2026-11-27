@@ -1,0 +1,212 @@
+{
+  "native_batches": {
+    "release-001": {
+      "commit": "9c8851994be2b0b1836d6d36641f1f77e4adab70",
+      "changed_histories": 216,
+      "control_replays": 1,
+      "milestones_sha256": "d73477ccb73b1a20f7d0a7a4870ca5eea835291883caf04d49970adc3719a31f"
+    },
+    "approach-001": {
+      "commit": "75bdbb98d9133cff486efd4e7469fb798ad49426",
+      "changed_histories": 688,
+      "control_replays": 1,
+      "milestones_sha256": "791bcf2b184baa49986c550c036832cd691a6d6958a263a141df6b68770a62aa"
+    },
+    "turn-roof-r0-001": {
+      "commit": "59b51c4df9a5267c2b85cbcb74e3b2916a8454c3",
+      "changed_histories": 600,
+      "control_replays": 1,
+      "milestones_sha256": "29c3a4aeafedcafda1ebea85a3bf8dec514b3eb117417fd2d5f1794aec6ccd67"
+    },
+    "turn-roof-r2-001": {
+      "commit": "59b51c4df9a5267c2b85cbcb74e3b2916a8454c3",
+      "changed_histories": 600,
+      "control_replays": 1,
+      "milestones_sha256": "3e4c03ee91eb5b28794bdafcac309dc7b8e827fec7224e79cd68c62e64b70661"
+    },
+    "turn-straight-r0-001": {
+      "commit": "59b51c4df9a5267c2b85cbcb74e3b2916a8454c3",
+      "changed_histories": 600,
+      "control_replays": 1,
+      "milestones_sha256": "4478e924e171deb985ccbdf3dcea805f25c6c0b2ecb2393b31a410c5f6e1fa77"
+    },
+    "turn-straight-r2-001": {
+      "commit": "59b51c4df9a5267c2b85cbcb74e3b2916a8454c3",
+      "changed_histories": 600,
+      "control_replays": 1,
+      "milestones_sha256": "588422b95793bce732dc092de693048747f313efe39135d3b5aa9aaae2618ae7"
+    }
+  },
+  "power_on_fceux": {
+    "straight-release": {
+      "movie": "candidates/straight-release.fm2",
+      "local_replay": "local/experiments/E097/fceux-release-001",
+      "movie_sha256": "45589b0f2cd307c042a691081048770a522d4cdd65831097c7d4690da8d8acdb",
+      "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator_sha256": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "observer_sha256": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+      "trace_sha256": "779acbe46a9efbcd0dea44c09e167dc576fe960cd481a61c52d20c347d4be407",
+      "rows": [
+        {
+          "frame": 3586,
+          "x": 2686.5,
+          "y": 64,
+          "horizontal_speed": 2,
+          "player_state": 0,
+          "camera": 2563,
+          "side_timer": 15
+        },
+        {
+          "frame": 3587,
+          "x": 2686.6875,
+          "y": 64,
+          "horizontal_speed": 3,
+          "player_state": 0,
+          "camera": 2563,
+          "side_timer": 14
+        },
+        {
+          "frame": 3601,
+          "x": 2694.6875,
+          "y": 64,
+          "horizontal_speed": 15,
+          "player_state": 0,
+          "camera": 2564,
+          "side_timer": 0
+        },
+        {
+          "frame": 3662,
+          "x": 2826.0,
+          "y": 64,
+          "horizontal_speed": 40,
+          "player_state": 0,
+          "camera": 2696,
+          "side_timer": 0
+        }
+      ]
+    },
+    "roof-approach": {
+      "movie": "candidates/roof-approach.fm2",
+      "local_replay": "local/experiments/E097/fceux-roof-001",
+      "movie_sha256": "2acebe171d2f52350b2ab857db8619c7d0778ff62a47c2035f8be1dde63ae546",
+      "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator_sha256": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "observer_sha256": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+      "trace_sha256": "5c3681d5da688f85074b58c50756009924a79774b83330bcda92b1ba390bf28e",
+      "rows": [
+        {
+          "frame": 3635,
+          "x": 2760.5,
+          "y": 64,
+          "horizontal_speed": 40,
+          "player_state": 0,
+          "camera": 2630,
+          "side_timer": 0
+        },
+        {
+          "frame": 3662,
+          "x": 2828.0,
+          "y": 64,
+          "horizontal_speed": 40,
+          "player_state": 0,
+          "camera": 2698,
+          "side_timer": 0
+        }
+      ]
+    },
+    "early-warp-control": {
+      "movie": "candidates/early-warp-control.fm2",
+      "local_replay": "local/experiments/E097/fceux-early-warp-control-002",
+      "movie_sha256": "45cbeacc3cb95b14476ecf71f1c07181233ca66a96e353dab5d8e8533c18c788",
+      "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator_sha256": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "observer_sha256": "3c96c6aca182c66385a33ca72b26632adbcfc242c42b82b343cbfdeaa287ad77",
+      "trace_sha256": "ed1d7c53cf7b006ce1c1682ee3876e75399dafe602e97dc701dfd2c6387295d6",
+      "rows": [
+        {
+          "frame": 3710,
+          "x": 2944.25,
+          "y": 100,
+          "horizontal_speed": 33,
+          "player_state": 1,
+          "camera": 2814,
+          "side_timer": 0,
+          "warp_control": 1,
+          "world_index": 0,
+          "level_index": 1
+        },
+        {
+          "frame": 3711,
+          "x": 2946.25,
+          "y": 100,
+          "horizontal_speed": 32,
+          "player_state": 1,
+          "camera": 2816,
+          "side_timer": 0,
+          "warp_control": 4,
+          "world_index": 0,
+          "level_index": 1
+        },
+        {
+          "frame": 3758,
+          "x": 2959.75,
+          "y": 107,
+          "horizontal_speed": -11,
+          "player_state": 1,
+          "camera": 2816,
+          "side_timer": 0,
+          "warp_control": 4,
+          "world_index": 0,
+          "level_index": 1
+        }
+      ]
+    },
+    "closest-return": {
+      "movie": "candidates/closest-return.fm2",
+      "local_replay": "local/experiments/E097/fceux-closest-return-001",
+      "movie_sha256": "f52a918d56066acce0cf44a356b7f6ec89f27cd98eb72b201fb72892f1ce409f",
+      "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator_sha256": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "observer_sha256": "3c96c6aca182c66385a33ca72b26632adbcfc242c42b82b343cbfdeaa287ad77",
+      "trace_sha256": "c1cc7ead414b418bea6df4e9e6b9a23358d4cd2a594ffed6643f5f594145f674",
+      "rows": [
+        {
+          "frame": 3733,
+          "x": 2940.0625,
+          "y": 126,
+          "horizontal_speed": -19,
+          "player_state": 1,
+          "camera": 2816,
+          "side_timer": 0,
+          "warp_control": 4,
+          "world_index": 0,
+          "level_index": 1
+        },
+        {
+          "frame": 3734,
+          "x": 2938.8125,
+          "y": 128,
+          "horizontal_speed": -20,
+          "player_state": 0,
+          "camera": 2816,
+          "side_timer": 0,
+          "warp_control": 4,
+          "world_index": 0,
+          "level_index": 1
+        },
+        {
+          "frame": 3758,
+          "x": 2903.0625,
+          "y": 101,
+          "horizontal_speed": -24,
+          "player_state": 1,
+          "camera": 2816,
+          "side_timer": 0,
+          "warp_control": 4,
+          "world_index": 0,
+          "level_index": 1
+        }
+      ]
+    }
+  }
+}

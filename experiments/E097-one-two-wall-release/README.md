@@ -106,3 +106,47 @@ python3 experiments/E097-one-two-wall-release/turn.py --seed straight --right-ho
 
 Each batch has 600 histories and both replay controls. Raw observations
 go to ignored `local/experiments/E097/turn-{roof,straight}-r{0,2}-001/`.
+
+The four turn batches completed 2,400 changed histories. Eighty-nine
+activate control 4 at camera X2816 by 3740. The earliest do it on
+3711, nine frames before R000 and two frames before the early E087 hop.
+The selected [early activation](candidates/early-warp-control.fm2) is
+still moving east at X2946.25 on that update. The earlier activation
+puts Mario beyond the middle pipe before he can turn back onto it.
+
+The [closest grounded return](candidates/closest-return.fm2) approaches
+from the straight-release prefix and uses the frame-3708 three-update
+turn jump. On 3734 Mario is at X2938.8125/Y128 moving left at raw speed
+20. Even if he could move left at 2.5 pixels on all remaining 24 updates,
+he would still be 17.875 pixels east of the World 4 mouth at 3758.
+No observed grounded return passes that screen, so no Down-entry
+continuation was run. The experiment does not measure an earlier playable
+4-1 frame or a new full-run time.
+
+All four selected movies replayed from power-on in pinned FCEUX 2.8.0.
+The release and roof motion match the native observations. The warp-room
+replays confirm the 3711 mapping change and the 3734 grounded return.
+See [selected frames and hashes](evidence.json). The full traces and emulator
+logs are in the ignored replay directories named in that file.
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy python3 experiments/E017-acceleration-physics/physics/trace.py --movie experiments/E097-one-two-wall-release/candidates/straight-release.fm2 --out local/experiments/E097/fceux-release-001 --start 3585 --end 3662
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy python3 experiments/E017-acceleration-physics/physics/trace.py --movie experiments/E097-one-two-wall-release/candidates/roof-approach.fm2 --out local/experiments/E097/fceux-roof-001 --start 3585 --end 3662
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 experiments/E097-one-two-wall-release/replay_turn.py early-warp-control --attempt 2
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 experiments/E097-one-two-wall-release/replay_turn.py closest-return
+```
+
+The early activation still needs Mario to reach too far east. At the
+middle pipe he can be grounded only through X2940.9375. To reach camera
+X2816 on the pipe, his integer X needs to be within 124 pixels of the
+camera. R000's warp approach has separation 128 and the selected E097
+roof approaches carry separation 130. Reducing that separation before
+the roof departure would test a grounded turn. The current work tested
+earlier scroll expiry and its launches, with the existing wall approach.
+
+One untested separation control turns Right+B off after 3587 and reapplies
+it on 3591, 3593, 3596, 3598 and 3600–3601, then holds it from 3602. The
+movement calculation predicts positive raw speed through the remaining side
+timer and X2688.0625/camera X2564 on 3601. It also predicts a 12–13-frame
+runway delay. This could isolate the grounded warp activation while a
+competitive route would still need to avoid most of that delay.
