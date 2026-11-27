@@ -159,3 +159,17 @@ parent controls. Pin any early entry from power-on.
 ```sh
 python3 experiments/E122-four-two-facing-clip-exit/phase.py
 ```
+
+The modeled sweep covers 33,387,490 ground transitions and
+finds no qualifying entry. Repeat the 32 coast phases from the
+pinned 7150 observation at X1329.875/Y128, still in the air and
+descending at raw vertical speed 4. The 7151 update uses air
+horizontal physics, then the feet meet the same flat floor.
+Vary its input and the first grounded update 7152 before the
+same 7161 entry deadline. Keep the per-phase search and native
+replay limits above. Check any modeled landing and pipe entry
+in original-start playback.
+
+```sh
+python3 experiments/E122-four-two-facing-clip-exit/phase.py --landing
+```

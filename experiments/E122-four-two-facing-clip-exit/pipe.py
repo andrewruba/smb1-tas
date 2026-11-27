@@ -40,14 +40,17 @@ def initial():
     return ram, report["trace_sha256"]
 
 
-def model(ram, trace_sha):
-    classes = {(input_class(raw, True, True), bool(raw & 4 and not raw & 3)): raw for raw in RAW_MASKS}
+def model(ram, trace_sha, *, branch=BRANCH):
+    assert ram[0x1D] == 0 or branch == 7150 and ram[0x1D] == 1
+    classes = {ground: {(input_class(raw, ground, ground), bool(raw & 4 and not raw & 3)): raw
+                        for raw in RAW_MASKS} for ground in (False, True)}
     nodes = {(ram_state(ram), position(ram), camera(ram)): b""}
     frames, witnesses, transitions = [], [], 0
-    for frame in range(BRANCH + 1, LAST_DOWN + 1):
+    for frame in range(branch + 1, LAST_DOWN + 1):
         continuation, hits = {}, {}
+        ground = frame != 7151
         for (state, xpos, camera_x), pads in nodes.items():
-            for (args, down), raw in classes.items():
+            for (args, down), raw in classes[ground].items():
                 after = advance(state, args)
                 moved = xpos + after[0]
                 scroll = max(0, moved // 16 - xpos // 16)
@@ -70,21 +73,21 @@ def model(ram, trace_sha):
     return dict(source_trace_sha256=trace_sha, transitions=transitions, frames=frames, witnesses=witnesses)
 
 
-def config(witnesses):
+def config(witnesses, *, branch=BRANCH):
     trials = []
     for index, witness in enumerate(witnesses):
-        edits = dict(enumerate(witness["pads"], start=BRANCH + 1))
+        edits = dict(enumerate(witness["pads"], start=branch + 1))
         edits.update(dict.fromkeys(range(witness["frame"] + 1, 7166), B))
         trials.append(dict(id=f'entry-{witness["frame"]}-{index:02d}', edits=spans(edits)))
     latch = {**ROOM, "0x000e": 3, "0x0750": 47, "0x0751": 0, "0x06ff": 0}
     warp = {**ROOM, "0x074e": 1, "0x0750": 47, "0x0751": 0, "0x006d": 0, "0x0086": 24, "0x00ce": 176}
     gates = (("zero-scroll-latch", 7159, 7165, latch), ("warp-ready", 7234, END, warp))
-    return dict(schema_version=2, branch_frame=BRANCH, end_frame=END, trials=trials,
+    return dict(schema_version=2, branch_frame=branch, end_frame=END, trials=trials,
                 milestones=[dict(id=name, kind="diagnostic", start_frame=first, end_frame=last, when=when)
                             for name, first, last, when in gates], references={}, continuations=[],
-                trace_windows=[dict(start_frame=7152, end_frame=7211), dict(start_frame=7234, end_frame=7240)],
+                trace_windows=[dict(start_frame=branch, end_frame=7211), dict(start_frame=7234, end_frame=7240)],
                 limits=dict(max_episodes=len(trials) + 1,
-                            max_emulated_frames=BRANCH + (len(trials) + 2) * (END - BRANCH)))
+                            max_emulated_frames=branch + (len(trials) + 2) * (END - branch)))
 
 
 def main():
