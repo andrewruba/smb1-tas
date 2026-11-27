@@ -77,3 +77,42 @@ python3 scripts/try_inputs_v3.py --config local/experiments/E075/generated/trans
   --movie experiments/E075-one-two-upper-lift/candidates/high-bricks.fm2 \
   --out local/experiments/E075/transfer-001
 ```
+
+The upper lift transfer completed all 622 logical episodes and its restored
+control. The milestone masked the slot's contact value as 0. Pinned code stores
+the supporting slot index, which is 1 here. The unfiltered full-RAM trace
+shows 356 histories with contact value 1, live lift slot1, grounded Mario,
+zero vertical speed, and a 32-pixel separation above the lift. The selected
+[upper-lift route](candidates/upper-lift.fm2) first meets those conditions on
+3486 at X2465.4375/Y40/raw40. It remains on the lift through at least 3505
+(X2512.9375/Y23/raw40). Its X matches R000 on these frames. At 3491 it is
+128 pixels above R000, which rides the other lift member at Y164.
+
+## Roof jump and upper-lift run-off
+
+Use the upper-lift movie through 3486. There are 154 jumps from this ride:
+takeoff 3487–3508, each with an A hold of 8, 12, 16, 20, 24, 28, or 32 frames.
+The run-off uses uninterrupted Right+B after that prefix. Every trial uses
+Right+B through 3595 outside its selected A hold. The run-off is a deliberate
+continuation and differs from the inherited parent after 3510. Budget 20,599
+native updates for 155 changed histories and two controls. Observe the first
+roof support, X2688 crossing, any grounded X2560–2655/Y128 support after the
+run-off, and horizontal speed or collision at the exit wall.
+
+Loaded row32 continues through X2991. On the full-speed line, the first
+ordinary run-off with neither foot on that roof is at X≥2989, no earlier than
+3696. Grant instantaneous walking-cap left speed from the next update and
+vertical fall of 4.5 pixels per frame. Even granting immediate running speed
+once any pipe could support Mario at Y128, the remaining 62 updates by 3758
+move left at most 29 × 1.5 + 33 × 2.5 = 126 pixels. The World 4 pipe needs
+X≤2860.9375 with both foot probes inside its mouth. This bound is conditional
+on an ordinary rightward run-off and subsequent airborne reversal. A separate
+earlier drop, a changed collision interaction, or a faster low route could
+change the gate.
+
+```sh
+python3 experiments/E075-one-two-upper-lift/departure.py
+python3 scripts/try_inputs_v3.py --config local/experiments/E075/generated/departure.json \
+  --movie experiments/E075-one-two-upper-lift/candidates/upper-lift.fm2 \
+  --out local/experiments/E075/departure-001
+```
