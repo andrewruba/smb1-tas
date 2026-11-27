@@ -50,4 +50,43 @@ QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy python3 experiments/E085-eight-f
 
 ## Results
 
-Pending the original-start comparisons.
+All three original-start replays reached the internal axe. The newer
+walkathon saves both frames **before the pipe latches**. The first
+three vertical transitions each take 170 frames from latch to next playable
+room in all three movies.
+
+| Room | R000 control to latch | Older walkathon | Newer walkathon |
+| --- | ---: | ---: | ---: |
+| First | 524 | 875 | 874 |
+| Second | 267 | 421 | 420 |
+| Fish | 195 | 302 | 302 |
+| Water | 696 | 696 | 696 |
+
+In the first room both walkathon movies use a slower crossing and shoreline
+recovery. By the same relative frame 820 the newer movie is 1.5625 pixels
+ahead. Its first-room latch is on 21868, one frame earlier relative to room
+entry. E076's direct shore jump already preserves R000's uninterrupted
+running line to the first pipe and avoids that shoreline recovery.
+
+In the second room both walkathon movies ground on the raised wall at Y112,
+16 pixels lower on screen than R000's Y96 wall foothold. Both begin the
+rebound at relative frame393. On the next two frames the newer movie holds
+A+Left. It reaches X2417.5625/Y93 at relative397 and retains rightward
+acceleration through Y89 at relative398. The older movie checks the wall
+from farther right, moves back from X2418.875 to X2418.1875 and ends that frame
+at raw speed0. The newer movie then reaches X2437.0625/Y64 on relative420
+and accepts Down; the old movie's X2434.6875/Y64 needs the next frame.
+This identifies a distinct wall-support height to evaluate against R000's
+deadline. The unmodified donor approach itself reaches the fish room
+153 elapsed frames later than R000.
+
+In 8-2 the newer donor's published Bill-assisted crossing reaches X2500
+18 frames earlier than the older walkathon at matched room time, despite
+being six late at X2450. Its playable 8-3 is 21 elapsed frames earlier.
+R000 is already at X2501.4375 on elapsed1005, compared with elapsed1734
+for the newer walkathon. This diagnostic establishes the route difference
+and its walkathon payoff.
+
+`python3 experiments/E085-eight-four-walkathon-pipes/catalog.py` reproduces
+the [compact evidence](evidence.json). The runs add zero changed-input
+histories and no R000-category timing gain.
