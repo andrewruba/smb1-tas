@@ -64,3 +64,43 @@ python3 experiments/E092-eight-four-short-turn-hop/pivot.py --check
 python3 experiments/E092-eight-four-short-turn-hop/pivot.py e066
 python3 experiments/E092-eight-four-short-turn-hop/pivot.py e039
 ```
+
+## Carry the measured lead onto the water pipe
+
+All 704 first-pivot histories completed. The best E066 one-update
+hop completes its leftward landing on 16532, X3437.3125/Y128 with
+raw speed −24 and facing 3. Left+B on 16533 yields raw −26 at
+X3435.6875/Y128. R000 is at X3441.625 at the same raw speed on that
+frame. Moving the next jump onto the saved 5.9375-pixel lead could
+hit the east side before Mario's left side probe clears the pipe top.
+The verified side probe is X+2/Y+24. At integer X≤3421 that probe
+can contact the top row when its Y is 112 or greater. Releasing Left
+or applying a short Right+B brake during the ascent may fit that
+clearance while still leaving enough leftward position for Down.
+
+Continue from five exact exports in the [return generator](pipe.py).
+Use the earliest E066 landing on 16532, three other E066 positions or
+facings on 16533, and the distinct E039 landing on 16533. Try a fresh
+jump on every later update through 16536. Use Left+B on preceding
+grounded updates and either keep it or replace the one just before
+takeoff with Right when the branch allows. Hold A 3–7 updates. From
+the new takeoff, try no steering change, neutral steering for the
+first 1, 3 or 5 updates, or Right+B for the first 1–4 updates.
+Apply Left+B afterward, preserving the chosen A hold. Use Down
+alone on 16548–16550. All remaining rows, the second controller and
+the reset history are inherited from the exact export. The five
+batches contain 1,080 changed histories and allow at most 298,766
+native updates including their prefixes and controls.
+
+Score the actual water pipe latch, playable water and the movement
+on frames 16544–16550. This is a bounded test of the faster turnaround,
+its ascent around the east wall, and its conversion into an earlier
+transition. For a timed gain, retime the inherited water and final
+room inputs against the measured playable-water split, then replay
+through the displayed axe and ending from power-on in pinned FCEUX.
+
+```sh
+for seed in early facing-right facing-both later-brake e039; do
+  python3 experiments/E092-eight-four-short-turn-hop/pipe.py "$seed"
+done
+```
