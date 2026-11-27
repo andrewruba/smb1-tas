@@ -1,0 +1,1176 @@
+{
+  "schema_version": 1,
+  "experiment": "E062",
+  "audit": "other-level terrain prerequisites",
+  "parent": "R000",
+  "new_input_histories": 0,
+  "new_emulator_runs": 0,
+  "frame_convention": "Existing E025 and E060 samples after the numbered original-start R000 input update. No altered trajectory is observed here.",
+  "inputs_sha256": {
+    "movies/reference/happylee-smb-warps-1715M.fm2": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+    "local/experiments/E025/fresh-r000-001/validation.json": "c1640dd1167cf3b9618a069221c5e461d2d3c123d053abb819388dca00aa861c",
+    "local/experiments/E025/fresh-r000-001/trace.csv": "558082d7de5a2e64159893bd3df96615c9a5f66593e85c964a45489f894a919c",
+    "local/experiments/E025/fresh-r000-001/columns.csv": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/levels/enemies.asm": "6757f4541c62467555302e26135faad42ef2ecc4ae6a267b29ad20c52615efe2",
+    "local/experiments/E060/r000-001/run.json": "e689b80bf7e021690864539841740525ea3c05b7ab5be531f42e46c73b90c57f",
+    "local/experiments/E060/r000-001/trace.csv": "a57a4de9180de4685d006811b6ae574e342d5af58f3cc345f82fb26f5156107f"
+  },
+  "observations": {
+    "baseline_after_frame_states": [
+      {
+        "frame": 5131,
+        "visit": 7,
+        "world": 3,
+        "level": 0,
+        "mode": 1,
+        "task": 3,
+        "engine": 8,
+        "state": 0,
+        "x_page": 11,
+        "x": 57,
+        "x_sub": 16,
+        "speed": 40,
+        "force": 36,
+        "y": 176,
+        "y_high": 1,
+        "y_speed": 0,
+        "y_force": 0,
+        "facing": 2,
+        "collision": 255,
+        "side_timer": 0,
+        "player_size": 1,
+        "player_status": 0,
+        "saved_pad": 0,
+        "world_x": 2873.0625,
+        "active_enemy_slots_0_to_4": [
+          {
+            "slot": 1,
+            "id": 17,
+            "x": 2935,
+            "y": 40
+          }
+        ]
+      },
+      {
+        "frame": 5132,
+        "visit": 7,
+        "world": 3,
+        "level": 0,
+        "mode": 1,
+        "task": 3,
+        "engine": 8,
+        "state": 0,
+        "x_page": 11,
+        "x": 59,
+        "x_sub": 144,
+        "speed": 40,
+        "force": 236,
+        "y": 176,
+        "y_high": 1,
+        "y_speed": 0,
+        "y_force": 0,
+        "facing": 1,
+        "collision": 255,
+        "side_timer": 0,
+        "player_size": 1,
+        "player_status": 0,
+        "saved_pad": 65,
+        "world_x": 2875.5625,
+        "active_enemy_slots_0_to_4": [
+          {
+            "slot": 1,
+            "id": 17,
+            "x": 2938,
+            "y": 40
+          }
+        ]
+      },
+      {
+        "frame": 5133,
+        "visit": 7,
+        "world": 3,
+        "level": 0,
+        "mode": 1,
+        "task": 3,
+        "engine": 8,
+        "state": 1,
+        "x_page": 11,
+        "x": 62,
+        "x_sub": 16,
+        "speed": 40,
+        "force": 236,
+        "y": 171,
+        "y_high": 1,
+        "y_speed": 251,
+        "y_force": 40,
+        "facing": 1,
+        "collision": 255,
+        "side_timer": 0,
+        "player_size": 1,
+        "player_status": 0,
+        "saved_pad": 128,
+        "world_x": 2878.0625,
+        "active_enemy_slots_0_to_4": [
+          {
+            "slot": 1,
+            "id": 17,
+            "x": 2941,
+            "y": 40
+          }
+        ]
+      },
+      {
+        "frame": 10196,
+        "visit": 11,
+        "world": 7,
+        "level": 0,
+        "mode": 1,
+        "task": 3,
+        "engine": 8,
+        "state": 1,
+        "x_page": 22,
+        "x": 21,
+        "x_sub": 112,
+        "speed": 40,
+        "force": 44,
+        "y": 171,
+        "y_high": 1,
+        "y_speed": 251,
+        "y_force": 40,
+        "facing": 1,
+        "collision": 255,
+        "side_timer": 0,
+        "player_size": 1,
+        "player_status": 0,
+        "saved_pad": 128,
+        "world_x": 5653.4375,
+        "active_enemy_slots_0_to_4": [
+          {
+            "slot": 4,
+            "id": 0,
+            "x": 5469,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "frame": 10197,
+        "visit": 11,
+        "world": 7,
+        "level": 0,
+        "mode": 1,
+        "task": 3,
+        "engine": 8,
+        "state": 1,
+        "x_page": 22,
+        "x": 23,
+        "x_sub": 240,
+        "speed": 40,
+        "force": 44,
+        "y": 166,
+        "y_high": 1,
+        "y_speed": 251,
+        "y_force": 184,
+        "facing": 1,
+        "collision": 255,
+        "side_timer": 0,
+        "player_size": 1,
+        "player_status": 0,
+        "saved_pad": 0,
+        "world_x": 5655.9375,
+        "active_enemy_slots_0_to_4": []
+      },
+      {
+        "frame": 10215,
+        "visit": 11,
+        "world": 7,
+        "level": 0,
+        "mode": 1,
+        "task": 3,
+        "engine": 8,
+        "state": 0,
+        "x_page": 22,
+        "x": 68,
+        "x_sub": 240,
+        "speed": 40,
+        "force": 20,
+        "y": 144,
+        "y_high": 1,
+        "y_speed": 0,
+        "y_force": 0,
+        "facing": 1,
+        "collision": 255,
+        "side_timer": 0,
+        "player_size": 1,
+        "player_status": 0,
+        "saved_pad": 65,
+        "world_x": 5700.9375,
+        "active_enemy_slots_0_to_4": []
+      },
+      {
+        "frame": 10217,
+        "visit": 11,
+        "world": 7,
+        "level": 0,
+        "mode": 1,
+        "task": 3,
+        "engine": 8,
+        "state": 0,
+        "x_page": 22,
+        "x": 73,
+        "x_sub": 240,
+        "speed": 40,
+        "force": 40,
+        "y": 144,
+        "y_high": 1,
+        "y_speed": 0,
+        "y_force": 0,
+        "facing": 1,
+        "collision": 255,
+        "side_timer": 0,
+        "player_size": 1,
+        "player_status": 0,
+        "saved_pad": 0,
+        "world_x": 5705.9375,
+        "active_enemy_slots_0_to_4": []
+      },
+      {
+        "frame": 10218,
+        "visit": 11,
+        "world": 7,
+        "level": 0,
+        "mode": 1,
+        "task": 3,
+        "engine": 8,
+        "state": 0,
+        "x_page": 22,
+        "x": 76,
+        "x_sub": 96,
+        "speed": 39,
+        "force": 88,
+        "y": 144,
+        "y_high": 1,
+        "y_speed": 0,
+        "y_force": 0,
+        "facing": 1,
+        "collision": 255,
+        "side_timer": 0,
+        "player_size": 1,
+        "player_status": 0,
+        "saved_pad": 0,
+        "world_x": 5708.375,
+        "active_enemy_slots_0_to_4": []
+      },
+      {
+        "frame": 10219,
+        "visit": 11,
+        "world": 7,
+        "level": 0,
+        "mode": 1,
+        "task": 3,
+        "engine": 8,
+        "state": 1,
+        "x_page": 22,
+        "x": 78,
+        "x_sub": 208,
+        "speed": 39,
+        "force": 88,
+        "y": 139,
+        "y_high": 1,
+        "y_speed": 251,
+        "y_force": 40,
+        "facing": 1,
+        "collision": 255,
+        "side_timer": 0,
+        "player_size": 1,
+        "player_status": 0,
+        "saved_pad": 128,
+        "world_x": 5710.8125,
+        "active_enemy_slots_0_to_4": []
+      },
+      {
+        "frame": 10241,
+        "visit": 11,
+        "world": 7,
+        "level": 0,
+        "mode": 1,
+        "task": 3,
+        "engine": 8,
+        "state": 0,
+        "x_page": 22,
+        "x": 132,
+        "x_sub": 112,
+        "speed": 39,
+        "force": 88,
+        "y": 144,
+        "y_high": 1,
+        "y_speed": 0,
+        "y_force": 0,
+        "facing": 1,
+        "collision": 255,
+        "side_timer": 0,
+        "player_size": 1,
+        "player_status": 0,
+        "saved_pad": 0,
+        "world_x": 5764.4375,
+        "active_enemy_slots_0_to_4": []
+      }
+    ],
+    "frame_5132_extra_ram": {
+      "frame": 5132,
+      "fields": {
+        "moving_direction": {
+          "address": "0x0045",
+          "value": 1
+        },
+        "cached_absolute_speed": {
+          "address": "0x0700",
+          "value": 40
+        },
+        "vertical_force": {
+          "address": "0x0709",
+          "value": 144
+        },
+        "fall_force": {
+          "address": "0x070a",
+          "value": 144
+        },
+        "y_fraction": {
+          "address": "0x0416",
+          "value": 40
+        },
+        "y_move_force": {
+          "address": "0x0433",
+          "value": 0
+        },
+        "running_timer": {
+          "address": "0x0783",
+          "value": 10
+        }
+      }
+    },
+    "loaded_terrain": [
+      {
+        "visit": 4,
+        "level": "1-1",
+        "spans": [
+          {
+            "x_start": 2560,
+            "x_end": 2607,
+            "nonzero_tile_y": [
+              208,
+              224
+            ],
+            "column_count": 3,
+            "first_loaded_frame": 935,
+            "last_loaded_frame": 936,
+            "tile_vectors": [
+              "00000000000000000000005454"
+            ]
+          },
+          {
+            "x_start": 2608,
+            "x_end": 2639,
+            "nonzero_tile_y": [
+              176,
+              192,
+              208,
+              224
+            ],
+            "column_count": 2,
+            "first_loaded_frame": 936,
+            "last_loaded_frame": 937,
+            "tile_vectors": [
+              "00000000000000000012145454",
+              "00000000000000000013155454"
+            ]
+          },
+          {
+            "x_start": 2640,
+            "x_end": 2687,
+            "nonzero_tile_y": [
+              208,
+              224
+            ],
+            "column_count": 3,
+            "first_loaded_frame": 937,
+            "last_loaded_frame": 938,
+            "tile_vectors": [
+              "00000000000000000000005454"
+            ]
+          },
+          {
+            "x_start": 2688,
+            "x_end": 2751,
+            "nonzero_tile_y": [
+              144,
+              208,
+              224
+            ],
+            "column_count": 4,
+            "first_loaded_frame": 939,
+            "last_loaded_frame": 940,
+            "tile_vectors": [
+              "00000000000000510000005454",
+              "00000000000000c00000005454"
+            ]
+          },
+          {
+            "x_start": 2752,
+            "x_end": 2863,
+            "nonzero_tile_y": [
+              208,
+              224
+            ],
+            "column_count": 7,
+            "first_loaded_frame": 941,
+            "last_loaded_frame": 944,
+            "tile_vectors": [
+              "00000000000000000000005454"
+            ]
+          },
+          {
+            "x_start": 2864,
+            "x_end": 2895,
+            "nonzero_tile_y": [
+              176,
+              192,
+              208,
+              224
+            ],
+            "column_count": 2,
+            "first_loaded_frame": 944,
+            "last_loaded_frame": 945,
+            "tile_vectors": [
+              "00000000000000000012145454",
+              "00000000000000000013155454"
+            ]
+          },
+          {
+            "x_start": 2896,
+            "x_end": 2911,
+            "nonzero_tile_y": [
+              192,
+              208,
+              224
+            ],
+            "column_count": 1,
+            "first_loaded_frame": 945,
+            "last_loaded_frame": 945,
+            "tile_vectors": [
+              "00000000000000000000615454"
+            ]
+          },
+          {
+            "x_start": 2912,
+            "x_end": 2927,
+            "nonzero_tile_y": [
+              176,
+              192,
+              208,
+              224
+            ],
+            "column_count": 1,
+            "first_loaded_frame": 946,
+            "last_loaded_frame": 946,
+            "tile_vectors": [
+              "00000000000000000061615454"
+            ]
+          },
+          {
+            "x_start": 2928,
+            "x_end": 2943,
+            "nonzero_tile_y": [
+              160,
+              176,
+              192,
+              208,
+              224
+            ],
+            "column_count": 1,
+            "first_loaded_frame": 946,
+            "last_loaded_frame": 946,
+            "tile_vectors": [
+              "00000000000000006161615454"
+            ]
+          },
+          {
+            "x_start": 2944,
+            "x_end": 2959,
+            "nonzero_tile_y": [
+              144,
+              160,
+              176,
+              192,
+              208,
+              224
+            ],
+            "column_count": 1,
+            "first_loaded_frame": 1097,
+            "last_loaded_frame": 1097,
+            "tile_vectors": [
+              "00000000000000616161615454"
+            ]
+          },
+          {
+            "x_start": 2960,
+            "x_end": 2975,
+            "nonzero_tile_y": [
+              128,
+              144,
+              160,
+              176,
+              192,
+              208,
+              224
+            ],
+            "column_count": 1,
+            "first_loaded_frame": 1101,
+            "last_loaded_frame": 1101,
+            "tile_vectors": [
+              "00000000000061616161615454"
+            ]
+          },
+          {
+            "x_start": 2976,
+            "x_end": 2991,
+            "nonzero_tile_y": [
+              112,
+              128,
+              144,
+              160,
+              176,
+              192,
+              208,
+              224
+            ],
+            "column_count": 1,
+            "first_loaded_frame": 1113,
+            "last_loaded_frame": 1113,
+            "tile_vectors": [
+              "00000000006161616161615454"
+            ]
+          },
+          {
+            "x_start": 2992,
+            "x_end": 3007,
+            "nonzero_tile_y": [
+              96,
+              112,
+              128,
+              144,
+              160,
+              176,
+              192,
+              208,
+              224
+            ],
+            "column_count": 1,
+            "first_loaded_frame": 1117,
+            "last_loaded_frame": 1117,
+            "tile_vectors": [
+              "00000000616161616161615454"
+            ]
+          },
+          {
+            "x_start": 3008,
+            "x_end": 3039,
+            "nonzero_tile_y": [
+              80,
+              96,
+              112,
+              128,
+              144,
+              160,
+              176,
+              192,
+              208,
+              224
+            ],
+            "column_count": 2,
+            "first_loaded_frame": 1126,
+            "last_loaded_frame": 1130,
+            "tile_vectors": [
+              "00000061616161616161615454"
+            ]
+          },
+          {
+            "x_start": 3040,
+            "x_end": 3167,
+            "nonzero_tile_y": [
+              208,
+              224
+            ],
+            "column_count": 8,
+            "first_loaded_frame": 1139,
+            "last_loaded_frame": 1182,
+            "tile_vectors": [
+              "00000000000000000000005454"
+            ]
+          }
+        ]
+      },
+      {
+        "visit": 7,
+        "level": "4-1",
+        "spans": [
+          {
+            "x_start": 2784,
+            "x_end": 2831,
+            "nonzero_tile_y": [],
+            "column_count": 3,
+            "first_loaded_frame": 5000,
+            "last_loaded_frame": 5013,
+            "tile_vectors": [
+              "00000000000000000000000000"
+            ]
+          },
+          {
+            "x_start": 2832,
+            "x_end": 2879,
+            "nonzero_tile_y": [
+              208,
+              224
+            ],
+            "column_count": 3,
+            "first_loaded_frame": 5017,
+            "last_loaded_frame": 5029,
+            "tile_vectors": [
+              "00000000000000000000005454"
+            ]
+          },
+          {
+            "x_start": 2880,
+            "x_end": 2911,
+            "nonzero_tile_y": [],
+            "column_count": 2,
+            "first_loaded_frame": 5038,
+            "last_loaded_frame": 5042,
+            "tile_vectors": [
+              "00000000000000000000000000"
+            ]
+          },
+          {
+            "x_start": 2912,
+            "x_end": 3023,
+            "nonzero_tile_y": [
+              208,
+              224
+            ],
+            "column_count": 7,
+            "first_loaded_frame": 5051,
+            "last_loaded_frame": 5089,
+            "tile_vectors": [
+              "00000000000000000000005454"
+            ]
+          },
+          {
+            "x_start": 3024,
+            "x_end": 3039,
+            "nonzero_tile_y": [
+              160,
+              176,
+              192,
+              208,
+              224
+            ],
+            "column_count": 1,
+            "first_loaded_frame": 5093,
+            "last_loaded_frame": 5093,
+            "tile_vectors": [
+              "00000000000000006161615454"
+            ]
+          },
+          {
+            "x_start": 3040,
+            "x_end": 3071,
+            "nonzero_tile_y": [],
+            "column_count": 2,
+            "first_loaded_frame": 5102,
+            "last_loaded_frame": 5106,
+            "tile_vectors": [
+              "00000000000000000000000000"
+            ]
+          },
+          {
+            "x_start": 3072,
+            "x_end": 3327,
+            "nonzero_tile_y": [
+              208,
+              224
+            ],
+            "column_count": 16,
+            "first_loaded_frame": 5115,
+            "last_loaded_frame": 5209,
+            "tile_vectors": [
+              "00000000000000000000005454"
+            ]
+          },
+          {
+            "x_start": 3328,
+            "x_end": 3343,
+            "nonzero_tile_y": [
+              192,
+              208,
+              224
+            ],
+            "column_count": 1,
+            "first_loaded_frame": 5217,
+            "last_loaded_frame": 5217,
+            "tile_vectors": [
+              "00000000000000000000615454"
+            ]
+          },
+          {
+            "x_start": 3344,
+            "x_end": 3359,
+            "nonzero_tile_y": [
+              176,
+              192,
+              208,
+              224
+            ],
+            "column_count": 1,
+            "first_loaded_frame": 5221,
+            "last_loaded_frame": 5221,
+            "tile_vectors": [
+              "00000000000000000061615454"
+            ]
+          },
+          {
+            "x_start": 3360,
+            "x_end": 3375,
+            "nonzero_tile_y": [
+              160,
+              176,
+              192,
+              208,
+              224
+            ],
+            "column_count": 1,
+            "first_loaded_frame": 5230,
+            "last_loaded_frame": 5230,
+            "tile_vectors": [
+              "00000000000000006161615454"
+            ]
+          },
+          {
+            "x_start": 3376,
+            "x_end": 3391,
+            "nonzero_tile_y": [
+              144,
+              160,
+              176,
+              192,
+              208,
+              224
+            ],
+            "column_count": 1,
+            "first_loaded_frame": 5234,
+            "last_loaded_frame": 5234,
+            "tile_vectors": [
+              "00000000000000616161615454"
+            ]
+          },
+          {
+            "x_start": 3392,
+            "x_end": 3407,
+            "nonzero_tile_y": [
+              128,
+              144,
+              160,
+              176,
+              192,
+              208,
+              224
+            ],
+            "column_count": 1,
+            "first_loaded_frame": 5243,
+            "last_loaded_frame": 5243,
+            "tile_vectors": [
+              "00000000000061616161615454"
+            ]
+          },
+          {
+            "x_start": 3408,
+            "x_end": 3423,
+            "nonzero_tile_y": [
+              112,
+              128,
+              144,
+              160,
+              176,
+              192,
+              208,
+              224
+            ],
+            "column_count": 1,
+            "first_loaded_frame": 5247,
+            "last_loaded_frame": 5247,
+            "tile_vectors": [
+              "00000000006161616161615454"
+            ]
+          },
+          {
+            "x_start": 3424,
+            "x_end": 3439,
+            "nonzero_tile_y": [
+              96,
+              112,
+              128,
+              144,
+              160,
+              176,
+              192,
+              208,
+              224
+            ],
+            "column_count": 1,
+            "first_loaded_frame": 5256,
+            "last_loaded_frame": 5256,
+            "tile_vectors": [
+              "00000000616161616161615454"
+            ]
+          },
+          {
+            "x_start": 3440,
+            "x_end": 3471,
+            "nonzero_tile_y": [
+              80,
+              96,
+              112,
+              128,
+              144,
+              160,
+              176,
+              192,
+              208,
+              224
+            ],
+            "column_count": 2,
+            "first_loaded_frame": 5260,
+            "last_loaded_frame": 5269,
+            "tile_vectors": [
+              "00000061616161616161615454"
+            ]
+          },
+          {
+            "x_start": 3472,
+            "x_end": 3519,
+            "nonzero_tile_y": [
+              208,
+              224
+            ],
+            "column_count": 3,
+            "first_loaded_frame": 5273,
+            "last_loaded_frame": 5285,
+            "tile_vectors": [
+              "00000000000000000000005454"
+            ]
+          },
+          {
+            "x_start": 3520,
+            "x_end": 3535,
+            "nonzero_tile_y": [
+              144,
+              208,
+              224
+            ],
+            "column_count": 1,
+            "first_loaded_frame": 5294,
+            "last_loaded_frame": 5294,
+            "tile_vectors": [
+              "00000000000000580000005454"
+            ]
+          },
+          {
+            "x_start": 3536,
+            "x_end": 3599,
+            "nonzero_tile_y": [
+              208,
+              224
+            ],
+            "column_count": 4,
+            "first_loaded_frame": 5298,
+            "last_loaded_frame": 5320,
+            "tile_vectors": [
+              "00000000000000000000005454"
+            ]
+          }
+        ]
+      },
+      {
+        "visit": 11,
+        "level": "8-1",
+        "spans": [
+          {
+            "x_start": 5504,
+            "x_end": 5535,
+            "nonzero_tile_y": [
+              160,
+              176,
+              192,
+              208,
+              224
+            ],
+            "column_count": 2,
+            "first_loaded_frame": 10041,
+            "last_loaded_frame": 10045,
+            "tile_vectors": [
+              "00000000000000001214145454",
+              "00000000000000001315155454"
+            ]
+          },
+          {
+            "x_start": 5536,
+            "x_end": 5679,
+            "nonzero_tile_y": [
+              208,
+              224
+            ],
+            "column_count": 9,
+            "first_loaded_frame": 10054,
+            "last_loaded_frame": 10105,
+            "tile_vectors": [
+              "00000000000000000000005454"
+            ]
+          },
+          {
+            "x_start": 5680,
+            "x_end": 5711,
+            "nonzero_tile_y": [
+              176,
+              192,
+              208,
+              224
+            ],
+            "column_count": 2,
+            "first_loaded_frame": 10109,
+            "last_loaded_frame": 10118,
+            "tile_vectors": [
+              "00000000000000000012145454",
+              "00000000000000000013155454"
+            ]
+          },
+          {
+            "x_start": 5712,
+            "x_end": 5743,
+            "nonzero_tile_y": [
+              208,
+              224
+            ],
+            "column_count": 2,
+            "first_loaded_frame": 10122,
+            "last_loaded_frame": 10130,
+            "tile_vectors": [
+              "00000000000000000000005454"
+            ]
+          },
+          {
+            "x_start": 5744,
+            "x_end": 5759,
+            "nonzero_tile_y": [],
+            "column_count": 1,
+            "first_loaded_frame": 10134,
+            "last_loaded_frame": 10134,
+            "tile_vectors": [
+              "00000000000000000000000000"
+            ]
+          },
+          {
+            "x_start": 5760,
+            "x_end": 5775,
+            "nonzero_tile_y": [
+              176,
+              192,
+              208,
+              224
+            ],
+            "column_count": 1,
+            "first_loaded_frame": 10143,
+            "last_loaded_frame": 10143,
+            "tile_vectors": [
+              "00000000000000000061615454"
+            ]
+          },
+          {
+            "x_start": 5776,
+            "x_end": 5791,
+            "nonzero_tile_y": [],
+            "column_count": 1,
+            "first_loaded_frame": 10147,
+            "last_loaded_frame": 10147,
+            "tile_vectors": [
+              "00000000000000000000000000"
+            ]
+          },
+          {
+            "x_start": 5792,
+            "x_end": 5807,
+            "nonzero_tile_y": [
+              144,
+              160,
+              176,
+              192,
+              208,
+              224
+            ],
+            "column_count": 1,
+            "first_loaded_frame": 10156,
+            "last_loaded_frame": 10156,
+            "tile_vectors": [
+              "00000000000000616161615454"
+            ]
+          },
+          {
+            "x_start": 5808,
+            "x_end": 5823,
+            "nonzero_tile_y": [],
+            "column_count": 1,
+            "first_loaded_frame": 10160,
+            "last_loaded_frame": 10160,
+            "tile_vectors": [
+              "00000000000000000000000000"
+            ]
+          },
+          {
+            "x_start": 5824,
+            "x_end": 5839,
+            "nonzero_tile_y": [
+              112,
+              128,
+              144,
+              160,
+              176,
+              192,
+              208,
+              224
+            ],
+            "column_count": 1,
+            "first_loaded_frame": 10169,
+            "last_loaded_frame": 10169,
+            "tile_vectors": [
+              "00000000006161616161615454"
+            ]
+          },
+          {
+            "x_start": 5840,
+            "x_end": 5855,
+            "nonzero_tile_y": [],
+            "column_count": 1,
+            "first_loaded_frame": 10173,
+            "last_loaded_frame": 10173,
+            "tile_vectors": [
+              "00000000000000000000000000"
+            ]
+          },
+          {
+            "x_start": 5856,
+            "x_end": 5887,
+            "nonzero_tile_y": [
+              80,
+              96,
+              112,
+              128,
+              144,
+              160,
+              176,
+              192,
+              208,
+              224
+            ],
+            "column_count": 2,
+            "first_loaded_frame": 10182,
+            "last_loaded_frame": 10186,
+            "tile_vectors": [
+              "00000061616161616161615454"
+            ]
+          },
+          {
+            "x_start": 5888,
+            "x_end": 6015,
+            "nonzero_tile_y": [
+              208,
+              224
+            ],
+            "column_count": 8,
+            "first_loaded_frame": 10194,
+            "last_loaded_frame": 10237,
+            "tile_vectors": [
+              "00000000000000000000005454"
+            ]
+          }
+        ]
+      }
+    ],
+    "source_derived_geometry": {
+      "small_player_probes": [
+        {
+          "probe": "head",
+          "x": 8,
+          "y": 18
+        },
+        {
+          "probe": "left_foot",
+          "x": 3,
+          "y": 32
+        },
+        {
+          "probe": "right_foot",
+          "x": 12,
+          "y": 32
+        },
+        {
+          "probe": "left_side",
+          "x": 2,
+          "y": 24
+        },
+        {
+          "probe": "right_side",
+          "x": 13,
+          "y": 24
+        }
+      ],
+      "thresholds": [
+        {
+          "level": "4-1",
+          "terrain_left_edge": 2912,
+          "right_side_first_overlap_x": 2899,
+          "right_foot_first_overlap_x": 2900,
+          "head_first_overlap_x": 2904,
+          "left_side_first_overlap_x": 2910,
+          "last_floor_lost_at_x": 2877,
+          "distance_from_lost_floor_to_right_foot": 23
+        },
+        {
+          "level": "8-1",
+          "terrain_left_edge": 5760,
+          "right_side_first_overlap_x": 5747,
+          "right_foot_first_overlap_x": 5748,
+          "head_first_overlap_x": 5752,
+          "left_side_first_overlap_x": 5758,
+          "last_floor_lost_at_x": 5741,
+          "distance_from_lost_floor_to_right_foot": 7
+        }
+      ]
+    }
+  },
+  "source_interpretation": {
+    "status": "Static source reasoning, not controller-reachability or emulator proof.",
+    "anchors": {
+      "moving_direction_before_background_collision": "prg.asm:4399-4408",
+      "fresh_jump_and_forces": "prg.asm:4858-4871,4910-4987",
+      "head_and_foot_collision": "prg.asm:11145-11233",
+      "side_and_foot_ejection": "prg.asm:11547-11589",
+      "small_player_probe_tables": "prg.asm:12295-12359",
+      "enemy_side_reflection": "prg.asm:11845-11892",
+      "last_eight_one_enemy_records": "levels/enemies.asm:158-166"
+    },
+    "four_one": "The right side of the 2880-2911 pit is ordinary floor with no solid row192. A hypothetical grounded Y192 contact has no ceiling at the first low-cache jump update Y188; the small head probe samples row192. The actual isolated column at3024 has that ceiling but has a pit only to its right, requiring a different approach.",
+    "eight_one": "The first broken step has a row192 ceiling, but an altered history must supply a low contact, retain right-foot overlap atX5748, and reach head overlap atX5752. The recorded approach instead jumps at10219 and lands atY144 on10241. No low-contact policy is demonstrated.",
+    "direction_constraint": "Before background collision, nonzero horizontal speed rewrites moving direction from its sign. Positive raw speed with MovingDir2 is not an independent ordinary controller contact state; zero speed can preserve MovingDir2.",
+    "enemy_constraint": "No baseline enemy slots0-4 remain active at10217. The final ground-Koopa group is upstream of both pipes. Source side reflection and the absence of local bump blocks do not provide ordinary walking/kicking transport across the second pipe."
+  },
+  "decision": "No gameplay grid justified by this terrain audit alone. Do not treat proposed no-jump falls, transient Y192 support, or untested controlled pipe bonks as observed candidates."
+}

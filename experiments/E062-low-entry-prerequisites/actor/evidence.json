@@ -1,0 +1,681 @@
+{
+  "scope": "Retained FCEUX traces and source arithmetic only; no new input history, replay, or timing gain.",
+  "pins_sha256": {
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "experiments/E015-bill-route-rebuild/double-stomp/candidates/slot0-completed.fm2": "9c742106b2cc283b8870dfc6af09e759819b25697f7a2ca4f8e20cbc7fd3590c",
+    "movies/reference/happylee-smb-warps-1715M.fm2": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+    "experiments/E015-bill-route-rebuild/milestones/slot0-completion-validation.json": "79bba871f91990923fc15df3e8464d9cc5d80e8306c905c978088b005bdbf0b4",
+    "local/experiments/E015/fceux-slot0-completed-001/trace.csv": "205674db53dbfb200d6a39986281529a27f00c57a2f849ea3d716f861b709894",
+    "local/experiments/E015/fceux-slot0-completed-001/validation.json": "f34af726a71d4304a426e86a8a9ff98570372cb6abb270b0098e4443660dd2b1",
+    "local/experiments/E015/fceux-slot0-completed-001/complete.txt": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+    "local/experiments/E025/fresh-r000-001/trace.csv": "558082d7de5a2e64159893bd3df96615c9a5f66593e85c964a45489f894a919c",
+    "local/experiments/E025/fresh-r000-001/columns.csv": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "local/experiments/E025/fresh-r000-001/validation.json": "c1640dd1167cf3b9618a069221c5e461d2d3c123d053abb819388dca00aa861c",
+    "local/experiments/E025/fresh-r000-001/complete.txt": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+    "experiments/E013-bill-direction/inspect_fceux.lua": "6983452f551ac614f20510240b74e9dc05b4ef6d7e47aa124beea4d2cd59480b",
+    "experiments/E025-next-route-tests/fresh/observe.lua": "a2737447e0f447ab8d0b37b94ef32732c8b48916f3e209e7013d446173be8024"
+  },
+  "provenance": {
+    "e015_movie": "experiments/E015-bill-route-rebuild/double-stomp/candidates/slot0-completed.fm2",
+    "e015_archive": "local/experiments/E015/fceux-slot0-completed-001",
+    "original_provisional_movie_name": "slot0-completed-ordinary.fm2",
+    "canonical_movie_is_same_bytes": true,
+    "e015_old_replay_8_3_ready": 13332,
+    "r000_archive": "local/experiments/E025/fresh-r000-001",
+    "frame_convention": "Existing CSV frame labels from the pinned after-frame observers; no new callback ownership calibration.",
+    "e015_limit": "Selected-byte trace omits enemy Y-high, vertical forces, stored boxes and collision bits; no full-RAM recontact proof is inferred."
+  },
+  "e015_selected_states": [
+    {
+      "trace_frame": 12292,
+      "world_index": 7,
+      "level_index": 1,
+      "engine": 8,
+      "mario": {
+        "x": 3209.875,
+        "y": 95,
+        "y_high": 1,
+        "state": 1,
+        "raw_vx": 40,
+        "signed_vx": 40
+      },
+      "enemy": {
+        "slot": 0,
+        "flag": 1,
+        "id": 14,
+        "state": 0,
+        "x_integer": 3217,
+        "y_low": 96,
+        "direction": 2,
+        "x_fraction": 0,
+        "x": 3217.0
+      }
+    },
+    {
+      "trace_frame": 12293,
+      "world_index": 7,
+      "level_index": 1,
+      "engine": 8,
+      "mario": {
+        "x": 3212.375,
+        "y": 96,
+        "y_high": 1,
+        "state": 1,
+        "raw_vx": 40,
+        "signed_vx": 40
+      },
+      "enemy": {
+        "slot": 0,
+        "flag": 1,
+        "id": 0,
+        "state": 0,
+        "x_integer": 3217,
+        "y_low": 96,
+        "direction": 1,
+        "x_fraction": 128,
+        "x": 3217.5
+      }
+    },
+    {
+      "trace_frame": 12308,
+      "world_index": 7,
+      "level_index": 1,
+      "engine": 8,
+      "mario": {
+        "x": 3249.1875,
+        "y": 96,
+        "y_high": 1,
+        "state": 0,
+        "raw_vx": 39,
+        "signed_vx": 39
+      },
+      "enemy": {
+        "slot": 0,
+        "flag": 1,
+        "id": 0,
+        "state": 1,
+        "x_integer": 3225,
+        "y_low": 121,
+        "direction": 1,
+        "x_fraction": 0,
+        "x": 3225.0
+      }
+    },
+    {
+      "trace_frame": 12324,
+      "world_index": 7,
+      "level_index": 1,
+      "engine": 8,
+      "mario": {
+        "x": 3269.8125,
+        "y": 120,
+        "y_high": 1,
+        "state": 2,
+        "raw_vx": 6,
+        "signed_vx": 6
+      },
+      "enemy": {
+        "slot": 0,
+        "flag": 1,
+        "id": 0,
+        "state": 1,
+        "x_integer": 3232,
+        "y_low": 172,
+        "direction": 1,
+        "x_fraction": 0,
+        "x": 3232.0
+      }
+    },
+    {
+      "trace_frame": 12330,
+      "world_index": 7,
+      "level_index": 1,
+      "engine": 8,
+      "mario": {
+        "x": 3270.1875,
+        "y": 144,
+        "y_high": 1,
+        "state": 2,
+        "raw_vx": 254,
+        "signed_vx": -2
+      },
+      "enemy": {
+        "slot": 0,
+        "flag": 1,
+        "id": 0,
+        "state": 1,
+        "x_integer": 3232,
+        "y_low": 192,
+        "direction": 1,
+        "x_fraction": 0,
+        "x": 3232.0
+      }
+    },
+    {
+      "trace_frame": 12331,
+      "world_index": 7,
+      "level_index": 1,
+      "engine": 8,
+      "mario": {
+        "x": 3269.9375,
+        "y": 148,
+        "y_high": 1,
+        "state": 2,
+        "raw_vx": 252,
+        "signed_vx": -4
+      },
+      "enemy": {
+        "slot": 0,
+        "flag": 1,
+        "id": 0,
+        "state": 1,
+        "x_integer": 3231,
+        "y_low": 195,
+        "direction": 2,
+        "x_fraction": 128,
+        "x": 3231.5
+      }
+    },
+    {
+      "trace_frame": 12332,
+      "world_index": 7,
+      "level_index": 1,
+      "engine": 8,
+      "mario": {
+        "x": 3269.625,
+        "y": 152,
+        "y_high": 1,
+        "state": 2,
+        "raw_vx": 251,
+        "signed_vx": -5
+      },
+      "enemy": {
+        "slot": 0,
+        "flag": 1,
+        "id": 0,
+        "state": 1,
+        "x_integer": 3231,
+        "y_low": 198,
+        "direction": 2,
+        "x_fraction": 0,
+        "x": 3231.0
+      }
+    },
+    {
+      "trace_frame": 12334,
+      "world_index": 7,
+      "level_index": 1,
+      "engine": 8,
+      "mario": {
+        "x": 3268.625,
+        "y": 160,
+        "y_high": 1,
+        "state": 2,
+        "raw_vx": 247,
+        "signed_vx": -9
+      },
+      "enemy": {
+        "slot": 0,
+        "flag": 1,
+        "id": 0,
+        "state": 1,
+        "x_integer": 3230,
+        "y_low": 205,
+        "direction": 2,
+        "x_fraction": 0,
+        "x": 3230.0
+      }
+    },
+    {
+      "trace_frame": 12338,
+      "world_index": 7,
+      "level_index": 1,
+      "engine": 8,
+      "mario": {
+        "x": 3265.5,
+        "y": 176,
+        "y_high": 1,
+        "state": 2,
+        "raw_vx": 241,
+        "signed_vx": -15
+      },
+      "enemy": {
+        "slot": 0,
+        "flag": 1,
+        "id": 0,
+        "state": 1,
+        "x_integer": 3228,
+        "y_low": 218,
+        "direction": 2,
+        "x_fraction": 0,
+        "x": 3228.0
+      }
+    },
+    {
+      "trace_frame": 12340,
+      "world_index": 7,
+      "level_index": 1,
+      "engine": 8,
+      "mario": {
+        "x": 3263.3125,
+        "y": 184,
+        "y_high": 1,
+        "state": 2,
+        "raw_vx": 238,
+        "signed_vx": -18
+      },
+      "enemy": {
+        "slot": 0,
+        "flag": 1,
+        "id": 0,
+        "state": 1,
+        "x_integer": 3227,
+        "y_low": 224,
+        "direction": 2,
+        "x_fraction": 0,
+        "x": 3227.0
+      }
+    }
+  ],
+  "r000_selected_states": [
+    {
+      "trace_frame": 12208,
+      "world_index": 7,
+      "level_index": 1,
+      "engine": 8,
+      "mario": {
+        "x": 3061.4375,
+        "y": 128,
+        "y_high": 1,
+        "state": 0,
+        "raw_vx": 40,
+        "signed_vx": 40
+      },
+      "enemy": {
+        "slot": 1,
+        "flag": 1,
+        "id": 14,
+        "state": 0,
+        "x_integer": 3248,
+        "y_low": 104,
+        "direction": 2,
+        "y_high": 1,
+        "raw_vx": 248
+      }
+    },
+    {
+      "trace_frame": 12243,
+      "world_index": 7,
+      "level_index": 1,
+      "engine": 8,
+      "mario": {
+        "x": 3148.9375,
+        "y": 176,
+        "y_high": 1,
+        "state": 0,
+        "raw_vx": 40,
+        "signed_vx": 40
+      },
+      "enemy": {
+        "slot": 1,
+        "flag": 1,
+        "id": 14,
+        "state": 0,
+        "x_integer": 3231,
+        "y_low": 62,
+        "direction": 2,
+        "y_high": 1,
+        "raw_vx": 248
+      }
+    },
+    {
+      "trace_frame": 12268,
+      "world_index": 7,
+      "level_index": 1,
+      "engine": 8,
+      "mario": {
+        "x": 3211.4375,
+        "y": 103,
+        "y_high": 1,
+        "state": 1,
+        "raw_vx": 40,
+        "signed_vx": 40
+      },
+      "enemy": {
+        "slot": 1,
+        "flag": 1,
+        "id": 14,
+        "state": 0,
+        "x_integer": 3218,
+        "y_low": 88,
+        "direction": 2,
+        "y_high": 1,
+        "raw_vx": 248
+      }
+    },
+    {
+      "trace_frame": 12272,
+      "world_index": 7,
+      "level_index": 1,
+      "engine": 8,
+      "mario": {
+        "x": 3221.4375,
+        "y": 100,
+        "y_high": 1,
+        "state": 1,
+        "raw_vx": 40,
+        "signed_vx": 40
+      },
+      "enemy": {
+        "slot": 1,
+        "flag": 1,
+        "id": 14,
+        "state": 0,
+        "x_integer": 3216,
+        "y_low": 99,
+        "direction": 2,
+        "y_high": 1,
+        "raw_vx": 248
+      }
+    },
+    {
+      "trace_frame": 12273,
+      "world_index": 7,
+      "level_index": 1,
+      "engine": 8,
+      "mario": {
+        "x": 3223.9375,
+        "y": 100,
+        "y_high": 1,
+        "state": 1,
+        "raw_vx": 40,
+        "signed_vx": 40
+      },
+      "enemy": {
+        "slot": 1,
+        "flag": 1,
+        "id": 0,
+        "state": 0,
+        "x_integer": 3216,
+        "y_low": 99,
+        "direction": 2,
+        "y_high": 1,
+        "raw_vx": 248
+      }
+    }
+  ],
+  "retained_deep_actor_window": {
+    "first_trace_frame": 12331,
+    "last_trace_frame": 12340,
+    "count": 10,
+    "enemy_y_low_range": [
+      194,
+      224
+    ],
+    "maximum_enemy_x": 3231.5,
+    "stopped_shell_observed": false,
+    "low_actor_at_or_beyond_3264_observed": false
+  },
+  "terrain_from_r000": {
+    "3216": {
+      "trace_frame": 12172,
+      "tiles_hex": "00000000000000006161615454",
+      "nonzero_rows": [
+        [
+          160,
+          97
+        ],
+        [
+          176,
+          97
+        ],
+        [
+          192,
+          97
+        ],
+        [
+          208,
+          84
+        ],
+        [
+          224,
+          84
+        ]
+      ]
+    },
+    "3232": {
+      "trace_frame": 12181,
+      "tiles_hex": "00000000000000000000000000",
+      "nonzero_rows": []
+    },
+    "3248": {
+      "trace_frame": 12185,
+      "tiles_hex": "00000000000061616161615454",
+      "nonzero_rows": [
+        [
+          128,
+          97
+        ],
+        [
+          144,
+          97
+        ],
+        [
+          160,
+          97
+        ],
+        [
+          176,
+          97
+        ],
+        [
+          192,
+          97
+        ],
+        [
+          208,
+          84
+        ],
+        [
+          224,
+          84
+        ]
+      ]
+    },
+    "3264": {
+      "trace_frame": 12194,
+      "tiles_hex": "00000000000000000000000000",
+      "nonzero_rows": []
+    },
+    "3280": {
+      "trace_frame": 12198,
+      "tiles_hex": "00000000000000000000000000",
+      "nonzero_rows": []
+    },
+    "3296": {
+      "trace_frame": 12206,
+      "tiles_hex": "00000061616161616161615454",
+      "nonzero_rows": [
+        [
+          80,
+          97
+        ],
+        [
+          96,
+          97
+        ],
+        [
+          112,
+          97
+        ],
+        [
+          128,
+          97
+        ],
+        [
+          144,
+          97
+        ],
+        [
+          160,
+          97
+        ],
+        [
+          176,
+          97
+        ],
+        [
+          192,
+          97
+        ],
+        [
+          208,
+          84
+        ],
+        [
+          224,
+          84
+        ]
+      ]
+    },
+    "3312": {
+      "trace_frame": 12210,
+      "tiles_hex": "00000061616161616161615454",
+      "nonzero_rows": [
+        [
+          80,
+          97
+        ],
+        [
+          96,
+          97
+        ],
+        [
+          112,
+          97
+        ],
+        [
+          128,
+          97
+        ],
+        [
+          144,
+          97
+        ],
+        [
+          160,
+          97
+        ],
+        [
+          176,
+          97
+        ],
+        [
+          192,
+          97
+        ],
+        [
+          208,
+          84
+        ],
+        [
+          224,
+          84
+        ]
+      ]
+    }
+  },
+  "source_label_lines": {
+    "RunNormalEnemies": 8100,
+    "MoveNormalEnemy": 8335,
+    "PlayerEnemyCollision": 10468,
+    "HandlePECollisions": 10505,
+    "ChkForDemoteKoopa": 10665,
+    "HandleStompedShellE": 10683,
+    "EnemyFacePlayer": 10710,
+    "PlayerBGCollision": 11100,
+    "ImpedePlayerMove": 11547,
+    "EnemyToBGCollisionDet": 11636,
+    "PlayerEnemyDiff": 11893,
+    "SubtEnemyYPos": 11912,
+    "BoundBoxCtrlData": 12026,
+    "SprObjectCollisionCore": 12200,
+    "BlockBuffer_X_Adder": 12298
+  },
+  "right_kick_necessary_condition": {
+    "expression": "floor(MarioX) <= floor(stationaryShellX), for nearby same-area objects",
+    "conservative_hypothetical_shell_integer_x_upper_bound": 3232,
+    "island_head_overlap_threshold": 3240,
+    "right_kick_from_island_head_overlap_possible_for_this_shell": false
+  },
+  "optimistic_chase": {
+    "assumptions": [
+      "A new deep stop and right kick are granted, not observed in this E015 suffix.",
+      "Kick collision-time shell integer X=3232 and Mario integer X=3232; equal subpixels used for the displayed examples.",
+      "Mario makes uninterrupted 2.5px/update progress; shell makes3px/update with no turn, pause or other position writer.",
+      "Enemy boxes precede that update's enemy movement; even offsets preserve player/enemy collision-test parity.",
+      "Only horizontal overlap is granted; vertical return and collision-bit clearing remain separate unproved prerequisites."
+    ],
+    "small_player_bbox": [
+      3,
+      20,
+      13,
+      32
+    ],
+    "koopa_bbox": [
+      2,
+      9,
+      14,
+      21
+    ],
+    "shell_pixels_per_update": 3.0,
+    "mario_pixels_per_update": 2.5,
+    "maximum_integer_coordinate_gap_for_overlap": 11,
+    "last_possible_even_offset_with_equal_integer_kick_x": 22,
+    "far_wall_x": 3296,
+    "first_even_offset_reaching_far_wall": 22,
+    "selected_offsets": [
+      {
+        "offset_from_kick": 0,
+        "shell_collision_x": 3232.0,
+        "shell_post_update_x": 3235.0,
+        "mario_x_granting_full_speed": 3232.0,
+        "coordinate_gap": 0.0,
+        "horizontal_overlap": true
+      },
+      {
+        "offset_from_kick": 20,
+        "shell_collision_x": 3292.0,
+        "shell_post_update_x": 3295.0,
+        "mario_x_granting_full_speed": 3282.0,
+        "coordinate_gap": 10.0,
+        "horizontal_overlap": true
+      },
+      {
+        "offset_from_kick": 22,
+        "shell_collision_x": 3298.0,
+        "shell_post_update_x": 3301.0,
+        "mario_x_granting_full_speed": 3287.0,
+        "coordinate_gap": 11.0,
+        "horizontal_overlap": true
+      },
+      {
+        "offset_from_kick": 24,
+        "shell_collision_x": 3304.0,
+        "shell_post_update_x": 3307.0,
+        "mario_x_granting_full_speed": 3292.0,
+        "coordinate_gap": 12.0,
+        "horizontal_overlap": false
+      }
+    ],
+    "island_side_threshold": 3235,
+    "island_right_foot_threshold": 3236,
+    "scope_limit": "A hypothetical ordinary same-X chase bound, not a proof excluding all actor transport or position-changing interactions."
+  },
+  "early_demotion_comparison": {
+    "r000_trace_frame": 12243,
+    "enemy_integer_x_minus_mario_x": 82.0625,
+    "meaning": "The retained first-apex enemy pose is far ahead of Mario; no reachable early rightward demotion at that pose is established."
+  },
+  "missing_prerequisite": "An affordable controller-reachable low actor near/after3264, or a separate demonstrated mechanism that preserves/rebuilds contact after the island."
+}

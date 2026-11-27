@@ -7,6 +7,23 @@ way around the 21-frame quantization. Wider ordinary movement grids are not the
 next step. A successful pre-final change must start the correct next section
 earlier; a final-world candidate must improve the calibrated displayed finish.
 
+[E062](../experiments/E062-low-entry-prerequisites/README.md) audits the next
+entry prerequisites without new gameplay. E060's slow bounce gives five
+invalid-foot correction updates before grounding. An ordinary terminal-speed
+first fall cannot reach the same head overlap under the audited assumptions;
+positive speed forces moving direction right before background collision.
+R000's apparent lower island support is a transient flag after ejection, not
+an interior checkpoint. Another direct braking grid does not change these
+conditions.
+
+The lower 4-1 floor has no immediate bonk ceiling. The broken 8-1 stairs have
+one, but no demonstrated low approach or useful low enemy there. E015's retained
+right-demoted Koopa falls before the isolated8-2 column; kicking it right meets
+that column before the final gap and loses the chase margin. Reopen with a
+different vertical reversal near first contact, a low actor near/after3264,
+or a demonstrated collision bypass. These are scoped prerequisites, not
+global impossibility claims; no new candidate or time saving is established.
+
 [E061](../experiments/E061-underfloor-stair-route/README.md) tests direct lower
 entry at8-2's final staircase as a way to use the donor route without its long
 enemy-transport setup.306 native policies across two finite families lower

@@ -1,0 +1,772 @@
+{
+  "id": "E062/contact",
+  "kind": "read-only prerequisite audit; no new gameplay or input histories",
+  "source_revision": "1cc3c92cbbe8cda44903657f3da332688e806a89",
+  "scope": "Conditional ordinary-contact arithmetic, selected archived observations, and source interpretation. Not a proof against all underfloor routes or a timing gain.",
+  "hashes_sha256": {
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164",
+    "toolchain.json": "29d7fd852e82462351de2fa673e058bc508b8175da29da53c16485e1321dff83",
+    "movies/reference/happylee-smb-warps-1715M.fm2": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+    "experiments/E060-full-flagpole-donor/source/destroyer3886-control197.fm2": "923d6a5d9725d4c349cd8ecd624aac791e8bfab33c09a9a7810694ad904b38a9",
+    "experiments/E060-full-flagpole-donor/definition-adapted.json": "9c5a62a3a1d52f4e553989ed079feff32e95c31ecdb62f433cd81808ccac2435",
+    "experiments/E061-underfloor-stair-route/definition-early.json": "f2850f0e802c94717dc3bbf05e7c3763c8e7196ab777b2425f4e4a95b90c958a",
+    "local/experiments/E060/control197-001/run.json": "4e5463003797b42abfeb34b036ad2d86c6442b068bf7481f6ee956d90053c076",
+    "local/experiments/E060/control197-001/trace.csv": "3fd68e27d7b8251b2b485c72f5fb906f627933b4437cb503acf77f73774032df",
+    "local/experiments/E061/early-001/run.json": "f510993c7e2e536b761a59360ba40c1e3f1ef2b87828661b5473d1f7bc33ea8b",
+    "local/experiments/E061/early-001/trace.csv": "f47354e9e211d70edcc870e78b91e070f2b286d39724328367818e89e0ea3aac",
+    "local/experiments/E025/fresh-r000-001/columns.csv": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477"
+  },
+  "ram_layout": [
+    {
+      "name": "engine",
+      "address": "000e"
+    },
+    {
+      "name": "state",
+      "address": "001d"
+    },
+    {
+      "name": "facing",
+      "address": "0033"
+    },
+    {
+      "name": "moving",
+      "address": "0045"
+    },
+    {
+      "name": "x_speed_raw",
+      "address": "0057"
+    },
+    {
+      "name": "x_page",
+      "address": "006d"
+    },
+    {
+      "name": "x_pixel",
+      "address": "0086"
+    },
+    {
+      "name": "y_speed_raw",
+      "address": "009f"
+    },
+    {
+      "name": "y_page",
+      "address": "00b5"
+    },
+    {
+      "name": "y",
+      "address": "00ce"
+    },
+    {
+      "name": "x_fraction",
+      "address": "0400"
+    },
+    {
+      "name": "y_fraction",
+      "address": "0416"
+    },
+    {
+      "name": "y_move_force",
+      "address": "0433"
+    },
+    {
+      "name": "collision_bits",
+      "address": "0490"
+    },
+    {
+      "name": "input_raw",
+      "address": "06fc"
+    },
+    {
+      "name": "cached_speed",
+      "address": "0700"
+    },
+    {
+      "name": "x_force",
+      "address": "0705"
+    },
+    {
+      "name": "vertical_force",
+      "address": "0709"
+    },
+    {
+      "name": "fall_force",
+      "address": "070a"
+    },
+    {
+      "name": "player_size",
+      "address": "0754"
+    }
+  ],
+  "state_columns": [
+    "frame",
+    "x_fixed256",
+    "y",
+    "x_speed_raw",
+    "y_speed_raw",
+    "state",
+    "moving",
+    "collision_bits",
+    "input_raw",
+    "selected_ram_hex",
+    "full_ram_sha256"
+  ],
+  "archives": [
+    {
+      "name": "adapted_donor",
+      "path": "local/experiments/E060/control197-001",
+      "episode_id": null,
+      "frame_range_inclusive": [
+        4060,
+        4088
+      ],
+      "evidence_class": "Original-start pinned FCEUX; startup-adapted attributed donor, not unchanged BizHawk replay",
+      "run_source_commit": "b61d24f20cd65d6e0b660e24b04998c6b9c24cb5",
+      "states": [
+        [
+          4060,
+          631888,
+          207,
+          24,
+          252,
+          1,
+          1,
+          255,
+          65,
+          "080102011809a4fc01cf503660ff411890606001",
+          "06475099c1c01ab03324bec156bdf614366b74692fdd1f61d2a532bcf5cae195"
+        ],
+        [
+          4061,
+          632016,
+          203,
+          0,
+          252,
+          1,
+          1,
+          254,
+          65,
+          "080102010009a4fc01cbd096c0fe4118c0606001",
+          "2105a2b24087c889351c5f103ad0f2caefdd9e85e52184c6e76f69ac55a77d30"
+        ],
+        [
+          4062,
+          632000,
+          200,
+          255,
+          253,
+          1,
+          2,
+          254,
+          66,
+          "08010202ff09a4fd01c8c05620fe420190606001",
+          "27b0a022e2884f0b18842831cde7232940d6f4656991537f0724d0667cb17f9f"
+        ],
+        [
+          4063,
+          631984,
+          197,
+          255,
+          253,
+          1,
+          2,
+          254,
+          64,
+          "08010202ff09a4fd01c5b07680fe400190606001",
+          "bdfdd59974f77d24444be0ae9035562a314c81c134f61cd341edf04aa3a96b17"
+        ],
+        [
+          4064,
+          631968,
+          194,
+          255,
+          253,
+          1,
+          2,
+          254,
+          64,
+          "08010202ff09a4fd01c2a0f6e0fe400190606001",
+          "d7b3bcaa3f9d41a4327e7293eda0e2b133f385b7edf6f1039869c21f619967dd"
+        ],
+        [
+          4065,
+          631952,
+          192,
+          255,
+          254,
+          1,
+          2,
+          254,
+          64,
+          "08010202ff09a4fe01c090d640fe400190606001",
+          "dc9b4e94f764239fa8b286948c38036dbe1a617ae04dff594d7f53a7dffd55cf"
+        ],
+        [
+          4066,
+          631936,
+          191,
+          255,
+          254,
+          1,
+          2,
+          254,
+          64,
+          "08010202ff09a4fe01bf8016a0fe400190606001",
+          "01500b58444b9f1a59c96ecaf6ff6e1e67bf6b12e44f2f286163c9e7b330d483"
+        ],
+        [
+          4067,
+          631920,
+          189,
+          255,
+          255,
+          1,
+          2,
+          254,
+          64,
+          "08010202ff09a4ff01bd70b600fe400190606001",
+          "7cfeda26b8513fa6c725438085166ad52f452e837af9482b1aa5298a1f7e2c93"
+        ],
+        [
+          4068,
+          631904,
+          188,
+          255,
+          255,
+          1,
+          2,
+          254,
+          64,
+          "08010202ff09a4ff01bc60b660fe400190606001",
+          "af3f1fe7eeb2ca1caf3ca6955e483348454e817afb33cd1b576008e86796b3e1"
+        ],
+        [
+          4069,
+          631888,
+          188,
+          255,
+          255,
+          1,
+          2,
+          254,
+          64,
+          "08010202ff09a4ff01bc5016c0fe400190606001",
+          "d8c6617d5bb3f135aef2113b8d8ae6c23c9d6b0794b64b70a445d7dc54355a27"
+        ],
+        [
+          4070,
+          632128,
+          187,
+          0,
+          0,
+          1,
+          2,
+          253,
+          64,
+          "080102020009a50001bb40d620fd400190606001",
+          "11d9949175f98fcf5622c072ec967e9fcd46a156942256d023f658b7bf4b5b10"
+        ],
+        [
+          4071,
+          632384,
+          187,
+          0,
+          0,
+          1,
+          2,
+          253,
+          64,
+          "080102020009a60001bb40f680fd400190606001",
+          "108de8ce779c4f0bb36306ff6496a2ad94dadc173a37b6ab60eac79b295b20dc"
+        ],
+        [
+          4072,
+          632640,
+          188,
+          0,
+          0,
+          1,
+          2,
+          253,
+          64,
+          "080102020009a70001bc4076e0fd400190606001",
+          "eed7e47a16b926cb899ad0d71a25af7e8c94100bd9cead948ff1a1e2eaea368a"
+        ],
+        [
+          4073,
+          632896,
+          189,
+          0,
+          1,
+          1,
+          2,
+          253,
+          64,
+          "080102020009a80101bd405640fd400190606001",
+          "60e0494b74d3e15c6bf1173ce2ee61acfe1749ec6266d7d6aea94f0c54be6c45"
+        ],
+        [
+          4074,
+          633152,
+          190,
+          0,
+          1,
+          1,
+          2,
+          253,
+          64,
+          "080102020009a90101be4096a0fd400190606001",
+          "22faec0791522dbbb300fc20bac81f267f7be4b36ae3c5dd340bb0bcf965a455"
+        ],
+        [
+          4075,
+          632896,
+          192,
+          0,
+          0,
+          0,
+          2,
+          254,
+          64,
+          "080002020009a80001c0403600fe400190606001",
+          "7a99020fbdc9a02cfafa765107467059b4ce54f6633c8db6035e80ad23740264"
+        ],
+        [
+          4076,
+          633152,
+          188,
+          0,
+          1,
+          1,
+          2,
+          253,
+          192,
+          "080102020009a90101bc400020fdc00190207001",
+          "3acf7150bd1957464d973d1da3ab940f742ab9aca984949fecc058aa91fd66f4"
+        ],
+        [
+          4077,
+          633408,
+          189,
+          0,
+          1,
+          1,
+          2,
+          253,
+          64,
+          "080102020009aa0101bd402090fd400190707001",
+          "46e35af326720e63d65eb6965e43331215ac1dd5132cd0c0a5f19c4b59640deb"
+        ],
+        [
+          4078,
+          633664,
+          190,
+          0,
+          2,
+          1,
+          2,
+          253,
+          64,
+          "080102020009ab0201be40b000fd400190707001",
+          "9834f34f10e45da61f3b152d34549a1d117268a99041f9bb0b097c76d0b8a35b"
+        ],
+        [
+          4079,
+          633408,
+          192,
+          0,
+          0,
+          0,
+          2,
+          254,
+          64,
+          "080002020009aa0001c040b000fe400190707001",
+          "d0a12c46896385711ea68bed807dd62007c4c5905a05223c4d88cadb1955152e"
+        ],
+        [
+          4080,
+          633664,
+          188,
+          0,
+          1,
+          1,
+          2,
+          253,
+          192,
+          "080102020009ab0101bc400020fdc00190207001",
+          "6ad9515601f3a99cf7e1727e0a5e623ab26794294fd0852b95a6ccb38d295beb"
+        ],
+        [
+          4081,
+          633920,
+          189,
+          0,
+          1,
+          1,
+          2,
+          253,
+          64,
+          "080102020009ac0101bd402090fd400190707001",
+          "29068594c6b9519cdbbbcb8b76da01ddb21af56c2340b6971f4b4df316ac8177"
+        ],
+        [
+          4082,
+          634176,
+          190,
+          0,
+          2,
+          1,
+          2,
+          253,
+          64,
+          "080102020009ad0201be40b000fd400190707001",
+          "fd5557205a97b1f3823c4850e4a9c809ddc95200fefe3cc5c2d3c6269361188f"
+        ],
+        [
+          4083,
+          633920,
+          192,
+          0,
+          0,
+          0,
+          2,
+          254,
+          64,
+          "080002020009ac0001c040b000fe400190707001",
+          "a29fa76facf8240f511b8aa4564c3ae71c796ce399824b4f96deccb72e6c6b7b"
+        ],
+        [
+          4084,
+          634176,
+          188,
+          0,
+          1,
+          1,
+          2,
+          253,
+          192,
+          "080102020009ad0101bc400020fdc00190207001",
+          "3f9ff3ed39814241f001c8d70f33140429212da0761e237636a4f48390534a2f"
+        ],
+        [
+          4085,
+          634432,
+          189,
+          0,
+          1,
+          1,
+          2,
+          253,
+          64,
+          "080102020009ae0101bd402090fd400190707001",
+          "5a9daf4abd705b14b842793e935adcb646f7cfc2f087d29d2fad35e985398e24"
+        ],
+        [
+          4086,
+          634688,
+          190,
+          0,
+          2,
+          1,
+          2,
+          253,
+          64,
+          "080102020009af0201be40b000fd400190707001",
+          "b03edea958a6f93058822de1876eacc4e0e05867ca126c97f5b90825d3d70573"
+        ],
+        [
+          4087,
+          634704,
+          192,
+          1,
+          0,
+          0,
+          1,
+          253,
+          65,
+          "080002010109af0001c050b000fd410128707001",
+          "b699cd6fdbb7a534b38f40f12615aa0348fe9ae753cd889eb12e12463f3f49d6"
+        ],
+        [
+          4088,
+          634736,
+          192,
+          2,
+          0,
+          0,
+          1,
+          253,
+          65,
+          "080001010209af0001c070b000fd4102f0707001",
+          "1d91dc11fbae507adb8deb0882429a619fb9298f62afa0d88e6623e1570f0923"
+        ]
+      ]
+    },
+    {
+      "name": "r000_island",
+      "path": "local/experiments/E061/early-001",
+      "episode_id": "baseline",
+      "frame_range_inclusive": [
+        12310,
+        12318
+      ],
+      "evidence_class": "Unchanged R000 prefix in native E061 baseline; not an independent FCEUX verification",
+      "run_source_commit": "cbb3a7a14f9ac189de0d9caab40e4d5247a64a21",
+      "states": [
+        [
+          12310,
+          836624,
+          164,
+          246,
+          4,
+          2,
+          2,
+          255,
+          2,
+          "08020302f60cc40401a4101800ff020aa0909001",
+          "1dca18524d711a2259443accbef1957fe4a44719b84fbf0c3aee1a323a63a59c"
+        ],
+        [
+          12311,
+          836448,
+          168,
+          245,
+          4,
+          2,
+          2,
+          255,
+          2,
+          "08020302f50cc30401a8601800ff020b00909001",
+          "aadd1c54938900db5fb48814a2db64e9743a232f75fa015aad5ec6dd29df5f00"
+        ],
+        [
+          12312,
+          836240,
+          172,
+          243,
+          4,
+          2,
+          2,
+          255,
+          2,
+          "08020302f30cc20401ac901800ff020d60909001",
+          "9ad171d1437a1a27a693b04512fdaed1454e15130f06402301c63a33e18c3e7b"
+        ],
+        [
+          12313,
+          836000,
+          176,
+          241,
+          4,
+          2,
+          2,
+          255,
+          2,
+          "08020302f10cc10401b0a01800ff020fc0909001",
+          "263ecd5adf03f4cd25e4eb9874d3008675c34ccfe8430dd317205b71bf86c2c1"
+        ],
+        [
+          12314,
+          835744,
+          180,
+          240,
+          4,
+          2,
+          2,
+          255,
+          2,
+          "08020302f00cc00401b4a01800ff021020909001",
+          "df1df0137f174bed6a6597b313e21595e78f45e1dc9ef643db45b055fdd12b32"
+        ],
+        [
+          12315,
+          835456,
+          184,
+          238,
+          4,
+          2,
+          2,
+          255,
+          2,
+          "08020302ee0cbf0401b8801800ff021280909001",
+          "9ed4f23bb0d1c7ecf7c8673547e9fa88734393bd07cde725970d3774ef93769f"
+        ],
+        [
+          12316,
+          835136,
+          188,
+          236,
+          4,
+          2,
+          2,
+          255,
+          2,
+          "08020302ec0cbe0401bc401800ff0214e0909001",
+          "1c20bf747e41db3c04ef01a010ce4349c1a16734e81f862deb28bbfbb7e9eb10"
+        ],
+        [
+          12317,
+          835056,
+          192,
+          0,
+          0,
+          0,
+          2,
+          253,
+          2,
+          "08000302000cbd0001c0f01800fd021540909001",
+          "6a3d2fc2bac5d0f5a2b50f6be6c354468c146be91cf85f7c287de2e2d4587822"
+        ],
+        [
+          12318,
+          835072,
+          188,
+          1,
+          252,
+          1,
+          1,
+          255,
+          129,
+          "08010301010cbefc01bc00001eff8101e01e6001",
+          "af111dfcff91123df2375f1e079a9812a5a3b18d7f28ebee6e6ee7c56669f3a3"
+        ]
+      ]
+    }
+  ],
+  "terrain": {
+    "source": "local/experiments/E025/fresh-r000-001/columns.csv",
+    "world_zero_based": 7,
+    "level_zero_based": 1,
+    "row_y_start": 32,
+    "row_height": 16,
+    "columns": [
+      {
+        "x": 3216,
+        "tiles_hex": "00000000000000006161615454"
+      },
+      {
+        "x": 3232,
+        "tiles_hex": "00000000000000000000000000"
+      },
+      {
+        "x": 3248,
+        "tiles_hex": "00000000000061616161615454"
+      },
+      {
+        "x": 3264,
+        "tiles_hex": "00000000000000000000000000"
+      },
+      {
+        "x": 3280,
+        "tiles_hex": "00000000000000000000000000"
+      },
+      {
+        "x": 3296,
+        "tiles_hex": "00000061616161616161615454"
+      },
+      {
+        "x": 3312,
+        "tiles_hex": "00000061616161616161615454"
+      },
+      {
+        "x": 3328,
+        "tiles_hex": "00000000000000000000005454"
+      }
+    ]
+  },
+  "conditional_bound": {
+    "assumptions": [
+      "Small Mario, ordinary PlayerCtrlRoutine ordering and solid final-stair face at3296",
+      "No previous wall penetration: pre-update X<3283",
+      "Positive incoming horizontal speed at most40 (2.5 pixels/update), hence ChkMoveDir writes MovingDir1 before background collision",
+      "Terminal downward movement4 pixels/update until landing; no enemy bounce, head bonk, jump, changed collision geometry or other vertical reset",
+      "Invalid-foot corrections return before side checks; allow each later invalid contact an optimistic +1 pixel, ignoring negative drift"
+    ],
+    "wall_left": 3296,
+    "small_probe_offsets": {
+      "head_x": 8,
+      "right_foot_x": 12,
+      "right_side_x": 13,
+      "left_side_x": 2
+    },
+    "right_side_threshold": 3283,
+    "right_foot_threshold": 3284,
+    "head_threshold": 3288,
+    "max_x_speed_raw": 40,
+    "x_speed_divisor": 16,
+    "terminal_fall": 4,
+    "invalid_y_residues": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "first_correction": -1,
+    "first_corrected_x_upper_exclusive": 3284.5,
+    "maximum_invalid_contacts": 3,
+    "remaining_optimistic_corrections": 2,
+    "optimistic_x_upper_exclusive_before_landing": 3286.5,
+    "head_threshold_reached": false,
+    "zero_speed_island_jump_air_cap_raw": 24,
+    "island_jump_first_corrected_x_upper_exclusive": 3283.5
+  },
+  "source_anchors": [
+    {
+      "label": "ChkMoveDir",
+      "line": 4400,
+      "purpose": "Nonzero signed speed sets moving direction immediately before player background checks; zero preserves the old direction."
+    },
+    {
+      "label": "X_Physics",
+      "line": 4991,
+      "purpose": "Airborne cached speed below25 selects the walking cap24."
+    },
+    {
+      "label": "HeadChk",
+      "line": 11149,
+      "purpose": "Head overlap, rising speed and Y residue determine a bonk."
+    },
+    {
+      "label": "DoFootCheck",
+      "line": 11180,
+      "purpose": "Downward foot collision lands for Y residue0..4; otherwise dispatches direction to ImpedePlayerMove."
+    },
+    {
+      "label": "ImpedePlayerMove",
+      "line": 11547,
+      "purpose": "Directional correction and signed-speed guards; invalid-foot caller returns before side checks."
+    },
+    {
+      "label": "BlockBufferAdderData",
+      "line": 12295,
+      "purpose": "Small-player probe offsets."
+    },
+    {
+      "label": "OnGroundStateSub",
+      "line": 4735,
+      "purpose": "Grounded neutral still calls ImposeFriction; airborne no-direction input skips it."
+    }
+  ],
+  "island_landing_reconstruction": {
+    "scope": "Source reconstruction between observed post-frame states; not a separately sampled instruction hook",
+    "frame": 12317,
+    "previous_x": 3262.25,
+    "incoming_left_speed_raw_magnitude": 21,
+    "pre_ejection_x": 3260.9375,
+    "left_ejection": 1,
+    "post_ejection_x": 3261.9375,
+    "pre_left_foot_pixel": 3263,
+    "post_left_foot_pixel": 3264,
+    "post_head_pixel": 3269,
+    "island_last_pixel": 3263,
+    "post_frame_foot_overlap": false
+  }
+}

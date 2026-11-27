@@ -44,4 +44,43 @@ experiment requires its own finite controller-input definition and horizon.
 
 ## Results
 
-Pending completion of the three read-only evidence checks. No record promoted.
+The [contact audit](contact/README.md) identifies the donor's decisive slow
+descent through invalid foot-contact heights. Under the stated ordinary
+terminal-fall assumptions, the final-stair approach cannot reach its head-bonk
+threshold before landing. Positive horizontal speed also rewrites moving
+direction to right before collision; a positive-speed/left-moving-direction
+state cannot simply be granted to bypass the first impediment. This is a
+conditional source bound, not an exhaustive controller search.
+
+The [terrain audit](terrain/README.md) retains actual departure states and
+loaded columns in 1-1, 4-1 and 8-1. The proposed 4-1 floor lacks the immediate
+head-bonk ceiling. The broken 8-1 steps have that ceiling but no demonstrated
+low approach or nearby low enemy bounce. Neither observation establishes a
+supported new input family.
+
+The [actor audit](actor/README.md) verifies that E015's right-demoted Koopa
+falls before the isolated column, reaching at most X3231.5 in its retained
+Y194–224 window. A right kick must occur to the actor's left; the intervening
+island then removes the speed needed to follow the faster shell. Even granting
+an uninterrupted equal-position kick, reaching the final stair consumes the
+entire optimistic horizontal recontact allowance. A low actor near the final
+gap, or a different contact/transport interaction, remains unestablished.
+
+These findings close the specified prerequisite proposals without running
+another steering grid. They do not rule out all underfloor entries or enemy
+routes. A new proposal must alter the vertical contact near the wall, provide
+a more useful actor position, or demonstrate a different collision bypass.
+No new input history, emulator update, section timing or record promotion is
+added; R000 remains the only record.
+
+Run the combined read-only checks from the repository root:
+
+```sh
+python3 experiments/E062-low-entry-prerequisites/check.py
+python3 scripts/update_progress.py --check
+```
+
+`definition.json` pins the completed audit package, whose arm evidence pins
+the original local sources. The ignored archives are needed to reproduce the
+checks. Passing metadata and source checks does not replace gameplay replay
+or calibrated timing evidence.
