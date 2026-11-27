@@ -107,3 +107,49 @@ python3 experiments/E073-fish-bounce-turn/support.py
 python3 scripts/try_inputs_v3.py --config local/experiments/E073/generated/fish-support.json \
   --out local/experiments/E073/fish-support-001
 ```
+
+The pipe approach completes 316 episodes and one restoration check.
+The defined birth check finds 210 changed launches with the nearby
+fish. The pipe-support check records 63 matches, and 42 have both
+events. The selected one applies Left+Right+B only on 16437 to
+obtain the closer fish, then starts a running jump at 16454 with
+A held ten updates. It lands on the left lip on 16476 at
+X3381.8125/Y80 and raw speed 40. At that moment the selected fish
+is at X3433.25/Y94 and still rising. The early jump phase
+reproduces the ground and pipe approach with a different fish
+position. The stock route had no fish in that corridor.
+
+## Launch from the lip to meet the rising fish
+
+Use the selected native movie through 16476. The fish moves right
+at 0.75px per update while Mario can move at 2.5px per update. The
+full-speed horizontal gap closes near 16505 if the two paths
+remain uninterrupted. By that time the fish is high, so the
+fresh launch from Y80 targets a contact near the ceiling. The
+ceiling spans the entire interval and can change the launch
+height. The jump must also clear the pipe's Piranha.
+
+From the observed support, test a fresh A on 16477–16481 with
+holds 1, 3, 5, 7, 9, 11, 14, 18 or 23. Test with or without a
+one-update grounded Left+B preparation wherever that update fits
+after the branch. Right+B is the default. The horizontal
+continuations are uninterrupted Right+B, Left+B beginning
+16491/94/97/16500/03, or three Left+Right+B updates beginning
+16493 or 16496 followed by Left+B. The A hold overlaps the turn
+where specified and keeps the simultaneous directions.
+
+Run 648 changed histories and the usual two controls through 16530.
+Caps are 51,576 native updates and 16,225 context snapshots.
+Detect the actual stomp by transition of the chosen slot ID20
+state from 0 to 32 and Mario vertical speed to −3. Also observe
+live water selection and leftward return state. A contact is
+useful for a timing continuation only if its later horizontal
+and vertical states can supply a correct pipe entry by 16548.
+The initial contact family stops before the normal pipe entry.
+
+```sh
+python3 experiments/E073-fish-bounce-turn/contact.py
+python3 scripts/try_inputs_v3.py --config local/experiments/E073/generated/fish-contact.json \
+  --movie experiments/E073-fish-bounce-turn/candidates/near-fish-lip.fm2 \
+  --out local/experiments/E073/fish-contact-001
+```
