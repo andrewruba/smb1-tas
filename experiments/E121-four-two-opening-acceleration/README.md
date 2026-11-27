@@ -75,3 +75,40 @@ python3 experiments/E121-four-two-opening-acceleration/opening.py
 ```
 
 Full observations stay in `local/experiments/E121/`.
+
+## Modeled launch and bounded first-clip transfer
+
+The [calculation](model-evidence.json) matches all 52 observed
+horizontal updates. After 49,813 transitions it finds five
+launch times with a position lead on 6636. The strongest
+starts A one update earlier on 6625 and reaches X98.0625 at
+raw speed 40, 1.3125 pixels ahead of E117. It uses Left+Right
+on 6619, Right+B on 6620, Left+Right on 6621–6622, Right on
+6623 and Left on 6624. This enters the running jump with
+the opposite facing already prepared. The other starts gain
+at most 0.9375 pixel at the same checkpoint.
+
+Use exactly one modeled controller history for each of the
+five launch times through 6636. Keep A held from its launch
+through a selected last-A frame on 6654–6661. Use Right+B
+for other updates after 6636. On capped frames 6633–6636
+either keep each model input or add Right to the neutral
+model inputs, preserving A. This tests whether the changed
+fractional phase still works at the later clip.
+
+Copy the E117 jump sequence starting on 6683 either one
+update earlier, as recorded, or one update later through
+6845. Preserve commands, controller 2 and all other rows.
+These 240 histories, one automatic control and one restore
+comparison allow at most 69,746 native advances. Measure
+actual speed-cap position, first far-side floor and the
+first clip's X, raw speed and camera separation at 6843.
+A real leading settled clip recovery earns a separately
+defined 4-2 continuation. Replay the best surviving lead
+from the original start in pinned FCEUX at the relevant
+checkpoint. Keep geometry and position distinct.
+
+```sh
+python3 experiments/E121-four-two-opening-acceleration/carry.py --check
+python3 experiments/E121-four-two-opening-acceleration/carry.py
+```
