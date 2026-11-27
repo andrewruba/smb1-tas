@@ -34,6 +34,11 @@ Preserve original reset commands, controller 2 and all other
 rows. This gives 576 changed histories and a parent restoration
 check, ending on 7241.
 
+The first launch stopped at V2 validation because the camera
+range omitted its lower endpoint. The corrected preflight
+validates the actual harness configuration. The input histories
+and horizons are identical.
+
 The model-derived sequence is one of the fixed cases. Verify a
 correct earlier warp-room load from the original start in pinned
 FCEUX. A successful early prefix earns a distinct continuation

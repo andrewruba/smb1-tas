@@ -8,6 +8,7 @@ import json
 from pathlib import Path
 import subprocess
 import sys
+import tempfile
 
 
 HERE = Path(__file__).resolve().parent
@@ -68,7 +69,7 @@ def config():
         ("latch", 7161, 7165, {**SOURCE_ROOM, "0x000e": 3, "0x0750": 47, "0x0751": 0}),
         ("zero-scroll-latch", 7161, 7165, {**SOURCE_ROOM, "0x000e": 3, "0x0750": 47,
                                         "0x0751": 0, "0x06ff": 0, "0x071a": 4,
-                                        "0x071c": {"max": 192}}),
+                                        "0x071c": {"min": 0, "max": 192}}),
         ("wrong-destination", 7161, 7215, {**SOURCE_ROOM, "0x0750": 66, "0x0751": 8}),
         ("warp-ready", 7235, END, WARP_ROOM),
     )
@@ -90,14 +91,18 @@ def main():
     assert sha256(MOVIE.read_bytes()).hexdigest() == MOVIE_HASH
     job = config()
     print(len(job["trials"]), job["limits"], flush=True)
+    command = [sys.executable, "scripts/try_inputs_v2.py", "--movie", str(MOVIE)]
     if args.check:
+        with tempfile.TemporaryDirectory() as tmp:
+            cfg = Path(tmp) / "scout.json"
+            cfg.write_text(json.dumps(job, indent=2) + "\n")
+            subprocess.run([*command, "--config", str(cfg), "--check"], cwd=ROOT, check=True)
         return
     OUT.mkdir(parents=True, exist_ok=True)
-    cfg = OUT / "scout.json"
+    cfg = OUT / "scout-v2.json"
     with cfg.open("x") as stream:
         stream.write(json.dumps(job, indent=2) + "\n")
-    subprocess.run([sys.executable, "scripts/try_inputs_v2.py", "--movie", str(MOVIE),
-                    "--config", str(cfg), "--out", str(OUT / "scout-001"),
+    subprocess.run([*command, "--config", str(cfg), "--out", str(OUT / "scout-001"),
                     "--timeout", "180"], cwd=ROOT, check=True)
 
 
