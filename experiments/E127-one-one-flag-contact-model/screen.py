@@ -284,12 +284,20 @@ def main():
         folder = OUT / "fceux-advanced-floor-001"
         run = json.loads((folder / "validation.json").read_text())
         assert run["status"] == "complete" and digest(folder / "trace.csv") == run["trace_sha256"]
+        runtime = json.loads((ROOT / "toolchain.json").read_text())
+        assert run["hashes"]["emulator"] == runtime["fceux"]["binary_sha256"]
+        assert run["hashes"]["rom"] == runtime["baseline"]["rom_file_sha256"]
         movie = HERE / "candidates/advanced-flag-floor.fm2"
         assert digest(movie) == run["hashes"]["movie"]
-        ram = next(bytes.fromhex(r["ram_hex"]) for r in rows(folder / "trace.csv") if int(r["frame"]) == branch)
-        start = pose(ram)
+        frames = {int(r["frame"]): bytes.fromhex(r["ram_hex"]) for r in rows(folder / "trace.csv")
+                  if branch <= int(r["frame"]) <= LAST}
+        start = pose(frames[branch])
         assert (start.movement.x16, start.y, start.movement.moving) == (50519, 176, 1)
-        initial, validated = {start: ("advanced-floor", "f22-floorTrue-jumpTrue")}, {}
+        for frame in range(branch + 1, LAST + 1):
+            before, after = frames[frame - 1], frames[frame]
+            assert before[0x0E] == 8 and step(pose(before), after[0x6FC]) == (pose(after), after[0x0E]), frame
+        initial = {start: ("advanced-floor", "f22-floorTrue-jumpTrue")}
+        validated = {"fceux-advanced-floor": LAST - branch}
     else:
         branch = BRANCH
         initial, validated = anchors()

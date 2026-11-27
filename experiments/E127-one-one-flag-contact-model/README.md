@@ -47,6 +47,11 @@ claiming a gain. Full reconciliation of a new record requires
 pinned FCEUX from the original start and the displayed axe
 and ending.
 
+```sh
+python3 experiments/E127-one-one-flag-contact-model/screen.py \
+  > local/experiments/E127/screen-finite.json
+```
+
 The first search passed the observation comparisons and
 hit the state ceiling on 1287. Apply a final-two-update
 vertical cut. A direct grab from either side needs Y162–167
@@ -87,3 +92,38 @@ QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
 python3 experiments/E127-one-one-flag-contact-model/screen.py --advanced-floor \
   > local/experiments/E127/screen-advanced-floor.json
 ```
+
+## Verified result
+
+The movement comparison passes all 9,458 saved updates. The
+screen tests 7,997,542 transitions from 81 distinct 1280
+positions and movement states. Every direct flag contact
+occurs at Y164 on 1288 or 1289. The strongest castle projection
+is X3266.75 with rightward moving direction and 7/16-pixel
+fraction at the flag, matching E047. The earlier collision
+still requires integer X3267. None of the direct contacts
+earns a 1-2 timing replay under the declared gate.
+
+Both native preparation batches completed all 320 changed
+histories and both restoration comparisons. Adding Right+B
+on 1240–1261 and using Right on 1284 reaches the
+[advanced floor](candidates/advanced-flag-floor.fm2) at
+X3157.4375, 1/16 pixel ahead of E116. The positive step changes
+the stored moving direction to right before the side contact
+clears speed. Left+A on the next update therefore moves Mario
+farther west. FCEUX verifies X3157.125/Y164 on 1287 and matches
+the native full RAM samples. The 4,702-transition screen from
+that exact 1284 state produces no direct grab through 1289.
+
+On the faster parent, adding Right+B on 1240–1249 and using
+five Left/Right pairs on 1260–1269 removes 5/8 pixel and
+restores raw 40. The first stop moves from 1281 to 1282.
+The resulting 1287 rise reaches X3157.25/Y164, matching
+E116. A separate Left on 1282 avoids the second ejection
+after the early stop as predicted, but stays farther west.
+The two native input families yield no new direct grab.
+
+[`catalog.py`](catalog.py) verifies the [compact evidence](evidence.json)
+against the native archives, pinned replay and two movement
+screens. The results bound local inputs from the recorded
+starting states and leave substantially different approaches open.
