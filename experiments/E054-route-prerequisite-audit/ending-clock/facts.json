@@ -1,0 +1,193 @@
+{
+  "scope": "Ordinary five R000 flag endings, fixed geometry/object history, TimerControl0, no new state writer; source-only pause/music follow-up.",
+  "new_emulator_runs": 0,
+  "new_controller_histories": 0,
+  "pins": {
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164",
+    "external/smb1-disassembly/src/music-engine.asm": "088719007d2de968910a1031c61732423539a7ebf355fd57b729abe9900e5ecf",
+    "external/smb1-disassembly/src/music-data.asm": "312d1a6dfe4d48657022aa305f84aef677e8c8c63868d97de550dad79c4d0404",
+    "local/reference/smb1-disassembly/smb1.lst": "7632fbed440361dad1e447dbbdc9bd3896b1540e541504e7de195b6a1084eee3",
+    "local/experiments/E025/fresh-r000-001/trace.csv": "558082d7de5a2e64159893bd3df96615c9a5f66593e85c964a45489f894a919c",
+    "local/experiments/E019/fceux-pause-001/trace.csv": "c3717477501c6e3c1b6e488200c06244a69a07ce2a03be792bc641390a0bde11",
+    "experiments/E019-code-inconsistencies/candidates/pause-52-earlier-game-shot.fm2": "7de07683b9dd0f7c7c8cebf2b4ec528fce9ed155ca4f196eb79f2e9ed8cff980",
+    "experiments/E019-code-inconsistencies/pause/evidence/summary.json": "1c3b7b98003e137de37a3196ed91a1628eac09f2347ae564795cc9ee89068ffe",
+    "experiments/E048-tied-entry-phase/flag-entry-phase-audit.md": "2c61bbb9a4202f943078d01b19dd59fc789b9789c0f9fb16f337ee8a7c5cb492",
+    "experiments/E051-castle-star-slot-overwrite/README.md": "8497a671026875c3ba8d5491002ca8fb03bb510d31783ba77d83124a38010874",
+    "experiments/E053-powered-route-prerequisites/transition-followup/README.md": "9dedcf452107eba2b715ddd3635320ca9d86ecba80f951423b2cdc61025a55a9",
+    "experiments/E053-powered-route-prerequisites/RESULTS.md": "e121924a8f10ac1d03db74d1600ef38e1509c92995c4c15cfacc9165e8a27824",
+    "local/experiments/E043/fceux-donor-001/trace.csv": "de3281a716afe451ff18f4d84a9ffdd36cc55fa95be0b553cdbd38dfb8e1d64c"
+  },
+  "endings": [
+    {
+      "level": "1-1",
+      "flag": 1288,
+      "star2": 1414,
+      "clock": 370,
+      "star3": 1785,
+      "star4": 1817,
+      "interval_at_star4": 20,
+      "star5": 1943,
+      "earlier_star4_deadline": 1816,
+      "missing_frames": 1,
+      "music_queue_frame_inferred": 1354,
+      "music_complete_by_inferred": 1679,
+      "music_slack_inferred": 264
+    },
+    {
+      "level": "4-1",
+      "flag": 5424,
+      "star2": 5550,
+      "clock": 340,
+      "star3": 5891,
+      "star4": 5923,
+      "interval_at_star4": 12,
+      "star5": 6041,
+      "earlier_star4_deadline": 5914,
+      "missing_frames": 9,
+      "music_queue_frame_inferred": 5491,
+      "music_complete_by_inferred": 5816,
+      "music_slack_inferred": 225
+    },
+    {
+      "level": "8-1",
+      "flag": 10344,
+      "star2": 10470,
+      "clock": 200,
+      "star3": 10671,
+      "star4": 10703,
+      "interval_at_star4": 3,
+      "star5": 10812,
+      "earlier_star4_deadline": 10685,
+      "missing_frames": 18,
+      "music_queue_frame_inferred": 10409,
+      "music_complete_by_inferred": 10734,
+      "music_slack_inferred": 78
+    },
+    {
+      "level": "8-2",
+      "flag": 12475,
+      "star2": 12476,
+      "clock": 338,
+      "star3": 12815,
+      "star4": 12847,
+      "interval_at_star4": 2,
+      "star5": 12955,
+      "earlier_star4_deadline": 12828,
+      "missing_frames": 19,
+      "music_queue_frame_inferred": 12483,
+      "music_complete_by_inferred": 12808,
+      "music_slack_inferred": 147
+    },
+    {
+      "level": "8-3",
+      "flag": 14489,
+      "star2": 14662,
+      "clock": 244,
+      "star3": 14907,
+      "star4": 14939,
+      "interval_at_star4": 11,
+      "star5": 15056,
+      "earlier_star4_deadline": 14929,
+      "missing_frames": 10,
+      "music_queue_frame_inferred": 14588,
+      "music_complete_by_inferred": 14913,
+      "music_slack_inferred": 143
+    }
+  ],
+  "retained_pause_validation": {
+    "frozen_frames": 52,
+    "fields_per_frame": 18,
+    "frozen_field_checks": 936,
+    "pause_timer_pairs": 53,
+    "interval_before": 9,
+    "counter_before": 94
+  },
+  "source_pause_bound": {
+    "earliest_unpause_after_pause": 45,
+    "pause_handler_domain": "Start absent/present at each of46 updates, forced pause at0; grants edge-filter freedom; deduplicates only these two source variables, not game state",
+    "music_schedule_checked_durations": [
+      45,
+      52,
+      172
+    ],
+    "first_music_update_after_unpause_offset": 43,
+    "relative_music_progress_deficit_after_resumption": 42
+  },
+  "decision": "No new ending-clock pilot justified by pause, audio completion, or same-frame timer ordering in this scoped ordinary state.",
+  "limits": [
+    "Music completion and pause audio offsets are source calculations, not new audio observations.",
+    "RNG keeps advancing during pause; this does not establish complete-state equivalence or reject a new enemy/RNG route that repays pause cost.",
+    "Injury/growth, duplicate/missing star and alternate transition writers remain distinct mechanisms already covered by E051/E053."
+  ],
+  "retained_donor_late_music": {
+    "selected_states": [
+      {
+        "frame": 7647,
+        "star_task": 2,
+        "music_queue": 0,
+        "music_buffer": 0,
+        "y": 158,
+        "interval": 10,
+        "slot2_timer": 0,
+        "ram_sha256": "996fde000de05240d99fc55761972a077d87c4b6647b5455763ecd7828f27e08"
+      },
+      {
+        "frame": 7759,
+        "star_task": 2,
+        "music_queue": 32,
+        "music_buffer": 0,
+        "y": 176,
+        "interval": 3,
+        "slot2_timer": 0,
+        "ram_sha256": "22f898337d08f9c8c898553ee3a566e36f6ff178f986f00eafdffc18b8227e22"
+      },
+      {
+        "frame": 7760,
+        "star_task": 2,
+        "music_queue": 0,
+        "music_buffer": 32,
+        "y": 176,
+        "interval": 2,
+        "slot2_timer": 0,
+        "ram_sha256": "957db599aa522a8372b51cc909b2cde137ad03d7ab64d83cf342d9d1f1fd2816"
+      },
+      {
+        "frame": 7978,
+        "star_task": 4,
+        "music_queue": 0,
+        "music_buffer": 32,
+        "y": 176,
+        "interval": 15,
+        "slot2_timer": 6,
+        "ram_sha256": "93284d4159f15945e480d101a56005b3671702cadf1e39bfd363260ea5ba4772"
+      },
+      {
+        "frame": 8084,
+        "star_task": 4,
+        "music_queue": 0,
+        "music_buffer": 0,
+        "y": 176,
+        "interval": 14,
+        "slot2_timer": 1,
+        "ram_sha256": "f5a58170904051f2098d50a7e719b98ef18b1008f60193e8b67be01fdec5e359"
+      },
+      {
+        "frame": 8099,
+        "star_task": 5,
+        "music_queue": 0,
+        "music_buffer": 0,
+        "y": 176,
+        "interval": 20,
+        "slot2_timer": 0,
+        "ram_sha256": "70b7aa63db77d11d5654674219c36b51d07220cfce22bcf0d87cc8869331dcf4"
+      }
+    ],
+    "queue_frame": 7759,
+    "actual_buffer_start": 7760,
+    "actual_buffer_clear": 8084,
+    "timer_expiry_star5": 8099,
+    "queue_to_expiry": 340,
+    "actual_music_slack": 15
+  }
+}

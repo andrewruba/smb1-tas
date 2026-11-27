@@ -1,0 +1,2579 @@
+{
+  "scope": "Offline audit only. No new controller histories or timing gain.",
+  "sha256": {
+    "experiments/E001-timing-calibration/calibration.json": "305ceb71c3f294949195cd1896bfc478c658d6d91283e6d180cde99a83d0f15f",
+    "experiments/E032-water-prefix-bound/catalog.py": "ee8e4954d7b965ac0439f0114527bc1018fedfff35e84b6583b7d0b430c62296",
+    "experiments/E034-first-room-departure/generate.py": "663bbbbb0e2501f7397932d400eb6d1cfd081da89411318da38d30d8c0760ce1",
+    "experiments/E038-raised-pipe-input-beam/plan.json": "a173f7e2861d84e762b403d8514ca2f9123451ee56b05146ba2ed61c20e264d5",
+    "experiments/E038-raised-pipe-input-beam/search.lua": "06485b878f9d5182b7ca89ec13a3bc774a5968828368359e213cb9f3bed099e6",
+    "experiments/E039-turnback-input-beam/plan.json": "a59d874b0804a12ec5a164c6efad0627f87c1654350e64241bdee6b62cea428b",
+    "experiments/E039-turnback-input-beam/search.lua": "572255b0cfb2cde3ca1910aa0b6cf20a7096da956cb056c49c3a5ed9c765543d",
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164",
+    "local/experiments/E001/calibration-001/baseline-a/trace.csv": "246a944d4053bf040c174ee5ddcfb4c272f45ea528cc734aa757b742b1097201",
+    "local/experiments/E001/calibration-001/baseline-b/trace.csv": "246a944d4053bf040c174ee5ddcfb4c272f45ea528cc734aa757b742b1097201",
+    "local/experiments/E001/calibration-001/pad-neutral/trace.csv": "246a944d4053bf040c174ee5ddcfb4c272f45ea528cc734aa757b742b1097201",
+    "local/experiments/E001/calibration-001/remove-final-jump/trace.csv": "bb1b54223bfab2adc0b1491e172231ce83a9adb6770074f39c7f180ea5f70dea",
+    "local/experiments/E001/calibration-001/trim-neutral/trace.csv": "246a944d4053bf040c174ee5ddcfb4c272f45ea528cc734aa757b742b1097201",
+    "local/experiments/E025/fresh-r000-001/events.csv": "ac01cb8ef1df044df6dfb0d7936d60a2d4f9af6092e65875693303885aba44a2",
+    "local/experiments/E032/validation-observed-001/checkpoints.csv": "d0ae9e9bce971554e45c9a6caede496ba034755d533167dbc41daa9659d286ff",
+    "local/experiments/E034/observed-001/checkpoints.csv": "5eb4ea7c933a4abf350c941cacbbac0d541b596fcc68bc09d0bf68127380566d",
+    "local/experiments/E038/approach-001/continuations.csv": "cb4d5bae531ea9ef6eebabfc964324a93635e71f635940057fb2c0d4e91e0f98",
+    "local/experiments/E038/approach-001/controls.csv": "574be6b0fd3e25cfa880163412e3cc0098ed7f173080d9692df8089fb5a5ca16",
+    "local/experiments/E039/joint-001/continuations.csv": "3541138d0b482a8016f9ea9a112b021a9bb3a22b9498ff3d886ad870b657b697",
+    "local/experiments/E039/joint-001/controls.csv": "7a6c0aa493848fbf1553c85706604415ec01715571f8bf92b65472eb1589e6bb",
+    "scripts/measure_timing.lua": "6d9871aaf122bff46c11a7533e473ab40eb470b2d04f9c08ab6a596bbf0adfc0",
+    "scripts/measure_timing.py": "51d8271b7f94a5de58e4eee326cdee414dafa9850e140dfb92ce66ca5da9bb8d"
+  },
+  "first_hit_checks": {
+    "E001/baseline-a": {
+      "path": "local/experiments/E001/calibration-001/baseline-a/trace.csv",
+      "rows": 19000,
+      "histories": 1,
+      "first_hit_distribution": [
+        {
+          "without": 16719,
+          "original": 16719,
+          "count": 1
+        }
+      ],
+      "changed_first_hits": {},
+      "later_destination_mismatch_rows": 140,
+      "first_later_mismatch": {
+        "trial": "baseline",
+        "frame": 17275,
+        "destination": {
+          "area_pointer": 101,
+          "entrance_page": 16
+        }
+      },
+      "by_trial": {
+        "baseline": {
+          "first_without_destination": 16719,
+          "first_original_predicate": 16719
+        }
+      }
+    },
+    "E001/baseline-b": {
+      "path": "local/experiments/E001/calibration-001/baseline-b/trace.csv",
+      "rows": 19000,
+      "histories": 1,
+      "first_hit_distribution": [
+        {
+          "without": 16719,
+          "original": 16719,
+          "count": 1
+        }
+      ],
+      "changed_first_hits": {},
+      "later_destination_mismatch_rows": 140,
+      "first_later_mismatch": {
+        "trial": "baseline",
+        "frame": 17275,
+        "destination": {
+          "area_pointer": 101,
+          "entrance_page": 16
+        }
+      },
+      "by_trial": {
+        "baseline": {
+          "first_without_destination": 16719,
+          "first_original_predicate": 16719
+        }
+      }
+    },
+    "E001/trim-neutral": {
+      "path": "local/experiments/E001/calibration-001/trim-neutral/trace.csv",
+      "rows": 19000,
+      "histories": 1,
+      "first_hit_distribution": [
+        {
+          "without": 16719,
+          "original": 16719,
+          "count": 1
+        }
+      ],
+      "changed_first_hits": {},
+      "later_destination_mismatch_rows": 140,
+      "first_later_mismatch": {
+        "trial": "baseline",
+        "frame": 17275,
+        "destination": {
+          "area_pointer": 101,
+          "entrance_page": 16
+        }
+      },
+      "by_trial": {
+        "baseline": {
+          "first_without_destination": 16719,
+          "first_original_predicate": 16719
+        }
+      }
+    },
+    "E001/pad-neutral": {
+      "path": "local/experiments/E001/calibration-001/pad-neutral/trace.csv",
+      "rows": 19000,
+      "histories": 1,
+      "first_hit_distribution": [
+        {
+          "without": 16719,
+          "original": 16719,
+          "count": 1
+        }
+      ],
+      "changed_first_hits": {},
+      "later_destination_mismatch_rows": 140,
+      "first_later_mismatch": {
+        "trial": "baseline",
+        "frame": 17275,
+        "destination": {
+          "area_pointer": 101,
+          "entrance_page": 16
+        }
+      },
+      "by_trial": {
+        "baseline": {
+          "first_without_destination": 16719,
+          "first_original_predicate": 16719
+        }
+      }
+    },
+    "E001/remove-final-jump": {
+      "path": "local/experiments/E001/calibration-001/remove-final-jump/trace.csv",
+      "rows": 19000,
+      "histories": 1,
+      "first_hit_distribution": [
+        {
+          "without": 16719,
+          "original": 16719,
+          "count": 1
+        }
+      ],
+      "changed_first_hits": {},
+      "later_destination_mismatch_rows": 140,
+      "first_later_mismatch": {
+        "trial": "baseline",
+        "frame": 17275,
+        "destination": {
+          "area_pointer": 101,
+          "entrance_page": 16
+        }
+      },
+      "by_trial": {
+        "baseline": {
+          "first_without_destination": 16719,
+          "first_original_predicate": 16719
+        }
+      }
+    },
+    "E034": {
+      "path": "local/experiments/E034/observed-001/checkpoints.csv",
+      "rows": 75700,
+      "histories": 100,
+      "first_hit_distribution": [
+        {
+          "without": 15917,
+          "original": 15917,
+          "count": 3
+        },
+        {
+          "without": null,
+          "original": null,
+          "count": 97
+        }
+      ],
+      "changed_first_hits": {},
+      "later_destination_mismatch_rows": 42,
+      "first_later_mismatch": {
+        "trial": "baseline",
+        "frame": 15967,
+        "destination": {
+          "pointer": 101,
+          "entrance": 1
+        }
+      },
+      "by_trial": {
+        "baseline": {
+          "first_without_destination": 15917,
+          "first_original_predicate": 15917
+        },
+        "inherited-noop": {
+          "first_without_destination": 15917,
+          "first_original_predicate": 15917
+        },
+        "pipe-window-control": {
+          "first_without_destination": 15917,
+          "first_original_predicate": 15917
+        },
+        "ground-rb-no-hop": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15230-jump15240-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15230-jump15240-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15230-jump15241-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15230-jump15241-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15230-jump15242-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15230-jump15242-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15230-jump15243-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15230-jump15243-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15230-jump15244-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15230-jump15244-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15230-jump15245-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15230-jump15245-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15230-jump15246-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15230-jump15246-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15230-jump15247-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15230-jump15247-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15230-jump15248-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15230-jump15248-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15230-jump15249-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15230-jump15249-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15230-jump15250-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15230-jump15250-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15230-jump15251-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15230-jump15251-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15232-jump15240-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15232-jump15240-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15232-jump15241-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15232-jump15241-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15232-jump15242-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15232-jump15242-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15232-jump15243-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15232-jump15243-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15232-jump15244-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15232-jump15244-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15232-jump15245-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15232-jump15245-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15232-jump15246-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15232-jump15246-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15232-jump15247-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15232-jump15247-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15232-jump15248-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15232-jump15248-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15232-jump15249-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15232-jump15249-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15232-jump15250-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15232-jump15250-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15232-jump15251-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15232-jump15251-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15234-jump15240-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15234-jump15240-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15234-jump15241-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15234-jump15241-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15234-jump15242-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15234-jump15242-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15234-jump15243-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15234-jump15243-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15234-jump15244-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15234-jump15244-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15234-jump15245-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15234-jump15245-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15234-jump15246-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15234-jump15246-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15234-jump15247-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15234-jump15247-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15234-jump15248-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15234-jump15248-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15234-jump15249-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15234-jump15249-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15234-jump15250-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15234-jump15250-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15234-jump15251-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15234-jump15251-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15236-jump15240-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15236-jump15240-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15236-jump15241-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15236-jump15241-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15236-jump15242-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15236-jump15242-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15236-jump15243-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15236-jump15243-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15236-jump15244-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15236-jump15244-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15236-jump15245-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15236-jump15245-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15236-jump15246-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15236-jump15246-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15236-jump15247-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15236-jump15247-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15236-jump15248-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15236-jump15248-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15236-jump15249-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15236-jump15249-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15236-jump15250-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15236-jump15250-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15236-jump15251-h1": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alt15236-jump15251-h4": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        }
+      }
+    },
+    "E032": {
+      "path": "local/experiments/E032/validation-observed-001/checkpoints.csv",
+      "rows": 22158,
+      "histories": 18,
+      "first_hit_distribution": [
+        {
+          "without": 17589,
+          "original": 17589,
+          "count": 2
+        },
+        {
+          "without": null,
+          "original": null,
+          "count": 16
+        }
+      ],
+      "changed_first_hits": {},
+      "later_destination_mismatch_rows": 0,
+      "first_later_mismatch": null,
+      "by_trial": {
+        "baseline": {
+          "first_without_destination": 17589,
+          "first_original_predicate": 17589
+        },
+        "inherited-noop": {
+          "first_without_destination": 17589,
+          "first_original_predicate": 17589
+        },
+        "sustained-r": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "sustained-lr": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "sustained-l": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "sustained-rd": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "sustained-rda": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "sustained-b": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alternating-a16720": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "alternating-a16742": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "gap-stroke-16721": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "gap-stroke-16725": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "gap-stroke-16729": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "gap-stroke-16731": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "gap-stroke-16735": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "threshold-rd": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "threshold-b": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        },
+        "threshold-neutral": {
+          "first_without_destination": null,
+          "first_original_predicate": null
+        }
+      }
+    }
+  },
+  "selected_continuation_checks": {
+    "E038": {
+      "path": "local/experiments/E038/approach-001/continuations.csv",
+      "count": 64,
+      "ready_distribution": {
+        "16354": 63,
+        "16355": 1
+      },
+      "all_ready_minus_entry": 170,
+      "loaded_area_data_values": [
+        41980
+      ],
+      "loaded_enemy_data_values": [
+        40479
+      ],
+      "scope": "Saved terminals and already-scored milestones; no full per-frame continuation traces.",
+      "rows": [
+        {
+          "entry_id": 1,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 2,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 157,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 158,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 159,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 160,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 161,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 162,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 163,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 164,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 165,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 166,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 167,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 168,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 9,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 10,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 13,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 14,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 73,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 74,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 77,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 78,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 81,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 82,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 83,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 84,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 87,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 88,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 91,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 92,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 95,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 96,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 99,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 100,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 103,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 104,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 107,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 108,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 109,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 110,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 111,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 112,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 113,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 114,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 115,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 116,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 117,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 118,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 119,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 120,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 121,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 122,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 7,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 8,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 11,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 12,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 123,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 124,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 71,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 72,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 125,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 126,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 127,
+          "entry_frame": 16184,
+          "original_ready": 16354,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        },
+        {
+          "entry_id": 351,
+          "entry_frame": 16185,
+          "original_ready": 16355,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 3,
+          "terminal_pointer": 101,
+          "terminal_entrance": 1,
+          "terminal_xpage": 12,
+          "loaded_area_data": 41980,
+          "loaded_enemy_data": 40479,
+          "terminal_matches_original": false
+        }
+      ]
+    },
+    "E039": {
+      "path": "local/experiments/E039/joint-001/continuations.csv",
+      "count": 64,
+      "ready_distribution": {
+        "16719": 16,
+        "16720": 39,
+        "16721": 1,
+        "16722": 1,
+        "16723": 1,
+        "16724": 1,
+        "16725": 1,
+        "16726": 1,
+        "16728": 1,
+        "16729": 1,
+        "16730": 1
+      },
+      "all_ready_minus_entry": 170,
+      "loaded_area_data_values": [
+        44738
+      ],
+      "loaded_enemy_data_values": [
+        41371
+      ],
+      "scope": "Saved terminals and already-scored milestones; no full per-frame continuation traces.",
+      "rows": [
+        {
+          "entry_id": 1,
+          "entry_frame": 16549,
+          "original_ready": 16719,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 2,
+          "entry_frame": 16549,
+          "original_ready": 16719,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 3,
+          "entry_frame": 16549,
+          "original_ready": 16719,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 4,
+          "entry_frame": 16549,
+          "original_ready": 16719,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 5,
+          "entry_frame": 16549,
+          "original_ready": 16719,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 6,
+          "entry_frame": 16549,
+          "original_ready": 16719,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 7,
+          "entry_frame": 16549,
+          "original_ready": 16719,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 8,
+          "entry_frame": 16549,
+          "original_ready": 16719,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 9,
+          "entry_frame": 16549,
+          "original_ready": 16719,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 10,
+          "entry_frame": 16549,
+          "original_ready": 16719,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 11,
+          "entry_frame": 16549,
+          "original_ready": 16719,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 12,
+          "entry_frame": 16549,
+          "original_ready": 16719,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 13,
+          "entry_frame": 16549,
+          "original_ready": 16719,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 14,
+          "entry_frame": 16549,
+          "original_ready": 16719,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 15,
+          "entry_frame": 16549,
+          "original_ready": 16719,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 16,
+          "entry_frame": 16549,
+          "original_ready": 16719,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 17,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 18,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 19,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 20,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 21,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 22,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 27,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 28,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 29,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 30,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 31,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 32,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 39,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 40,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 41,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 42,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 45,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 46,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 47,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 48,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 51,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 52,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 53,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 54,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 57,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 58,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 59,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 60,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 23,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 24,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 25,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 26,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 33,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 34,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 35,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 36,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 37,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 38,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 81,
+          "entry_frame": 16550,
+          "original_ready": 16720,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 235,
+          "entry_frame": 16551,
+          "original_ready": 16721,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 307,
+          "entry_frame": 16552,
+          "original_ready": 16722,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 385,
+          "entry_frame": 16553,
+          "original_ready": 16723,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 475,
+          "entry_frame": 16554,
+          "original_ready": 16724,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 577,
+          "entry_frame": 16555,
+          "original_ready": 16725,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 635,
+          "entry_frame": 16556,
+          "original_ready": 16726,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 651,
+          "entry_frame": 16558,
+          "original_ready": 16728,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 653,
+          "entry_frame": 16559,
+          "original_ready": 16729,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        },
+        {
+          "entry_id": 701,
+          "entry_frame": 16560,
+          "original_ready": 16730,
+          "ready_minus_entry": 170,
+          "terminal_engine": 8,
+          "terminal_type": 0,
+          "terminal_pointer": 2,
+          "terminal_entrance": 0,
+          "terminal_xpage": 0,
+          "loaded_area_data": 44738,
+          "loaded_enemy_data": 41371,
+          "terminal_matches_original": true
+        }
+      ]
+    }
+  },
+  "baseline_initializations": [
+    {
+      "frame": 15058,
+      "visit": 14,
+      "area_pointer": 101,
+      "entrance": 8,
+      "engine": 5,
+      "camera_page": 13,
+      "camera_x": 85
+    },
+    {
+      "frame": 15796,
+      "visit": 15,
+      "area_pointer": 229,
+      "entrance": 7,
+      "engine": 3,
+      "camera_page": 0,
+      "camera_x": 197
+    },
+    {
+      "frame": 16233,
+      "visit": 16,
+      "area_pointer": 101,
+      "entrance": 12,
+      "engine": 3,
+      "camera_page": 9,
+      "camera_x": 53
+    },
+    {
+      "frame": 16598,
+      "visit": 17,
+      "area_pointer": 2,
+      "entrance": 0,
+      "engine": 3,
+      "camera_page": 13,
+      "camera_x": 17
+    },
+    {
+      "frame": 17468,
+      "visit": 18,
+      "area_pointer": 101,
+      "entrance": 16,
+      "engine": 2,
+      "camera_page": 3,
+      "camera_x": 128
+    }
+  ]
+}

@@ -1,0 +1,1173 @@
+{
+  "scope": "source and retained R000 evidence; zero new gameplay",
+  "sha256": {
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164",
+    "external/smb1-disassembly/src/levels/enemies.asm": "6757f4541c62467555302e26135faad42ef2ecc4ae6a267b29ad20c52615efe2",
+    "external/smb1-disassembly/src/levels/objects.asm": "b9fbea0d03404a66977e3f4f400db56e48ece23f104da5e5d383683573b3198b",
+    "external/smb1-disassembly/src/levels/levels.asm": "f7125720a2e991c401a4f4f5e65f7930160a7a0e949ebfb5a7561b8effbb6a5b",
+    "local/experiments/E025/fresh-r000-001/trace.csv": "558082d7de5a2e64159893bd3df96615c9a5f66593e85c964a45489f894a919c",
+    "experiments/E033-position-geometry-audit/entrance-prerequisites.md": "dcb288e634e4c80b09462d95a166868ac5500edaa99a23e0e399d087a28e78fc",
+    "experiments/E048-tied-entry-phase/flag-entry-phase-audit.md": "2c61bbb9a4202f943078d01b19dd59fc789b9789c0f9fb16f337ee8a7c5cb492",
+    "experiments/E051-castle-star-slot-overwrite/initial-source-audit/README.md": "b45b38822ad4437d77bccf3a1cc9c04e65a128ecfb8504bee06697a0c0e6a1f7",
+    "experiments/E053-powered-route-prerequisites/transition-followup/README.md": "9dedcf452107eba2b715ddd3635320ca9d86ecba80f951423b2cdc61025a55a9"
+  },
+  "castle_header": [
+    91,
+    6
+  ],
+  "castle_destinations": [
+    {
+      "offset": 2,
+      "bytes": [
+        142,
+        101,
+        225
+      ],
+      "page": 3,
+      "world_x": 896,
+      "row": 14,
+      "page_control": false,
+      "destination": 101,
+      "entrance": 1,
+      "world": 7
+    },
+    {
+      "offset": 9,
+      "bytes": [
+        62,
+        229,
+        231
+      ],
+      "page": 5,
+      "world_x": 1328,
+      "row": 14,
+      "page_control": false,
+      "destination": 229,
+      "entrance": 7,
+      "world": 7
+    },
+    {
+      "offset": 18,
+      "bytes": [
+        94,
+        101,
+        225
+      ],
+      "page": 8,
+      "world_x": 2128,
+      "row": 14,
+      "page_control": false,
+      "destination": 101,
+      "entrance": 1,
+      "world": 7
+    },
+    {
+      "offset": 29,
+      "bytes": [
+        254,
+        101,
+        236
+      ],
+      "page": 9,
+      "world_x": 2544,
+      "row": 14,
+      "page_control": false,
+      "destination": 101,
+      "entrance": 12,
+      "world": 7
+    },
+    {
+      "offset": 34,
+      "bytes": [
+        78,
+        101,
+        225
+      ],
+      "page": 13,
+      "world_x": 3392,
+      "row": 14,
+      "page_control": false,
+      "destination": 101,
+      "entrance": 1,
+      "world": 7
+    },
+    {
+      "offset": 39,
+      "bytes": [
+        78,
+        2,
+        224
+      ],
+      "page": 14,
+      "world_x": 3648,
+      "row": 14,
+      "page_control": false,
+      "destination": 2,
+      "entrance": 0,
+      "world": 7
+    },
+    {
+      "offset": 44,
+      "bytes": [
+        254,
+        229,
+        225
+      ],
+      "page": 16,
+      "world_x": 4336,
+      "row": 14,
+      "page_control": false,
+      "destination": 229,
+      "entrance": 1,
+      "world": 7
+    }
+  ],
+  "water_destinations": [
+    {
+      "offset": 16,
+      "bytes": [
+        46,
+        101,
+        240
+      ],
+      "page": 4,
+      "world_x": 1056,
+      "row": 14,
+      "page_control": false
+    }
+  ],
+  "castle_loop_objects": [
+    {
+      "offset": 18,
+      "bytes": [
+        77,
+        75
+      ],
+      "page": 3,
+      "world_x": 832,
+      "row": 13,
+      "page_control": false
+    },
+    {
+      "offset": 42,
+      "bytes": [
+        237,
+        75
+      ],
+      "page": 7,
+      "world_x": 2016,
+      "row": 13,
+      "page_control": false
+    },
+    {
+      "offset": 78,
+      "bytes": [
+        61,
+        203
+      ],
+      "page": 14,
+      "world_x": 3632,
+      "row": 13,
+      "page_control": false
+    }
+  ],
+  "castle_frenzy_objects": [
+    {
+      "offset": 74,
+      "bytes": [
+        221,
+        72
+      ],
+      "page": 13,
+      "world_x": 3536,
+      "row": 13,
+      "page_control": false
+    },
+    {
+      "offset": 82,
+      "bytes": [
+        173,
+        74
+      ],
+      "page": 14,
+      "world_x": 3744,
+      "row": 13,
+      "page_control": false
+    }
+  ],
+  "castle_small_objects": [
+    {
+      "offset": 52,
+      "bytes": [
+        103,
+        2
+      ],
+      "page": 9,
+      "world_x": 2400,
+      "row": 7,
+      "page_control": false
+    }
+  ],
+  "castle_enemy_records": [
+    {
+      "offset": 0,
+      "bytes": [
+        15,
+        3
+      ],
+      "page": 3,
+      "world_x": 768,
+      "row": 15,
+      "page_control": true
+    },
+    {
+      "offset": 2,
+      "bytes": [
+        142,
+        101,
+        225
+      ],
+      "page": 3,
+      "world_x": 896,
+      "row": 14,
+      "page_control": false
+    },
+    {
+      "offset": 5,
+      "bytes": [
+        187,
+        56
+      ],
+      "page": 3,
+      "world_x": 944,
+      "row": 11,
+      "page_control": false
+    },
+    {
+      "offset": 7,
+      "bytes": [
+        109,
+        168
+      ],
+      "page": 4,
+      "world_x": 1120,
+      "row": 13,
+      "page_control": false
+    },
+    {
+      "offset": 9,
+      "bytes": [
+        62,
+        229,
+        231
+      ],
+      "page": 5,
+      "world_x": 1328,
+      "row": 14,
+      "page_control": false
+    },
+    {
+      "offset": 12,
+      "bytes": [
+        15,
+        8
+      ],
+      "page": 8,
+      "world_x": 2048,
+      "row": 15,
+      "page_control": true
+    },
+    {
+      "offset": 14,
+      "bytes": [
+        11,
+        2
+      ],
+      "page": 8,
+      "world_x": 2048,
+      "row": 11,
+      "page_control": false
+    },
+    {
+      "offset": 16,
+      "bytes": [
+        43,
+        2
+      ],
+      "page": 8,
+      "world_x": 2080,
+      "row": 11,
+      "page_control": false
+    },
+    {
+      "offset": 18,
+      "bytes": [
+        94,
+        101,
+        225
+      ],
+      "page": 8,
+      "world_x": 2128,
+      "row": 14,
+      "page_control": false
+    },
+    {
+      "offset": 21,
+      "bytes": [
+        187,
+        14
+      ],
+      "page": 8,
+      "world_x": 2224,
+      "row": 11,
+      "page_control": false
+    },
+    {
+      "offset": 23,
+      "bytes": [
+        219,
+        14
+      ],
+      "page": 8,
+      "world_x": 2256,
+      "row": 11,
+      "page_control": false
+    },
+    {
+      "offset": 25,
+      "bytes": [
+        187,
+        142
+      ],
+      "page": 9,
+      "world_x": 2480,
+      "row": 11,
+      "page_control": false
+    },
+    {
+      "offset": 27,
+      "bytes": [
+        219,
+        14
+      ],
+      "page": 9,
+      "world_x": 2512,
+      "row": 11,
+      "page_control": false
+    },
+    {
+      "offset": 29,
+      "bytes": [
+        254,
+        101,
+        236
+      ],
+      "page": 9,
+      "world_x": 2544,
+      "row": 14,
+      "page_control": false
+    },
+    {
+      "offset": 32,
+      "bytes": [
+        15,
+        13
+      ],
+      "page": 13,
+      "world_x": 3328,
+      "row": 15,
+      "page_control": true
+    },
+    {
+      "offset": 34,
+      "bytes": [
+        78,
+        101,
+        225
+      ],
+      "page": 13,
+      "world_x": 3392,
+      "row": 14,
+      "page_control": false
+    },
+    {
+      "offset": 37,
+      "bytes": [
+        15,
+        14
+      ],
+      "page": 14,
+      "world_x": 3584,
+      "row": 15,
+      "page_control": true
+    },
+    {
+      "offset": 39,
+      "bytes": [
+        78,
+        2,
+        224
+      ],
+      "page": 14,
+      "world_x": 3648,
+      "row": 14,
+      "page_control": false
+    },
+    {
+      "offset": 42,
+      "bytes": [
+        15,
+        16
+      ],
+      "page": 16,
+      "world_x": 4096,
+      "row": 15,
+      "page_control": true
+    },
+    {
+      "offset": 44,
+      "bytes": [
+        254,
+        229,
+        225
+      ],
+      "page": 16,
+      "world_x": 4336,
+      "row": 14,
+      "page_control": false
+    },
+    {
+      "offset": 47,
+      "bytes": [
+        27,
+        133
+      ],
+      "page": 17,
+      "world_x": 4368,
+      "row": 11,
+      "page_control": false
+    },
+    {
+      "offset": 49,
+      "bytes": [
+        123,
+        12
+      ],
+      "page": 17,
+      "world_x": 4464,
+      "row": 11,
+      "page_control": false
+    },
+    {
+      "offset": 51,
+      "bytes": [
+        91,
+        149
+      ],
+      "page": 18,
+      "world_x": 4688,
+      "row": 11,
+      "page_control": false
+    },
+    {
+      "offset": 53,
+      "bytes": [
+        120,
+        45
+      ],
+      "page": 18,
+      "world_x": 4720,
+      "row": 8,
+      "page_control": false
+    },
+    {
+      "offset": 55,
+      "bytes": [
+        144,
+        181
+      ],
+      "page": 19,
+      "world_x": 5008,
+      "row": 0,
+      "page_control": false
+    }
+  ],
+  "selected_trace_rows": [
+    {
+      "frame": 15740,
+      "visit": 14,
+      "world": 7,
+      "level": 3,
+      "mode": 1,
+      "task": 3,
+      "engine": 8,
+      "state": 1,
+      "area_type": 3,
+      "area_pointer": 229,
+      "entrance": 7,
+      "y": 105,
+      "y_high": 1,
+      "current_page": 6,
+      "current_column": 0,
+      "parser_task": 0,
+      "enemy_offset": 14,
+      "x": 1282.5625,
+      "camera": 1170,
+      "enemies": [
+        {
+          "slot": 0,
+          "id": 13,
+          "x": 1304,
+          "y": 104
+        },
+        {
+          "slot": 1,
+          "id": 13,
+          "x": 1448,
+          "y": 95
+        }
+      ]
+    },
+    {
+      "frame": 15741,
+      "visit": 14,
+      "world": 7,
+      "level": 3,
+      "mode": 1,
+      "task": 3,
+      "engine": 8,
+      "state": 1,
+      "area_type": 3,
+      "area_pointer": 229,
+      "entrance": 7,
+      "y": 102,
+      "y_high": 1,
+      "current_page": 2,
+      "current_column": 0,
+      "parser_task": 0,
+      "enemy_offset": 2,
+      "x": 261.0625,
+      "camera": 149,
+      "enemies": []
+    },
+    {
+      "frame": 15747,
+      "visit": 14,
+      "world": 7,
+      "level": 3,
+      "mode": 1,
+      "task": 3,
+      "engine": 3,
+      "state": 0,
+      "area_type": 3,
+      "area_pointer": 229,
+      "entrance": 7,
+      "y": 96,
+      "y_high": 1,
+      "current_page": 2,
+      "current_column": 0,
+      "parser_task": 6,
+      "enemy_offset": 2,
+      "x": 276.0625,
+      "camera": 164,
+      "enemies": []
+    },
+    {
+      "frame": 15917,
+      "visit": 15,
+      "world": 7,
+      "level": 3,
+      "mode": 1,
+      "task": 3,
+      "engine": 8,
+      "state": 0,
+      "area_type": 3,
+      "area_pointer": 229,
+      "entrance": 7,
+      "y": 144,
+      "y_high": 1,
+      "current_page": 8,
+      "current_column": 8,
+      "parser_task": 0,
+      "enemy_offset": 18,
+      "x": 1848.0,
+      "camera": 1792,
+      "enemies": [
+        {
+          "slot": 0,
+          "id": 13,
+          "x": 1848,
+          "y": 176
+        },
+        {
+          "slot": 1,
+          "id": 13,
+          "x": 1960,
+          "y": 136
+        },
+        {
+          "slot": 2,
+          "id": 13,
+          "x": 2120,
+          "y": 176
+        },
+        {
+          "slot": 3,
+          "id": 2,
+          "x": 2001,
+          "y": 184
+        },
+        {
+          "slot": 4,
+          "id": 2,
+          "x": 2033,
+          "y": 184
+        }
+      ]
+    },
+    {
+      "frame": 16184,
+      "visit": 15,
+      "world": 7,
+      "level": 3,
+      "mode": 1,
+      "task": 3,
+      "engine": 3,
+      "state": 0,
+      "area_type": 3,
+      "area_pointer": 101,
+      "entrance": 12,
+      "y": 64,
+      "y_high": 1,
+      "current_page": 10,
+      "current_column": 8,
+      "parser_task": 0,
+      "enemy_offset": 34,
+      "x": 2436.25,
+      "camera": 2315,
+      "enemies": [
+        {
+          "slot": 2,
+          "id": 14,
+          "x": 2444,
+          "y": 149
+        },
+        {
+          "slot": 3,
+          "id": 14,
+          "x": 2481,
+          "y": 171
+        }
+      ]
+    },
+    {
+      "frame": 16300,
+      "visit": 16,
+      "world": 7,
+      "level": 3,
+      "mode": 1,
+      "task": 3,
+      "engine": 7,
+      "state": 0,
+      "area_type": 3,
+      "area_pointer": 101,
+      "entrance": 12,
+      "y": 198,
+      "y_high": 1,
+      "current_page": 13,
+      "current_column": 8,
+      "parser_task": 0,
+      "enemy_offset": 34,
+      "x": 3128.0,
+      "camera": 3072,
+      "enemies": [
+        {
+          "slot": 0,
+          "id": 13,
+          "x": 3128,
+          "y": 176
+        },
+        {
+          "slot": 1,
+          "id": 13,
+          "x": 3272,
+          "y": 107
+        },
+        {
+          "slot": 2,
+          "id": 13,
+          "x": 3400,
+          "y": 112
+        }
+      ]
+    },
+    {
+      "frame": 16354,
+      "visit": 16,
+      "world": 7,
+      "level": 3,
+      "mode": 1,
+      "task": 3,
+      "engine": 8,
+      "state": 0,
+      "area_type": 3,
+      "area_pointer": 101,
+      "entrance": 12,
+      "y": 144,
+      "y_high": 1,
+      "current_page": 13,
+      "current_column": 8,
+      "parser_task": 0,
+      "enemy_offset": 34,
+      "x": 3128.0,
+      "camera": 3072,
+      "enemies": [
+        {
+          "slot": 0,
+          "id": 13,
+          "x": 3128,
+          "y": 176
+        },
+        {
+          "slot": 1,
+          "id": 13,
+          "x": 3272,
+          "y": 104
+        },
+        {
+          "slot": 2,
+          "id": 13,
+          "x": 3400,
+          "y": 112
+        }
+      ]
+    },
+    {
+      "frame": 16437,
+      "visit": 16,
+      "world": 7,
+      "level": 3,
+      "mode": 1,
+      "task": 3,
+      "engine": 8,
+      "state": 2,
+      "area_type": 3,
+      "area_pointer": 101,
+      "entrance": 1,
+      "y": 96,
+      "y_high": 1,
+      "current_page": 13,
+      "current_column": 13,
+      "parser_task": 2,
+      "enemy_offset": 39,
+      "x": 3293.25,
+      "camera": 3181,
+      "enemies": [
+        {
+          "slot": 0,
+          "id": 20,
+          "x": 3453,
+          "y": 248
+        },
+        {
+          "slot": 1,
+          "id": 13,
+          "x": 3272,
+          "y": 128
+        },
+        {
+          "slot": 2,
+          "id": 13,
+          "x": 3400,
+          "y": 88
+        }
+      ]
+    },
+    {
+      "frame": 16483,
+      "visit": 16,
+      "world": 7,
+      "level": 3,
+      "mode": 1,
+      "task": 3,
+      "engine": 8,
+      "state": 1,
+      "area_type": 3,
+      "area_pointer": 101,
+      "entrance": 1,
+      "y": 65,
+      "y_high": 1,
+      "current_page": 14,
+      "current_column": 4,
+      "parser_task": 7,
+      "enemy_offset": 39,
+      "x": 3408.25,
+      "camera": 3296,
+      "enemies": [
+        {
+          "slot": 0,
+          "id": 20,
+          "x": 3510,
+          "y": 75
+        },
+        {
+          "slot": 1,
+          "id": 13,
+          "x": 3272,
+          "y": 125
+        },
+        {
+          "slot": 2,
+          "id": 13,
+          "x": 3400,
+          "y": 88
+        },
+        {
+          "slot": 3,
+          "id": 20,
+          "x": 3357,
+          "y": 122
+        },
+        {
+          "slot": 4,
+          "id": 13,
+          "x": 3656,
+          "y": 128
+        }
+      ]
+    },
+    {
+      "frame": 16525,
+      "visit": 16,
+      "world": 7,
+      "level": 3,
+      "mode": 1,
+      "task": 3,
+      "engine": 8,
+      "state": 1,
+      "area_type": 3,
+      "area_pointer": 2,
+      "entrance": 0,
+      "y": 105,
+      "y_high": 1,
+      "current_page": 14,
+      "current_column": 8,
+      "parser_task": 0,
+      "enemy_offset": 44,
+      "x": 3452.4375,
+      "camera": 3345,
+      "enemies": [
+        {
+          "slot": 0,
+          "id": 20,
+          "x": 3563,
+          "y": 18
+        },
+        {
+          "slot": 1,
+          "id": 20,
+          "x": 3388,
+          "y": 248
+        },
+        {
+          "slot": 2,
+          "id": 13,
+          "x": 3400,
+          "y": 108
+        },
+        {
+          "slot": 3,
+          "id": 20,
+          "x": 3436,
+          "y": 26
+        },
+        {
+          "slot": 4,
+          "id": 13,
+          "x": 3656,
+          "y": 107
+        }
+      ]
+    },
+    {
+      "frame": 16549,
+      "visit": 16,
+      "world": 7,
+      "level": 3,
+      "mode": 1,
+      "task": 3,
+      "engine": 3,
+      "state": 0,
+      "area_type": 3,
+      "area_pointer": 2,
+      "entrance": 0,
+      "y": 80,
+      "y_high": 1,
+      "current_page": 14,
+      "current_column": 8,
+      "parser_task": 0,
+      "enemy_offset": 44,
+      "x": 3404.875,
+      "camera": 3345,
+      "enemies": [
+        {
+          "slot": 0,
+          "id": 20,
+          "x": 3593,
+          "y": 28
+        },
+        {
+          "slot": 1,
+          "id": 20,
+          "x": 3439,
+          "y": 144
+        },
+        {
+          "slot": 2,
+          "id": 13,
+          "x": 3400,
+          "y": 112
+        },
+        {
+          "slot": 3,
+          "id": 20,
+          "x": 3481,
+          "y": 17
+        },
+        {
+          "slot": 4,
+          "id": 13,
+          "x": 3656,
+          "y": 104
+        }
+      ]
+    },
+    {
+      "frame": 16719,
+      "visit": 17,
+      "world": 7,
+      "level": 3,
+      "mode": 1,
+      "task": 3,
+      "engine": 8,
+      "state": 0,
+      "area_type": 0,
+      "area_pointer": 2,
+      "entrance": 0,
+      "y": 144,
+      "y_high": 1,
+      "current_page": 1,
+      "current_column": 8,
+      "parser_task": 0,
+      "enemy_offset": 0,
+      "x": 56.0,
+      "camera": 0,
+      "enemies": [
+        {
+          "slot": 0,
+          "id": 13,
+          "x": 56,
+          "y": 176
+        }
+      ]
+    },
+    {
+      "frame": 17415,
+      "visit": 17,
+      "world": 7,
+      "level": 3,
+      "mode": 1,
+      "task": 3,
+      "engine": 2,
+      "state": 0,
+      "area_type": 0,
+      "area_pointer": 101,
+      "entrance": 16,
+      "y": 112,
+      "y_high": 1,
+      "current_page": 5,
+      "current_column": 0,
+      "parser_task": 0,
+      "enemy_offset": 19,
+      "x": 1076.3125,
+      "camera": 896,
+      "enemies": [
+        {
+          "slot": 0,
+          "id": 7,
+          "x": 856,
+          "y": 60
+        },
+        {
+          "slot": 1,
+          "id": 7,
+          "x": 974,
+          "y": 86
+        },
+        {
+          "slot": 2,
+          "id": 27,
+          "x": 900,
+          "y": 132
+        },
+        {
+          "slot": 3,
+          "id": 29,
+          "x": 1028,
+          "y": 116
+        }
+      ]
+    },
+    {
+      "frame": 17467,
+      "visit": 17,
+      "world": 7,
+      "level": 3,
+      "mode": 1,
+      "task": 0,
+      "engine": 2,
+      "state": 0,
+      "area_type": 0,
+      "area_pointer": 101,
+      "entrance": 16,
+      "y": 112,
+      "y_high": 1,
+      "current_page": 5,
+      "current_column": 0,
+      "parser_task": 0,
+      "enemy_offset": 19,
+      "x": 1088.125,
+      "camera": 896,
+      "enemies": [
+        {
+          "slot": 0,
+          "id": 7,
+          "x": 856,
+          "y": 85
+        },
+        {
+          "slot": 1,
+          "id": 7,
+          "x": 1006,
+          "y": 65
+        },
+        {
+          "slot": 2,
+          "id": 27,
+          "x": 900,
+          "y": 132
+        },
+        {
+          "slot": 3,
+          "id": 29,
+          "x": 1028,
+          "y": 116
+        }
+      ]
+    },
+    {
+      "frame": 17589,
+      "visit": 18,
+      "world": 7,
+      "level": 3,
+      "mode": 1,
+      "task": 3,
+      "engine": 8,
+      "state": 0,
+      "area_type": 3,
+      "area_pointer": 229,
+      "entrance": 1,
+      "y": 144,
+      "y_high": 1,
+      "current_page": 17,
+      "current_column": 8,
+      "parser_task": 0,
+      "enemy_offset": 49,
+      "x": 4152.0,
+      "camera": 4096,
+      "enemies": [
+        {
+          "slot": 0,
+          "id": 13,
+          "x": 4152,
+          "y": 176
+        },
+        {
+          "slot": 1,
+          "id": 13,
+          "x": 4264,
+          "y": 152
+        },
+        {
+          "slot": 4,
+          "id": 5,
+          "x": 4362,
+          "y": 184
+        }
+      ]
+    },
+    {
+      "frame": 17867,
+      "visit": 18,
+      "world": 7,
+      "level": 3,
+      "mode": 2,
+      "task": 0,
+      "engine": 8,
+      "state": 1,
+      "area_type": 3,
+      "area_pointer": 229,
+      "entrance": 1,
+      "y": 110,
+      "y_high": 1,
+      "current_page": 19,
+      "current_column": 6,
+      "parser_task": 0,
+      "enemy_offset": 55,
+      "x": 4805.0625,
+      "camera": 4588,
+      "enemies": [
+        {
+          "slot": 1,
+          "id": 45,
+          "x": 4726,
+          "y": 129
+        },
+        {
+          "slot": 3,
+          "id": 45,
+          "x": 4710,
+          "y": 137
+        }
+      ]
+    }
+  ],
+  "normal_engine8_inventory": {
+    "14": {
+      "max_active": 5,
+      "slot5_ids": [],
+      "low_ground_rows": 0
+    },
+    "15": {
+      "max_active": 5,
+      "slot5_ids": [],
+      "low_ground_rows": 0
+    },
+    "16": {
+      "max_active": 5,
+      "slot5_ids": [],
+      "low_ground_rows": 0
+    },
+    "17": {
+      "max_active": 4,
+      "slot5_ids": [],
+      "low_ground_rows": 0
+    },
+    "18": {
+      "max_active": 4,
+      "slot5_ids": [],
+      "low_ground_rows": 0
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "experiment": "E054",
+  "kind": "offline source and retained-evidence audit",
+  "baseline_record": "R000",
+  "new_controller_histories": 0,
+  "new_emulator_runs": 0,
+  "audit_inputs_and_scripts_sha256": {
+    "experiments/E054-route-prerequisite-audit/ending-clock/README.md": "48e0c22ac6b30b70e2577f0b0eef4b88131eed806fc3733ee92b8277672a0cb0",
+    "experiments/E054-route-prerequisite-audit/ending-clock/check.py": "15e02363ccbdb57fc2ed53663d6975832ab63dfb499c57b8a134434940905e2e",
+    "experiments/E054-route-prerequisite-audit/ending-clock/ending-gates.csv": "ef10030c0209d82b6fc0c151cc1874ba9a422613cbad24a2554c266b5a367133",
+    "experiments/E054-route-prerequisite-audit/ending-clock/facts.json": "c51d930dbc0dff63473779c3ca6891803e91cabf8c638077ba9d1821453df104",
+    "experiments/E054-route-prerequisite-audit/route-state/README.md": "02cd01ba08c786b506d8e46476261bbedb51020a87d32c8bfda21bc2df78f4ac",
+    "experiments/E054-route-prerequisite-audit/route-state/audit.py": "410ab822d7a6379a162f4cec6ac027efe1fe220c48afa4bc11a234600a61e693",
+    "experiments/E054-route-prerequisite-audit/route-state/check_room_predicates.py": "359a3c8809a8eedd34bb1b6dd51864df27cc4bd37efdb0454e65200b06c7460b",
+    "experiments/E054-route-prerequisite-audit/route-state/facts.json": "1b24b00cedf4aea583e97dfed3fc457b22fafda30f5811dcb0e57253b7ebbcc7",
+    "experiments/E054-route-prerequisite-audit/route-state/room-predicate-audit.md": "663cea3409c5610b654d84d226dbfafd32b3a9ee51869b37ae7876f43da7553f",
+    "experiments/E054-route-prerequisite-audit/route-state/room-predicate-facts.json": "3401842c93be347d55d56579708e9e321308d48b64a0c096cf76a6a44bf27167",
+    "experiments/E054-route-prerequisite-audit/warp-selector/README.md": "d64987617470ddeff7d1ff9ffc27817d07a8d3b8d7c18116abdf3b7df49aff72",
+    "experiments/E054-route-prerequisite-audit/warp-selector/facts.json": "3415dda3cff7f9686feb524ac002719ddcb0668887cd84a65a79ab07dd8c9cdb",
+    "experiments/E054-route-prerequisite-audit/warp-selector/selected-states.csv": "dab4dd70ee8dc7df45d67623ba550b25a1e9f63383f095a882bfb31c7d39c4e2",
+    "experiments/E054-route-prerequisite-audit/normal-four-two-slots/README.md": "0b95b757e2de65f836b43dacde8c8f46ace0d8d5b8165a26d3dae6f8a9994575",
+    "experiments/E054-route-prerequisite-audit/normal-four-two-slots/audit.py": "387c2be8eb31012de8d49b1903f46d3faf6ae8afa88948079c05c92e4a4c496e",
+    "experiments/E054-route-prerequisite-audit/normal-four-two-slots/e017-vine-approach.csv": "6e4f0934f115c516718dc75028060c2458ecc2bb522fb294c04be219fe0276a0",
+    "experiments/E054-route-prerequisite-audit/normal-four-two-slots/facts.json": "270a3a7351aaaa61f0e2ae99232c36b5a9bc7adf45c8947c35ba3e26c27421f8",
+    "experiments/E054-route-prerequisite-audit/normal-four-two-slots/selected-slots.csv": "7b1c2f34bd9d51e903a6a55694513e4e2daba0593ce5862ee60957109d7cdaf0",
+    "experiments/E054-route-prerequisite-audit/normal-four-two-slots/slot-events.csv": "edb85a09503c263247df39e8d9d621643f10e230292c218f42660e7d0d245bd7"
+  },
+  "scope": [
+    "ordinary1-2 warp selector lifecycle",
+    "normal ending pause/music ordering",
+    "8-4 loop dispatcher and room identities",
+    "retained E001/E032/E034 first-hit rescoring and E038/E039 terminal identity",
+    "normal4-2 six-slot pipe-destination prerequisite; source and retained observations only"
+  ]
+}
