@@ -108,3 +108,23 @@ python3 experiments/E099-one-two-wall-contact-search/lift2.py
 ```
 
 [Selected measurements](results.csv).
+
+The second-jump grid finds 72 upper supports and no Y64 support or
+X2688 crossing. The earliest upper support is on 3572 at
+X2676.375/Y48 and raw X speed −1. An E075 archived support at
+X2676.1875/Y48 on 3575 has the same raw left speed. Neither fixed
+suffix maintains its position at the seam.
+
+Test both supports with the adaptive worker. A fresh A-only jump on
+the next update may make the head touch the chamber's low brick ceiling
+and cancel upward movement before the right foot samples the shaft wall.
+The isolated next-update prediction from the archived support is
+X2677.125/Y44 with a one-pixel inward correction. Preserve that A-only
+path as a separate observation. Allow all 16 controller actions until
+3602 and the same Right+B tail through 3662. The new and archived seed
+budgets are 76,800 and 69,120 input expansions respectively.
+
+```sh
+python3 experiments/E099-one-two-wall-contact-search/search.py --seed new-upper
+python3 experiments/E099-one-two-wall-contact-search/search.py --seed archived-upper
+```

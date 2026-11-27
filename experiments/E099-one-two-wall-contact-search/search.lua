@@ -90,6 +90,9 @@ for frame=job.branch+1,job.last do
       expanded = expanded + 1
       assert(expanded<=job.expansion_limit)
       local next_path = parent.path..string.char(mask)
+      if job.branch>=3572 and frame==job.branch+1 and mask==1 then
+        save('head',frame,1,observation(next_path))
+      end
       if next_path==fixed.path then
         assert(ram()==fixed.bytes and emu.framecount()==fixed.counter)
         matched = true

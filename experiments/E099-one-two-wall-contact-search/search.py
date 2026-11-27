@@ -28,7 +28,12 @@ SEEDS = {
                    "584e2b73ed5354f9a43ffbeb0cc03f24e74fd02a8fed281bdd598ace76940acc"),
     "r000": (ROOT / "movies/reference/happylee-smb-warps-1715M.fm2",
              "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b"),
+    "new-upper": (OUT / "lift2-001/candidates/j3559h7-b3563-p3572r3584.fm2",
+                  "23f546c7effc1550968eaab5d93a360dc9e117ce3f7a40b2897f69a92433955c"),
+    "archived-upper": (E075 / "rebound-001/candidates/one-3551-21-3577-3.fm2",
+                       "2bebeea01e22ea2b7f13fb973e2ef7297ef5e4d55f75d37bff1bff4ea1e9b134"),
 }
+BRANCHES = {"new-upper": 3572, "archived-upper": 3575}
 
 
 def digest(path):
@@ -40,11 +45,12 @@ def main():
     parser.add_argument("--seed", choices=SEEDS, required=True)
     args = parser.parse_args()
     movie, expected = SEEDS[args.seed]
+    branch = BRANCHES.get(args.seed, BRANCH)
     assert digest(movie) == expected
     tools = runpy.run_path(str(ROOT / "experiments/E037-startup-input-beam/search.py"))
     harness = tools["h"]
     _, lines, indices, inputs = harness.read_movie(movie)
-    assert all(row[0] == 0 and row[1] in ACTIONS for row in inputs[BRANCH:TAIL])
+    assert all(row[0] == 0 and row[1] in ACTIONS for row in inputs[branch:TAIL])
     toolchain = json.loads((ROOT / "toolchain.json").read_text())
     rom = ROOT / toolchain["baseline"]["local_rom_path"]
     runner = ROOT / toolchain["nesl"]["executable_path"]
@@ -54,8 +60,8 @@ def main():
     out = OUT / f"{args.seed}-001"
     out.mkdir(parents=True)
     worker = HERE / "search.lua"
-    maximum = (LAST - BRANCH) * WIDTH * len(ACTIONS)
-    job = dict(rom=str(rom), out=str(out), inputs=inputs, branch=BRANCH, last=LAST,
+    maximum = (LAST - branch) * WIDTH * len(ACTIONS)
+    job = dict(rom=str(rom), out=str(out), inputs=inputs, branch=branch, last=LAST,
                tail=TAIL, width=WIDTH, actions=ACTIONS, expansion_limit=maximum)
     job_path = out / "job.lua"
     job_path.write_text("return " + harness.lua_value(job) + "\n")
@@ -64,8 +70,8 @@ def main():
         subprocess.run([str(runner), str(worker)], cwd=ROOT, stdout=stream, stderr=subprocess.STDOUT,
                        env=dict(os.environ, E099_INPUT_JOB=str(job_path)), timeout=450, check=True)
     expansions, controls = map(int, (out / "complete.txt").read_text().split())
-    assert expansions <= maximum and controls == TAIL - BRANCH
-    candidates = tools["export_paths"](out, {"branch": BRANCH}, lines, indices, ACTIONS)
+    assert expansions <= maximum and controls == TAIL - branch
+    candidates = tools["export_paths"](out, {"branch": branch}, lines, indices, ACTIONS)
     report = dict(status="complete", source=source, expansions=expansions, compared_frames=controls,
                   hashes={file.name: digest(file) for file in (movie, rom, runner, worker, job_path)},
                   candidates=candidates, outputs_sha256={file.name: digest(file) for file in out.glob("*.csv")})
