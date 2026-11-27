@@ -55,6 +55,15 @@
         "seam_support": 198
       },
       "run_sha256": "0cdbbf6d7fcd588542bcf0632f60e34edc46718b599f50bb218fcc6591ff19b5"
+    },
+    "return": {
+      "changed_entries": 22,
+      "distinct_changed_movies": 22,
+      "native_updates": 9235,
+      "events": {
+        "right_drop": 22
+      },
+      "run_sha256": "57921074355f94b09634e27e37a1bfeb1271dfb47c453d69d069ed125de05015"
     }
   },
   "upper_lift": {
@@ -210,10 +219,80 @@
     },
     "fastest_screen": null
   },
+  "roof_return": {
+    "3696": {
+      "frame": 3696,
+      "x": 2989.9375,
+      "y": 0,
+      "y_page": 1,
+      "pose": 2,
+      "x_speed": 36,
+      "y_speed": 0,
+      "camera": 2816,
+      "side_timer": 0,
+      "warp_control": 4
+    },
+    "3732": {
+      "frame": 3732,
+      "x": 3006.125,
+      "y": 128,
+      "y_page": 1,
+      "pose": 2,
+      "x_speed": -12,
+      "y_speed": 4,
+      "camera": 2816,
+      "side_timer": 0,
+      "warp_control": 4
+    },
+    "3734": {
+      "frame": 3734,
+      "x": 3005.4375,
+      "y": 136,
+      "y_page": 1,
+      "pose": 2,
+      "x_speed": 0,
+      "y_speed": 4,
+      "camera": 2816,
+      "side_timer": 16,
+      "warp_control": 4
+    },
+    "3758": {
+      "frame": 3758,
+      "x": 3006.3125,
+      "y": 176,
+      "y_page": 1,
+      "pose": 0,
+      "x_speed": -3,
+      "y_speed": 0,
+      "camera": 2816,
+      "side_timer": 11,
+      "warp_control": 4
+    },
+    "3830": {
+      "frame": 3830,
+      "x": 3006.375,
+      "y": 176,
+      "y_page": 1,
+      "pose": 0,
+      "x_speed": -3,
+      "y_speed": 0,
+      "camera": 2816,
+      "side_timer": 12,
+      "warp_control": 4
+    }
+  },
   "fceux": {
-    "through": 3595,
-    "shared_frames": 56,
-    "fields": 19,
-    "trace_sha256": "e6da9069966ff56f43b30f5b9d41d884d87729c1a71d8f2a4b6d54564b4c1ac8"
+    "roof": {
+      "through": 3595,
+      "shared_frames": 56,
+      "fields": 19,
+      "trace_sha256": "e6da9069966ff56f43b30f5b9d41d884d87729c1a71d8f2a4b6d54564b4c1ac8"
+    },
+    "return": {
+      "through": 3830,
+      "shared_frames": 137,
+      "fields": 19,
+      "trace_sha256": "6a959cc5df6aefb5f1229c9726d9afb24126fe46df49d0c2812a4790c1d18fbf"
+    }
   }
 }

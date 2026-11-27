@@ -263,3 +263,24 @@ python3 scripts/measure_timing.py --limit 3830 \
   --movie experiments/E075-one-two-upper-lift/candidates/roof-return.fm2 \
   --out local/experiments/E075/roof-return-fceux-001
 ```
+
+## Result
+
+Pinned FCEUX reproduces the new roof crossing and blocked return from the
+original start. It matches 19 shared fields across all 193 compared frames
+in the two replay windows. [Evidence](evidence.json) records the positions,
+native bounds, replay hashes, and timing gates. Reproduce it from the ignored
+local logs with the catalog command.
+
+```sh
+python3 experiments/E075-one-two-upper-lift/catalog.py
+```
+
+The seven batches total 2,289 changed trial entries, including the 24
+repetitions in the feet-first batch. The roof crossing is a verified local
+gain of 18 frames. The ordinary descent and return miss the earlier pipe
+deadline. The tested low approaches reach the seam earlier and fail to exit
+the wall. No tested movie starts 4-1 early, so this experiment makes no
+full-run timing claim. R000 remains the project best at 17,868 displayed
+frames. A further route would need a different drop or a way to preserve
+inward motion at the low wall contact.
