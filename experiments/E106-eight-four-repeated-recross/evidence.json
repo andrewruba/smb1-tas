@@ -1,0 +1,270 @@
+{
+  "model": {
+    "archives": {
+      "phase-e092-001": "918f16e1bbf79315e955235022c2585488897f4be2443ba869395d3d3265b717",
+      "phase-e063-001": "8ca59739f2b6bad1738e5ec671b0e9f60f14945e9f6e7fc1363c5bc106cc7686"
+    },
+    "compared_ground_updates": 2451,
+    "distinct_archive_starts": {
+      "16508": 39,
+      "16509": 66
+    },
+    "transitions": 1884144,
+    "layer_counts": {
+      "16509": 100,
+      "16510": 532,
+      "16511": 909,
+      "16512": 1934,
+      "16513": 4802,
+      "16514": 10347,
+      "16515": 19187,
+      "16516": 31776,
+      "16517": 48107,
+      "16518": 67718
+    },
+    "camera_hits": 191,
+    "first_camera_frame": 16515
+  },
+  "selected_model_paths": 24,
+  "model_report_sha256": "d2c1e87b76b44e1ea2bade497fe35625c348f166ccf94f8c3f1667e553b88811",
+  "native_events": {
+    "crossing": {
+      "camera": {
+        "16515": 16,
+        "16516": 52,
+        "16517": 24
+      },
+      "water_loaded": {
+        "16515": 16,
+        "16516": 52,
+        "16517": 24
+      },
+      "running_floor": {
+        "16543": 8,
+        "16536": 8,
+        "16537": 19,
+        "16542": 8,
+        "16539": 6,
+        "16538": 9,
+        "16540": 14,
+        "16541": 3
+      }
+    },
+    "returns": {
+      "water_loaded": {
+        "16515": 420,
+        "16516": 210
+      },
+      "pipe": {
+        "16554": 9
+      },
+      "water_ready": {
+        "16724": 9
+      }
+    }
+  },
+  "native_runs": {
+    "crossing": {
+      "source_commit": "f69cc3c0e59f3f8bc670b82e9bd01041649303fd",
+      "counters": {
+        "episodes": 121,
+        "control_replays": 1,
+        "emulated_frames": 29006,
+        "comparison_frames": 103
+      },
+      "hashes": {
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "cb5a40d3f861ab3f1e6e8f0ddfc9a36fc018cdb6072b2ca6373df28f4fe196dc",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+        "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+        "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+      },
+      "observation_hashes": {
+        "trace.csv": "b65ceefe856c3cd35680977ff9367b341e3c9948c94ab60c9ca7cb743ae405b0",
+        "milestones.csv": "6a044f3bdea66ca9411471bf7d294fd26ed3c9ec4fdd346e9fb0e27069fc3e37"
+      }
+    },
+    "returns": {
+      "source_commit": "1f34e49b9c8ac3ca60095e47612de69db2321a8f",
+      "counters": {
+        "episodes": 631,
+        "control_replays": 1,
+        "emulated_frames": 212360,
+        "comparison_frames": 310
+      },
+      "hashes": {
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "bfd085db51f686525d1ddd93513d88b64e5cb6d4cf513ab06a880535419ef0f9",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+        "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+        "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+      },
+      "observation_hashes": {
+        "trace.csv": "f4eab0ed50d8b8c86f4f74a7f2ef760efd8647775dab2416e310e0f7a931bb75",
+        "milestones.csv": "1ddac5ab3ed9f844f663d76d0aba51339c9a273001e3a511b22d0ad4a828b4bb"
+      }
+    }
+  },
+  "fceux": {
+    "grounded_crossings": {
+      "hashes": {
+        "movie": "4e140d3369a1a77f09d69f521f76b0c5609d0b91540ca6e0e6ae5e0c8a5e3441",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+        "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+      },
+      "trace_sha256": "61c22399d54a999262b06c9be381c75adc710f8d1c953eb16c80f97f947761ca",
+      "compared_values": 713,
+      "checkpoints": {
+        "16508": {
+          "x": 3454.4375,
+          "y": 128,
+          "speed": 11,
+          "state": 0,
+          "engine": 8,
+          "camera": 3342,
+          "pointer": 101,
+          "entrance": 1
+        },
+        "16509": {
+          "x": 3455.0625,
+          "y": 128,
+          "speed": 10,
+          "state": 0,
+          "engine": 8,
+          "camera": 3343,
+          "pointer": 101,
+          "entrance": 1
+        },
+        "16510": {
+          "x": 3454.9375,
+          "y": 128,
+          "speed": -2,
+          "state": 0,
+          "engine": 8,
+          "camera": 3343,
+          "pointer": 101,
+          "entrance": 1
+        },
+        "16511": {
+          "x": 3454.9375,
+          "y": 128,
+          "speed": 0,
+          "state": 0,
+          "engine": 8,
+          "camera": 3343,
+          "pointer": 101,
+          "entrance": 1
+        },
+        "16512": {
+          "x": 3455.0,
+          "y": 128,
+          "speed": 1,
+          "state": 0,
+          "engine": 8,
+          "camera": 3344,
+          "pointer": 101,
+          "entrance": 1
+        },
+        "16513": {
+          "x": 3454.9375,
+          "y": 128,
+          "speed": -1,
+          "state": 0,
+          "engine": 8,
+          "camera": 3344,
+          "pointer": 101,
+          "entrance": 1
+        },
+        "16514": {
+          "x": 3454.9375,
+          "y": 128,
+          "speed": 0,
+          "state": 0,
+          "engine": 8,
+          "camera": 3344,
+          "pointer": 101,
+          "entrance": 1
+        },
+        "16515": {
+          "x": 3455.0,
+          "y": 128,
+          "speed": 1,
+          "state": 0,
+          "engine": 8,
+          "camera": 3345,
+          "pointer": 2,
+          "entrance": 0
+        }
+      }
+    },
+    "closest_return": {
+      "hashes": {
+        "movie": "d430aa370f686870c413dd80c3089564315bc1685783cb91b6c0d70b56dd1a96",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+        "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+      },
+      "trace_sha256": "70b98e9056b350e96749d89bc5bb0d83251a2cc3a9c7c3212dd6a757bfcee7e0",
+      "compared_values": 575,
+      "checkpoints": {
+        "16516": {
+          "x": 3455.0625,
+          "y": 120,
+          "speed": 2,
+          "state": 1,
+          "engine": 8,
+          "camera": 3345,
+          "pointer": 2,
+          "entrance": 0
+        },
+        "16536": {
+          "x": 3440.5,
+          "y": 128,
+          "speed": -25,
+          "state": 0,
+          "engine": 8,
+          "camera": 3345,
+          "pointer": 2,
+          "entrance": 0
+        },
+        "16548": {
+          "x": 3417.125,
+          "y": 80,
+          "speed": -36,
+          "state": 1,
+          "engine": 8,
+          "camera": 3345,
+          "pointer": 2,
+          "entrance": 0
+        },
+        "16554": {
+          "x": 3402.6875,
+          "y": 80,
+          "speed": -39,
+          "state": 0,
+          "engine": 3,
+          "camera": 3345,
+          "pointer": 2,
+          "entrance": 0
+        },
+        "16724": {
+          "x": 56.0,
+          "y": 144,
+          "speed": 0,
+          "state": 0,
+          "engine": 8,
+          "camera": 0,
+          "pointer": 2,
+          "entrance": 0
+        }
+      }
+    }
+  }
+}

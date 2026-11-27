@@ -110,3 +110,36 @@ original-start FCEUX playback.
 python3 experiments/E106-eight-four-repeated-recross/returning.py --check
 python3 experiments/E106-eight-four-repeated-recross/returning.py
 ```
+
+## Verified outcome
+
+Pinned FCEUX confirms two re-crossings of X3455 in the
+[grounded movie](candidates/grounded-recross.fm2). On both
+16512 and 16515 Mario moves from X3454.9375 to X3455.0.
+The camera advances 3343→3344 and then 3344→3345. On the second
+step the parser loads destination 2/0. From 16508 through that
+load the largest X is 3455.0625. R000 loads at X3457 on the
+same frame. The extra scroll is a verified position change.
+
+Of the 630 return histories, nine enter the correct pipe on
+16554 and reach playable water on 16724, five frames after
+R000. The selected [recross and return](candidates/recross-and-return.fm2)
+finishes its second re-cross on 16516 while airborne. It
+grounds at running speed on 16536 and jumps again on 16537.
+At the 16548 deadline it is at X3417.125/Y80, airborne and
+12.1875 pixels east of the latest legal entry subpixel.
+The pinned original-start replay confirms its actual pipe
+entry and five-frame delay through the transition. Both
+FCEUX replays agree on all 1,288 compared native field values.
+
+The [compact evidence](evidence.json) pins the arithmetic
+screen, both native runs and both original-start replays.
+The 750 changed controller histories gain no playable
+water or calibrated finish time. R000 remains the
+verified benchmark.
+
+```sh
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 experiments/E017-acceleration-physics/physics/trace.py --movie experiments/E106-eight-four-repeated-recross/candidates/grounded-recross.fm2 --out local/experiments/E106/fceux-ground-001 --start 16507 --end 16543
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy python3 experiments/E017-acceleration-physics/physics/trace.py --movie experiments/E106-eight-four-repeated-recross/candidates/recross-and-return.fm2 --out local/experiments/E106/fceux-return-001 --start 16508 --end 16750
+python3 experiments/E106-eight-four-repeated-recross/catalog.py
+```
