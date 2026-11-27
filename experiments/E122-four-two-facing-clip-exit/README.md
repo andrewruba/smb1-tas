@@ -132,3 +132,30 @@ from power-on in pinned FCEUX.
 ```sh
 python3 experiments/E122-four-two-facing-clip-exit/pipe.py
 ```
+
+### Force from an earlier airborne coast
+
+The first model evaluates 1,067,821 transitions from force 24.
+It finds no grounded input sequence with zero scroll through
+7161. The long jump before the approach offers another input
+choice. In pinned playback on 7113–7143, Mario stays airborne
+with facing left, moving right and raw speed 40. Right reduces
+the force byte by 56 modulo 256 per update while speed stays
+capped. `JumpSwimSub` skips horizontal friction without a
+direction. Omitting Right while preserving the existing A and
+B should keep position and add 56 to the final force per coast
+frame, giving 32 distinct phases. This keeps the same geometry
+and can change the first brake enough to enter on 7161.
+
+Test zero through 31 coast updates ending on 7143. Model the
+same ground and camera bounds independently for each expected
+force. Replay the first early entry of each phase that earns
+one, plus representative 1, 16 and 31 coast setups, through
+7242. Check actual position, camera, and force on 7152, the
+first source-pipe event, and correct warp-room control. The
+native batch accepts at most 34 changed histories plus two
+parent controls. Pin any early entry from power-on.
+
+```sh
+python3 experiments/E122-four-two-facing-clip-exit/phase.py
+```
