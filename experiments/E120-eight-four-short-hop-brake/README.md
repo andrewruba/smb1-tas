@@ -109,3 +109,48 @@ return independently from power-on in pinned FCEUX.
 python3 experiments/E120-eight-four-short-hop-brake/returning.py --check
 python3 experiments/E120-eight-four-short-hop-brake/returning.py
 ```
+
+## Verified return result
+
+The 3,840 scout histories confirm the 16531 running pose is
+unique within the tested families. Braking on 16493 loads
+water as early as 16508, but those routes reach running
+ground too far east. They do not supply the earlier return.
+
+The 220 return histories all completed. Right directly on
+16532 leaves raw speed and cache 24, facing right. The
+fresh jump on 16533 then uses the lower-speed arc. An
+immediate six-update jump on 16532 retains the running
+cache while facing left, but reaches only X3410.375/Y80
+with Down at the 16548 gate.
+
+The [closest return](candidates/closest-return.fm2) instead
+uses Left+B on 16532, Right on 16533 and six A updates
+from 16534. After a three-update coast, Down is active on
+16548 at X3407.8125/Y80, 2.875 pixels east of the latest
+mouth position. Sixteen histories match its pipe entry
+on 16550 and playable water on 16720, one update after
+R000. Fifty more enter on 16551 and reach water on 16721.
+
+Pinned FCEUX confirms the early running floor and the best
+return from power-on. All 20 overlapping native RAM snapshots
+match. Neither the earlier floor nor the faster destination
+loads produce an earlier water entry. No new full-run timing
+was measured. See the [compact evidence](evidence.json)
+and [catalog](catalog.py).
+
+The first full return observation timed out before recording a
+sample with the offscreen Qt backend. The minimal backend replay
+uses the exact same game, movie and timing settings.
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E120-eight-four-short-hop-brake/candidates/earlier-running-floor.fm2 \
+  --out local/experiments/E120/fceux-floor-001 --start 16515 --end 16533
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E120-eight-four-short-hop-brake/candidates/closest-return.fm2 \
+  --out local/experiments/E120/fceux-return-002 --start 16529 --end 16724
+python3 experiments/E120-eight-four-short-hop-brake/catalog.py
+```

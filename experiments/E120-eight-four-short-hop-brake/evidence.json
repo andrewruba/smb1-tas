@@ -1,0 +1,505 @@
+{
+  "scout": {
+    "16490": {
+      "manifest_sha256": "65389b15640847cc9d82ca83a362707e0104e8c5e14be914d3cddc9fb4e222f9",
+      "source": {
+        "commit": "cde3041d7d23df390083c35bcfe3d5c90488e917",
+        "dirty": false
+      },
+      "counters": {
+        "episodes": 961,
+        "control_replays": 1,
+        "emulated_frames": 149151,
+        "comparison_frames": 138
+      },
+      "hashes": {
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "c3cce148b02cad84397279d8577c7b391142226241a4d82ebed370410adeb58f",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+        "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+        "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+      },
+      "outputs": {
+        "runner.log": "5bb84ee3b63b6f6a1e8142dd72ac23784256bcfd89d35d81a62127e83be3be9f",
+        "complete.txt": "b2d7ffb1bd974e25d1c9f96e0a4a0b391e135499cf7cb7b61d2b86457bd50c62",
+        "trace.csv": "f1fe291e9582f3aae0b4f3c129c8c7202eb5c1483846f3d9289bd8b400d01621",
+        "milestones-raw.csv": "ca780e1ffb3fe12c530634a8e2fcc0a1bfb56d4e0d092b08ba29afc3bbd99980",
+        "episodes.csv": "1c8b2c8ac3de5b609e2704a2e228f5ee13ebad171e8bb055bb62b90428252a9e",
+        "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+        "job.lua": "e5f015864c6a6c31c8c6d5b886d788e97a50fa1f964ea6527d53eda3e7aa36b6",
+        "milestones.csv": "c7b4ab2dbf3f70332650c30e77f75760903ebfdb50a87b9706e37397fe8eeeaa"
+      },
+      "changed_milestones": {},
+      "early_running": []
+    },
+    "16491": {
+      "manifest_sha256": "01d265006300afcc7cc0eda3a3fc6097945c1009ae919daf50d74df322bc402c",
+      "source": {
+        "commit": "cde3041d7d23df390083c35bcfe3d5c90488e917",
+        "dirty": false
+      },
+      "counters": {
+        "episodes": 961,
+        "control_replays": 1,
+        "emulated_frames": 149151,
+        "comparison_frames": 138
+      },
+      "hashes": {
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "f0bdf48bdd61fccc3083498767bc24c460d1ab896112803d5a7e61e759214a6c",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+        "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+        "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+      },
+      "outputs": {
+        "runner.log": "5bb84ee3b63b6f6a1e8142dd72ac23784256bcfd89d35d81a62127e83be3be9f",
+        "complete.txt": "b2d7ffb1bd974e25d1c9f96e0a4a0b391e135499cf7cb7b61d2b86457bd50c62",
+        "trace.csv": "d6f7a01548d199910af8ab458a253ff859ac50e1f7a595e873cc52471587ce07",
+        "milestones-raw.csv": "a5be7417999a8243e2d2fc81a579fb8f3a405fa2422f516bcdd5006d3d0b57da",
+        "episodes.csv": "5892a0c80a19d8b8cef11c046671d97de3f4e6ec26b7271b43c71c8563863e8a",
+        "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+        "job.lua": "bffce0bea35e3302a37d273f779e6740c14d76df8706662f8f8ce918ba61bd91",
+        "milestones.csv": "d1e4bc64055b8b11cb8d6fcae5cde531764a6bdc69400bff4427509475dafb46"
+      },
+      "changed_milestones": {
+        "loaded-floor/16526": 3,
+        "loaded-floor/16527": 6,
+        "loaded-floor/16528": 3,
+        "loaded-floor/16529": 3,
+        "loaded-floor/16530": 6,
+        "loaded-floor/16531": 6,
+        "loaded-floor/16532": 3,
+        "loaded-running-floor/16531": 1,
+        "loaded-running-floor/16532": 8,
+        "water-loaded/16515": 30
+      },
+      "early_running": [
+        {
+          "trial": "p00-both-h4",
+          "frame": 16531,
+          "x": 3444.8125,
+          "y": 128,
+          "raw_x": -25,
+          "force": 248,
+          "cache": 25,
+          "facing": 2,
+          "state": 0,
+          "engine": 8,
+          "down": 0,
+          "pointer": 2,
+          "entrance": 0,
+          "area_type": 3
+        }
+      ]
+    },
+    "16492": {
+      "manifest_sha256": "1ec1db83bfbd26399663acd253e62138029a4a1205cc9e2ee0d0bc8f3adeff3c",
+      "source": {
+        "commit": "cde3041d7d23df390083c35bcfe3d5c90488e917",
+        "dirty": false
+      },
+      "counters": {
+        "episodes": 961,
+        "control_replays": 1,
+        "emulated_frames": 149151,
+        "comparison_frames": 138
+      },
+      "hashes": {
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "a5e3061df7ee834ef8e0238167baa8d2f327d9085353bba2f1bf5bdac384d9ed",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+        "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+        "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+      },
+      "outputs": {
+        "runner.log": "5bb84ee3b63b6f6a1e8142dd72ac23784256bcfd89d35d81a62127e83be3be9f",
+        "complete.txt": "b2d7ffb1bd974e25d1c9f96e0a4a0b391e135499cf7cb7b61d2b86457bd50c62",
+        "trace.csv": "7e9ce68b2a6824931f185e7533f49ac6f641fb75635245f9feab6a8449529d5f",
+        "milestones-raw.csv": "b87c4f37a6e45c211a14f7046b0eb65f274b79959892447cc700f771a87d36b6",
+        "episodes.csv": "d6a6d0bca6e6e78c46d4642a376091cbfd51c88bdc14140a5b7baa31163e2327",
+        "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+        "job.lua": "0378063170a663d821f8169828218bd406693219dfa872d400668306eaaea8e1",
+        "milestones.csv": "e23af427034dcfbaeb0336d26fd1f1579fcc7cccf13584a9f9c72e634e651958"
+      },
+      "changed_milestones": {
+        "loaded-floor/16526": 32,
+        "loaded-floor/16527": 96,
+        "loaded-floor/16528": 64,
+        "loaded-floor/16529": 32,
+        "loaded-floor/16530": 96,
+        "loaded-floor/16531": 96,
+        "loaded-floor/16532": 64,
+        "loaded-running-floor/16532": 74,
+        "loaded-running-floor/16533": 98,
+        "water-loaded/16510": 195,
+        "water-loaded/16511": 225,
+        "water-loaded/16512": 60
+      },
+      "early_running": []
+    },
+    "16493": {
+      "manifest_sha256": "dca2007ee6fd0e15e0e48abf5bc88dd4d1caa88177bbd5c4f83ea22b1003eeb5",
+      "source": {
+        "commit": "cde3041d7d23df390083c35bcfe3d5c90488e917",
+        "dirty": false
+      },
+      "counters": {
+        "episodes": 961,
+        "control_replays": 1,
+        "emulated_frames": 149151,
+        "comparison_frames": 138
+      },
+      "hashes": {
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "e8364fe71dcaf0af3396f258609c4950614c395e446d4e604effeeed9e273ee7",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+        "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+        "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+      },
+      "outputs": {
+        "runner.log": "5bb84ee3b63b6f6a1e8142dd72ac23784256bcfd89d35d81a62127e83be3be9f",
+        "complete.txt": "b2d7ffb1bd974e25d1c9f96e0a4a0b391e135499cf7cb7b61d2b86457bd50c62",
+        "trace.csv": "5e8e68470b31d53a539c6452dd637fdaa0970432b85c7a82b4d4079fb1036e33",
+        "milestones-raw.csv": "29070f5d2a26d70a81d98e0308a8273b9798750b1349792192361b7060a4c2c0",
+        "episodes.csv": "bd29aa8a49ef55da9a5037b796a4ad27cb276de0659280df716d50c9700140de",
+        "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+        "job.lua": "5cd029542997e2da3310e34b2d10a238ab2f8ed62db24ce88ab5b67764501bc2",
+        "milestones.csv": "69f9ca7a4937e89e8b2fdf330503cc80471151f28cc53d3aa675d0306526adcf"
+      },
+      "changed_milestones": {
+        "loaded-floor/16525": 32,
+        "loaded-floor/16526": 96,
+        "loaded-floor/16527": 160,
+        "loaded-floor/16528": 128,
+        "loaded-floor/16529": 96,
+        "loaded-floor/16530": 192,
+        "loaded-floor/16531": 160,
+        "loaded-floor/16532": 96,
+        "loaded-running-floor/16532": 35,
+        "loaded-running-floor/16533": 77,
+        "water-loaded/16508": 100,
+        "water-loaded/16509": 425,
+        "water-loaded/16510": 255,
+        "water-loaded/16511": 180
+      },
+      "early_running": []
+    }
+  },
+  "continuation": {
+    "manifest_sha256": "f3ead7856761a3c79dbd0a9d41a410551d40cc7ae60033dc54b497d4d7e6afc7",
+    "source": {
+      "commit": "10cae6b883b72b3bdc4554b86ed8739fbda708cb",
+      "dirty": false
+    },
+    "counters": {
+      "episodes": 221,
+      "control_replays": 1,
+      "emulated_frames": 59377,
+      "comparison_frames": 193
+    },
+    "hashes": {
+      "movie": "5d331f2362f46a3e289c051493dc786691615265acdce628215e41dad003969f",
+      "config": "b31621bc54b88f448d73808fa2cd97c7d4eeb86c814318003232fefc72273499",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+      "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+      "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+      "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+    },
+    "outputs": {
+      "runner.log": "86b9d2c8750bf00bfad1e72a8f21c486d4e73f8c39d56f5621c1fb06e4c5e7ef",
+      "complete.txt": "67f1bf5818e62faf7cfac14b64379fc831ab533eccaa9722517e8859d49c00b6",
+      "trace.csv": "91ea97449d0fbc93ed073f415b437458ff8195a1f8dd8aa678c23ebd7d3bf161",
+      "milestones-raw.csv": "48c2ea7ffcffdaa22c931637e2cc0998051989723db73e3f90d9b8674cd699d0",
+      "episodes.csv": "ebeb66a922f95d6433d73a3bd841b2a3a960e92aefbeaa3117281b425e4f84ff",
+      "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+      "job.lua": "a1970cf679a04ec03dca470edcaca7de55a141275b6c926986a8a871ff7ffebb",
+      "milestones.csv": "6c8c737e4d4c5a9d60e1fa49a54e2baa7d1d52b6e0ebc63c2e492a5f72832e26"
+    },
+    "changed_milestones": {
+      "return-clear/16543": 24,
+      "return-clear/16544": 84,
+      "return-clear/16546": 4,
+      "return-clear/16547": 28,
+      "water-pipe/16550": 16,
+      "water-pipe/16551": 50,
+      "water-ready/16720": 16,
+      "water-ready/16721": 50
+    },
+    "early_running": []
+  },
+  "floor_replay": {
+    "hashes": {
+      "movie": "5d331f2362f46a3e289c051493dc786691615265acdce628215e41dad003969f",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+      "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+    },
+    "trace_sha256": "a8feb3ea9c715c3e43e8f0b5132845bb42e935e319ad230fdb3aae4ec06e652b",
+    "overlap": 5,
+    "checkpoints": [
+      {
+        "frame": 16515,
+        "x": 3457.0,
+        "y": 94,
+        "raw_x": 2,
+        "force": 32,
+        "cache": 2,
+        "facing": 3,
+        "state": 1,
+        "engine": 8,
+        "down": 0,
+        "pointer": 2,
+        "entrance": 0,
+        "area_type": 3
+      },
+      {
+        "frame": 16529,
+        "x": 3447.8125,
+        "y": 125,
+        "raw_x": -21,
+        "force": 96,
+        "cache": 21,
+        "facing": 3,
+        "state": 1,
+        "engine": 8,
+        "down": 0,
+        "pointer": 2,
+        "entrance": 0,
+        "area_type": 3
+      },
+      {
+        "frame": 16530,
+        "x": 3446.375,
+        "y": 128,
+        "raw_x": -23,
+        "force": 192,
+        "cache": 23,
+        "facing": 3,
+        "state": 0,
+        "engine": 8,
+        "down": 0,
+        "pointer": 2,
+        "entrance": 0,
+        "area_type": 3
+      },
+      {
+        "frame": 16531,
+        "x": 3444.8125,
+        "y": 128,
+        "raw_x": -25,
+        "force": 248,
+        "cache": 25,
+        "facing": 2,
+        "state": 0,
+        "engine": 8,
+        "down": 0,
+        "pointer": 2,
+        "entrance": 0,
+        "area_type": 3
+      },
+      {
+        "frame": 16532,
+        "x": 3443.25,
+        "y": 128,
+        "raw_x": -25,
+        "force": 20,
+        "cache": 25,
+        "facing": 2,
+        "state": 0,
+        "engine": 8,
+        "down": 0,
+        "pointer": 2,
+        "entrance": 0,
+        "area_type": 3
+      }
+    ]
+  },
+  "return_replay": {
+    "hashes": {
+      "movie": "85c19b024f7a98fe2774dc46a3a04d0ff97fee65f82a392f537b94a111a9634e",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+      "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+    },
+    "trace_sha256": "bed73462cd6a7717a550d8e423e0c359db3803485d270bc1466f84dcc60f6bed",
+    "overlap": 15,
+    "checkpoints": [
+      {
+        "frame": 16531,
+        "x": 3444.8125,
+        "y": 128,
+        "raw_x": -25,
+        "force": 248,
+        "cache": 25,
+        "facing": 2,
+        "state": 0,
+        "engine": 8,
+        "down": 0,
+        "pointer": 2,
+        "entrance": 0,
+        "area_type": 3
+      },
+      {
+        "frame": 16532,
+        "x": 3443.25,
+        "y": 128,
+        "raw_x": -25,
+        "force": 20,
+        "cache": 25,
+        "facing": 2,
+        "state": 0,
+        "engine": 8,
+        "down": 0,
+        "pointer": 2,
+        "entrance": 0,
+        "area_type": 3
+      },
+      {
+        "frame": 16533,
+        "x": 3441.6875,
+        "y": 128,
+        "raw_x": -25,
+        "force": 172,
+        "cache": 25,
+        "facing": 1,
+        "state": 0,
+        "engine": 8,
+        "down": 0,
+        "pointer": 2,
+        "entrance": 0,
+        "area_type": 3
+      },
+      {
+        "frame": 16542,
+        "x": 3422.75,
+        "y": 89,
+        "raw_x": -40,
+        "force": 164,
+        "cache": 40,
+        "facing": 1,
+        "state": 1,
+        "engine": 8,
+        "down": 0,
+        "pointer": 2,
+        "entrance": 0,
+        "area_type": 3
+      },
+      {
+        "frame": 16543,
+        "x": 3420.25,
+        "y": 87,
+        "raw_x": -40,
+        "force": 220,
+        "cache": 40,
+        "facing": 1,
+        "state": 1,
+        "engine": 8,
+        "down": 0,
+        "pointer": 2,
+        "entrance": 0,
+        "area_type": 3
+      },
+      {
+        "frame": 16548,
+        "x": 3407.8125,
+        "y": 80,
+        "raw_x": -39,
+        "force": 180,
+        "cache": 39,
+        "facing": 1,
+        "state": 0,
+        "engine": 8,
+        "down": 4,
+        "pointer": 2,
+        "entrance": 0,
+        "area_type": 3
+      },
+      {
+        "frame": 16549,
+        "x": 3405.5,
+        "y": 80,
+        "raw_x": -37,
+        "force": 84,
+        "cache": 37,
+        "facing": 1,
+        "state": 0,
+        "engine": 8,
+        "down": 4,
+        "pointer": 2,
+        "entrance": 0,
+        "area_type": 3
+      },
+      {
+        "frame": 16550,
+        "x": 3403.25,
+        "y": 80,
+        "raw_x": -36,
+        "force": 244,
+        "cache": 36,
+        "facing": 1,
+        "state": 0,
+        "engine": 3,
+        "down": 4,
+        "pointer": 2,
+        "entrance": 0,
+        "area_type": 3
+      },
+      {
+        "frame": 16720,
+        "x": 56.0,
+        "y": 144,
+        "raw_x": 0,
+        "force": 0,
+        "cache": 0,
+        "facing": 1,
+        "state": 0,
+        "engine": 8,
+        "down": 0,
+        "pointer": 2,
+        "entrance": 0,
+        "area_type": 0
+      }
+    ]
+  },
+  "right_preparation": {
+    "frame": 16532,
+    "x": 3443.3125,
+    "y": 128,
+    "raw_x": -24,
+    "force": 144,
+    "cache": 24,
+    "facing": 1,
+    "state": 0,
+    "engine": 8,
+    "down": 0,
+    "pointer": 2,
+    "entrance": 0,
+    "area_type": 3
+  },
+  "direct_jump_gate": {
+    "frame": 16548,
+    "x": 3410.375,
+    "y": 80,
+    "raw_x": -38,
+    "force": 136,
+    "cache": 38,
+    "facing": 2,
+    "state": 0,
+    "engine": 8,
+    "down": 4,
+    "pointer": 2,
+    "entrance": 0,
+    "area_type": 3
+  }
+}
