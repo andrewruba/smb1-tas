@@ -105,3 +105,29 @@ The input-only budget is15,045 updates including automatic parent and replay
 control. Use the V3 command with `recovery.json`, `--movie
 experiments/E059-shallow-shell/candidates/shallow-left194.fm2` and a fresh
 `local/experiments/E059/recovery-001` output.
+
+All24 recovery policies kick right on12123 and return to the floor on12124.
+Fifteen later land on the cannon, but none recontacts the moving shell; all
+inherited single-jump continuations eventually fall. The earliest retained
+cannon landing is12147 at X2788.0625/Y144 (`left10-jump12125-h8`), a useful
+living checkpoint despite the later failed suffix. The shell then outruns
+Mario and is retired at12219 in that history. These are native observations.
+
+### Original-start verification definition
+
+`definition-verification.json` pins the selected recovery movie
+`candidates/shallow-right194-cannon.fm2`, original-start FCEUX2.8.0/NTSC/original
+PPU, ROM, native evidence and read-only observer. `verify.py`/`verify.lua` adapt
+E056's completed-frame ownership checks because the native bounded harness
+does not establish FCEUX equivalence. Limit12160,156 full-RAM samples,53
+overlapping native samples,180-second wall-clock limit. The observer changes
+no controller inputs or game state. All input commands/P1/P2 are independently
+reconstructed from the native parent's movie and explicit edits.
+
+```sh
+python3 experiments/E059-shallow-shell/verify.py --check
+python3 experiments/E059-shallow-shell/verify.py --movie experiments/E059-shallow-shell/candidates/shallow-right194-cannon.fm2 --out local/experiments/E059/fceux-right-001
+```
+
+This verifies the mechanism and cannon recovery only. The selected movie's
+later suffix is known to fail; no full-run timing or record claim follows.
