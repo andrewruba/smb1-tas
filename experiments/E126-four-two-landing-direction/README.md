@@ -76,3 +76,32 @@ for seed in phase3 wider; do
   python3 experiments/E126-four-two-landing-direction/transfer.py "$seed"
 done
 ```
+
+### Ordinary acceleration from the phase-3 support
+
+The strongest phase-3 transfer reaches X1335.4375 through
+7152, matching E122's X with 132 pixels of separation. Its
+strongest settled recovery on 6843 is X562.9375. Check the
+[whole transfer movie](candidates/early-floor-transfer.fm2)
+from power-on in pinned FCEUX. Validate the seven ordinary
+horizontal state fields and exact X on every update from
+6813 through 6843 against E108's movement step.
+
+Then independently allow ground or air dispatch with every
+ordinary movement class after the measured 6813 support.
+Keep only the most advanced X for each identical movement
+state and frame. A cap state can continue at raw 40. To prune
+other states, grant +2 raw speed per update up to the cap.
+Limit the calculation to 350,000 states per frame and 35
+million transitions. The optimistic position needed on 6843
+is X564.125, before any later motion loss. This bound leaves
+new geometric displacement outside its scope.
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E126-four-two-landing-direction/candidates/early-floor-transfer.fm2 \
+  --out local/experiments/E126/fceux-transfer-001 --start 6793 --end 7152
+python3 experiments/E126-four-two-landing-direction/bound.py \
+  > local/experiments/E126/acceleration-bound.json
+```
