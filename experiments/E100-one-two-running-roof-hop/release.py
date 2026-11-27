@@ -17,7 +17,7 @@ BRANCH, LAST, END, WIDTH = 3578, 3607, 3662, 160
 ACTIONS = sorted(sum(parts) for parts in product((0, 128), (0, 64), (0, 2), (0, 1)))
 SEEDS = {
     "east": ("early-upper-entry.fm2", "14068dcf86491f376b58efd71a13e7cb7f014f9c7ec572cb3861c58c1226bea4"),
-    "west": ("left-facing-entry.fm2", "07b5e365727e69e1ffd380cd1c07c2adf7905772e9da2066b2e8854707a9a398"),
+    "west": ("left-moving-entry.fm2", "07b5e365727e69e1ffd380cd1c07c2adf7905772e9da2066b2e8854707a9a398"),
 }
 RANKINGS = {"progress": 0, "close-camera": 2}
 

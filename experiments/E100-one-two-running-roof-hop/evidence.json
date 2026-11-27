@@ -1,0 +1,242 @@
+{
+  "fixed": {
+    "support": {
+      "commit": "525e7ab3c6fd2940b7c5ce4de97b99f21c3f4deb",
+      "changed_histories": 693,
+      "milestones_sha256": "2130b27e626fd67a92734d1b2fa134bf35d2e9aa9da123762ee4dfcd4744d856"
+    },
+    "hop-forward": {
+      "commit": "6b99ff53994ae2c32d86c37dadd043f2b13f1456",
+      "changed_histories": 320,
+      "milestones_sha256": "0d1e6d823f138bd25b7ebb990fd29b54f0ced2aec60c295b67fc29192930d2bb"
+    },
+    "hop-aligned": {
+      "commit": "6b99ff53994ae2c32d86c37dadd043f2b13f1456",
+      "changed_histories": 320,
+      "milestones_sha256": "0778a77d298ff8a08328f300be617e9b209af00821e22ad59852d3fbd4af9f6d"
+    }
+  },
+  "adaptive": {
+    "release-east-close-camera-001": {
+      "commit": "5f8a7108599258fa4a88149c3ced4babd8a95d1d",
+      "expansions": 64848,
+      "control_updates": 84,
+      "roof_observations_sha256": "8e8cfd69b6a2a3e4ed0fd86a0cf1f49ec646be9d2b26af055fc2aa8ce5971486"
+    },
+    "release-east-close-camera-002": {
+      "commit": "de19691697a5ef33258761799d64b079d7d1b178",
+      "expansions": 64848,
+      "control_updates": 84,
+      "roof_observations_sha256": "7bfd3be68a3e8db927a53ed9ed4e6f9709175c8c0802f49cd4cef73ea8f3637b"
+    },
+    "release-east-progress-001": {
+      "commit": "5f8a7108599258fa4a88149c3ced4babd8a95d1d",
+      "expansions": 64848,
+      "control_updates": 84,
+      "roof_observations_sha256": "8e8cfd69b6a2a3e4ed0fd86a0cf1f49ec646be9d2b26af055fc2aa8ce5971486"
+    },
+    "release-east-progress-002": {
+      "commit": "de19691697a5ef33258761799d64b079d7d1b178",
+      "expansions": 64848,
+      "control_updates": 84,
+      "roof_observations_sha256": "03cb6585148e0b5f91c9c208b34fb0249aedf3be163fd107810f4b09a64146ec"
+    },
+    "release-west-close-camera-001": {
+      "commit": "5f8a7108599258fa4a88149c3ced4babd8a95d1d",
+      "expansions": 64688,
+      "control_updates": 84,
+      "roof_observations_sha256": "85a17099b6e6098dda66fbba96602a5511614188d581f9411e875fb825ce35da"
+    },
+    "release-west-close-camera-002": {
+      "commit": "de19691697a5ef33258761799d64b079d7d1b178",
+      "expansions": 64688,
+      "control_updates": 84,
+      "roof_observations_sha256": "876286fa3db1deaa7296fb32a797d04048ba711c204e5301520499fd699ed313"
+    },
+    "release-west-progress-001": {
+      "commit": "5f8a7108599258fa4a88149c3ced4babd8a95d1d",
+      "expansions": 64688,
+      "control_updates": 84,
+      "roof_observations_sha256": "85a17099b6e6098dda66fbba96602a5511614188d581f9411e875fb825ce35da"
+    },
+    "release-west-progress-002": {
+      "commit": "de19691697a5ef33258761799d64b079d7d1b178",
+      "expansions": 64688,
+      "control_updates": 84,
+      "roof_observations_sha256": "acfc013991cec3a9335f5c36e069e2d12e58d20d9d591fe1db8136560c7ab0a0"
+    }
+  },
+  "power_on_fceux": {
+    "early-upper-entry": {
+      "movie": "candidates/early-upper-entry.fm2",
+      "local_trace": "local/experiments/E100/fceux-entry-001/trace.csv",
+      "hashes": {
+        "movie": "14068dcf86491f376b58efd71a13e7cb7f014f9c7ec572cb3861c58c1226bea4",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+        "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+      },
+      "trace_sha256": "3d0ad746b312d0a8793f5bbd85e77f92818a4d7b178a1b1d85fc50ac74188269",
+      "observations": [
+        {
+          "frame": 3570,
+          "x": 2674.9375,
+          "y": 49,
+          "state": 1,
+          "raw_x_speed": 40,
+          "cached_x_speed": 40,
+          "raw_y_speed": -1,
+          "side_timer": 0,
+          "camera": 2557
+        },
+        {
+          "frame": 3571,
+          "x": 2676.4375,
+          "y": 48,
+          "state": 0,
+          "raw_x_speed": 0,
+          "cached_x_speed": 40,
+          "raw_y_speed": 0,
+          "side_timer": 16,
+          "camera": 2560
+        },
+        {
+          "frame": 3572,
+          "x": 2676.375,
+          "y": 43,
+          "state": 1,
+          "raw_x_speed": -1,
+          "cached_x_speed": 1,
+          "raw_y_speed": -5,
+          "side_timer": 15,
+          "camera": 2560
+        },
+        {
+          "frame": 3574,
+          "x": 2676.25,
+          "y": 33,
+          "state": 1,
+          "raw_x_speed": -1,
+          "cached_x_speed": 1,
+          "raw_y_speed": -5,
+          "side_timer": 13,
+          "camera": 2560
+        },
+        {
+          "frame": 3575,
+          "x": 2677.1875,
+          "y": 28,
+          "state": 1,
+          "raw_x_speed": 0,
+          "cached_x_speed": 1,
+          "raw_y_speed": 0,
+          "side_timer": 16,
+          "camera": 2560
+        },
+        {
+          "frame": 3578,
+          "x": 2678.3125,
+          "y": 32,
+          "state": 0,
+          "raw_x_speed": 0,
+          "cached_x_speed": 2,
+          "raw_y_speed": 0,
+          "side_timer": 16,
+          "camera": 2560
+        }
+      ]
+    },
+    "best-roof-approach": {
+      "movie": "candidates/best-roof-approach.fm2",
+      "local_trace": "local/experiments/E100/fceux-roof-001/trace.csv",
+      "hashes": {
+        "movie": "df86b263d7eacc55e7f30a3851a04a466474800dfe5e9a5d9c8273124de36325",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+        "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+      },
+      "trace_sha256": "077cc9e42e42103889b793f2c633803a1569182a714dee4717426bf48db3b566",
+      "observations": [
+        {
+          "frame": 3571,
+          "x": 2676.4375,
+          "y": 48,
+          "state": 0,
+          "raw_x_speed": 0,
+          "cached_x_speed": 40,
+          "raw_y_speed": 0,
+          "side_timer": 16,
+          "camera": 2560
+        },
+        {
+          "frame": 3575,
+          "x": 2677.1875,
+          "y": 28,
+          "state": 1,
+          "raw_x_speed": 0,
+          "cached_x_speed": 1,
+          "raw_y_speed": 0,
+          "side_timer": 16,
+          "camera": 2560
+        },
+        {
+          "frame": 3578,
+          "x": 2678.1875,
+          "y": 32,
+          "state": 0,
+          "raw_x_speed": 0,
+          "cached_x_speed": 1,
+          "raw_y_speed": 0,
+          "side_timer": 16,
+          "camera": 2560
+        },
+        {
+          "frame": 3594,
+          "x": 2685.875,
+          "y": 30,
+          "state": 1,
+          "raw_x_speed": 0,
+          "cached_x_speed": 4,
+          "raw_y_speed": 2,
+          "side_timer": 16,
+          "camera": 2560
+        },
+        {
+          "frame": 3607,
+          "x": 2689.6875,
+          "y": 32,
+          "state": 0,
+          "raw_x_speed": 9,
+          "cached_x_speed": 9,
+          "raw_y_speed": 0,
+          "side_timer": 3,
+          "camera": 2560
+        },
+        {
+          "frame": 3635,
+          "x": 2727.5625,
+          "y": 32,
+          "state": 0,
+          "raw_x_speed": 34,
+          "cached_x_speed": 34,
+          "raw_y_speed": 0,
+          "side_timer": 0,
+          "camera": 2597
+        },
+        {
+          "frame": 3662,
+          "x": 2793.8125,
+          "y": 32,
+          "state": 0,
+          "raw_x_speed": 40,
+          "cached_x_speed": 40,
+          "raw_y_speed": 0,
+          "side_timer": 0,
+          "camera": 2663
+        }
+      ]
+    }
+  }
+}

@@ -90,3 +90,24 @@ at the adaptive cutoff. The best roof result was X2770.25 at camera X2637
 on 3662, behind E099. Repeat both rankings and both seeds with the same
 bounds and a timer cost applied consistently across the window. Add
 `--attempt 2` to the commands to preserve the first outputs.
+
+The revised runs first cross X2688 at Y32 on 3594. This is one frame
+earlier than E099's earliest native Y32 crossing. The side timer refreshes
+on that crossing and the running continuation loses distance. The best
+combined position and camera state on 3662 is X2793.8125/Y32 at camera
+X2663. E099 reaches X2806.1875 and camera X2676 on the same frame. The
+closest camera separation in the revised runs is 129, above the 124
+needed to reach warp activation while grounded on the middle pipe.
+No retained roof state qualifies for a faster return continuation.
+
+The eight adaptive runs execute 518,144 expansions and the three fixed
+batches execute 1,333 changed histories. Two pinned FCEUX 2.8.0 power-on
+replays confirm the cached speed 40 at Y48 on 3571, the Y28 bump on 3575,
+the Y32 support on 3578, and the best combined roof state on 3662.
+See [observations and hashes](evidence.json). Neither the next playable
+section nor the calibrated axe was timed for these diagnostic movies.
+
+```sh
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 experiments/E017-acceleration-physics/physics/trace.py --movie experiments/E100-one-two-running-roof-hop/candidates/early-upper-entry.fm2 --out local/experiments/E100/fceux-entry-001 --start 3568 --end 3583
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 experiments/E017-acceleration-physics/physics/trace.py --movie experiments/E100-one-two-running-roof-hop/candidates/best-roof-approach.fm2 --out local/experiments/E100/fceux-roof-001 --start 3570 --end 3662
+```
