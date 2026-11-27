@@ -1,5 +1,5 @@
 {
-  "changed_trials": 511,
+  "changed_trials": 1039,
   "batches": {
     "pilot": {
       "source": {
@@ -439,6 +439,7 @@
         ],
         "camera_x": 3345
       },
+      "earliest_loaded_fast_left_floor": null,
       "native_trace_sha256": "38199f4caf5ad9d2546c1ce094ee928dcf56e56bbad8169ec1b5568478a59cbf"
     },
     "skid": {
@@ -490,7 +491,73 @@
         ],
         "camera_x": 3345
       },
+      "earliest_loaded_fast_left_floor": null,
       "native_trace_sha256": "295f6231c32afb05d4c59fe175270f661e7134fcc3cbef8f84a7deae7d4c338d"
+    },
+    "short-hop": {
+      "source": {
+        "commit": "f30be6bb9c367071a503eae1942bd162018bbcfc",
+        "dirty": false
+      },
+      "counts": {
+        "episodes": 529,
+        "control_replays": 1,
+        "emulated_frames": 198185,
+        "comparison_frames": 343
+      },
+      "phases_on_16489": {},
+      "changed_milestones": {
+        "water_loaded": {
+          "16515": 88,
+          "16510": 88,
+          "16511": 176,
+          "16512": 176
+        },
+        "water_pipe": {},
+        "water_ready": {}
+      },
+      "earliest_changed_load": {
+        "episode": "phase-00-h1-boost0-j16532",
+        "frame": 16510,
+        "x": 3457.5,
+        "y": 104,
+        "speed": 11,
+        "state": 1,
+        "force": 224,
+        "destination": [
+          2,
+          0
+        ],
+        "camera_x": 3345
+      },
+      "closest_loaded_ground_on_16548": {
+        "episode": "phase-09-h4-boost16524-j16534",
+        "x": 3408.0,
+        "y": 80,
+        "speed": 218,
+        "state": 0,
+        "force": 76,
+        "destination": [
+          2,
+          0
+        ],
+        "camera_x": 3345
+      },
+      "earliest_loaded_fast_left_floor": {
+        "episode": "phase-09-h3-boost16524-j16534",
+        "frame": 16532,
+        "x": 3443.3125,
+        "y": 128,
+        "speed": 231,
+        "state": 0,
+        "force": 216,
+        "destination": [
+          2,
+          0
+        ],
+        "camera_x": 3345
+      },
+      "native_trace_sha256": "177091470c0d8d8b22d29165c11f806f3087b6b5630d03d91d751dd3dc86544a"
     }
   },
   "fceux_tie": {

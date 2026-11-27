@@ -12,7 +12,7 @@ ROOT = HERE.parents[1]
 LOCAL = ROOT / "local/experiments/E084"
 CALIBRATION = ROOT / "local/experiments/E001/calibration-001/baseline-a"
 STOCK = {"water_loaded": 16515, "water_pipe": 16549, "water_ready": 16719}
-BATCHES = {"pilot": 127, "skid": 384}
+BATCHES = {"pilot": 127, "skid": 384, "short-hop": 528}
 FIELDS = {"x_page": 0x6d, "x": 0x86, "x_sub": 0x400, "y": 0xce, "x_speed": 0x57,
           "x_force": 0x705, "engine": 0x0e, "area_pointer": 0x750, "entrance_page": 0x751,
           "camera_page": 0x71a, "camera_x": 0x71c}
@@ -45,6 +45,7 @@ def batch(name, count):
     baseline = {}
     phases = {}
     closest = None
+    early_floor = None
     histograms = {key: Counter() for key in STOCK}
     earliest_load = None
     for row in rows(source / "milestones.csv"):
@@ -64,6 +65,11 @@ def batch(name, count):
         if name == "pilot" and frame == 16489 and (episode == "baseline" or len(episode) == 8):
             assert state["speed"] == 40 and state["y"] == 83
             phases[episode] = state
+        if (name == "short-hop" and episode != "baseline" and 16523 <= frame <= 16535
+                and state["state"] == 0 and state["y"] == 128 and state["destination"] == [2, 0]
+                and 128 <= state["speed"] <= 231
+                and (early_floor is None or (frame, state["x"]) < (early_floor["frame"], early_floor["x"]))):
+            early_floor = dict(episode=episode, frame=frame, **state)
         if (episode != "baseline" and frame == 16548
                 and state["state"] == 0 and state["y"] == 80 and state["destination"] == [2, 0]
                 and (ram[0x770], ram[0x772], ram[0x0e]) == (1, 3, 8)
@@ -75,6 +81,7 @@ def batch(name, count):
     return {"source": run["source"], "counts": run["counters"], "phases_on_16489": phases,
             "changed_milestones": histograms, "earliest_changed_load": earliest_load,
             "closest_loaded_ground_on_16548": closest,
+            "earliest_loaded_fast_left_floor": early_floor,
             "native_trace_sha256": run["outputs_sha256"]["trace.csv"]}
 
 

@@ -59,3 +59,7 @@ python3 experiments/E084-eight-four-turn-force/short_hop.py
 python3 scripts/try_inputs_v2.py --config local/experiments/E084/generated/short-hop.json \
   --out local/experiments/E084/short-hop-001 --timeout 240
 ```
+
+All 528 shorter-hop histories loaded water. None latched the pipe or reached water control with the tested suffix. The earliest loaded, grounded return with at least raw 25 to the left is on 16532, matching the stock timing. The closest at the 16548 Down check reaches X3408/Y80, 3.0625 pixels short. This closes the tested shortcut to an earlier return jump. Across all three batches, the best measured pipe and playable water remain 16549 and 16719. The displayed finish remains 17868.
+
+`python3 experiments/E084-eight-four-turn-force/catalog.py` reproduces the [compact evidence](evidence.json) from the local-only recordings.
