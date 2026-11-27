@@ -165,8 +165,8 @@ python3 experiments/E099-one-two-wall-contact-search/drop.py
 ```
 
 The drop batch completed 816 changed histories. A [direct run-off](candidates/direct-drop.fm2)
-loses Y32 support on 3672 at X2831.1875 and grounds on the western edge
-of the middle pipe at X2903.6875/Y128 on 3701. It loads the correct warp
+loses Y32 support on 3672 at X2831.1875 and first grounds on the western
+edge of the middle pipe at X2901.1875/Y128 on 3700. It loads the correct warp
 mapping on 3718 at camera X2816. Mario is still moving right at raw 40
 and has left the pipe support by then. Of the 123 activations, five
 have a grounded leftward return by 3758. The best is
