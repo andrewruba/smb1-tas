@@ -1,0 +1,86 @@
+{
+  "id": "E056",
+  "status": "verified_fixed_retreat",
+  "definition_pins": 15,
+  "launched_attempts": 2,
+  "completed_replays": 1,
+  "changed_input_histories": 1,
+  "completed_frames_verified": 7900,
+  "full_ram_snapshots": 633,
+  "historical_full_ram_pairs": 402,
+  "survival_gain_against_wait512": 162,
+  "first_death": 7859,
+  "gates": {
+    "alive_and_five_7697": true,
+    "alive_and_five_7770": true,
+    "slot2_erased": 7741,
+    "slot2_replacement": 7752,
+    "slot2_replacement_lands": 7845,
+    "pole_or_star_loaded": false,
+    "end_frenzy_observed": false,
+    "castle_slot_overwrite": false
+  },
+  "death_contact": {
+    "7857": {
+      "counter": 58,
+      "engine": 8,
+      "player": [
+        123,
+        196,
+        133,
+        208
+      ],
+      "spiny2": [
+        131,
+        187,
+        141,
+        193
+      ]
+    },
+    "7858": {
+      "counter": 59,
+      "engine": 8,
+      "player": [
+        123,
+        196,
+        133,
+        208
+      ],
+      "spiny2": [
+        130,
+        189,
+        140,
+        195
+      ]
+    },
+    "7859": {
+      "counter": 60,
+      "engine": 11,
+      "player": [
+        123,
+        196,
+        133,
+        208
+      ],
+      "spiny2": [
+        130,
+        191,
+        140,
+        197
+      ]
+    }
+  },
+  "interpretation": "Retreat avoids oldcollision; neutral falling preserves leftspeed, continues downstairs, stops3308.6875/Y176; newSpiny2laterkills. No ending or timegain measured.",
+  "controller_policy": "One preserved canonical donor with fixed Left/neutral insertion; no gameplay state writes.",
+  "source_commit": "192b72ec1fbeae8f455dc537a17e6029a45b281e",
+  "files_sha256": {
+    "local/experiments/E056/retreat48-002/run.json": "eb5cd3541f7ed127d385dcc8f3677005ff26aeb60eed95d9d9e8db94720053e3",
+    "local/experiments/E056/retreat48-002/start.json": "0936dffe6f7597b8cf12e1097410f1a39173929ea39766a1d571867731eaccc2",
+    "local/experiments/E056/retreat48-002/trace.csv": "72fdff39d59e194b52d45259a592b890e8327d4861fc9b2b6dd7ce90cfab51d6",
+    "local/experiments/E056/retreat48-002/sequence.csv": "89c0f6f1c153c0c3fbc2c00fa223c6fa6316d757a01671664b9b973772065312",
+    "local/experiments/E056/retreat48-002/movie.fm2": "2701bab35a6207cbbd85af5c9e6e1f3adc6dfadcebe26f84a9b78fda46677f6c",
+    "local/experiments/E056/retreat48-002/complete.json": "9d3ed6c2413a969ed003eee22d42ea710d699fe00677e5923d8846afadb9a27c",
+    "experiments/E051-castle-star-slot-overwrite/donor-wait-pilot/evidence/check.py": "674f8f6eb47d7d0a4bd47a7bed10bcd10dc65b67dd322145a47304f821024919",
+    "experiments/E056-five-enemy-retreat/display-retry.json": "88a7283d89e3229f2599568a73ec1a6853a19404057900b5f3d5aadeccbc487d"
+  }
+}

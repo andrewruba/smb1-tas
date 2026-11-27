@@ -72,4 +72,12 @@ trace/sequence/completion output. It supplies no gameplay result.
 `display-retry.json` preserves that failure and defines one explicit fresh-output
 retry with desktop access and byte-identical inputs/runtime. See `results.csv`;
 all saving fields remain unmeasured.
-No record promoted. A failed bounded retreat would not rule out other routes.
+The retry completed7900frames and all402 historical control pairs matched.
+See [RESULTS.md](RESULTS.md) and reproducible `check_results.py`: the retreat
+survives7697 and refills slot2 at7752, but dies7859 after neutral airborne
+coasting carries Mario down to the floor. This is162 additional survival frames,
+not a run-time gain. A living original-life checkpoint at7770 is retained in
+`candidates/retreat48-diagnostic.fm2`; the same full movie later dies.
+
+No record promoted. Active braking is a separate proposed continuation, not yet
+executed. A failed bounded retreat does not rule out other routes.
