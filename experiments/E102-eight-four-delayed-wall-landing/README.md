@@ -91,3 +91,27 @@ Any prediction at X2436 or farther earns real emulator input verification.
 ```sh
 python3 experiments/E102-eight-four-delayed-wall-landing/model.py
 ```
+
+The landing batches run 2,304 changed histories. Seventy-three enter
+on 16185 and start the fish room on 16355. Pinned FCEUX confirms that
+the selected [delayed jump](candidates/delayed-airborne-landing.fm2)
+is airborne at X2432.3125/Y61 on 16182. On the next update it lands
+with Down still set at X2433.8125/Y64, 2.1875 pixels short of the mouth.
+The same movie enters on 16185 and starts the fish room on 16355.
+
+The arithmetic check selects 265 movement states from 2,001 real
+archive rows. Twelve starts can match the known near miss. None of the
+34,622 model updates leads to a Down position at the mouth. These
+comparisons cover flat ground and the chosen controller alphabet.
+
+The delayed jump's unshifted full-run replay fails to reach the ending.
+For one continuation check, retain all of its original input rows
+through 16355. Copy R000's rows after its own 16354 readiness, starting
+on the first corresponding control update. This shifts the remaining
+input by one frame. Use the same independent timing measurement through
+19000 to see whether the later fish start can still complete the run.
+
+```sh
+python3 experiments/E102-eight-four-delayed-wall-landing/align_suffix.py
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 scripts/measure_timing.py --movie local/experiments/E102/fish-inputs-aligned.fm2 --out local/experiments/E102/fceux-aligned-001 --limit 19000
+```
