@@ -1,0 +1,380 @@
+{
+  "scope": "Ordinary full-speed near-equal-X right kickoff and one short hop at the X2800 cannon only",
+  "pins_sha256": {
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164",
+    "local/experiments/E059/fceux-right-001/trace.csv": "e503b66a5b0b7f04b6f2e3308df742ebb0f7395ee95cbeee392c5b9c67b866ad",
+    "local/experiments/E059/fceux-right-001/start.json": "490b0f1b8d6a51a61ab3c24f408b94b39410e1dfbbc539998cfe6f0bb09d89c2",
+    "local/experiments/E059/fceux-right-001/complete.json": "221257fc4d2f309243d1d656eed98d76d5fd414abd80000096d4002c20f00d82",
+    "local/experiments/E059/fceux-right-001/sequence.csv": "4dc317ac19d5416ff1f922447c5066af4b37bac387879ec81b3fd13de2306a38",
+    "experiments/E059-shallow-shell/candidates/shallow-right194-cannon.fm2": "36fefffbb88504190398e4e12ab230e10b7c37099fcfa0eeaccac208a5a13609",
+    "experiments/E059-shallow-shell/verify.lua": "9843762fc7017eb172550a25fb6c405f8935ae39e2228ae3a2592a4a340a34a9"
+  },
+  "frame_convention": {
+    "completed_frames": 12160,
+    "yield_calls": 12161,
+    "first_yield_return_completed_counter": 0,
+    "kick_frame_symbol": "K is the completed update containing the kick",
+    "collision_gap_at_K_plus_t": "D + 0.5*t, before the enemy's movement",
+    "post_update_gap_at_K_plus_t": "D + 3 + 0.5*t"
+  },
+  "ram_addresses_hex": {
+    "player_x": "006d/0086/0400",
+    "player_y": "00b5/00ce",
+    "player_vy": "009f",
+    "player_vertical_fraction": "0433/0416",
+    "enemy4_x": "0072/008b/0405",
+    "enemy4_y": "00ba/00d3",
+    "player_box": "04ac..04af",
+    "enemy4_box": "04c0..04c3"
+  },
+  "retained_fceux_checkpoints": [
+    {
+      "completed_frame": 12091,
+      "mario_x": 2763.9375,
+      "mario_y": 167,
+      "mario_state": 1,
+      "mario_raw_vx": 40,
+      "counter": 252,
+      "shell_x_after": 2770.0,
+      "shell_y": 169,
+      "shell_state": 0,
+      "shell_box_left_world": 2771,
+      "shell_box_right_world": 2783,
+      "shell_box_top": 178,
+      "shell_box_bottom": 190
+    },
+    {
+      "completed_frame": 12106,
+      "mario_x": 2786.125,
+      "mario_y": 166,
+      "mario_state": 1,
+      "mario_raw_vx": 0,
+      "counter": 11,
+      "shell_x_after": 2777.5,
+      "shell_y": 194,
+      "shell_state": 1,
+      "shell_box_left_world": 2779,
+      "shell_box_right_world": 2791,
+      "shell_box_top": 199,
+      "shell_box_bottom": 211
+    },
+    {
+      "completed_frame": 12107,
+      "mario_x": 2786.125,
+      "mario_y": 171,
+      "mario_state": 1,
+      "mario_raw_vx": 0,
+      "counter": 12,
+      "shell_x_after": 2777.5,
+      "shell_y": 194,
+      "shell_state": 4,
+      "shell_box_left_world": 2779,
+      "shell_box_right_world": 2791,
+      "shell_box_top": 203,
+      "shell_box_bottom": 215
+    },
+    {
+      "completed_frame": 12122,
+      "mario_x": 2777.5,
+      "mario_y": 170,
+      "mario_state": 1,
+      "mario_raw_vx": 248,
+      "counter": 27,
+      "shell_x_after": 2777.5,
+      "shell_y": 194,
+      "shell_state": 4,
+      "shell_box_left_world": 2779,
+      "shell_box_right_world": 2791,
+      "shell_box_top": 203,
+      "shell_box_bottom": 215
+    },
+    {
+      "completed_frame": 12123,
+      "mario_x": 2777.125,
+      "mario_y": 174,
+      "mario_state": 1,
+      "mario_raw_vx": 250,
+      "counter": 28,
+      "shell_x_after": 2780.5,
+      "shell_y": 194,
+      "shell_state": 132,
+      "shell_box_left_world": 2779,
+      "shell_box_right_world": 2791,
+      "shell_box_top": 203,
+      "shell_box_bottom": 215
+    },
+    {
+      "completed_frame": 12124,
+      "mario_x": 2776.875,
+      "mario_y": 176,
+      "mario_state": 0,
+      "mario_raw_vx": 252,
+      "counter": 29,
+      "shell_x_after": 2783.5,
+      "shell_y": 194,
+      "shell_state": 132,
+      "shell_box_left_world": 2782,
+      "shell_box_right_world": 2794,
+      "shell_box_top": 203,
+      "shell_box_bottom": 215
+    },
+    {
+      "completed_frame": 12125,
+      "mario_x": 2776.6875,
+      "mario_y": 172,
+      "mario_state": 1,
+      "mario_raw_vx": 253,
+      "counter": 30,
+      "shell_x_after": 2786.5,
+      "shell_y": 194,
+      "shell_state": 132,
+      "shell_box_left_world": 2785,
+      "shell_box_right_world": 2797,
+      "shell_box_top": 203,
+      "shell_box_bottom": 215
+    },
+    {
+      "completed_frame": 12147,
+      "mario_x": 2788.0625,
+      "mario_y": 144,
+      "mario_state": 0,
+      "mario_raw_vx": 17,
+      "counter": 52,
+      "shell_x_after": 2852.5,
+      "shell_y": 194,
+      "shell_state": 132,
+      "shell_box_left_world": 2851,
+      "shell_box_right_world": 2863,
+      "shell_box_top": 203,
+      "shell_box_bottom": 215
+    }
+  ],
+  "terrain_from_fceux_frame12107": {
+    "2768": [
+      [
+        208,
+        84
+      ],
+      [
+        224,
+        84
+      ]
+    ],
+    "2784": [],
+    "2800": [
+      [
+        176,
+        100
+      ],
+      [
+        192,
+        101
+      ],
+      [
+        208,
+        84
+      ],
+      [
+        224,
+        84
+      ]
+    ],
+    "2816": [],
+    "2832": [],
+    "2848": [],
+    "2864": [
+      [
+        208,
+        84
+      ],
+      [
+        224,
+        84
+      ]
+    ]
+  },
+  "one_frame_A_full_speed_jump": [
+    {
+      "jump_update": 1,
+      "y": 171,
+      "vy_after": -5,
+      "force_fraction_after": 40,
+      "position_fraction_after": 0
+    },
+    {
+      "jump_update": 2,
+      "y": 166,
+      "vy_after": -5,
+      "force_fraction_after": 184,
+      "position_fraction_after": 40
+    },
+    {
+      "jump_update": 3,
+      "y": 161,
+      "vy_after": -4,
+      "force_fraction_after": 72,
+      "position_fraction_after": 224
+    },
+    {
+      "jump_update": 4,
+      "y": 158,
+      "vy_after": -4,
+      "force_fraction_after": 216,
+      "position_fraction_after": 40
+    },
+    {
+      "jump_update": 5,
+      "y": 155,
+      "vy_after": -3,
+      "force_fraction_after": 104,
+      "position_fraction_after": 0
+    },
+    {
+      "jump_update": 6,
+      "y": 152,
+      "vy_after": -3,
+      "force_fraction_after": 248,
+      "position_fraction_after": 104
+    },
+    {
+      "jump_update": 7,
+      "y": 150,
+      "vy_after": -2,
+      "force_fraction_after": 136,
+      "position_fraction_after": 96
+    },
+    {
+      "jump_update": 8,
+      "y": 148,
+      "vy_after": -1,
+      "force_fraction_after": 24,
+      "position_fraction_after": 232
+    },
+    {
+      "jump_update": 9,
+      "y": 148,
+      "vy_after": -1,
+      "force_fraction_after": 168,
+      "position_fraction_after": 0
+    },
+    {
+      "jump_update": 10,
+      "y": 147,
+      "vy_after": 0,
+      "force_fraction_after": 56,
+      "position_fraction_after": 168
+    },
+    {
+      "jump_update": 11,
+      "y": 147,
+      "vy_after": 0,
+      "force_fraction_after": 200,
+      "position_fraction_after": 224
+    },
+    {
+      "jump_update": 12,
+      "y": 148,
+      "vy_after": 1,
+      "force_fraction_after": 88,
+      "position_fraction_after": 168
+    },
+    {
+      "jump_update": 13,
+      "y": 150,
+      "vy_after": 1,
+      "force_fraction_after": 232,
+      "position_fraction_after": 0
+    },
+    {
+      "jump_update": 14,
+      "y": 151,
+      "vy_after": 2,
+      "force_fraction_after": 120,
+      "position_fraction_after": 232
+    },
+    {
+      "jump_update": 15,
+      "y": 154,
+      "vy_after": 3,
+      "force_fraction_after": 8,
+      "position_fraction_after": 96
+    },
+    {
+      "jump_update": 16,
+      "y": 157,
+      "vy_after": 3,
+      "force_fraction_after": 152,
+      "position_fraction_after": 104
+    },
+    {
+      "jump_update": 17,
+      "y": 161,
+      "vy_after": 4,
+      "force_fraction_after": 40,
+      "position_fraction_after": 0
+    },
+    {
+      "jump_update": 18,
+      "y": 165,
+      "vy_after": 4,
+      "force_fraction_after": 0,
+      "position_fraction_after": 40
+    },
+    {
+      "jump_update": 19,
+      "y": 169,
+      "vy_after": 4,
+      "force_fraction_after": 0,
+      "position_fraction_after": 40
+    },
+    {
+      "jump_update": 20,
+      "y": 173,
+      "vy_after": 4,
+      "force_fraction_after": 0,
+      "position_fraction_after": 40
+    },
+    {
+      "jump_update": 21,
+      "y": 177,
+      "vy_after": 4,
+      "force_fraction_after": 0,
+      "position_fraction_after": 40
+    }
+  ],
+  "optimistic_full_speed_cases": [
+    {
+      "case": "A on kick update",
+      "first_jump_offset_from_kick": 0,
+      "first_eligible_recontact_offset": 20,
+      "recontact_y": 177,
+      "minimum_kick_player_integer_x_for_overlap": 2776,
+      "cannon_safe_kick_player_x_exclusive_upper_bound": 2774.5
+    },
+    {
+      "case": "ground kick, A next update",
+      "first_jump_offset_from_kick": 1,
+      "first_eligible_recontact_offset": 20,
+      "recontact_y": 173,
+      "minimum_kick_player_integer_x_for_overlap": 2776,
+      "cannon_safe_kick_player_x_exclusive_upper_bound": 2772.0
+    },
+    {
+      "case": "descending kick, land then A",
+      "first_jump_offset_from_kick": 2,
+      "first_eligible_recontact_offset": 22,
+      "recontact_y": 177,
+      "minimum_kick_player_integer_x_for_overlap": 2777,
+      "cannon_safe_kick_player_x_exclusive_upper_bound": 2769.5
+    }
+  ],
+  "assumptions": [
+    "Small Mario, ordinary dry jumping, full 2.5px/update player progress granted",
+    "Shell starts X2777.5/Y194, state4; kick produces ordinary right state0x84 at3px/update",
+    "Unpaused engine8; no other actor, injury, growth, terrain change or position writer",
+    "A one-update hold gives the earliest ordinary return; longer holds do not improve the bound",
+    "Integer collision probes are used; subpixel equality is not assumed",
+    "This is a source counterfactual, not an executed full-speed setup or global transport impossibility"
+  ]
+}

@@ -131,3 +131,36 @@ python3 experiments/E059-shallow-shell/verify.py --movie experiments/E059-shallo
 
 This verifies the mechanism and cannon recovery only. The selected movie's
 later suffix is known to fail; no full-run timing or record claim follows.
+
+FCEUX verification completed from a clean9b13bbd:12,160 completed frames,
+156 RAM snapshots,53 recovery comparisons plus70 creation-prefix comparisons.
+All123 full-RAM pairs match the native histories, including8,856 explicitly
+decoded values. The shell stays at Y194 for16 samples before moving right
+3px/update; Mario lands on floor12124 and cannon12147. `evidence.json` retains
+compact checkpoints and provenance; `check_evidence.py` rechecks the frozen
+archives without starting an emulator. The three native batches total48
+histories,46 distinct movies,42,194 updates and359 restoration comparisons.
+
+The [conditional payoff audit](payoff/README.md) bounds a single ordinary fast
+kick/hop at this cannon. The cannon's side collision forces a speed loss before
+the useful recontact. It does not rule out other positions or mechanisms.
+Collision evidence must use the stored bounding boxes: enemy movement occurs
+after player contact, so the recorded post-frame enemyX can be3px ahead of the
+position used for that contact. Full RAM and both coordinates prevent that
+otherwise misleading inference.
+
+### Transport toward ending inventory, defined before playback
+
+`transport.json` and `definition-transport.json` test a different payoff: retain
+the moving shell as a high-slot enemy toward E051's five-slot castle-star
+condition. This requires a living second jump from the cannon, suitable final
+paratroopa allocation, and three cannon Bills in low slots. Shell retention
+alone is insufficient, and no such formation has been demonstrated.
+
+From the verified12147 cannon landing,18 policies jump at12148/12151/12154/
+12157/12160/12163 for8/16/24 updates, with Right+B otherwise through12320.
+Budget15,607 updates,19 logical episodes including parent. Full RAM observes
+the next floor, actor loading/retirement and final paratroopa slot. This ends
+before a scored ending; any continuation requires a new committed definition.
+Use V3 with `transport.json`, the `shallow-right194-cannon.fm2` parent and a fresh
+`local/experiments/E059/transport-001` directory.
