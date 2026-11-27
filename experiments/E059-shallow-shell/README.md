@@ -164,3 +164,33 @@ the next floor, actor loading/retirement and final paratroopa slot. This ends
 before a scored ending; any continuation requires a new committed definition.
 Use V3 with `transport.json`, the `shallow-right194-cannon.fm2` parent and a fresh
 `local/experiments/E059/transport-001` directory.
+
+The19 histories completed15,607 updates with173 restoration comparisons.
+Seven reached the next floor. No history reached a late five-slot formation,
+final paratroopa in3, or the shell/para pair. Three histories survive through
+12320, at X2930–2946, after losing the shell. Other apparent engine8 states
+below the playfield are not surviving setups. These observations are in
+`transport-evidence.json`; `check_transport.py` independently rechecks them.
+Combined native scope is67 histories and57,801 updates; the original-start
+FCEUX verification remains the12160-frame mechanism/recovery check above.
+
+The retained shell could in principle supply the fifth actor: Bills in0–2,
+final paratroopa in3 and shell in4. Ordinary enemies must be allocated or skipped
+appropriately; keeping the shell does not automatically establish that lineup.
+The failed parent loads the Buzzy into3 after falling, so that observation
+must not be mistaken for a surviving allocation constraint.
+The three surviving repaired histories actually skip that Buzzy: old Koopa3
+retires12215, enemy data offset advances41→43 on12216, and slot3 remains empty
+with no active Buzzy. The shell then erases12246–12251 before the camera reaches
+the final paratroopa's2945–2993 loading window. This establishes one useful
+loading prerequisite, not the final lineup;15 pinned observations preserve it.
+
+The current stop also misses the scoped E051 pre-overwrite wrap budget. From
+12107/X2786.125 with ordinary camera separation, even granting instantaneous
+running cap and favorable terrain, the reviewed offset bound gives contact
+at least `12107 + ceil((3446 - 2786.125 + 189)/2.5) = 12447`.
+At clock339, the optimistic task4 bound is `12447 + 24 + 339 + 33 = 12843`,
+15 updates past the12828 gate. This bounds this setup plus ordinary subsequent
+camera/position behavior, not a new position writer or all uses of the shell.
+Further refinement of this late setup is not justified as a faster-run route.
+Retain the verified mechanic for earlier, cheaper setups or other levels.

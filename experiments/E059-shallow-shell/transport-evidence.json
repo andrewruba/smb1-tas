@@ -1,0 +1,846 @@
+{
+  "schema_version": 1,
+  "id": "E059",
+  "stage": "transport screening",
+  "source_commit": "7105d4cee5373e8411bb2573afafe60715e12ec0",
+  "counts": {
+    "episodes": 19,
+    "control_replays": 1,
+    "emulated_frames": 15607,
+    "comparison_frames": 173,
+    "context_snapshots": 280,
+    "context_events": 25
+  },
+  "summaries": [
+    {
+      "episode": "baseline",
+      "first_failure": null,
+      "engine": 8,
+      "y_high": 4,
+      "y": 12,
+      "x_fixed256": 754224,
+      "camera": 2740,
+      "raw_speed": 237,
+      "slot4": {
+        "flag": 0,
+        "id": 0,
+        "state": 0,
+        "x": 3248,
+        "y": 194
+      },
+      "milestones": {}
+    },
+    {
+      "episode": "jump12148-h8",
+      "first_failure": null,
+      "engine": 8,
+      "y_high": 3,
+      "y": 190,
+      "x_fixed256": 762672,
+      "camera": 2740,
+      "raw_speed": 0,
+      "slot4": {
+        "flag": 0,
+        "id": 0,
+        "state": 0,
+        "x": 3248,
+        "y": 194
+      },
+      "milestones": {}
+    },
+    {
+      "episode": "jump12148-h16",
+      "first_failure": "12205",
+      "engine": 11,
+      "y_high": 2,
+      "y": 122,
+      "x_fixed256": 736144,
+      "camera": 2763,
+      "raw_speed": 0,
+      "slot4": {
+        "flag": 1,
+        "id": 0,
+        "state": 132,
+        "x": 3023,
+        "y": 194
+      },
+      "milestones": {
+        "next_ground": 12199
+      }
+    },
+    {
+      "episode": "jump12148-h24",
+      "first_failure": "12207",
+      "engine": 11,
+      "y_high": 2,
+      "y": 114,
+      "x_fixed256": 736432,
+      "camera": 2764,
+      "raw_speed": 0,
+      "slot4": {
+        "flag": 1,
+        "id": 0,
+        "state": 132,
+        "x": 3029,
+        "y": 194
+      },
+      "milestones": {
+        "next_ground": 12204
+      }
+    },
+    {
+      "episode": "jump12151-h8",
+      "first_failure": "12205",
+      "engine": 11,
+      "y_high": 2,
+      "y": 123,
+      "x_fixed256": 736992,
+      "camera": 2766,
+      "raw_speed": 0,
+      "slot4": {
+        "flag": 1,
+        "id": 0,
+        "state": 132,
+        "x": 3023,
+        "y": 194
+      },
+      "milestones": {
+        "next_ground": 12198
+      }
+    },
+    {
+      "episode": "jump12151-h16",
+      "first_failure": "12207",
+      "engine": 11,
+      "y_high": 2,
+      "y": 114,
+      "x_fixed256": 736720,
+      "camera": 2765,
+      "raw_speed": 0,
+      "slot4": {
+        "flag": 1,
+        "id": 0,
+        "state": 132,
+        "x": 3029,
+        "y": 194
+      },
+      "milestones": {
+        "next_ground": 12200
+      }
+    },
+    {
+      "episode": "jump12151-h24",
+      "first_failure": "12207",
+      "engine": 11,
+      "y_high": 2,
+      "y": 114,
+      "x_fixed256": 736288,
+      "camera": 2764,
+      "raw_speed": 0,
+      "slot4": {
+        "flag": 1,
+        "id": 0,
+        "state": 132,
+        "x": 3029,
+        "y": 194
+      },
+      "milestones": {}
+    },
+    {
+      "episode": "jump12154-h8",
+      "first_failure": "12205",
+      "engine": 11,
+      "y_high": 2,
+      "y": 123,
+      "x_fixed256": 736432,
+      "camera": 2764,
+      "raw_speed": 0,
+      "slot4": {
+        "flag": 1,
+        "id": 0,
+        "state": 132,
+        "x": 3023,
+        "y": 194
+      },
+      "milestones": {
+        "next_ground": 12199
+      }
+    },
+    {
+      "episode": "jump12154-h16",
+      "first_failure": "12207",
+      "engine": 11,
+      "y_high": 2,
+      "y": 114,
+      "x_fixed256": 736496,
+      "camera": 2764,
+      "raw_speed": 0,
+      "slot4": {
+        "flag": 1,
+        "id": 0,
+        "state": 132,
+        "x": 3029,
+        "y": 194
+      },
+      "milestones": {
+        "next_ground": 12203
+      }
+    },
+    {
+      "episode": "jump12154-h24",
+      "first_failure": null,
+      "engine": 8,
+      "y_high": 1,
+      "y": 144,
+      "x_fixed256": 750176,
+      "camera": 2819,
+      "raw_speed": 3,
+      "slot4": {
+        "flag": 0,
+        "id": 0,
+        "state": 0,
+        "x": 3248,
+        "y": 194
+      },
+      "milestones": {
+        "shell_retired": 12246
+      }
+    },
+    {
+      "episode": "jump12157-h8",
+      "first_failure": "12225",
+      "engine": 11,
+      "y_high": 2,
+      "y": 22,
+      "x_fixed256": 746192,
+      "camera": 2805,
+      "raw_speed": 0,
+      "slot4": {
+        "flag": 1,
+        "id": 0,
+        "state": 132,
+        "x": 3083,
+        "y": 194
+      },
+      "milestones": {}
+    },
+    {
+      "episode": "jump12157-h16",
+      "first_failure": "12225",
+      "engine": 11,
+      "y_high": 2,
+      "y": 21,
+      "x_fixed256": 746192,
+      "camera": 2805,
+      "raw_speed": 0,
+      "slot4": {
+        "flag": 1,
+        "id": 0,
+        "state": 132,
+        "x": 3083,
+        "y": 194
+      },
+      "milestones": {}
+    },
+    {
+      "episode": "jump12157-h24",
+      "first_failure": "12207",
+      "engine": 11,
+      "y_high": 2,
+      "y": 82,
+      "x_fixed256": 747504,
+      "camera": 2807,
+      "raw_speed": 0,
+      "slot4": {
+        "flag": 1,
+        "id": 0,
+        "state": 132,
+        "x": 3029,
+        "y": 194
+      },
+      "milestones": {}
+    },
+    {
+      "episode": "jump12160-h8",
+      "first_failure": "12225",
+      "engine": 11,
+      "y_high": 2,
+      "y": 21,
+      "x_fixed256": 746192,
+      "camera": 2805,
+      "raw_speed": 0,
+      "slot4": {
+        "flag": 1,
+        "id": 0,
+        "state": 132,
+        "x": 3083,
+        "y": 194
+      },
+      "milestones": {}
+    },
+    {
+      "episode": "jump12160-h16",
+      "first_failure": "12225",
+      "engine": 11,
+      "y_high": 2,
+      "y": 21,
+      "x_fixed256": 746192,
+      "camera": 2805,
+      "raw_speed": 0,
+      "slot4": {
+        "flag": 1,
+        "id": 0,
+        "state": 132,
+        "x": 3083,
+        "y": 194
+      },
+      "milestones": {}
+    },
+    {
+      "episode": "jump12160-h24",
+      "first_failure": null,
+      "engine": 8,
+      "y_high": 1,
+      "y": 128,
+      "x_fixed256": 754176,
+      "camera": 2835,
+      "raw_speed": 0,
+      "slot4": {
+        "flag": 0,
+        "id": 0,
+        "state": 0,
+        "x": 3248,
+        "y": 194
+      },
+      "milestones": {
+        "shell_retired": 12251
+      }
+    },
+    {
+      "episode": "jump12163-h8",
+      "first_failure": "12257",
+      "engine": 11,
+      "y_high": 1,
+      "y": 160,
+      "x_fixed256": 741936,
+      "camera": 2790,
+      "raw_speed": 0,
+      "slot4": {
+        "flag": 0,
+        "id": 0,
+        "state": 0,
+        "x": 3248,
+        "y": 194
+      },
+      "milestones": {
+        "next_ground": 12202,
+        "shell_retired": 12236
+      }
+    },
+    {
+      "episode": "jump12163-h16",
+      "first_failure": "12225",
+      "engine": 11,
+      "y_high": 2,
+      "y": 21,
+      "x_fixed256": 746192,
+      "camera": 2805,
+      "raw_speed": 0,
+      "slot4": {
+        "flag": 1,
+        "id": 0,
+        "state": 132,
+        "x": 3083,
+        "y": 194
+      },
+      "milestones": {}
+    },
+    {
+      "episode": "jump12163-h24",
+      "first_failure": null,
+      "engine": 8,
+      "y_high": 1,
+      "y": 128,
+      "x_fixed256": 754224,
+      "camera": 2832,
+      "raw_speed": 1,
+      "slot4": {
+        "flag": 0,
+        "id": 0,
+        "state": 0,
+        "x": 3248,
+        "y": 194
+      },
+      "milestones": {
+        "shell_retired": 12250
+      }
+    }
+  ],
+  "conclusion": "Seven next-floor observations; three living tails skipBuzzy at12216 leaving slot3free, then lose shell4beforefinalpara window. No latefive formation, para3 or complete route.",
+  "scope": "Current eight-two shellsetup; no general exclusionofunderfloortransport.",
+  "hashes_sha256": {
+    "local/experiments/E059/transport-001/run.json": "679527c0a44e8f2bb22021402327cd20717a0eb2a087fae91d48e56dc1d14a61",
+    "local/experiments/E059/transport-001/trace.csv": "4b05c675aac3d01d2bfaf9dae2c877fd639004fc7a67692226c09178dc151e45",
+    "local/experiments/E059/transport-001/episodes.csv": "5e06f07f5656ccfdab615a664eef426bfca2c343b7b10a219e5aa9ed453a596d",
+    "local/experiments/E059/transport-001/milestones.csv": "6796170de243f458c11b2cf37899a62331d2ffc93a784100cf451afa08f3c0c2",
+    "experiments/E059-shallow-shell/definition-transport.json": "60fff9d00a1a1f0b3b54ea7e8a0f57a7774d6567343cc3dae72b2e8a122b3c01",
+    "experiments/E059-shallow-shell/transport.json": "2d14a88538f3ce5896111049348fdb0788deaaa7841a57fec352028ad0ccd339",
+    "experiments/E059-shallow-shell/evidence.json": "bd692e2db1ff3a7a3f1d0d622b21d4a99fff1a5e47cc9a6900303e5002567ad9",
+    "experiments/E050-eight-two-screen-edge/screen-edge-bound/README.md": "ee52c6fdf3a5d809c35af6a0187d89be24ca6607c90d6011a5736ba2b215e3e8",
+    "experiments/E050-eight-two-screen-edge/screen-edge-bound/bounds.json": "9dce1d4c1e83c18b6e7509ce37e81173ec220a87aec58a733e928d21cdb5f34d",
+    "experiments/E051-castle-star-slot-overwrite/nofp-payoff-review/README.md": "09ef1b305669b7b211dbf966802e8b854fbe1ce5afc29367a47e1304a307a037",
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137"
+  },
+  "loading_observations": [
+    {
+      "episode": "jump12154-h24",
+      "frame": 12214,
+      "ram_sha256": "d6337f21d3848259fa710536124188f6911ba1efc472602149e01ac661abfad7",
+      "engine": 8,
+      "y_high": 1,
+      "camera": 2774,
+      "enemy_data_offset": 41,
+      "slot_flags": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "slot_ids": [
+        6,
+        6,
+        0,
+        0,
+        0
+      ],
+      "slot_states": [
+        4,
+        0,
+        0,
+        1,
+        132
+      ]
+    },
+    {
+      "episode": "jump12154-h24",
+      "frame": 12215,
+      "ram_sha256": "eff01955594daaed5322bbf39500d1dc5617bed47fcb3c50e9cc42b3929ed2a3",
+      "engine": 8,
+      "y_high": 1,
+      "camera": 2776,
+      "enemy_data_offset": 41,
+      "slot_flags": [
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "slot_ids": [
+        6,
+        6,
+        0,
+        0,
+        0
+      ],
+      "slot_states": [
+        4,
+        0,
+        0,
+        0,
+        132
+      ]
+    },
+    {
+      "episode": "jump12154-h24",
+      "frame": 12216,
+      "ram_sha256": "72508d811d27f5b9523f8e6e5060253f35b88ce36ce79c16cffada93e85bdb8f",
+      "engine": 8,
+      "y_high": 1,
+      "camera": 2777,
+      "enemy_data_offset": 43,
+      "slot_flags": [
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "slot_ids": [
+        6,
+        6,
+        0,
+        0,
+        0
+      ],
+      "slot_states": [
+        4,
+        1,
+        0,
+        0,
+        132
+      ]
+    },
+    {
+      "episode": "jump12154-h24",
+      "frame": 12245,
+      "ram_sha256": "864cb63590bb65d004ecceb5a5013b8cb7e877585df3b5e1b6cc87d84f0d1328",
+      "engine": 8,
+      "y_high": 1,
+      "camera": 2819,
+      "enemy_data_offset": 43,
+      "slot_flags": [
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "slot_ids": [
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      "slot_states": [
+        0,
+        3,
+        1,
+        0,
+        132
+      ]
+    },
+    {
+      "episode": "jump12154-h24",
+      "frame": 12246,
+      "ram_sha256": "4a67e29738345c1d963b48212c134ea79ce9b42977aa2f8a2f26b3cb96e12392",
+      "engine": 8,
+      "y_high": 1,
+      "camera": 2819,
+      "enemy_data_offset": 43,
+      "slot_flags": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "slot_ids": [
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      "slot_states": [
+        0,
+        3,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "episode": "jump12160-h24",
+      "frame": 12214,
+      "ram_sha256": "076c7413911feeae18ad91d724f47a30c0917aca8e4d95e95f068f5e92b16309",
+      "engine": 8,
+      "y_high": 1,
+      "camera": 2825,
+      "enemy_data_offset": 41,
+      "slot_flags": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "slot_ids": [
+        6,
+        6,
+        0,
+        0,
+        0
+      ],
+      "slot_states": [
+        0,
+        4,
+        0,
+        1,
+        132
+      ]
+    },
+    {
+      "episode": "jump12160-h24",
+      "frame": 12215,
+      "ram_sha256": "d322dec59c21c2c6e3ccab9a9c28512612004b26369d9fb2df9c685914a61f74",
+      "engine": 8,
+      "y_high": 1,
+      "camera": 2827,
+      "enemy_data_offset": 41,
+      "slot_flags": [
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "slot_ids": [
+        6,
+        6,
+        0,
+        0,
+        0
+      ],
+      "slot_states": [
+        0,
+        4,
+        0,
+        0,
+        132
+      ]
+    },
+    {
+      "episode": "jump12160-h24",
+      "frame": 12216,
+      "ram_sha256": "8634af85d43ba407084ed00f6303ee2c3d1d0eaf135f0e0eb3608682863671a6",
+      "engine": 8,
+      "y_high": 1,
+      "camera": 2830,
+      "enemy_data_offset": 43,
+      "slot_flags": [
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "slot_ids": [
+        6,
+        6,
+        0,
+        0,
+        0
+      ],
+      "slot_states": [
+        0,
+        4,
+        0,
+        0,
+        132
+      ]
+    },
+    {
+      "episode": "jump12160-h24",
+      "frame": 12250,
+      "ram_sha256": "a0156e0768586d3aa495d5913a69c8586c2bb7862b990d5b53a8b49a23631b60",
+      "engine": 8,
+      "y_high": 1,
+      "camera": 2835,
+      "enemy_data_offset": 43,
+      "slot_flags": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "slot_ids": [
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      "slot_states": [
+        0,
+        0,
+        1,
+        0,
+        132
+      ]
+    },
+    {
+      "episode": "jump12160-h24",
+      "frame": 12251,
+      "ram_sha256": "0e00dc7a647437e4c3f90134ffb780b02c8a5f9b21a6292eb8c811027947e9ec",
+      "engine": 8,
+      "y_high": 1,
+      "camera": 2835,
+      "enemy_data_offset": 43,
+      "slot_flags": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "slot_ids": [
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      "slot_states": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "episode": "jump12163-h24",
+      "frame": 12214,
+      "ram_sha256": "5c0dfa000145a0561a9e7c3d6d168e9d6825e575829915f3dcf92c4953b01e2f",
+      "engine": 8,
+      "y_high": 1,
+      "camera": 2820,
+      "enemy_data_offset": 41,
+      "slot_flags": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "slot_ids": [
+        6,
+        6,
+        0,
+        0,
+        0
+      ],
+      "slot_states": [
+        0,
+        4,
+        0,
+        1,
+        132
+      ]
+    },
+    {
+      "episode": "jump12163-h24",
+      "frame": 12215,
+      "ram_sha256": "f2b29d2fd1f483d15e34f2e3bf44ce765aeed5d6cbfecd8288c199f3b937bba7",
+      "engine": 8,
+      "y_high": 1,
+      "camera": 2820,
+      "enemy_data_offset": 41,
+      "slot_flags": [
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "slot_ids": [
+        6,
+        6,
+        0,
+        0,
+        0
+      ],
+      "slot_states": [
+        0,
+        4,
+        0,
+        0,
+        132
+      ]
+    },
+    {
+      "episode": "jump12163-h24",
+      "frame": 12216,
+      "ram_sha256": "3a95b82f58fc6315fee6ee7f8531f6e8f0dfea5abde9a029291c23e26ddf221b",
+      "engine": 8,
+      "y_high": 1,
+      "camera": 2820,
+      "enemy_data_offset": 43,
+      "slot_flags": [
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "slot_ids": [
+        6,
+        6,
+        0,
+        0,
+        0
+      ],
+      "slot_states": [
+        0,
+        4,
+        0,
+        0,
+        132
+      ]
+    },
+    {
+      "episode": "jump12163-h24",
+      "frame": 12249,
+      "ram_sha256": "48512d41d5f5893e60416a836955914a65fb9df5f6a41286080611c2de4bb7e5",
+      "engine": 8,
+      "y_high": 1,
+      "camera": 2832,
+      "enemy_data_offset": 43,
+      "slot_flags": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "slot_ids": [
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      "slot_states": [
+        0,
+        0,
+        1,
+        0,
+        132
+      ]
+    },
+    {
+      "episode": "jump12163-h24",
+      "frame": 12250,
+      "ram_sha256": "ae7100af3c7d4002debb760d37094bbfc0c481f9ab2dc7d160cd5d9b77414a7f",
+      "engine": 8,
+      "y_high": 1,
+      "camera": 2832,
+      "enemy_data_offset": 43,
+      "slot_flags": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "slot_ids": [
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      "slot_states": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
