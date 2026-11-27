@@ -51,3 +51,41 @@ python3 experiments/E117-four-two-interleaved-source-brake/scout.py
 ```
 
 Large trial dumps and unselected movies stay under `local/experiments/E117/`.
+
+## Source result and verified continuation start
+
+Two histories latch on 7162 with camera 1216 and zero scroll and
+reach playable warp-room control on 7237. The selected
+[original-start movie](candidates/earlier-source-pipe.fm2) matches
+the source prediction. Pinned FCEUX confirms that all 48 descent
+states through 7209 retain pointer 47/0, camera 1216 and zero
+saved scroll. It agrees with all 2 KiB of internal RAM on the 48
+overlapping native samples. The source result saves one local
+frame relative to E017.
+
+## Carry the gain to the World 8 pipe
+
+Use the verified E117 source history through 7237. Copy controller 1
+from either the E017 warp-room route one update earlier or the
+E094 roof drop one update earlier through its measured pipe-top
+landing. For the E094 drop, start E017's fast leftward recovery on
+the next update, copying its remaining inputs two updates earlier.
+Keep the E117 commands, controller 2 and later 8-1 inputs. These
+are two fixed retimed controls.
+
+From each composed movie after 7684, hold Left+B until a fresh A
+on 7686–7691, then hold A for one to three updates with
+either Left or neutral. Release to neutral, and pulse Down on
+one of 7710–7714. Use neutral for the other updates through 7715.
+Each batch contains 180 changed histories plus the composed
+parent and a restored control. End on 7940. Compare the World 8
+latch and playable 8-1, including the actual intermission phase.
+Independently replay the fastest valid continuation through the
+calibrated displayed axe and the ending in pinned FCEUX.
+
+```sh
+python3 experiments/E117-four-two-interleaved-source-brake/continuation.py standard --check
+python3 experiments/E117-four-two-interleaved-source-brake/continuation.py drop --check
+python3 experiments/E117-four-two-interleaved-source-brake/continuation.py standard
+python3 experiments/E117-four-two-interleaved-source-brake/continuation.py drop
+```
