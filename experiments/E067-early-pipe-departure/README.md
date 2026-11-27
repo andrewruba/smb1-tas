@@ -93,3 +93,23 @@ python3 experiments/E067-early-pipe-departure/skim.py --check
 python3 scripts/try_inputs_v3.py --config local/experiments/E067/generated/skim.json \
   --out local/experiments/E067/skim-001
 ```
+
+## Bracket outcome and final local replay
+
+Six changed histories reach the top of the water pipe directly from the
+earlier high pipe. The best reaches X3380.75/Y80/raw40/camera3268 on16,472.
+This equals the first E066 support in time, position, velocity and camera.
+Some other motion fields differ, including the horizontal force remainder.
+No earlier support or distinct return geometry qualified. The two launch
+approaches now have an actual comparable contact endpoint.
+
+The selected `ceiling-skim.fm2` history selects the16,437 jump with a
+14-frame A hold. Replay it unchanged once from power-on in FCEUX through
+16,487 to check the ceiling clearance and support. The complete timing
+endpoint stays outside this short route observation.
+
+```sh
+python3 scripts/measure_timing.py --limit 16487 \
+  --movie experiments/E067-early-pipe-departure/candidates/ceiling-skim.fm2 \
+  --out local/experiments/E067/fceux-skim-001
+```
