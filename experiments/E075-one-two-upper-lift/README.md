@@ -51,3 +51,29 @@ python3 scripts/try_inputs_v3.py --config local/experiments/E075/generated/appro
 
 Keep generated configs, exhaustive observations and unselected movies in
 ignored `local/experiments/E075/`.
+
+## High-brick support and upper-lift transfer
+
+The native search completed all 124 logical episodes and its restored
+control. Forty-four changed histories grounded at Y96 with raw speed40.
+The [late-stair running jump](candidates/high-bricks.fm2) reaches support on
+3424 at X2310.4375, and the [first-lift jump](candidates/first-lift-bricks.fm2)
+reaches it on 3436 at X2340.4375. Both are on the same full-speed horizontal
+line as R000. The original later rows following the diagnostic horizon are
+inherited and have yet to be evaluated.
+
+Use the stair route through 3440. Its selected movie is grounded at Y96,
+X2350.4375 and raw speed40. The second lift pair is already present. Test a
+fresh long jump from the bricks on 3441–3467, holding A for 12–34 frames.
+For each of the 621 histories keep Right+B through 3510. Budget 47,050 native
+updates including the prefix and two controls. Record Y0–63 grounded on
+slot1 at X2458–2518 and require Mario to be 32 pixels above the ascending
+platform in the saved full RAM. The analogous lower-member support in R000
+is Y164 on 3491. A useful higher state must survive to a new takeoff.
+
+```sh
+python3 experiments/E075-one-two-upper-lift/transfer.py
+python3 scripts/try_inputs_v3.py --config local/experiments/E075/generated/transfer.json \
+  --movie experiments/E075-one-two-upper-lift/candidates/high-bricks.fm2 \
+  --out local/experiments/E075/transfer-001
+```
