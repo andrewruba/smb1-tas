@@ -52,3 +52,32 @@ displayed axe and the ending before record promotion.
 python3 experiments/E105-eight-four-nearer-fish/fish.py --check
 python3 experiments/E105-eight-four-nearer-fish/fish.py
 ```
+
+## Approach the new fish
+
+All 640 scouted histories completed. Fifty produce the predicted
+16442 birth at raw horizontal speed 16. Its spawn X is 3369–3372.
+The four selected histories have different actual birth X values
+and are the quickest observed recoveries for each birth X at 16456.
+The fastest Mario pose is X3319.375/Y128 with raw speed 37. R000
+is X3340.75 on that update. The new fish may still be moving under
+the pipe before Mario turns. A bounce needs to change the
+turnaround enough to recover that 21.375-pixel gap.
+
+Use each selected scout prefix through 16456. Keep Right+B and
+test A launches on 16458–16476, held 6, 8, 10, 12, 15 or 19
+updates. Either keep the running input or use one grounded Left+B
+preparation immediately before launch. Continue Right+B through
+16525. This tests one continuous approach arc across the pipe
+and a live fish. It also records any useful support for a separate
+fresh lip jump. The first batch has 912 changed histories and
+at most 112,390 native advances including its R000 and restoration
+controls. Reconfirm the closer birth on every tested history.
+Record pipe support, any actual fish stomp, and destination 2/0.
+An early support or bounce earns a defined continuation if it
+can plausibly reach the mouth by 16548.
+
+```sh
+python3 experiments/E105-eight-four-nearer-fish/approach.py --check
+python3 experiments/E105-eight-four-nearer-fish/approach.py
+```
