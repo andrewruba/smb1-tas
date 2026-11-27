@@ -95,3 +95,43 @@ for seed in near-low near-high deep-low deep-high; do
   python3 experiments/E095-eight-two-direct-base/timing.py "$seed"
 done
 ```
+
+## Verified 8-3 arrivals
+
+Pinned FCEUX confirms the [direct base grab](candidates/direct.fm2)
+at Y164 on 12368. Right on that update stores rightward movement.
+The flag descent is skipped, and Mario still walks to the castle.
+Conversion starts on 12494 with clock 343 and three fireworks. The
+six-interval timer is written on 12934 and playable 8-3 starts on
+13227, 105 frames after R000.
+
+None of the delayed takeoffs preserves a direct low grab at clock
+342. The [fastest delayed route](candidates/delayed.fm2) grabs at
+Y154 on 12384, starts ordinary conversion on 12542 with no
+fireworks, and writes the delay timer on 12917. Pinned FCEUX
+confirms its playable 8-3 on 13206, 84 frames after R000. The two
+observations match all 561 compared native values and stop after
+the section split. The delayed replay's first offscreen Qt launch
+timed out. The minimal Qt rerun completed the window.
+
+Even granting the direct grab a free switch to clock 342 while
+keeping its 12494 conversion start, the ordinary no-fireworks
+conversion would write the six-interval timer on 12869. The
+conditional earlier gate needs 12828. A faster full flagpole
+ending would need to remove more of the castle walk.
+[Timing comparison](../E050-eight-two-screen-edge/timeline-review/README.md)
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E015-bill-route-rebuild/milestones/timer_watch.py \
+  --movie experiments/E095-eight-two-direct-base/candidates/direct.fm2 \
+  --out local/experiments/E095/fceux-direct-001 --start 12358 --end 13280
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 experiments/E015-bill-route-rebuild/milestones/timer_watch.py \
+  --movie experiments/E095-eight-two-direct-base/candidates/delayed.fm2 \
+  --out local/experiments/E095/fceux-delayed-002 --start 12358 --end 13280
+python3 experiments/E095-eight-two-direct-base/catalog.py
+```
+
+[Compact evidence](evidence.json) records the 1,872 base trials,
+608 timing trials, and both original-start observations.
