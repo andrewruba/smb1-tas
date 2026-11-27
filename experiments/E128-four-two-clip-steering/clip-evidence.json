@@ -1,0 +1,807 @@
+{
+  "parent_movie_sha256": "04c0675cf256eea27f2bae0f416cf8427ef5d6005ffbdfe5186c6653a8d103bd",
+  "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+  "distinct_baseline_trace_frames": 22,
+  "steering": {
+    "configured_trials": 4096,
+    "changed_trials": 4095,
+    "restored_controls": 8,
+    "emulated_frames": 185840,
+    "baseline": {
+      "side-stop": {
+        "frame": 6789,
+        "x": 472.6875,
+        "y": 118,
+        "camera": 361,
+        "integer_separation": 111,
+        "raw_speed": 0,
+        "cached_speed": 38,
+        "force": 80,
+        "facing": 2,
+        "moving": 1,
+        "state": 1,
+        "collision": 254,
+        "side_timer": 16,
+        "pointer": 47,
+        "entrance": 0
+      },
+      "clip-floor": {
+        "frame": 6796,
+        "x": 479.5625,
+        "y": 128,
+        "camera": 361,
+        "integer_separation": 118,
+        "raw_speed": 0,
+        "cached_speed": 0,
+        "force": 136,
+        "facing": 2,
+        "moving": 2,
+        "state": 0,
+        "collision": 253,
+        "side_timer": 16,
+        "pointer": 47,
+        "entrance": 0
+      },
+      "upper-floor": {
+        "frame": 6814,
+        "x": 495.5,
+        "y": 112,
+        "camera": 362,
+        "integer_separation": 133,
+        "raw_speed": 24,
+        "cached_speed": 24,
+        "force": 208,
+        "facing": 3,
+        "moving": 1,
+        "state": 0,
+        "collision": 255,
+        "side_timer": 0,
+        "pointer": 47,
+        "entrance": 0
+      }
+    },
+    "milestones": {
+      "side-stop": {
+        "count": 4095,
+        "by_frame": {
+          "6786": 1088,
+          "6789": 3007
+        },
+        "earliest": {
+          "batch": "steer-5",
+          "trial": "steer-rrrrnn",
+          "frame": 6786,
+          "x": 466.375,
+          "y": 121,
+          "camera": 355,
+          "integer_separation": 111,
+          "raw_speed": 0,
+          "cached_speed": 34,
+          "force": 192,
+          "facing": 2,
+          "moving": 1,
+          "state": 1,
+          "collision": 254,
+          "side_timer": 16,
+          "pointer": 47,
+          "entrance": 0
+        },
+        "farthest": {
+          "batch": "steer-1",
+          "trial": "steer-nrrrrx",
+          "frame": 6789,
+          "x": 472.6875,
+          "y": 118,
+          "camera": 361,
+          "integer_separation": 111,
+          "raw_speed": 0,
+          "cached_speed": 38,
+          "force": 80,
+          "facing": 2,
+          "moving": 1,
+          "state": 1,
+          "collision": 254,
+          "side_timer": 16,
+          "pointer": 47,
+          "entrance": 0
+        }
+      },
+      "clip-floor": {
+        "count": 3000,
+        "by_frame": {
+          "6796": 3000
+        },
+        "earliest": {
+          "batch": "steer-1",
+          "trial": "steer-nrrrrx",
+          "frame": 6796,
+          "x": 479.5625,
+          "y": 128,
+          "camera": 361,
+          "integer_separation": 118,
+          "raw_speed": 0,
+          "cached_speed": 0,
+          "force": 136,
+          "facing": 2,
+          "moving": 2,
+          "state": 0,
+          "collision": 253,
+          "side_timer": 16,
+          "pointer": 47,
+          "entrance": 0
+        },
+        "farthest": {
+          "batch": "steer-1",
+          "trial": "steer-nrrrrx",
+          "frame": 6796,
+          "x": 479.5625,
+          "y": 128,
+          "camera": 361,
+          "integer_separation": 118,
+          "raw_speed": 0,
+          "cached_speed": 0,
+          "force": 136,
+          "facing": 2,
+          "moving": 2,
+          "state": 0,
+          "collision": 253,
+          "side_timer": 16,
+          "pointer": 47,
+          "entrance": 0
+        }
+      },
+      "upper-floor": {
+        "count": 3000,
+        "by_frame": {
+          "6814": 3000
+        },
+        "earliest": {
+          "batch": "steer-1",
+          "trial": "steer-nrrrrx",
+          "frame": 6814,
+          "x": 495.5,
+          "y": 112,
+          "camera": 362,
+          "integer_separation": 133,
+          "raw_speed": 24,
+          "cached_speed": 24,
+          "force": 208,
+          "facing": 3,
+          "moving": 1,
+          "state": 0,
+          "collision": 255,
+          "side_timer": 0,
+          "pointer": 47,
+          "entrance": 0
+        },
+        "farthest": {
+          "batch": "steer-1",
+          "trial": "steer-nrrrrx",
+          "frame": 6814,
+          "x": 495.5,
+          "y": 112,
+          "camera": 362,
+          "integer_separation": 133,
+          "raw_speed": 24,
+          "cached_speed": 24,
+          "force": 208,
+          "facing": 3,
+          "moving": 1,
+          "state": 0,
+          "collision": 255,
+          "side_timer": 0,
+          "pointer": 47,
+          "entrance": 0
+        },
+        "at_least_132_pixels": {
+          "count": 159,
+          "earliest": {
+            "batch": "steer-1",
+            "trial": "steer-nrrrrx",
+            "frame": 6814,
+            "x": 495.5,
+            "y": 112,
+            "camera": 362,
+            "integer_separation": 133,
+            "raw_speed": 24,
+            "cached_speed": 24,
+            "force": 208,
+            "facing": 3,
+            "moving": 1,
+            "state": 0,
+            "collision": 255,
+            "side_timer": 0,
+            "pointer": 47,
+            "entrance": 0
+          },
+          "farthest": {
+            "batch": "steer-1",
+            "trial": "steer-nrrrrx",
+            "frame": 6814,
+            "x": 495.5,
+            "y": 112,
+            "camera": 362,
+            "integer_separation": 133,
+            "raw_speed": 24,
+            "cached_speed": 24,
+            "force": 208,
+            "facing": 3,
+            "moving": 1,
+            "state": 0,
+            "collision": 255,
+            "side_timer": 0,
+            "pointer": 47,
+            "entrance": 0
+          }
+        }
+      }
+    },
+    "selected_movie_sha256": {
+      "steer-5/steer-rrrrnn": "c5a7deb6fc5dd9dca5af8b58aee66570647afdde020df4454fcd6c0c40ed2c67",
+      "steer-1/steer-nrrrrx": "c7664afc05bdc7218c549c668dcde61407e02ab70c7911e974445abdd33e5281"
+    },
+    "batches": {
+      "steer-0": {
+        "run_sha256": "7b8506cdbd90a6a220839e3ce66ea8935df0d3e48a65a2053b9c4360505b285f",
+        "config_sha256": "2cc7ff9405ec5851a11400edcd2e732019afeddf02ea7c18da4c20cb1605c97f",
+        "outputs_sha256": {
+          "complete.txt": "bbce8f8a771ed4582cedfddb55ac8f29c403f5b0127d25f238e2a1bc78078597",
+          "episodes.csv": "86c0feed45f6be6aaed9f6af5d3a2ca1198d8813b4051797934b772efa959afc",
+          "milestones.csv": "acf0031bc67c5244bb222a61ae0ac1e548851c3290b2d08802801fa36569468a",
+          "trace.csv": "b1ec9fdea2d5a336c88b9055959b40b8ecb9a7d7a79de9c6fd326eb0529d304c"
+        },
+        "counters": {
+          "episodes": 513,
+          "control_replays": 1,
+          "emulated_frames": 23230,
+          "comparison_frames": 32
+        },
+        "distinct_movies": 513,
+        "configured_trials": 512,
+        "parent_duplicates": [],
+        "changed_trials": 512,
+        "first_failures_by_engine": {},
+        "milestone_counts": {
+          "side-stop": 512,
+          "clip-floor": 512,
+          "upper-floor": 512
+        }
+      },
+      "steer-1": {
+        "run_sha256": "83918d689680dfedb2e5842de6f6c926afec1bcdae1520b5acc07c6a0748531c",
+        "config_sha256": "d40114ff911aa3332d482897fc447eb1a6cf56f31a29aebf9fbde6aee3106024",
+        "outputs_sha256": {
+          "complete.txt": "bbce8f8a771ed4582cedfddb55ac8f29c403f5b0127d25f238e2a1bc78078597",
+          "episodes.csv": "e36dc54a63516f63afe84ab1da6889075b2ab17666da9f90c1d620bb373df780",
+          "milestones.csv": "0e436351f97c7b18201a9a4f995d945a972970b25ea9e5a1419ec829c6212796",
+          "trace.csv": "44943d73cd3158fd7c3341757cfa347e06625d0c2ba012770a32c531cc8977b8"
+        },
+        "counters": {
+          "episodes": 513,
+          "control_replays": 1,
+          "emulated_frames": 23230,
+          "comparison_frames": 32
+        },
+        "distinct_movies": 512,
+        "configured_trials": 512,
+        "parent_duplicates": [
+          "steer-nrrrrr"
+        ],
+        "changed_trials": 511,
+        "first_failures_by_engine": {},
+        "milestone_counts": {
+          "side-stop": 511,
+          "clip-floor": 511,
+          "upper-floor": 511
+        }
+      },
+      "steer-2": {
+        "run_sha256": "6852fd4d82dec4d1e2a8b88f1bd814f01427a3d4c38426cc28ee69170a0f0780",
+        "config_sha256": "c151bd5b5001a675a597197783930f613df84b18b0163ec8b79107cd823ebdeb",
+        "outputs_sha256": {
+          "complete.txt": "bbce8f8a771ed4582cedfddb55ac8f29c403f5b0127d25f238e2a1bc78078597",
+          "episodes.csv": "e38fc954c2aeb81b4022149a7df8c5d73bfcd3fefafc414dda78e34fc11a6212",
+          "milestones.csv": "9a1545a170e5b792af1fb49b9a35e3e9f9eca3d2ab8af5378b06bba2581699b1",
+          "trace.csv": "f2f9565947b4560d8632698f869362ebc51d69117820ddf32ddedb4aa22fd3c6"
+        },
+        "counters": {
+          "episodes": 513,
+          "control_replays": 1,
+          "emulated_frames": 23230,
+          "comparison_frames": 32
+        },
+        "distinct_movies": 513,
+        "configured_trials": 512,
+        "parent_duplicates": [],
+        "changed_trials": 512,
+        "first_failures_by_engine": {},
+        "milestone_counts": {
+          "side-stop": 512,
+          "clip-floor": 505,
+          "upper-floor": 505
+        }
+      },
+      "steer-3": {
+        "run_sha256": "09f24fed575075843f52940f75e360873fd88f8eeec3bb1847618318639eb87b",
+        "config_sha256": "656df5211adaa0e443bde40bcfa7227e184617fb7aa4a6216c9e06073d3fd5cc",
+        "outputs_sha256": {
+          "complete.txt": "bbce8f8a771ed4582cedfddb55ac8f29c403f5b0127d25f238e2a1bc78078597",
+          "episodes.csv": "7c83cbf7acddaa033ad9cb738ff98fa63b45923c97d792d677ab9e5925b73410",
+          "milestones.csv": "7e25bd55a08e866c33c3084336ee0060852b4aebba76e53fcdc1cbf275106274",
+          "trace.csv": "a884f1b325b0e247bcd11b5656736d1b0c8f3571a40d2429ebf23bc11cfdb370"
+        },
+        "counters": {
+          "episodes": 513,
+          "control_replays": 1,
+          "emulated_frames": 23230,
+          "comparison_frames": 32
+        },
+        "distinct_movies": 513,
+        "configured_trials": 512,
+        "parent_duplicates": [],
+        "changed_trials": 512,
+        "first_failures_by_engine": {},
+        "milestone_counts": {
+          "side-stop": 512,
+          "clip-floor": 512,
+          "upper-floor": 512
+        }
+      },
+      "steer-4": {
+        "run_sha256": "bb3dadd345e95a4870b3d4ccfbd6143d77b760798b1891837c0e0a0f794af8b6",
+        "config_sha256": "f77db811f00cb03439a887ea4f9fb7eac039a0f159772d8f4423820c66b39ed9",
+        "outputs_sha256": {
+          "complete.txt": "bbce8f8a771ed4582cedfddb55ac8f29c403f5b0127d25f238e2a1bc78078597",
+          "episodes.csv": "14279dbffa461554df0979858449b54d1e30e20f2d2efb4f41461883731d48b2",
+          "milestones.csv": "c8e5a3ee5e2b165d94c22440dab393ee19c053e518ecb2af111440bc4ac6faba",
+          "trace.csv": "629c2142509922c4a59e656420b5e94f690f2752f09702716a6d8ad3be137f5d"
+        },
+        "counters": {
+          "episodes": 513,
+          "control_replays": 1,
+          "emulated_frames": 23230,
+          "comparison_frames": 32
+        },
+        "distinct_movies": 513,
+        "configured_trials": 512,
+        "parent_duplicates": [],
+        "changed_trials": 512,
+        "first_failures_by_engine": {},
+        "milestone_counts": {
+          "side-stop": 512,
+          "clip-floor": 416,
+          "upper-floor": 416
+        }
+      },
+      "steer-5": {
+        "run_sha256": "9194a5957ff629fc3d53ede84010d18b69a86a7886c7de82805b7a726c8c4fe8",
+        "config_sha256": "d179eda18f06bf30b9beaf3fb6e77c1893b7ffd9b32d8b34d9a4e6bce9849c45",
+        "outputs_sha256": {
+          "complete.txt": "bbce8f8a771ed4582cedfddb55ac8f29c403f5b0127d25f238e2a1bc78078597",
+          "episodes.csv": "65773057d7d356a98d313355b6f44a8d9c75ec61628025af5a4684a9932a8d92",
+          "milestones.csv": "996a7ea9df4a5adfe2538cacee8f421f7fccfc822e35c01caf444414b86825fe",
+          "trace.csv": "ed68154b5ba638ae8783ca5252a1b8eba676a2a8a38ce301b9ee4f5dfee0ba14"
+        },
+        "counters": {
+          "episodes": 513,
+          "control_replays": 1,
+          "emulated_frames": 23230,
+          "comparison_frames": 32
+        },
+        "distinct_movies": 513,
+        "configured_trials": 512,
+        "parent_duplicates": [],
+        "changed_trials": 512,
+        "first_failures_by_engine": {},
+        "milestone_counts": {
+          "side-stop": 512,
+          "clip-floor": 64,
+          "upper-floor": 64
+        }
+      },
+      "steer-6": {
+        "run_sha256": "b611b1bae34f58d4732d2d88d4277bd7eb58f7e4a6a0dad9af6651504a73dd02",
+        "config_sha256": "01e5e98d5209945a51ccaaec2406ccadb9923d802d585a82e3ea50b0dcc97fc3",
+        "outputs_sha256": {
+          "complete.txt": "bbce8f8a771ed4582cedfddb55ac8f29c403f5b0127d25f238e2a1bc78078597",
+          "episodes.csv": "0b25fffb599ff4f27bd87462070e47bf8c5800a5d4ecd9a33506b39ce4d7df4d",
+          "milestones.csv": "de6a851b29fd0f26a2b23abc59172c0a5cf4196d732ff5d6719f9bc845dcd166",
+          "trace.csv": "90e47d2e499aa76241f864a6e572b69a01afac26eed6a038d4a74b77a4af8c04"
+        },
+        "counters": {
+          "episodes": 513,
+          "control_replays": 1,
+          "emulated_frames": 23230,
+          "comparison_frames": 32
+        },
+        "distinct_movies": 513,
+        "configured_trials": 512,
+        "parent_duplicates": [],
+        "changed_trials": 512,
+        "first_failures_by_engine": {},
+        "milestone_counts": {
+          "side-stop": 512,
+          "clip-floor": 416,
+          "upper-floor": 416
+        }
+      },
+      "steer-7": {
+        "run_sha256": "0e86e9851fa209e819f60578de563d27c603c1a10c6f6836d8a7d8d14992ca3e",
+        "config_sha256": "e9aa38c1249e51b02f49d9a94c64ab9539e3d376f742d43da21df693d59bbc42",
+        "outputs_sha256": {
+          "complete.txt": "bbce8f8a771ed4582cedfddb55ac8f29c403f5b0127d25f238e2a1bc78078597",
+          "episodes.csv": "c993d3701824524a182b3bb13236b6d3cfb292fd55f98c2c6802feb523df8acb",
+          "milestones.csv": "f9983cdbaa5b247c4784301b812c1cc35b7525225c1b3c4d72889c1556c66885",
+          "trace.csv": "dc1ba51e06d92c98ebe14cd268c50185c2ada0cd6b3cf11e99b82f167e30419a"
+        },
+        "counters": {
+          "episodes": 513,
+          "control_replays": 1,
+          "emulated_frames": 23230,
+          "comparison_frames": 32
+        },
+        "distinct_movies": 513,
+        "configured_trials": 512,
+        "parent_duplicates": [],
+        "changed_trials": 512,
+        "first_failures_by_engine": {},
+        "milestone_counts": {
+          "side-stop": 512,
+          "clip-floor": 64,
+          "upper-floor": 64
+        }
+      }
+    }
+  },
+  "earlier_brake": {
+    "configured_trials": 1260,
+    "changed_trials": 1260,
+    "restored_controls": 4,
+    "emulated_frames": 87952,
+    "baseline": {
+      "side-stop": {
+        "frame": 6789,
+        "x": 472.6875,
+        "y": 118,
+        "camera": 361,
+        "integer_separation": 111,
+        "raw_speed": 0,
+        "cached_speed": 38,
+        "force": 80,
+        "facing": 2,
+        "moving": 1,
+        "state": 1,
+        "collision": 254,
+        "side_timer": 16,
+        "pointer": 47,
+        "entrance": 0
+      },
+      "clip-floor": {
+        "frame": 6796,
+        "x": 479.5625,
+        "y": 128,
+        "camera": 361,
+        "integer_separation": 118,
+        "raw_speed": 0,
+        "cached_speed": 0,
+        "force": 136,
+        "facing": 2,
+        "moving": 2,
+        "state": 0,
+        "collision": 253,
+        "side_timer": 16,
+        "pointer": 47,
+        "entrance": 0
+      },
+      "upper-floor": {
+        "frame": 6814,
+        "x": 495.5,
+        "y": 112,
+        "camera": 362,
+        "integer_separation": 133,
+        "raw_speed": 24,
+        "cached_speed": 24,
+        "force": 208,
+        "facing": 3,
+        "moving": 1,
+        "state": 0,
+        "collision": 255,
+        "side_timer": 0,
+        "pointer": 47,
+        "entrance": 0
+      }
+    },
+    "milestones": {
+      "side-stop": {
+        "count": 1164,
+        "by_frame": {
+          "6785": 60,
+          "6786": 636,
+          "6787": 300,
+          "6788": 76,
+          "6789": 32,
+          "6790": 60
+        },
+        "earliest": {
+          "batch": "brake-11",
+          "trial": "d1-run-b6-c6778",
+          "frame": 6785,
+          "x": 466.5625,
+          "y": 147,
+          "camera": 355,
+          "integer_separation": 111,
+          "raw_speed": 0,
+          "cached_speed": 40,
+          "force": 168,
+          "facing": 2,
+          "moving": 1,
+          "state": 1,
+          "collision": 254,
+          "side_timer": 16,
+          "pointer": 47,
+          "entrance": 0
+        },
+        "farthest": {
+          "batch": "brake-11",
+          "trial": "d3-run-b8-c0",
+          "frame": 6789,
+          "x": 472.4375,
+          "y": 118,
+          "camera": 361,
+          "integer_separation": 111,
+          "raw_speed": 0,
+          "cached_speed": 36,
+          "force": 224,
+          "facing": 2,
+          "moving": 1,
+          "state": 1,
+          "collision": 254,
+          "side_timer": 16,
+          "pointer": 47,
+          "entrance": 0
+        }
+      },
+      "clip-floor": {
+        "count": 32,
+        "by_frame": {
+          "6796": 32
+        },
+        "earliest": {
+          "batch": "brake-11",
+          "trial": "d3-run-b8-c0",
+          "frame": 6796,
+          "x": 479.375,
+          "y": 128,
+          "camera": 361,
+          "integer_separation": 118,
+          "raw_speed": 0,
+          "cached_speed": 0,
+          "force": 24,
+          "facing": 2,
+          "moving": 2,
+          "state": 0,
+          "collision": 253,
+          "side_timer": 16,
+          "pointer": 47,
+          "entrance": 0
+        },
+        "farthest": {
+          "batch": "brake-11",
+          "trial": "d3-run-b8-c0",
+          "frame": 6796,
+          "x": 479.375,
+          "y": 128,
+          "camera": 361,
+          "integer_separation": 118,
+          "raw_speed": 0,
+          "cached_speed": 0,
+          "force": 24,
+          "facing": 2,
+          "moving": 2,
+          "state": 0,
+          "collision": 253,
+          "side_timer": 16,
+          "pointer": 47,
+          "entrance": 0
+        }
+      },
+      "upper-floor": {
+        "count": 101,
+        "by_frame": {
+          "6814": 32,
+          "6818": 69
+        },
+        "earliest": {
+          "batch": "brake-11",
+          "trial": "d3-run-b8-c0",
+          "frame": 6814,
+          "x": 495.3125,
+          "y": 112,
+          "camera": 363,
+          "integer_separation": 132,
+          "raw_speed": 24,
+          "cached_speed": 24,
+          "force": 208,
+          "facing": 3,
+          "moving": 1,
+          "state": 0,
+          "collision": 255,
+          "side_timer": 0,
+          "pointer": 47,
+          "entrance": 0
+        },
+        "farthest": {
+          "batch": "brake-12",
+          "trial": "d3-run-b9-c6785",
+          "frame": 6818,
+          "x": 508.8125,
+          "y": 112,
+          "camera": 396,
+          "integer_separation": 112,
+          "raw_speed": 24,
+          "cached_speed": 24,
+          "force": 104,
+          "facing": 3,
+          "moving": 1,
+          "state": 0,
+          "collision": 255,
+          "side_timer": 0,
+          "pointer": 47,
+          "entrance": 0
+        },
+        "at_least_132_pixels": {
+          "count": 7,
+          "earliest": {
+            "batch": "brake-11",
+            "trial": "d3-run-b8-c0",
+            "frame": 6814,
+            "x": 495.3125,
+            "y": 112,
+            "camera": 363,
+            "integer_separation": 132,
+            "raw_speed": 24,
+            "cached_speed": 24,
+            "force": 208,
+            "facing": 3,
+            "moving": 1,
+            "state": 0,
+            "collision": 255,
+            "side_timer": 0,
+            "pointer": 47,
+            "entrance": 0
+          },
+          "farthest": {
+            "batch": "brake-11",
+            "trial": "d3-run-b8-c0",
+            "frame": 6814,
+            "x": 495.3125,
+            "y": 112,
+            "camera": 363,
+            "integer_separation": 132,
+            "raw_speed": 24,
+            "cached_speed": 24,
+            "force": 208,
+            "facing": 3,
+            "moving": 1,
+            "state": 0,
+            "collision": 255,
+            "side_timer": 0,
+            "pointer": 47,
+            "entrance": 0
+          }
+        }
+      }
+    },
+    "selected_movie_sha256": {
+      "brake-11/d1-run-b6-c6778": "27ed2e800d5fd0f0bb60588e3bfb637bed0e9fcf54fe17ebbca7115e23ae2d24",
+      "brake-11/d3-run-b8-c0": "342e374c143dfa8c57dd7c23220b49261f54c5f84de87c5a64f53d03964cd50c",
+      "brake-12/d3-run-b9-c6785": "e71d3042a6bfe2f0ad341cbb7acfb74df50ac06f26c45151a29a569bd82bded5"
+    },
+    "batches": {
+      "brake-11": {
+        "run_sha256": "75d55d21ee5eacb4d02cec147fe5b296e616f028acc7060491cb118053e6106d",
+        "config_sha256": "41370111cf3df47147c9263f03cb4da47601467d38de28fc229dd92ef6baae85",
+        "outputs_sha256": {
+          "complete.txt": "1aebbe7d716d251d0153d430edf7801b2773586a67358959d763d950a9e5f1a4",
+          "episodes.csv": "fe2c545660e978b93dd13377699a90148f9be54fe6d685064a3d7ef156d02b5f",
+          "milestones.csv": "204a905102d60aef440c2314b2c65385b7d8dbf2e49349df14f4b65e0483da27",
+          "trace.csv": "1a9869f0d8e49cd164ffde94aa96fbfe171970292b36d3d36767b0050f3327cb"
+        },
+        "counters": {
+          "episodes": 316,
+          "control_replays": 1,
+          "emulated_frames": 21988,
+          "comparison_frames": 48
+        },
+        "distinct_movies": 316,
+        "configured_trials": 315,
+        "parent_duplicates": [],
+        "changed_trials": 315,
+        "first_failures_by_engine": {},
+        "milestone_counts": {
+          "side-stop": 315,
+          "clip-floor": 32,
+          "upper-floor": 32
+        }
+      },
+      "brake-12": {
+        "run_sha256": "c7c3b45868985476a4ebf03a1a324fc752a9114077607e5d8bc399642b666dc1",
+        "config_sha256": "7aaa7a475b563a25e924511dfe3247484a8e89ae3a8f19d981220fd84d3f85eb",
+        "outputs_sha256": {
+          "complete.txt": "1aebbe7d716d251d0153d430edf7801b2773586a67358959d763d950a9e5f1a4",
+          "episodes.csv": "d07045746ea5aa5e2ba5f2291920a0e9950f8e1a241977a8e4b256a0aeb5cf1d",
+          "milestones.csv": "ba88305868a70d1eaf06c56ec05704674fa984adc6a0d77d4094c7d9d4b5b3dc",
+          "trace.csv": "312cac3061c1858370f68ec9a9f1b65c889d6d03d472cfd94d5285d64c43842c"
+        },
+        "counters": {
+          "episodes": 316,
+          "control_replays": 1,
+          "emulated_frames": 21988,
+          "comparison_frames": 48
+        },
+        "distinct_movies": 316,
+        "configured_trials": 315,
+        "parent_duplicates": [],
+        "changed_trials": 315,
+        "first_failures_by_engine": {},
+        "milestone_counts": {
+          "side-stop": 283,
+          "clip-floor": 0,
+          "upper-floor": 23
+        }
+      },
+      "brake-13": {
+        "run_sha256": "eca00deaaf90e034e8a8d3bb66d80ffb7ac5c2b44f837c32bbadb4cc50069fad",
+        "config_sha256": "0adb2765757b642238eca06085fca1caef3e74acdb9c7667c17bbaf271d8e36a",
+        "outputs_sha256": {
+          "complete.txt": "1aebbe7d716d251d0153d430edf7801b2773586a67358959d763d950a9e5f1a4",
+          "episodes.csv": "a1c7497bb7e4a94ef12c464b8cdd11c332a775ff44510868cc9a95032198f3bd",
+          "milestones.csv": "c975859ccbd63c86591c75ef6ed279e7b6503c00e3edc17d26909928b2baf0be",
+          "trace.csv": "87d85b81af83af29ca08c34fe2e1933d12d0f6b5edd5af07a2f35c5d5233c8ba"
+        },
+        "counters": {
+          "episodes": 316,
+          "control_replays": 1,
+          "emulated_frames": 21988,
+          "comparison_frames": 48
+        },
+        "distinct_movies": 316,
+        "configured_trials": 315,
+        "parent_duplicates": [],
+        "changed_trials": 315,
+        "first_failures_by_engine": {},
+        "milestone_counts": {
+          "side-stop": 283,
+          "clip-floor": 0,
+          "upper-floor": 28
+        }
+      },
+      "brake-14": {
+        "run_sha256": "00a317c5414027b8664edd1c68e37b5964296a07c98a58d27d026a367e7e65cd",
+        "config_sha256": "6d348457dbd450f456a25d11c54c769ddd3142a892c9c65d89fc13899cd5c324",
+        "outputs_sha256": {
+          "complete.txt": "1aebbe7d716d251d0153d430edf7801b2773586a67358959d763d950a9e5f1a4",
+          "episodes.csv": "3df42cb2ddc90f825e10c814c1b7e9f354c6f08a9f7db405db0264f4d9c3874b",
+          "milestones.csv": "04329eda1d8a083df440979dfdaa71317515e7debbd0a2af3c01a7cadb83b097",
+          "trace.csv": "cb90657c3191e2ca59a410195d0f93507795b2bce317fd3d90cc91e2e529259f"
+        },
+        "counters": {
+          "episodes": 316,
+          "control_replays": 1,
+          "emulated_frames": 21988,
+          "comparison_frames": 48
+        },
+        "distinct_movies": 316,
+        "configured_trials": 315,
+        "parent_duplicates": [],
+        "changed_trials": 315,
+        "first_failures_by_engine": {},
+        "milestone_counts": {
+          "side-stop": 283,
+          "clip-floor": 0,
+          "upper-floor": 18
+        }
+      }
+    }
+  }
+}

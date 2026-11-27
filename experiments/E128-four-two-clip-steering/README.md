@@ -87,6 +87,22 @@ for hold in 11 12 13 14; do
 done
 ```
 
+Eight steering batches completed with one passing restored control
+each. The changed input histories produced 4,095 first stops,
+3,000 clip floors on 6796, and 3,000 upper floors on 6814.
+Of these, 159 upper floors kept at least 132 integer pixels of
+camera separation. The best changed history tied the wider
+parent at X495.5/Y112, raw 24 and separation 133 on 6814.
+
+All 1,260 changed earlier-brake histories and four restored
+controls completed. The screen yielded 32 clip floors on 6796
+and 101 upper floors, 32 on 6814 and 69 on 6818. The most
+advanced qualifying floor was X495.3125/Y112 on 6814 with
+raw 24 and separation 132. The furthest floor contact on
+6818 was X508.8125 with separation 112. The tested inputs
+supplied no earlier usable upper-floor support. The checked
+batch counts and selected states are in [clip evidence](clip-evidence.json).
+
 ## Upper-shelf opening and downstream brick test
 
 From the wider movie on 6703, hold Right+B throughout. Start a fresh
@@ -130,4 +146,38 @@ source-pipe deadline.
 for hold in 10 11 12 13; do
   python3 experiments/E128-four-two-clip-steering/second_edge.py "$hold"
 done
+```
+
+The four second-edge batches completed with 728 changed histories
+and four passing restored controls. The best gap at 6982 was
+122 integer pixels. With a ten-update hold, the strongest of
+these reached X907.9375/Y176 with raw 40 on 6982. The unbraked
+13-update jump reached X915.8125/Y113 with raw 40 and 121 pixels.
+
+A separate 24-history contact scout varied when to release a
+targeted low contact with the X864 strip. In the [selected
+movie](candidates/thin-strip-contact.fm2), hold B throughout and
+A on 6927–6937. Use no horizontal direction on 6927, Left on
+6928–6933, neutral on 6934–6935, Right on 6936–6941, neutral on
+6942, Right on 6943, Left on 6944, neutral on 6945–6950, and
+Right on 6951–6979. The first collision at X857.4375/Y118
+is on 6943. Inward foot corrections reach X863.375 on 6949.
+Two side corrections extend the hold and reach X865.375 on
+6951. The resulting running route has 131 pixels of separation
+at X900/Y176 and raw speed 34 on 6979. Even with immediate
+full running speed thereafter, its 7152 projection is X1332.5.
+
+After floor contact on 6962, `OnGroundStateSub` updates facing
+from the horizontal input, and `ImposeFriction` gives Right
+priority if both directions are available. `X_Physics` doubles
+acceleration when the cached facing and moving directions differ.
+The exact effect also depends on the running speed cap. Starting
+from the selected contact movie after 6962, independently choose
+Right+B or Left+Right+B on each of the next eight updates. Keep
+Right+B on the remaining updates through 6979. Test the 255
+changed inputs and the restored parent. Compare position, raw
+speed, and camera separation on the lower floor.
+
+```sh
+python3 experiments/E128-four-two-clip-steering/acceleration.py
 ```
