@@ -17,6 +17,8 @@ SOURCE = HERE / "candidates/earlier-source-pipe.fm2"
 SOURCE_HASH = "ac31a126f0854794ec06ce8340b6c69e01fb6bcd2ffa2a65da2868385d29a4cf"
 STANDARD = ROOT / "experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-retimed.fm2"
 DROP = ROOT / "experiments/E094-four-two-late-roof-hop/candidates/roof-drop.fm2"
+RECORD = ROOT / "movies/reference/happylee-smb-warps-1715M.fm2"
+RECORD_HASH = "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b"
 DONORS = {
     STANDARD: "d813704d3a11cb7390bf602802cd8e031aa4c0f646188796a4c1d7f54eb1215d",
     DROP: "fcd681b7e2fcf056bb0c687b90a7afd0e4546f03959f7b84a73ec2f598eef329",
@@ -49,6 +51,25 @@ def parent_bytes(family):
             parts[2] = pad.encode()
             line = b"|".join(parts)
         out.append(line)
+    return b"".join(out)
+
+
+def full_drop_bytes():
+    assert sha256(RECORD.read_bytes()).hexdigest() == RECORD_HASH
+    record = movie_rows(RECORD)
+    frame = 0
+    out = []
+    for line in parent_bytes("drop").splitlines(keepends=True):
+        if line.startswith(b"|"):
+            frame += 1
+            if frame >= 7716:
+                parts = line.split(b"|")
+                donor = record[frame - 1]
+                assert parts[1].decode() == donor[1] and parts[3].decode() == donor[3]
+                parts[2] = donor[2].encode()
+                line = b"|".join(parts)
+        out.append(line)
+    assert frame == len(record)
     return b"".join(out)
 
 
@@ -100,8 +121,16 @@ def run(family, directory, checking):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("family", choices=("standard", "drop"))
-    parser.add_argument("--check", action="store_true")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--check", action="store_true")
+    mode.add_argument("--export-full", type=Path, metavar="MOVIE")
     args = parser.parse_args()
+    if args.export_full:
+        if args.family != "drop":
+            parser.error("--export-full requires the drop family")
+        with args.export_full.open("xb") as stream:
+            stream.write(full_drop_bytes())
+        return
     if args.check:
         with tempfile.TemporaryDirectory() as temp:
             run(args.family, Path(temp), True)

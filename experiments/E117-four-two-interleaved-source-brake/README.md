@@ -89,3 +89,22 @@ python3 experiments/E117-four-two-interleaved-source-brake/continuation.py drop 
 python3 experiments/E117-four-two-interleaved-source-brake/continuation.py standard
 python3 experiments/E117-four-two-interleaved-source-brake/continuation.py drop
 ```
+
+## World 8 pipe result and full-run continuation
+
+The standard retiming enters the final pipe on 7713. The roof drop
+enters on 7712 at X812.75/Y128 with raw leftward speed 40 and
+destination 48/0. The earliest playable 8-1 observation in both
+batches is 7933. Entries on 7712 leave two updates to the
+conditional 7710 gate.
+
+The first pinned replay of the roof-drop composition confirms 7712
+and 7933. The inherited controller 1 rows diverge at the 8-1 start
+and Mario dies on 8172. Test one full continuation using R000's
+controller 1 rows from 7716 through the end of the movie, preserving
+the roof-drop inputs, movie commands and controller 2 rows. Replay
+from power-on through the displayed axe endpoint and ending.
+
+```sh
+python3 experiments/E117-four-two-interleaved-source-brake/continuation.py drop --export-full local/experiments/E117/repaired-drop.fm2
+```
