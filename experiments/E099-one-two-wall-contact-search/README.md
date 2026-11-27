@@ -141,3 +141,25 @@ with the same inputs, ranking, and expansion limit during the search.
 ```sh
 python3 experiments/E099-one-two-wall-contact-search/search.py --seed new-upper --attempt 2
 ```
+
+### Drop from inside the roof
+
+The selected [inside-roof movie](candidates/inside-roof.fm2) is
+X2806.1875/Y32, raw speed 40, camera X2676 on 3662. The local block
+buffer shows that solid support at sample Y64 ends at X2831. The
+ordinary above-roof floor at sample Y32 continues to X2991. This makes
+the Y32 route a different departure. A direct fall can leave the
+overhead chamber before Mario passes the warp pipes.
+
+After 3662, test direct running off the edge or jumping on 3668–3672
+with A holds of one, two, three, five or seven updates. Compare the
+Right+B and neutral after-jump tails. Use stock-style Left+Right
+braking on 3714, 3716, 3718, 3720 or 3722 followed by Left, with
+zero, one or three updates of A at the start of Left. Include the
+unbraked reference for each approach. Observe exit height, correct
+warp mapping and the first leftward return to Y128 through 3758.
+An actual World 4 entry still needs a separate Down continuation.
+
+```sh
+python3 experiments/E099-one-two-wall-contact-search/drop.py
+```
