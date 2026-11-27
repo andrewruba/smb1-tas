@@ -116,3 +116,38 @@ python3 scripts/try_inputs_v3.py --config local/experiments/E075/generated/depar
   --movie experiments/E075-one-two-upper-lift/candidates/upper-lift.fm2 \
   --out local/experiments/E075/departure-001
 ```
+
+All 156 native episodes and the restored control completed. Of the tested
+departures, 119 land on the roof and cross X2688 at 3576. Five first reach
+grounded Y0 on 3526 at X2565.4375 with raw speed40. The selected
+[roof route](candidates/early-roof.fm2) crosses at X2690.4375 on 3576,
+18 frames ahead of R000 at the X threshold. The novel
+[run-off](candidates/upper-runoff.fm2) instead reaches grounded Y128 at
+X2600.4375 on 3540. R000 obtains that height on 3548 with X2620.4375.
+
+## One-jump exit approach
+
+The lower run-off lets Mario launch directly from the chamber floor eight
+frames earlier. Test whether one long or short jump can give a more useful
+first contact than the pipe-top hop and the second jump used in R000.
+Use the run-off movie through 3540. Try every takeoff on 3541–3558 with an
+A hold of 1–28, maintaining Right+B through 3596. Score first obstruction
+contact, grounded Y64 near the seam, forward exit crossing, horizontal raw
+speed, and camera X. There are 504 changed histories and two controls, with
+31,876 native updates allowed. The family contains no repeated ejection
+inputs. A more favorable contact must appear before defining a repaired
+warp and next-section continuation.
+
+Replay the roof candidate from power-on in pinned FCEUX through 3595.
+Compare the overlapping native player, camera, engine, and input bytes,
+including first grounded roof contact and the earlier X2688 crossing.
+
+```sh
+python3 experiments/E075-one-two-upper-lift/low.py
+python3 scripts/try_inputs_v3.py --config local/experiments/E075/generated/low.json \
+  --movie experiments/E075-one-two-upper-lift/candidates/upper-runoff.fm2 \
+  --out local/experiments/E075/low-001
+python3 scripts/measure_timing.py --limit 3595 \
+  --movie experiments/E075-one-two-upper-lift/candidates/early-roof.fm2 \
+  --out local/experiments/E075/early-roof-fceux-001
+```
