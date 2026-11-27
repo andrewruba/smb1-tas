@@ -136,3 +136,59 @@ python3 scripts/measure_timing.py \
   --movie experiments/E063-fish-room-camera-recross/candidates/o4-setup1-turn1-lr.fm2 \
   --out local/experiments/E063/fceux-air-001
 ```
+
+## Grounded result and earlier running-state follow-up
+
+All288 native grounded transfers achieved the new no-jump re-cross at16,514.
+There were72 correct water arrivals. The earliest changed grounded history
+entered at16,560 and reached water control at16,730, eleven frames later than
+R000. Grounded acceleration after the re-cross was too slow in this family.
+The airborne parent still reaches water16,723. Original-start pinned FCEUX
+independently reproduced its X/camera retreat and load at16,514, its pipe
+entry at16,553, and water control16,723. It reached no axe by19,000 with its
+inherited suffix. The raw Maru FCEUX attempt stopped in the timing script's
+FM2 reader before any emulation because the file has no second port mask.
+
+The earliest observed airborne transfer still clears running-state flag40
+on the extra leftward retreat frame16,512. The next experiment moves the
+retreat one frame earlier by changing the fraction before the last brake.
+In the capped air coast, adding Right to the existing B at16,481 predicts
+the same position step that frame but changes force by456 modulo256.
+Applying the later measured friction sequence gives X3456.0625 instead of
+3456.25 on16,510. The skid on16,511 should then pass back to3455.9375 already,
+without resetting the running-state flag. `X_Physics` can use that flag
+for doubled air friction416 instead of304. This is a source calculation
+until observed. The new route still needs the actual one-pixel re-cross,
+correct water pipe, and earlier water control to qualify.
+
+The early-carry family consumes the airborne pilot parent through16,480.
+It applies R+B at16,481, follows the parent through16,511, then tries either
+R+B or L+R+B at16,512 and R+B+A from16,513 for one or two updates. The return
+runs Left+B, with one Right preparation just before the second jump.
+The second jump starts16,531–16,537 with A held4/6/8/10/12 frames. The
+Down-only hold starts16,545–16,549 and lasts through16,559. Schedules where
+the second A hold overlaps Down are skipped. For the one-frame first A and second jump16,535–16,537, also test B-only
+coasting on16,530–16,531. The predicted X and cap are unchanged across
+those frames while the force changes. Exactly774 new histories and one
+automatic baseline run through16,755, with an independent restoration
+control and at most229,880 updates. The branch and re-cross have full RAM
+observations. This family provides no authorization for adaptive breadth
+or downstream repair.
+
+Two unchanged FCEUX section replays through16,800 independently check the
+grounded witness and the neutral-second-port Maru movie. The latter is the
+same filename and SHA256 as the first native donor observation, which preserves
+every Maru P1 input and command. Output lives in fresh local-only directories.
+
+```sh
+python3 experiments/E063-fish-room-camera-recross/early_carry.py
+python3 experiments/E063-fish-room-camera-recross/early_carry.py --check
+python3 scripts/try_inputs_v3.py --config local/experiments/E063/generated/early-carry.json \
+  --movie experiments/E063-fish-room-camera-recross/candidates/o4-setup1-turn1-lr.fm2 \
+  --out local/experiments/E063/early-carry-001
+python3 scripts/measure_timing.py --movie local/reference/maru-rtarules-e063-neutral-p2.fm2 \
+  --limit 16800 --out local/experiments/E063/fceux-donor-002
+python3 scripts/measure_timing.py \
+  --movie experiments/E063-fish-room-camera-recross/candidates/grounded-recross.fm2 \
+  --limit 16800 --out local/experiments/E063/fceux-grounded-001
+```
