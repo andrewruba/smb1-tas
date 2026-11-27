@@ -67,4 +67,34 @@ Only controller 1 changes inside the fixed windows. Reset rows and controller
 
 ## Results
 
-Pending the fixed scout.
+All three batches completed 544 changed histories and their automatic
+controls. Neither earlier support produced an X2688 crossing by 3635. The
+3578 seed produced 16 crossings by 3592. Four crossed on 3590, four frames
+before R000. The [retained movie](candidates/stock-clock-early-crossing.fm2)
+replayed from power-on in pinned FCEUX 2.8.0. On 3587 its landing produces
+one rightward collision correction, from X2686.5 to X2687.5, and clears raw
+speed from 2 to 0. R000 is at X2686.4375 on that update. Both traces are at
+X2688.0625 on their first crossing. The selected variant is 1.5625 pixels
+ahead on 3594, then reaches raw speed 40 on the same update as R000, 3630.
+On 3635 it trails by 1.5 pixels and camera position trails by six pixels.
+
+### Retiming running acceleration
+
+In the FCEUX trace, the fixed Right+B suffix adds friction 228/256 per
+update after 3588. R000 has a stronger Right+B update on 3603 as it leaves
+an LR-induced facing mismatch. The disassembly's `GetXPhy2` doubles the
+friction adder while facing differs from movement direction, and
+`GetPlayerAnimSpeed` can zero both speed and force on a mismatch below
+cached speed 11. `ImposeFriction` also checks the frame's collision mask.
+Try short LR pulses from the retained early crossing as raw speed and the
+wall timer clear. Watch the acceleration and camera together because the
+wall timer suppresses scrolling even on updates with positive movement.
+
+Branch after 3587 of the selected movie. Use one or two LR updates in each
+pulse, starting at 3597–3609 for the first window and 3607–3616 for the
+second. Try both windows independently and in pairs with at least one
+Right+B update between pulses. Hold Right+B on all other updates through
+3662. Observe the collision timer, raw speed, X and camera at 3605, 3616,
+3635 and 3662. R000 is at X2824.9375/Y64 on 3662. Check actual pipe timing
+only if there is a surviving new roof approach that leads R000 at the
+same frame. `retime.py` defines the complete batch.
