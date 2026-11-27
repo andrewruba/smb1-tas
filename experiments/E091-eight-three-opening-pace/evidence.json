@@ -1,0 +1,81 @@
+{
+  "native": {
+    "source_commit": "e5cbb14ffd68a35e0296d11bef9fbc569fcd27e7",
+    "local_run": "local/experiments/E091/opening-001",
+    "changed_histories": 636,
+    "counters": {
+      "episodes": 637,
+      "control_replays": 1,
+      "emulated_frames": 72456,
+      "comparison_frames": 93
+    },
+    "milestone_counts": {
+      "full_speed": 64,
+      "opening_exit": 62
+    },
+    "changed_histories_ahead_at_13215": 0,
+    "earliest_full_speed_frame": 13154,
+    "baseline_at_13215": {
+      "x": 230.5625,
+      "y": 176,
+      "speed": 40,
+      "force": 244
+    },
+    "nearest_changed_at_13215": {
+      "x": 230.4375,
+      "y": 176,
+      "speed": 40,
+      "force": 84
+    },
+    "outputs_sha256": {
+      "runner.log": "f0b8ccabb07dadba301de7503261398532289744a5567b4b8df712a9c5e7683f",
+      "complete.txt": "cbb02d5e1d55c04e2648ae1e5d852d3d1309dd31e148bdaac3e3043e62b16144",
+      "trace.csv": "4c97a65eeb68cdffece3c4945c3511d2c3b94cd887e8ca9f5d7ce5448e2e6ff2",
+      "milestones-raw.csv": "254c58ada03ef02b0e117d5baa317a02e6f2ef9214fd4537c3007b96743d4d51",
+      "episodes.csv": "f8ca4f33a6f7ef4be38d02b27cc169fa8aed33b9ce6852ea561fd6941d55dc7e",
+      "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+      "job.lua": "218d8d678d0bd71ca5656d31bd6e223aa61e587fd98ab6379db9a2767be0ae57",
+      "milestones.csv": "5377cd4bc470c5447461211bff59dfa4d3d96c531113f637acf25569ffa9acf7"
+    }
+  },
+  "fceux": {
+    "local_run": "local/experiments/E091/nearest-fceux-002",
+    "trial": "both-h1-13144-coast-run-left-release13178",
+    "hashes": {
+      "movie": "27fb90264371dfabfc75eae450e14ecd96890b773ac004acf7d76c34cecbccb6",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "worker": "6d9871aaf122bff46c11a7533e473ab40eb470b2d04f9c08ab6a596bbf0adfc0",
+      "driver": "51d8271b7f94a5de58e4eee326cdee414dafa9850e140dfb92ce66ca5da9bb8d"
+    },
+    "trace_sha256": "789abbb65d3ecd3e8dc8ac6d233a513676a6d30f6920708d2ccbe6e63ae64822",
+    "opening_samples": {
+      "13154": {
+        "x": 78.0625,
+        "y": 140,
+        "speed": 40,
+        "force": 96
+      },
+      "13215": {
+        "x": 230.4375,
+        "y": 176,
+        "speed": 40,
+        "force": 84
+      },
+      "13244": {
+        "x": 302.8125,
+        "y": 144,
+        "speed": 39,
+        "force": 124
+      },
+      "13500": {
+        "x": 834.5,
+        "y": 176,
+        "speed": 0,
+        "force": 120
+      }
+    },
+    "reached_playable_8_4": false,
+    "displayed_axe": null
+  }
+}
