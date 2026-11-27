@@ -150,3 +150,33 @@ can be tested through the actual raised pipe and fish-room transition.
 ```sh
 python3 experiments/E088-second-room-startup-force/transfer.py --early-plant
 ```
+
+### Use the resulting earlier far-gap floor
+
+The earlier floor supplies a [one-hop clearing route](candidates/one-hop-past-plant.fm2)
+that clears the plant, reaches X2161.0625/Y176 at 16059, jumps again,
+and obtains X2273.5625/Y128 at 16104. Its next floor landing on 16131
+matches E044's time and remains two frames ahead of R000's 16133 ground
+contact. At this new landing Mario is X2341.0625/Y176, raw speed 40 and
+force 72. The stock-clock direct transfer supplies the same pose with
+force 80. The ordinary later approach waits until 16135 to jump, so test
+16132–16134 from true ground as well. E081 instead takes off from the
+earlier decorative pipe at Y128.
+
+Use the 16131 checkpoints from the new clearing route and the E044
+original-start `jump-16090-h6.fm2` control. Try approach jumps on
+16132–16135 with A held 21, 23, 25, 27, 29 or 31 updates. For launches
+after 16132, include a single grounded Left on the preceding update or
+leave Right+B. Use rightward steering for the first eleven jump updates
+and coast afterward. Include a single Left brake on 16155–16158, or
+no brake. At 16164–16182 restore the E017 near-miss sequence, with three
+additional variants that extend the walljump A hold to five updates,
+coast one extra update before resuming Right, or press Left with the
+first A. Test Down alone on 16183–16185. Each seed supplies 840 histories
+and a ceiling of 259,469 native updates including the controls. Score
+actual entry and correct fish-room control through 16420.
+
+```sh
+python3 experiments/E088-second-room-startup-force/wall.py --seed early
+python3 experiments/E088-second-room-startup-force/wall.py --seed e044
+```
