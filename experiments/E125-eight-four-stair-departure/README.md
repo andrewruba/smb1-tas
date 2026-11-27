@@ -56,3 +56,30 @@ for starts in early late; do
   python3 experiments/E125-eight-four-stair-departure/scout.py "$starts"
 done
 ```
+
+## Staircase movement model
+
+Screen all distinct A/B/direction movement classes using the
+stock dry-land movement, including the descending foot check,
+both side corrections and the solid ceiling at Y32. Begin at
+the verified 15223 state. Check movement fields against four
+original-start FCEUX traces and the saved E115 native side
+contact. Keep exact modeled states within a frame. To discard
+a state, grant it either two raw speed units up to raw 40, or
+a one-pixel correction that clears speed, on each remaining
+update. Only discard it if neither option can reach X92.5 on
+15263. The model bounds staircase movement from this state and
+does not vary the room entrance or introduce other objects.
+
+First exclude an accepted jump on 15224 or 15225 to cover the
+intervening and no-jump routes. Then run the same screen with
+both updates available. Cap each run at 2,600,000 retained
+states per frame and 220,000,000 transitions. A cap hit leaves
+the corresponding bound incomplete. A state passing the gate
+earns a real controller trajectory and replay before it can
+be counted as an earlier pipe opportunity.
+
+```sh
+python3 experiments/E125-eight-four-stair-departure/check_model.py
+python3 experiments/E125-eight-four-stair-departure/check_model.py --all-starts
+```
