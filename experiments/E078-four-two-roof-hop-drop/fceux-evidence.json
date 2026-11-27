@@ -1,0 +1,308 @@
+{
+  "scope": "Original-start replay of one control and three native roof-hop diagnostics through 7668.",
+  "fceux_version": "2.8.0",
+  "fceux_binary": "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+  "fceux_sha256": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+  "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+  "original_start": true,
+  "controller_edits_during_replay": false,
+  "new_input_trials": 0,
+  "launch_environment": {
+    "QT_QPA_PLATFORM": "offscreen",
+    "SDL_VIDEODRIVER": "dummy"
+  },
+  "settings": {
+    "PAL": 0,
+    "NewPPU": 0
+  },
+  "initial_launch": {
+    "status": "failed",
+    "cause": "Default Cocoa video backend exited with LaunchServices/pasteboard errors before collecting a trace.",
+    "local_log": "local/experiments/E078/fceux-parent-001/run.log",
+    "log_sha256": "58f1e5bbacd0a5f46a665679c9c47f472f99e7dee513cecab19d529c8e992dcd"
+  },
+  "driver": {
+    "path": "experiments/E017-acceleration-physics/physics/trace.py",
+    "sha256": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+  },
+  "worker": {
+    "path": "experiments/E017-acceleration-physics/physics/trace.lua",
+    "sha256": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5"
+  },
+  "first_trace_frame": 7598,
+  "last_trace_frame": 7668,
+  "compared_ram_fields": 44,
+  "native_source": {
+    "path": "local/experiments/E078/hop-left-001",
+    "run_sha256": "1beef8bcca8f4199f63c4f32e608a7681061dc58deaeef4f5aa22407f5f4be6e",
+    "milestones_sha256": "034602ea0bbeb4bb97f37e96d64b4ed6fe9ea779ab07befb43c1948efba54170",
+    "episodes_sha256": "da06dfb7188c75b6cd2dfeb8cb403e272a8ac06bcde548c0812385859db4224d"
+  },
+  "original_parent_trace_crosscheck": {
+    "path": "local/experiments/E025/roof-map-fceux-001/trace.csv",
+    "sha256": "d905d585f850725188e59de53187b91f41ffce7292e7639aee41edc20f43431e",
+    "frames": 68,
+    "matching_values": 2992
+  },
+  "total_native_snapshots": 16,
+  "total_native_matching_values": 704,
+  "trials": [
+    {
+      "id": "baseline",
+      "input_path": "experiments/E017-acceleration-physics/camera/candidates/coast-nine-frame-retimed.fm2",
+      "movie_sha256": "d813704d3a11cb7390bf602802cd8e031aa4c0f646188796a4c1d7f54eb1215d",
+      "local_validation": "local/experiments/E078/fceux-parent-002/validation.json",
+      "validation_sha256": "0d229955410e7dfc60d410c4b4f06c35fe632ffd3209129a0d02591193bd38f9",
+      "local_trace": "local/experiments/E078/fceux-parent-002/trace.csv",
+      "trace_sha256": "fd211604173cae7a376273f80e418ada10d372e5f2adcaa89f56e94b9996eb5f",
+      "native_snapshots": 4,
+      "native_matching_values": 176,
+      "checkpoints": {
+        "past_roof_edge": {
+          "frame": 7636,
+          "x": 958.25,
+          "y": 33,
+          "raw_x_speed": 6,
+          "raw_y_speed": 1,
+          "grounded": false,
+          "facing": 3,
+          "moving": 1,
+          "collision": 255,
+          "side_timer": 0
+        },
+        "under_roof_edge": {
+          "frame": 7644,
+          "x": 957.5625,
+          "y": 56,
+          "raw_x_speed": -7,
+          "raw_y_speed": 4,
+          "grounded": false,
+          "facing": 3,
+          "moving": 2,
+          "collision": 255,
+          "side_timer": 0
+        },
+        "right_pipe_support": {
+          "frame": 7662,
+          "x": 935.5625,
+          "y": 128,
+          "raw_x_speed": -24,
+          "raw_y_speed": 0,
+          "grounded": true,
+          "facing": 3,
+          "moving": 2,
+          "collision": 255,
+          "side_timer": 0,
+          "optimistic_x_at_7710": 815.5625
+        },
+        "terminal": {
+          "frame": 7668,
+          "x": 924.8125,
+          "y": 108,
+          "raw_x_speed": -33,
+          "raw_y_speed": -4,
+          "grounded": false,
+          "facing": 1,
+          "moving": 2,
+          "collision": 255,
+          "side_timer": 0
+        }
+      }
+    },
+    {
+      "id": "left-j7616-h1-b3",
+      "input_path": "local/experiments/E078/hop-left-001/candidates/left-j7616-h1-b3.fm2",
+      "movie_sha256": "d0827131e6aa965d5e9290491956902614cd3c449eeaf1989b9c215831d3f59a",
+      "local_validation": "local/experiments/E078/fceux-left-j7616-h1-b3-001/validation.json",
+      "validation_sha256": "a1f1867361fd8aab6ebc53b2b818169e2a61344ce9bc21a9c47d82828bb0de56",
+      "local_trace": "local/experiments/E078/fceux-left-j7616-h1-b3-001/trace.csv",
+      "trace_sha256": "36f385be5280583db32402127c9cc33e92552028768872a25b127e0febe83008",
+      "native_snapshots": 4,
+      "native_matching_values": 176,
+      "checkpoints": {
+        "past_roof_edge": {
+          "frame": 7636,
+          "x": 957.375,
+          "y": 33,
+          "raw_x_speed": 9,
+          "raw_y_speed": 4,
+          "grounded": false,
+          "facing": 2,
+          "moving": 1,
+          "collision": 255,
+          "side_timer": 0
+        },
+        "under_roof_edge": {
+          "frame": 7642,
+          "x": 958.4375,
+          "y": 57,
+          "raw_x_speed": -1,
+          "raw_y_speed": 4,
+          "grounded": false,
+          "facing": 2,
+          "moving": 2,
+          "collision": 255,
+          "side_timer": 0
+        },
+        "right_pipe_support": {
+          "frame": 7660,
+          "x": 948.4375,
+          "y": 128,
+          "raw_x_speed": -16,
+          "raw_y_speed": 0,
+          "grounded": true,
+          "facing": 2,
+          "moving": 2,
+          "collision": 255,
+          "side_timer": 0,
+          "optimistic_x_at_7710": 823.4375
+        },
+        "terminal": {
+          "frame": 7668,
+          "x": 938.5625,
+          "y": 128,
+          "raw_x_speed": -23,
+          "raw_y_speed": 0,
+          "grounded": true,
+          "facing": 2,
+          "moving": 2,
+          "collision": 255,
+          "side_timer": 0
+        }
+      },
+      "first_changed_frame": 7615,
+      "matching_prefix_values": 748,
+      "retained_movie": "candidates/left-j7616-h1-b3.fm2"
+    },
+    {
+      "id": "left-j7611-h3-b9",
+      "input_path": "local/experiments/E078/hop-left-001/candidates/left-j7611-h3-b9.fm2",
+      "movie_sha256": "4d94734c70f014eaa1e7dab4e9c68f5fd110a68a217a9277d56ae8e4361f6ace",
+      "local_validation": "local/experiments/E078/fceux-left-j7611-h3-b9-001/validation.json",
+      "validation_sha256": "571882ed63549b64c847a2d9ad2e73fe5455f16f77e37dcf6bfbdaa2696b115a",
+      "local_trace": "local/experiments/E078/fceux-left-j7611-h3-b9-001/trace.csv",
+      "trace_sha256": "23884b2b1a50d004d5ddf5516e2edb24d3e499cc4ddf67f8c230d4421ee62fc9",
+      "native_snapshots": 4,
+      "native_matching_values": 176,
+      "checkpoints": {
+        "past_roof_edge": {
+          "frame": 7634,
+          "x": 957.125,
+          "y": 33,
+          "raw_x_speed": 13,
+          "raw_y_speed": 4,
+          "grounded": false,
+          "facing": 2,
+          "moving": 1,
+          "collision": 255,
+          "side_timer": 0
+        },
+        "under_roof_edge": {
+          "frame": 7640,
+          "x": 959.8125,
+          "y": 57,
+          "raw_x_speed": 3,
+          "raw_y_speed": 4,
+          "grounded": false,
+          "facing": 2,
+          "moving": 1,
+          "collision": 255,
+          "side_timer": 0
+        },
+        "right_pipe_support": {
+          "frame": 7658,
+          "x": 952.1875,
+          "y": 128,
+          "raw_x_speed": -14,
+          "raw_y_speed": 0,
+          "grounded": true,
+          "facing": 2,
+          "moving": 2,
+          "collision": 255,
+          "side_timer": 0,
+          "optimistic_x_at_7710": 822.1875
+        },
+        "terminal": {
+          "frame": 7668,
+          "x": 940.5,
+          "y": 128,
+          "raw_x_speed": -23,
+          "raw_y_speed": 0,
+          "grounded": true,
+          "facing": 2,
+          "moving": 2,
+          "collision": 255,
+          "side_timer": 0
+        }
+      },
+      "first_changed_frame": 7610,
+      "matching_prefix_values": 528,
+      "retained_movie": "candidates/left-j7611-h3-b9.fm2"
+    },
+    {
+      "id": "left-j7609-h1-b17",
+      "input_path": "local/experiments/E078/hop-left-001/candidates/left-j7609-h1-b17.fm2",
+      "movie_sha256": "009578d8b607ee777624f00bccf3ecfe6d9e05e0bf07e05ba0a51629b9c8c629",
+      "local_validation": "local/experiments/E078/fceux-left-j7609-h1-b17-001/validation.json",
+      "validation_sha256": "b898bde5e83ee32a848f62fc69956c87cb42050a55a011d3cee11040c4d588cb",
+      "local_trace": "local/experiments/E078/fceux-left-j7609-h1-b17-001/trace.csv",
+      "trace_sha256": "caa9a3b8e7b99b5a357df10718ad24f94d287bd10f9064cbf3a8b24e6a226fbd",
+      "native_snapshots": 4,
+      "native_matching_values": 176,
+      "checkpoints": {
+        "past_roof_edge": {
+          "frame": 7629,
+          "x": 957.0625,
+          "y": 33,
+          "raw_x_speed": 32,
+          "raw_y_speed": 4,
+          "grounded": false,
+          "facing": 2,
+          "moving": 1,
+          "collision": 255,
+          "side_timer": 0
+        },
+        "under_roof_edge": {
+          "frame": 7635,
+          "x": 966.6875,
+          "y": 57,
+          "raw_x_speed": 21,
+          "raw_y_speed": 4,
+          "grounded": false,
+          "facing": 2,
+          "moving": 1,
+          "collision": 255,
+          "side_timer": 0
+        },
+        "lower_support": {
+          "frame": 7665,
+          "x": 966.375,
+          "y": 176,
+          "raw_x_speed": -14,
+          "raw_y_speed": 0,
+          "grounded": true,
+          "facing": 2,
+          "moving": 2,
+          "collision": 255,
+          "side_timer": 0
+        },
+        "terminal": {
+          "frame": 7668,
+          "x": 963.375,
+          "y": 176,
+          "raw_x_speed": -17,
+          "raw_y_speed": 0,
+          "grounded": true,
+          "facing": 2,
+          "moving": 2,
+          "collision": 255,
+          "side_timer": 0
+        }
+      },
+      "first_changed_frame": 7608,
+      "matching_prefix_values": 440
+    }
+  ],
+  "final_warp_entry_measured": false,
+  "playable_8_1_measured": false
+}

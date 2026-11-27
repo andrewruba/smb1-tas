@@ -61,3 +61,43 @@ done
 ```
 
 Full input exports, observations, and traces stay under `local/experiments/E078/`.
+
+## Measured result
+
+All 2,268 distinct changed histories completed, along with three restored
+controls and 181,974 native updates. The changed histories produced 985
+samples at Y56–63 and 443 right-pipe or lower supports. None of the supports
+or the 1,123 terminal poses at Y≥56 passed the necessary return bound.
+
+| Diagnostic | Frame | X / Y | Raw X speed |
+| --- | ---: | --- | ---: |
+| Parent first below the side probes | 7644 | 957.5625 / 56 | −7 |
+| Earliest Y56–63 in the hop grids | 7635 | 966.6875 / 57 | +21 |
+| Earliest leftward Y56–63 sample within X959 | 7642 | 958.4375 / 57 | −1 |
+| Parent right-pipe landing | 7662 | 935.5625 / 128 | −24 |
+| Changed landing closest to the return bound | 7658 | 952.1875 / 128 | −14 |
+
+The 7635 path was moving right and missed the right pipe. The 7642 path
+lands on it at frame 7660, X948.4375. The best changed landing can reach
+X822.1875 by 7710 with instantaneous 2.5-pixel leftward speed. The mouth
+requires X812.9375 or farther left. Its 9.25-pixel shortfall exceeds the
+parent landing's 2.625-pixel shortfall. The tested hops improve vertical
+timing and lose it to the outward travel and return acceleration. No
+support qualified for a pipe continuation, and no new transition or full-run
+finish was measured.
+
+Pinned FCEUX 2.8.0 independently replayed the original-start parent and
+three changed exports through 7668. All 704 native comparison values agree
+across their 16 snapshots. The two retained [candidate movies](candidates)
+are diagnostic histories whose inherited later inputs were outside the
+verification window. The first replay launch hit a Cocoa video error. The
+successful replays used the offscreen Qt and dummy SDL video backends with
+the pinned NTSC and original-PPU settings.
+
+[Native evidence](hop-evidence.json) and [FCEUX evidence](fceux-evidence.json)
+pin the traces, candidates, and reproduction settings. Rerun the catalog
+against the local native output with:
+
+```sh
+python3 experiments/E078-four-two-roof-hop-drop/catalog_hop.py
+```

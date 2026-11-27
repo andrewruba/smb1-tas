@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "parent_sha256": "d813704d3a11cb7390bf602802cd8e031aa4c0f646188796a4c1d7f54eb1215d",
+  "branch_frame": 7598,
+  "end_frame": 7668,
+  "conditional_gate": {
+    "frame": 7710,
+    "mouth_max_x": 812.9375,
+    "ordinary_pixels_per_frame": 2.5
+  },
+  "totals": {
+    "changed": 2268,
+    "native_updates": 181974,
+    "control_replays": 3,
+    "control_comparison_frames": 210,
+    "distinct_changed_movies": 2268,
+    "milestones": {
+      "past_roof_edge": 1066,
+      "under_roof_edge": 985,
+      "right_pipe_support": 269,
+      "lower_support": 174
+    }
+  },
+  "batches": {
+    "run": {
+      "changed": 756,
+      "native_updates": 60658,
+      "control_replays": 1,
+      "control_comparison_frames": 70,
+      "milestones": {
+        "past_roof_edge": 640,
+        "under_roof_edge": 581,
+        "right_pipe_support": 140,
+        "lower_support": 122
+      },
+      "run_sha256": "5ed8a475ceb13a9244e967234f8f1353214da2cbbc336a67155cecda2497c982"
+    },
+    "left": {
+      "changed": 756,
+      "native_updates": 60658,
+      "control_replays": 1,
+      "control_comparison_frames": 70,
+      "milestones": {
+        "past_roof_edge": 406,
+        "under_roof_edge": 384,
+        "right_pipe_support": 110,
+        "lower_support": 52
+      },
+      "run_sha256": "1beef8bcca8f4199f63c4f32e608a7681061dc58deaeef4f5aa22407f5f4be6e"
+    },
+    "both": {
+      "changed": 756,
+      "native_updates": 60658,
+      "control_replays": 1,
+      "control_comparison_frames": 70,
+      "milestones": {
+        "past_roof_edge": 20,
+        "under_roof_edge": 20,
+        "right_pipe_support": 19,
+        "lower_support": 0
+      },
+      "run_sha256": "913ed135f139777ecf7bb75964556e54d939d7ff9d07f75d0587cb18c154d910"
+    }
+  },
+  "parent": {
+    "terminal": {
+      "episode": "baseline",
+      "frame": 7668,
+      "x": 924.8125,
+      "y": 108,
+      "x_speed": -33,
+      "y_speed": -4,
+      "facing": 1,
+      "state": 1,
+      "force": 176,
+      "camera": 770,
+      "side_timer": 0,
+      "ordinary_shortfall_px": 6.875,
+      "ram_sha256": "1343daf39b23ee712563602e64e5fe0a95942ae5a45cd3ac848b2c7cbe19138d"
+    },
+    "past_roof_edge": {
+      "episode": "baseline",
+      "frame": 7636,
+      "x": 958.25,
+      "y": 33,
+      "x_speed": 6,
+      "y_speed": 1,
+      "facing": 3,
+      "state": 2,
+      "force": 96,
+      "camera": 770,
+      "side_timer": 0,
+      "ordinary_shortfall_px": -39.6875,
+      "ram_sha256": "fcdb115edd24fd4b47445392afd3a79e8f18118f86a58e0bb43ea2a63f5f2800"
+    },
+    "under_roof_edge": {
+      "episode": "baseline",
+      "frame": 7644,
+      "x": 957.5625,
+      "y": 56,
+      "x_speed": -7,
+      "y_speed": 4,
+      "facing": 3,
+      "state": 2,
+      "force": 96,
+      "camera": 770,
+      "side_timer": 0,
+      "ordinary_shortfall_px": -20.375,
+      "ram_sha256": "dfed91646a0e92104a5446385f05076efc3456dd5ed3d539cce64a1e749f7f17"
+    },
+    "right_pipe_support": {
+      "episode": "baseline",
+      "frame": 7662,
+      "x": 935.5625,
+      "y": 128,
+      "x_speed": -24,
+      "y_speed": 0,
+      "facing": 3,
+      "state": 0,
+      "force": 0,
+      "camera": 770,
+      "side_timer": 0,
+      "ordinary_shortfall_px": 2.625,
+      "ram_sha256": "f00850069a770e038ab92f60c4936aef07cb808d68b5fafec8dbc42d0665360b"
+    }
+  },
+  "earliest_under_roof_height": {
+    "episode": "left-j7609-h1-b17",
+    "frame": 7635,
+    "x": 966.6875,
+    "y": 57,
+    "x_speed": 21,
+    "y_speed": 4,
+    "facing": 2,
+    "state": 1,
+    "force": 212,
+    "camera": 770,
+    "side_timer": 0,
+    "ordinary_shortfall_px": -33.75
+  },
+  "earliest_leftward_under_lip": {
+    "episode": "left-j7616-h1-b3",
+    "frame": 7642,
+    "x": 958.4375,
+    "y": 57,
+    "x_speed": -1,
+    "y_speed": 4,
+    "facing": 2,
+    "state": 1,
+    "force": 80,
+    "camera": 770,
+    "side_timer": 0,
+    "ordinary_shortfall_px": -24.5
+  },
+  "earliest_leftward_west_of_x958": {
+    "episode": "left-j7617-h2-b2",
+    "frame": 7645,
+    "x": 957.75,
+    "y": 58,
+    "x_speed": -4,
+    "y_speed": 4,
+    "facing": 2,
+    "state": 1,
+    "force": 196,
+    "camera": 770,
+    "side_timer": 0,
+    "ordinary_shortfall_px": -17.6875
+  },
+  "leftward_under_lip": {
+    "milestones": 26,
+    "fastest_raw_left_speed": -6
+  },
+  "earliest_right_pipe_support": {
+    "episode": "left-j7613-h1-b7",
+    "frame": 7657,
+    "x": 955.625,
+    "y": 128,
+    "x_speed": -12,
+    "y_speed": 0,
+    "facing": 2,
+    "state": 0,
+    "force": 68,
+    "camera": 770,
+    "side_timer": 0,
+    "ordinary_shortfall_px": 10.1875
+  },
+  "support_screen": {
+    "milestones": 443,
+    "closest": {
+      "episode": "left-j7611-h3-b9",
+      "frame": 7658,
+      "x": 952.1875,
+      "y": 128,
+      "x_speed": -14,
+      "y_speed": 0,
+      "facing": 2,
+      "state": 0,
+      "force": 172,
+      "camera": 770,
+      "side_timer": 0,
+      "ordinary_shortfall_px": 9.25
+    },
+    "passing": 0
+  },
+  "terminal_below_roof_screen": {
+    "states": 1123,
+    "closest": {
+      "episode": "both-j7617-h1-b15",
+      "frame": 7668,
+      "x": 934.0625,
+      "y": 128,
+      "x_speed": -30,
+      "y_speed": 0,
+      "facing": 2,
+      "state": 0,
+      "force": 228,
+      "camera": 770,
+      "side_timer": 0,
+      "ordinary_shortfall_px": 16.125
+    },
+    "passing": 0
+  }
+}
