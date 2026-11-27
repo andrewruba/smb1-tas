@@ -73,7 +73,7 @@ def configuration(branch):
 
     wall = {**ROOM, "0x000e": 8, "0x006d": 9}
     events = [
-        dict(id="deep_ground", kind="diagnostic", start_frame=branch + 1, end_frame=16176,
+        dict(id="deep_ground", kind="diagnostic", start_frame=branch + (2 if branch == 16167 else 1), end_frame=16176,
              when={**wall, "0x001d": 0, "0x00ce": 96, "0x0086": {"min": 118, "max": 128}}),
         dict(id="top_clearance", kind="diagnostic", start_frame=branch + 1, end_frame=16184,
              when={**wall, "0x00ce": {"min": 48, "max": 71}, "0x0086": {"min": 115, "max": 140}}),
