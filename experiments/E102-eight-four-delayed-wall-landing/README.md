@@ -52,8 +52,8 @@ experiment still distinguishes the current room by Mario's page 9.
 The corrected scout finds 72 delayed running-cache supports. In all 72,
 Mario is still airborne on 16163 and grounds at Y96 on 16164. There are
 24 distinct combinations of X, force, cache, facing and collision fields.
-Actual speed is zero and cached speed ranges from 33 to 36. The earliest
-pose starts at X2419.1875 and the deepest reaches X2420.1875.
+Actual speed is zero and cached speed ranges from 33 to 36. The westernmost
+pose is X2419.1875 and the deepest reaches X2420.1875.
 
 ### Fresh jump and the pipe latch
 
@@ -114,4 +114,20 @@ input by one frame. Use the same independent timing measurement through
 ```sh
 python3 experiments/E102-eight-four-delayed-wall-landing/align_suffix.py
 QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 scripts/measure_timing.py --movie local/experiments/E102/fish-inputs-aligned.fm2 --out local/experiments/E102/fceux-aligned-001 --limit 19000
+```
+
+The aligned run reaches the underwater area on 16720, one update after
+R000. It matches R000's one-frame-shifted position and movement through
+17231. Engine 11 begins on 17232 at X800.3125/Y38 with horizontal speed
+zero. The aligned replay does not reach the axe or the ending by 19000.
+
+There are 3,088 distinct fixed controller histories across the support
+and landing batches. The 784-history observation repeat matches the
+original raw trace exactly. The [evidence](evidence.json) lists all batch
+hashes, model bounds, selected power-on FCEUX observations and both
+full-run timing checks. R000 remains the verified benchmark.
+
+```sh
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 experiments/E017-acceleration-physics/physics/trace.py --movie experiments/E102-eight-four-delayed-wall-landing/candidates/delayed-airborne-landing.fm2 --out local/experiments/E102/fceux-delayed-001 --start 16161 --end 16420
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 scripts/measure_timing.py --movie experiments/E102-eight-four-delayed-wall-landing/candidates/delayed-airborne-landing.fm2 --out local/experiments/E102/fceux-timing-001 --limit 19000
 ```

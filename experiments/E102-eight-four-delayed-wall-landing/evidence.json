@@ -1,0 +1,247 @@
+{
+  "fixed": {
+    "support": {
+      "commit": "84410bf3c70906315d11ea32861372a1e919d351",
+      "changed": 784,
+      "changed_milestones": {},
+      "milestones_sha256": "9d53e4310c47e47df830084bad11d19ed0d9775544ca388545dc2f208acae681",
+      "trace_sha256": "8c624120fd27531d5bf7f26bf08dbc13ca619d7e7ea347b1ea7b9ee6a5ac1912"
+    },
+    "support-checked": {
+      "commit": "f0de9e6103c5d0dc89b9121f4ebdb3ee991db8f5",
+      "changed": 784,
+      "changed_milestones": {
+        "support@16163": 105,
+        "support@16164": 72,
+        "late_running_support@16164": 72,
+        "support@16165": 5
+      },
+      "milestones_sha256": "a00f73971de8272757f490080202f5c6db696f5b6adad4c8382d53a7264be47f",
+      "trace_sha256": "8c624120fd27531d5bf7f26bf08dbc13ca619d7e7ea347b1ea7b9ee6a5ac1912"
+    },
+    "landing-0": {
+      "commit": "72a92c0acce1dafe2aefe36a29347f4968b2813b",
+      "changed": 768,
+      "changed_milestones": {
+        "pipe@16185": 73,
+        "fish@16355": 73
+      },
+      "milestones_sha256": "dd5509787a5a4c7dd34f535b8367a358ef5a71d98c2354a69cb6d85e37c616a9",
+      "trace_sha256": "00144bad979027b3f53c5eb7e2d4c7152621f07601a494b60a7e8f610fb3d7c7"
+    },
+    "landing-1": {
+      "commit": "72a92c0acce1dafe2aefe36a29347f4968b2813b",
+      "changed": 768,
+      "changed_milestones": {},
+      "milestones_sha256": "9d53e4310c47e47df830084bad11d19ed0d9775544ca388545dc2f208acae681",
+      "trace_sha256": "a0bda47cf260abf5d119f7069932981a511edb1813f35b29a87cb288e64d78ce"
+    },
+    "landing-2": {
+      "commit": "72a92c0acce1dafe2aefe36a29347f4968b2813b",
+      "changed": 768,
+      "changed_milestones": {},
+      "milestones_sha256": "9d53e4310c47e47df830084bad11d19ed0d9775544ca388545dc2f208acae681",
+      "trace_sha256": "4b015c135de4d9ded166c21c843c7f262d1a8d6f41f6c24145d04e2e63b7746b"
+    }
+  },
+  "ground_model": {
+    "status": "complete",
+    "archive_sha256": {
+      "E017/wall-force-residues-001-observed": "a7b58623f25d75582860e0c853113582835dc10d4c988c05af390f2797a32f56",
+      "E017/wall-facing-approach-001-observed": "8680be5d50f4b42d6d91e74caf80be10aad915902194fa617e9721d4bbcc179d",
+      "E018/wall-airborne-001-observed": "24cdb329c956657a719dafb35a761ba262b622fa46c48b0265932d96a211caa3",
+      "E018/wall-upstream-001-observed": "e507193c7ebc02cd69f1a3a722f9610cd91bc931f5cced85390838d0e335c266"
+    },
+    "accepted_rows": 2001,
+    "distinct_start_states": 265,
+    "model_updates": 34622,
+    "start_states_reaching_near_miss": 12,
+    "count_at_mouth": 0,
+    "leaders": []
+  },
+  "power_on_fceux": {
+    "local_trace": "local/experiments/E102/fceux-delayed-001/trace.csv",
+    "hashes": {
+      "movie": "f7ec56b413be8ebdb020406496530daafd8e0fb93544845533d9ea5f9e524488",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+      "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+    },
+    "trace_sha256": "7abffd07802ccb91fe41f87849950a8ba809dface29edc04419cf3bcd0a9c63c",
+    "observations": [
+      {
+        "frame": 16163,
+        "x": 2418.0625,
+        "y": 98,
+        "state": 1,
+        "raw_x_speed": 34,
+        "cached_x_speed": 34,
+        "force": 216,
+        "engine": 8,
+        "up_down": 0,
+        "entrance": 12
+      },
+      {
+        "frame": 16164,
+        "x": 2419.1875,
+        "y": 96,
+        "state": 0,
+        "raw_x_speed": 0,
+        "cached_x_speed": 34,
+        "force": 216,
+        "engine": 8,
+        "up_down": 0,
+        "entrance": 12
+      },
+      {
+        "frame": 16165,
+        "x": 2418.1875,
+        "y": 91,
+        "state": 1,
+        "raw_x_speed": 0,
+        "cached_x_speed": 34,
+        "force": 216,
+        "engine": 8,
+        "up_down": 0,
+        "entrance": 12
+      },
+      {
+        "frame": 16169,
+        "x": 2418.875,
+        "y": 72,
+        "state": 1,
+        "raw_x_speed": 5,
+        "cached_x_speed": 5,
+        "force": 224,
+        "engine": 8,
+        "up_down": 0,
+        "entrance": 12
+      },
+      {
+        "frame": 16170,
+        "x": 2419.3125,
+        "y": 68,
+        "state": 1,
+        "raw_x_speed": 7,
+        "cached_x_speed": 7,
+        "force": 128,
+        "engine": 8,
+        "up_down": 0,
+        "entrance": 12
+      },
+      {
+        "frame": 16182,
+        "x": 2432.3125,
+        "y": 61,
+        "state": 1,
+        "raw_x_speed": 24,
+        "cached_x_speed": 24,
+        "force": 0,
+        "engine": 8,
+        "up_down": 0,
+        "entrance": 12
+      },
+      {
+        "frame": 16183,
+        "x": 2433.8125,
+        "y": 64,
+        "state": 0,
+        "raw_x_speed": 24,
+        "cached_x_speed": 24,
+        "force": 160,
+        "engine": 8,
+        "up_down": 4,
+        "entrance": 12
+      },
+      {
+        "frame": 16184,
+        "x": 2435.25,
+        "y": 64,
+        "state": 0,
+        "raw_x_speed": 23,
+        "cached_x_speed": 23,
+        "force": 0,
+        "engine": 8,
+        "up_down": 4,
+        "entrance": 12
+      },
+      {
+        "frame": 16185,
+        "x": 2436.5625,
+        "y": 64,
+        "state": 0,
+        "raw_x_speed": 21,
+        "cached_x_speed": 21,
+        "force": 96,
+        "engine": 3,
+        "up_down": 4,
+        "entrance": 12
+      },
+      {
+        "frame": 16354,
+        "x": 3128.0,
+        "y": 145,
+        "state": 0,
+        "raw_x_speed": 0,
+        "cached_x_speed": 0,
+        "force": 0,
+        "engine": 7,
+        "up_down": 0,
+        "entrance": 12
+      },
+      {
+        "frame": 16355,
+        "x": 3128.0,
+        "y": 144,
+        "state": 0,
+        "raw_x_speed": 0,
+        "cached_x_speed": 0,
+        "force": 0,
+        "engine": 8,
+        "up_down": 0,
+        "entrance": 12
+      }
+    ]
+  },
+  "full_run_checks": {
+    "timing": {
+      "events": {
+        "lua_start": 0
+      },
+      "underwater_ready_frame": null,
+      "published_convention_frame": null,
+      "full_completion": false,
+      "hashes": {
+        "movie": "f7ec56b413be8ebdb020406496530daafd8e0fb93544845533d9ea5f9e524488",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "6d9871aaf122bff46c11a7533e473ab40eb470b2d04f9c08ab6a596bbf0adfc0",
+        "driver": "51d8271b7f94a5de58e4eee326cdee414dafa9850e140dfb92ce66ca5da9bb8d"
+      },
+      "trace_sha256": "529802e43ed4e4a558aa9fb561266a95ac71ab2cc70aec4b9b4a4c1882c5d2ad"
+    },
+    "aligned": {
+      "events": {
+        "lua_start": 0
+      },
+      "underwater_ready_frame": 16720,
+      "published_convention_frame": null,
+      "full_completion": false,
+      "hashes": {
+        "movie": "9bfcba78a768bed41f1de7f9f5e753aa04c2db3f3a792d4f18844c8b4959e9ca",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "6d9871aaf122bff46c11a7533e473ab40eb470b2d04f9c08ab6a596bbf0adfc0",
+        "driver": "51d8271b7f94a5de58e4eee326cdee414dafa9850e140dfb92ce66ca5da9bb8d"
+      },
+      "trace_sha256": "7a3a1d2603f01cedccbfa2732ec989f22a16115780c3823425f60e9ba44266b6",
+      "water_injury_observation": {
+        "frame": 17232,
+        "engine": 11,
+        "x": 800.3125,
+        "y": 38
+      }
+    }
+  }
+}
