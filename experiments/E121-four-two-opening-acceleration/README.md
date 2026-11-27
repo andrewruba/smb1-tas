@@ -112,3 +112,44 @@ checkpoint. Keep geometry and position distinct.
 python3 experiments/E121-four-two-opening-acceleration/carry.py --check
 python3 experiments/E121-four-two-opening-acceleration/carry.py
 ```
+
+## Carry result and new clip jump timing
+
+The [faster launch](candidates/faster-opening.fm2) reaches
+raw 40 on 6632, two updates earlier than E117. At 6636 it
+matches the modeled X98.0625. It lands across the gap on
+6680, two updates earlier, and takes the first clip jump
+on 6774 from X443.0625 with raw speed 40. It is 1.4375
+pixels farther right than E117 at this launch. The inherited
+jump then hits the wall too low and loses the clip. None of
+the original 240 carries reaches the recovered clip with
+both a lead and sufficient camera separation.
+
+Use the exact `j6625-last6654-shift1-right` and `j6625-last6654-shift1-model`
+movie prefixes through 6770. The 6633–6636 Right choice changes
+force while keeping the early position lead. Run Right+B
+before a fresh jump on 6772–6775, optionally using Left+B on
+the preceding update. Hold A for 10–12 updates. Use B-only
+for the first 1–3 jump updates, then Left+B for 7–9 updates,
+then Right+B. Independently use two Left+B updates beginning
+on 6789–6792 followed by B-only through 6802. That last pulse
+tests the inbound contact direction. Preserve the selected A
+hold on all edited updates. The inherited clip starts its
+exit jump on 6799. This scout retains floor contacts before
+any new exit jump, so it can distinguish a changed collision
+from an accidentally mistimed recovery.
+
+Use 864 histories per prefix, one direct parent, and one
+restored control per batch. The limit is 68,964 advances.
+Measure high contact and the Y128 foothold. Compare actual
+X, camera and completion of the first clip with E117 at 6798,
+X480.5625, camera 361. A geometry lead earns an exit and later
+pipe continuation. An earlier full-speed opening is still a
+scoped result if the edited clip cannot carry it forward.
+
+```sh
+for phase in right model; do
+  python3 experiments/E121-four-two-opening-acceleration/clip.py "$phase" --check
+  python3 experiments/E121-four-two-opening-acceleration/clip.py "$phase"
+done
+```
