@@ -199,3 +199,51 @@ QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
   --movie local/experiments/E122/retimed-roof.fm2 \
   --out local/experiments/E122/fceux-retimed-roof-001 --start 7150 --end 7940
 ```
+
+## Verified result
+
+The landing screen tested 104,150,682 model transitions across
+32 phases. Omitting Right for 0, 9, 18 or 27 full-speed airborne
+updates produced a qualifying sequence. All four replays match
+the model at X1348.9375/Y128 with raw speed 15 and zero scroll
+on 7161. The zero-coast entry first brakes in the air on 7151
+and reaches integer X1348 on 7160. Pinned FCEUX confirms camera
+1216 and destination 47/0 throughout the source descent, and
+playable warp-room control on 7236.
+
+The [roof continuation](candidates/world-eight-7711.fm2)
+reaches the World 8 pipe on 7711 at X812.6875/Y128 and the
+first playable 8-1 update on 7933. The inherited R000 inputs
+complete the run with the internal axe on 17,867, displayed
+axe on 17,868 and ending on 18,757. This gains a source-pipe
+frame and a final warp-pipe frame relative to E117's roof
+route. The suspected earlier 8-1 boundary still needs the
+World 8 pipe by 7710.
+
+Two independent clip changes improve the approach further.
+[Right during the three earliest capped coast updates](candidates/phase3-approach.fm2)
+on 6773–6775 gives a 6796 clip X479.375 and a 7152 approach
+at X1335.25/camera1203. The [wider approach](candidates/wider-approach.fm2)
+uses the following directions on 6773–6789, preserving the
+parent A and B buttons. `N` has neither direction held.
+
+```text
+N N L L N L L L L L N R R R R R R
+```
+
+Pinned FCEUX confirms a 6796 clip at X479.5625/Y128 and a
+7152 approach at X1335.4375/Y128, raw 40, force 24, camera
+1202 and destination 47/0. It gains 9/16 pixel and one integer
+pixel of camera separation over the entry parent. A zero-scroll
+Down on 7160 must already occupy mouth integer X1348 on 7159.
+With raw 40 on 7152, the ordinary grounded cap and braking
+bound on the preceding seven speeds is 40, 40, 24, 22, 20,
+19, 17. That requires X1336.625 or farther right on 7152.
+The wider approach still falls 1.1875 pixels short of this
+necessary bound. Air or collision changes have separate bounds.
+
+[`catalog.py`](catalog.py) checks the [compact evidence](evidence.json),
+native restoration counts and overlapping original-start FCEUX
+samples. The native clips, carries and phase sweeps examined
+1,286 changed histories in six batches. Additional clip screening
+and exhaustive logs are in the ignored local experiment folder.
