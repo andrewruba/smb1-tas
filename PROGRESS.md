@@ -140,6 +140,7 @@ R000 is the published reference. Later entries are locally verified project best
 | [E121: Check for a faster opening before the 4-2 clips](experiments/E121-four-two-opening-acceleration/README.md) | partial_gain | R000 | Pinned FCEUX verifies full speed two frames earlier, a clip floor on 6796, and a 7/16-pixel source approach lead with 132 pixels of camera separation. The grounded Down screen finds no zero-scroll entry through 7162. |
 | [E122: Face both ways before leaving the early 4-2 clip](experiments/E122-four-two-facing-clip-exit/README.md) | partial_gain | R000 | Pinned FCEUX verifies the 4-2 source pipe on 7161 and World 8 pipe on 7711, both one frame earlier. Playable 8-1 stays on 7933 and the full replay ties 17,868 displayed frames. |
 | [E123: Build speed on the 4-2 warp-room floor](experiments/E123-warp-room-ground-start/README.md) | partial_gain | R000 | A shorter gap hop reaches raised warp-room footing two updates earlier in pinned FCEUX. The tested continuation still enters the World 8 pipe on 7711 and starts 8-1 on 7933. |
+| [E124: Recover from the earlier shallow 4-2 clip](experiments/E124-four-two-shallow-clip-recovery/README.md) | active | R000 | Tests a different departure from the shallow 6790 clip floor, six updates before the foothold used by E122. |
 
 See [the workflow](docs/WORKFLOW.md) for experiment setup, promotion, and commit conventions.
 Regenerate with `python3 scripts/update_progress.py`; verify with `python3 scripts/update_progress.py --check`.
