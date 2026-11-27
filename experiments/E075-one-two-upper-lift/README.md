@@ -225,3 +225,26 @@ python3 scripts/try_inputs_v3.py --config local/experiments/E075/generated/rebou
   --movie experiments/E075-one-two-upper-lift/candidates/upper-runoff.fm2 \
   --out local/experiments/E075/rebound-001
 ```
+
+All 217 logical episodes and the restored control completed. The single
+rebound test produced 198 grounded Y64 events and zero X2688 crossings by
+3635. The farthest reaches X2674.9375 with camera2563 and raw speed4 at
+that cutoff. R000 is at X2757.4375 with camera2629 and raw speed40.
+
+## Measure the roof return to the correct warp pipe
+
+Use the verified roof movie through 3595, then Right+B followed by Left or
+Left+B starting on each frame from 3694 through 3704. Keep the return mask
+through 3830. Test exactly 22 changed histories with two controls and at most
+9,235 native updates. A return alignment needs warp control4, grounded Y128,
+and X2852–2860 at the seam between the two mouth tiles of the World 4 pipe.
+Because pipe entry requires a dedicated Down input, select the earliest
+viable aligned history and time a separate Down continuation in pinned FCEUX.
+The measured section score is the first playable 4-1 frame.
+
+```sh
+python3 experiments/E075-one-two-upper-lift/return_to_pipe.py
+python3 scripts/try_inputs_v3.py --config local/experiments/E075/generated/return.json \
+  --movie experiments/E075-one-two-upper-lift/candidates/early-roof.fm2 \
+  --out local/experiments/E075/return-001
+```
