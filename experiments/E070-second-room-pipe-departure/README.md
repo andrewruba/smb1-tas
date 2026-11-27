@@ -77,3 +77,42 @@ Keep the large native outputs under ignored `local/experiments/E070/`.
 The SMB1 setup, game source, frame rules, current records, E006 hypotheses
 and acceleration reference govern the experiment. Check the pins and commit
 the definition before gameplay.
+
+## Native result and independent replay
+
+All 776 logical episodes completed, with one restoration control and
+406,748 updates. The preparation builds a grounded high-jump cache at
+X1866.875/Y144 on 15941. Launching on 15942 with A held 13 updates lands
+directly on the next pipe at X1945.0625/Y128 on 15975 with speed 40.
+Six histories obtain the direct pipe landing without a lower-floor stop,
+on 15975–15981. The stock line used the lower floor at 15954 and grounded
+the same next pipe first, on 15971 at X1941.0625/Y128.
+
+The furthest direct landing at 15976 is X1950 with speed 40, 3.5625px
+behind R000 at that frame. The earliest-support witness is 6px behind at
+15976 and enters the death routine at 16045 with its inherited later
+inputs. The fastest-X support stays live through the test horizon but
+does not enter the correct raised pipe. Only baseline reaches the
+raised pipe and begins the fish room by 16420. Neither alternative support
+creates a positive X margin before the known raised-pipe approach.
+
+The exact earliest-support export is selected for one FCEUX replay to
+16420, from the original start. Compare every recorded field the timing
+worker shares with the native snapshots, including transition into and
+out of the new jump. This is a read-only verification of the selected
+history and its actual section result. It is not a full-run time.
+
+```sh
+python3 scripts/measure_timing.py --limit 16420 \
+  --movie experiments/E070-second-room-pipe-departure/candidates/arrival-pipe-direct.fm2 \
+  --out local/experiments/E070/arrival-pipe-fceux-001
+```
+
+The minimum-A donor provides an independent gameplay comparator for the
+same later pipe. Its authors describe crossing the intervening gap using
+two Paratroopas. The existing E065 original-start trace also retains a
+later third-Paratroopa bounce, near the left side of the raised pipe.
+It costs substantially more than the baseline when measured from each
+run's playable second-room start. Compare exact retained states and the
+actual third-room readiness, using the unchanged E065 archive.
+[TASVideos #7094S](https://tasvideos.org/7094S)
