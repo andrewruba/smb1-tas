@@ -48,13 +48,29 @@ def pose(ram):
                 ram[0x709], ram[0x70A], ram[0x708], bool(ram[0x0D] & 128))
 
 
+def jump_profile(cached):
+    if cached >= 25:
+        return -5, 40, 144
+    if cached >= 16:
+        return -4, 30, 96
+    return -4, 32, 112
+
+
+def move_y(y, speed, force, fraction, gravity):
+    whole, fraction = divmod(fraction + force, 256)
+    y = (y + speed + whole) & 255
+    speed_change, force = divmod(force + gravity, 256)
+    speed += speed_change
+    if speed >= 4 and force >= 128:
+        speed, force = 4, 0
+    return y, speed, force, fraction
+
+
 def airborne(p, pad, launch):
     h = p.movement
     pressing_a = bool(pad & 128)
     if launch:
-        cap = h.cache
-        speed, gravity, fall_force = (-5, 40, 144) if cap >= 25 else (
-            (-4, 30, 96) if cap >= 16 else (-4, 32, 112))
+        speed, gravity, fall_force = jump_profile(h.cache)
         if pad & 4 and pad & 3:
             pad &= ~15
         h = replace(h, state=1)
@@ -63,12 +79,7 @@ def airborne(p, pad, launch):
     falling = (h.state == 2 or p.y_speed >= 0 or
                (not (pressing_a and p.previous_a) and ((p.origin_y - p.y) & 255) >= 1))
     gravity = p.fall_force if falling else p.gravity
-    whole, fraction = divmod(p.y_fraction + p.y_force, 256)
-    y = (p.y + p.y_speed + whole) & 255
-    speed_change, force = divmod(p.y_force + gravity, 256)
-    speed = p.y_speed + speed_change
-    if speed >= 4 and force >= 128:
-        speed, force = 4, 0
+    y, speed, force, fraction = move_y(p.y, p.y_speed, p.y_force, p.y_fraction, gravity)
     return Pose(motion(h, pad), y, speed, force, fraction, gravity, p.fall_force, p.origin_y, pressing_a)
 
 
@@ -201,6 +212,30 @@ def summarize(frame, p, root, masks):
                 running=h.running, cached_speed=h.cache, projected_castle_x=castle, root=root, pads=list(masks))
 
 
+@cache
+def can_rise(state, y, speed, force, fraction, gravity, fall_force, origin, previous_a, profile, remaining):
+    """Check the rising height band within the final one or two updates."""
+    if state == 0:
+        if previous_a or remaining == 1:
+            return False
+        speed, gravity, fall_force = profile
+        origin, force, fraction = y, 0, 0
+        buttons = (True,)
+    else:
+        buttons = (False, True)
+    for pressing_a in buttons:
+        falling = (state == 2 or speed >= 0 or
+                   (not (pressing_a and previous_a) and ((origin - y) & 255) >= 1))
+        next_gravity = fall_force if falling else gravity
+        next_y, next_speed, next_force, next_fraction = move_y(y, speed, force, fraction, next_gravity)
+        if 162 <= next_y <= 167 and next_speed < 0:
+            return True
+        if remaining == 2 and can_rise(1 if state == 0 else state, next_y, next_speed, next_force,
+                                      next_fraction, next_gravity, fall_force, origin, pressing_a, profile, 1):
+            return True
+    return False
+
+
 def search(initial):
     frontier = {state: (root, b"") for state, root in initial.items()}
     counts, leaders, witnesses, transitions = [], {}, [], 0
@@ -212,8 +247,16 @@ def search(initial):
                 after, engine = step(p, pad)
                 transitions += 1
                 if engine == 8:
-                    if after.movement.x16 + 40 * (LAST - frame) >= 3158 * 16:
-                        next_states.setdefault(after, (root, masks + bytes((pad,))))
+                    remaining = LAST - frame
+                    if remaining == 0 or after.movement.x16 + 40 * remaining < 3158 * 16:
+                        continue
+                    move = after.movement
+                    if remaining <= 2 and not can_rise(move.state, after.y, after.y_speed, after.y_force,
+                                                        after.y_fraction, after.gravity, after.fall_force,
+                                                        after.origin_y, after.previous_a, jump_profile(move.cache),
+                                                        remaining):
+                        continue
+                    next_states.setdefault(after, (root, masks + bytes((pad,))))
                 elif engine == 5:
                     h = after.movement
                     key = (frame, after.y, h.moving, h.running, h.cache)

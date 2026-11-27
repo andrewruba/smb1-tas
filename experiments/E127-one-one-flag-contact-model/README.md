@@ -46,3 +46,13 @@ actual 1-2. Compare written timer and section timing before
 claiming a gain. Full reconciliation of a new record requires
 pinned FCEUX from the original start and the displayed axe
 and ending.
+
+The first search passed the observation comparisons and
+hit the state ceiling on 1287. Apply a final-two-update
+vertical cut. A direct grab from either side needs Y162–167
+with rising speed. A descending foot overlaps the base before
+the shaft check, and a single update from Y160 or Y176 ground
+cannot enter the direct band. In the last two updates, a head
+bump or a new landing cannot supply a rising contact in time.
+Check the remaining one or two vertical updates without
+depending on the future horizontal inputs.
