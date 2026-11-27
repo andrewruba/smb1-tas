@@ -56,3 +56,34 @@ cannot enter the direct band. In the last two updates, a head
 bump or a new landing cannot supply a rising contact in time.
 Check the remaining one or two vertical updates without
 depending on the future horizontal inputs.
+
+## Capped-air preparation and advanced floor
+
+From E116's early-floor movie, add Right+B on the first
+0–31 updates beginning 1240 while airborne and speed-capped.
+On 1283 use Left, then Right or neutral on 1284. Use fresh
+Left+A or A+B on 1285, neutral on 1286 and Right on 1287.
+This defines 128 histories. Independently use E116's faster
+approach. Test Left on 1282, independently varying the next
+two directions and the direction on the fresh 1285 A. Also
+test 0–15 Right+B preparation updates from 1240 and four to
+seven Left/Right pairs beginning 1260, followed by the same
+Left 1283 and two landing choices. This defines 192 histories.
+Both batches end on 1293 and include the direct and restored
+controls. The generated definitions reproduce the two native
+archives exactly. Keep raw replays under `local/experiments/E127/`.
+
+Pin the enhanced floor with its original-start replay. Use
+its measured 1284 movement state in the local model as an
+additional root. The same direct band and 1289 horizon apply.
+
+```sh
+python3 experiments/E127-one-one-flag-contact-model/prepare.py phase
+python3 experiments/E127-one-one-flag-contact-model/prepare.py faster
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E127-one-one-flag-contact-model/candidates/advanced-flag-floor.fm2 \
+  --out local/experiments/E127/fceux-advanced-floor-001 --start 1239 --end 1293
+python3 experiments/E127-one-one-flag-contact-model/screen.py --advanced-floor \
+  > local/experiments/E127/screen-advanced-floor.json
+```

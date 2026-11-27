@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Enumerate stock NES player movement at the 1-1 flag base."""
 
+import argparse
 from collections import Counter
 import csv
 from dataclasses import dataclass, replace
@@ -236,10 +237,10 @@ def can_rise(state, y, speed, force, fraction, gravity, fall_force, origin, prev
     return False
 
 
-def search(initial):
+def search(initial, branch=BRANCH):
     frontier = {state: (root, b"") for state, root in initial.items()}
     counts, leaders, witnesses, transitions = [], {}, [], 0
-    for frame in range(BRANCH + 1, LAST + 1):
+    for frame in range(branch + 1, LAST + 1):
         next_states = {}
         contacts = Counter()
         for p, (root, masks) in frontier.items():
@@ -275,8 +276,24 @@ def search(initial):
 
 
 def main():
-    initial, validated = anchors()
-    result = search(initial)
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--advanced-floor", action="store_true")
+    args = parser.parse_args()
+    if args.advanced_floor:
+        branch = 1284
+        folder = OUT / "fceux-advanced-floor-001"
+        run = json.loads((folder / "validation.json").read_text())
+        assert run["status"] == "complete" and digest(folder / "trace.csv") == run["trace_sha256"]
+        movie = HERE / "candidates/advanced-flag-floor.fm2"
+        assert digest(movie) == run["hashes"]["movie"]
+        ram = next(bytes.fromhex(r["ram_hex"]) for r in rows(folder / "trace.csv") if int(r["frame"]) == branch)
+        start = pose(ram)
+        assert (start.movement.x16, start.y, start.movement.moving) == (50519, 176, 1)
+        initial, validated = {start: ("advanced-floor", "f22-floorTrue-jumpTrue")}, {}
+    else:
+        branch = BRANCH
+        initial, validated = anchors()
+    result = search(initial, branch)
     print(json.dumps(dict(validated_updates=dict(validated), **result), indent=2))
 
 
