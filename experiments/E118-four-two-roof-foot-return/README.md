@@ -76,3 +76,44 @@ python3 experiments/E118-four-two-roof-foot-return/scout.py late
 ```
 
 Full trial logs and unselected movies stay in `local/experiments/E118/`.
+
+## Result
+
+Both batches completed all 1,584 changed histories and checked
+69 restored parent updates each. The [two-Right witness](candidates/two-west-corrections.fm2)
+confirms the corner correction. Left on 7653 clears Mario's
+speed at X956.875/Y39. Right on 7654 and 7655 gives two
+consecutive westward corrections to X955.9375 and X954.9375.
+The Left control is at X958.875 on 7655, a 3.9375-pixel
+difference. At 7666 both are at X953/Y93, and the two-Right
+witness has less leftward speed. Its inherited return is at
+X927.9375/Y122 on the 7710 gate.
+
+The short jumps produced 69 new pipe-support observations. The
+[best support](candidates/earliest-pipe-support.fm2) lands on
+7657 at X951.75/Y128 with raw speed −24, three frames before
+E117's roof drop. Even immediate full left speed would reach
+only X819.25 on 7710, 6.3125 pixels east of the mouth. None
+of the new supports earned a retimed pipe continuation.
+
+Using [neutral during the capped fall](candidates/capped-fall-coast.fm2)
+keeps the E117 landing on 7660 and changes force 32 to 0. It
+carries a 1/16-pixel advantage through the return. On 7710 it
+is at X817.6875/Y121, 4.75 pixels east of the mouth. It enters
+the World 8 pipe at X812.6875 on 7712, matching E117's entry
+frame. No earlier pipe entry or finish was measured.
+
+Pinned FCEUX 2.8.0 verified the three selected movies from
+power-on through 7714. All 33 overlapping full internal RAM
+samples match the native scout. The [compact evidence](evidence.json)
+can be regenerated and checked with [catalog.py](catalog.py).
+
+```sh
+for label in two-west-corrections earliest-pipe-support capped-fall-coast; do
+  QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+    python3 experiments/E105-eight-four-nearer-fish/verify.py \
+    --movie "experiments/E118-four-two-roof-foot-return/candidates/$label.fm2" \
+    --out "local/experiments/E118/fceux-$label-001" --start 7597 --end 7714
+done
+python3 experiments/E118-four-two-roof-foot-return/catalog.py
+```
