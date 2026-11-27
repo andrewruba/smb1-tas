@@ -117,3 +117,37 @@ python3 scripts/try_inputs_v3.py --config local/experiments/E069/generated/first
 python3 scripts/try_inputs_v3.py --config local/experiments/E069/generated/first-fall.json \
   --out local/experiments/E069/first-fall-001
 ```
+
+## First-fall result and original-start verification
+
+The native screen completed all 514 logical episodes and the restoration
+control. Twenty-six changed histories reach first-fall wall support at 677.
+Two short preparations reach it with no A input. The first uses Right on
+656, neutral on 657–658, then Left. It grounds at X13.9375/Y128 with speed 0
+and cached speed 20. Right+B+A on 678 launches at X14/Y124. This reaches the
+same left-wall height 31 frames before the donor's first walljump. No changed
+history reaches the ledge or the exit in the measured windows.
+
+For the direct first-fall route, Mario begins the observed launch from
+speed 0 with a cache below 25. Without an intermediate support or another
+position effect, the airborne cap is raw 24. Grant an increase of two raw
+units each update. By 707 the largest X is 50.6875, below the ledge's minimum
+52. The first possible crossing is 708, with X at most 52.1875. Grant full
+2.5px/update from then onward, ignoring collisions and exit height. On 765
+the upper bound is X194.6875. The sideways pipe begins at X208 and the
+right-side probe is X+13, requiring X≥195. This excludes an earlier entry
+for the observed 677 wall support followed by direct low-cap flight and
+a single ledge recovery. A different contact, intermediate support or
+displacement is outside the bound.
+
+Replay the selected exact native export from power-on in pinned FCEUX
+through 820. The timing probe checks position, game state and the transition
+around the accepted 678 jump against the native snapshots in 669–688.
+The original R000 inputs then resume after the defined 800 horizon, with
+no claimed useful suffix or full-run score.
+
+```sh
+python3 scripts/measure_timing.py --limit 820 \
+  --movie experiments/E069-bonus-double-walljump/candidates/first-fall-walljump.fm2 \
+  --out local/experiments/E069/walljump-fceux-001
+```
