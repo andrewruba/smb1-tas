@@ -29,6 +29,14 @@ local function observation(path)
 end
 
 local function active()
+  if job.target_chamber then
+    local x = read(0x6d)*256+read(0x86)
+    local y = read(0xce)
+    return read(0x75f)==3 and read(0x75c)==1 and read(0x770)==1 and read(0x772)==3
+       and read(0x0e)==8 and read(0xb5)==1 and read(0x750)==47 and read(0x751)==0
+       and x>=700 and x<=838 and y<=176
+       and not (x>=768 and y<=36 and read(0x1d)==0)
+  end
   return read(0x75f)==0 and read(0x75c)==1 and read(0x770)==1 and read(0x772)==3
      and read(0x0e)==8 and read(0xb5)==1 and read(0x6d)>=10 and read(0xce)<=144
 end
@@ -46,6 +54,12 @@ local function capture(path, bytes)
     n.score = n.x + n.speed / 12 - math.abs(n.y-job.target_height) / 3
       + (n.camera-2563) / 2 - n.timer / 6
       - math.max(separation-job.target_separation,0) * job.separation_weight
+  end
+  if job.target_chamber then
+    local height = math.max(40-n.y,n.y-64,0)
+    local move_bonus = n.moving==2 and n.x>=756 and n.y>=37 and n.y<=47 and 1 or 0
+    n.score = n.x + n.speed/12 - height/2 + move_bonus
+    if n.x>=784 and n.y>=64 then n.score = n.score + 64 end
   end
   n.bucket = table.concat({math.floor(n.x), math.floor(n.y/2), n.state,
       n.moving, math.floor(n.vy/2), math.floor(n.speed/4), math.floor(n.timer/4)}, ':')
@@ -83,7 +97,11 @@ for frame=job.branch+1,job.tail do
 end
 
 local layers = assert(io.open(job.out..'/layers.csv','w'))
-layers:write('frame,expanded,unique,retained,leaders_at_2688,best_x,protected\n')
+if job.target_chamber then
+  layers:write('frame,expanded,unique,retained,chamber_states,best_x,protected\n')
+else
+  layers:write('frame,expanded,unique,retained,leaders_at_2688,best_x,protected\n')
+end
 local nodes,expanded = {initial},0
 for frame=job.branch+1,job.last do
   local choices,seen = {},{}
@@ -115,15 +133,33 @@ for frame=job.branch+1,job.last do
   table.sort(choices,rank)
   nodes = {fixed}
   local bins,count,best,best_x = {},0,fixed.x,nil
+  local best_top, best_deep, best_chamber
   for _,n in ipairs(choices) do
     if n.x > best then best,best_x = n.x,n end
-    if n.x >= 2688 then count=count+1 end
+    if job.target_chamber then
+      if n.x>=784 and n.y>=64 then
+        count=count+1
+        if not best_chamber then best_chamber=n end
+      elseif n.x>=752 and n.y==48 and n.state==0 and (not best_top or n.x>best_top.x) then
+        best_top=n
+      elseif n.x>=752 and n.y>=37 and n.y<=63 and (not best_deep or n.x>best_deep.x) then
+        best_deep=n
+      end
+    elseif n.x>=2688 then
+      count=count+1
+    end
     if #nodes<job.width and (bins[n.bucket] or 0)<3 then
       nodes[#nodes+1] = n
       bins[n.bucket] = (bins[n.bucket] or 0)+1
     end
   end
-  if best_x and best_x.x>=2688 and best_x.x>fixed.x then save('crossing',frame,1,best_x) end
+  if job.target_chamber then
+    if best_top then save('top',frame,1,best_top) end
+    if best_deep then save('depth',frame,1,best_deep) end
+    if best_chamber then save('chamber',frame,1,best_chamber) end
+  elseif best_x and best_x.x>=2688 and best_x.x>fixed.x then
+    save('crossing',frame,1,best_x)
+  end
   layers:write(table.concat({frame,expanded,#choices,#nodes,count,best,1},','),'\n')
   layers:flush()
   choices,seen = nil,nil
