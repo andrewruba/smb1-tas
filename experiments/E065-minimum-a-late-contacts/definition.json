@@ -1,0 +1,72 @@
+{
+  "id": "E065",
+  "kind": "unchanged original-start donor observation",
+  "completed_frame_limit": 37525,
+  "wall_seconds": 240,
+  "hook_row_limit": 14000,
+  "unchanged_replays": 1,
+  "new_input_histories": 0,
+  "donor": {
+    "authors": [
+      "HappyLee",
+      "Kriller37",
+      "DaSmileKat",
+      "Kosmic",
+      "periwinkle"
+    ],
+    "category": "minimum A presses",
+    "submission": "https://tasvideos.org/7094S",
+    "download": "https://tasvideos.org/7094S?handler=Download",
+    "original_emulator": "FCEUX 2.2.2",
+    "retrieved": "2026-11-26",
+    "input_rows": 37525,
+    "archive": "local/reference/happylee-minimum-a-7094S.zip",
+    "movie": "local/reference/happylee-minimum-a-7094S.fm2",
+    "zip_member": "SMB Minimum A Presses TAS by HappyLee, Kriller37, DaSmileKat, Kosmic & periwinkle.fm2"
+  },
+  "parent_record": "R000",
+  "verified_partial_original_start_observation": "E064",
+  "r000_comparison": {
+    "8-2-control": 10979,
+    "8-3-control": 13122,
+    "8-4-control": 15223,
+    "fish-room-control": 16354,
+    "water-control": 16719,
+    "internal-axe": 17867,
+    "displayed-axe": 17868
+  },
+  "hook_addresses": {
+    "initialize_area": "0x8fe4",
+    "area_resources_set": "0x9c58",
+    "parse_destination": "0xc231",
+    "cannon_allocation": "0xb9ee",
+    "cannon_accept": "0xba5d",
+    "enemy_stomped": "0xd969",
+    "bounce_applied": "0xd9b2",
+    "flying_cheep_spawn": "0xc548",
+    "land": "0xdd44",
+    "impede": "0xdf4b",
+    "flag_attach": "0xde54",
+    "pipe_entry_accepted": "0xdf03",
+    "axe": "0xde0e"
+  },
+  "hashes_sha256": {
+    "local/reference/happylee-minimum-a-7094S.zip": "c1343e7eb20b0134aae36bfaf219792a38e32e098955f6f4b03a04ce97d75828",
+    "local/reference/happylee-minimum-a-7094S.fm2": "6af3ac15b09ac6117d5e1517cb5c8a5c9721104a0941acaccd2212837ecda3be",
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164",
+    "external/smb1-disassembly/src/levels/objects.asm": "b9fbea0d03404a66977e3f4f400db56e48ece23f104da5e5d383683573b3198b",
+    "external/smb1-disassembly/src/levels/enemies.asm": "6757f4541c62467555302e26135faad42ef2ecc4ae6a267b29ad20c52615efe2",
+    "local/reference/smb1-disassembly/smb1.lst": "7632fbed440361dad1e447dbbdc9bd3896b1540e541504e7de195b6a1084eee3",
+    "local/experiments/E025/fresh-r000-001/trace.csv": "558082d7de5a2e64159893bd3df96615c9a5f66593e85c964a45489f894a919c",
+    "experiments/E017-acceleration-physics/verification/planning-timing.json": "9a062a4d74c83929d62ec7bf684f8c1da256c234b4ba6294dfa04259a36403b8",
+    "movies/reference/happylee-smb-warps-1715M.fm2": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+    "toolchain.json": "29d7fd852e82462351de2fa673e058bc508b8175da29da53c16485e1321dff83",
+    "experiments/E065-minimum-a-late-contacts/README.md": "f7ecab1a9818cf681dc4f2be1db9570a5daaa38999f581dbaed30f1cfe02f6f1",
+    "experiments/E065-minimum-a-late-contacts/observe.py": "52b0bc225f01c64f559d9d790255dd13f79672d433c8e7047983bfa79131ae15",
+    "experiments/E065-minimum-a-late-contacts/observe.lua": "018123674515a9147acf85c0e2af2b474e06f0ef732e87236089c3b845c6ca18",
+    "experiments/E065-minimum-a-late-contacts/catalog.py": "229de7af948af383ec34177d31dc8c1b56948e834c5c92d6464893c6e4723282",
+    "experiments/E064-minimum-a-ground-clip/observe.py": "b755f5fb8ef34238ab0566698ef8c3c298b1b6c8de1a03e5e2ddf65ed172c335",
+    "experiments/E064-minimum-a-ground-clip/observe.lua": "e13db44f8a6b8bc6124232e47ba8a4dcd9c528e5b9eeb9f456f13554e3a61f3c"
+  }
+}
