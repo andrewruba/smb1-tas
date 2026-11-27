@@ -1,0 +1,61 @@
+{
+  "id": "E060",
+  "kind": "two fixed donor startup adaptations",
+  "limit": 6000,
+  "wall_seconds_per_replay": 120,
+  "new_input_histories": 2,
+  "original_start": true,
+  "movies": {
+    "title42": "experiments/E060-full-flagpole-donor/source/destroyer3886-title42.fm2",
+    "control197": "experiments/E060-full-flagpole-donor/source/destroyer3886-control197.fm2"
+  },
+  "source": {
+    "author": "Destroyer3886",
+    "submission": "https://tasvideos.org/10643S",
+    "download": "https://tasvideos.org/10643S?handler=Download",
+    "movie_frames": 29193,
+    "original_emulator": "BizHawk 2.10 / NesHawk",
+    "retrieved": "2026-11-26",
+    "provenance_scope": "Unchanged attributed inputs; cross-emulator playback is an experiment, not assumed"
+  },
+  "hashes_sha256": {
+    "experiments/E060-full-flagpole-donor/convert.py": "269c9eecb9d5ad316b7f12643a85a80a7a6bb65cd7a3480f879ff0474bc81ea3",
+    "experiments/E060-full-flagpole-donor/observe.py": "36344122b797674a9cec45ef8c1f06483f54da1abc3651f0683e9ae2396a7b93",
+    "experiments/E060-full-flagpole-donor/observe.lua": "d86b909380c95c88da220fefa3e9370be2d359ea69741a26fab1811c066b52fd",
+    "local/reference/destroyer3886-no-walk-10643S.download": "109885f21520608eee403a83f7cd9dd8b39e4b6dd049e90dd657ce35274f6d80",
+    "local/reference/destroyer3886-no-walk-10643S.bk2": "751f47bab6000d4978b587618c6e5b90df5e1ba27c8fd586df2fa98f7f05217c",
+    "local/reference/destroyer3886-no-walk-10643S.fm2": "bdf3a04da70314659ba7f54d69849bf23c859579a3a5d80d15c335a1f3222090",
+    "movies/reference/happylee-smb-warps-1715M.fm2": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164",
+    "local/reference/smb1-disassembly/smb1.lua": "3799f39399f56c33c8ffe58f84b3cfecbf504f769f7f238bab305cb6d005a604",
+    "toolchain.json": "29d7fd852e82462351de2fa673e058bc508b8175da29da53c16485e1321dff83",
+    "experiments/E060-full-flagpole-donor/observe_adapted.py": "f3968fa9a7529f33f2062251957a9bca064e72e486dae4e7f0da976f5b124abd",
+    "experiments/E060-full-flagpole-donor/adapt_start.py": "d225849aac0ab88830cd1e219327398a064709410cee7a5f8896c086e0a979d5",
+    "experiments/E060-full-flagpole-donor/source/destroyer3886-title42.fm2": "910a4a04141b7f747bbf6a94679ea2aafa9eedd4299d507aed9cb16203e959fe",
+    "experiments/E060-full-flagpole-donor/source/destroyer3886-control197.fm2": "923d6a5d9725d4c349cd8ecd624aac791e8bfab33c09a9a7810694ad904b38a9",
+    "local/experiments/E060/donor-002/run.json": "3352e211a6c283382f38cc96a0b690c5da76e2665ef2db85283e09205031c795",
+    "local/experiments/E060/donor-002/trace.csv": "22f9983c9cd676595afc33bb4874c44d4ba812aa187152036f82436624f8effa",
+    "local/experiments/E060/r000-001/run.json": "e689b80bf7e021690864539841740525ea3c05b7ab5be531f42e46c73b90c57f",
+    "local/experiments/E060/r000-001/trace.csv": "a57a4de9180de4685d006811b6ae574e342d5af58f3cc345f82fb26f5156107f",
+    "local/experiments/E043/fceux-donor-001/trace.csv": "de3281a716afe451ff18f4d84a9ffdd36cc55fa95be0b553cdbd38dfb8e1d64c"
+  },
+  "adapted_donor_test": true,
+  "original_cross_core_sync_verified": false,
+  "input_changes": {
+    "title42": {
+      "replace": {
+        "33": "........",
+        "42": "....T..."
+      }
+    },
+    "control197": {
+      "replace": {
+        "33": "........",
+        "42": "....T..."
+      },
+      "insert_neutral_row": 196,
+      "original_suffix_shift": 1
+    }
+  }
+}

@@ -55,4 +55,50 @@ any repair, longer replay or input pilot needs a separate definition.
 
 ## Results and conclusion
 
-Defined, not yet run. No timing gain or promoted record.
+Both unchanged observations completed 6000 frames with 6000 independently
+attributed RAM snapshots. R000 reproduces 1-1 control196, 1-2 control2486 and
+4-1 control3981. The donor stays in mode0 for all6000 frames: its Start33
+does not start gameplay in this FCEUX power-on sequence. Demo-mode enemy
+contacts are not donor gameplay. The first sandboxed process exited before
+emulation because SDL had no display; `donor-001/run.json` preserves that failure.
+The completed replay is `donor-002`; the baseline is `r000-001`.
+
+`evidence.json` retains reproducible compact original observations. Run
+`python3 experiments/E060-full-flagpole-donor/summarize.py` to check them against
+their frozen local archives. This is a cross-emulator startup mismatch, not a
+tested failure of the published trick. No timing gain or promoted record.
+
+### Two fixed startup adaptations
+
+Existing E043 FCEUX evidence and the new R000 observation both reach first
+normal control after196, with the next input197 entering normal player physics.
+E043's unchanged power-on donor starts with Start42; the new raw donor has
+Start33 and its first gameplay mask (Left+Right+B) on196. These observations
+justify two explicit compatibility tests; neither is called an unchanged
+replay of the published donor.
+
+1. `title42`: clear the Start press at33 and press Start at42; preserve every
+   gameplay row, both ports and all other commands exactly.
+2. `control197`: the same title edits, then insert one neutral row at196 and
+   move the original196-to-end suffix one row later. This places the first
+   normal movement mask on197. The input movie has29194 rows; the original
+   donor and the title-only version remain29193 rows.
+
+`adapt_start.py` reconstructs the two attributed derived FM2s and its `--check`
+mode verifies them byte for byte. `definition-adapted.json` freezes this family
+and the separate `observe_adapted.py` driver. Each test has the same6000-frame,
+120-second bound and unchanged read-only Lua observer. This is exactly two new
+controller histories, not an adaptive startup-offset search. No further
+retiming or route repair is authorized by this definition.
+
+```sh
+python3 experiments/E060-full-flagpole-donor/adapt_start.py --check
+python3 experiments/E060-full-flagpole-donor/observe_adapted.py --check
+python3 experiments/E060-full-flagpole-donor/observe_adapted.py --parent title42 --out local/experiments/E060/title42-001
+python3 experiments/E060-full-flagpole-donor/observe_adapted.py --parent control197 --out local/experiments/E060/control197-001
+```
+
+The native V3 harness is deferred until startup and concrete contacts are
+established. Source/trace interpretation does not establish BizHawk/FCEUX
+full-state equivalence. A successful adapted prefix would only demonstrate its
+own reachable game interaction and measured setup cost.
