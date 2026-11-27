@@ -46,3 +46,23 @@ done
 Pin the best separation witness in FCEUX from power-on and
 compare the available full RAM snapshots. Exhaustive native
 output and unselected replays stay in `local/experiments/E124/`.
+
+## Intermediate contact heights
+
+Replay the common launch through 6772. Use the first fourteen
+airborne steering updates from each of the two shallow seeds
+and three E122 approaches. Hold A for eight to eleven updates.
+From the end of the stored steering sequence continue Right+B
+until a one- or two-update Left+B pulse starting on 6786–6791,
+which can also replace the end of that sequence. Then hold B
+through 6802. This places intermediate jump heights on the
+same input family that contains both the shallow and deep
+observations. It differs from E121's consecutive brake and
+coast phases. It tests 240 changed input configurations and
+both parent controls, at most 14,032 native advances. Inspect
+the first Y128 floor, side mask and camera. Only an earlier or
+farther inward viable foothold earns a departure sweep.
+
+```sh
+python3 experiments/E124-four-two-shallow-clip-recovery/contact.py
+```
