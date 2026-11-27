@@ -59,3 +59,39 @@ python3 experiments/E095-eight-two-direct-base/base.py low --check
 python3 experiments/E095-eight-two-direct-base/base.py low
 python3 experiments/E095-eight-two-direct-base/base.py high
 ```
+
+## Transfer result and timed delay
+
+The two batches record 1,104 floor poses inside the base and 472
+direct Y164 grabs on 12368. Every direct grab retains leftward
+movement. No sampled embedded floor retains the running-speed
+cache and no sampled grab starts conversion within the initial
+horizon. The E028-style contact works in 8-2. It skips the flag
+descent, with the castle walk and timer still to measure.
+
+Take four exact 12365 floor states at X3446.375 or X3446.5 with
+distinct movement or force. The initial direct grab occurs with
+clock 343. The ordinary gameplay clock first reaches 342 on 12371,
+so a grab on 12372 or later can avoid three fireworks. Try A on
+12370–12374, using Left+A or Left+Right+A. The intervening grounded
+updates use neutral, Left, Right, Left+Right, or alternating
+Left+Right and Right starting with Left+Right. Use neutral on the
+second jump update and neutral, Right, or Right+B on the third, when
+the Y164 grab may occur. Right may affect the movement direction
+stored on attachment. Add the three immediate steering variants for
+each seed. Inputs after 12378 are inherited.
+
+Replay through 13280. Score the actual grab and movement direction,
+conversion start, fireworks selection, six-interval timer write, and
+fully playable 8-3. The four batches have 152 changed entries each
+and one parent control followed by one restoration check. The combined
+update ceiling is 613,100. An earlier
+8-3 requires an original-start full FCEUX check through the displayed
+axe and ending. If the fastest transfer remains later, independently
+verify it as a section result.
+
+```sh
+for seed in near-low near-high deep-low deep-high; do
+  python3 experiments/E095-eight-two-direct-base/timing.py "$seed"
+done
+```
