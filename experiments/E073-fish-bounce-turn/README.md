@@ -196,3 +196,38 @@ python3 scripts/try_inputs_v3.py --config local/experiments/E073/generated/fish-
   --movie experiments/E073-fish-bounce-turn/candidates/near-fish-far-lip.fm2 \
   --out local/experiments/E073/fish-corner-001
 ```
+
+The far-lip family completed 361 episodes. It recorded 216 accepted
+jumps, 162 correct water selections and 139 loaded leftward states.
+It reached horizontal overlap, but no stomp. For example, the
+full-speed launch on 16491 with A held eight updates is at
+X3441.8125/Y37 on 16500, with the fish at X3450.5/Y41. Mario's
+rising contact enters the death routine. A shorter 16492 jump
+passes underneath and remains alive at X3451.8125/Y38 on 16504,
+when the fish is at X3454.25/Y33.
+
+## First overlap after a ceiling bump
+
+The far-lip result isolates the useful contact change. The full
+jump overlaps the fish too early, before its head can meet the
+ceiling. The short jump then clears beneath the enemy. An
+earlier temporary brake can delay the first overlap while
+keeping the higher arc. The attempt seeks an even collision
+update after the ceiling has reversed the jump's vertical
+speed. It preserves the same exact far-lip input prefix.
+
+Try jumps on 16491 or 16492 with A held 8, 12 or 16 updates.
+Choose Left+B or Left+Right+B starting on 16493–16496 inclusive,
+hold it for 4, 6, 8 or 10 updates, and resume Right+B afterward.
+Apply A across those masks where held. This yields 192 changed
+histories and two controls, through 16532. The limits are 24,638
+native updates and 3,860 context snapshots. Observe high
+descent, actual slot0 stomp, and whether camera selection can
+still be reached with time to turn.
+
+```sh
+python3 experiments/E073-fish-bounce-turn/ceiling.py
+python3 scripts/try_inputs_v3.py --config local/experiments/E073/generated/fish-ceiling.json \
+  --movie experiments/E073-fish-bounce-turn/candidates/near-fish-far-lip.fm2 \
+  --out local/experiments/E073/fish-ceiling-001
+```
