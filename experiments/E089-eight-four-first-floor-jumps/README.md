@@ -45,3 +45,33 @@ python3 experiments/E089-eight-four-first-floor-jumps/search.py
 
 Generated inputs, trial logs and unselected exports stay in ignored
 `local/experiments/E089/`.
+
+## Jump again from the east part of the plant pipe
+
+The first batch completed all 128 changed histories. Ten reach the east
+part of the plant pipe at full running speed on 16048–16051. The
+[earliest retained landing](candidates/first-east-pipe-landing.fm2) is
+X2133.5625/Y144 on 16048, still facing left and running right. A second
+movie reaches the same pose facing right. The first ordinary floor
+landing beyond the plant remains 16059 in this batch.
+
+Test a second fresh jump on every update after each measured landing
+through 16052, using one to 32 updates of A. During the hold, use either
+Right+B+A or A alone. Use Right+B on all other updates through 16134.
+Use four exact seed movies: the two facing directions on 16048, a
+left-facing landing with a different fractional force on 16049, and
+the late left-facing landing on 16051. This produces 768 changed
+histories and at most 130,540 native updates across the four batches.
+
+The first horizontal overlap at the decorative pipe can occur on
+16099 at X2261.0625 before any collision correction. Compare actual
+full-speed Y128 support against E044's 16103 and E088's 16104, and
+compare the following floor against their 16131. Keep a substantially
+different supported pose for a fixed raised-pipe test if it supplies
+a new way to get into the pipe early.
+
+```sh
+for seed in left right later-left lip; do
+  python3 experiments/E089-eight-four-first-floor-jumps/transfer.py "$seed"
+done
+```
