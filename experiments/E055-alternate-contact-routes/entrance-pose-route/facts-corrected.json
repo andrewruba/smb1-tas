@@ -1,0 +1,51 @@
+{
+  "kind": "source and historical-evidence audit",
+  "new_input_histories": 0,
+  "emulator_runs": 0,
+  "pins": {
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164",
+    "external/smb1-disassembly/src/levels/levels.asm": "f7125720a2e991c401a4f4f5e65f7930160a7a0e949ebfb5a7561b8effbb6a5b",
+    "external/smb1-disassembly/src/levels/objects.asm": "b9fbea0d03404a66977e3f4f400db56e48ece23f104da5e5d383683573b3198b",
+    "external/smb1-disassembly/src/levels/enemies.asm": "6757f4541c62467555302e26135faad42ef2ecc4ae6a267b29ad20c52615efe2",
+    "local/experiments/E025/fresh-r000-001/trace.csv": "558082d7de5a2e64159893bd3df96615c9a5f66593e85c964a45489f894a919c",
+    "local/experiments/E025/fresh-r000-001/columns.csv": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "experiments/E033-position-geometry-audit/entrance-prerequisites.md": "dcb288e634e4c80b09462d95a166868ac5500edaa99a23e0e399d087a28e78fc",
+    "experiments/E039-turnback-input-beam/README.md": "fe14133263153dbe7aac5bf9158619ea36a71988f97b76c65ad634cd44720ab7",
+    "experiments/E039-turnback-input-beam/evidence/entry-selection.csv": "986330fdbbb09402525bf2ab611358956d088dea357dff823aa2395a30174b82",
+    "local/experiments/next-mechanisms/transition-followup/README.md": "9dedcf452107eba2b715ddd3635320ca9d86ecba80f951423b2cdc61025a55a9",
+    "local/experiments/next-mechanisms/warp-selector-followup/README.md": "d64987617470ddeff7d1ff9ffc27817d07a8d3b8d7c18116abdf3b7df49aff72"
+  },
+  "historical_selected_states": 35,
+  "route_records": 8,
+  "e039_checked_entries": 64,
+  "e039_readiness_minus_entry_values": [
+    170
+  ],
+  "e039_entry_facing_values": [
+    1,
+    2,
+    3
+  ],
+  "e039_entry_speed_values": [
+    -40,
+    -39,
+    -38,
+    -37,
+    -34,
+    -32,
+    -27,
+    -26,
+    -23,
+    -20,
+    -17
+  ],
+  "e039_entry_x_min": 3396.0625,
+  "e039_entry_x_max": 3404.9375,
+  "outputs": {
+    "selected-states.csv": "9ee4bb4b47da032dcc1a867ac91201cef92d1e96cf817a6af0c4d7011821d9d7",
+    "route-records-corrected.csv": "bf35935c56ff27e707e7ecba047199e05121a3de11a99f20b93e675a3ee35cf1"
+  },
+  "scope": "Ordinary 8-4 entry/pipe/parser handlers and retained R000/E039 states; no global route optimality or unmeasured exceptional writer claim.",
+  "correction": "Row44 follows page-control0f10; retained page-select flag suppresses another bit7 increment. X4336/mincamera4033. Original facts/table preserved."
+}
