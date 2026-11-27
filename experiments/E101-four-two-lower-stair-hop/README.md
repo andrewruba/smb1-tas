@@ -44,7 +44,8 @@ python3 experiments/E101-four-two-lower-stair-hop/scout.py
 The 144-history scout finds 36 Y64 contacts, 15 at raw speed 40 in
 the scored stair band. It reproduces X737.0625/Y64 at raw 40 on 7540
 with a three-update A hold. A shorter launch on 7526 is already grounded
-at X727.0625/Y64 on 7536. Use that [lower-step movie](candidates/lower-step.fm2)
+at X724.5625/Y64 on 7535 in the power-on FCEUX trace. Use that
+[lower-step movie](candidates/lower-step.fm2)
 to test a second fresh jump before the first side collision.
 
 ### Early jump and cached jump
@@ -80,3 +81,29 @@ python3 experiments/E101-four-two-lower-stair-hop/hop.py cached
 ```
 
 [Selected measurements](results.csv).
+
+The early and cached batches complete 882 and 495 histories. Their
+highest-step landings number 132 and 275 respectively. The early
+family grounds at X755.125/Y48 on 7552. The cached sequence matches
+the model through the second inward correction, reaching X758.125/Y46
+on 7565 and then X757.125/Y48 on 7566. Neither batch reaches the inner
+support or the chamber-side gate.
+
+### Consecutive controller changes near the roof side
+
+Branch after 7535 of the lower-step movie and after 7562 of the
+[cached-contact movie](candidates/cached-contact.fm2), at X755.75/Y34
+and raw speed 24 just before the foot sample. Reuse E099's full-state
+search while scoring the active 4-2 chamber, heights around the stairs,
+and inward motion. Try all horizontal combinations with A and B at
+each update through 7586. Keep at most 144 states, protect the inherited
+path, and verify the original path after restoration. Paths that have
+already landed on top of the roof are deprioritized by excluding them
+from the changed pool. The chamber needs live X784–838 and Y64–176.
+Keep the best Y48 support and deepest low position on each update.
+The two ceilings are 117,504 and 55,296 expansions.
+
+```sh
+python3 experiments/E101-four-two-lower-stair-hop/adaptive.py early
+python3 experiments/E101-four-two-lower-stair-hop/adaptive.py cached
+```
