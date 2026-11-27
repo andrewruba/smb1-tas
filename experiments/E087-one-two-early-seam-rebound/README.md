@@ -147,3 +147,32 @@ Left+Right. Steering is initially neutral after takeoff until the
 Left+B brake begins. Score the correct warp-control activation and the
 first viable leftward, grounded return with raw speed at least 24.
 Any usable landing will get a separate Down-entry test.
+
+The 3698 and 3700 contacts each admit an immediate hop that survives the
+plant. The first 3698 route loads warp control 4 on 3713, seven frames
+before R000, then descends too far east. Among the three initial sets,
+the best grounded return at 3740 is X2933.6875/Y128 and moving left at
+raw speed 27. A pipe entry on 3758 requires X2860.9375 or farther left.
+Even immediate full running speed for all 18 updates would reach only
+X2888.6875 from that state.
+
+The roof-transfer scout also supplies two early landings with left-facing
+Mario still moving right at raw speed 40. A one-frame Left input on 3661
+sets facing before either takeoff. The two landings differ by just 1/16
+pixel from the initial same-frame seeds, and their cameras match. In
+`GetXPhy2`, the facing/movement mismatch doubles the friction used to
+brake during the immediate airborne hop. Repeat `turn.py`'s same 413
+histories from each left-facing landing to test whether the faster brake
+can reach the required camera boundary and turn before the available
+return window closes.
+
+In parallel, check the best first-set return with actual pipe inputs rather
+than inferring a section tie. Branch at 3737 of `jump3709-both-h5-d0` from
+the 3702 landing. Apply Left+B until and during a jump on 3738–3745. Try
+A holds of one, two, four, six or eight updates, with the previous update
+unchanged or set to Right or Left+Right if it is inside the editable
+window. Keep Left+B through the remaining airborne approach and replace
+it with Down alone beginning on one of 3758, 3762, 3766, 3770, 3774 or
+3778. Hold Down through 3787. Observe the destination-latching entry
+and normal playable 4-1 through 4010. This scores the actual loading
+boundary. The bounded grid is in `entry.py`.

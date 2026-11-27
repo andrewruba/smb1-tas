@@ -16,6 +16,8 @@ SEEDS = {
     "early": (3698, "j3662h1", "2c45304c2d0df2866a51186c7c77f0fe1421855f69e842c79416f18153de971d"),
     "middle": (3700, "j3662h2", "773180495065305a6e79ab6e2e4e9d9bc69a83a88d39fc91569ab5303608b8d5"),
     "late": (3702, "j3664h2-l3660l3", "7725c00c89b027af1f7d24e1af73e926a8d0d7848d5a33a26ceaf837e0ffdda8"),
+    "early-face-left": (3698, "j3662h1-l3661l1", "d5c13e4a932e9a5cc50529b73faec0c52b90e8a5a88f458576e4f756d5f979d6"),
+    "middle-face-left": (3700, "j3662h2-l3661l1", "4fd27f79032038e784e79c45b25acf2fe7ec24aa592bc449b9e98ebb1fdce238"),
 }
 PREP = {"run": RUN, "left": LEFT, "both": BOTH, "neutral": NEUTRAL}
 
@@ -82,8 +84,11 @@ def main():
                 "--config", str(config), "--out", str(OUT / f"turn-{seed}-001"), "--timeout", "240",
             ], cwd=ROOT, check=True)
         elif args.run is None:
-            with config.open("x") as stream:
-                stream.write(expected)
+            if config.exists():
+                assert config.read_text() == expected
+            else:
+                with config.open("x") as stream:
+                    stream.write(expected)
 
 
 if __name__ == "__main__":
