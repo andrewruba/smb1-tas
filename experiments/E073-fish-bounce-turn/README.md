@@ -153,3 +153,46 @@ python3 scripts/try_inputs_v3.py --config local/experiments/E073/generated/fish-
   --movie experiments/E073-fish-bounce-turn/candidates/near-fish-lip.fm2 \
   --out local/experiments/E073/fish-contact-001
 ```
+
+The near-lip family completed 649 logical episodes and a passing
+restoration check. It recorded 360 accepted jumps, 189 live water
+selections and 162 loaded leftward states. No policy stomped the
+selected fish. On the short 16478 launch, one early close pass at
+16498 placed Mario at X3436.8125/Y44 and the fish at X3449.75/Y42.
+The gap was still 12.9375px. By the later horizontal overlap, the
+surviving early launches had already fallen below the fish.
+The late near-lip launches collided with the Piranha.
+
+## Launch from the opposite lip
+
+A second retained support comes from the 16461 launch with A held
+16 updates. It clears the plant and lands beyond it on 16490 at
+X3416.8125/Y80, raw 40. The same slot0 fish is already at
+X3443.75/Y58, so this later departure starts only 26.9375px away.
+A running launch can bring Mario near it around 16500–16504.
+Unlike the near lip, he can reach his highest point as this gap
+closes. A ceiling bump could change whether the enemy overlap
+happens on a rising or descending update. This is a different
+contact prediction, with state and route payoff still to measure.
+
+From that exact original-start movie after 16490, test a fresh
+jump on 16491–16493 with A held 5, 7, 8, 9, 10, 12, 16 or 24
+updates, with or without one grounded Left+B preparation when
+that frame fits. Otherwise use Right+B, switch to Left+B on
+16497/16500/03/06/09, or switch to three frames of Left+Right+B
+on 16497/16500/03 before Left+B. Hold A across the direction
+change where the defined inputs overlap.
+
+The 360 changed histories and two controls end at 16535.
+Caps are 32,780 native updates and 9,025 context snapshots.
+Track the far-lip jump, actual fish stomp, water selection and
+leftward motion. A surviving loaded contact must still leave
+time for the required X3396–3404/Y80 pipe entry by 16548.
+A separate tail would confirm that criterion if reached.
+
+```sh
+python3 experiments/E073-fish-bounce-turn/corner.py
+python3 scripts/try_inputs_v3.py --config local/experiments/E073/generated/fish-corner.json \
+  --movie experiments/E073-fish-bounce-turn/candidates/near-fish-far-lip.fm2 \
+  --out local/experiments/E073/fish-corner-001
+```
