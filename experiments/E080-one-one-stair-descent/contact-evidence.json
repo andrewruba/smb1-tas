@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "scope": "Bounded native flag-contact search through frame 1293. No 1-2 or full-run timing is included.",
+  "definition_sha256": "34facb8eedc4f7a597ca14b32b9f41c0eea393999f3313c63ba49978e61c7466",
+  "run_sha256": "96b77b1204e7bab1c9f7e0b9c24924a159478c3d9ceee232ae63cc49df16f39d",
+  "source": {
+    "commit": "d29e6579a6088302fac8fff5634ae623bd7c09d6",
+    "dirty": true
+  },
+  "outputs_sha256": {
+    "complete.txt": "8b7006d417037864764dad56d868b1fd0e90c44b9ad5427932a793e34a1a658a",
+    "grabs.csv": "e4b8cf7af86ac5597f081ba0902307ecf89726299485aed34b2c3057ae5604fa",
+    "job.lua": "a4277d3adf3dd3e5c371740b039a4b24283867e80602db11c40625c5746dc4ee",
+    "layers.csv": "629fb009e2fed80ac5a5ece2de294f4dc7c2ba418af2c66e2881b41491991bd0",
+    "runner.log": "71b0d67bd7970a12e00198cae122ec7ba738e6704ef3bb55fb786d9e396c4b78"
+  },
+  "bounds": {
+    "common": 1077,
+    "branch": 1278,
+    "last": 1293,
+    "width": 192,
+    "max_expansions": 1244160
+  },
+  "counters": {
+    "seeds": 27,
+    "updates": 920085,
+    "expanded": 907344,
+    "engine4": 48372,
+    "engine5": 708,
+    "controls": 27,
+    "compared_frames": 5832
+  },
+  "layers": 405,
+  "archived_exact_seed_grabs_matched": 4,
+  "direct_grab_heights": [
+    164
+  ],
+  "direct_grabs_at_y165_through_167": 0,
+  "distinct_direct_grab_ram": 404,
+  "movement_class_addresses": [
+    "0x0003",
+    "0x001d",
+    "0x0033",
+    "0x0045",
+    "0x0057",
+    "0x0086",
+    "0x009f",
+    "0x00ce",
+    "0x0400",
+    "0x0416",
+    "0x0433",
+    "0x0479",
+    "0x0490",
+    "0x0700",
+    "0x0702",
+    "0x0703",
+    "0x0705",
+    "0x0709",
+    "0x070a",
+    "0x070f",
+    "0x071a",
+    "0x071c",
+    "0x0723",
+    "0x077f",
+    "0x0785",
+    "0x07f8",
+    "0x07f9",
+    "0x07fa"
+  ],
+  "movement_classes": 87,
+  "direct_grabs_by_frame": [
+    {
+      "frame": 1288,
+      "direct_grabs": 276,
+      "distinct_ram": 164,
+      "movement_classes": 42,
+      "clocks": [
+        370
+      ],
+      "moving_direction_1": 4,
+      "moving_direction_2": 272,
+      "max_x_fraction": 0.4375
+    },
+    {
+      "frame": 1289,
+      "direct_grabs": 244,
+      "distinct_ram": 144,
+      "movement_classes": 24,
+      "clocks": [
+        369
+      ],
+      "moving_direction_1": 0,
+      "moving_direction_2": 244,
+      "max_x_fraction": 0.125
+    },
+    {
+      "frame": 1290,
+      "direct_grabs": 128,
+      "distinct_ram": 64,
+      "movement_classes": 12,
+      "clocks": [
+        369
+      ],
+      "moving_direction_1": 0,
+      "moving_direction_2": 128,
+      "max_x_fraction": 0.125
+    },
+    {
+      "frame": 1291,
+      "direct_grabs": 48,
+      "distinct_ram": 24,
+      "movement_classes": 6,
+      "clocks": [
+        369
+      ],
+      "moving_direction_1": 0,
+      "moving_direction_2": 48,
+      "max_x_fraction": 0.0
+    },
+    {
+      "frame": 1292,
+      "direct_grabs": 12,
+      "distinct_ram": 8,
+      "movement_classes": 3,
+      "clocks": [
+        369
+      ],
+      "moving_direction_1": 0,
+      "moving_direction_2": 12,
+      "max_x_fraction": 0.0
+    }
+  ],
+  "later_grabs": {
+    "after_frame": 1288,
+    "count": 432,
+    "movement_classes": 45,
+    "clocks": [
+      369
+    ],
+    "moving_directions": [
+      2
+    ]
+  },
+  "near_miss_comparison": {
+    "earlier_castle_sample_frame": 1413,
+    "earlier_castle_threshold_x": 3267,
+    "E047_castle_sample_x": 3266.75,
+    "E047_shortfall_pixels": 0.25,
+    "E047_grab_frame": 1288,
+    "E047_grab_y": 164,
+    "E047_grab_moving": 1,
+    "E047_grab_x_fraction": 0.4375,
+    "E047_grab_clock": 370,
+    "E047_native_trace_sha256": "3739690499ffdfdc513bd529de413a60f6be39a1b70c7c645f4f0383eba5db75",
+    "E047_fceux_trace_sha256": "634622634e3628cfd3164136b52126d9dc1afda0a8a4a5582614bf8629cedeab",
+    "matched_movement_fields": 28,
+    "matching_contact_rows": [
+      {
+        "seed": "phase-baseline",
+        "masks_hex": "00000000c00080c10080",
+        "ram_sha256": "b3ea64684ec8cae166ee8e7fb00e8394479d70d58660ecb7fea3eaae00df6559"
+      },
+      {
+        "seed": "phase-baseline",
+        "masks_hex": "00000000c00080c10081",
+        "ram_sha256": "cbe643d5fe0faad08fbd74fc1c18acc9501881f86f6ccc692acedf3b52db16f4"
+      },
+      {
+        "seed": "phase-baseline",
+        "masks_hex": "00000000c00080c10082",
+        "ram_sha256": "07b3b5253422aadafee5c7449f082744f7d46c78e9389e366fd680f59580feb4"
+      },
+      {
+        "seed": "phase-baseline",
+        "masks_hex": "00000000c00080c10083",
+        "ram_sha256": "ba81da6e7166b34724f63f8bde7e616caf8c5e2d91313f26929a6527692062b0"
+      }
+    ]
+  }
+}

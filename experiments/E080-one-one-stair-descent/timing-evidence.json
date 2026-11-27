@@ -1,0 +1,51 @@
+{
+  "scope": "Fixed native timing replays through playable 1-2.",
+  "local_run": "local/experiments/E080/grab-timing-001",
+  "run_sha256": "acb158acf36c3f85c9f201145dad96300975cf0e4a9f04779ad8edc06445d741",
+  "selection_sha256": "f0ef58dd03b7187d0ff0d747dcb5adb526eb3be8883cfdcb7f999800376792b8",
+  "config_sha256": "79d76fcadb559e9c5af307e7e6b8d4d026dc8beb6b163d7b7ae34a57d0586b4b",
+  "counters": {
+    "episodes": 88,
+    "control_replays": 1,
+    "emulated_frames": 129504,
+    "comparison_frames": 1443
+  },
+  "expected_grab_ram_matches": 87,
+  "milestone_frame_counts": {
+    "grab": {
+      "1288": 43,
+      "1289": 24,
+      "1290": 12,
+      "1291": 6,
+      "1292": 3
+    },
+    "castle": {
+      "1414": 20,
+      "1415": 23,
+      "1416": 3,
+      "1417": 21,
+      "1418": 12,
+      "1419": 6,
+      "1420": 3
+    },
+    "timer_write": {
+      "1817": 20,
+      "1818": 26,
+      "1819": 21,
+      "1820": 12,
+      "1821": 6,
+      "1822": 3
+    },
+    "one_two": {
+      "2486": 88
+    }
+  },
+  "earliest_later_grab_class": {
+    "id": "grab-64",
+    "movie_sha256": "0fb702332c5c6f54c5f803b2105941eb09b3fc2036e20d785314f00b4dc78bbb",
+    "grab": 1289,
+    "castle": 1416,
+    "timer_write": 1818,
+    "one_two": 2486
+  }
+}

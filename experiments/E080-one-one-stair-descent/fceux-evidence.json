@@ -1,0 +1,253 @@
+{
+  "scope": "Exact grab-64 input replayed read-only from original start through frame 2505.",
+  "candidate": {
+    "path": "local/experiments/E080/grab-timing-001/candidates/grab-64.fm2",
+    "sha256": "0fb702332c5c6f54c5f803b2105941eb09b3fc2036e20d785314f00b4dc78bbb",
+    "first_changed_row": 1286,
+    "identical_r000_movement_suffix_from_row": 1294
+  },
+  "fceux": {
+    "version": "2.8.0",
+    "sha256": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+    "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "original_ppu": true,
+    "ntsc": true
+  },
+  "original_start": true,
+  "controller_edits_during_replay": false,
+  "validated_frames": 2505,
+  "worker": {
+    "path": "experiments/E079-earlier-title-entry/fceux-observer.lua",
+    "sha256": "ffdbe4a05cdb5e4f1f3a877a983fba9cb738663ee258017eb9ed9be47477e19e"
+  },
+  "callback_validator": {
+    "path": "experiments/E060-full-flagpole-donor/observe.py",
+    "sha256": "36344122b797674a9cec45ef8c1f06483f54da1abc3651f0683e9ae2396a7b93",
+    "limit": 2505
+  },
+  "command": [
+    "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+    "--sound",
+    "0",
+    "--pal",
+    "0",
+    "--newppu",
+    "0",
+    "--no-config",
+    "1",
+    "--playmov",
+    "/Users/andrewruba/code/smb1-tas/local/experiments/E080/grab-timing-001/candidates/grab-64.fm2",
+    "--loadlua",
+    "/Users/andrewruba/code/smb1-tas/experiments/E079-earlier-title-entry/fceux-observer.lua",
+    "/Users/andrewruba/code/smb1-tas/roms/Super Mario Bros. (Japan, USA).nes"
+  ],
+  "environment": {
+    "QT_QPA_PLATFORM": "offscreen",
+    "SDL_VIDEODRIVER": "dummy",
+    "E060_OUT": "/Users/andrewruba/code/smb1-tas/local/experiments/E080/fceux-grab-64-001",
+    "FCEUX_CONFIG_DIR": "/Users/andrewruba/code/smb1-tas/local/experiments/E080/fceux-grab-64-001/config",
+    "XDG_CONFIG_HOME": "/Users/andrewruba/code/smb1-tas/local/experiments/E080/fceux-grab-64-001/qt-config"
+  },
+  "local_replay": {
+    "path": "local/experiments/E080/fceux-grab-64-001",
+    "run_sha256": "75f2311116502fd0e62d89d104a3c9fa3d4e6057d82d2c82bbf63a196a5a11f0",
+    "trace_sha256": "537670bf8ed72c1698dfb9e9b851b4f5d184260e50f72bc538d7cb7e1ba2a5b5",
+    "callback_sequence_sha256": "ef1b8a27ea313db38ff989435a66148ceb9f6133f4b5d69ab12b5d4f13448e18"
+  },
+  "native_comparison": {
+    "path": "local/experiments/E080/grab-timing-001",
+    "run_sha256": "acb158acf36c3f85c9f201145dad96300975cf0e4a9f04779ad8edc06445d741",
+    "milestones_sha256": "918534fce7276ecbb6892487cae562db7a16cd501b559217f49d069ddc9e2115",
+    "exact_full_ram_snapshots": 4,
+    "matching_bytes": 8192
+  },
+  "r000_comparison": {
+    "path": "local/experiments/E079/fceux-r000-001",
+    "run_sha256": "3e5e5fea91f4fcaca6458434c06556919ff4111763beaa9c4466969115453e4c",
+    "trace_sha256": "da3a315842b3d2a5f29838fd0257168e98e0ed71de5a5bcb19b6cc7fd087ebc1",
+    "exact_prefix_ram_frames": 1285,
+    "playable_1_2_through_2505_ram_differences": {
+      "0x07db": {
+        "r000": 9,
+        "grab64": 8
+      },
+      "0x07dc": {
+        "r000": 0,
+        "grab64": 5
+      },
+      "0x07e1": {
+        "r000": 9,
+        "grab64": 8
+      },
+      "0x07e2": {
+        "r000": 0,
+        "grab64": 5
+      }
+    }
+  },
+  "grab64_events": {
+    "grab": {
+      "frame": 1289,
+      "x": 3161.0,
+      "y": 164,
+      "moving": 2,
+      "engine": 5,
+      "player_state": 3,
+      "level": 0,
+      "area_pointer": 194,
+      "entrance": 0,
+      "ending_task": 0,
+      "castle_timer": 0,
+      "interval_counter": 2,
+      "game_clock": 369,
+      "ram_sha256": "e36031a3916a2853d8198c23af688f473b24c4eebc055fe62374f3e15250ec95"
+    },
+    "castle": {
+      "frame": 1416,
+      "x": 3267.3125,
+      "y": 176,
+      "moving": 1,
+      "engine": 5,
+      "player_state": 0,
+      "level": 0,
+      "area_pointer": 194,
+      "entrance": 0,
+      "ending_task": 2,
+      "castle_timer": 0,
+      "interval_counter": 1,
+      "game_clock": 369,
+      "ram_sha256": "9aec0f4417d691351920292469fbb5f9216661beb04bdd3b3a464fd3f5cce762"
+    },
+    "timer_write": {
+      "frame": 1818,
+      "x": 3266.25,
+      "y": 176,
+      "moving": 1,
+      "engine": 5,
+      "player_state": 0,
+      "level": 0,
+      "area_pointer": 194,
+      "entrance": 0,
+      "ending_task": 4,
+      "castle_timer": 6,
+      "interval_counter": 19,
+      "game_clock": 0,
+      "ram_sha256": "bbc477d693bdf2b9670d3df0b5e7fa2422d3035f250cde10beac63ef78583c48"
+    },
+    "timer_first_tick": {
+      "frame": 1838,
+      "x": 3266.875,
+      "y": 176,
+      "moving": 1,
+      "engine": 5,
+      "player_state": 0,
+      "level": 0,
+      "area_pointer": 194,
+      "entrance": 0,
+      "ending_task": 4,
+      "castle_timer": 5,
+      "interval_counter": 20,
+      "game_clock": 0,
+      "ram_sha256": "400407d1abee5116c0d84efb1d4ad97c081691a10692208f9433bb11a8a4bb79"
+    },
+    "one_two": {
+      "frame": 2486,
+      "x": 40.0,
+      "y": 48,
+      "moving": 0,
+      "engine": 8,
+      "player_state": 2,
+      "level": 1,
+      "area_pointer": 192,
+      "entrance": 0,
+      "ending_task": 0,
+      "castle_timer": 0,
+      "interval_counter": 4,
+      "game_clock": 400,
+      "ram_sha256": "b001e1610a88d5f943dcf6e740b04633c5fb062455474333452ed99486987281"
+    }
+  },
+  "r000_events": {
+    "grab": {
+      "frame": 1288,
+      "x": 3161.3125,
+      "y": 164,
+      "moving": 2,
+      "engine": 5,
+      "player_state": 3,
+      "level": 0,
+      "area_pointer": 194,
+      "entrance": 0,
+      "ending_task": 0,
+      "castle_timer": 0,
+      "interval_counter": 3,
+      "game_clock": 370,
+      "ram_sha256": "0dffa2efe64f252f7e8951dd03dc4d044cfa251710a042b9019b60dac85daacb"
+    },
+    "castle": {
+      "frame": 1414,
+      "x": 3266.125,
+      "y": 176,
+      "moving": 1,
+      "engine": 5,
+      "player_state": 0,
+      "level": 0,
+      "area_pointer": 194,
+      "entrance": 0,
+      "ending_task": 2,
+      "castle_timer": 0,
+      "interval_counter": 3,
+      "game_clock": 370,
+      "ram_sha256": "86964a13e083bbe5697d228546aa7ba370cefbb2b4d39e75e96459a0bc5da961"
+    },
+    "timer_write": {
+      "frame": 1817,
+      "x": 3266.25,
+      "y": 176,
+      "moving": 1,
+      "engine": 5,
+      "player_state": 0,
+      "level": 0,
+      "area_pointer": 194,
+      "entrance": 0,
+      "ending_task": 4,
+      "castle_timer": 6,
+      "interval_counter": 20,
+      "game_clock": 0,
+      "ram_sha256": "b975ae0b6ff8748431cc83c8d0cac773314d6e8a040afb3524e40e43d98a3160"
+    },
+    "timer_first_tick": {
+      "frame": 1838,
+      "x": 3266.0625,
+      "y": 176,
+      "moving": 1,
+      "engine": 5,
+      "player_state": 0,
+      "level": 0,
+      "area_pointer": 194,
+      "entrance": 0,
+      "ending_task": 4,
+      "castle_timer": 5,
+      "interval_counter": 20,
+      "game_clock": 0,
+      "ram_sha256": "4197d0523330192ff2b6cae38744a587167af65e44ab700135a61366afdada81"
+    },
+    "one_two": {
+      "frame": 2486,
+      "x": 40.0,
+      "y": 48,
+      "moving": 0,
+      "engine": 8,
+      "player_state": 2,
+      "level": 1,
+      "area_pointer": 192,
+      "entrance": 0,
+      "ending_task": 0,
+      "castle_timer": 0,
+      "interval_counter": 4,
+      "game_clock": 400,
+      "ram_sha256": "aadae0107006e8e63f1faf5c9471e4681e0dee1955d5afb9af2228dcfb32994a"
+    }
+  },
+  "section_frames_saved": 0
+}

@@ -144,3 +144,23 @@ The generated config SHA-256 is
 `79d76fcadb559e9c5af307e7e6b8d4d026dc8beb6b163d7b7ae34a57d0586b4b`.
 Selection provenance SHA-256 is
 `f0ef58dd03b7187d0ff0d747dcb5adb526eb3be8883cfdcb7f999800376792b8`.
+
+## Timing outcome
+
+All 88 logical episodes and the restoration control completed. All 87
+exported representative inputs reproduce their selected flag-grab RAM.
+The earliest castle task 2 remains 1414 and the earliest six-tick timer
+write remains 1817, one update past the conditional gate. Every history
+reaches correct playable 1-2 on 2486. The best later-grab class starts
+engine 5 on 1289 with clock 369, starts castle task 2 at 1416 and writes
+the timer on 1818. The shorter game-clock conversion recovers one of the
+two updates lost before the castle task.
+
+Pinned FCEUX independently replays that later-grab history from power-on.
+It uses the same first interval decrement at 1838 as R000 and reaches 1-2
+on 2486. All 8,192 RAM bytes across the four selected native milestones
+match the original-start FCEUX trace. See the [contact evidence](contact-evidence.json),
+[timing evidence](timing-evidence.json), and [FCEUX evidence](fceux-evidence.json).
+
+The earlier floor support remains a measured local route result. This
+descent and recovery family does not advance the calibrated section.
