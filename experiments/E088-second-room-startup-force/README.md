@@ -75,3 +75,52 @@ python3 experiments/E088-second-room-startup-force/search.py --beam
 
 Keep full native traces and unselected exports under ignored
 `local/experiments/E088/`.
+
+## Startup results and second transfer
+
+All 307 changed fixed histories completed. A 1/8-pixel lead on 15942 and
+15943 fades before the lower floor, and no changed trial enters the
+raised pipe. The independent beam completes 468,000 branches and likewise
+finds no lead surviving the lower-floor landing. It produces a different
+full-speed [next-pipe launch](candidates/early-next-pipe-takeoff.fm2),
+with a fresh A on 15972, six frames before R000's actual 15978 takeoff.
+At 15976 the new route is X1953.5625/Y107 with raw40, and R000 has the
+same X and speed at Y128.
+
+The single early hop may land on the following floor soon enough to
+alter the setup at the Piranha Plant on the lower X2112 pipe. Use the
+beam movie through 15971 and retime that hop across 15972–15978, holding
+A for one to eight updates. Use Right+B on the remaining updates through
+16035. Compare the actual next floor contact, racing line and position
+when the plant first becomes dangerous. The 56 histories use at most
+19,683 native updates including controls.
+
+Independently test using **one** jump to cross the Piranha, before the
+existing brief landing that triggers the usual second hop. E046's two
+short clearing jumps take off from the same active pipe on 16036 and
+16037, then reach ground on 16064 and 16065. The ensuing ascending stomp
+on 16069 preserves gravity 40 but reaches the following pipe on 16099
+at Y138 or Y135, too low for clean support. An earlier floor landing
+could permit an earlier rising intercept. A longer original floor jump
+could instead clear the plant and intercept the Paratroopa directly.
+In verified `prg.asm`, `JumpSwimSub` changes gravity based on A/vertical
+phase, `ChkForPlayerInjury` allows a rising stomp against ID14, and
+`SBnce` sets vertical speed without resetting the existing gravity.
+The next pipe's side probe starts at Y136 and its foot landing accepts
+Y128–132. Measure both actual collisions.
+
+Use the exact near-miss parent through its floor landing on 16025.
+Hold Right+B and jump on 16026, 16027 or 16028, holding A for one to
+sixteen updates. Try each trajectory without a second jump and with
+a fresh, 32-update A hold starting on each 16060–16070 update. Observe
+full-speed support on either pipe, first following floor contact,
+Paratroopa demotion, and the next gap's floor landing through 16134.
+The 576 histories use at most 79,027 native updates. Compare the early
+floor with E046 at 16064 and the far-gap floor with E044 at 16131.
+Only an improved approach position, stronger stomp or an earlier viable
+support earns another return through the raised pipe.
+
+```sh
+python3 experiments/E088-second-room-startup-force/transfer.py --early
+python3 experiments/E088-second-room-startup-force/transfer.py --plant
+```
