@@ -113,3 +113,10 @@ python3 scripts/measure_timing.py --limit 16487 \
   --movie experiments/E067-early-pipe-departure/candidates/ceiling-skim.fm2 \
   --out local/experiments/E067/fceux-skim-001
 ```
+
+FCEUX independently verifies direct support at16,472, X3380.75/Y80,
+speed40 and camera3268. Across both stages this experiment tested780
+changed controller histories. The narrower release creates a direct high
+route and avoids the head collision seen in the longer launch. The useful
+support timing ties the earlier experiment, and a comparable earlier water
+transition is still unproven. [Independent checkpoints](verification-skim.json)
