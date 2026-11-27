@@ -81,4 +81,30 @@ python3 experiments/E099-one-two-wall-contact-search/lip.py
 
 ## Results
 
-Pending. [Selected measurements](results.csv).
+All five adaptive runs completed 321,808 controller expansions and 465
+control-frame comparisons. The stock-height and R000 prefixes reach
+X2688 on 3587. The near-apex prefix reaches it on 3589, and the high-fall
+and early-foot prefixes produce no crossing in this search. R000's
+prefix supplies the best retained roof approach at X2828/Y64, camera
+X2697 and raw speed 40 on 3662. R000 on that frame is X2824.9375 with
+camera X2696. The larger forward separation offsets the extra scroll
+in the out-and-back distance comparison. The smallest retained
+separation is 128, still four pixels above the E098 grounded-warp limit.
+
+The side-pipe scout completed 72 changed histories, with eight at
+X2645.4375/Y96 and raw speed 40 on 3558. The movie with a single A on
+3547 supplies the next approach. Hold Right+B except for a fresh
+Right+B+A jump beginning 3559–3562 with A holds of seven through
+twelve updates. Optionally use three Left+B updates starting 3563 or
+3564 while keeping any scheduled A. Try no further change, or one
+Left+Right update on 3571, 3572 or 3573 and neutral until Right+B
+resumes on 3580 or 3584. This gives 504 histories and the usual controls.
+Observe grounded Y48 and Y64 separately. The ceiling's head-bump
+timing is a hypothesis for the second launch, which can qualify only
+with a measured earlier exit and competitive camera progress.
+
+```sh
+python3 experiments/E099-one-two-wall-contact-search/lift2.py
+```
+
+[Selected measurements](results.csv).
