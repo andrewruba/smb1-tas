@@ -77,3 +77,48 @@ in pinned FCEUX when their decisive state is reproduced.
 python3 experiments/E104-one-one-opening/pipe.py --check
 python3 experiments/E104-one-one-opening/pipe.py
 ```
+
+## Verified results
+
+The opening beam completed 340,928 adaptive updates and passed the
+direct/restored R000 check. The largest generated leads were 1/16
+pixel on 220 and 223 and 1/8 pixel on 221 and 222. Its furthest
+generated and retained endpoints both tie X108.0625 on 240. The
+earliest 1/8-pixel movie keeps Mario grounded on 221 at X63.0625
+and raw speed 28. Pinned FCEUX reproduces that lead. With the
+inherited inputs it trails by 1.1875 pixels on 228 and by 9.5 on
+240, where it is still on the ground. The beam produced no
+horizontal lead on or after frame 224.
+
+All eleven pipe variants enter on 564 and reach the intended bonus
+room on 655. At 655, all twelve native episodes including R000
+have the same 2 KiB RAM digest. Two original-start pinned FCEUX
+observations confirm both ways to keep speed 40 and preserve Down
+at X915.5625/Y112 on 563:
+
+- **Grounded.** Two Right inputs at the previous running cap
+  leave force 108 at the pipe landing. Force is 224 before the
+  Down press and 16 after it.
+- **Airborne.** The 19-update hold reaches X913.0625/Y109 on 562
+  and lands at Y112 with Down on 563. Its running speed survives
+  and its force changes from 220 to 164.
+
+The retained [airborne Down movie](candidates/airborne-down.fm2)
+also completes in pinned FCEUX from power-on. Playable 1-2 is
+2486, the internal axe is 17867, the calibrated displayed finish
+is 17868 and the ending is 18757. The three screenshots around the
+finish match the E001 baseline byte for byte. The first full
+replay's offscreen Qt launch timed out without a trace. The
+minimal Qt rerun completed. See the [compact evidence](evidence.json).
+
+```sh
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 experiments/E017-acceleration-physics/physics/trace.py --movie local/experiments/E104/beam-001/candidates/layer_x-221-1.fm2 --out local/experiments/E104/fceux-peak-001 --start 196 --end 240
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy python3 experiments/E017-acceleration-physics/physics/trace.py --movie local/experiments/E104/pipe-001/candidates/force-both.fm2 --out local/experiments/E104/fceux-force-001 --start 535 --end 655
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy python3 experiments/E017-acceleration-physics/physics/trace.py --movie local/experiments/E104/pipe-001/candidates/air-h19-right-down.fm2 --out local/experiments/E104/fceux-air-001 --start 535 --end 655
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 scripts/measure_timing.py --movie experiments/E104-one-one-opening/candidates/airborne-down.fm2 --out local/experiments/E104/fceux-air-finish-002 --limit 19000
+python3 experiments/E104-one-one-opening/catalog.py
+```
+
+Either measured pipe setup still needs 7/16 pixel from a separate
+earlier gain. The tested opening histories supply no such lead
+and R000 remains the verified benchmark.
