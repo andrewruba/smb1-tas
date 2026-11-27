@@ -132,7 +132,7 @@ python3 experiments/E099-one-two-wall-contact-search/search.py --seed archived-u
 The A-only observations reach Y44 still rising and do not produce the
 predicted immediate inward correction from either support. The new
 earlier Y48 seed does yield a different adaptive continuation. It reaches
-X2688.0625/Y32 on 3595, and 156 of the retained 160 paths are still walking
+X2688.0625/Y32 on 3595, and 156 of the retained 160 paths are grounded
 at Y32 on 3662. The fastest is X2806.1875 at raw speed 40 and camera X2676.
 The original export chose only Y64 finalists. Repeat this one seed with a
 Y32 export of the same observed paths. This is a deterministic repeat
@@ -162,4 +162,37 @@ An actual World 4 entry still needs a separate Down continuation.
 
 ```sh
 python3 experiments/E099-one-two-wall-contact-search/drop.py
+```
+
+The drop batch completed 816 changed histories. A [direct run-off](candidates/direct-drop.fm2)
+loses Y32 support on 3672 at X2831.1875 and grounds on the western edge
+of the middle pipe at X2903.6875/Y128 on 3701. It loads the correct warp
+mapping on 3718 at camera X2816. Mario is still moving right at raw 40
+and has left the pipe support by then. Of the 123 activations, five
+have a grounded leftward return by 3758. The best is
+X2939.4375/Y128 and raw speed −20 on 3745. Even at full running speed
+through the remaining 13 updates it stays 46 pixels short at the earlier
+pipe-entry deadline. No candidate qualified for a Down-entry continuation.
+
+The inside-roof route and direct drop replay from power-on in pinned
+FCEUX 2.8.0. Its tile support extends far enough to cross the wall and
+ends early enough to drop into the warp room. On the measured full-speed
+line it requires Mario to reach X2946.1875 before the mapping loads. An
+earlier setup needs to advance the camera or reduce separation before
+this far side of the middle pipe.
+
+In all, the seven distinct adaptive runs executed 441,936 expansions.
+The export-only repeat matches its original layer and terminal results.
+The three fixed batches add 1,392 changed controller histories. Four
+selected original-start FCEUX replays confirm the early lower crossing,
+roof approach, interior contact and drop. The [evidence](evidence.json)
+includes the selected position and camera rows, all batch hashes and the
+ignored traces. Playable 4-1 and the calibrated axe remain unmeasured for
+these diagnostic movies.
+
+```sh
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 experiments/E017-acceleration-physics/physics/trace.py --movie experiments/E099-one-two-wall-contact-search/candidates/early-crossing.fm2 --out local/experiments/E099/fceux-crossing-001 --start 3569 --end 3605
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 experiments/E017-acceleration-physics/physics/trace.py --movie experiments/E099-one-two-wall-contact-search/candidates/roof-approach.fm2 --out local/experiments/E099/fceux-roof-001 --start 3569 --end 3662
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 experiments/E017-acceleration-physics/physics/trace.py --movie experiments/E099-one-two-wall-contact-search/candidates/inside-roof.fm2 --out local/experiments/E099/fceux-inside-001 --start 3556 --end 3662
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 experiments/E099-one-two-wall-contact-search/verify_drop.py
 ```

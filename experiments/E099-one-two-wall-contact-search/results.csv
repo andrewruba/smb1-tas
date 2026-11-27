@@ -1,1 +1,5 @@
 attempt_id,recorded_at,baseline_record,candidate_path,search_commit,parameters,local_frames_saved,next_section_frames_saved,full_run_frames_saved,finish_event,verification,notes
+early-crossing,2026-11-27,R000,candidates/early-crossing.fm2,586e232,Adaptive wall input after 3569,7,,,first X2688 crossing,pinned_fceux,3587 at X2688.3125/Y64 while the collision timer is refreshed
+roof-approach,2026-11-27,R000,candidates/roof-approach.fm2,586e232,Selected low-wall approach and Right+B tail,,,,roof approach on 3662,pinned_fceux,X2828 with camera X2697 and integer separation131
+inside-roof,2026-11-27,R000,candidates/inside-roof.fm2,60d8ff3,Upper Y48 support followed by adaptive inputs,,,,interior roof support,pinned_fceux,X2806.1875/Y32 and camera X2676 on 3662
+direct-drop,2026-11-27,R000,candidates/direct-drop.fm2,5956966,Right+B from the inside-roof approach,2,,,warp control 4 at camera X2816,pinned_fceux,Middle-pipe ground at X2903.6875 on 3701 and mapping on 3718 after leaving pipe support
