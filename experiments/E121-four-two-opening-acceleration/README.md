@@ -50,9 +50,16 @@ horizontal states and jump status, keep the furthest east X. This
 dominance applies only to the translation-invariant horizontal
 calculation. It excludes enemy, wall and geometry interactions.
 
-The ceiling is 50,000 retained states and 30 million evaluated
-transitions. Keep the fastest retained history for each launch
-time with a surviving lead at the speed-cap gate. If a model result leads the actual route, sample
+The first calculation exceeded the 50,000-state ceiling before
+producing an endpoint. Keep the ceilings of 50,000 states and
+30 million evaluated transitions. Remove a branch only when
+it cannot match the actual X at 6636 even with a free reset of
+negative speed to zero, two raw speed units per update, and
+caps of 24 during the initial fall and 40 afterward. Those
+choices give an upper bound on ordinary forward progress in
+the verified horizontal model. Intermediate maxima refer to
+the retained set. Keep the fastest retained history for each
+launch time with a surviving lead. If a model result leads the actual route, sample
 the strongest controller schedules in the original game and
 check whether the lead survives the first gap and first offset
 clip. A short-lived gain that is lost by the cap is only a local

@@ -96,9 +96,21 @@ def advance(state, arguments):
     return step(state, *arguments)
 
 
+@lru_cache(maxsize=None)
+def remaining_motion(frame, raw_speed):
+    speed = max(raw_speed, 0)
+    motion = 0
+    for following in range(frame + 1, END + 1):
+        cap = 24 if following <= FLOOR else 40
+        speed = min(cap, speed + 2)
+        motion += speed
+    return motion
+
+
 def search(ram):
     nodes = {(ram_state(ram[FIRST]), False): (position(ram[FIRST]), None, b"")}
-    history, transitions = [], 0
+    target = position(ram[END])
+    history, transitions, discarded = [], 0, 0
     for f in range(FIRST + 1, END + 1):
         candidates = {}
         for (current, jumped), (x, launch, masks) in nodes.items():
@@ -108,10 +120,13 @@ def search(ram):
                 transitions += 1
                 key = (after, jumped or jump)
                 dx = x + after[0]
+                if dx + remaining_motion(f, after[0]) < target:
+                    discarded += 1
+                    continue
                 saved = candidates.get(key)
                 if saved is None or saved[0] < dx:
                     candidates[key] = (dx, f if jump else launch, masks + bytes((raw,)))
-        assert len(candidates) <= MAX_STATES and transitions <= MAX_STEPS
+        assert len(candidates) <= MAX_STATES and transitions <= MAX_STEPS, (f, len(candidates), transitions)
         nodes = candidates
         (state, _), (best, launch, _) = max(nodes.items(), key=lambda item: item[1][0])
         observed = position(ram[f])
@@ -121,9 +136,9 @@ def search(ram):
     ranked = sorted(nodes.values(), key=lambda entry: entry[0], reverse=True)
     leaders = {}
     for x, launch, pads in ranked:
-        if x > position(ram[END]):
+        if x > target:
             leaders.setdefault(launch, dict(launch=launch, x=x / 16, inputs=[mask(b) for b in pads]))
-    return dict(transitions=transitions, frames=history, lead_paths=list(leaders.values()))
+    return dict(transitions=transitions, discarded=discarded, frames=history, lead_paths=list(leaders.values()))
 
 
 def main():
