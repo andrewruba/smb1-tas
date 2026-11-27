@@ -62,3 +62,40 @@ python3 experiments/E103-one-one-bonus-shelf/scout.py
 Keep trial dumps under ignored `local/experiments/E103/`. All input
 edits are controller 1 rows. Both-port history before the branch,
 controller 2, and existing reset commands are preserved.
+
+## Continue four distinct shelf landings
+
+The first 945 changed inputs produce 528 measured shelf landings,
+11 of them on 706. The furthest early contact is X57.75 with
+raw/cache 24 and force 32. This is 2.125 pixels behind R000's
+still-airborne position on 706. Another contact lands on 707 at
+R000's X61.375 with different force. Two other 707 contacts retain
+left or simultaneous horizontal directions as facing at raw speed 24.
+The stored facing can change the acceleration on the first
+Right+B update. The later running launches do reach the shelf in
+some histories, but the tested right steering loses speed against
+its side. None holds a competitive combination of X, speed and time.
+
+From these four defined shelf states, omit the middle jump or launch
+three or four updates after the first landing, holding A for one or
+two updates. For a middle jump either keep Right+B or replace the
+preceding update with Left. Use Right+B on the rest of the shelf
+until frame 750, with or without a fresh final jump on 732–735
+held one or two updates. The option to omit that jump tests a
+straight run-off. Starting on frame 751 use neutral, the original
+Left brake beginning on 752, or a shorter Left brake from 756
+through 763. Keep neutral from 765 through the end of these trials.
+
+Rerun all four input prefixes from the tested initial state and
+validate the exact first shelf states. The 972 fixed continuations
+and separate R000 baseline share a branch after 655 and a horizon
+of 780, at most 122,405 native updates. Observe the shelf clearance
+state on 753, an eligible floor on 765, and any engine-2 side-pipe
+entry. A pipe entry by 765 earns a separately defined surface and
+flagpole continuation. Independently replay at least the best
+early shelf and the best actual entrance in pinned FCEUX.
+
+```sh
+python3 experiments/E103-one-one-bonus-shelf/continue_shelf.py --check
+python3 experiments/E103-one-one-bonus-shelf/continue_shelf.py
+```

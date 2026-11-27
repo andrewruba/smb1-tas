@@ -75,13 +75,25 @@ def plan():
     ], ((688, 690), (699, END)))
 
 
-def run(name, movie, job):
+def check(job):
+    assert sha256(MOVIE.read_bytes()).hexdigest() == MOVIE_SHA256
+    with TemporaryDirectory() as temporary:
+        path = Path(temporary) / "inputs.json"
+        path.write_text(json.dumps(job, indent=2) + "\n")
+        subprocess.run([
+            sys.executable, "scripts/try_inputs_v2.py", "--movie", str(MOVIE),
+            "--config", str(path), "--check",
+        ], cwd=ROOT, check=True)
+
+
+def run(name, job):
+    assert sha256(MOVIE.read_bytes()).hexdigest() == MOVIE_SHA256
     OUT.mkdir(parents=True, exist_ok=True)
     path = OUT / f"{name}.json"
     with path.open("x") as stream:
         stream.write(json.dumps(job, indent=2) + "\n")
     subprocess.run([
-        sys.executable, "scripts/try_inputs_v2.py", "--movie", str(movie),
+        sys.executable, "scripts/try_inputs_v2.py", "--movie", str(MOVIE),
         "--config", str(path), "--out", str(OUT / f"{name}-001"), "--timeout", "240",
     ], cwd=ROOT, check=True)
 
@@ -90,18 +102,11 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
-    assert sha256(MOVIE.read_bytes()).hexdigest() == MOVIE_SHA256
     job = plan()
     if args.check:
-        with TemporaryDirectory() as temporary:
-            path = Path(temporary) / "scout.json"
-            path.write_text(json.dumps(job, indent=2) + "\n")
-            subprocess.run([
-                sys.executable, "scripts/try_inputs_v2.py", "--movie", str(MOVIE),
-                "--config", str(path), "--check",
-            ], cwd=ROOT, check=True)
+        check(job)
     else:
-        run("scout", MOVIE, job)
+        run("scout", job)
 
 
 if __name__ == "__main__":
