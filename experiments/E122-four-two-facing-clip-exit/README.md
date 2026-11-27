@@ -170,6 +170,32 @@ same 7161 entry deadline. Keep the per-phase search and native
 replay limits above. Check any modeled landing and pipe entry
 in original-start playback.
 
+The first landing screen reached its state ceiling. Prune a
+state when even full speed cannot reach the mouth integer
+before the last eligible Down. A zero-scroll entry must already
+occupy that integer on the preceding update.
+
 ```sh
 python3 experiments/E122-four-two-facing-clip-exit/phase.py --landing
+```
+
+### Carry the 7161 entry to World 8
+
+The landing screen found four force phases that replay through
+the same earlier source entry. Use the [zero-coast entry](candidates/source-pipe-7161.fm2)
+from the native 7161 latch and 7236 playable room. Beginning
+on the next update, copy E118's capped-fall roof route one
+update earlier through 7714. Continue with the original R000
+controller 1 rows on 7715 onward. Keep the source movie's
+commands and controller 2 throughout. This fixed composition
+tests the expected 7711 World 8 entry. Trace the source descent,
+the actual World 8 latch, and the first playable 8-1 update
+in pinned FCEUX from power-on.
+
+```sh
+python3 experiments/E122-four-two-facing-clip-exit/return_route.py local/experiments/E122/retimed-roof.fm2
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie local/experiments/E122/retimed-roof.fm2 \
+  --out local/experiments/E122/fceux-retimed-roof-001 --start 7150 --end 7940
 ```

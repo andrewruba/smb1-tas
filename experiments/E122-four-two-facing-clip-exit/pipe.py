@@ -56,13 +56,14 @@ def model(ram, trace_sha, *, branch=BRANCH):
                 scroll = max(0, moved // 16 - xpos // 16)
                 next_camera = camera_x + scroll
                 transitions += 1
-                if next_camera > 1216 or moved + 40 * (LAST_DOWN - frame) < FIRST_MOUTH * 16:
+                if next_camera > 1216:
                     continue
                 if down and FIRST_MOUTH <= moved // 16 <= LAST_MOUTH:
                     if scroll == 0:
                         hits.setdefault((after, moved, next_camera), pads + bytes((raw,)))
                     continue
-                if frame < LAST_DOWN:
+                # A zero-scroll Down must already be at the mouth on the previous frame.
+                if frame < LAST_DOWN and moved + 40 * (LAST_DOWN - 1 - frame) >= FIRST_MOUTH * 16:
                     continuation.setdefault((after, moved, next_camera), pads + bytes((raw,)))
         assert len(continuation) <= 150_000 and transitions <= 5_000_000, (frame, len(continuation), transitions)
         nodes = continuation
