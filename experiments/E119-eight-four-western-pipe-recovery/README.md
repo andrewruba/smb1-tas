@@ -69,3 +69,52 @@ done
 ```
 
 Exhaustive observations stay under `local/experiments/E119/`.
+
+## Verified result
+
+All six batches completed 4,704 configured histories, including
+two that duplicate their respective parents, and six restore
+comparisons. There were 232 configured latches on 16184 and 338
+on 16185. No changed latch occurs on 16183 or earlier.
+
+The [fast early landing](candidates/fast-early-support.fm2) uses
+A alone on 16164, neutral on 16165, then Right through 16174.
+On 16169 it is at X2418.9375/Y72 with raw speed 6 and force
+216, just west of the obstructing side probe. It clears that
+row on 16170 and lands on 16173 at X2421.5625/Y64 with raw
+speed 13. This is one pixel farther east and four raw speed
+units faster than the best E112 landing on the same frame.
+Its inherited tail has effective Down at X2433.5 on 16183,
+enters the pipe on 16185 and reaches fish-room control on 16355.
+
+The [closest Down attempt](candidates/closest-down.fm2) uses
+the same early steering with a two-update A hold and the lip252
+prefix. It has X2434.1875 and raw speed 27 before Down. The
+input reduces raw speed to 26 and moves Mario to X2435.8125,
+3/16 pixel short of the entrance and 1/8 pixel behind E017.
+It enters on 16184 and begins playable fish-room control on
+16354, matching R000.
+
+The flat-ground model agrees with 13,915 observed updates. It
+screens 2,501 distinct measured flat starts. Fifty-five passed
+the generous position cut, and none reached X2436 across 6,920
+modeled updates with Down as the final input. A separate full
+flat-tail calculation from the verified 16173 landing reaches
+at most X2434.9375. The model covers ordinary flat ground and
+the declared input choices. A different collision, footing or
+arrival state is outside its scope.
+
+Pinned FCEUX replayed both selected movies from power-on through
+16355 and matches all 26 overlapping native RAM snapshots. No
+earlier fish room or displayed finish was measured. See the
+[evidence](evidence.json) and [catalog script](catalog.py).
+
+```sh
+for label in fast-early-support closest-down; do
+  QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+    python3 experiments/E105-eight-four-nearer-fish/verify.py \
+    --movie "experiments/E119-eight-four-western-pipe-recovery/candidates/$label.fm2" \
+    --out "local/experiments/E119/fceux-$label-001" --start 16163 --end 16355
+done
+python3 experiments/E119-eight-four-western-pipe-recovery/catalog.py
+```

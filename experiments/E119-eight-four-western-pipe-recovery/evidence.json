@@ -1,0 +1,692 @@
+{
+  "batches": {
+    "west48": {
+      "manifest_sha256": "94368ceb49dd008f0741d3cdc7f975dada0b7f038e68c3a8c89c7de2822c86cd",
+      "source": {
+        "commit": "ca6f490ac2f2f826454713a34b66b7ce03067685",
+        "dirty": false
+      },
+      "hashes": {
+        "movie": "e63d3014051e431cdfbd440c84eab9494eef0544f0d4cc259e9b26fe8443045e",
+        "config": "2e28c879d17884ecb293edbcf5c810bfbe002b4c1c22e0cbc5ea59bc3bef48e3",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+        "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+        "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+      },
+      "counters": {
+        "episodes": 673,
+        "control_replays": 1,
+        "emulated_frames": 31665,
+        "comparison_frames": 23
+      },
+      "movies": 673,
+      "trace_sha256": "ffac5fccb9e9ad7fb1c77c467beabebf6ba5bf8ac61fecc4d2c9e255044e0431",
+      "changed_milestones": {
+        "effective-down/16183": 341,
+        "pipe-entry/16184": 20,
+        "pipe-entry/16185": 42,
+        "pipe-top/16173": 32,
+        "pipe-top/16174": 56,
+        "pipe-top/16175": 32,
+        "pipe-top/16176": 17,
+        "pipe-top/16177": 12,
+        "pipe-top/16178": 93,
+        "pipe-top/16179": 3,
+        "pipe-top/16182": 192
+      },
+      "best": {
+        "pipe-top": {
+          "seed": "west48",
+          "trial": "h1-0011-down",
+          "frame": 16173,
+          "x": 2421.5625,
+          "y": 64,
+          "raw_x": 13,
+          "force": 88,
+          "player_state": 0,
+          "collision": 255,
+          "down": 0,
+          "engine": 8,
+          "destination": 101,
+          "entrance": 12
+        },
+        "effective-down": {
+          "seed": "west48",
+          "trial": "h2-0011-down",
+          "frame": 16183,
+          "x": 2434.8125,
+          "y": 64,
+          "raw_x": 26,
+          "force": 16,
+          "player_state": 0,
+          "collision": 255,
+          "down": 4,
+          "engine": 8,
+          "destination": 101,
+          "entrance": 12
+        }
+      },
+      "early_entries": [],
+      "checked_ground_steps": 1940
+    },
+    "west72": {
+      "manifest_sha256": "c0176dc2bf167037e5b11901224acc597703d8f4e8d050272f99a0e41dab6436",
+      "source": {
+        "commit": "ca6f490ac2f2f826454713a34b66b7ce03067685",
+        "dirty": false
+      },
+      "hashes": {
+        "movie": "c9c627a1edfa72bb14dd17f86108fb76131524c54a5ca90e53967447316c6734",
+        "config": "2e28c879d17884ecb293edbcf5c810bfbe002b4c1c22e0cbc5ea59bc3bef48e3",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+        "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+        "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+      },
+      "counters": {
+        "episodes": 673,
+        "control_replays": 1,
+        "emulated_frames": 31665,
+        "comparison_frames": 23
+      },
+      "movies": 672,
+      "trace_sha256": "e55d696f04524464e43966f02a1e108572727f2b15e424d31f66b8d87a6777cd",
+      "changed_milestones": {
+        "effective-down/16183": 339,
+        "pipe-entry/16184": 32,
+        "pipe-entry/16185": 40,
+        "pipe-top/16173": 30,
+        "pipe-top/16174": 58,
+        "pipe-top/16175": 30,
+        "pipe-top/16176": 17,
+        "pipe-top/16177": 12,
+        "pipe-top/16178": 95,
+        "pipe-top/16179": 1,
+        "pipe-top/16182": 192
+      },
+      "best": {
+        "pipe-top": {
+          "seed": "west72",
+          "trial": "h1-0111-down",
+          "frame": 16173,
+          "x": 2421.5625,
+          "y": 64,
+          "raw_x": 13,
+          "force": 72,
+          "player_state": 0,
+          "collision": 255,
+          "down": 0,
+          "engine": 8,
+          "destination": 101,
+          "entrance": 12
+        },
+        "effective-down": {
+          "seed": "west72",
+          "trial": "h2-0011-down",
+          "frame": 16183,
+          "x": 2434.9375,
+          "y": 64,
+          "raw_x": 26,
+          "force": 40,
+          "player_state": 0,
+          "collision": 255,
+          "down": 4,
+          "engine": 8,
+          "destination": 101,
+          "entrance": 12
+        }
+      },
+      "early_entries": [],
+      "checked_ground_steps": 1933
+    },
+    "west160": {
+      "manifest_sha256": "315693d13b34dd12cf8bdcc2bf9132b944d999035821cd03e32d057bdea666da",
+      "source": {
+        "commit": "ca6f490ac2f2f826454713a34b66b7ce03067685",
+        "dirty": false
+      },
+      "hashes": {
+        "movie": "52dccb2b1b9ddd4be99dc97e75bdd26ef0aa84590d2063300649c726b7f082ec",
+        "config": "2e28c879d17884ecb293edbcf5c810bfbe002b4c1c22e0cbc5ea59bc3bef48e3",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+        "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+        "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+      },
+      "counters": {
+        "episodes": 673,
+        "control_replays": 1,
+        "emulated_frames": 31665,
+        "comparison_frames": 23
+      },
+      "movies": 673,
+      "trace_sha256": "88291a2ba38d9c7226b544a183c094a93cee2b3b73928c07db0cfb83e1fa084e",
+      "changed_milestones": {
+        "effective-down/16183": 349,
+        "pipe-entry/16184": 48,
+        "pipe-entry/16185": 52,
+        "pipe-top/16173": 20,
+        "pipe-top/16174": 66,
+        "pipe-top/16175": 54,
+        "pipe-top/16176": 15,
+        "pipe-top/16177": 2,
+        "pipe-top/16178": 96,
+        "pipe-top/16182": 192
+      },
+      "best": {
+        "pipe-top": {
+          "seed": "west160",
+          "trial": "h1-0010-down",
+          "frame": 16173,
+          "x": 2421.125,
+          "y": 64,
+          "raw_x": 12,
+          "force": 40,
+          "player_state": 0,
+          "collision": 255,
+          "down": 0,
+          "engine": 8,
+          "destination": 101,
+          "entrance": 12
+        },
+        "effective-down": {
+          "seed": "west160",
+          "trial": "h2-0011-down",
+          "frame": 16183,
+          "x": 2435.4375,
+          "y": 64,
+          "raw_x": 26,
+          "force": 128,
+          "player_state": 0,
+          "collision": 255,
+          "down": 4,
+          "engine": 8,
+          "destination": 101,
+          "entrance": 12
+        }
+      },
+      "early_entries": [],
+      "checked_ground_steps": 2015
+    },
+    "lip248": {
+      "manifest_sha256": "d205e085aebe1958ec1d4b8ec8fa00e906f974e7fa49195f7ad94e43f2227a72",
+      "source": {
+        "commit": "ca6f490ac2f2f826454713a34b66b7ce03067685",
+        "dirty": false
+      },
+      "hashes": {
+        "movie": "00cb603559bdc20e3384146f221268b7c593a2481bf7d4edf7586a8104828b68",
+        "config": "cb5050239beaa41df0cab41f1ad4f30032efbf5291c8e2fbd6268b54afaf1dac",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+        "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+        "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+      },
+      "counters": {
+        "episodes": 897,
+        "control_replays": 1,
+        "emulated_frames": 36817,
+        "comparison_frames": 23
+      },
+      "movies": 897,
+      "trace_sha256": "74e072963f08a3798dc690897f7daa745444741fb42132c5ddb7b8f3b5d87543",
+      "changed_milestones": {
+        "clean-16168/16168": 14,
+        "effective-down/16183": 468,
+        "pipe-entry/16184": 48,
+        "pipe-entry/16185": 72,
+        "pipe-top/16173": 30,
+        "pipe-top/16174": 104,
+        "pipe-top/16175": 46,
+        "pipe-top/16176": 24,
+        "pipe-top/16177": 8,
+        "pipe-top/16178": 128,
+        "pipe-top/16182": 256
+      },
+      "best": {
+        "pipe-top": {
+          "seed": "lip248",
+          "trial": "h1-0010-down",
+          "frame": 16173,
+          "x": 2421.3125,
+          "y": 64,
+          "raw_x": 12,
+          "force": 128,
+          "player_state": 0,
+          "collision": 255,
+          "down": 0,
+          "engine": 8,
+          "destination": 101,
+          "entrance": 12
+        },
+        "effective-down": {
+          "seed": "lip248",
+          "trial": "h2-0011-down",
+          "frame": 16183,
+          "x": 2435.8125,
+          "y": 64,
+          "raw_x": 26,
+          "force": 216,
+          "player_state": 0,
+          "collision": 255,
+          "down": 4,
+          "engine": 8,
+          "destination": 101,
+          "entrance": 12
+        },
+        "clean-16168": {
+          "seed": "lip248",
+          "trial": "h2-0011-down",
+          "frame": 16168,
+          "x": 2418.8125,
+          "y": 73,
+          "raw_x": 6,
+          "force": 0,
+          "player_state": 1,
+          "collision": 255,
+          "down": 0,
+          "engine": 8,
+          "destination": 101,
+          "entrance": 12
+        }
+      },
+      "early_entries": [],
+      "checked_ground_steps": 2716
+    },
+    "lip252": {
+      "manifest_sha256": "8686b3aedfc6afa24db63fa55d62ceaf591b5b83db3ad8a9366b151bfa779dae",
+      "source": {
+        "commit": "ca6f490ac2f2f826454713a34b66b7ce03067685",
+        "dirty": false
+      },
+      "hashes": {
+        "movie": "b096bb331bf65cbd7529076372d77d97d655bd1feb141b30a05130493f30862f",
+        "config": "cb5050239beaa41df0cab41f1ad4f30032efbf5291c8e2fbd6268b54afaf1dac",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+        "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+        "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+      },
+      "counters": {
+        "episodes": 897,
+        "control_replays": 1,
+        "emulated_frames": 36817,
+        "comparison_frames": 23
+      },
+      "movies": 896,
+      "trace_sha256": "ce7668fecf104bce3f5ba4976547fb947743dbe5bdd6dc58e703b54a3741e01e",
+      "changed_milestones": {
+        "clean-16168/16168": 14,
+        "effective-down/16183": 468,
+        "pipe-entry/16184": 48,
+        "pipe-entry/16185": 72,
+        "pipe-top/16173": 30,
+        "pipe-top/16174": 104,
+        "pipe-top/16175": 46,
+        "pipe-top/16176": 24,
+        "pipe-top/16177": 8,
+        "pipe-top/16178": 128,
+        "pipe-top/16182": 256
+      },
+      "best": {
+        "pipe-top": {
+          "seed": "lip252",
+          "trial": "h1-0010-down",
+          "frame": 16173,
+          "x": 2421.3125,
+          "y": 64,
+          "raw_x": 12,
+          "force": 132,
+          "player_state": 0,
+          "collision": 255,
+          "down": 0,
+          "engine": 8,
+          "destination": 101,
+          "entrance": 12
+        },
+        "effective-down": {
+          "seed": "lip252",
+          "trial": "h2-0011-down",
+          "frame": 16183,
+          "x": 2435.8125,
+          "y": 64,
+          "raw_x": 26,
+          "force": 220,
+          "player_state": 0,
+          "collision": 255,
+          "down": 4,
+          "engine": 8,
+          "destination": 101,
+          "entrance": 12
+        },
+        "clean-16168": {
+          "seed": "lip252",
+          "trial": "h2-0011-down",
+          "frame": 16168,
+          "x": 2418.8125,
+          "y": 73,
+          "raw_x": 6,
+          "force": 4,
+          "player_state": 1,
+          "collision": 255,
+          "down": 0,
+          "engine": 8,
+          "destination": 101,
+          "entrance": 12
+        }
+      },
+      "early_entries": [],
+      "checked_ground_steps": 2725
+    },
+    "inner104": {
+      "manifest_sha256": "2c7b7da636a64344b17873bc04a4e862b6e68b38053ed9eb5aca6f2a462d867c",
+      "source": {
+        "commit": "ca6f490ac2f2f826454713a34b66b7ce03067685",
+        "dirty": false
+      },
+      "hashes": {
+        "movie": "285fe175eb59c9a1f1fc3b23a1007ff16232ebfb2c920561090739ea4c737521",
+        "config": "cb5050239beaa41df0cab41f1ad4f30032efbf5291c8e2fbd6268b54afaf1dac",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+        "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+        "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+      },
+      "counters": {
+        "episodes": 897,
+        "control_replays": 1,
+        "emulated_frames": 36817,
+        "comparison_frames": 23
+      },
+      "movies": 897,
+      "trace_sha256": "25ae2a73da671b001f06c6c9ca342c8512fe4af55cd1f6575b59b0a5ac711735",
+      "changed_milestones": {
+        "effective-down/16183": 456,
+        "pipe-entry/16184": 36,
+        "pipe-entry/16185": 60,
+        "pipe-top/16173": 18,
+        "pipe-top/16174": 80,
+        "pipe-top/16175": 76,
+        "pipe-top/16176": 26,
+        "pipe-top/16178": 128,
+        "pipe-top/16182": 256
+      },
+      "best": {
+        "pipe-top": {
+          "seed": "inner104",
+          "trial": "h1-0010-down",
+          "frame": 16173,
+          "x": 2421.125,
+          "y": 64,
+          "raw_x": 11,
+          "force": 240,
+          "player_state": 0,
+          "collision": 255,
+          "down": 0,
+          "engine": 8,
+          "destination": 101,
+          "entrance": 12
+        },
+        "effective-down": {
+          "seed": "inner104",
+          "trial": "h2-0011-down",
+          "frame": 16183,
+          "x": 2435.25,
+          "y": 64,
+          "raw_x": 26,
+          "force": 72,
+          "player_state": 0,
+          "collision": 255,
+          "down": 4,
+          "engine": 8,
+          "destination": 101,
+          "entrance": 12
+        }
+      },
+      "early_entries": [],
+      "checked_ground_steps": 2586
+    }
+  },
+  "distinct_flat_starts": 2501,
+  "best_optimistic_x": 2436.9375,
+  "model_starts": 55,
+  "model_updates": 6920,
+  "mouth_x": 2436.0,
+  "model_leaders": [],
+  "best_tail_from_verified_early_support": {
+    "ground_frame": 16173,
+    "maximum_x": 2434.9375,
+    "pads": [
+      "RL......",
+      "RL......",
+      "RL......",
+      "RL......",
+      "RL......",
+      "RL......",
+      "RL......",
+      "R.....B.",
+      "R.......",
+      "..D....."
+    ],
+    "model_updates": 151996
+  },
+  "replays": {
+    "fast-early-support": {
+      "hashes": {
+        "movie": "c08ffa899a99a1e5c0dc7d1b096ab83dc13c42d68d88b975b4c5884017d376b2",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+        "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+      },
+      "trace_sha256": "8aad6870fdb90da96079c8129f48247ee2c8d9455a1325a9a4fbf052b43f313f",
+      "matching_ram_frames": 13,
+      "pipe_entry": 16185,
+      "fish_room_ready": 16355,
+      "checkpoints": [
+        {
+          "seed": "west48",
+          "trial": "h1-0011-down",
+          "frame": 16168,
+          "x": 2418.5625,
+          "y": 75,
+          "raw_x": 5,
+          "force": 56,
+          "player_state": 1,
+          "collision": 255,
+          "down": 0,
+          "engine": 8,
+          "destination": 101,
+          "entrance": 12
+        },
+        {
+          "seed": "west48",
+          "trial": "h1-0011-down",
+          "frame": 16169,
+          "x": 2418.9375,
+          "y": 72,
+          "raw_x": 6,
+          "force": 216,
+          "player_state": 1,
+          "collision": 255,
+          "down": 0,
+          "engine": 8,
+          "destination": 101,
+          "entrance": 12
+        },
+        {
+          "seed": "west48",
+          "trial": "h1-0011-down",
+          "frame": 16173,
+          "x": 2421.5625,
+          "y": 64,
+          "raw_x": 13,
+          "force": 88,
+          "player_state": 0,
+          "collision": 255,
+          "down": 0,
+          "engine": 8,
+          "destination": 101,
+          "entrance": 12
+        },
+        {
+          "seed": "west48",
+          "trial": "h1-0011-down",
+          "frame": 16174,
+          "x": 2422.4375,
+          "y": 64,
+          "raw_x": 14,
+          "force": 248,
+          "player_state": 0,
+          "collision": 255,
+          "down": 0,
+          "engine": 8,
+          "destination": 101,
+          "entrance": 12
+        },
+        {
+          "seed": "west48",
+          "trial": "h1-0011-down",
+          "frame": 16182,
+          "x": 2432.0625,
+          "y": 64,
+          "raw_x": 23,
+          "force": 224,
+          "player_state": 0,
+          "collision": 255,
+          "down": 0,
+          "engine": 8,
+          "destination": 101,
+          "entrance": 12
+        },
+        {
+          "seed": "west48",
+          "trial": "h1-0011-down",
+          "frame": 16183,
+          "x": 2433.5,
+          "y": 64,
+          "raw_x": 23,
+          "force": 72,
+          "player_state": 0,
+          "collision": 255,
+          "down": 4,
+          "engine": 8,
+          "destination": 101,
+          "entrance": 12
+        }
+      ]
+    },
+    "closest-down": {
+      "hashes": {
+        "movie": "b096bb331bf65cbd7529076372d77d97d655bd1feb141b30a05130493f30862f",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+        "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+      },
+      "trace_sha256": "1758e5b8d63bb060a3c0c9aed993bc821223cdb32402ec20fbe59b005787d598",
+      "matching_ram_frames": 13,
+      "pipe_entry": 16184,
+      "fish_room_ready": 16354,
+      "checkpoints": [
+        {
+          "seed": "lip252",
+          "trial": "h2-0011-down",
+          "frame": 16168,
+          "x": 2418.8125,
+          "y": 73,
+          "raw_x": 6,
+          "force": 4,
+          "player_state": 1,
+          "collision": 255,
+          "down": 0,
+          "engine": 8,
+          "destination": 101,
+          "entrance": 12
+        },
+        {
+          "seed": "lip252",
+          "trial": "h2-0011-down",
+          "frame": 16169,
+          "x": 2419.25,
+          "y": 70,
+          "raw_x": 7,
+          "force": 164,
+          "player_state": 1,
+          "collision": 255,
+          "down": 0,
+          "engine": 8,
+          "destination": 101,
+          "entrance": 12
+        },
+        {
+          "seed": "lip252",
+          "trial": "h2-0011-down",
+          "frame": 16173,
+          "x": 2422.0625,
+          "y": 64,
+          "raw_x": 14,
+          "force": 36,
+          "player_state": 1,
+          "collision": 255,
+          "down": 0,
+          "engine": 8,
+          "destination": 101,
+          "entrance": 12
+        },
+        {
+          "seed": "lip252",
+          "trial": "h2-0011-down",
+          "frame": 16174,
+          "x": 2423.0,
+          "y": 64,
+          "raw_x": 15,
+          "force": 196,
+          "player_state": 0,
+          "collision": 255,
+          "down": 0,
+          "engine": 8,
+          "destination": 101,
+          "entrance": 12
+        },
+        {
+          "seed": "lip252",
+          "trial": "h2-0011-down",
+          "frame": 16182,
+          "x": 2434.1875,
+          "y": 64,
+          "raw_x": 27,
+          "force": 116,
+          "player_state": 0,
+          "collision": 255,
+          "down": 0,
+          "engine": 8,
+          "destination": 101,
+          "entrance": 12
+        },
+        {
+          "seed": "lip252",
+          "trial": "h2-0011-down",
+          "frame": 16183,
+          "x": 2435.8125,
+          "y": 64,
+          "raw_x": 26,
+          "force": 220,
+          "player_state": 0,
+          "collision": 255,
+          "down": 4,
+          "engine": 8,
+          "destination": 101,
+          "entrance": 12
+        }
+      ]
+    }
+  }
+}
