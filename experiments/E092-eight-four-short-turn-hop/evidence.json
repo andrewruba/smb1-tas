@@ -1,0 +1,334 @@
+{
+  "pivots": {
+    "e066": {
+      "commit": "bf6357ae347d7f627bcbc4529db56d9c0deadaac",
+      "changed_histories": 528,
+      "counts": {
+        "episodes": 529,
+        "control_replays": 1,
+        "emulated_frames": 38752,
+        "comparison_frames": 42
+      },
+      "observations_sha256": {
+        "runner.log": "1df26847115d71290f3e04b48e0080ee26f6665af89f4a51b5a67c2a23fbd1bf",
+        "complete.txt": "381ae62666b2d09433c0b631e245a0fce4680205cb751c6aa29da7c486515e32",
+        "trace.csv": "961c9ebba401cd7c3a5439ecc8046610c796b765fe91ece4f2a5ff0df1dfa38d",
+        "milestones-raw.csv": "27d20e91231bb746904c18b01d4952173d5030fc38c27ef219745a731f7ff002",
+        "episodes.csv": "d864ef18edec820ef72ab1fd0b865e382a7c448a3cdc77a2ed213d73ae4656e9",
+        "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+        "job.lua": "8646457aa18e5ac2b9be2c6f04da65e1dce38722afcbf9bd4c15ebcf0745e280",
+        "milestones.csv": "772669c5ebe26bb6c41ec32977a7e5bab88d4a319a9e2c6c5fb2a3d8dfa98b03"
+      },
+      "milestones_by_frame": {
+        "left_floor@16511": 36,
+        "left_floor@16512": 32,
+        "left_floor@16513": 65,
+        "left_floor@16514": 48,
+        "left_floor@16515": 36,
+        "left_floor@16528": 1,
+        "left_floor@16529": 2,
+        "left_floor@16530": 18,
+        "left_floor@16531": 31,
+        "left_floor@16532": 37,
+        "left_floor@16533": 53,
+        "left_floor@16534": 57,
+        "running_floor@16533": 8,
+        "running_floor@16534": 21,
+        "water_loaded@16506": 60,
+        "water_loaded@16507": 177,
+        "water_loaded@16508": 140,
+        "water_loaded@16509": 60,
+        "water_loaded@16510": 92
+      }
+    },
+    "e039": {
+      "commit": "bf6357ae347d7f627bcbc4529db56d9c0deadaac",
+      "changed_histories": 176,
+      "counts": {
+        "episodes": 177,
+        "control_replays": 1,
+        "emulated_frames": 23968,
+        "comparison_frames": 42
+      },
+      "observations_sha256": {
+        "runner.log": "2bd99ded80aa2808055f26a18ee9551db36b5de7f2e6f966632c03f3070d80bf",
+        "complete.txt": "8784929dc05b1abe63086279661525fcd4d2c89a04f7645d346be323ef4cdd2f",
+        "trace.csv": "afb2fba3be262c9581beb6005d0e31f798c6c034293297b85ec081421741ae1f",
+        "milestones-raw.csv": "d61b574c65699a74878491fdc2049525bdcda90972a95c8a8a02683988cf3b2a",
+        "episodes.csv": "143bfdd88cf818d53b3b756f46582ddf82c5da196e33d36ad6f65eef829a72b3",
+        "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+        "job.lua": "d3498083bb78b688c7f9e653abea17f51eeea71a8dca9d3f26563b1cb5ab0875",
+        "milestones.csv": "7a0c2857ec6dc5ae31594636c57995f03147cdb8130cb7b2aa94c42bbd885c43"
+      },
+      "milestones_by_frame": {
+        "left_floor@16512": 5,
+        "left_floor@16526": 3,
+        "left_floor@16527": 7,
+        "left_floor@16528": 9,
+        "left_floor@16529": 12,
+        "left_floor@16530": 19,
+        "left_floor@16531": 21,
+        "left_floor@16532": 22,
+        "left_floor@16533": 24,
+        "left_floor@16534": 19,
+        "running_floor@16533": 12,
+        "running_floor@16534": 32,
+        "water_loaded@16508": 12,
+        "water_loaded@16509": 40,
+        "water_loaded@16510": 44,
+        "water_loaded@16511": 73
+      }
+    }
+  },
+  "returns": {
+    "early": {
+      "commit": "10aba795798e96da84fed705bced8dc5a8b2acf5",
+      "changed_histories": 280,
+      "counts": {
+        "episodes": 281,
+        "control_replays": 1,
+        "emulated_frames": 72650,
+        "comparison_frames": 199
+      },
+      "observations_sha256": {
+        "runner.log": "5db007d72c5c8454c337368a6f360814cf7df1859cac3b8d1d8bf6c72d531906",
+        "complete.txt": "2a55d744a26a1aa8def2895fc40fe279d3e188baf16719fc681411980bb18be0",
+        "trace.csv": "c771be964d82054ee471f490ae731b0cd9a97e361a551ff9e1dff509c25d80f8",
+        "milestones-raw.csv": "043af131f675186eeb143612b5d8d5e54c26412edb4d74543b3afef91cdd1986",
+        "episodes.csv": "71beb1e2677640f0883f578d4ff05aa2b2d18a47ded9388f32b498e8672cf7ca",
+        "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+        "job.lua": "4067712495b02b071354371b171c18df9817325efd892ab191181754c00dc3a6",
+        "milestones.csv": "9734dbb95f2471ab5fec7d8bec96c4094c3a2896f2fd4c59531b447782561c4c"
+      },
+      "milestones_by_frame": {
+        "water_pipe@16555": 6,
+        "water_ready@16725": 6
+      }
+    },
+    "facing-right": {
+      "commit": "10aba795798e96da84fed705bced8dc5a8b2acf5",
+      "changed_histories": 200,
+      "counts": {
+        "episodes": 201,
+        "control_replays": 1,
+        "emulated_frames": 56529,
+        "comparison_frames": 198
+      },
+      "observations_sha256": {
+        "runner.log": "c8a1db63adba8a95d3ebbc77eb038a19a8d8a1d8be16cec8d582ccf8c45a9d8d",
+        "complete.txt": "5b7c7f9bec05cc5d142aefbd9a5ce09bbe639ce8f70f8aa1c9d120b5c17f3a53",
+        "trace.csv": "e49bbd687ff4954a4b1fd2db8f14296bcf8e16aeab2b4c73f68aa16d32bfdbdf",
+        "milestones-raw.csv": "e93e2b9abd6524d66c39d51599530a25d77ae64d455a975994142b39ead03663",
+        "episodes.csv": "b828efaa938a25c2affd86aada406d112c8ba1ae524c5cd1ada57d137d5499d4",
+        "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+        "job.lua": "f79b19264143bed24a5ac32d00e854fd805214ee3b1098a755ab605159e06c9b",
+        "milestones.csv": "9d53e4310c47e47df830084bad11d19ed0d9775544ca388545dc2f208acae681"
+      },
+      "milestones_by_frame": {}
+    },
+    "facing-both": {
+      "commit": "10aba795798e96da84fed705bced8dc5a8b2acf5",
+      "changed_histories": 200,
+      "counts": {
+        "episodes": 201,
+        "control_replays": 1,
+        "emulated_frames": 56529,
+        "comparison_frames": 198
+      },
+      "observations_sha256": {
+        "runner.log": "c8a1db63adba8a95d3ebbc77eb038a19a8d8a1d8be16cec8d582ccf8c45a9d8d",
+        "complete.txt": "5b7c7f9bec05cc5d142aefbd9a5ce09bbe639ce8f70f8aa1c9d120b5c17f3a53",
+        "trace.csv": "03a802f07aefb2416e29193fc8b806a712e767a18d72282b9e832fff2e7d80d2",
+        "milestones-raw.csv": "e93e2b9abd6524d66c39d51599530a25d77ae64d455a975994142b39ead03663",
+        "episodes.csv": "b828efaa938a25c2affd86aada406d112c8ba1ae524c5cd1ada57d137d5499d4",
+        "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+        "job.lua": "25711b93e0b8685747f1968624a9a7eb47bfdf884d35ad7aedb0f4e8e5aac2c2",
+        "milestones.csv": "9d53e4310c47e47df830084bad11d19ed0d9775544ca388545dc2f208acae681"
+      },
+      "milestones_by_frame": {}
+    },
+    "later-brake": {
+      "commit": "10aba795798e96da84fed705bced8dc5a8b2acf5",
+      "changed_histories": 200,
+      "counts": {
+        "episodes": 201,
+        "control_replays": 1,
+        "emulated_frames": 56529,
+        "comparison_frames": 198
+      },
+      "observations_sha256": {
+        "runner.log": "c8a1db63adba8a95d3ebbc77eb038a19a8d8a1d8be16cec8d582ccf8c45a9d8d",
+        "complete.txt": "5b7c7f9bec05cc5d142aefbd9a5ce09bbe639ce8f70f8aa1c9d120b5c17f3a53",
+        "trace.csv": "16b513a5e7a9964d549cee60315359347cd79954996998348042484f77f25197",
+        "milestones-raw.csv": "eeed38513c3ea5a7fc3f0f5d097aaf981dc05d5540a65a559d738f82ec973ea0",
+        "episodes.csv": "b6b925ffa050ec6671008740a3a91ff07944073838142be74b67bb3a1c9173a9",
+        "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+        "job.lua": "f4950db465807ea55bc781993c16aaef304f3b41989342fb5927d21180f7c613",
+        "milestones.csv": "bb23e29b5c41aad942396ea43da07c74c18adc25891fcb4cc47d9c3a930e2538"
+      },
+      "milestones_by_frame": {
+        "water_pipe@16552": 2,
+        "water_pipe@16553": 2,
+        "water_ready@16722": 2,
+        "water_ready@16723": 2
+      }
+    },
+    "e039": {
+      "commit": "10aba795798e96da84fed705bced8dc5a8b2acf5",
+      "changed_histories": 200,
+      "counts": {
+        "episodes": 201,
+        "control_replays": 1,
+        "emulated_frames": 56529,
+        "comparison_frames": 198
+      },
+      "observations_sha256": {
+        "runner.log": "c8a1db63adba8a95d3ebbc77eb038a19a8d8a1d8be16cec8d582ccf8c45a9d8d",
+        "complete.txt": "5b7c7f9bec05cc5d142aefbd9a5ce09bbe639ce8f70f8aa1c9d120b5c17f3a53",
+        "trace.csv": "622188b535bd0f2fdab4d318f50e15ed2de37868c6ff2bd3bed11e280b9372e7",
+        "milestones-raw.csv": "e93e2b9abd6524d66c39d51599530a25d77ae64d455a975994142b39ead03663",
+        "episodes.csv": "9efb34fcb320ad6db2c65a9fb66e0c2e77fcb487d0509d6220bcbfd92b639857",
+        "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+        "job.lua": "39e335db3e10ac8adc3b46107972283625774022f6ab8dec31de53b666114512",
+        "milestones.csv": "9d53e4310c47e47df830084bad11d19ed0d9775544ca388545dc2f208acae681"
+      },
+      "milestones_by_frame": {}
+    }
+  },
+  "fceux_pivot": {
+    "hashes": {
+      "movie": "95284997c3afd86074d98dd2b36b816508b4a2a970925115e0439a93210654f2",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "worker": "5ae9759abb3e9514dc92d15852bdd051a3cee4ff7530536218f73a404d2dd0b5",
+      "driver": "154da662a951b8a51364fcb1d032f2e7f3158b46852963e1dffb73c43b4788ac"
+    },
+    "trace_sha256": "44c70ae5d322792a8031de03c03c0dcd216919f972c52ba669e4dd8975d8f53a",
+    "compared_values": 240,
+    "samples": {
+      "16510": {
+        "x_page": 13,
+        "x": 129,
+        "x_sub": 80,
+        "y": 128,
+        "x_speed": 10,
+        "x_force": 0,
+        "engine": 8,
+        "area_pointer": 2,
+        "entrance_page": 0
+      },
+      "16512": {
+        "x_page": 13,
+        "x": 129,
+        "x_sub": 96,
+        "y": 124,
+        "x_speed": 0,
+        "x_force": 0,
+        "engine": 8,
+        "area_pointer": 2,
+        "entrance_page": 0
+      },
+      "16532": {
+        "x_page": 13,
+        "x": 109,
+        "x_sub": 80,
+        "y": 128,
+        "x_speed": 232,
+        "x_force": 128,
+        "engine": 8,
+        "area_pointer": 2,
+        "entrance_page": 0
+      },
+      "16533": {
+        "x_page": 13,
+        "x": 107,
+        "x_sub": 176,
+        "y": 128,
+        "x_speed": 230,
+        "x_force": 184,
+        "engine": 8,
+        "area_pointer": 2,
+        "entrance_page": 0
+      }
+    }
+  },
+  "fceux_return": {
+    "hashes": {
+      "movie": "eeb037f34bd78af4808a97ce152e4c95ba84b6dfa28ea1615839513f6406b1f0",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "worker": "6d9871aaf122bff46c11a7533e473ab40eb470b2d04f9c08ab6a596bbf0adfc0",
+      "driver": "51d8271b7f94a5de58e4eee326cdee414dafa9850e140dfb92ce66ca5da9bb8d"
+    },
+    "trace_sha256": "1d8ddedefb6513525060bff5961fb6902143e2b824a76f39f272a11103450213",
+    "compared_values": 77,
+    "samples": {
+      "16534": {
+        "x_page": 13,
+        "x": 109,
+        "x_sub": 224,
+        "y": 128,
+        "x_speed": 230,
+        "x_force": 184,
+        "engine": 8,
+        "area_pointer": 2,
+        "entrance_page": 0
+      },
+      "16543": {
+        "x_page": 13,
+        "x": 94,
+        "x_sub": 48,
+        "y": 89,
+        "x_speed": 225,
+        "x_force": 96,
+        "engine": 8,
+        "area_pointer": 2,
+        "entrance_page": 0
+      },
+      "16544": {
+        "x_page": 13,
+        "x": 92,
+        "x_sub": 48,
+        "y": 87,
+        "x_speed": 224,
+        "x_force": 124,
+        "engine": 8,
+        "area_pointer": 2,
+        "entrance_page": 0
+      },
+      "16548": {
+        "x_page": 13,
+        "x": 83,
+        "x_sub": 160,
+        "y": 80,
+        "x_speed": 221,
+        "x_force": 208,
+        "engine": 8,
+        "area_pointer": 2,
+        "entrance_page": 0
+      },
+      "16552": {
+        "x_page": 13,
+        "x": 75,
+        "x_sub": 128,
+        "y": 80,
+        "x_speed": 225,
+        "x_force": 16,
+        "engine": 3,
+        "area_pointer": 2,
+        "entrance_page": 0
+      },
+      "16722": {
+        "x_page": 0,
+        "x": 56,
+        "x_sub": 0,
+        "y": 144,
+        "x_speed": 0,
+        "x_force": 0,
+        "engine": 8,
+        "area_pointer": 2,
+        "entrance_page": 0
+      }
+    }
+  }
+}

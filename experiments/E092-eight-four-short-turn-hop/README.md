@@ -104,3 +104,42 @@ for seed in early facing-right facing-both later-brake e039; do
   python3 experiments/E092-eight-four-short-turn-hop/pipe.py "$seed"
 done
 ```
+
+## Verified turnaround and return
+
+The 1,080 return histories produce ten correct water arrivals. The
+earliest two latch on 16552 and reach playable water on 16722, three
+frames after R000. The [selected return](candidates/return.fm2)
+reaches X3437.875/Y128 with raw −26 on 16534. It jumps on 16535,
+coasts for three updates, and clears to X3420.1875/Y87 on 16544.
+It is grounded at X3411.625 on the 16548 deadline, 6.6875 pixels
+outside the mouth. The three-frame-late return improves on E066's
+seven-frame-late elevated route.
+
+Original-start pinned FCEUX confirms the [earlier pivot](candidates/pivot.fm2)
+and the complete local return. The two replays match all 317 compared
+native fields. The return replay stops after playable water and has
+no displayed-finish measurement. [Compact evidence](evidence.json)
+
+The ordinary return needs an earlier high-speed takeoff or a
+different way past the pipe side. Even granting the full running jump
+from ground Y128 on 16534, the held-A arc takes nine updates to
+reach Y88 on 16542. Clearing the east-side sample needs Y87 or
+higher on screen. A clean crossing starting at X3422 after 16542
+can reach only X3407 by 16548 at full left speed. The right edge of
+the mouth is X3404.9375. The earliest measured loaded running-floor
+state in this short-hop family is on 16533, available for takeoff
+on 16534. This bound covers the ordinary ascent from the right
+floor without a separate wall or platform contact.
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E017-acceleration-physics/physics/trace.py \
+  --movie experiments/E092-eight-four-short-turn-hop/candidates/pivot.fm2 \
+  --out local/experiments/E092/fceux-pivot-001 --start 16490 --end 16534
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 scripts/measure_timing.py \
+  --movie experiments/E092-eight-four-short-turn-hop/candidates/return.fm2 \
+  --out local/experiments/E092/fceux-return-001 --limit 16731
+python3 experiments/E092-eight-four-short-turn-hop/catalog.py
+```
