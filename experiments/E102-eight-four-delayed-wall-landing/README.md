@@ -48,3 +48,26 @@ same rows with the corrected watcher and keep the two archives. The
 experiment still distinguishes the current room by Mario's page 9.
 
 [Selected measurements](results.csv).
+
+The corrected scout finds 72 delayed running-cache supports. In all 72,
+Mario is still airborne on 16163 and grounds at Y96 on 16164. There are
+24 distinct combinations of X, force, cache, facing and collision fields.
+Actual speed is zero and cached speed ranges from 33 to 36. The earliest
+pose starts at X2419.1875 and the deepest reaches X2420.1875.
+
+### Fresh jump and the pipe latch
+
+Use one original-input representative for each of those 24 measured
+states. Jump on 16165 using A alone or A with Right, Left, or Left+Right.
+Hold A for four, five or six updates, starting continuous Right on
+16166–16169. Follow the usual Left+Right on 16175–16179 and Right+B on
+16180–16182. Try Down alone or Right+Down+B on 16183, then Down alone
+on 16184–16185. Three 768-history batches verify the actual pipe and
+fish-room transitions through 16420. Read before and after the 16183
+update to identify an airborne landing independently of timing.
+
+```sh
+python3 experiments/E102-eight-four-delayed-wall-landing/landing.py 0
+python3 experiments/E102-eight-four-delayed-wall-landing/landing.py 1
+python3 experiments/E102-eight-four-delayed-wall-landing/landing.py 2
+```
