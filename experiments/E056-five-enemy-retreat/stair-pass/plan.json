@@ -1,0 +1,83 @@
+{
+  "id": "E056",
+  "arm": "stair-pass",
+  "kind": "One fixed A-only pass over approaching stair Spiny; no timing candidate",
+  "source": {
+    "path": "experiments/E043-screen-edge-ending/source/mars608-happylee-10180S.fm2",
+    "sha256": "5c0e6031e36509fc0638dfd0ff440162459a49a742441e3cdb9f02f602c3b59a",
+    "input_rows": 24429,
+    "attribution": "Canonical walkathon donor by Mars608 and HappyLee, TASVideos10180S /6972M. Local diagnostic only; not a speed improvement or publication claim.",
+    "provenance": "experiments/E043-screen-edge-ending/source/provenance.json"
+  },
+  "hypothesis": "Early A7776\u20137823 from observed X3372.25/Y112 stop may let approaching oldslot4 walk belowMario. Observe through7900 for live passage and slot3 replacement after its retirement; no affordable castleinventory/ending assumed.",
+  "bounds": {
+    "waits": [
+      512
+    ],
+    "insert_after": 7469,
+    "left_only_frames": [
+      7670,
+      7710
+    ],
+    "frames_each": 7900,
+    "replays": 1,
+    "completed_frames_total": 7900,
+    "trace_windows": [
+      [
+        1,
+        32
+      ],
+      [
+        7300,
+        7900
+      ]
+    ],
+    "snapshots_each": 633,
+    "snapshots_total": 633,
+    "changed_input_histories": 1,
+    "prefix_comparison_end": 7775,
+    "prefix_comparison_snapshots_each": 508,
+    "historical_full_ram_pairs_total": 508,
+    "timeout_seconds": 180,
+    "extra_yields_each": 8,
+    "bootstrap_after_callbacks_each": 2,
+    "right_only_frames": [
+      7711,
+      7730
+    ],
+    "a_only_frames": [
+      7776,
+      7823
+    ]
+  },
+  "movies": [
+    {
+      "wait": 512,
+      "input_rows": 24941,
+      "sha256": "5b3f2eb5c89e19515b1205a6b66ed8b312d1ae32ab1dbe5d2a37782f3c7be537",
+      "resume_original_row7470_at": 7982
+    }
+  ],
+  "references": {
+    "512": {
+      "old_wait": 512,
+      "run": "local/experiments/E056/active-brake-001/run.json",
+      "start": "local/experiments/E056/active-brake-001/start.json",
+      "trace": "local/experiments/E056/active-brake-001/trace.csv"
+    }
+  },
+  "runtime": {
+    "binary": "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+    "binary_sha256": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+    "rom": "roms/Super Mario Bros. (Japan, USA).nes",
+    "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "settings": {
+      "SDL.PAL": 0,
+      "SDL.NewPPU": 0
+    },
+    "callback_basis": "experiments/E048-tied-entry-phase/observer-v2/observe.lua"
+  },
+  "input_policy": "Preserve active-brake movie except replace7776\u20137823 neutral rows withA-only. Complete canonicaldonor/header/P2/commands preserved. No horizontalinputduringjump; no feedback/statewrites/resets.",
+  "measurement_policy": "Same original-start FCEUX7900horizon/633snapshots;508fullRAM sharedprefixpairs through7775. Record firstfailure, original-life oldslot4pass, slot3retirement/replacement and fullenemypositions. Fivecount alone is not castleviability.",
+  "launch_policy": "One root launch from clean committeddefinition with desktopdisplayaccess, fresh local/experiments/E056/stair-pass-001. No automatic retry or adaptive continuation. Subsequent input histories need a separate definition."
+}

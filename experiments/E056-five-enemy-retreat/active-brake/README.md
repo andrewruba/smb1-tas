@@ -30,5 +30,8 @@ python3 experiments/E056-five-enemy-retreat/active-brake/observe.py --check
 python3 experiments/E056-five-enemy-retreat/active-brake/observe.py --wait 512 --out local/experiments/E056/active-brake-001
 ```
 
-Not executed at definition. This is a reachability fixture on a slower donor;
+Completed7900frames,633snapshots and443fullRAMprefixpairs. The predicted stop
+X3372.25/Y112 is observed7740, with all360 changed-path model fields matched.
+Slot2refills7752 atX3329; originalslot4killsMario7793. No castle object loads.
+See evidence.json and check_results.py. This is a reachability fixture on a slower donor;
 R000 remains the timing benchmark. See parent results for the historical failure.
