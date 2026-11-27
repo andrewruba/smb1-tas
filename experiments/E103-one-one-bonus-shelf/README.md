@@ -99,3 +99,34 @@ early shelf and the best actual entrance in pinned FCEUX.
 python3 experiments/E103-one-one-bonus-shelf/continue_shelf.py --check
 python3 experiments/E103-one-one-bonus-shelf/continue_shelf.py
 ```
+
+## Verified result
+
+Both native batches completed and reproduced their controls. The
+continuation batch confirmed all four scout support states exactly.
+None of the changed histories cleared the shelf on 753 or reached the
+bottom at the required height by 765. The 25 changed side-pipe entries
+occur on 767–769, with six on 767. The furthest changed row at or above
+the shelf lip on 753 is X170.125, 2.875 pixels left of the ordinary
+clearance threshold at X173.
+
+Pinned FCEUX 2.8.0 confirmed the early landing and replayed the
+[fastest early-shelf continuation](candidates/early-shelf-side-pipe.fm2)
+from power-on. It reaches X57.75/Y128 on 706, clears the lip at
+X173.25/Y130 on 755, and enters the side pipe at X196.75/Y176 on 767.
+It returns to the surface on 1049, one frame after R000. The inherited
+inputs do not reach playable 1-2 by the observation limit of 2520. The
+first Qt launch of the continuation timed out before it recorded
+frames. The offscreen rerun completed and matched all 210 compared
+native field values. The separate early shelf check matched 588 values.
+The [compact evidence](evidence.json) pins both results.
+
+```sh
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 experiments/E017-acceleration-physics/physics/trace.py --movie local/experiments/E103/scout-001/candidates/l4-c0-a690h9-run.fm2 --out local/experiments/E103/fceux-early-shelf-001 --start 688 --end 723
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy python3 experiments/E017-acceleration-physics/physics/trace.py --movie experiments/E103-one-one-bonus-shelf/candidates/early-shelf-side-pipe.fm2 --out local/experiments/E103/fceux-early-exit-002 --start 688 --end 2520
+python3 experiments/E103-one-one-bonus-shelf/catalog.py
+```
+
+The earlier shelf support is verified. This family yields no earlier
+side-pipe entry, next-level start, or calibrated finish. No record was
+promoted.
