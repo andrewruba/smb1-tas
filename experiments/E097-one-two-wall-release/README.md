@@ -73,3 +73,34 @@ python3 experiments/E097-one-two-wall-release/approach.py
 
 Native observations go to ignored `local/experiments/E097/approach-001/`.
 [Selected measurements](results.csv).
+
+The 688 running histories and controls reach as far as X2828.875 at
+camera X2698 on 3662. Select X2828/Y64 at the same camera and raw speed 40
+as the primary roof approach. It places Mario 0.875 pixel farther west
+for the same scroll, and carries 2 extra camera pixels over R000 with
+Mario 3.0625 pixels farther east. Keep the straight-release state as a
+second launch phase because the floor lip is close to both states.
+
+### Warp-room turn
+
+Branch after 3659 in the selected original-start movies. Try roof jump
+starts 3661–3664 and A holds 1–3, then one Right update and coast. Try
+turn starts 3699–3708. Two forms of the R000 running-cap preparation use
+Right+B for one update, Right for zero or two, and Left+Right immediately
+before the turn. Use Left with no jump or with 1, 3, 5 or 7 updates of A
+at the turn, then hold Left through 3740.
+
+Score warp control 4 with camera X2816 and the first leftward return to
+Y128 with raw speed at least 24. Also retain the full observations of
+earlier grounded returns that can still accelerate. The World 4 mouth
+requires X2860.9375 or farther left. An optimistic deadline screen uses
+2.5 pixels per update through 3758. Any qualifying state needs a separate
+Down-entry replay through the actual 4-1 loading boundary.
+
+```sh
+python3 experiments/E097-one-two-wall-release/turn.py --seed roof
+python3 experiments/E097-one-two-wall-release/turn.py --seed straight
+```
+
+Each seed has 1,200 histories and both replay controls. Raw observations
+go to ignored `local/experiments/E097/turn-{roof,straight}-001/`.
