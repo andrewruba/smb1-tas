@@ -118,9 +118,27 @@ def timing(name):
                                               "published_convention_frame", "full_completion")})
 
 
+def bill_history():
+    cases = {"R000": "r000-002", "entry-3772": "tie-3772-001", "entry-3774": "tie-3774-001"}
+    results = {}
+    for label, name in cases.items():
+        directory = OUT / f"bill-history-{name}"
+        info = json.loads((directory / "validation.json").read_text())
+        trace = directory / "trace.csv"
+        data = list(rows(trace))
+        assert info["status"] == "complete" and digest(trace) == info["trace_sha256"]
+        assert len(data) == 366 and len(data[0]) == 98
+        assert (int(data[0]["frame"]), int(data[-1]["frame"])) == (12080, 12445)
+        results[label] = {key: info[key] for key in ("hashes", "settings", "trace_sha256")}
+    assert len({result["trace_sha256"] for result in results.values()}) == 1
+    return dict(frames=366, fields_including_frame=98, sample_start=12080,
+                sample_end=12445, replays=results)
+
+
 if __name__ == "__main__":
     print(json.dumps(dict(changed=sum(BATCHES.values()),
                           batches={name: batch(name, count) for name, count in BATCHES.items()},
                           partial_replays={name: replay(name, *args) for name, args in REPLAYS.items()},
                           full_replays={name: timing(name) for name in
-                                        ("entry-3771", "entry-3772", "entry-3773", "entry-3774")}), indent=2))
+                                        ("entry-3771", "entry-3772", "entry-3773", "entry-3774")},
+                          bill_history=bill_history()), indent=2))

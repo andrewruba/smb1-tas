@@ -205,6 +205,12 @@ replay in pinned FCEUX. The earlier contact and warp load do not advance
 the World 4 loading boundary in any of the measured returns. R000 remains
 at 17,868 displayed frames.
 
+The two full-run ties also replayed with E013's read-only FCEUX observer
+from frame 12080 through 12445, covering the late 8-2 cannon history.
+Their 366-row traces are byte-identical to R000 across position, camera,
+enemy slots, cannon cooldowns and RNG bytes. These World 4 entries offer
+the same observed late Bill setup as the published route.
+
 `rebound.py`, `retime.py`, `roof.py`, `turn.py` and `entry.py` reproduce the
 fixed native runs. Run `catalog.py` after replays to rebuild the compact
 [evidence](evidence.json) from the ignored `local/experiments/E087/` logs.
