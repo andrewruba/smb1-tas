@@ -176,3 +176,35 @@ it with Down alone beginning on one of 3758, 3762, 3766, 3770, 3774 or
 3778. Hold Down through 3787. Observe the destination-latching entry
 and normal playable 4-1 through 4010. This scores the actual loading
 boundary. The bounded grid is in `entry.py`.
+
+## Verified outcomes
+
+The two left-facing batches added 826 histories. Their immediate hops
+survive and generate different reversal states, but no tested state
+combines warp control 4, Y128 ground, and raw leftward speed of at least
+24 before the 3740 horizon. The narrower braking path reaches X2942.1875
+at 3740 on the chamber floor at Y176. The camera prerequisite alone
+does not put Mario on the pipe tops for the return.
+
+Of 660 changed Down-entry histories, 304 latch World 4 and reach playable
+4-1 on 3981. Their pipe entries are 3771–3774. Four representative movies,
+one per pipe-entry timestamp, replayed from power-on in pinned FCEUX.
+The [earliest entry](candidates/earliest-world-four-entry.fm2) ties the
+4-1 start and dies in 4-1 on frame 4731 with the inherited inputs. The
+3773 entry has the same outcome. The [3772 entry](candidates/full-run-tie.fm2)
+and the tested 3774 entry finish at the benchmark. For the retained
+full-run tie, the captured 17867–17869 images confirm the sprite
+disappearance on 17868 and reappearance on 17869. The internal axe is
+17867 and the ending completes on 18757.
+
+In all, 5,218 changed histories ran across 11 bounded batches. The
+[early plant hop](candidates/early-plant-hop.fm2) carries the new clip
+through the 3698 pipe landing, four frames before R000, and loads the
+correct warp on 3713 in the native trace. Its motion and later ground pose
+replay in pinned FCEUX. The earlier contact and warp load do not advance
+the World 4 loading boundary in any of the measured returns. R000 remains
+at 17,868 displayed frames.
+
+`rebound.py`, `retime.py`, `roof.py`, `turn.py` and `entry.py` reproduce the
+fixed native runs. Run `catalog.py` after replays to rebuild the compact
+[evidence](evidence.json) from the ignored `local/experiments/E087/` logs.
