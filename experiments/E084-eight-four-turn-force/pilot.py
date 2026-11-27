@@ -31,19 +31,29 @@ def edits(pads):
             for frame, pad in sorted(pads.items())]
 
 
+def approach(stock, steps, turn):
+    pads = phase_edits(stock, steps)
+    if turn == "early":
+        pads[16490] = LEFT
+    if turn == "late":
+        pads[16491] = IDLE
+    pads[16548] = DOWN
+    return pads
+
+
 def generate(stock):
     trials = []
     for steps in range(1, 32):
         trials.append(dict(id=f"phase-{steps:02}", edits=edits(phase_edits(stock, steps))))
     for steps, turn in product(range(32), ("early", "stock", "late")):
-        pads = phase_edits(stock, steps)
-        if turn == "early":
-            pads[16490] = LEFT
-        if turn == "late":
-            pads[16491] = IDLE
-        pads[16548] = DOWN
+        pads = approach(stock, steps, turn)
         trials.append(dict(id=f"phase-{steps:02}-{turn}-down", edits=edits(pads)))
-    assert len(trials) == len({json.dumps(row["edits"]) for row in trials}) == 127
+    assert len(trials) == 127
+    return configuration(trials)
+
+
+def configuration(trials):
+    assert len(trials) == len({json.dumps(row["edits"]) for row in trials})
     return dict(
         schema_version=2, branch_frame=BRANCH, end_frame=END, trials=trials,
         milestones=[

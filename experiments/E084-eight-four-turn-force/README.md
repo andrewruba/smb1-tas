@@ -22,4 +22,16 @@ python3 scripts/try_inputs_v2.py --config local/experiments/E084/generated/pilot
 
 ## Results
 
-Pending the bounded comparison.
+The 127 changed histories and restoration control completed. At 16489 all 32 predicted force classes are present at raw speed40 and Y83. Twenty-eight classes retain the exact stock X3423.25. The four with Right on the earlier coast are 3/16 pixel behind by the second jump. Thirty-seven changed histories load water. The earliest tested load is 16510, from braking one frame late. The extra rightward travel still pushes those routes farther from the return mouth. One phase-only history ties water on 16719. No changed route enters before 16549.
+
+## Couple the approach phase with the grounded skid
+
+The stock pose is grounded and still moving right on 16501, then presses LR on 16502 before its turn jump. This LR update advances X and changes facing before airborne braking. A one-frame-later initial brake can load water early but travels too far right. A different grounded input on 16502 can pair that offset with a faster leftward reversal. The four options select Left, Left+B, Left+Right+B, or B alone. Preserve the original jump at 16503, the original return jump, and both 16548 and 16549 Down requests.
+
+Run exactly 384 new histories across the 32 phase indices, the three initial brake times, and four skid inputs. This adds 148,793 updates at most including the same original prefix and restoration control. Observe the actual Y128 grounding, the resulting horizontal sign and the destination load separately from the leftward pipe entry. A lead earns a bounded continuation only if its leftward approach or actual pipe latch improves on the measured stock gate.
+
+```sh
+python3 experiments/E084-eight-four-turn-force/skid.py
+python3 scripts/try_inputs_v2.py --config local/experiments/E084/generated/skid.json \
+  --out local/experiments/E084/skid-001 --timeout 240
+```
