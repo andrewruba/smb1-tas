@@ -35,3 +35,25 @@ python3 experiments/E084-eight-four-turn-force/skid.py
 python3 scripts/try_inputs_v2.py --config local/experiments/E084/generated/skid.json \
   --out local/experiments/E084/skid-001 --timeout 240
 ```
+
+All 384 follow-up histories finished. Thirty-five changed histories load water, with the earliest again on 16510. At the 16548 deadline the closest loaded and grounded history reaches X3407.5/Y80 on Down, 2.5625 pixels outside the latest subpixel of the mouth. The 511 changed trials produce one native water tie in the pilot and no earlier arrival. Neither the faster camera load nor the changed skid qualified for a return repair.
+
+Replay the [phase-09 tie](candidates/force-phase-tie.fm2) from the original start in pinned FCEUX to verify the added Right inputs, the measured force difference and the downstream timing. Its exact SHA-256 is `a21b76a3a08b76047bfcea2e4a29ba044f6ebe1b83ad3e8742427989afffbd69`.
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy python3 scripts/measure_timing.py \
+  --movie experiments/E084-eight-four-turn-force/candidates/force-phase-tie.fm2 \
+  --limit 19000 --out local/experiments/E084/fceux-tie
+```
+
+## Shorten the intermediate turn jump
+
+The closest earlier-loading native approach is phase27 with the one-frame-later initial brake. On 16548 it is X3409.625/Y80 with effective Down and needs another 4.6875 pixels to enter. Phases31/04/08 provide comparable loaded heights and force variants. The stock phase09 tie is a control branch and phase00 exercises the earliest destination load. These are six fixed native prefixes beginning at the same original R000 start.
+
+Change the five-update turn A hold on 16503 to one through four updates. Use no grounded boost or hold Left+B from 16524/26/28/30/32 through the second-to-last update before the return jump. Use Right on the update before the jump. Try the six-update return jump on 16532–16535. Keep Down on 16548 and 16549. This tests whether an earlier supporting floor and faster leftward run can recover the measured return deficit. Record actual load, return landing, pipe entry and playable water. The limits are 528 trials, one direct baseline, one restoration control, and 198,185 frame advances.
+
+```sh
+python3 experiments/E084-eight-four-turn-force/short_hop.py
+python3 scripts/try_inputs_v2.py --config local/experiments/E084/generated/short-hop.json \
+  --out local/experiments/E084/short-hop-001 --timeout 240
+```
