@@ -224,3 +224,26 @@ python3 scripts/try_inputs_v3.py --config local/experiments/E071/generated/first
   --movie experiments/E071-four-two-one-bump/candidates/transferred-control.fm2 \
   --out local/experiments/E071/first-bump-recovery-001
 \`\`\`
+
+The first-bump recovery completed 241 logical episodes and one restoration
+replay. The fast variant gave 0.4375px more X at 6836 but moved the camera
+1px farther right, reducing separation from 122.9375 to 122.375. The
+imported control retained the greatest fractional separation among
+grounded, live, full-speed states. No member met the 124px continuation
+gate. This bounds the tested first-contact and recovery schedules.
+
+The upper route keeps its 44px position lead over R000 at the 7045
+checkpoint. Its known fast continuation still lacks enough camera offset
+for the source pipe. E017 remains the usable early wrong warp, beginning
+playable 8-1 at 7933, tied with R000. With E017's existing warp-room
+traversal, an E071 source entry would need to happen by 7159 to put the
+World 8 pipe at or before 7710. Neither E071 source approach made a
+correct pipe entry. This experiment establishes a distinct full-speed
+route through the middle of 4-2. It measures no earlier playable 8-1
+or full-run finish.
+
+The selected full-format movies in [candidates](candidates/) retain
+the original R000 start and an inherited suffix after each experiment's
+horizon. [The compact evidence](evidence.json) and [catalog check](catalog.py)
+verify the selected hashes, native event counts and calibrated FCEUX
+comparison. Full traces, unselected movies and failed paths are local.
