@@ -51,3 +51,41 @@ for prep in run left both; do
   python3 experiments/E094-four-two-late-roof-hop/late_hop.py "$prep"
 done
 ```
+
+## Follow-up from the measured late hops
+
+The late jumps record 299 leftward clearances, 533 right-pipe
+landings, and five lower supports. The earliest changed leftward
+clearance is on 7644 at X957.875/Y57, raw −3. The best changed
+support for the timing bound is that route's X945.75/Y128 landing
+on 7662. It is still 12.8125 pixels short on 7710 under immediate
+full left speed. Leave the late-jump family at its measured bounds.
+
+Try a run-off with different stored acceleration. In verified
+`ImposeFriction`, while moving right on the dry roof at raw 40,
+Right+B adds 228 to the fractional byte and clamps at 40. With
+B alone, the observed ground scheme subtracts 208 instead. The
+subtraction does not borrow from the raw speed if the old byte
+is at least 208. This gives another way to set the force without
+paying for an earlier jump or reducing the predicted capped X.
+The two update choices are a source model until checked in replay.
+
+Replay the same E017 movie through 7598, X882.0625/Y32/raw40 and
+force72. Before each initial Left+Right brake on 7621–7628,
+enumerate reachable force values using the two capped input
+choices. Use one representative per force value per brake.
+After the brake, coast until Left starts five through ten updates
+later. Separately insert no second Left+Right pulse or one on
+7631, 7633, or 7635. Keep Left through 7670 and preserve other
+movie rows and commands. Deduplicate identical input histories.
+The early and late batches contain 804 and 892 changed histories,
+bounded by 137,596 native updates with their parent controls.
+
+Compare the predicted pre-brake phase and X, first below-roof
+clearance, right-pipe support, and lower support. Apply the same
+7710 position gate before selecting any warp continuation.
+
+```sh
+python3 experiments/E094-four-two-late-roof-hop/no_hop.py early
+python3 experiments/E094-four-two-late-roof-hop/no_hop.py late
+```
