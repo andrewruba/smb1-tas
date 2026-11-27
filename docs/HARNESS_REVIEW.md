@@ -1,4 +1,4 @@
-# Testing priorities after E057
+# Testing priorities after E058
 
 Review date: 2026-11-26. This review separates implemented tooling from the next
 proposed additions. The review itself adds no gameplay; the separately defined
@@ -27,22 +27,24 @@ Two distinct diagnostics matter for future harness objectives:
   can turn enemies and must remain testable.
 
 V3 already records the full RAM needed for these checks; no new emulator hook
-or shared scheduler was added. The next justified extension is an offline
-inventory-event report with creation/retirement lineage and loaded-room scope,
-tested against E056's actual replacements7752/7880 and deaths7859/7793. It should
-flag an unreachable immediate-retention gate without inventing a score or
-rejecting explicitly defined contact-changing children. Existing pinned FCEUX
-original-start controls remain necessary for this donor; native equivalence is
-not assumed. This extension is **proposed**, not implemented as shared tooling.
+or shared scheduler was added. The [offline inventory report](INVENTORY_REPORT.md)
+is now implemented and checked in [E058](../experiments/E058-harness-inventory-report/RESULTS.md):
+six archived runs,10 episodes,5,481 observations and2,508 independently decoded
+slot fields. It recovers the replacements7752/7880 and deaths7859/7793, keeps
+unknown lifetimes and sparse gaps explicit, and preserves raw destination and
+loaded-pointer context. It does not infer room visits, score gains or prune
+contact-changing children. Existing pinned FCEUX original-start controls remain
+necessary for this donor; native equivalence is not assumed.
 
-E057 adds a concrete acceptance case for that proposed inventory report. At
+E057 supplies a concrete acceptance case now passed by the inventory report. At
 R0004611 the shared frenzy timer reloads128, but MarioY33 fails the later spawn
 height check and no enemy becomes active. Record timer reload, attempted
 initialization and actual active-slot creation separately. An ID written into an
 inactive slot is likewise insufficient proof of a birth. Use the existing
 4653→4654 and5008→5009 item-reset/birth sequences as positive comparisons.
 
-Collision eligibility also ends before slot erasure. E057 uses the observed
+The report also retains the distinct raw mask/box and slot-retirement events.
+Collision eligibility can end before slot erasure. E057 uses the observed
 oldslot3 mask transition at7741 to derive the currentold0's conditional8020 mask
 and8149 erasure times. Preserve offscreen mask, actual bounding box and internal
 counter phase alongside lifespan. Projected times must remain marked as source

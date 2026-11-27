@@ -1,0 +1,2248 @@
+{
+  "checker_sha256": "663f8a4b65402ee3ebba1420727e48af71afa99aae9b78916b14c7400cb36a20",
+  "definition_sha256": "073a318430154951194ea47a92daaf7977fb696ed3d026f0c979056b1bc9c677",
+  "episode_count": 10,
+  "id": "E058",
+  "implementation_sha256": "ca435ef1d57fe4e8841f10f144467012eaf839957724fd202fa8a89dee2ee631",
+  "independent_slot_field_comparisons": 2508,
+  "input_pins": 40,
+  "new_emulated_frames": 0,
+  "new_emulator_runs": 0,
+  "new_input_histories": 0,
+  "reporter_sha256": "b3be987825a58cb486dd4997cbd99a5724202bea4de7659099aad0c59c75c7eb",
+  "reports": [
+    {
+      "episodes": 1,
+      "event_counts": {
+        "collision_bits_changed": 4,
+        "control_state_change": 4,
+        "death_signal_started": 1,
+        "endpoint_change_across_gap": 8,
+        "inactive_descriptor_change": 3,
+        "loaded_pointer_bytes_change": 2,
+        "observation_boundary": 1,
+        "observation_endpoint": 1,
+        "observation_gap": 1,
+        "offscreen_mask_changed": 12,
+        "selected_destination_change": 1,
+        "slot_activation_observed": 4,
+        "slot_direction_change": 11,
+        "slot_retirement_observed": 4,
+        "slot_state_change": 17,
+        "timer_reload_observed": 5,
+        "timer_reset_observed": 7,
+        "world_level_type_bytes_change": 2
+      },
+      "movie_hashes": [
+        "2701bab35a6207cbbd85af5c9e6e1f3adc6dfadcebe26f84a9b78fda46677f6c"
+      ],
+      "observed_snapshots": 633,
+      "report_bytes": 435589,
+      "report_file": "E056-retreat48-002.jsonl",
+      "report_sha256": "37f20f1918dbede54b5064acb32b08b62d39feea6a78b437357caa9a8b00bac5",
+      "run_directory": "local/experiments/E056/retreat48-002",
+      "transition_records": 49
+    },
+    {
+      "episodes": 1,
+      "event_counts": {
+        "collision_bits_changed": 4,
+        "control_state_change": 4,
+        "death_signal_started": 1,
+        "endpoint_change_across_gap": 8,
+        "inactive_descriptor_change": 3,
+        "loaded_pointer_bytes_change": 2,
+        "observation_boundary": 1,
+        "observation_endpoint": 1,
+        "observation_gap": 1,
+        "offscreen_mask_changed": 12,
+        "selected_destination_change": 1,
+        "slot_activation_observed": 4,
+        "slot_direction_change": 10,
+        "slot_retirement_observed": 4,
+        "slot_state_change": 11,
+        "timer_reload_observed": 5,
+        "timer_reset_observed": 7,
+        "world_level_type_bytes_change": 2
+      },
+      "movie_hashes": [
+        "4bcb8592f3c1e0788034c984f7ecdde727d4cb41bd6e86e699084e9ad803f146"
+      ],
+      "observed_snapshots": 633,
+      "report_bytes": 382852,
+      "report_file": "E056-active-brake-001.jsonl",
+      "report_sha256": "61eda91e788a2b87cbeec18a61ffbc3378cf53d1d97623ca7f7d31591d19a621",
+      "run_directory": "local/experiments/E056/active-brake-001",
+      "transition_records": 43
+    },
+    {
+      "episodes": 1,
+      "event_counts": {
+        "collision_bits_changed": 3,
+        "control_state_change": 3,
+        "endpoint_change_across_gap": 8,
+        "inactive_descriptor_change": 4,
+        "loaded_pointer_bytes_change": 2,
+        "observation_boundary": 1,
+        "observation_endpoint": 1,
+        "observation_gap": 1,
+        "offscreen_mask_changed": 13,
+        "selected_destination_change": 1,
+        "slot_activation_observed": 5,
+        "slot_direction_change": 21,
+        "slot_retirement_observed": 5,
+        "slot_state_change": 21,
+        "timer_reload_observed": 5,
+        "timer_reset_observed": 7,
+        "world_level_type_bytes_change": 2
+      },
+      "movie_hashes": [
+        "5b3f2eb5c89e19515b1205a6b66ed8b312d1ae32ab1dbe5d2a37782f3c7be537"
+      ],
+      "observed_snapshots": 633,
+      "report_bytes": 549706,
+      "report_file": "E056-stair-pass-001.jsonl",
+      "report_sha256": "7f8b5215d77eb2f25da50e0957fd4a1c38a5004622b3e8d0ec0c423509b3f83b",
+      "run_directory": "local/experiments/E056/stair-pass-001",
+      "transition_records": 62
+    },
+    {
+      "episodes": 1,
+      "event_counts": {
+        "control_state_change": 12,
+        "inactive_descriptor_change": 32,
+        "loaded_pointer_bytes_change": 2,
+        "observation_boundary": 1,
+        "offscreen_mask_changed": 40,
+        "selected_destination_change": 2,
+        "slot_activation_observed": 18,
+        "slot_direction_change": 3,
+        "slot_retirement_observed": 19,
+        "slot_state_change": 48,
+        "timer_reload_observed": 17,
+        "timer_reset_observed": 3,
+        "world_level_type_bytes_change": 2
+      },
+      "movie_hashes": [
+        "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b"
+      ],
+      "observed_snapshots": 2604,
+      "report_bytes": 1339373,
+      "report_file": "E043-r000-001.jsonl",
+      "report_sha256": "0c8939c919cd1b07db01d5ee4be46d46806139c3ca350e6cd0ae992f1e978afa",
+      "run_directory": "local/experiments/E043/r000-001",
+      "transition_records": 156
+    },
+    {
+      "episodes": 2,
+      "event_counts": {
+        "collision_bits_changed": 2,
+        "control_state_change": 7,
+        "death_signal_started": 2,
+        "endpoint_change_across_gap": 22,
+        "inactive_descriptor_change": 4,
+        "loaded_pointer_bytes_change": 1,
+        "observation_boundary": 2,
+        "observation_endpoint": 2,
+        "observation_gap": 3,
+        "offscreen_mask_changed": 9,
+        "recorded_event_reference": 3,
+        "selected_destination_change": 1,
+        "slot_activation_observed": 4,
+        "slot_direction_change": 3,
+        "slot_retirement_observed": 4,
+        "slot_state_change": 6,
+        "timer_reload_observed": 7,
+        "world_level_type_bytes_change": 1
+      },
+      "movie_hashes": [
+        "5d575fd59bf7ecac45700c6eb32947912689d563ded445fbb67381188e10e4f6",
+        "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b"
+      ],
+      "observed_snapshots": 839,
+      "report_bytes": 357882,
+      "report_file": "E052-failure-002.jsonl",
+      "report_sha256": "d156ef9d8d5c91abadfcd13957fac51610b51f50ee828706928842e92211d302",
+      "run_directory": "local/experiments/E052/failure-002",
+      "transition_records": 39
+    },
+    {
+      "episodes": 4,
+      "event_counts": {
+        "active_descriptor_change": 2,
+        "collision_bits_changed": 5,
+        "control_state_change": 3,
+        "death_signal_at_boundary": 2,
+        "death_signal_started": 1,
+        "endpoint_change_across_gap": 89,
+        "observation_boundary": 4,
+        "observation_gap": 17,
+        "offscreen_mask_changed": 5,
+        "recorded_event_reference": 19,
+        "selected_destination_change": 1,
+        "slot_direction_change": 4,
+        "slot_retirement_observed": 5,
+        "slot_state_change": 3,
+        "timer_reload_observed": 1,
+        "timer_reset_observed": 2
+      },
+      "movie_hashes": [
+        "0b5ed75e1ef7592c3955883f1b06d2487a736ddc9fe693de20d264da10ffc538",
+        "4cb5d570e79cf64f0eee4065f1c0259c36fd6d624bef8740189bae9e30fb3861",
+        "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "a926a2d945e45865c9a21b77a3f1bbae2264c98d866dc644a48e902cd40421c8"
+      ],
+      "observed_snapshots": 139,
+      "report_bytes": 489960,
+      "report_file": "E052-children-001.jsonl",
+      "report_sha256": "5eb1c723668d976cf61d8bbb9a7bb901f39ebc327e25a1bd81ff874fb1a8673a",
+      "run_directory": "local/experiments/E052/children-001",
+      "transition_records": 47
+    }
+  ],
+  "run_count": 6,
+  "selected_events": [
+    {
+      "events": [
+        {
+          "address": 1935,
+          "after": 128,
+          "before": 1,
+          "interpretation": "net_byte_change_only",
+          "kind": "timer_reload_observed",
+          "timer": "frenzy_enemy_timer"
+        }
+      ],
+      "frame": 4611,
+      "gap": 0,
+      "previous_frame": 4610,
+      "ram_sha256_after": "87d55648319cad31d791b4b76ace9bc62328f5d1556ff2959b17e35e54c4a783",
+      "ram_sha256_before": "d7f4eff511f57b7e5bbfee764646da65cbbf90efa1a5cbb6f16b55b2b9ac0a85",
+      "run_directory": "local/experiments/E043/r000-001"
+    },
+    {
+      "events": [
+        {
+          "identity": "cause_and_hidden_lifetimes_unknown",
+          "kind": "slot_retirement_observed",
+          "slot": 5
+        },
+        {
+          "address": 1935,
+          "after": 0,
+          "before": 87,
+          "interpretation": "net_byte_change_only",
+          "kind": "timer_reset_observed",
+          "timer": "frenzy_enemy_timer"
+        }
+      ],
+      "frame": 4653,
+      "gap": 0,
+      "previous_frame": 4652,
+      "ram_sha256_after": "b3347e7a1e19b4d8e60f4f883019eecf29569f05ff9840ab870cf4162a65607a",
+      "ram_sha256_before": "477faa6ae32ab50bb83ed35b5859708ee8b1ba263f9bcda6520e0285af09270f",
+      "run_directory": "local/experiments/E043/r000-001"
+    },
+    {
+      "events": [
+        {
+          "identity": "initializer_and_hidden_lifetimes_unknown",
+          "kind": "slot_activation_observed",
+          "slot": 2
+        },
+        {
+          "address": 1935,
+          "after": 128,
+          "before": 0,
+          "interpretation": "net_byte_change_only",
+          "kind": "timer_reload_observed",
+          "timer": "frenzy_enemy_timer"
+        }
+      ],
+      "frame": 4654,
+      "gap": 0,
+      "previous_frame": 4653,
+      "ram_sha256_after": "53c2768762d408c43484577cdeca56718261d5b3b1266a662c5cd57cf617f611",
+      "ram_sha256_before": "b3347e7a1e19b4d8e60f4f883019eecf29569f05ff9840ab870cf4162a65607a",
+      "run_directory": "local/experiments/E043/r000-001"
+    },
+    {
+      "events": [
+        {
+          "identity": "cause_and_hidden_lifetimes_unknown",
+          "kind": "slot_retirement_observed",
+          "slot": 5
+        },
+        {
+          "address": 1935,
+          "after": 0,
+          "before": 31,
+          "interpretation": "net_byte_change_only",
+          "kind": "timer_reset_observed",
+          "timer": "frenzy_enemy_timer"
+        }
+      ],
+      "frame": 5008,
+      "gap": 0,
+      "previous_frame": 5007,
+      "ram_sha256_after": "a776a89ff15bbeba27e02fa9691b016d845d077bf5428a67d62589a9862214d5",
+      "ram_sha256_before": "7056a535016e3bdc2ef0bb65c28bf6aca205477ff3c464f75ab70e02001afdd8",
+      "run_directory": "local/experiments/E043/r000-001"
+    },
+    {
+      "events": [
+        {
+          "identity": "initializer_and_hidden_lifetimes_unknown",
+          "kind": "slot_activation_observed",
+          "slot": 3
+        },
+        {
+          "address": 1935,
+          "after": 128,
+          "before": 0,
+          "interpretation": "net_byte_change_only",
+          "kind": "timer_reload_observed",
+          "timer": "frenzy_enemy_timer"
+        }
+      ],
+      "frame": 5009,
+      "gap": 0,
+      "previous_frame": 5008,
+      "ram_sha256_after": "06cfc847527b5c42bb1e8e12661a5ef5883efdf75749258495116db95dc1cf29",
+      "ram_sha256_before": "a776a89ff15bbeba27e02fa9691b016d845d077bf5428a67d62589a9862214d5",
+      "run_directory": "local/experiments/E043/r000-001"
+    },
+    {
+      "events": [
+        {
+          "kind": "observation_gap",
+          "missing_end": 7299,
+          "missing_frames": 7267,
+          "missing_start": 33
+        },
+        {
+          "changes": [
+            {
+              "after": 18,
+              "before": 0,
+              "field": "id"
+            },
+            {
+              "after": 12,
+              "before": 0,
+              "field": "page"
+            },
+            {
+              "after": 16,
+              "before": 0,
+              "field": "x"
+            },
+            {
+              "after": 128,
+              "before": 0,
+              "field": "x_fraction"
+            },
+            {
+              "after": 240,
+              "before": 0,
+              "field": "y"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "y_high"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "direction"
+            },
+            {
+              "after": 3,
+              "before": 0,
+              "field": "y_speed_raw"
+            },
+            {
+              "after": 233,
+              "before": 0,
+              "field": "y_position_fraction_raw"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "offscreen_mask_raw"
+            },
+            {
+              "after": 9,
+              "before": 0,
+              "field": "bounding_box_control_raw"
+            }
+          ],
+          "kind": "endpoint_change_across_gap",
+          "slot": 0,
+          "timing": "unknown_within_unsampled_interval"
+        },
+        {
+          "changes": [
+            {
+              "after": 1,
+              "before": 0,
+              "field": "flag"
+            },
+            {
+              "after": 17,
+              "before": 0,
+              "field": "id"
+            },
+            {
+              "after": 12,
+              "before": 0,
+              "field": "page"
+            },
+            {
+              "after": 48,
+              "before": 0,
+              "field": "x"
+            },
+            {
+              "after": 160,
+              "before": 0,
+              "field": "x_fraction"
+            },
+            {
+              "after": 40,
+              "before": 0,
+              "field": "y"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "y_high"
+            },
+            {
+              "after": 36,
+              "before": 0,
+              "field": "speed_raw"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "direction"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "y_speed_raw"
+            },
+            {
+              "after": 3,
+              "before": 0,
+              "field": "bounding_box_control_raw"
+            }
+          ],
+          "kind": "endpoint_change_across_gap",
+          "slot": 1,
+          "timing": "unknown_within_unsampled_interval"
+        },
+        {
+          "changes": [
+            {
+              "after": 1,
+              "before": 0,
+              "field": "flag"
+            },
+            {
+              "after": 18,
+              "before": 0,
+              "field": "id"
+            },
+            {
+              "after": 11,
+              "before": 0,
+              "field": "page"
+            },
+            {
+              "after": 157,
+              "before": 0,
+              "field": "x"
+            },
+            {
+              "after": 184,
+              "before": 0,
+              "field": "y"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "y_high"
+            },
+            {
+              "after": 8,
+              "before": 0,
+              "field": "speed_raw"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "direction"
+            },
+            {
+              "after": 161,
+              "before": 0,
+              "field": "y_position_fraction_raw"
+            },
+            {
+              "after": 9,
+              "before": 0,
+              "field": "bounding_box_control_raw"
+            }
+          ],
+          "kind": "endpoint_change_across_gap",
+          "slot": 2,
+          "timing": "unknown_within_unsampled_interval"
+        },
+        {
+          "changes": [
+            {
+              "after": 1,
+              "before": 0,
+              "field": "flag"
+            },
+            {
+              "after": 18,
+              "before": 0,
+              "field": "id"
+            },
+            {
+              "after": 5,
+              "before": 0,
+              "field": "state"
+            },
+            {
+              "after": 12,
+              "before": 0,
+              "field": "page"
+            },
+            {
+              "after": 22,
+              "before": 0,
+              "field": "x"
+            },
+            {
+              "after": 67,
+              "before": 0,
+              "field": "y"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "y_high"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "direction"
+            },
+            {
+              "after": 3,
+              "before": 0,
+              "field": "y_speed_raw"
+            },
+            {
+              "after": 216,
+              "before": 0,
+              "field": "y_position_fraction_raw"
+            },
+            {
+              "after": 9,
+              "before": 0,
+              "field": "bounding_box_control_raw"
+            }
+          ],
+          "kind": "endpoint_change_across_gap",
+          "slot": 3,
+          "timing": "unknown_within_unsampled_interval"
+        },
+        {
+          "changes": [
+            {
+              "after": 18,
+              "before": 0,
+              "field": "id"
+            },
+            {
+              "after": 12,
+              "before": 0,
+              "field": "page"
+            },
+            {
+              "after": 16,
+              "before": 0,
+              "field": "x"
+            },
+            {
+              "after": 128,
+              "before": 0,
+              "field": "x_fraction"
+            },
+            {
+              "after": 248,
+              "before": 0,
+              "field": "y"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "y_high"
+            },
+            {
+              "after": 8,
+              "before": 0,
+              "field": "speed_raw"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "direction"
+            },
+            {
+              "after": 220,
+              "before": 0,
+              "field": "y_position_fraction_raw"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "offscreen_mask_raw"
+            },
+            {
+              "after": 9,
+              "before": 0,
+              "field": "bounding_box_control_raw"
+            }
+          ],
+          "kind": "endpoint_change_across_gap",
+          "slot": 4,
+          "timing": "unknown_within_unsampled_interval"
+        },
+        {
+          "changes": [
+            {
+              "after": 18,
+              "before": 0,
+              "field": "id"
+            },
+            {
+              "after": 10,
+              "before": 0,
+              "field": "page"
+            },
+            {
+              "after": 2,
+              "before": 0,
+              "field": "x"
+            },
+            {
+              "after": 136,
+              "before": 0,
+              "field": "y"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "y_high"
+            },
+            {
+              "after": 240,
+              "before": 0,
+              "field": "speed_raw"
+            },
+            {
+              "after": 2,
+              "before": 0,
+              "field": "direction"
+            },
+            {
+              "after": 244,
+              "before": 0,
+              "field": "y_position_fraction_raw"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "offscreen_mask_raw"
+            },
+            {
+              "after": 3,
+              "before": 0,
+              "field": "bounding_box_control_raw"
+            }
+          ],
+          "kind": "endpoint_change_across_gap",
+          "slot": 5,
+          "timing": "unknown_within_unsampled_interval"
+        },
+        {
+          "changes": [
+            {
+              "after": 3,
+              "before": 0,
+              "field": "world"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "mode"
+            },
+            {
+              "after": 3,
+              "before": 2,
+              "field": "task"
+            },
+            {
+              "after": 8,
+              "before": 0,
+              "field": "engine"
+            },
+            {
+              "after": {
+                "area_pointer": 194,
+                "entrance_page": 6
+              },
+              "before": {
+                "area_pointer": 37,
+                "entrance_page": 0
+              },
+              "field": "selected_destination"
+            },
+            {
+              "after": {
+                "area_data_offset": 70,
+                "enemy_data_offset": 13,
+                "enemy_object_page": 12,
+                "enemy_object_page_select": 0
+              },
+              "before": {
+                "area_data_offset": 10,
+                "enemy_data_offset": 0,
+                "enemy_object_page": 0,
+                "enemy_object_page_select": 0
+              },
+              "field": "parser_raw"
+            },
+            {
+              "after": [
+                57,
+                165,
+                155,
+                158
+              ],
+              "before": [
+                144,
+                166,
+                1,
+                159
+              ],
+              "field": "loaded_pointer_bytes"
+            },
+            {
+              "after": 42297,
+              "before": 42640,
+              "field": "area_data_pointer"
+            },
+            {
+              "after": 40603,
+              "before": 40705,
+              "field": "enemy_data_pointer"
+            },
+            {
+              "after": {
+                "bounding_box_raw": [
+                  242,
+                  175,
+                  252,
+                  187
+                ],
+                "collision_bits_raw": 255,
+                "facing": 1,
+                "moving": 1,
+                "speed": 24,
+                "speed_raw": 24,
+                "state": 1,
+                "x_256": 809728,
+                "y": 155,
+                "y_high": 1,
+                "y_speed_raw": 253
+              },
+              "before": {
+                "bounding_box_raw": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "collision_bits_raw": 0,
+                "facing": 0,
+                "moving": 0,
+                "speed": 0,
+                "speed_raw": 0,
+                "state": 0,
+                "x_256": 0,
+                "y": 0,
+                "y_high": 0,
+                "y_speed_raw": 0
+              },
+              "field": "player"
+            },
+            {
+              "after": 2924,
+              "before": 0,
+              "field": "camera_pixels"
+            },
+            {
+              "after": 13,
+              "before": 24,
+              "field": "internal_frame_counter"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "internal_counter_parity"
+            },
+            {
+              "after": 0,
+              "before": 17,
+              "field": "interval_timer"
+            },
+            {
+              "after": 3,
+              "before": 0,
+              "field": "ordinary_occupied_flags"
+            },
+            {
+              "after": 3,
+              "before": 0,
+              "field": "all_occupied_flags"
+            }
+          ],
+          "group": "context",
+          "kind": "endpoint_change_across_gap",
+          "timing": "unknown_within_unsampled_interval"
+        },
+        {
+          "changes": [
+            {
+              "after": 68,
+              "before": 0,
+              "field": "frenzy_enemy_timer"
+            }
+          ],
+          "group": "timers",
+          "kind": "endpoint_change_across_gap",
+          "timing": "unknown_within_unsampled_interval"
+        }
+      ],
+      "frame": 7300,
+      "gap": 7267,
+      "previous_frame": 32,
+      "ram_sha256_after": "fb8c065029e3fa2c9ecbae07d769bea290b7689ba410d55548142d462de0faa7",
+      "ram_sha256_before": "947b59bee1c997b9d9d801f5654503340aaa0877058a5aea68db3c02a545b973",
+      "run_directory": "local/experiments/E056/retreat48-002"
+    },
+    {
+      "events": [
+        {
+          "identity": "cause_and_hidden_lifetimes_unknown",
+          "kind": "slot_retirement_observed",
+          "slot": 2
+        },
+        {
+          "changes": [
+            {
+              "after": 4,
+              "before": 0,
+              "field": "offscreen_mask_raw"
+            }
+          ],
+          "kind": "offscreen_mask_changed",
+          "slot": 3
+        }
+      ],
+      "frame": 7741,
+      "gap": 0,
+      "previous_frame": 7740,
+      "ram_sha256_after": "952c491ae5582b25a5ddb03c4f775f26b6e9e437a09e55d5bb6052d70d777571",
+      "ram_sha256_before": "c379e24e50b86e69e3f328f6ff421781dfb75361aa8fe262dec54c846d34ea28",
+      "run_directory": "local/experiments/E056/retreat48-002"
+    },
+    {
+      "events": [
+        {
+          "identity": "initializer_and_hidden_lifetimes_unknown",
+          "kind": "slot_activation_observed",
+          "slot": 2
+        },
+        {
+          "changes": [
+            {
+              "after": 1,
+              "before": 0,
+              "field": "state"
+            }
+          ],
+          "kind": "slot_state_change",
+          "slot": 4
+        },
+        {
+          "address": 1935,
+          "after": 128,
+          "before": 1,
+          "interpretation": "net_byte_change_only",
+          "kind": "timer_reload_observed",
+          "timer": "frenzy_enemy_timer"
+        }
+      ],
+      "frame": 7752,
+      "gap": 0,
+      "previous_frame": 7751,
+      "ram_sha256_after": "27245c94b2345234b3e00104c29aa88015b27bb321a1464517ee7d1f36286694",
+      "ram_sha256_before": "69926c01b0fdb10655196b20ee2e7278070d05f41f7c17d72f7f0d94df1c124c",
+      "run_directory": "local/experiments/E056/retreat48-002"
+    },
+    {
+      "events": [
+        {
+          "changes": [
+            {
+              "after": 1,
+              "before": 0,
+              "field": "collision_bits_raw"
+            }
+          ],
+          "kind": "collision_bits_changed",
+          "slot": 2
+        },
+        {
+          "address": 1863,
+          "after": 255,
+          "before": 0,
+          "interpretation": "net_byte_change_only",
+          "kind": "timer_reload_observed",
+          "timer": "timer_control"
+        },
+        {
+          "changes": [
+            {
+              "after": 11,
+              "before": 8,
+              "field": "engine"
+            }
+          ],
+          "kind": "control_state_change"
+        },
+        {
+          "kind": "death_signal_started",
+          "meaning": "same_byte_predicate_as_V2_V3_not_cause_or_attempt_count"
+        }
+      ],
+      "frame": 7859,
+      "gap": 0,
+      "previous_frame": 7858,
+      "ram_sha256_after": "6d2c6c8b31413ae048ebe611be83bb05367f45f97e365379c1ff6b918cadcdf4",
+      "ram_sha256_before": "1909d73e295cd56757bda636f0f179c1968b6ee474c18cf6076d1e0a722d50e1",
+      "run_directory": "local/experiments/E056/retreat48-002"
+    },
+    {
+      "events": [
+        {
+          "kind": "observation_gap",
+          "missing_end": 7299,
+          "missing_frames": 7267,
+          "missing_start": 33
+        },
+        {
+          "changes": [
+            {
+              "after": 18,
+              "before": 0,
+              "field": "id"
+            },
+            {
+              "after": 12,
+              "before": 0,
+              "field": "page"
+            },
+            {
+              "after": 16,
+              "before": 0,
+              "field": "x"
+            },
+            {
+              "after": 128,
+              "before": 0,
+              "field": "x_fraction"
+            },
+            {
+              "after": 240,
+              "before": 0,
+              "field": "y"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "y_high"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "direction"
+            },
+            {
+              "after": 3,
+              "before": 0,
+              "field": "y_speed_raw"
+            },
+            {
+              "after": 233,
+              "before": 0,
+              "field": "y_position_fraction_raw"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "offscreen_mask_raw"
+            },
+            {
+              "after": 9,
+              "before": 0,
+              "field": "bounding_box_control_raw"
+            }
+          ],
+          "kind": "endpoint_change_across_gap",
+          "slot": 0,
+          "timing": "unknown_within_unsampled_interval"
+        },
+        {
+          "changes": [
+            {
+              "after": 1,
+              "before": 0,
+              "field": "flag"
+            },
+            {
+              "after": 17,
+              "before": 0,
+              "field": "id"
+            },
+            {
+              "after": 12,
+              "before": 0,
+              "field": "page"
+            },
+            {
+              "after": 48,
+              "before": 0,
+              "field": "x"
+            },
+            {
+              "after": 160,
+              "before": 0,
+              "field": "x_fraction"
+            },
+            {
+              "after": 40,
+              "before": 0,
+              "field": "y"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "y_high"
+            },
+            {
+              "after": 36,
+              "before": 0,
+              "field": "speed_raw"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "direction"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "y_speed_raw"
+            },
+            {
+              "after": 3,
+              "before": 0,
+              "field": "bounding_box_control_raw"
+            }
+          ],
+          "kind": "endpoint_change_across_gap",
+          "slot": 1,
+          "timing": "unknown_within_unsampled_interval"
+        },
+        {
+          "changes": [
+            {
+              "after": 1,
+              "before": 0,
+              "field": "flag"
+            },
+            {
+              "after": 18,
+              "before": 0,
+              "field": "id"
+            },
+            {
+              "after": 11,
+              "before": 0,
+              "field": "page"
+            },
+            {
+              "after": 157,
+              "before": 0,
+              "field": "x"
+            },
+            {
+              "after": 184,
+              "before": 0,
+              "field": "y"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "y_high"
+            },
+            {
+              "after": 8,
+              "before": 0,
+              "field": "speed_raw"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "direction"
+            },
+            {
+              "after": 161,
+              "before": 0,
+              "field": "y_position_fraction_raw"
+            },
+            {
+              "after": 9,
+              "before": 0,
+              "field": "bounding_box_control_raw"
+            }
+          ],
+          "kind": "endpoint_change_across_gap",
+          "slot": 2,
+          "timing": "unknown_within_unsampled_interval"
+        },
+        {
+          "changes": [
+            {
+              "after": 1,
+              "before": 0,
+              "field": "flag"
+            },
+            {
+              "after": 18,
+              "before": 0,
+              "field": "id"
+            },
+            {
+              "after": 5,
+              "before": 0,
+              "field": "state"
+            },
+            {
+              "after": 12,
+              "before": 0,
+              "field": "page"
+            },
+            {
+              "after": 22,
+              "before": 0,
+              "field": "x"
+            },
+            {
+              "after": 67,
+              "before": 0,
+              "field": "y"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "y_high"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "direction"
+            },
+            {
+              "after": 3,
+              "before": 0,
+              "field": "y_speed_raw"
+            },
+            {
+              "after": 216,
+              "before": 0,
+              "field": "y_position_fraction_raw"
+            },
+            {
+              "after": 9,
+              "before": 0,
+              "field": "bounding_box_control_raw"
+            }
+          ],
+          "kind": "endpoint_change_across_gap",
+          "slot": 3,
+          "timing": "unknown_within_unsampled_interval"
+        },
+        {
+          "changes": [
+            {
+              "after": 18,
+              "before": 0,
+              "field": "id"
+            },
+            {
+              "after": 12,
+              "before": 0,
+              "field": "page"
+            },
+            {
+              "after": 16,
+              "before": 0,
+              "field": "x"
+            },
+            {
+              "after": 128,
+              "before": 0,
+              "field": "x_fraction"
+            },
+            {
+              "after": 248,
+              "before": 0,
+              "field": "y"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "y_high"
+            },
+            {
+              "after": 8,
+              "before": 0,
+              "field": "speed_raw"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "direction"
+            },
+            {
+              "after": 220,
+              "before": 0,
+              "field": "y_position_fraction_raw"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "offscreen_mask_raw"
+            },
+            {
+              "after": 9,
+              "before": 0,
+              "field": "bounding_box_control_raw"
+            }
+          ],
+          "kind": "endpoint_change_across_gap",
+          "slot": 4,
+          "timing": "unknown_within_unsampled_interval"
+        },
+        {
+          "changes": [
+            {
+              "after": 18,
+              "before": 0,
+              "field": "id"
+            },
+            {
+              "after": 10,
+              "before": 0,
+              "field": "page"
+            },
+            {
+              "after": 2,
+              "before": 0,
+              "field": "x"
+            },
+            {
+              "after": 136,
+              "before": 0,
+              "field": "y"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "y_high"
+            },
+            {
+              "after": 240,
+              "before": 0,
+              "field": "speed_raw"
+            },
+            {
+              "after": 2,
+              "before": 0,
+              "field": "direction"
+            },
+            {
+              "after": 244,
+              "before": 0,
+              "field": "y_position_fraction_raw"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "offscreen_mask_raw"
+            },
+            {
+              "after": 3,
+              "before": 0,
+              "field": "bounding_box_control_raw"
+            }
+          ],
+          "kind": "endpoint_change_across_gap",
+          "slot": 5,
+          "timing": "unknown_within_unsampled_interval"
+        },
+        {
+          "changes": [
+            {
+              "after": 3,
+              "before": 0,
+              "field": "world"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "mode"
+            },
+            {
+              "after": 3,
+              "before": 2,
+              "field": "task"
+            },
+            {
+              "after": 8,
+              "before": 0,
+              "field": "engine"
+            },
+            {
+              "after": {
+                "area_pointer": 194,
+                "entrance_page": 6
+              },
+              "before": {
+                "area_pointer": 37,
+                "entrance_page": 0
+              },
+              "field": "selected_destination"
+            },
+            {
+              "after": {
+                "area_data_offset": 70,
+                "enemy_data_offset": 13,
+                "enemy_object_page": 12,
+                "enemy_object_page_select": 0
+              },
+              "before": {
+                "area_data_offset": 10,
+                "enemy_data_offset": 0,
+                "enemy_object_page": 0,
+                "enemy_object_page_select": 0
+              },
+              "field": "parser_raw"
+            },
+            {
+              "after": [
+                57,
+                165,
+                155,
+                158
+              ],
+              "before": [
+                144,
+                166,
+                1,
+                159
+              ],
+              "field": "loaded_pointer_bytes"
+            },
+            {
+              "after": 42297,
+              "before": 42640,
+              "field": "area_data_pointer"
+            },
+            {
+              "after": 40603,
+              "before": 40705,
+              "field": "enemy_data_pointer"
+            },
+            {
+              "after": {
+                "bounding_box_raw": [
+                  242,
+                  175,
+                  252,
+                  187
+                ],
+                "collision_bits_raw": 255,
+                "facing": 1,
+                "moving": 1,
+                "speed": 24,
+                "speed_raw": 24,
+                "state": 1,
+                "x_256": 809728,
+                "y": 155,
+                "y_high": 1,
+                "y_speed_raw": 253
+              },
+              "before": {
+                "bounding_box_raw": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "collision_bits_raw": 0,
+                "facing": 0,
+                "moving": 0,
+                "speed": 0,
+                "speed_raw": 0,
+                "state": 0,
+                "x_256": 0,
+                "y": 0,
+                "y_high": 0,
+                "y_speed_raw": 0
+              },
+              "field": "player"
+            },
+            {
+              "after": 2924,
+              "before": 0,
+              "field": "camera_pixels"
+            },
+            {
+              "after": 13,
+              "before": 24,
+              "field": "internal_frame_counter"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "internal_counter_parity"
+            },
+            {
+              "after": 0,
+              "before": 17,
+              "field": "interval_timer"
+            },
+            {
+              "after": 3,
+              "before": 0,
+              "field": "ordinary_occupied_flags"
+            },
+            {
+              "after": 3,
+              "before": 0,
+              "field": "all_occupied_flags"
+            }
+          ],
+          "group": "context",
+          "kind": "endpoint_change_across_gap",
+          "timing": "unknown_within_unsampled_interval"
+        },
+        {
+          "changes": [
+            {
+              "after": 68,
+              "before": 0,
+              "field": "frenzy_enemy_timer"
+            }
+          ],
+          "group": "timers",
+          "kind": "endpoint_change_across_gap",
+          "timing": "unknown_within_unsampled_interval"
+        }
+      ],
+      "frame": 7300,
+      "gap": 7267,
+      "previous_frame": 32,
+      "ram_sha256_after": "fb8c065029e3fa2c9ecbae07d769bea290b7689ba410d55548142d462de0faa7",
+      "ram_sha256_before": "947b59bee1c997b9d9d801f5654503340aaa0877058a5aea68db3c02a545b973",
+      "run_directory": "local/experiments/E056/active-brake-001"
+    },
+    {
+      "events": [
+        {
+          "identity": "cause_and_hidden_lifetimes_unknown",
+          "kind": "slot_retirement_observed",
+          "slot": 2
+        },
+        {
+          "changes": [
+            {
+              "after": 4,
+              "before": 0,
+              "field": "offscreen_mask_raw"
+            }
+          ],
+          "kind": "offscreen_mask_changed",
+          "slot": 3
+        }
+      ],
+      "frame": 7741,
+      "gap": 0,
+      "previous_frame": 7740,
+      "ram_sha256_after": "ca6d07ca85edf1a35176e63595c4f43964d9cdf1fbea8331d76e7c0e2c12d0cd",
+      "ram_sha256_before": "79d41de2e23f3396da30dd8775ddb898788f79aeb54f8a7a64990c0b093ffc31",
+      "run_directory": "local/experiments/E056/active-brake-001"
+    },
+    {
+      "events": [
+        {
+          "identity": "initializer_and_hidden_lifetimes_unknown",
+          "kind": "slot_activation_observed",
+          "slot": 2
+        },
+        {
+          "changes": [
+            {
+              "after": 1,
+              "before": 0,
+              "field": "state"
+            }
+          ],
+          "kind": "slot_state_change",
+          "slot": 4
+        },
+        {
+          "address": 1935,
+          "after": 128,
+          "before": 1,
+          "interpretation": "net_byte_change_only",
+          "kind": "timer_reload_observed",
+          "timer": "frenzy_enemy_timer"
+        }
+      ],
+      "frame": 7752,
+      "gap": 0,
+      "previous_frame": 7751,
+      "ram_sha256_after": "dcdd4e7b54e245b130a6f766b56c96c86dc3442367c0fd98426778a1a01d45c6",
+      "ram_sha256_before": "bfaff7f4bf170e9eabcb497f19bb1138313e67e1580bcb93a03634c71daa1fcb",
+      "run_directory": "local/experiments/E056/active-brake-001"
+    },
+    {
+      "events": [
+        {
+          "changes": [
+            {
+              "after": 1,
+              "before": 0,
+              "field": "collision_bits_raw"
+            }
+          ],
+          "kind": "collision_bits_changed",
+          "slot": 4
+        },
+        {
+          "address": 1863,
+          "after": 255,
+          "before": 0,
+          "interpretation": "net_byte_change_only",
+          "kind": "timer_reload_observed",
+          "timer": "timer_control"
+        },
+        {
+          "changes": [
+            {
+              "after": 11,
+              "before": 8,
+              "field": "engine"
+            }
+          ],
+          "kind": "control_state_change"
+        },
+        {
+          "kind": "death_signal_started",
+          "meaning": "same_byte_predicate_as_V2_V3_not_cause_or_attempt_count"
+        }
+      ],
+      "frame": 7793,
+      "gap": 0,
+      "previous_frame": 7792,
+      "ram_sha256_after": "f1e8170269d1094b5a851178bffe1e9e4d849e73aa00307b69a0225cd75ebb73",
+      "ram_sha256_before": "2d472cb2b747fa9aef36e8cb27a66743ea0beca11109a971ac60836c6bc26418",
+      "run_directory": "local/experiments/E056/active-brake-001"
+    },
+    {
+      "events": [
+        {
+          "kind": "observation_gap",
+          "missing_end": 7299,
+          "missing_frames": 7267,
+          "missing_start": 33
+        },
+        {
+          "changes": [
+            {
+              "after": 18,
+              "before": 0,
+              "field": "id"
+            },
+            {
+              "after": 12,
+              "before": 0,
+              "field": "page"
+            },
+            {
+              "after": 16,
+              "before": 0,
+              "field": "x"
+            },
+            {
+              "after": 128,
+              "before": 0,
+              "field": "x_fraction"
+            },
+            {
+              "after": 240,
+              "before": 0,
+              "field": "y"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "y_high"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "direction"
+            },
+            {
+              "after": 3,
+              "before": 0,
+              "field": "y_speed_raw"
+            },
+            {
+              "after": 233,
+              "before": 0,
+              "field": "y_position_fraction_raw"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "offscreen_mask_raw"
+            },
+            {
+              "after": 9,
+              "before": 0,
+              "field": "bounding_box_control_raw"
+            }
+          ],
+          "kind": "endpoint_change_across_gap",
+          "slot": 0,
+          "timing": "unknown_within_unsampled_interval"
+        },
+        {
+          "changes": [
+            {
+              "after": 1,
+              "before": 0,
+              "field": "flag"
+            },
+            {
+              "after": 17,
+              "before": 0,
+              "field": "id"
+            },
+            {
+              "after": 12,
+              "before": 0,
+              "field": "page"
+            },
+            {
+              "after": 48,
+              "before": 0,
+              "field": "x"
+            },
+            {
+              "after": 160,
+              "before": 0,
+              "field": "x_fraction"
+            },
+            {
+              "after": 40,
+              "before": 0,
+              "field": "y"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "y_high"
+            },
+            {
+              "after": 36,
+              "before": 0,
+              "field": "speed_raw"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "direction"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "y_speed_raw"
+            },
+            {
+              "after": 3,
+              "before": 0,
+              "field": "bounding_box_control_raw"
+            }
+          ],
+          "kind": "endpoint_change_across_gap",
+          "slot": 1,
+          "timing": "unknown_within_unsampled_interval"
+        },
+        {
+          "changes": [
+            {
+              "after": 1,
+              "before": 0,
+              "field": "flag"
+            },
+            {
+              "after": 18,
+              "before": 0,
+              "field": "id"
+            },
+            {
+              "after": 11,
+              "before": 0,
+              "field": "page"
+            },
+            {
+              "after": 157,
+              "before": 0,
+              "field": "x"
+            },
+            {
+              "after": 184,
+              "before": 0,
+              "field": "y"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "y_high"
+            },
+            {
+              "after": 8,
+              "before": 0,
+              "field": "speed_raw"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "direction"
+            },
+            {
+              "after": 161,
+              "before": 0,
+              "field": "y_position_fraction_raw"
+            },
+            {
+              "after": 9,
+              "before": 0,
+              "field": "bounding_box_control_raw"
+            }
+          ],
+          "kind": "endpoint_change_across_gap",
+          "slot": 2,
+          "timing": "unknown_within_unsampled_interval"
+        },
+        {
+          "changes": [
+            {
+              "after": 1,
+              "before": 0,
+              "field": "flag"
+            },
+            {
+              "after": 18,
+              "before": 0,
+              "field": "id"
+            },
+            {
+              "after": 5,
+              "before": 0,
+              "field": "state"
+            },
+            {
+              "after": 12,
+              "before": 0,
+              "field": "page"
+            },
+            {
+              "after": 22,
+              "before": 0,
+              "field": "x"
+            },
+            {
+              "after": 67,
+              "before": 0,
+              "field": "y"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "y_high"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "direction"
+            },
+            {
+              "after": 3,
+              "before": 0,
+              "field": "y_speed_raw"
+            },
+            {
+              "after": 216,
+              "before": 0,
+              "field": "y_position_fraction_raw"
+            },
+            {
+              "after": 9,
+              "before": 0,
+              "field": "bounding_box_control_raw"
+            }
+          ],
+          "kind": "endpoint_change_across_gap",
+          "slot": 3,
+          "timing": "unknown_within_unsampled_interval"
+        },
+        {
+          "changes": [
+            {
+              "after": 18,
+              "before": 0,
+              "field": "id"
+            },
+            {
+              "after": 12,
+              "before": 0,
+              "field": "page"
+            },
+            {
+              "after": 16,
+              "before": 0,
+              "field": "x"
+            },
+            {
+              "after": 128,
+              "before": 0,
+              "field": "x_fraction"
+            },
+            {
+              "after": 248,
+              "before": 0,
+              "field": "y"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "y_high"
+            },
+            {
+              "after": 8,
+              "before": 0,
+              "field": "speed_raw"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "direction"
+            },
+            {
+              "after": 220,
+              "before": 0,
+              "field": "y_position_fraction_raw"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "offscreen_mask_raw"
+            },
+            {
+              "after": 9,
+              "before": 0,
+              "field": "bounding_box_control_raw"
+            }
+          ],
+          "kind": "endpoint_change_across_gap",
+          "slot": 4,
+          "timing": "unknown_within_unsampled_interval"
+        },
+        {
+          "changes": [
+            {
+              "after": 18,
+              "before": 0,
+              "field": "id"
+            },
+            {
+              "after": 10,
+              "before": 0,
+              "field": "page"
+            },
+            {
+              "after": 2,
+              "before": 0,
+              "field": "x"
+            },
+            {
+              "after": 136,
+              "before": 0,
+              "field": "y"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "y_high"
+            },
+            {
+              "after": 240,
+              "before": 0,
+              "field": "speed_raw"
+            },
+            {
+              "after": 2,
+              "before": 0,
+              "field": "direction"
+            },
+            {
+              "after": 244,
+              "before": 0,
+              "field": "y_position_fraction_raw"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "offscreen_mask_raw"
+            },
+            {
+              "after": 3,
+              "before": 0,
+              "field": "bounding_box_control_raw"
+            }
+          ],
+          "kind": "endpoint_change_across_gap",
+          "slot": 5,
+          "timing": "unknown_within_unsampled_interval"
+        },
+        {
+          "changes": [
+            {
+              "after": 3,
+              "before": 0,
+              "field": "world"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "mode"
+            },
+            {
+              "after": 3,
+              "before": 2,
+              "field": "task"
+            },
+            {
+              "after": 8,
+              "before": 0,
+              "field": "engine"
+            },
+            {
+              "after": {
+                "area_pointer": 194,
+                "entrance_page": 6
+              },
+              "before": {
+                "area_pointer": 37,
+                "entrance_page": 0
+              },
+              "field": "selected_destination"
+            },
+            {
+              "after": {
+                "area_data_offset": 70,
+                "enemy_data_offset": 13,
+                "enemy_object_page": 12,
+                "enemy_object_page_select": 0
+              },
+              "before": {
+                "area_data_offset": 10,
+                "enemy_data_offset": 0,
+                "enemy_object_page": 0,
+                "enemy_object_page_select": 0
+              },
+              "field": "parser_raw"
+            },
+            {
+              "after": [
+                57,
+                165,
+                155,
+                158
+              ],
+              "before": [
+                144,
+                166,
+                1,
+                159
+              ],
+              "field": "loaded_pointer_bytes"
+            },
+            {
+              "after": 42297,
+              "before": 42640,
+              "field": "area_data_pointer"
+            },
+            {
+              "after": 40603,
+              "before": 40705,
+              "field": "enemy_data_pointer"
+            },
+            {
+              "after": {
+                "bounding_box_raw": [
+                  242,
+                  175,
+                  252,
+                  187
+                ],
+                "collision_bits_raw": 255,
+                "facing": 1,
+                "moving": 1,
+                "speed": 24,
+                "speed_raw": 24,
+                "state": 1,
+                "x_256": 809728,
+                "y": 155,
+                "y_high": 1,
+                "y_speed_raw": 253
+              },
+              "before": {
+                "bounding_box_raw": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "collision_bits_raw": 0,
+                "facing": 0,
+                "moving": 0,
+                "speed": 0,
+                "speed_raw": 0,
+                "state": 0,
+                "x_256": 0,
+                "y": 0,
+                "y_high": 0,
+                "y_speed_raw": 0
+              },
+              "field": "player"
+            },
+            {
+              "after": 2924,
+              "before": 0,
+              "field": "camera_pixels"
+            },
+            {
+              "after": 13,
+              "before": 24,
+              "field": "internal_frame_counter"
+            },
+            {
+              "after": 1,
+              "before": 0,
+              "field": "internal_counter_parity"
+            },
+            {
+              "after": 0,
+              "before": 17,
+              "field": "interval_timer"
+            },
+            {
+              "after": 3,
+              "before": 0,
+              "field": "ordinary_occupied_flags"
+            },
+            {
+              "after": 3,
+              "before": 0,
+              "field": "all_occupied_flags"
+            }
+          ],
+          "group": "context",
+          "kind": "endpoint_change_across_gap",
+          "timing": "unknown_within_unsampled_interval"
+        },
+        {
+          "changes": [
+            {
+              "after": 68,
+              "before": 0,
+              "field": "frenzy_enemy_timer"
+            }
+          ],
+          "group": "timers",
+          "kind": "endpoint_change_across_gap",
+          "timing": "unknown_within_unsampled_interval"
+        }
+      ],
+      "frame": 7300,
+      "gap": 7267,
+      "previous_frame": 32,
+      "ram_sha256_after": "fb8c065029e3fa2c9ecbae07d769bea290b7689ba410d55548142d462de0faa7",
+      "ram_sha256_before": "947b59bee1c997b9d9d801f5654503340aaa0877058a5aea68db3c02a545b973",
+      "run_directory": "local/experiments/E056/stair-pass-001"
+    },
+    {
+      "events": [
+        {
+          "identity": "cause_and_hidden_lifetimes_unknown",
+          "kind": "slot_retirement_observed",
+          "slot": 2
+        },
+        {
+          "changes": [
+            {
+              "after": 4,
+              "before": 0,
+              "field": "offscreen_mask_raw"
+            }
+          ],
+          "kind": "offscreen_mask_changed",
+          "slot": 3
+        }
+      ],
+      "frame": 7741,
+      "gap": 0,
+      "previous_frame": 7740,
+      "ram_sha256_after": "ca6d07ca85edf1a35176e63595c4f43964d9cdf1fbea8331d76e7c0e2c12d0cd",
+      "ram_sha256_before": "79d41de2e23f3396da30dd8775ddb898788f79aeb54f8a7a64990c0b093ffc31",
+      "run_directory": "local/experiments/E056/stair-pass-001"
+    },
+    {
+      "events": [
+        {
+          "identity": "initializer_and_hidden_lifetimes_unknown",
+          "kind": "slot_activation_observed",
+          "slot": 2
+        },
+        {
+          "changes": [
+            {
+              "after": 1,
+              "before": 0,
+              "field": "state"
+            }
+          ],
+          "kind": "slot_state_change",
+          "slot": 4
+        },
+        {
+          "address": 1935,
+          "after": 128,
+          "before": 1,
+          "interpretation": "net_byte_change_only",
+          "kind": "timer_reload_observed",
+          "timer": "frenzy_enemy_timer"
+        }
+      ],
+      "frame": 7752,
+      "gap": 0,
+      "previous_frame": 7751,
+      "ram_sha256_after": "dcdd4e7b54e245b130a6f766b56c96c86dc3442367c0fd98426778a1a01d45c6",
+      "ram_sha256_before": "bfaff7f4bf170e9eabcb497f19bb1138313e67e1580bcb93a03634c71daa1fcb",
+      "run_directory": "local/experiments/E056/stair-pass-001"
+    },
+    {
+      "events": [
+        {
+          "identity": "cause_and_hidden_lifetimes_unknown",
+          "kind": "slot_retirement_observed",
+          "slot": 3
+        }
+      ],
+      "frame": 7870,
+      "gap": 0,
+      "previous_frame": 7869,
+      "ram_sha256_after": "4ff0570e6cc0b5de32eceb72955e8c7ce0e87bd437a6133e1d8bcb7ceeb14e2b",
+      "ram_sha256_before": "59a66b200b210d08a0587c83c21507d3b204ba6acf9f34bdacea38cddd4c97e5",
+      "run_directory": "local/experiments/E056/stair-pass-001"
+    },
+    {
+      "events": [
+        {
+          "identity": "initializer_and_hidden_lifetimes_unknown",
+          "kind": "slot_activation_observed",
+          "slot": 3
+        },
+        {
+          "address": 1935,
+          "after": 128,
+          "before": 1,
+          "interpretation": "net_byte_change_only",
+          "kind": "timer_reload_observed",
+          "timer": "frenzy_enemy_timer"
+        }
+      ],
+      "frame": 7880,
+      "gap": 0,
+      "previous_frame": 7879,
+      "ram_sha256_after": "06bb9126f62b74f9cdd45c70a6ba4aa03f6cdfcc488c85d05af68eff7dfe6b7b",
+      "ram_sha256_before": "4a56e7459256c99e73b215d4927bfe4402b159563e427043738b10356122e13f",
+      "run_directory": "local/experiments/E056/stair-pass-001"
+    },
+    {
+      "events": [
+        {
+          "kind": "observation_endpoint",
+          "reason": "last_sample"
+        }
+      ],
+      "frame": 7900,
+      "gap": 0,
+      "previous_frame": 7899,
+      "ram_sha256_after": "e0cd6ba936bd219068846bd154a7eb0e88b817c72ecbe001913ee7d38b5573bc",
+      "ram_sha256_before": "c7c631253c0016a08f6407b18d4e3607612b6724d839844be49a22d9e8eab091",
+      "run_directory": "local/experiments/E056/stair-pass-001"
+    }
+  ],
+  "snapshot_count": 5481,
+  "timing_gain": null,
+  "v3_emitted_multi_source_context_rows": 17
+}

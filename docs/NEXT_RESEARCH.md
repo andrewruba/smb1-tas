@@ -7,6 +7,14 @@ way around the 21-frame quantization. Wider ordinary movement grids are not the
 next step. A successful pre-final change must start the correct next section
 earlier; a final-world candidate must improve the calibrated displayed finish.
 
+[E058](../experiments/E058-harness-inventory-report/RESULTS.md) completes the
+requested testing breakpoint with an offline inventory report. Six archived
+runs supply5,481 observations;102 tests and2,508 independent slot-field checks
+pass. It distinguishes timer reloads without activation, replacements, sparse
+coverage and failure history. Use it to inspect the living setup before expanding
+an inventory-dependent family. It adds no gameplay, new mechanism or timing gain;
+loaded-room instruction observation remains a separate proposal.
+
 [E057](../experiments/E057-retention-prerequisites/RESULTS.md) completes four
 source/retained-evidence checks with no new gameplay. Current E056oldSpiny0 has
 no ordinary turn partner: the others cannot close the63px gap, its projected

@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "E058",
   "title": "Regress offline inventory and timer-event reports",
-  "status": "planned",
+  "status": "completed",
   "baseline_record": "R000",
   "created_at": "2026-11-26",
-  "summary": "Define a read-only report over six archived runs: separate slot activation, retirement and descriptor changes from timer reloads; retain gaps, collision bytes, failure signals and movie provenance. Zero new gameplay or timing claim.",
+  "summary": "Offline inventory report verified on six archives,10 episodes and5,481 existing RAM snapshots:396 event records,2,508 independent field checks,102 tests. Separates timer-only reloads, activation, retirement, collision-byte changes, sparse gaps and failure history. Zero new gameplay or timing gain.",
   "record_ids": []
 }
