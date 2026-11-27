@@ -86,3 +86,48 @@ for hold in 11 12 13 14; do
   python3 experiments/E128-four-two-clip-steering/brake.py "$hold"
 done
 ```
+
+## Upper-shelf opening and downstream brick test
+
+From the wider movie on 6703, hold Right+B throughout. Start a fresh
+A on 6704 and hold it 19 through 23 updates. Observe uninterrupted
+running through 6843. Five changed histories and the parent completed
+with one restored control. All five stay on the shelf across the
+first gap. The [19-update movie](candidates/upper-shelf-run.fm2) lands
+at X340.5625/Y112 on 6733 and reaches X468.0625/Y112 on 6784,
+clearing the X480 clip approach at running speed. Original-start
+pinned FCEUX reproduces X615.5625/Y112 and camera 503 on 6843.
+That is a same-frame lead of 52.5625 pixels over E122 with 112
+integer pixels of camera separation.
+
+Continuous Right+B beyond 6843 meets three Goombas near X665.
+From the 19-update movie, a 112-history scout varied the fresh-A
+frame from 6853 to 6860 and the hold between 1–6 or 8 updates.
+Each hop ran with Right+B, either continuously or with Left+B on
+6904–6908 and 6926. A one-update A tap on 6853 clears the group
+and keeps running speed to the shelf edge on 6903. The five-update
+brake keeps Mario below the first floating strip at X800. The
+[selected lower launch](candidates/lower-launch.fm2) is grounded
+on 6926 at X821.5/Y176 with raw speed 40, facing left, with 112
+integer pixels of camera separation.
+
+The second strip begins at X864/Y144 and has air beneath it.
+`DoFootCheck` can still stop horizontal movement on a low landing
+sample. `ImpedePlayerMove` can reset the side timer, which holds
+the camera in `ScrollHandler`. Test whether a fresh jump at the
+lower launch can use these contacts to increase separation while
+retaining the lead. Hold A on 6927 for 10–13 updates in separate
+batches. Independently vary zero to two B-only updates, four to eight
+Left+B updates, zero to two middle B-only updates, and Right+B
+thereafter. Add an optional B-only update on 6941, 6942 or 6943.
+Include continuous Right+B and the same running jump without braking.
+Observe first brick stop, landing on top of the strip, and live
+position and separation through 6982. Only contact states with enough
+remaining lead and separation justify carrying the inputs to the
+source-pipe deadline.
+
+```sh
+for hold in 10 11 12 13; do
+  python3 experiments/E128-four-two-clip-steering/second_edge.py "$hold"
+done
+```
