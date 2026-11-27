@@ -8,7 +8,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-RUNS = ['donor-002', 'r000-001']
+RUNS = ['donor-002', 'r000-001', 'title42-001', 'control197-001']
 FIELDS = {
     'world': 0x75f, 'level': 0x75c, 'mode': 0x770, 'task': 0x772,
     'engine': 0xe, 'area_type': 0x74e, 'selected_pointer': 0x750,
@@ -52,6 +52,8 @@ def summarize(name):
     previous_engine = None
     previous_star = None
     snapshots = {32, 33, 34, 42, 43, 195, 196, 197, 198, 6000}
+    if name == 'control197-001':
+        snapshots.update({985, 1580, 1593, 1594, 1919, 1920, 4059, 4060, 4061, 4069, 4070, 4074, 4075, 4087, 4120, 4388, 4391, 4400, 4401, 4402, 5319})
     for f, b in states.items():
         active = b[0x770] == 1 and b[0x772] == 3
         if active and b[0xe] == 8:

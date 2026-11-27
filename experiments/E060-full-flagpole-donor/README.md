@@ -102,3 +102,45 @@ The native V3 harness is deferred until startup and concrete contacts are
 established. Source/trace interpretation does not establish BizHawk/FCEUX
 full-state equivalence. A successful adapted prefix would only demonstrate its
 own reachable game interaction and measured setup cost.
+
+### Completed adapted observations
+
+Both fixed adaptations completed6000 observed frames. `title42` first dies on964
+and never reaches1-2. `control197` reaches the full flagpole shortcut on4401 and
+correct underground1-2 control on5319, **2833 frames later than R0002486**.
+This reproduces the attributed interaction in an adapted original-start FCEUX
+movie; the unmodified BizHawk movie is still not cross-core verified.
+
+The instruction hook at4401 sees playerX3159.3125/Y166 rising at raw vertical
+speed-1. The completed frame has engine5 and saved flag collisionY166 while
+the flag remains high atY48. On4402, rightward collision starts star task2.
+Tasks3/4/5 occur4628/4660/4776. The captured4401 image confirms the pole-base
+contact. This is an actual slide-and-castle-walk bypass, not merely a low grab.
+
+The useful route mechanism precedes that contact:
+
+- Koopa0 falls into a pit, reachesY206 on1593, and is stopped on1594. At1920
+  its revival timer expires; it becomes a walking Koopa while retainingY206.
+  The wrapped enemy background check prevents a new falling-state assignment,
+  so it walks through terrain at0.5pixels/update.
+- Mario contacts it at4060 with playerY207. The resulting bounce lets Mario
+  enter the lower floor, reaching groundedY192 on4075. Side-contact corrections
+  and three small jumps complete the entry. From the resulting lower support,
+  Mario accelerates to2.5pixels/update through the floor without that enemy.
+- A fresh jump at4391 rises fromY192 to the166 flag contact. Thus the enemy is
+  used to enter the floor upstream; it need not travel to the flagpole.
+
+Relevant source is `MoveNormalEnemy`/`ReviveStunned` (prg.asm8335–8410),
+`HandleStompedShellE` (10681–10700), the enemy Y exclusion (11912–11925), and
+`DoFootCheck`/`LandPlyr` (11180–11237). Full RAM and executed stomp/flag hooks
+support the observations; exact unsampled instruction paths remain source
+interpretation. Four completed FCEUX observations total24,000 frames, including
+two new adapted histories. All output hashes and callback ownership checks pass.
+
+The long1-1 setup is not a candidate improvement. A concrete new transfer lead
+is using the already retained E059 deepY206 shell to enter8-2's lower floor,
+then bypass the cannon/Bill route. Its current first bounce starts atY184,
+not the donor's207, and there is a48-pixel pit beyond the first cannon. Both
+entry geometry and later pit crossings require new bounded evidence. This
+changes the question from transporting an enemy to the flag to routing Mario
+under the floor. No such transfer or faster run has yet been demonstrated.

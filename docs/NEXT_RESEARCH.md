@@ -7,6 +7,22 @@ way around the 21-frame quantization. Wider ordinary movement grids are not the
 next step. A successful pre-final change must start the correct next section
 earlier; a final-world candidate must improve the calibrated displayed finish.
 
+[E060](../experiments/E060-full-flagpole-donor/README.md) retrieves the attributed
+10643S donor and reproduces its1-1 full flagpole shortcut in a precisely labeled
+startup-adapted FCEUX movie. Its1-2 start5319 is2833 frames behind R000; the raw
+BizHawk input conversion does not start gameplay on the pinned FCEUX core.
+The concrete new route lead is Mario entering the lower floor from aY207 bounce
+on aY206 Koopa, then running through terrain atY192 and jumping into the flag.
+The enemy enables upstream entry rather than a final bounce at the pole.
+
+[E059](../experiments/E059-shallow-shell/README.md) supplies nearby8-2 deep and
+shallow shell fixtures. Its tested shallow-shell transport loses the shell;
+the late ordinary-wrap bound misses by15 updates. A new lower-floor Mario route
+would change that constraint, but its current deep-shell bounce beginsY184
+instead of207 and the first cannon is followed by a48px pit. Establish actual
+lower-floor support before testing a complete ending. The current best remains
+R000 at17,868 displayed frames.
+
 [E058](../experiments/E058-harness-inventory-report/RESULTS.md) completes the
 requested testing breakpoint with an offline inventory report. Six archived
 runs supply5,481 observations;102 tests and2,508 independent slot-field checks
