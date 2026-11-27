@@ -1,0 +1,2629 @@
+{
+  "run_path": "local/experiments/E061/early-001",
+  "run_sha256": "f510993c7e2e536b761a59360ba40c1e3f1ef2b87828661b5473d1f7bc33ea8b",
+  "trace_sha256": "f47354e9e211d70edcc870e78b91e070f2b286d39724328367818e89e0ea3aac",
+  "source_commit": "cbb3a7a14f9ac189de0d9caab40e4d5247a64a21",
+  "counters": {
+    "episodes": 147,
+    "control_replays": 1,
+    "emulated_frames": 32549,
+    "comparison_frames": 137,
+    "context_snapshots": 0,
+    "context_events": 0
+  },
+  "milestone_count": 0,
+  "episodes": {
+    "baseline": {
+      "first_stair_collision": {
+        "frame": 12339,
+        "x_fixed256": 840560,
+        "y": 160,
+        "speed": 0
+      },
+      "best_low_x_fixed256": null,
+      "best_collision_eligible_x_fixed256": null,
+      "grounded_lower_frames": [
+        {
+          "frame": 12317,
+          "x_fixed256": 835056
+        }
+      ],
+      "terminal": {
+        "x_fixed256": 846000,
+        "y": 48,
+        "y_high": 1,
+        "engine": 8
+      }
+    },
+    "left-12274-n12-r12300": {
+      "first_stair_collision": {
+        "frame": 12305,
+        "x_fixed256": 840496,
+        "y": 128,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840416,
+      "best_collision_eligible_x_fixed256": 840416,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 866016,
+        "y": 15,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12274-n12-r12302": {
+      "first_stair_collision": {
+        "frame": 12305,
+        "x_fixed256": 840352,
+        "y": 132,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840400,
+      "best_collision_eligible_x_fixed256": 840400,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 867904,
+        "y": 40,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12274-n12-r12304": {
+      "first_stair_collision": {
+        "frame": 12305,
+        "x_fixed256": 840272,
+        "y": 132,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840368,
+      "best_collision_eligible_x_fixed256": 840368,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 867504,
+        "y": 40,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12274-n12-r12306": {
+      "first_stair_collision": {
+        "frame": 12305,
+        "x_fixed256": 840256,
+        "y": 132,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840304,
+      "best_collision_eligible_x_fixed256": 840304,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 869440,
+        "y": 40,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12274-n12-r12308": {
+      "first_stair_collision": {
+        "frame": 12305,
+        "x_fixed256": 840256,
+        "y": 132,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840400,
+      "best_collision_eligible_x_fixed256": 840400,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 869088,
+        "y": 40,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12274-n14-r12300": {
+      "first_stair_collision": {
+        "frame": 12307,
+        "x_fixed256": 840416,
+        "y": 140,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840400,
+      "best_collision_eligible_x_fixed256": 840400,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 869968,
+        "y": 40,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12274-n14-r12302": {
+      "first_stair_collision": {
+        "frame": 12307,
+        "x_fixed256": 840416,
+        "y": 140,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840368,
+      "best_collision_eligible_x_fixed256": 840368,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 869696,
+        "y": 40,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12274-n14-r12304": {
+      "first_stair_collision": {
+        "frame": 12307,
+        "x_fixed256": 840416,
+        "y": 140,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840352,
+      "best_collision_eligible_x_fixed256": 840352,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 869808,
+        "y": 40,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12274-n14-r12306": {
+      "first_stair_collision": {
+        "frame": 12307,
+        "x_fixed256": 840416,
+        "y": 140,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840416,
+      "best_collision_eligible_x_fixed256": 840416,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 870032,
+        "y": 40,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12274-n14-r12308": {
+      "first_stair_collision": {
+        "frame": 12307,
+        "x_fixed256": 840416,
+        "y": 140,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840400,
+      "best_collision_eligible_x_fixed256": 840400,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 867904,
+        "y": 40,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12274-n16-r12300": {
+      "first_stair_collision": {
+        "frame": 12309,
+        "x_fixed256": 840416,
+        "y": 144,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840384,
+      "best_collision_eligible_x_fixed256": 840384,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871312,
+        "y": 36,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12274-n16-r12302": {
+      "first_stair_collision": {
+        "frame": 12309,
+        "x_fixed256": 840256,
+        "y": 144,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840368,
+      "best_collision_eligible_x_fixed256": 840368,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 870528,
+        "y": 36,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12274-n16-r12304": {
+      "first_stair_collision": {
+        "frame": 12310,
+        "x_fixed256": 840480,
+        "y": 144,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840288,
+      "best_collision_eligible_x_fixed256": 840272,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 863920,
+        "y": 11,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12274-n16-r12306": {
+      "first_stair_collision": {
+        "frame": 12310,
+        "x_fixed256": 840320,
+        "y": 148,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840400,
+      "best_collision_eligible_x_fixed256": 840400,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 870240,
+        "y": 36,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12274-n16-r12308": {
+      "first_stair_collision": {
+        "frame": 12311,
+        "x_fixed256": 840544,
+        "y": 152,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840384,
+      "best_collision_eligible_x_fixed256": 840384,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871344,
+        "y": 36,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12274-n18-r12300": {
+      "first_stair_collision": {
+        "frame": 12309,
+        "x_fixed256": 840416,
+        "y": 144,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840384,
+      "best_collision_eligible_x_fixed256": 840384,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871312,
+        "y": 36,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12274-n18-r12302": {
+      "first_stair_collision": {
+        "frame": 12309,
+        "x_fixed256": 840256,
+        "y": 144,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840368,
+      "best_collision_eligible_x_fixed256": 840368,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 870528,
+        "y": 36,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12274-n18-r12304": {
+      "first_stair_collision": {
+        "frame": 12310,
+        "x_fixed256": 840480,
+        "y": 144,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840288,
+      "best_collision_eligible_x_fixed256": 840272,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 863920,
+        "y": 11,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12274-n18-r12306": {
+      "first_stair_collision": {
+        "frame": 12310,
+        "x_fixed256": 840320,
+        "y": 148,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840400,
+      "best_collision_eligible_x_fixed256": 840400,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 870240,
+        "y": 36,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12274-n18-r12308": {
+      "first_stair_collision": {
+        "frame": 12311,
+        "x_fixed256": 840544,
+        "y": 152,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840384,
+      "best_collision_eligible_x_fixed256": 840384,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871344,
+        "y": 36,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12274-n20-r12300": {
+      "first_stair_collision": {
+        "frame": 12309,
+        "x_fixed256": 840416,
+        "y": 144,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840384,
+      "best_collision_eligible_x_fixed256": 840384,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871312,
+        "y": 36,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12274-n20-r12302": {
+      "first_stair_collision": {
+        "frame": 12309,
+        "x_fixed256": 840256,
+        "y": 144,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840368,
+      "best_collision_eligible_x_fixed256": 840368,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 870528,
+        "y": 36,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12274-n20-r12304": {
+      "first_stair_collision": {
+        "frame": 12310,
+        "x_fixed256": 840480,
+        "y": 144,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840288,
+      "best_collision_eligible_x_fixed256": 840272,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 863920,
+        "y": 11,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12274-n20-r12306": {
+      "first_stair_collision": {
+        "frame": 12310,
+        "x_fixed256": 840320,
+        "y": 148,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840400,
+      "best_collision_eligible_x_fixed256": 840400,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 870240,
+        "y": 36,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12274-n20-r12308": {
+      "first_stair_collision": {
+        "frame": 12311,
+        "x_fixed256": 840544,
+        "y": 152,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840384,
+      "best_collision_eligible_x_fixed256": 840384,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871344,
+        "y": 36,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12274-n22-r12300": {
+      "first_stair_collision": {
+        "frame": 12310,
+        "x_fixed256": 840336,
+        "y": 148,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840400,
+      "best_collision_eligible_x_fixed256": 840400,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 870336,
+        "y": 36,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12274-n22-r12302": {
+      "first_stair_collision": {
+        "frame": 12311,
+        "x_fixed256": 840464,
+        "y": 152,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840384,
+      "best_collision_eligible_x_fixed256": 840384,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 870992,
+        "y": 36,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12274-n22-r12304": {
+      "first_stair_collision": {
+        "frame": 12311,
+        "x_fixed256": 840208,
+        "y": 152,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840352,
+      "best_collision_eligible_x_fixed256": 840352,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871280,
+        "y": 36,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12274-n22-r12306": {
+      "first_stair_collision": {
+        "frame": 12312,
+        "x_fixed256": 840336,
+        "y": 156,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840400,
+      "best_collision_eligible_x_fixed256": 840400,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871488,
+        "y": 36,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12274-n22-r12308": {
+      "first_stair_collision": {
+        "frame": 12313,
+        "x_fixed256": 840464,
+        "y": 160,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840400,
+      "best_collision_eligible_x_fixed256": 840400,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 863456,
+        "y": 15,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12276-n12-r12300": {
+      "first_stair_collision": {
+        "frame": 12304,
+        "x_fixed256": 840336,
+        "y": 132,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840336,
+      "best_collision_eligible_x_fixed256": 840336,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 869888,
+        "y": 44,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12276-n12-r12302": {
+      "first_stair_collision": {
+        "frame": 12304,
+        "x_fixed256": 840192,
+        "y": 132,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840240,
+      "best_collision_eligible_x_fixed256": 840240,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 869456,
+        "y": 44,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12276-n12-r12304": {
+      "first_stair_collision": {
+        "frame": 12305,
+        "x_fixed256": 840560,
+        "y": 136,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840432,
+      "best_collision_eligible_x_fixed256": 840432,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 869296,
+        "y": 44,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12276-n12-r12306": {
+      "first_stair_collision": {
+        "frame": 12305,
+        "x_fixed256": 840512,
+        "y": 136,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840416,
+      "best_collision_eligible_x_fixed256": 840416,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 869376,
+        "y": 44,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12276-n12-r12308": {
+      "first_stair_collision": {
+        "frame": 12305,
+        "x_fixed256": 840512,
+        "y": 136,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840288,
+      "best_collision_eligible_x_fixed256": 840288,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 869840,
+        "y": 44,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12276-n14-r12300": {
+      "first_stair_collision": {
+        "frame": 12306,
+        "x_fixed256": 840368,
+        "y": 140,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840368,
+      "best_collision_eligible_x_fixed256": 840368,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872192,
+        "y": 44,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12276-n14-r12302": {
+      "first_stair_collision": {
+        "frame": 12306,
+        "x_fixed256": 840368,
+        "y": 140,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840400,
+      "best_collision_eligible_x_fixed256": 840400,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871712,
+        "y": 44,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12276-n14-r12304": {
+      "first_stair_collision": {
+        "frame": 12306,
+        "x_fixed256": 840368,
+        "y": 140,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840432,
+      "best_collision_eligible_x_fixed256": 840432,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871904,
+        "y": 44,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12276-n14-r12306": {
+      "first_stair_collision": {
+        "frame": 12306,
+        "x_fixed256": 840368,
+        "y": 140,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840368,
+      "best_collision_eligible_x_fixed256": 840368,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872000,
+        "y": 44,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12276-n14-r12308": {
+      "first_stair_collision": {
+        "frame": 12306,
+        "x_fixed256": 840368,
+        "y": 140,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840384,
+      "best_collision_eligible_x_fixed256": 840384,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871664,
+        "y": 44,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12276-n16-r12300": {
+      "first_stair_collision": {
+        "frame": 12306,
+        "x_fixed256": 840368,
+        "y": 140,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840368,
+      "best_collision_eligible_x_fixed256": 840368,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872192,
+        "y": 44,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12276-n16-r12302": {
+      "first_stair_collision": {
+        "frame": 12306,
+        "x_fixed256": 840368,
+        "y": 140,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840400,
+      "best_collision_eligible_x_fixed256": 840400,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871712,
+        "y": 44,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12276-n16-r12304": {
+      "first_stair_collision": {
+        "frame": 12306,
+        "x_fixed256": 840368,
+        "y": 140,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840432,
+      "best_collision_eligible_x_fixed256": 840432,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871904,
+        "y": 44,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12276-n16-r12306": {
+      "first_stair_collision": {
+        "frame": 12306,
+        "x_fixed256": 840368,
+        "y": 140,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840368,
+      "best_collision_eligible_x_fixed256": 840368,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872000,
+        "y": 44,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12276-n16-r12308": {
+      "first_stair_collision": {
+        "frame": 12306,
+        "x_fixed256": 840368,
+        "y": 140,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840384,
+      "best_collision_eligible_x_fixed256": 840384,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871664,
+        "y": 44,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12276-n18-r12300": {
+      "first_stair_collision": {
+        "frame": 12307,
+        "x_fixed256": 840240,
+        "y": 144,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840368,
+      "best_collision_eligible_x_fixed256": 840368,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871408,
+        "y": 44,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12276-n18-r12302": {
+      "first_stair_collision": {
+        "frame": 12308,
+        "x_fixed256": 840496,
+        "y": 144,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840304,
+      "best_collision_eligible_x_fixed256": 840272,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 865040,
+        "y": 19,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12276-n18-r12304": {
+      "first_stair_collision": {
+        "frame": 12308,
+        "x_fixed256": 840368,
+        "y": 148,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840432,
+      "best_collision_eligible_x_fixed256": 840432,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871136,
+        "y": 44,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12276-n18-r12306": {
+      "first_stair_collision": {
+        "frame": 12308,
+        "x_fixed256": 840240,
+        "y": 148,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840432,
+      "best_collision_eligible_x_fixed256": 840432,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872624,
+        "y": 44,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12276-n18-r12308": {
+      "first_stair_collision": {
+        "frame": 12309,
+        "x_fixed256": 840496,
+        "y": 152,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840384,
+      "best_collision_eligible_x_fixed256": 840384,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871696,
+        "y": 44,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12276-n20-r12300": {
+      "first_stair_collision": {
+        "frame": 12308,
+        "x_fixed256": 840224,
+        "y": 148,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840384,
+      "best_collision_eligible_x_fixed256": 840384,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872496,
+        "y": 44,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12276-n20-r12302": {
+      "first_stair_collision": {
+        "frame": 12309,
+        "x_fixed256": 840384,
+        "y": 152,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840400,
+      "best_collision_eligible_x_fixed256": 840400,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871104,
+        "y": 44,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12276-n20-r12304": {
+      "first_stair_collision": {
+        "frame": 12310,
+        "x_fixed256": 840544,
+        "y": 156,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840416,
+      "best_collision_eligible_x_fixed256": 840416,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871312,
+        "y": 44,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12276-n20-r12306": {
+      "first_stair_collision": {
+        "frame": 12310,
+        "x_fixed256": 840320,
+        "y": 156,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840400,
+      "best_collision_eligible_x_fixed256": 840400,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872096,
+        "y": 44,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12276-n20-r12308": {
+      "first_stair_collision": {
+        "frame": 12311,
+        "x_fixed256": 840480,
+        "y": 160,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840448,
+      "best_collision_eligible_x_fixed256": 840384,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 866736,
+        "y": 23,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12276-n22-r12300": {
+      "first_stair_collision": {
+        "frame": 12309,
+        "x_fixed256": 840208,
+        "y": 152,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840368,
+      "best_collision_eligible_x_fixed256": 840368,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872160,
+        "y": 44,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12276-n22-r12302": {
+      "first_stair_collision": {
+        "frame": 12310,
+        "x_fixed256": 840272,
+        "y": 156,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840400,
+      "best_collision_eligible_x_fixed256": 840400,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871680,
+        "y": 44,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12276-n22-r12304": {
+      "first_stair_collision": {
+        "frame": 12311,
+        "x_fixed256": 840336,
+        "y": 160,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840384,
+      "best_collision_eligible_x_fixed256": 840384,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871824,
+        "y": 44,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12276-n22-r12306": {
+      "first_stair_collision": {
+        "frame": 12312,
+        "x_fixed256": 840400,
+        "y": 164,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840368,
+      "best_collision_eligible_x_fixed256": 840368,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871760,
+        "y": 44,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12276-n22-r12308": {
+      "first_stair_collision": {
+        "frame": 12313,
+        "x_fixed256": 840464,
+        "y": 168,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840352,
+      "best_collision_eligible_x_fixed256": 840352,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872144,
+        "y": 44,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12278-n12-r12300": {
+      "first_stair_collision": {
+        "frame": 12303,
+        "x_fixed256": 840496,
+        "y": 128,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840272,
+      "best_collision_eligible_x_fixed256": 840240,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 867296,
+        "y": 23,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12278-n12-r12302": {
+      "first_stair_collision": {
+        "frame": 12303,
+        "x_fixed256": 840304,
+        "y": 132,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840416,
+      "best_collision_eligible_x_fixed256": 840416,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872992,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12278-n12-r12304": {
+      "first_stair_collision": {
+        "frame": 12303,
+        "x_fixed256": 840224,
+        "y": 132,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840416,
+      "best_collision_eligible_x_fixed256": 840416,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872656,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12278-n12-r12306": {
+      "first_stair_collision": {
+        "frame": 12303,
+        "x_fixed256": 840224,
+        "y": 132,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840368,
+      "best_collision_eligible_x_fixed256": 840368,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872032,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12278-n12-r12308": {
+      "first_stair_collision": {
+        "frame": 12303,
+        "x_fixed256": 840224,
+        "y": 132,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840368,
+      "best_collision_eligible_x_fixed256": 840368,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871264,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12278-n14-r12300": {
+      "first_stair_collision": {
+        "frame": 12304,
+        "x_fixed256": 840640,
+        "y": 136,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840384,
+      "best_collision_eligible_x_fixed256": 840384,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872592,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12278-n14-r12302": {
+      "first_stair_collision": {
+        "frame": 12304,
+        "x_fixed256": 840384,
+        "y": 136,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840368,
+      "best_collision_eligible_x_fixed256": 840368,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872832,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12278-n14-r12304": {
+      "first_stair_collision": {
+        "frame": 12304,
+        "x_fixed256": 840240,
+        "y": 136,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840432,
+      "best_collision_eligible_x_fixed256": 840432,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872288,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12278-n14-r12306": {
+      "first_stair_collision": {
+        "frame": 12304,
+        "x_fixed256": 840208,
+        "y": 136,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840400,
+      "best_collision_eligible_x_fixed256": 840400,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872128,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12278-n14-r12308": {
+      "first_stair_collision": {
+        "frame": 12304,
+        "x_fixed256": 840208,
+        "y": 136,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840400,
+      "best_collision_eligible_x_fixed256": 840400,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871360,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12278-n16-r12300": {
+      "first_stair_collision": {
+        "frame": 12306,
+        "x_fixed256": 840512,
+        "y": 144,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840320,
+      "best_collision_eligible_x_fixed256": 840288,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 865968,
+        "y": 27,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12278-n16-r12302": {
+      "first_stair_collision": {
+        "frame": 12306,
+        "x_fixed256": 840448,
+        "y": 144,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840416,
+      "best_collision_eligible_x_fixed256": 840416,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 865152,
+        "y": 27,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12278-n16-r12304": {
+      "first_stair_collision": {
+        "frame": 12306,
+        "x_fixed256": 840384,
+        "y": 144,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840384,
+      "best_collision_eligible_x_fixed256": 840384,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872080,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12278-n16-r12306": {
+      "first_stair_collision": {
+        "frame": 12306,
+        "x_fixed256": 840320,
+        "y": 144,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840400,
+      "best_collision_eligible_x_fixed256": 840400,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871808,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12278-n16-r12308": {
+      "first_stair_collision": {
+        "frame": 12306,
+        "x_fixed256": 840304,
+        "y": 144,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840432,
+      "best_collision_eligible_x_fixed256": 840432,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871456,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12278-n18-r12300": {
+      "first_stair_collision": {
+        "frame": 12307,
+        "x_fixed256": 840448,
+        "y": 144,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840272,
+      "best_collision_eligible_x_fixed256": 840240,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 865168,
+        "y": 23,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12278-n18-r12302": {
+      "first_stair_collision": {
+        "frame": 12307,
+        "x_fixed256": 840256,
+        "y": 148,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840416,
+      "best_collision_eligible_x_fixed256": 840416,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872976,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12278-n18-r12304": {
+      "first_stair_collision": {
+        "frame": 12308,
+        "x_fixed256": 840448,
+        "y": 152,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840432,
+      "best_collision_eligible_x_fixed256": 840432,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871840,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12278-n18-r12306": {
+      "first_stair_collision": {
+        "frame": 12308,
+        "x_fixed256": 840256,
+        "y": 152,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840432,
+      "best_collision_eligible_x_fixed256": 840432,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872640,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12278-n18-r12308": {
+      "first_stair_collision": {
+        "frame": 12309,
+        "x_fixed256": 840464,
+        "y": 156,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840352,
+      "best_collision_eligible_x_fixed256": 840352,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871664,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12278-n20-r12300": {
+      "first_stair_collision": {
+        "frame": 12308,
+        "x_fixed256": 840464,
+        "y": 152,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840368,
+      "best_collision_eligible_x_fixed256": 840368,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872096,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12278-n20-r12302": {
+      "first_stair_collision": {
+        "frame": 12309,
+        "x_fixed256": 840560,
+        "y": 156,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840368,
+      "best_collision_eligible_x_fixed256": 840368,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872032,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12278-n20-r12304": {
+      "first_stair_collision": {
+        "frame": 12309,
+        "x_fixed256": 840272,
+        "y": 156,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840368,
+      "best_collision_eligible_x_fixed256": 840368,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872560,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12278-n20-r12306": {
+      "first_stair_collision": {
+        "frame": 12310,
+        "x_fixed256": 840368,
+        "y": 160,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840432,
+      "best_collision_eligible_x_fixed256": 840432,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872144,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12278-n20-r12308": {
+      "first_stair_collision": {
+        "frame": 12311,
+        "x_fixed256": 840480,
+        "y": 160,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840448,
+      "best_collision_eligible_x_fixed256": 840384,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 866736,
+        "y": 23,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12278-n22-r12300": {
+      "first_stair_collision": {
+        "frame": 12309,
+        "x_fixed256": 840480,
+        "y": 156,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840384,
+      "best_collision_eligible_x_fixed256": 840384,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871792,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12278-n22-r12302": {
+      "first_stair_collision": {
+        "frame": 12310,
+        "x_fixed256": 840480,
+        "y": 160,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840432,
+      "best_collision_eligible_x_fixed256": 840368,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 867040,
+        "y": 27,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12278-n22-r12304": {
+      "first_stair_collision": {
+        "frame": 12311,
+        "x_fixed256": 840480,
+        "y": 160,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840400,
+      "best_collision_eligible_x_fixed256": 840400,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 863920,
+        "y": 23,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12278-n22-r12306": {
+      "first_stair_collision": {
+        "frame": 12312,
+        "x_fixed256": 840480,
+        "y": 168,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840400,
+      "best_collision_eligible_x_fixed256": 840400,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872512,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12278-n22-r12308": {
+      "first_stair_collision": {
+        "frame": 12313,
+        "x_fixed256": 840496,
+        "y": 172,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840384,
+      "best_collision_eligible_x_fixed256": 840384,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872176,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12280-n12-r12300": {
+      "first_stair_collision": {
+        "frame": 12302,
+        "x_fixed256": 840240,
+        "y": 128,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840368,
+      "best_collision_eligible_x_fixed256": 840368,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872816,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12280-n12-r12302": {
+      "first_stair_collision": {
+        "frame": 12303,
+        "x_fixed256": 840592,
+        "y": 128,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840416,
+      "best_collision_eligible_x_fixed256": 840352,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 867936,
+        "y": 23,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12280-n12-r12304": {
+      "first_stair_collision": {
+        "frame": 12303,
+        "x_fixed256": 840528,
+        "y": 128,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840496,
+      "best_collision_eligible_x_fixed256": 840432,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 866848,
+        "y": 23,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12280-n12-r12306": {
+      "first_stair_collision": {
+        "frame": 12303,
+        "x_fixed256": 840528,
+        "y": 128,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840416,
+      "best_collision_eligible_x_fixed256": 840336,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 870192,
+        "y": 23,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12280-n12-r12308": {
+      "first_stair_collision": {
+        "frame": 12303,
+        "x_fixed256": 840528,
+        "y": 128,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840416,
+      "best_collision_eligible_x_fixed256": 840416,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 869424,
+        "y": 23,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12280-n14-r12300": {
+      "first_stair_collision": {
+        "frame": 12304,
+        "x_fixed256": 840240,
+        "y": 136,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840432,
+      "best_collision_eligible_x_fixed256": 840432,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872160,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12280-n14-r12302": {
+      "first_stair_collision": {
+        "frame": 12304,
+        "x_fixed256": 840208,
+        "y": 136,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840352,
+      "best_collision_eligible_x_fixed256": 840352,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872016,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12280-n14-r12304": {
+      "first_stair_collision": {
+        "frame": 12305,
+        "x_fixed256": 840560,
+        "y": 140,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840400,
+      "best_collision_eligible_x_fixed256": 840400,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871840,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12280-n14-r12306": {
+      "first_stair_collision": {
+        "frame": 12305,
+        "x_fixed256": 840528,
+        "y": 140,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840432,
+      "best_collision_eligible_x_fixed256": 840432,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871360,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12280-n14-r12308": {
+      "first_stair_collision": {
+        "frame": 12305,
+        "x_fixed256": 840528,
+        "y": 140,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840432,
+      "best_collision_eligible_x_fixed256": 840432,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871360,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12280-n16-r12300": {
+      "first_stair_collision": {
+        "frame": 12305,
+        "x_fixed256": 840320,
+        "y": 140,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840368,
+      "best_collision_eligible_x_fixed256": 840368,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872000,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12280-n16-r12302": {
+      "first_stair_collision": {
+        "frame": 12305,
+        "x_fixed256": 840192,
+        "y": 140,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840400,
+      "best_collision_eligible_x_fixed256": 840400,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871776,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12280-n16-r12304": {
+      "first_stair_collision": {
+        "frame": 12306,
+        "x_fixed256": 840448,
+        "y": 144,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840400,
+      "best_collision_eligible_x_fixed256": 840400,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 865056,
+        "y": 27,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12280-n16-r12306": {
+      "first_stair_collision": {
+        "frame": 12306,
+        "x_fixed256": 840336,
+        "y": 144,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840400,
+      "best_collision_eligible_x_fixed256": 840400,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871872,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12280-n16-r12308": {
+      "first_stair_collision": {
+        "frame": 12306,
+        "x_fixed256": 840304,
+        "y": 144,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840368,
+      "best_collision_eligible_x_fixed256": 840368,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871712,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12280-n18-r12300": {
+      "first_stair_collision": {
+        "frame": 12306,
+        "x_fixed256": 840368,
+        "y": 144,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840368,
+      "best_collision_eligible_x_fixed256": 840368,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872192,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12280-n18-r12302": {
+      "first_stair_collision": {
+        "frame": 12307,
+        "x_fixed256": 840528,
+        "y": 144,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840352,
+      "best_collision_eligible_x_fixed256": 840320,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 865776,
+        "y": 23,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12280-n18-r12304": {
+      "first_stair_collision": {
+        "frame": 12307,
+        "x_fixed256": 840304,
+        "y": 148,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840352,
+      "best_collision_eligible_x_fixed256": 840352,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871360,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12280-n18-r12306": {
+      "first_stair_collision": {
+        "frame": 12308,
+        "x_fixed256": 840480,
+        "y": 152,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840352,
+      "best_collision_eligible_x_fixed256": 840352,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872016,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12280-n18-r12308": {
+      "first_stair_collision": {
+        "frame": 12308,
+        "x_fixed256": 840352,
+        "y": 152,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840432,
+      "best_collision_eligible_x_fixed256": 840432,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872896,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12280-n20-r12300": {
+      "first_stair_collision": {
+        "frame": 12307,
+        "x_fixed256": 840400,
+        "y": 148,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840384,
+      "best_collision_eligible_x_fixed256": 840384,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871696,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12280-n20-r12302": {
+      "first_stair_collision": {
+        "frame": 12308,
+        "x_fixed256": 840432,
+        "y": 152,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840384,
+      "best_collision_eligible_x_fixed256": 840384,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871856,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12280-n20-r12304": {
+      "first_stair_collision": {
+        "frame": 12309,
+        "x_fixed256": 840464,
+        "y": 156,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840368,
+      "best_collision_eligible_x_fixed256": 840368,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871776,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12280-n20-r12306": {
+      "first_stair_collision": {
+        "frame": 12310,
+        "x_fixed256": 840512,
+        "y": 160,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840432,
+      "best_collision_eligible_x_fixed256": 840368,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 866976,
+        "y": 27,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12280-n20-r12308": {
+      "first_stair_collision": {
+        "frame": 12310,
+        "x_fixed256": 840256,
+        "y": 160,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840432,
+      "best_collision_eligible_x_fixed256": 840432,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871872,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12280-n22-r12302": {
+      "first_stair_collision": {
+        "frame": 12309,
+        "x_fixed256": 840384,
+        "y": 156,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840400,
+      "best_collision_eligible_x_fixed256": 840400,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872912,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12280-n22-r12304": {
+      "first_stair_collision": {
+        "frame": 12310,
+        "x_fixed256": 840336,
+        "y": 160,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840384,
+      "best_collision_eligible_x_fixed256": 840384,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872144,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12280-n22-r12306": {
+      "first_stair_collision": {
+        "frame": 12311,
+        "x_fixed256": 840304,
+        "y": 164,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840352,
+      "best_collision_eligible_x_fixed256": 840352,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871792,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12280-n22-r12308": {
+      "first_stair_collision": {
+        "frame": 12312,
+        "x_fixed256": 840304,
+        "y": 168,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840384,
+      "best_collision_eligible_x_fixed256": 840384,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871312,
+        "y": 48,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12282-n12-r12300": {
+      "first_stair_collision": {
+        "frame": 12302,
+        "x_fixed256": 840560,
+        "y": 128,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840320,
+      "best_collision_eligible_x_fixed256": 840288,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 867664,
+        "y": 27,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12282-n12-r12302": {
+      "first_stair_collision": {
+        "frame": 12302,
+        "x_fixed256": 840432,
+        "y": 132,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840400,
+      "best_collision_eligible_x_fixed256": 840400,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872256,
+        "y": 52,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12282-n12-r12304": {
+      "first_stair_collision": {
+        "frame": 12302,
+        "x_fixed256": 840416,
+        "y": 132,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840416,
+      "best_collision_eligible_x_fixed256": 840416,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871888,
+        "y": 52,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12282-n12-r12306": {
+      "first_stair_collision": {
+        "frame": 12302,
+        "x_fixed256": 840416,
+        "y": 132,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840400,
+      "best_collision_eligible_x_fixed256": 840400,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872928,
+        "y": 52,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12282-n12-r12308": {
+      "first_stair_collision": {
+        "frame": 12302,
+        "x_fixed256": 840416,
+        "y": 132,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840400,
+      "best_collision_eligible_x_fixed256": 840400,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872160,
+        "y": 52,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12282-n14-r12300": {
+      "first_stair_collision": {
+        "frame": 12303,
+        "x_fixed256": 840352,
+        "y": 136,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840368,
+      "best_collision_eligible_x_fixed256": 840368,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872800,
+        "y": 52,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12282-n14-r12302": {
+      "first_stair_collision": {
+        "frame": 12303,
+        "x_fixed256": 840288,
+        "y": 136,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840384,
+      "best_collision_eligible_x_fixed256": 840384,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872976,
+        "y": 52,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12282-n14-r12304": {
+      "first_stair_collision": {
+        "frame": 12303,
+        "x_fixed256": 840224,
+        "y": 136,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840384,
+      "best_collision_eligible_x_fixed256": 840384,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872464,
+        "y": 52,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12282-n14-r12306": {
+      "first_stair_collision": {
+        "frame": 12303,
+        "x_fixed256": 840224,
+        "y": 136,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840384,
+      "best_collision_eligible_x_fixed256": 840384,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872080,
+        "y": 52,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12282-n14-r12308": {
+      "first_stair_collision": {
+        "frame": 12303,
+        "x_fixed256": 840224,
+        "y": 136,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840384,
+      "best_collision_eligible_x_fixed256": 840384,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 873328,
+        "y": 52,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12282-n16-r12300": {
+      "first_stair_collision": {
+        "frame": 12304,
+        "x_fixed256": 840496,
+        "y": 140,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840384,
+      "best_collision_eligible_x_fixed256": 840384,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871664,
+        "y": 52,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12282-n16-r12302": {
+      "first_stair_collision": {
+        "frame": 12304,
+        "x_fixed256": 840336,
+        "y": 140,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840368,
+      "best_collision_eligible_x_fixed256": 840368,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872448,
+        "y": 52,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12282-n16-r12304": {
+      "first_stair_collision": {
+        "frame": 12304,
+        "x_fixed256": 840208,
+        "y": 140,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840416,
+      "best_collision_eligible_x_fixed256": 840416,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871744,
+        "y": 52,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12282-n16-r12306": {
+      "first_stair_collision": {
+        "frame": 12305,
+        "x_fixed256": 840480,
+        "y": 144,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840288,
+      "best_collision_eligible_x_fixed256": 840256,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 866192,
+        "y": 31,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12282-n16-r12308": {
+      "first_stair_collision": {
+        "frame": 12305,
+        "x_fixed256": 840480,
+        "y": 144,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840544,
+      "best_collision_eligible_x_fixed256": 840432,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871504,
+        "y": 31,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12282-n18-r12300": {
+      "first_stair_collision": {
+        "frame": 12304,
+        "x_fixed256": 840224,
+        "y": 140,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840384,
+      "best_collision_eligible_x_fixed256": 840384,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872208,
+        "y": 52,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12282-n18-r12302": {
+      "first_stair_collision": {
+        "frame": 12305,
+        "x_fixed256": 840352,
+        "y": 144,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840400,
+      "best_collision_eligible_x_fixed256": 840400,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872176,
+        "y": 52,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12282-n18-r12304": {
+      "first_stair_collision": {
+        "frame": 12306,
+        "x_fixed256": 840512,
+        "y": 144,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840432,
+      "best_collision_eligible_x_fixed256": 840432,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 865584,
+        "y": 27,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12282-n18-r12306": {
+      "first_stair_collision": {
+        "frame": 12306,
+        "x_fixed256": 840384,
+        "y": 148,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840352,
+      "best_collision_eligible_x_fixed256": 840352,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872016,
+        "y": 52,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12282-n18-r12308": {
+      "first_stair_collision": {
+        "frame": 12306,
+        "x_fixed256": 840368,
+        "y": 148,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840384,
+      "best_collision_eligible_x_fixed256": 840384,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871664,
+        "y": 52,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12282-n20-r12302": {
+      "first_stair_collision": {
+        "frame": 12306,
+        "x_fixed256": 840384,
+        "y": 148,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840384,
+      "best_collision_eligible_x_fixed256": 840384,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872080,
+        "y": 52,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12282-n20-r12304": {
+      "first_stair_collision": {
+        "frame": 12307,
+        "x_fixed256": 840432,
+        "y": 152,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840368,
+      "best_collision_eligible_x_fixed256": 840368,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872000,
+        "y": 52,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12282-n20-r12306": {
+      "first_stair_collision": {
+        "frame": 12307,
+        "x_fixed256": 840240,
+        "y": 152,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840384,
+      "best_collision_eligible_x_fixed256": 840384,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872848,
+        "y": 52,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12282-n20-r12308": {
+      "first_stair_collision": {
+        "frame": 12308,
+        "x_fixed256": 840368,
+        "y": 156,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840368,
+      "best_collision_eligible_x_fixed256": 840368,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 873248,
+        "y": 52,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12282-n22-r12304": {
+      "first_stair_collision": {
+        "frame": 12308,
+        "x_fixed256": 840432,
+        "y": 156,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840384,
+      "best_collision_eligible_x_fixed256": 840384,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 871760,
+        "y": 52,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12282-n22-r12306": {
+      "first_stair_collision": {
+        "frame": 12308,
+        "x_fixed256": 840192,
+        "y": 156,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840432,
+      "best_collision_eligible_x_fixed256": 840432,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872144,
+        "y": 52,
+        "y_high": 3,
+        "engine": 8
+      }
+    },
+    "left-12282-n22-r12308": {
+      "first_stair_collision": {
+        "frame": 12309,
+        "x_fixed256": 840256,
+        "y": 160,
+        "speed": 0
+      },
+      "best_low_x_fixed256": 840368,
+      "best_collision_eligible_x_fixed256": 840368,
+      "grounded_lower_frames": [],
+      "terminal": {
+        "x_fixed256": 872448,
+        "y": 52,
+        "y_high": 3,
+        "engine": 8
+      }
+    }
+  },
+  "selected_ram": [
+    {
+      "episode_id": "baseline",
+      "frame": "12308",
+      "ram_hex": "05e9b001013620cf05d50000000008010101000001003300330000300002010001000000000000000000000000000000000000030000000000000000000000000000000000020102010101010000000000000000000000f918f8180808100000000000000000000000000000000c0c0c0c0c0b0d000006070000000000000000000000000000c56e7f47b0d67800004060000000000000000000000000000004000000000000000002020000000000000000000000010101010101010000010100000000000000000000000000009cb89898b8b83000009090000000000000000000000000000007ab60a0d000000008180000000149fa05152300000000000000000000000000000000000000b00000000300000000006c69716d770000883f77737c000000000000000000000c00000a000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffff030a0138030a1df25ff25ff2c466e5b4b866af778110a5578018ff23589cfc406f9cfc4077a4fc406fa4fc4077ac37406fac364077b439406fb4384077f8000000f8fc03f1f8fc03f9f8e803f1f8e703f9f8ea03f1f8e903f9f8ea0315f8e9031df8a0412bf8fc4133f8a2412bf8a14133f8f80269f8fb0271f8fc03eef8fc03f6f8e803eef8e703f6f87e0122f87f012af87e012af8a501c1f8a601b9f8a701c1f8fc0316f8fc031ef8e80316f8e7031ef8ea0316f8e9031e37f8026937fb0271f8a2412af8a14132f8a4412af8a34132f8fc03f0f8fc03f8f8e803f0f8e703f8f8ea03f0f8e903f8b7fc0318b7fc0320bfe80318bfe70320c7ea0318c7e9032098a0412a98fc4132a0a2412aa0a14132a8a4412aa8a3413200000c040f17170f00020709206206240007020900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000cd018827d5010027dd010027e5010027ed010027f5015027fd010500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff0000000000000000000000006f22000052f200000000009c3000009000000000000000000000000000000000000000000f000000000000000004040404000000000000707004d6c45106070000000002000000000000000000000000000000300090800000000000000000000000000000000000001882a642abc2dc00007070000000000000000000000000000000000000000000000000f400006060000000000000000000000000000000000000e80000000000180000000000000000000000000000000000000004070a0b0b0707d0f0f0f03070a0b0a0c0c08008080e0b0d0c00000000000000000000000000ff00000000000000000109030903030300000000000000000000000072b07cbc1bc625cc2ca138adffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006161000000000000000000000000000061610000000000000000000000000000616100000000000000000000006100006161000000000000000000000061000061610000000000000000006100610000616100000000000000006161006100006161000000000000006161610061000061615454545454545454545400540000545454545454545454545454005400005454000000000000000024000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000064000000000000000025000000000000650000000000000000610000000000006454545454545454545454545454545454545454545454545454545454545454541c80830000000000000000005454000000000000000000000000000000000000000000000000000000ff000001000000000000000468000000000000000000000258483804d0e82840587088a0b024c0c4c8cc586068707880889098020000000701a02700e00101b090900004010000020000000001000000000c0d5655ff0024980100000d0c0100000d0074006472ffffff0206000000002d0c000c1600560000030000000000000002000000011242080000016f00000000020001004f07010200000100000000000000000000000100030000000000101e000000000010000000000000000f001800000000000000000000000700000000000000000000000000000000007c34cca53c760e000074000009020002001b14020000002000307000000000001800000000000000000000000000000000000702090000000702090000000000000000000000070900000000000000000003040500000000a5"
+    },
+    {
+      "episode_id": "baseline",
+      "frame": "12313",
+      "ram_hex": "05e9b001013620cf05da0000000008010101000001003300330000300002010001000000000000000000000000000000000000030000000000000000000000000000000000020102010101010000000000000000000000f118f8180808100000000000000000000000000000000c0c0c0c0c0b0d000006070000000000000000000000000000c1757d4fb0d6780000406000000000000000000000000000000400000000000000000202000000000000000000000001010101010101000001010000000000000000000000000000b0b89898b8b83000009090000000000000000000000000000007ab60a08800000008180000000149fa06162300000000000000000000000000000000000000b00000000300000000006c69716d770000883a77737c000000000000000000000700000a000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffff030a0138030a1df25ff25ff2c466e5b4b866af778110a5578018ff2358b0fc406bb0fc4073b8fc406bb8fc4073c037406bc0364073c839406bc8384073f8000000f87e0122f87f012af87e012af8fc0326f8e8031ef8e70326f8ea031ef8e90326f8a54128f8fc4130f8a74128f8a6413032f8026932fb0271f8fc03f7f8fc03fff8e803f7f8e703fff8ea03f7f8e903fff87e012af8a501c1f8a601b9f8a701c1b7fc031fb7fc0327bfe8031fbfe70327c7ea031fc7e9032798a5412798fc412fa0a74127a0a6412fa8a94127a8a8412ff8fc03f997fc0301f8e803f99fe70301f8ea03f9a7e90301f8fc031cf8fc0324f8f80269f8fb0271f8ea031cf8e90324f8a54128f8fc4130f8a74128f8a64130f8a94128f8a8413000000c040f07170f00020709206206240007020900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000cd018827d5010027dd010027e5010027ed010027f5015027fd010500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff0000000000000000000000006b22000052f20000000000b03000009000000000000000000000000000000000000000000f000000000000000000040404000000000000707004d6c45106070000000002000000000000000000000000000000a08010000000000000000000000000000000000000001882a642abc2dc00007070000000000000000000000000000000000000000000000000f400006060000000000000000000000000000000000000e80000000000180000000000000000000000000000000000000004070a0b0b0707d0f0f0f03070a0b0a0c0c08008080e0b0d0c00000000000000000000000000ff0000000000000000010903090303030000000000000000000000006ec478d022c62ccc29a135ad00a606acffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006161000000000000000000000000000061610000000000000000000000000000616100000000000000000000006100006161000000000000000000000061000061610000000000000000006100610000616100000000000000006161006100006161000000000000006161610061000061615454545454545454545400540000545454545454545454545454005400005454000000000000000024000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000064000000000000000025000000000000650000000000000000610000000000006454545454545454545454545454545454545454545454545454545454545454541c80830000000000000000005454000000000000000000000000000000000000000000000000000000ff00000100000000000000056800000000000000000000015848380488a0b8d0e82840586824787c8084e8f0f8283038404850020000ff0f01a02700c00101b090900004010000020000000001000000000c0d5655ff0024980100000d0c0100000d0074006472ffffff0206000000002d0c000c1600560000030000000000000002000000011242080000016b00000000020001004f07010200000100000000000000000000000100030000000000101e00000000000b000000000000000a0018000000000000000000000007000000000000000000000000000000000023e1a66529e3b0000075000009060406041b0f0f0000002000307000000000001800000000000000000000000000000000000702090000000702090000000000000000000000070900000000000000000003040500000000a5"
+    },
+    {
+      "episode_id": "baseline",
+      "frame": "12316",
+      "ram_hex": "05e9b001013620cf05dd0000000008010101000001003300330000300002010001000000000000000000000000000000000000030000000000000000000000000000000000020102010101010000000000000000000000ec18f8180808100000000000000000000000000000000c0c0c0c0c0b0d000006070000000000000000000000000000be7a7b53b0d6780000406000000000000000000000000000000400000000000000000202000000000000000000000001010101010101000001010000000000000000000000000000bcb89898b8b83000009090000000000000000000000000000007ab60a08800000008180000000149fa06162300000000000000000000000000000000000000b00000000300000000006c69716d770000883777737c000000000000000000000400000a000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffff030a0138030a1df25ff25ff2c466e5b4b866af778110a5578018ff2358bcfc4068bcfc4070c4fc4068c4fc4070cc374068cc364070d4394068d4384070f8000000f87e0122f87f012af87e012af8fc032af8e80322f8e7032af8ea0322f8e9032af8a54126f8fc412ef8a74126f8a6412e2ff802692ffb0271f8fc03fcf8fc0304f8e803fcf8e70304f8ea03fcf8e90304f87e012af8a501c1f8a601b9f8a701c1b7fc0324b7fc032cbfe80324bfe7032cc7ea0324c7e9032c98a5412698fc412ea0a74126a0a6412ea8a94126a8a8412ef8fc03fd97fc0305f8e803fd9fe70305f8ea03fda7e90305f8fc0321f8fc0329f8f80269f8fb0271f8ea0321f8e90329f8a54127f8fc412ff8a74127f8a6412ff8a94127f8a8412f00000c040f07170f00020709206206240007020900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000cd018827d5010027dd010027e5010027ed010027f5015027fd010500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff0000000000000000000000006822000052f20000000000bc3000009000000000000000000000000000000000000000000f000000000000000000040404000000000000707004d6c45106070000000002000000000000000000000000000000400090800000000000000000000000000000000000001882a642abc2dc00007070000000000000000000000000000000000000000000000000f400006060000000000000000000000000000000000000e80000000000180000000000000000000000000000000000000004070a0b0b0707d0f0f0f03070a0b0a0c0c08008080e0b0d0c00000000000000000000000000ff0000000000000000010903090303030000000000000000000000006bd075dc27c631cc28a134ad00a60aacffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006161000000000000000000000000000061610000000000000000000000000000616100000000000000000000006100006161000000000000000000000061000061610000000000000000006100610000616100000000000000006161006100006161000000000000006161610061000061615454545454545454545400540000545454545454545454545454005400005454000000000000000024000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000064000000000000000025000000000000650000000000000000610000000000006454545454545454545454545454545454545454545454545454545454545454541c80830000000000000000005454000000000000000000000000000000000000000000000000000000ff00000100000000000000056800000000000000000000015848380488a0b8d0e82840586824787c8084e8f0f8283038404850020000ff1401a02700e00101b090900004010000020000000001000000000c0d5655ff0024980100000d0c0100000d0074006472ffffff0206000000002d0c000c1600560000030000000000000002000000011242080000016800000000020001004f07010200000100000000000000000000000100030000000000101e000000000008000000000000000700180000000000000000000000070000000000000000000000000000000000247c34cca53c76000075000009030103011b0c0c0000002000307000000000001800000000000000000000000000000000000702090000000702090000000000000000000000070900000000000000000003040500000000a5"
+    },
+    {
+      "episode_id": "baseline",
+      "frame": "12319",
+      "ram_hex": "ffe9b001013620cf05e080000080080101010000010033003300003000010100010000000000000000000000000000000000000300000000000000000000000000000000000101020101010100000000000000000000000318f8180808100000000000000000000000000000000c0c0c0c0c0b0d000006070000000000000000000000000000be7e7a58b0d678000040600000000000000000000000000000fc00000000000000000202000000000000000000000001010101010101000001010000000000000000000000000000b8b89898b8b83000009090000000000000000000000000000007ab60a08800000008188000000149fa07172300000000000000000000000000000000000000b00000000300000000006c69716d770000883477737c000000000000000000000100000a000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffff030a0138030a1df25ff25ff2c466e5b4b866af778110a5578018ff2358b8fc4068b8fc4070c0fc4068c0fc4070c8414068c8324070d0434068d0424070f8000000f87e0122f87f012af87e012af8fc032ff8e80327f8e7032ff8ea0327f8e9032ff8a54125f8fc412df8a74125f8a6412d2cf802692cfb0271f8fc0300f8fc0308f8e80300f8e70308f8ea0300f8e90308f87e012af8a501c1f8a601b9f8a701c1b7fc0328b7fc0330bfe80328bfe70330c7ea0328c7e9033098a0412498fc412ca0a24124a0a1412ca8a44124a8a3412c97fc030297fc030a9fe803029fe7030aa7ea0302a7e9030af8fc0325f8fc032df8f80269f8fb0271f8ea0325f8e9032df8a54125f8fc412df8a74125f8a6412df8a94125f8a8412d073f0c040f17170f00020709206206240007020900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000cd018827d5010027dd010027e5010027ed010027f5015027fd010500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff0000000000000000000000006822000052f20000000000b83000009000000000000000000000000000000000000000000f000000000000000000040404000000000000707004d6c45106070000000002000000000000000000000000000000308010000000000000000000000000000000000000001e82a642abc2dc000070700000000000000000000000000000000000003c0000000000f400006060000000000000000000000000000000000000e80000000000180000000000000000000000000000000000000004070a0b0b0707d0f0f0f03070a0b0a0c0c08008080e0b0d0c00000000000000000000000000ff0000000000000000010903090303030000000000000000000000006bcc75d82bc635cc26a132ad05a60facffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006161000000000000000000000000000061610000000000000000000000000000616100000000000000000000006100006161000000000000000000000061000061610000000000000000006100610000616100000000000000006161006100006161000000000000006161610061000061615454545454545454545400540000545454545454545454545454005400005454000000000000000024000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000064000000000000000025000000000000650000000000000000610000000000006454545454545454545454545454545454545454545454545454545454545454541c80830000000000000000005454000000000000000000000000000000000000000000000000000000ff00000100000000000000008000000000000000000000015848380488a0b8d0e82840586824787c8084e8f0f8283038404850810000000301a02700800101c01e600004000000020000000001000000000c0d5655ff0024980100000d0c0100000d0074006472ffffff0206000000002d0c000c1600560000030000000000000081000000011242080000016800000000020001004f07010200000100000000000000000000000100030000000000101e00000000000500021f00000e000400180000000000000000000000070000000000000000000000000000000000848f869994a78e000075000009090712001b09092700002000307000000000001800000000000000000000000000000000000702090000000702090000000000000000000000070900000000000000000003040500000000a5"
+    },
+    {
+      "episode_id": "baseline",
+      "frame": "12325",
+      "ram_hex": "05e9b001013620cf05e600000000080101010000010033003300003000010101010000000000000000000000000000000000000300000000000000000000000000000000000101020101010100000000000000000000000d18f8180808100000000000000000000000000000000c0c0c0c0c0b0d000006070000000000000000000000000000c1877761b0d678000040600000000000000000000000000000fd00000000000000000202000000000000000000000001010101010101000001010000000000000000000000000000a3b89898b8b83000009090000000000000000000000000000007ab60a08800000008188000000149fa07172300000000000000000000000000000000000000b00000000000000000006c69716d770000883377737c000000000000000000000000000a000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffff030a0138030a1df25ff25ff2c466e5b4b866af778110a5578018ff2358a3fc406ba3fc4073abfc406babfc4073b341406bb3324073bb43406bbb424073f8000000f87e0122f87f012af87e012af8fc0338f8e80330f8e70338f8ea0330f8e90338f8a04122f8fc412af8a24122f8a1412af8a44122f8a3412af8fc0309f8fc0311f8e80309f8e70311f8ea0309f8e90311f87e012af8a501c1f8a601b9f8a701c1b7fc0331b7fc0339bfe80331bfe70339c7ea0331c7e9033998a0412198fc4129a0a24121a0a14129a8a44121a8a3412997fc030b97fc03139fe8030b9fe70313a7ea030ba7e90313f8fc032ef8fc0336f8e8032ef8e70336f8ea032ef8e90336f8a04122f8fc412af8a24122f8a1412af8a44122f8a3412a00007a030304040000020709206206240007020900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000cd018827d5010027dd010027e5010027ed010027f5015027fd010500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff0000000000000000000000006b22000052f20000000000a33000009000000000000000000000000000000000000000000f000000000000000000040404000000000000707004d6c45106070000000002000000000000000000000000000000808010000000000000000000000000000000000000008a82a642abc2dc0000707000000000000000000000000000000000000074003d000000f400006060000000000000000000000000000000000000e80000000000180000000000000000000000000000000000000004070a0b0b0707d0f0f0f03070a0b0a0c0c08008080e0b0d0c00000000000000000000000000ff0000000000000000010903090303030000000000000000000000006eb778c334c63ecc23a12fad0ea618acffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006161000000000000000000000000000061610000000000000000000000000000616100000000000000000000006100006161000000000000000000000061000061610000000000000000006100610000616100000000000000006161006100006161000000000000006161610061000061615454545454545454545400540000545454545454545454545454005400005454000000000000000024000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000064000000000000000025000000000000650000000000000000610000000000006454545454545454545454545454545454545454545454545454545454545454541c80830000000000000000005454000000000000000000000000000000000000000000000000000000ff00000100000000000000008000000000000000000000015848380488a0b8d0e82840586824787c8084e8f0f8283038404850010000010d01a02700400101c060600004000000020000000001000000000c0d5655ff0024980100000d0c0100000d0074006472ffffff0206000000002d0c000c1600560000030000000000000001000000011242080000016b00000000020001004f07010200000100000000000000000000000100030000000000101e00000000001400001900000800160018000000000000000000000006000000000000000000000000000000000016123e1a66529e00007500000903010c001b03032100002000307000000000001800000000000000000000000000000000000702090000000702090000000000000000000000070900000000000000000003040400000000a5"
+    },
+    {
+      "episode_id": "baseline",
+      "frame": "12326",
+      "ram_hex": "05e9b001013620cf05e700000000080101010000010033003300003000010101010000000000000000000000000000000000000300000000000000000000000000000000000101020101010100000000000000000000000e18f8180808100000000000000000000000000000000c0c0c0c0c0b0d000006070000000000000000000000000000c2897662b0d678000040600000000000000000000000000000fd00000000000000000202000000000000000000000001010101010101000001010000000000000000000000000000a0b89898b8b83000009090000000000000000000000000000007ab60a0d000000008188000000149fa07172300000000000000000000000000000000000000b00000000000000000006c69716d770000883377737c000000000000000000000000000a000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffff030a0138030a1df25ff25ff2c466e5b4b866af778110a5578018ff2358a0fc406ca0fc4074a8fc406ca8fc4074b041406cb0324074b843406cb8424074f800000097fc030c97fc03149fe8030c9fe70314a7ea030ca7e90314f8ea0330f8e90338f8a04122f8fc412af8a24122f8a1412af8a44122f8a3412af8fc0309f8fc0311f8e80309f8e70311f87e0122f87f012af87e012af8a501c1f8a601b9f8a701c1f8fc0331f8fc0339f8e80331f8e70339f8ea0331f8e90339f8a04121f8fc4129f8a24121f8a14129f8a44121f8a34129f8fc030bf8fc0313f8e8030bf8e70313f8ea030bf8e90313b7fc0333b7fc033bbfe80333bfe7033bc7ea0333c7e9033b98a0412198fc4129a0a24121a0a14129a8a44121a8a3412900007a030304040000020709206206240007020900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000cd018827d5010027dd010027e5010027ed010027f5015027fd010500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff0000000000000000000000006c22000052f20000000000a03000009000000000000000000000000000000000000000000f000000000000000000040404000000000000707004d6c4510607000000000200000000000000000000000000000060009080000000000000000000000000000000000000fe82e342abc2dc00007070000000000000000000000000000000000000d4007a000000f400006060000000000000000000000000000000000000e80000000000180000000000000000000000000000000000000004070a0b0b0707d0f0f0f03070a0b0a0c0c08008080e0b0d0c00000000000000000000000000ff0000000000000000010903090303030000000000000000000000006fb479c036c640cc23a12fad0fa619acffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006161000000000000000000000000000061610000000000000000000000000000616100000000000000000000006100006161000000000000000000000061000061610000000000000000006100610000616100000000000000006161006100006161000000000000006161610061000061615454545454545454545400540000545454545454545454545454005400005454000000000000000024000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000064000000000000000025000000000000650000000000000000610000000000006454545454545454545454545454545454545454545454545454545454545454541c80830000000000000000005454000000000000000000000000000000000000000000000000000000ff000001000000000000000080000000000000000000000258483804d0e82840587088a0b024c0c4c8cc586068707880889098010000010e01a02700e00101c060600004000000020000000001000000000c0d5655ff0024980100000d0c0100000d0074006472ffffff0206000000002d0c000c1600560000030000000000000001000000011242080000016c00000000020001004f07010200000100000000000000000000000100030000000000101e0000000000130000180000070015001800000000000000000000000600000000000000000000000000000000000b091f0d33294f00007500000902000b001b02022000002000307000000000001800000000000000000000000000000000000702090000000702090000000000000000000000070900000000000000000003040400000000a5"
+    },
+    {
+      "episode_id": "baseline",
+      "frame": "12410",
+      "ram_hex": "05e9b001011420cf053b00000000080101010000010033003300003000000100010000000000000000000000000000000000000200000000000000000000000000000000000101020101010100000000000000000000001b18f8180808100000000000000000000000000000000c0d0c0c0c0b0d000006070000000000000000000000000000e8074ee0b0d678000040600000000000000000000000000000000000000000000000020200000000000000000000000101010101010100000101000000000000000000000000000030b8b898b8b83000009090000000000000000000000000000007ab60a0d000000008188000000149fa11202c00000000000000000000000000000000000000b00000000000000000006c69716d770000883377737c000000000000000000000000000a000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffff030a0138030a1df25ff25ff2c466e5b4b866af778110a5578018ff235830fc407030fc407838fc407038fc4078403e4070403d407848404070483f4078f800000097fc036897fc03709fe803689fe70370a7ea0368a7e90370f8ea038ff8e90397f8a541dbf8fc41e3f8a741dbf8a641e3f8a941dbf8a841e3f8fc0368f8fc0370f8e80368f8e70370f87e0100f87f0108f87e0108f8a501c1f8a601b9f8a701c1f8fc038ef8fc0396f8e8038ef8e70396f8ea038ef8e90396f8a541d8f8fc41e0f8a741d8f8a641e0f8a941d8f8a841e0f8fc0368f8fc0370f8e80368f8e70370f8ea0368f8e90370b7fc038fb7fc0397bfe8038fbfe70397c7ea038fc7e90397f8a541d7f8fc41dff8a741d7f8a641dff8a941d7f8a841df00000c040f07170f00020709206206240007020900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ce01aa27d6010027de010027e6014427ee015527f6015527fe010500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff0000000000000000000000007000000052f20000000000303000009000000000000000000000000000000000000000000f000000000000000400040404000000000000707004d6c45106070000000002000000000000000000000000000000b000908000000000000000000000000000000000000052821a42abc2dc00007070000000000000000000000000000000000000000000000000f400006060000000000000000000000000000000000000e80000000000180000000000000000000000000000000000000004070a0b0b0707d0f0f0f03070a0b0a0c0c08008080e0b0d0c00000000000000000000000000ff00000000000000000109030903030300000000000000000000000073447d5092c69cccffffffff6ba675acffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006161000000000000000000000000000061610000000000000000000000000000616100000000000000000000006100006161000000000000000000000061000061610000000000000000006100610000616100000000000000006161006100006161000000000000006161610061000061615454545454545454545400540000545454545454545454545454005400005454000000000000000024000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000064000000000000000025000000000000650000000000000000610000000000006454545454545454545454545454545454545454545454545454545454545454541e82850000000045464947475454000000000000000000000000000000000000000000000000000000ff000001000000000000000578000000000000000000000258483804d0e82840587088a0b024c0c4c8cc586068707880889098020000011b009800001401015060600004000000020000000001000000000c0d7877ff00249c0100000d0e0100000d0076006474ffff020206000000002d0c000c1800780000030000000000000002000000011242080000017000000000020001004f07010200000100000000000000000000000100030000010000101e0000000000130002060700000009001800000000000000000000000800000000000000000000000000000000000ab4a1c88b1a0c000077000009080608001208020e00002000307000000000001800000000000000000000000000000000000702090000000702090000000000000000000000070900000000000000000003040100000000a5"
+    },
+    {
+      "episode_id": "left-12278-n22-r12308",
+      "frame": "12308",
+      "ram_hex": "05e9b001012e20cf05d540000040080101010000010033003300003000020100010000000000000000000000000000000000000200000000000000000000000000000000000101020101010100000000000000000000000e18f8180808100000000000000000000000000000000c0c0c0c0c0b0d000006070000000000000000000000000000ce6e7f47b0d678000040600000000000000000000000000000040000000000000000020200000000000000000000000101010101010100000101000000000000000000000000000098b89898b8b83000009090000000000000000000000000000007ab60a0d000000008180000000149fa05152300000000000000000000000000000000000000b00000000300000000006c69716d770000883f77737c000000000000000000000c00000a000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffff030a0138030a1df25ff25ff2c466e5b4b866af778110a5578018ff235898fc407098fc4078a0fc4070a0fc4078a8334070a8324078b0354070b0344078f8000000f8fc03e9f8fc03f1f8e803e9f8e703f1f8ea03e9f8e903f1f8ea030ff8e90317f8a04125f8fc412df8a24125f8a1412df8f80269f8fb0271f8fc03e8f8fc03f0f8e803e8f8e703f0f87e011af87f0122f87e0122f8a501c1f8a601b9f8a701c1f8fc030ff8fc0317f8e8030ff8e70317f8ea030ff8e9031737f8026937fb0271f8a24123f8a1412bf8a44123f8a3412bf8fc03e9f8fc03f1f8e803e9f8e703f1f8ea03e9f8e903f1b7fc0310b7fc0318bfe80310bfe70318c7ea0310c7e9031898a0412298fc412aa0a24122a0a1412aa8a44122a8a3412a00000c040f17170f00020709206206240007020900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000cd018827d5010027dd010027e5010027ed010027f5015027fd010500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff000000000000000000000000701a000052f20000000000983000009000000000000000000000000000000000000000000f000000000000000004040404000000000000707004d6c45106070000000002000000000000000000000000000000700090800000000000000000000000000000000000001882a642abc2dc00007070000000000000000000000000000000000000000000000000f400006060000000000000000000000000000000000000e80000000000180000000000000000000000000000000000000004070a0b0b0707d0f0f0f03070a0b0a0c0c08008080e0b0d0c00000000000000000000000000ff00000000000000000109030903030300000000000000000000000073ac7db813c61dcc24a130adffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006161000000000000000000000000000061610000000000000000000000000000616100000000000000000000006100006161000000000000000000000061000061610000000000000000006100610000616100000000000000006161006100006161000000000000006161610061000061615454545454545454545400540000545454545454545454545454005400005454000000000000000024000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000064000000000000000025000000000000650000000000000000610000000000006454545454545454545454545454545454545454545454545454545454545454541c80830000000000000000005454000000000000000000000000000000000000000000000000000000ff000001000000000000000460000000000000000000000258483804d0e82840587088a0b024c0c4c8cc586068707880889098410000010e01a01d001c0101b090900002000000020000000001000000000c0d5e5dff0024980100000d0c0100000d0074006472ffffff0206000000002d0c000c1e005e0000030000000000000041000000011242080000017000000000020001004f07010200000100000000000000000000000100030000010000101e000000000010000000000000000f001800000000000000000000000800000000000000000000000000000000007c34cca53c760e000074000009020002001b14020000002000307000000000001800000000000000000000000000000000000702090000000702090000000000000000000000070900000000000000000003040500000000a5"
+    },
+    {
+      "episode_id": "left-12278-n22-r12308",
+      "frame": "12313",
+      "ram_hex": "05e9b001ca92db9205da40000040080101010000010033003300003000020100010000000000000000000000000000000000000200000000000000000000000000000000000101020101010100000000000000000000000018f8180808100000000000000000000000000000000c0c0c0c0c0b0d000006070000000000000000000000000000d3757d4fb0d6780000406000000000000000000000000000000400000000000000000202000000000000000000000001010101010101000001010000000000000000000000000000acb89898b8b83000009090000000000000000000000000000007ab60a08800000008180000000149fa06162300000000000000000000000000000000000000b00000000300000000006c69716d770000883a77737c000000000000000000000700000a000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffff030a0138030a1df25ff25ff2c4ca92be9291af778114a5578018ff2358acfc406facfc4077b4fc406fb4fc4077bc33406fbc324077c435406fc4344077f8000000f87e0114f87f011cf87e011cf8fc031af8e80312f8e7031af8ea0312f8e9031af8a5411cf8fc4124f8a7411cf8a6412432f8026932fb0271f8fc03ebf8fc03f3f8e803ebf8e703f3f8ea03ebf8e903f3f87e011ff8a501c1f8a601b9f8a701c1b7fc0311b7fc0319bfe80311bfe70319c7ea0311c7e9031998a5411998fc4121a0a74119a0a64121a8a94119a8a84121f8fc03ebf8fc03f3f8e803ebf8e703f3f8ea03ebf8e903f3f8fc0311f8fc0319f8f80269f8fb0271f8ea0311f8e90319f8a5411df8fc4125f8a7411df8a64125f8a9411df8a84125073f0c040f07170f00020709206206240007020900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000999a37253b242424242424242424242424249e4747474747b5b7b5b7000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff0000000000000000000000006f14000052f20000000000ac3000009000000000000000000000000000000000000000000f000000000000000004040404000000000000707004d6c45106070000000002000000000000000022000000111101308010000000000000000000000000000000000000001882a642abc2dc00007070000000000000000000000000000000000000000000000000f400006060000000000000000000000000000000000000e80000000000180000000000000000000000000000000000000004070a0b0b0707d0f0f0f03070a0b0a0c0c08008080e0b0d0c00000000000000000000000000fe00000000000000000109030903030300000000000000000000000073c07dcc14c61ecc1ba127adffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006161000000000000000000000000000061610000000000000000000000000000616100000000000000000000006100006161000000000000000000000061000061610000000000000000006100610000616100000000000000006161006100006161000000000000006161610061000061615454545454545454545400540000545454545454545454545454005400005454000000000000000024000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000064000000000000000025000000000000650000000000000000610000000000006454545454545454545454545454545454545454545454545454545454545454541d81840000000000004547475454000000000000000000000000000000000000000000000000000000ff00000100000000000000056000000000000000000000015848380488a0b8d0e82840586824787c8084e8f0f8283038404850410000021601a01d003c0101b090900002000000020000000001000000000c0d6463ff04249a0100000d0d0100000d0076006474ffff030206000000002d0c000c0400640000030000000000000041000000011242080000016f00000000020001004f07010200000100000000000000000000000100030000020000141e00000000000b000000000010000a0018000000000000000000000008000000000000000000000000000000000023e1a66529e3b0000075000009060406041b0f0f0000002000307000000000001800000000000000000000000000000000000702090000000702090000000000000000000000070900000000000000000003040500000000a5"
+    },
+    {
+      "episode_id": "left-12278-n22-r12308",
+      "frame": "12316",
+      "ram_hex": "1a0c50040601ac8b05dd40000040080101010000010033003300003000020100010000000000000000000000000000000000000200000000000000000000000000000000000101020101010100000000000000000000000118f8180808100000000000000000000000000000000c0c0c0c0c0b0d000006070000000000000000000000000000d27a7b53b0d6780000406000000000000000000000000000000400000000000000000202000000000000000000000001010101010101000001010000000000000000000000000000b8b89898b8b83000009090000000000000000000000000000007ab60a08800000008180000000149fa06162300000000000000000000000000000000000000b00000000300000000006c69716d770000883777737c000000000000000000000400000a000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffff030a0138030a1df25ff25ff2c4ca92be9291af778114a5578018ff2358b8fc406eb8fc4076c0fc406ec0fc4076c833406ec8324076d035406ed0344076f8000000f87e0114f87f011cf87e011cf8fc031cf8e80314f8e7031cf8ea0314f8e9031cf8a54118f8fc4120f8a74118f8a641202ff802692ffb0271f8fc03eef8fc03f6f8e803eef8e703f6f8ea03eef8e903f6f87e011cf8a501c1f8a601b9f8a701c1b7fc0316b7fc031ebfe80316bfe7031ec7ea0316c7e9031e98a5411898fc4120a0a74118a0a64120a8a94118a8a84120f8fc03eff8fc03f7f8e803eff8e703f7f8ea03eff8e903f7f8fc0313f8fc031bf8f80269f8fb0271f8ea0313f8e9031bf8a54119f8fc4121f8a74119f8a64121f8a94119f8a8412100000c040f07170f00020709206206240007020900000000000000000000000000000000000000000000000000000000000000000000000000000000000000001d249b9a2424242424242424242424249e472727aa4747474747b5b7b5b7000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff0000000000000000000000006e14000052f20000000000b83000009000000000000000000000000000000000000000000f000000000000000004040404000000000000707004d6c451060700000000020000000000000000aa000044555505400090800000000000000000000000000000000000001882a642abc2dc00007070000000000000000000000000000000000000000000000000f400006060000000000000000000000000000000000000e80000000000180000000000000000000000000000000000000004070a0b0b0707d0f0f0f03070a0b0a0c0c08008080e0b0d0c00000000000000000000000000ff00000000000000000109030903030300000000000000000000000071cc7bd819c623cc1aa126adffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006161000000000000000000000000000061610000000000000000000000000000616100000000000000000000006100006161000000000000000000000061000061610000000000000000006100610000616100000000000000006161006100006161000000000000006161610061000061615454545454545454545400540000545454545454545454545454005400005454000000000000000024000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000064000000000000000025000000000000650000000000000000610000000000006454545454545454545454545454545454545454545454545454545454545454541d82850000000045464947475454000000000000000000000000000000000000000000000000000000ff00000100000000000000056000000000000000000000015848380488a0b8d0e82840586824787c8084e8f0f8283038404850410000000101a01d00dc0101b090900002000000020000000001000000000c0d6463ff01249c0100000d0d0100000d0076006474ffff020206000000002d0c000c0400640000030000000000000041000000011242080000016e00000000020001004f07010200000100000000000000000000000100030600000000141e00000000000800000000000e000700180000000000000000000000080000000000000000000000000000000000247c34cca53c76000075000009030103011b0c0c0000002000307000000000001800000000000000000000000000000000000702090000000702090000000000000000000000070900000000000000000003040500000000a5"
+    },
+    {
+      "episode_id": "left-12278-n22-r12308",
+      "frame": "12319",
+      "ram_hex": "ffe9b001012820cf05e040000040080101010000010033003300003000020100010000000000000000000000000000000000000200000000000000000000000000000000000101020101010100000000000000000000000018f8180808100000000000000000000000000000000c0c0c0c0c0b0d000006070000000000000000000000000000d27e7a58b0d6780000406000000000000000000000000000000400000000000000000202000000000000000000000001010101010101000001010000000000000000000000000000c4b89898b8b83000009090000000000000000000000000000007ab60a08800000008180000000149fa07172300000000000000000000000000000000000000b00000000300000000006c69716d770000883477737c000000000000000000000100000a000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffff030a0138030a1df25ff25ff2c466e5b4b866af778110a5578018ff2358c4fc406ec4fc4076ccfc406eccfc4076d433406ed4324076dc35406edc344076f8000000f87e0114f87f011cf87e011cf8fc0321f8e80319f8e70321f8ea0319f8e90321f8a54117f8fc411ff8a74117f8a6411f2cf802692cfb0271f8fc03f2f8fc03faf8e803f2f8e703faf8ea03f2f8e903faf87e011cf8a501c1f8a601b9f8a701c1b7fc031ab7fc0322bfe8031abfe70322c7ea031ac7e9032298a0411698fc411ea0a24116a0a1411ea8a44116a8a3411ef8fc03f4f8fc03fcf8e803f4f8e703fcf8ea03f4f8e903fcf8fc0317f8fc031ff8f80269f8fb0271f8ea0317f8e9031ff8a54117f8fc411ff8a74117f8a6411ff8a94117f8a8411f073f0c040f17170f00020709206206240007020900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ce01aa27d6010027de010027e6014427ee015527f6015527fe010500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff0000000000000000000000006e14000052f20000000000c43000009000000000000000000000000000000000000000000f000000000000000004040404000000000000707004d6c45106070000000002000000000000000000000000000000208010000000000000000000000000000000000000001882a642abc2dc00007070000000000000000000000000000000000000000000000000f400006060000000000000000000000000000000000000e80000000000180000000000000000000000000000000000000004070a0b0b0707d0f0f0f03070a0b0a0c0c08008080e0b0d0c00000000000000000000000000fe00000000000000000109030903030300000000000000000000000072d87ce41dc627cc18a124adffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006161000000000000000000000000000061610000000000000000000000000000616100000000000000000000006100006161000000000000000000000061000061610000000000000000006100610000616100000000000000006161006100006161000000000000006161610061000061615454545454545454545400540000545454545454545454545454005400005454000000000000000024000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000064000000000000000025000000000000650000000000000000610000000000006454545454545454545454545454545454545454545454545454545454545454541e82850000000045464947475454000000000000000000000000000000000000000000000000000000ff00000100000000000000006000000000000000000000015848380488a0b8d0e82840586824787c8084e8f0f8283038404850410000010601a01d00bc0101b090900002000000020000000001000000000c0d6463ff00249c0100000d0e0100000d0076006474ffff020206000000002d0c000c0400640000030000000000000041000000011242080000016e00000000020001004f07010200000100000000000000000000000100030000000000101e000000000005000000000010000400180000000000000000000000080000000000000000000000000000000000848f869994a78e000075000009090712071b09090000002000307000000000001800000000000000000000000000000000000702090000000702090000000000000000000000070900000000000000000003040500000000a5"
+    },
+    {
+      "episode_id": "left-12278-n22-r12308",
+      "frame": "12325",
+      "ram_hex": "05e9b001012820cf05e640000040080101010000010033003300003000020101010000000000000000000000000000000000000200000000000000000000000000000000000101020101010100000000000000000000000818f8180808100000000000000000000000000000000c0c0c0c0c0b0d000006070000000000000000000000000000d3877761b0d6780000406000000000000000000000000000000400000000000000000202000000000000000000000001010101010101000001010000000000000000000000000000dcb89898b8b83000009090000000000000000000000000000007ab60a08800000008180000000149fa07172300000000000000000000000000000000000000b00000000000000000006c69716d770000883377737c000000000000000000000000000a000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffff030a0138030a1df25ff25ff2c466e5b4b866af778110a5578018ff2358dcfc406fdcfc4077e4fc406fe4fc4077ec33406fec324077f435406ff4344077f8000000f87e0114f87f011cf87e011cf8fc032af8e80322f8e7032af8ea0322f8e9032af8a04114f8fc411cf8a24114f8a1411cf8a44114f8a3411cf8fc03fbf8fc0303f8e803fbf8e70303f8ea03fbf8e90303f87e011cf8a501c1f8a601b9f8a701c1b7fc0323b7fc032bbfe80323bfe7032bc7ea0323c7e9032b98a0411398fc411ba0a24113a0a1411ba8a44113a8a3411bf8fc03fd97fc0305f8e803fd9fe70305f8ea03fda7e90305f8fc0320f8fc0328f8e80320f8e70328f8ea0320f8e90328f8a04114f8fc411cf8a24114f8a1411cf8a44114f8a3411c00007a030304040000020709206206240007020900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ce01aa27d6010027de010027e6014427ee015527f6015527fe010500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff0000000000000000000000006f14000052f20000000000dc3000009000000000000000000000000000000000000000000f000000000000000000040404000000000000707004d6c45106070000000002000000000000000000000000000000b08010000000000000000000000000000000000000001882a642abc2dc0000707000000000000000000000000000000000000000003d000000f400006060000000000000000000000000000000000000e80000000000180000000000000000000000000000000000000004070a0b0b0707d0f0f0f03070a0b0a0c0c08008080e0b0d0c00000000000000000000000000ff00000000000000000109030903030300000000000000000000000072f07cfc26c630cc15a121ad00a60aacffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006161000000000000000000000000000061610000000000000000000000000000616100000000000000000000006100006161000000000000000000000061000061610000000000000000006100610000616100000000000000006161006100006161000000000000006161610061000061615454545454545454545400540000545454545454545454545454005400005454000000000000000024000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000064000000000000000025000000000000650000000000000000610000000000006454545454545454545454545454545454545454545454545454545454545454541e82850000000045464947475454000000000000000000000000000000000000000000000000000000ff00000100000000000000006000000000000000000000015848380488a0b8d0e82840586824787c8084e8f0f8283038404850410000000801a01d00dc0101b090900002000000020000000001000000000c0d6463ff00249c0100000d0e0100000d0076006474ffff020206000000002d0c000c0400640000030000000000000041000000011242080000016f00000000020001004f07010200000100000000000000000000000100030000000000101e00000000001400000000000a00160018000000000000000000000007000000000000000000000000000000000016123e1a66529e00007500000903010c011b03030000002000307000000000001800000000000000000000000000000000000702090000000702090000000000000000000000070900000000000000000003040400000000a5"
+    },
+    {
+      "episode_id": "left-12278-n22-r12308",
+      "frame": "12326",
+      "ram_hex": "05e9b001012820cf05e740000040080101010000010033003300003000020101010000000000000000000000000000000000000200000000000000000000000000000000000101020101010100000000000000000000000a18f8180808100000000000000000000000000000000c0c0c0c0c0b0d000006070000000000000000000000000000d4897662b0d6780000406000000000000000000000000000000400000000000000000202000000000000000000000001010101010101000001010000000000000000000000000000e0b89898b8b83000009090000000000000000000000000000007ab60a0d000000008180000000149fa07172300000000000000000000000000000000000000b00000000000000000006c69716d770000883377737c000000000000000000000000000a000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffff030a0138030a1df25ff25ff2c466e5b4b866af778110a5578018ff2358e0fc4070e0fc4078e8fc4070e8fc4078f0334070f0324078f8354070f8344078f8000000f8fc03fe97fc0306f8e803fe9fe70306f8ea03fea7e90306f8ea0322f8e9032af8a04114f8fc411cf8a24114f8a1411cf8a44114f8a3411cf8fc03fbf8fc0303f8e803fbf8e70303f87e0114f87f011cf87e011cf8a501c1f8a601b9f8a701c1f8fc0323f8fc032bf8e80323f8e7032bf8ea0323f8e9032bf8a04113f8fc411bf8a24113f8a1411bf8a44113f8a3411bf8fc03fdf8fc0305f8e803fdf8e70305f8ea03fdf8e90305b7fc0325b7fc032dbfe80325bfe7032dc7ea0325c7e9032d98a0411398fc411ba0a24113a0a1411ba8a44113a8a3411b00007a030304040000020709206206240007020900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ce01aa27d6010027de010027e6014427ee015527f6015527fe010500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff0000000000000000000000007014000052f20000000000e03000009000000000000000000000000000000000000000100f000000000000000000040404000000000000707004d6c45106070000000002000000000000000000000000000000500090800000000000000000000000000000000000001882e342abc2dc0000707000000000000000000000000000000000000000007a000000f400006060000000000000000000000000000000000000e80000000000180000000000000000000000000000000000000004070a0b0b0707d0f0f0f03070a0b0a0c0c08008080e0b0d0c00000000000000000000000000ff00000000000000000109030903030300000000000000000000000073f47d0028c632cc15a121ad01a60bacffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006161000000000000000000000000000061610000000000000000000000000000616100000000000000000000006100006161000000000000000000000061000061610000000000000000006100610000616100000000000000006161006100006161000000000000006161610061000061615454545454545454545400540000545454545454545454545454005400005454000000000000000024000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000064000000000000000025000000000000650000000000000000610000000000006454545454545454545454545454545454545454545454545454545454545454541e82850000000045464947475454000000000000000000000000000000000000000000000000000000ff000001000000000000000060000000000000000000000258483804d0e82840587088a0b024c0c4c8cc586068707880889098410000010a01a01d007c0101b090900002000000020000000001000000000c0d6463ff00249c0100000d0e0100000d0076006474ffff020206000000002d0c000c0400640000030000000000000041000000011242080000017000000000020001004f07010200000100000000000000000000000100030000000000101e0000000000130000000000090015001800000000000000000000000700000000000000000000000000000000000b091f0d33294f00007500000902000b001b02020000002000307000000000001800000000000000000000000000000000000702090000000702090000000000000000000000070900000000000000000003040400000000a5"
+    },
+    {
+      "episode_id": "left-12278-n22-r12308",
+      "frame": "12410",
+      "ram_hex": "03e9b001012820cf053b40000040080101010000010033003300003000020100010000000000000000000000000000000000000200000000000000000000000000000000000101020101010100000000000000000000001818f8180808100000000000000000000000000000000d0d0c0c0c0b0d0000060700000000000000000000000000004e074ee0b0d678000040600000000000000000000000000000040000000000000000020200000000000000000000000301010101010100000101000000000000000000000000000030b8b898b8b83000009090000000000000000000000000000007ab60a0d000000008180000000072fb09182600000000000000000000000000000000000000b00000000000000000006c69716d770000883377737c000000000000000000000000000a000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffff030a0138030a1df25ff25ff2c466e5b4b860af778110a5578018ff2358f8fc43eaf8fc43f2f8fc43eaf8fc43f2f83343eaf83243f2f83543eaf83443f2f800000097fc037c97fc03849fe8037c9fe70384a7ea037ca7e90384f8ea03a0f8e903a8f8a541ecf8fc41f4f8a741ecf8a641f4f8a941ecf8a841f4f8fc0379f8fc0381f8e80379f8e70381f87e0114f87f011cf87e011cf8a501c1f8a601b9f8a701c1f8fc03a1f8fc03a9f8e803a1f8e703a9f8ea03a1f8e903a9f8a541ebf8fc41f3f8a741ebf8a641f3f8a941ebf8a841f3f8fc037bf8fc0383f8e8037bf8e70383f8ea037bf8e90383b7fc03a3b7fc03abbfe803a3bfe703abc7ea03a3c7e903abf8a541ebf8fc41f3f8a741ebf8a641f3f8a941ebf8a841f300000c040f07170f00020709206206240007020900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ce01aa27d6010027de010027e6014427ee015527f6015527fe010500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff000000000000000000000000ea14000052f20000000000303000009000000000000000030000000000000000000000f10f000000000000000400040404000000000000707004d6c45106070000000002000000000000000000000000000000f000908000000000000000000000000000000000000018821a42abc2dc00007070000000000000000000000000000000000000000000000000f400006060000000000000000000000000000000000000e80000000000180000000000000000000000000000000000000004070a0b0b0707d0f0f0f03070a0b0a0c0c08008080e0b0d0c00000000000000000000000000ff000000000000000001090309030303000000000000000000000000ed44f750a6c6b0ccffffffff7fa689acffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006161000000000000000000000000000061610000000000000000000000000000616100000000000000000000006100006161000000000000000000000061000061610000000000000000006100610000616100000000000000006161006100006161000000000000006161610061000061615454545454545454545400540000545454545454545454545454005400005454000000000000000024000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000064000000000000000025000000000000650000000000000000610000000000006454545454545454545454545454545454545454545454545454545454545454541e82850000000045464947475454000000000000000000000000000000000000000000000000000000ff000001000000000000000560000000000000000000000258483804d0e82840587088a0b024c0c4c8cc586068707880889098410000011801a01d00fc0101b090900002000000020001000001000000000c0d6463ff00249c0101000d0e0100000d0076006474ffff020206000000002d0c000c040064000003000000000000004100000001124208000001ea00000000020001004f07010200000100000000000000000000000100030000000000101e0000000000130000000000000000001800000000000000000000000300000000000000000000000000000000000ab4a1c88b1a0c00002d01000c092809280c09010000002000002d00000001001800009400000000000000000000000000000702090000000702090000000000000000000000070900000000000000000003040400000000a5"
+    },
+    {
+      "episode_id": "left-12282-n16-r12308",
+      "frame": "12308",
+      "ram_hex": "1a0c50040601ac8b05d540000040080101010000010033003300003000020100010000000000000000000000000000000000000200000000000000000000000000000000000101020101010100000000000000000000000218f8180808100000000000000000000000000000000c0c0c0c0c0b0d000006070000000000000000000000000000d26e7f47b0d678000040600000000000000000000000000000010000000000000000020200000000000000000000000101010101010100000101000000000000000000000000000090b89898b8b83000009090000000000000000000000000000007ab60a0d000000008180000000149fa05152300000000000000000000000000000000000000b00000000300000000006c69716d770000883f77737c000000000000000000000c00000a000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffff030a0138030a1df25ff25ff2c4ca92be9291af778114a5578018ff235890fc406e90fc407698fc406e98fc4076a033406ea0324076a835406ea8344076f8000000f8fc03e3f8fc03ebf8e803e3f8e703ebf8ea03e3f8e903ebf8ea0307f8e9030ff8a0411df8fc4125f8a2411df8a14125f8f80269f8fb0271f8fc03e0f8fc03e8f8e803e0f8e703e8f87e0114f87f011cf87e011cf8a501c1f8a601b9f8a701c1f8fc0308f8fc0310f8e80308f8e70310f8ea0308f8e9031037f8026937fb0271f8a2411cf8a14124f8a4411cf8a34124f8fc03e2f8fc03eaf8e803e2f8e703eaf8ea03e2f8e903eab7fc030ab7fc0312bfe8030abfe70312c7ea030ac7e9031298a0411c98fc4124a0a2411ca0a14124a8a4411ca8a3412400000c040f17170f00020709206206240007020900000000000000000000000000000000000000000000000000000000000000000000000000000000000000001d249b9a2424242424242424242424249e472727aa4747474747b5b7b5b7000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff0000000000000000000000006e14000052f20000000000903000009000000000000000000000000000000000000000000f000000000000000004040404000000000000707004d6c451060700000000020000000000000000aa00004455550540009080000000000000000000000000000000000000a882a642abc2dc00007070000000000000000000000000000000000000200000000000f400006060000000000000000000000000000000000000e80000000000180000000000000000000000000000000000000004070a0b0b0707d0f0f0f03070a0b0a0c0c08008080e0b0d0c00000000000000000000000000ff00000000000000000109030903030300000000000000000000000071a47bb00dc617cc1ea12aadffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006161000000000000000000000000000061610000000000000000000000000000616100000000000000000000006100006161000000000000000000000061000061610000000000000000006100610000616100000000000000006161006100006161000000000000006161610061000061615454545454545454545400540000545454545454545454545454005400005454000000000000000024000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000064000000000000000025000000000000650000000000000000610000000000006454545454545454545454545454545454545454545454545454545454545454541d82850000000045464947475454000000000000000000000000000000000000000000000000000000ff000001000000000000000460000000000000000000000258483804d0e82840587088a0b024c0c4c8cc586068707880889098410000000201a02200040101b090900004000000020000000001000000000c0d6463ff01249c0100000d0d0100000d0076006474ffff020206000000002d0c000c0400640000030000000000000041000000011242080000016e00000000020001004f07010200000100000000000000000000000100030600000000141e00000000001000000000000e000f001800000000000000000000000800000000000000000000000000000000007c34cca53c760e000074000009020002001b14020000002000307000000000001800000000000000000000000000000000000702090000000702090000000000000000000000070900000000000000000003040500000000a5"
+    },
+    {
+      "episode_id": "left-12282-n16-r12308",
+      "frame": "12313",
+      "ram_hex": "05e9b001012820cf05da40000040080101010000010033003300003000020100010000000000000000000000000000000000000200000000000000000000000000000000000101020101010100000000000000000000000218f8180808100000000000000000000000000000000c0c0c0c0c0b0d000006070000000000000000000000000000d2757d4fb0d67800004060000000000000000000000000000003000000000000000002020000000000000000000000010101010101010000010100000000000000000000000000009bb89898b8b83000009090000000000000000000000000000007ab60a08800000008180000000149fa06162300000000000000000000000000000000000000b00000000300000000006c69716d770000883a77737c000000000000000000000700000a000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffff030a0138030a1df25ff25ff2c466e5b4b866af778110a5578018ff23589bfc406e9bfc4076a3fc406ea3fc4076ab33406eab324076b335406eb3344076f8000000f87e0114f87f011cf87e011cf8fc0318f8e80310f8e70318f8ea0310f8e90318f8a5411af8fc4122f8a7411af8a6412232f8026932fb0271f8fc03e9f8fc03f1f8e803e9f8e703f1f8ea03e9f8e903f1f87e011cf8a501c1f8a601b9f8a701c1b7fc0311b7fc0319bfe80311bfe70319c7ea0311c7e9031998a5411998fc4121a0a74119a0a64121a8a94119a8a84121f8fc03ebf8fc03f3f8e803ebf8e703f3f8ea03ebf8e903f3f8fc030ef8fc0316f8f80269f8fb0271f8ea030ef8e90316f8a5411af8fc4122f8a7411af8a64122f8a9411af8a8412200000c040f07170f00020709206206240007020900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ce01aa27d6010027de010027e6014427ee015527f6015527fe010500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff0000000000000000000000006e14000052f200000000009b3000009000000000000000000000000000000000000000000f000000000000000004040404000000000000707004d6c4510607000000000200000000000000000000000000000040801000000000000000000000000000000000000000e882a642abc2dc00007070000000000000000000000000000000000000f00000000000f400006060000000000000000000000000000000000000e80000000000180000000000000000000000000000000000000004070a0b0b0707d0f0f0f03070a0b0a0c0c08008080e0b0d0c00000000000000000000000000ff00000000000000000109030903030300000000000000000000000071af7bbb14c61ecc1ba127adffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006161000000000000000000000000000061610000000000000000000000000000616100000000000000000000006100006161000000000000000000000061000061610000000000000000006100610000616100000000000000006161006100006161000000000000006161610061000061615454545454545454545400540000545454545454545454545454005400005454000000000000000024000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000064000000000000000025000000000000650000000000000000610000000000006454545454545454545454545454545454545454545454545454545454545454541e82850000000045464947475454000000000000000000000000000000000000000000000000000000ff00000100000000000000056000000000000000000000015848380488a0b8d0e82840586824787c8084e8f0f8283038404850410000000201a02200840101b090900004000000020000000001000000000c0d6463ff00249c0100000d0e0100000d0076006474ffff020206000000002d0c000c0400640000030000000000000041000000011242080000016e00000000020001004f07010200000100000000000000000000000100030000000000101e00000000000b00000000000e000a0018000000000000000000000008000000000000000000000000000000000023e1a66529e3b0000075000009060406041b0f0f0000002000307000000000001800000000000000000000000000000000000702090000000702090000000000000000000000070900000000000000000003040500000000a5"
+    },
+    {
+      "episode_id": "left-12282-n16-r12308",
+      "frame": "12316",
+      "ram_hex": "05e9b001012820cf05dd40000040080101010000010033003300003000020100010000000000000000000000000000000000000200000000000000000000000000000000000101020101010100000000000000000000000018f8180808100000000000000000000000000000000c0c0c0c0c0b0d000006070000000000000000000000000000d27a7b53b0d6780000406000000000000000000000000000000400000000000000000202000000000000000000000001010101010101000001010000000000000000000000000000a7b89898b8b83000009090000000000000000000000000000007ab60a08800000008180000000149fa06162300000000000000000000000000000000000000b00000000300000000006c69716d770000883777737c000000000000000000000400000a000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffff030a0138030a1df25ff25ff2c466e5b4b866af778110a5578018ff2358a7fc406ea7fc4076affc406eaffc4076b733406eb7324076bf35406ebf344076f8000000f87e0114f87f011cf87e011cf8fc031cf8e80314f8e7031cf8ea0314f8e9031cf8a54118f8fc4120f8a74118f8a641202ff802692ffb0271f8fc03eef8fc03f6f8e803eef8e703f6f8ea03eef8e903f6f87e011cf8a501c1f8a601b9f8a701c1b7fc0316b7fc031ebfe80316bfe7031ec7ea0316c7e9031e98a5411898fc4120a0a74118a0a64120a8a94118a8a84120f8fc03eff8fc03f7f8e803eff8e703f7f8ea03eff8e903f7f8fc0313f8fc031bf8f80269f8fb0271f8ea0313f8e9031bf8a54119f8fc4121f8a74119f8a64121f8a94119f8a8412100000c040f07170f00020709206206240007020900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ce01aa27d6010027de010027e6014427ee015527f6015527fe010500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff0000000000000000000000006e14000052f20000000000a73000009000000000000000000000000000000000000000000f000000000000000004040404000000000000707004d6c4510607000000000200000000000000000000000000000040009080000000000000000000000000000000000000d882a642abc2dc00007070000000000000000000000000000000000000000000000000f400006060000000000000000000000000000000000000e80000000000180000000000000000000000000000000000000004070a0b0b0707d0f0f0f03070a0b0a0c0c08008080e0b0d0c00000000000000000000000000fe00000000000000000109030903030300000000000000000000000072bb7cc719c623cc1aa126adffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006161000000000000000000000000000061610000000000000000000000000000616100000000000000000000006100006161000000000000000000000061000061610000000000000000006100610000616100000000000000006161006100006161000000000000006161610061000061615454545454545454545400540000545454545454545454545454005400005454000000000000000024000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000064000000000000000025000000000000650000000000000000610000000000006454545454545454545454545454545454545454545454545454545454545454541e82850000000045464947475454000000000000000000000000000000000000000000000000000000ff00000100000000000000056000000000000000000000015848380488a0b8d0e82840586824787c8084e8f0f8283038404850410000010701a02200640101b090900004000000020000000001000000000c0d6463ff00249c0100000d0e0100000d0076006474ffff020206000000002d0c000c0400640000030000000000000041000000011242080000016e00000000020001004f07010200000100000000000000000000000100030000000000101e000000000008000000000010000700180000000000000000000000080000000000000000000000000000000000247c34cca53c76000075000009030103011b0c0c0000002000307000000000001800000000000000000000000000000000000702090000000702090000000000000000000000070900000000000000000003040500000000a5"
+    },
+    {
+      "episode_id": "left-12282-n16-r12308",
+      "frame": "12319",
+      "ram_hex": "ffe9b001012820cf05e040000040080101010000010033003300003000020100010000000000000000000000000000000000000200000000000000000000000000000000000101020101010100000000000000000000000318f8180808100000000000000000000000000000000c0c0c0c0c0b0d000006070000000000000000000000000000d27e7a58b0d6780000406000000000000000000000000000000400000000000000000202000000000000000000000001010101010101000001010000000000000000000000000000b3b89898b8b83000009090000000000000000000000000000007ab60a08800000008180000000149fa07172300000000000000000000000000000000000000b00000000300000000006c69716d770000883477737c000000000000000000000100000a000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffff030a0138030a1df25ff25ff2c466e5b4b866af778110a5578018ff2358b3fc406eb3fc4076bbfc406ebbfc4076c333406ec3324076cb35406ecb344076f8000000f87e0114f87f011cf87e011cf8fc0321f8e80319f8e70321f8ea0319f8e90321f8a54117f8fc411ff8a74117f8a6411f2cf802692cfb0271f8fc03f2f8fc03faf8e803f2f8e703faf8ea03f2f8e903faf87e011cf8a501c1f8a601b9f8a701c1b7fc031ab7fc0322bfe8031abfe70322c7ea031ac7e9032298a0411698fc411ea0a24116a0a1411ea8a44116a8a3411ef8fc03f4f8fc03fcf8e803f4f8e703fcf8ea03f4f8e903fcf8fc0317f8fc031ff8f80269f8fb0271f8ea0317f8e9031ff8a54117f8fc411ff8a74117f8a6411ff8a94117f8a8411f073f0c040f17170f00020709206206240007020900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ce01aa27d6010027de010027e6014427ee015527f6015527fe010500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff0000000000000000000000006e14000052f20000000000b33000009000000000000000000000000000000000000000000f000000000000000004040404000000000000707004d6c4510607000000000200000000000000000000000000000090801000000000000000000000000000000000000000d882a642abc2dc00007070000000000000000000000000000000000000000000000000f400006060000000000000000000000000000000000000e80000000000180000000000000000000000000000000000000004070a0b0b0707d0f0f0f03070a0b0a0c0c08008080e0b0d0c00000000000000000000000000ff00000000000000000109030903030300000000000000000000000071c77bd31dc627cc18a124adffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006161000000000000000000000000000061610000000000000000000000000000616100000000000000000000006100006161000000000000000000000061000061610000000000000000006100610000616100000000000000006161006100006161000000000000006161610061000061615454545454545454545400540000545454545454545454545454005400005454000000000000000024000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000064000000000000000025000000000000650000000000000000610000000000006454545454545454545454545454545454545454545454545454545454545454541e82850000000045464947475454000000000000000000000000000000000000000000000000000000ff00000100000000000000006000000000000000000000015848380488a0b8d0e82840586824787c8084e8f0f8283038404850410000000301a02200a40101b090900004000000020000000001000000000c0d6463ff00249c0100000d0e0100000d0076006474ffff020206000000002d0c000c0400640000030000000000000041000000011242080000016e00000000020001004f07010200000100000000000000000000000100030000000000101e00000000000500000000000d000400180000000000000000000000080000000000000000000000000000000000848f869994a78e000075000009090712071b09090000002000307000000000001800000000000000000000000000000000000702090000000702090000000000000000000000070900000000000000000003040500000000a5"
+    },
+    {
+      "episode_id": "left-12282-n16-r12308",
+      "frame": "12325",
+      "ram_hex": "05e9b001012820cf05e640000040080101010000010033003300003000020101010000000000000000000000000000000000000200000000000000000000000000000000000101020101010100000000000000000000000518f8180808100000000000000000000000000000000c0c0c0c0c0b0d000006070000000000000000000000000000d2877761b0d6780000406000000000000000000000000000000400000000000000000202000000000000000000000001010101010101000001010000000000000000000000000000cbb89898b8b83000009090000000000000000000000000000007ab60a08800000008180000000149fa07172300000000000000000000000000000000000000b00000000000000000006c69716d770000883377737c000000000000000000000000000a000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffff030a0138030a1df25ff25ff2c466e5b4b866af778110a5578018ff2358cbfc406ecbfc4076d3fc406ed3fc4076db33406edb324076e335406ee3344076f8000000f87e0114f87f011cf87e011cf8fc032af8e80322f8e7032af8ea0322f8e9032af8a04114f8fc411cf8a24114f8a1411cf8a44114f8a3411cf8fc03fbf8fc0303f8e803fbf8e70303f8ea03fbf8e90303f87e011cf8a501c1f8a601b9f8a701c1b7fc0323b7fc032bbfe80323bfe7032bc7ea0323c7e9032b98a0411398fc411ba0a24113a0a1411ba8a44113a8a3411bf8fc03fd97fc0305f8e803fd9fe70305f8ea03fda7e90305f8fc0320f8fc0328f8e80320f8e70328f8ea0320f8e90328f8a04114f8fc411cf8a24114f8a1411cf8a44114f8a3411c00007a030304040000020709206206240007020900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ce01aa27d6010027de010027e6014427ee015527f6015527fe010500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff0000000000000000000000006e14000052f20000000000cb3000009000000000000000000000000000000000000000000f000000000000000000040404000000000000707004d6c45106070000000002000000000000000000000000000000f0801000000000000000000000000000000000000000d882a642abc2dc0000707000000000000000000000000000000000000000003d000000f400006060000000000000000000000000000000000000e80000000000180000000000000000000000000000000000000004070a0b0b0707d0f0f0f03070a0b0a0c0c08008080e0b0d0c00000000000000000000000000ff00000000000000000109030903030300000000000000000000000071df7beb26c630cc15a121ad00a60aacffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006161000000000000000000000000000061610000000000000000000000000000616100000000000000000000006100006161000000000000000000000061000061610000000000000000006100610000616100000000000000006161006100006161000000000000006161610061000061615454545454545454545400540000545454545454545454545454005400005454000000000000000024000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000064000000000000000025000000000000650000000000000000610000000000006454545454545454545454545454545454545454545454545454545454545454541e82850000000045464947475454000000000000000000000000000000000000000000000000000000ff00000100000000000000006000000000000000000000015848380488a0b8d0e82840586824787c8084e8f0f8283038404850410000000501a02200c40101b090900004000000020000000001000000000c0d6463ff00249c0100000d0e0100000d0076006474ffff020206000000002d0c000c0400640000030000000000000041000000011242080000016e00000000020001004f07010200000100000000000000000000000100030000000000101e00000000001400000000000c00160018000000000000000000000007000000000000000000000000000000000016123e1a66529e00007500000903010c011b03030000002000307000000000001800000000000000000000000000000000000702090000000702090000000000000000000000070900000000000000000003040400000000a5"
+    },
+    {
+      "episode_id": "left-12282-n16-r12308",
+      "frame": "12326",
+      "ram_hex": "05e9b001012820cf05e740000040080101010000010033003300003000020101010000000000000000000000000000000000000200000000000000000000000000000000000101020101010100000000000000000000000718f8180808100000000000000000000000000000000c0c0c0c0c0b0d000006070000000000000000000000000000d3897662b0d6780000406000000000000000000000000000000400000000000000000202000000000000000000000001010101010101000001010000000000000000000000000000cfb89898b8b83000009090000000000000000000000000000007ab60a0d000000008180000000149fa07172300000000000000000000000000000000000000b00000000000000000006c69716d770000883377737c000000000000000000000000000a000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffff030a0138030a1df25ff25ff2c466e5b4b866af778110a5578018ff2358cffc406fcffc4077d7fc406fd7fc4077df33406fdf324077e735406fe7344077f8000000f8fc03fe97fc0306f8e803fe9fe70306f8ea03fea7e90306f8ea0322f8e9032af8a04114f8fc411cf8a24114f8a1411cf8a44114f8a3411cf8fc03fbf8fc0303f8e803fbf8e70303f87e0114f87f011cf87e011cf8a501c1f8a601b9f8a701c1f8fc0323f8fc032bf8e80323f8e7032bf8ea0323f8e9032bf8a04113f8fc411bf8a24113f8a1411bf8a44113f8a3411bf8fc03fdf8fc0305f8e803fdf8e70305f8ea03fdf8e90305b7fc0325b7fc032dbfe80325bfe7032dc7ea0325c7e9032d98a0411398fc411ba0a24113a0a1411ba8a44113a8a3411b00007a030304040000020709206206240007020900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ce01aa27d6010027de010027e6014427ee015527f6015527fe010500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff0000000000000000000000006f14000052f20000000000cf3000009000000000000000000000000000000000000000000f000000000000000000040404000000000000707004d6c4510607000000000200000000000000000000000000000060009080000000000000000000000000000000000000d882e342abc2dc0000707000000000000000000000000000000000000000007a000000f400006060000000000000000000000000000000000000e80000000000180000000000000000000000000000000000000004070a0b0b0707d0f0f0f03070a0b0a0c0c08008080e0b0d0c00000000000000000000000000ff00000000000000000109030903030300000000000000000000000072e37cef28c632cc15a121ad01a60bacffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006161000000000000000000000000000061610000000000000000000000000000616100000000000000000000006100006161000000000000000000000061000061610000000000000000006100610000616100000000000000006161006100006161000000000000006161610061000061615454545454545454545400540000545454545454545454545454005400005454000000000000000024000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000064000000000000000025000000000000650000000000000000610000000000006454545454545454545454545454545454545454545454545454545454545454541e82850000000045464947475454000000000000000000000000000000000000000000000000000000ff000001000000000000000060000000000000000000000258483804d0e82840587088a0b024c0c4c8cc586068707880889098410000010701a02200640101b090900004000000020000000001000000000c0d6463ff00249c0100000d0e0100000d0076006474ffff020206000000002d0c000c0400640000030000000000000041000000011242080000016f00000000020001004f07010200000100000000000000000000000100030000000000101e00000000001300000000000b0015001800000000000000000000000700000000000000000000000000000000000b091f0d33294f00007500000902000b001b02020000002000307000000000001800000000000000000000000000000000000702090000000702090000000000000000000000070900000000000000000003040400000000a5"
+    },
+    {
+      "episode_id": "left-12282-n16-r12308",
+      "frame": "12410",
+      "ram_hex": "03e9b001012420cf053b40000040080101010000010033003300003000020100010000000000000000000000000000000000000200000000000000000000000000000000000101020101010100000000000000000000001818f8180808100000000000000000000000000000000d0d0c0c0c0b0d0000060700000000000000000000000000004c074ee0b0d67800004060000000000000000000000000000004000000000000000002020000000000000000000000030101010101010000010100000000000000000000000000001fb8b898b8b83000009090000000000000000000000000000007ab60a0d000000008180000000072fb07172400000000000000000000000000000000000000b00000000000000000006c69716d770000883377737c000000000000000000000000000a000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000ffffff030a0138030a1df25ff25ff2c466e5b4b860af778110a5578018ff2358f8fc43e4f8fc43ecf8fc43e4f8fc43ecf83343e4f83243ecf83543e4f83443ecf800000097fc037897fc03809fe803789fe70380a7ea0378a7e90380f8ea039cf8e903a4f8a541e8f8fc41f0f8a741e8f8a641f0f8a941e8f8a841f0f8fc0375f8fc037df8e80375f8e7037df87e0110f87f0118f87e0118f8a501c1f8a601b9f8a701c1f8fc039df8fc03a5f8e8039df8e703a5f8ea039df8e903a5f8a541e7f8fc41eff8a741e7f8a641eff8a941e7f8a841eff8fc0377f8fc037ff8e80377f8e7037ff8ea0377f8e9037fb7fc039fb7fc03a7bfe8039fbfe703a7c7ea039fc7e903a7f8a541e7f8fc41eff8a741e7f8a641eff8a941e7f8a841ef00000c040f07170f00020709206206240007020900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ce01aa27d6010027de010027e6014427ee015527f6015527fe010500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff000000000000000000000000e410000052f200000000001f3000009000000000000000030000000000000000000000f00f000000000000000400040404000000000000707004d6c4510607000000000200000000000000000000000000000050009080000000000000000000000000000000000000d8821a42abc2dc00007070000000000000000000000000000000000000000000000000f400006060000000000000000000000000000000000000e80000000000180000000000000000000000000000000000000004070a0b0b0707d0f0f0f03070a0b0a0c0c08008080e0b0d0c00000000000000000000000000ff000000000000000001090309030303000000000000000000000000e733f13fa2c6acccffffffff7ba685acffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006161000000000000000000000000000061610000000000000000000000000000616100000000000000000000006100006161000000000000000000000061000061610000000000000000006100610000616100000000000000006161006100006161000000000000006161610061000061615454545454545454545400540000545454545454545454545454005400005454000000000000000024000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000000000000000000000025000000000000000000000000000000250000000000000000000000000000002500000000000064000000000000000025000000000000650000000000000000610000000000006454545454545454545454545454545454545454545454545454545454545454541e82850000000045464947475454000000000000000000000000000000000000000000000000000000ff000001000000000000000560000000000000000000000258483804d0e82840587088a0b024c0c4c8cc586068707880889098410000021801a02200e40101b090900004000000020001000001000000000c0d6867ff00249c0101000d0e0100000d0076006474ffff020206000000002d0c000c080068000003000000000000004100000001124208000001e400000000020001004f07010200000100000000000000000000000100030000000000101e0000000000130000000000000000001800000000000000000000000400000000000000000000000000000000000ab4a1c88b1a0c00002d010009022802280902010000002000002d00000001001800009400000000000000000000000000000702090000000702090000000000000000000000070900000000000000000003040400000000a5"
+    }
+  ],
+  "note": "All changed histories below playfield by horizon despite engine8; no timing measurement or whole-route rejection."
+}

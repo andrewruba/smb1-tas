@@ -108,3 +108,35 @@ python3 scripts/try_inputs_v3.py --config experiments/E061-underfloor-stair-rout
 ```
 
 No section or full-run timing gain has been measured; no record promoted.
+
+### Follow-up results and bounded conclusion
+
+All146 early-braking policies completed, for147 logical episodes and32549
+updates with137 restoration comparisons. First contact moved down toY128–172,
+demonstrating the intended trajectory change, but none reachedY192 support or
+the interior gate. The deepest first contact is
+`left-12278-n22-r12308`: frame12313, X3283.1875/Y172 after ejection. Twenty-five
+policies briefly land atY128/144/160, then lose support. None of these is lower
+floor entry.
+
+At collision-eligible Y188–206, the best X remains3282.9375. The slightly larger
+X3283.375 appears atY207, where player background checks are skipped; it is not
+progress through the foot-contact gate. Every changed history ends below the
+playfield atYhigh3, still with engine8. This distinction prevents false survival
+claims from the engine byte alone.
+
+Across both families:306 changed policies,308 logical episodes,62156 native
+updates and244 restoration comparisons. No ratchet continuation was run because
+no lower-floor checkpoint qualified. Neither family reached the intended first
+wall contact atY192–196 with useful forward speed. This closes only these finite
+no-jump approach schedules. A different departure, lower bounce or contact
+interaction remains outside their bounds; any next family must specify how it
+changes that measured first-contact condition. Do not simply continue the
+ejected low-speed suffixes. No FCEUX replay or full-run timing claim is made for
+these native-only unsuccessful policies.
+
+`evidence/early.json` retains the second result and exact selected RAM.
+`python3 experiments/E061-underfloor-stair-route/check_evidence.py` reconstructs
+both per-episode summaries and checks every archived output/candidate hash plus
+the42 retained complete RAM samples. Definition checks and progress metadata
+do not replace successful original-start gameplay/timing verification.

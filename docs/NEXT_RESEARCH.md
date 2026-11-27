@@ -7,6 +7,15 @@ way around the 21-frame quantization. Wider ordinary movement grids are not the
 next step. A successful pre-final change must start the correct next section
 earlier; a final-world candidate must improve the calibrated displayed finish.
 
+[E061](../experiments/E061-underfloor-stair-route/README.md) tests direct lower
+entry at8-2's final staircase as a way to use the donor route without its long
+enemy-transport setup.306 native policies across two finite families lower
+first wall contact fromY116–140 toY128–172 but never obtainY192 support. All
+changed continuations fall. The remaining gate is a different departure,
+lower bounce or contact interaction that reaches the wall nearY192–196 with
+enough overlap; existing slow ejected tails provide no ratchet checkpoint.
+These are bounded negatives, not a disproof of underfloor routes.
+
 [E060](../experiments/E060-full-flagpole-donor/README.md) retrieves the attributed
 10643S donor and reproduces its1-1 full flagpole shortcut in a precisely labeled
 startup-adapted FCEUX movie. Its1-2 start5319 is2833 frames behind R000; the raw
