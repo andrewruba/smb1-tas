@@ -108,3 +108,17 @@ from power-on through the displayed axe endpoint and ending.
 ```sh
 python3 experiments/E117-four-two-interleaved-source-brake/continuation.py drop --export-full local/experiments/E117/repaired-drop.fm2
 ```
+
+The restored drop replay matches R000's player position through 8026.
+On 8027 it rises from Y169 to Y165 while R000 descends to Y173.
+It survives longer than the inherited replay but dies on 9105.
+The [E042 suffix review](../E042-top-clip-force-phase/finish2/README.md)
+records the same first Y difference after a 7714 warp entry. One
+possibility is that the alternate transition shifts the update phase of
+the first 8-1 stomp. Test the same R000 continuation with the standard
+7713 pipe entry, one frame earlier than E017, to see whether it restores
+the original 8-1 trajectory. Make no other controller edits.
+
+```sh
+python3 experiments/E117-four-two-interleaved-source-brake/continuation.py standard --export-full local/experiments/E117/repaired-standard.fm2
+```

@@ -54,12 +54,12 @@ def parent_bytes(family):
     return b"".join(out)
 
 
-def full_drop_bytes():
+def full_bytes(family):
     assert sha256(RECORD.read_bytes()).hexdigest() == RECORD_HASH
     record = movie_rows(RECORD)
     frame = 0
     out = []
-    for line in parent_bytes("drop").splitlines(keepends=True):
+    for line in parent_bytes(family).splitlines(keepends=True):
         if line.startswith(b"|"):
             frame += 1
             if frame >= 7716:
@@ -126,10 +126,8 @@ def main():
     mode.add_argument("--export-full", type=Path, metavar="MOVIE")
     args = parser.parse_args()
     if args.export_full:
-        if args.family != "drop":
-            parser.error("--export-full requires the drop family")
         with args.export_full.open("xb") as stream:
-            stream.write(full_drop_bytes())
+            stream.write(full_bytes(args.family))
         return
     if args.check:
         with tempfile.TemporaryDirectory() as temp:
