@@ -114,3 +114,33 @@ python3 experiments/E080-one-one-stair-descent/contact.py --check
 python3 experiments/E080-one-one-stair-descent/contact.py \
   --out local/experiments/E080/contact-001
 ```
+
+The contact beam completed 907,344 expansions and all 27 independent seed
+repeats. All 708 direct engine-5 edges grab at Y164. The earliest grabs
+stay at 1288. The four moving-direction-1 edges all reach it on 1288 with
+7/16-pixel X fraction, matching E047's best geometry. The 432 later edges
+use moving direction 2 and have clock 369 rather than 370. The later grab
+and the smaller timer could partly offset each other, depending on the
+observed castle walk and interval. Score the actual transitions.
+
+## Fixed timer and section replays
+
+[The timing generator](replay_grabs.py) groups the 708 logged edges by
+grab frame and their observed movement, camera, collision and clock bytes.
+It retains the first input history for every resulting class, 87 fixed
+replays including one R000-equivalent movie. The selected seed provides
+the exact history through 1278 and the beam provides inputs until the grab.
+The automatic baseline and restoration run compare the original R000 path.
+Use V2 through 2520, with at most 129,504 advances, and measure direct grab,
+castle, six-tick timer write and the intended next playable section.
+
+```sh
+python3 experiments/E080-one-one-stair-descent/replay_grabs.py
+python3 scripts/try_inputs_v2.py --config local/experiments/E080/generated/grab-timing.json \
+  --out local/experiments/E080/grab-timing-001
+```
+
+The generated config SHA-256 is
+`79d76fcadb559e9c5af307e7e6b8d4d026dc8beb6b163d7b7ae34a57d0586b4b`.
+Selection provenance SHA-256 is
+`f0ef58dd03b7187d0ff0d747dcb5adb526eb3be8883cfdcb7f999800376792b8`.
