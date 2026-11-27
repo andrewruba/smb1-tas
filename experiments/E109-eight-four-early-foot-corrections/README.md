@@ -91,3 +91,37 @@ for seed in shallow middle deep force; do
   python3 experiments/E109-eight-four-early-foot-corrections/follow.py "$seed"
 done
 ```
+
+## Verified result
+
+The [earlier deep foothold](candidates/early-deep-ground.fm2)
+makes four rightward foot corrections on 16164–16167. It
+reaches X2424/Y95 with raw speed zero, then lands on 16168
+at X2423/Y96 with cached speed 1. Pinned FCEUX confirms
+the one-update gain over E096's equal-depth footing.
+
+All 2,048 follow-up histories completed. At the deadline,
+1,182 states were grounded at Y64 in the existing room.
+The [closest approach with Down still effective](candidates/closest-return.fm2)
+is X2425.25/Y64 at raw speed 17 on 16183. It is 10.75
+pixels short of the X2436 alignment. No changed history
+entered the raised pipe through 16190 or reached playable
+fish-room control through 16420.
+
+Pinned FCEUX 2.8.0 replays both selected movies from
+power-on and agrees with 435 watched values across 29
+native observations. The replay horizons are in this
+room. No displayed finish improvement was measured.
+[Compact evidence](evidence.json)
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E017-acceleration-physics/physics/trace.py \
+  --movie experiments/E109-eight-four-early-foot-corrections/candidates/early-deep-ground.fm2 \
+  --out local/experiments/E109/fceux-deep-ground-001 --start 16131 --end 16170
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E017-acceleration-physics/physics/trace.py \
+  --movie experiments/E109-eight-four-early-foot-corrections/candidates/closest-return.fm2 \
+  --out local/experiments/E109/fceux-closest-001 --start 16131 --end 16420
+python3 experiments/E109-eight-four-early-foot-corrections/catalog.py
+```
