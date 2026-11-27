@@ -55,3 +55,30 @@ python3 experiments/E106-eight-four-repeated-recross/model.py
 Raw reports, trial dumps and unselected movies stay in
 `local/experiments/E106/`. All emulator work changes only
 controller 1 inputs in the unmodified original NES game.
+
+## Replay the modeled crossings
+
+The arithmetic matches 2,451 observed grounded updates. Across
+105 distinct starts and 1,884,144 transitions, 191 modeled first
+camera hits qualify. The earliest is 16515, at X3455 and raw +1.
+Replay the first 24 reported paths to check actual destination
+2/0 and horizontal motion. The source archive is pinned for each
+exact movie and controller 2 and command bytes must match R000.
+
+For each path, compactly replay the recorded prefix from the
+common branch after 16440 and use the modeled masks from its
+selected starting pose. Compare the exact ground sequence with
+a one-frame A added on the third-to-last, penultimate or last
+modeled update, or a fresh Left+B+A on the next update. Hold
+Left+B after the edited crossing through 16543. This permits a
+different-height return without asserting that the ground model
+applies to any edited jump. Run 120 changed histories, the
+automatic R000 and a restoration check, at most 29,006 advances.
+Record camera 3345, actual destination, and first grounded
+loaded return at raw left speed 25–40. A distinct loaded
+path earns a defined jump and pipe continuation.
+
+```sh
+python3 experiments/E106-eight-four-repeated-recross/replay.py --check
+python3 experiments/E106-eight-four-repeated-recross/replay.py
+```
