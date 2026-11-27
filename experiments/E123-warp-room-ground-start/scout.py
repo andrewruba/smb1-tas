@@ -28,9 +28,9 @@ def warmup(style, length):
     return [RB if i >= start and i % 2 else LRB for i in range(length)]
 
 
-def spans(pads):
+def spans(pads, *, start=BRANCH + 1):
     edits = []
-    for buttons, group in groupby(enumerate(pads, start=BRANCH + 1), key=lambda row: row[1]):
+    for buttons, group in groupby(enumerate(pads, start=start), key=lambda row: row[1]):
         frames = [frame for frame, _ in group]
         edits.append(dict(frame=frames[0], length=len(frames), buttons=buttons))
     return edits

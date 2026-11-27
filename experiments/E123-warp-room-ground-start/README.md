@@ -52,3 +52,32 @@ and actual World 8 transition. Preserve exhaustive output under
 python3 experiments/E123-warp-room-ground-start/scout.py --check
 python3 experiments/E123-warp-room-ground-start/scout.py
 ```
+
+## Earlier terrain jump after the first gap
+
+All 366 changed opening movies and the restoration check
+completed. The repeated grounded Left+Right masks repeatedly
+meet the `OnGroundStateSub` low-speed reset. None of the tested
+starts reaches raw 40 through 7290. The furthest changed
+full-speed floor at 7300 is X96.875 versus the parent at
+X142.0625. The inspected floor tiles also contain a real gap
+at X64–79, so the parent hop crosses a terrain requirement.
+
+Keep the original route through its cap on 7268. From
+7271–7275 forward, release A and use Right+B until the
+next terrain jump. Start the parent terrain inputs from 7301
+at their original timing or one to four updates earlier.
+Keep that phase through live 7326, 7597 or 7714, then use the
+original timing again. A shorter gap hop may move the later
+terrain jump earlier while retaining raw 40. Measure the actual
+landing, World 8 pipe entry and playable 8-1 split through 7940.
+The 75 parameter combinations give 65 distinct changed movies.
+Add three neutral-coast counterparts with A released on 7274
+and the terrain jump on 7299. The source model gives the
+neutral witness floor contact on 7298 and first raised support
+on 7316. The combined test has at most 54,308 frame advances
+with both parent controls.
+
+```sh
+python3 experiments/E123-warp-room-ground-start/terrain.py
+```
