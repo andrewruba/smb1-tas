@@ -186,3 +186,33 @@ separation earns a separately defined approach and Down test.
 python3 experiments/E121-four-two-opening-acceleration/recover.py --check
 python3 experiments/E121-four-two-opening-acceleration/recover.py
 ```
+
+## Leading approach and Down screen
+
+An earlier exit reaches X1336.0625 on 7152 but keeps only
+129 integer pixels of separation. The [balanced recovery](candidates/leading-source-approach.fm2)
+uses the usual 6799 exit and reaches X1332.125/Y128 on 7152,
+7/16 pixel ahead of E117. It is already grounded, with raw
+speed 40, force 184, camera 1200 and destination 47/0.
+
+From the exact pinned after-frame state, use the existing
+ordinary ground movement calculation with Left, Right, B,
+Down and Up through 7162. Update the camera by each positive
+integer pixel, matching the normal scroll at relative X≥112.
+Keep X on the flat top and camera at or below 1216. A Down
+hit requires no horizontal buttons while grounded, integer
+X1348–1356 and zero current integer scroll. Rank the first
+such inputs and replay up to 48 within the bounded harness
+through actual warp-room control. The arithmetic is limited
+to ordinary ground movement and leaves any plant or special
+contact to the emulator. Stop if it finds no candidate or
+reaches 150,000 active states or five million transitions.
+
+```sh
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E121-four-two-opening-acceleration/candidates/leading-source-approach.fm2 \
+  --out local/experiments/E121/fceux-approach-001 --start 6796 --end 7152
+python3 experiments/E121-four-two-opening-acceleration/pipe.py > local/experiments/E121/pipe-model.json
+python3 experiments/E121-four-two-opening-acceleration/pipe.py --replay
+```
