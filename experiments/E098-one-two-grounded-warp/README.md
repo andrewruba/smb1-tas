@@ -88,3 +88,42 @@ python3 experiments/E098-one-two-grounded-warp/stock.py
 ```
 
 [Selected measurements](results.csv).
+
+The stock batch completed 750 changed histories. The selected release on
+3597 with two Right-only inputs and Left+Right on 3610–3611 reaches the
+same separation on 3601 at X2688.3125 with raw speed 6. This reaches the
+roof band on 3670 at X2822.875/camera X2698. It gains three frames over
+the fastest separation-124 approach from E097's wall support.
+
+A longer grounded movement calculation from the same release selects a
+sequence of Left+Right on 3608, 3610, 3612–3613, 3615 and 3617–3618.
+Continuous Right+B on the other updates predicts X2806.5625 at camera
+X2682 on 3662. Replay that schedule and the model's tied schedule with
+Right alone on 3614. This tests the exact upstream improvement before
+using it as a pipe-approach seed.
+
+```sh
+python3 experiments/E098-one-two-grounded-warp/stock.py --boost
+```
+
+### Middle-pipe approach and brake
+
+From the selected stock approach after 3667, try a roof leap beginning
+on 3668–3673 with A holds of zero to eight updates. During the A hold
+press Right+A. After it, either take one Right update and coast, or
+continue Right+B. The full-speed line would reach camera X2816 on about
+3717. Try one Left+Right update to bring the rightward speed to the
+walking cap, then hold Left through 3758. The Left+Right can begin on
+3712, 3714, 3716, 3718, or 3720. Also test each approach with no brake
+as a grounded activation control. This tests whether the plant can be
+cleared while preserving middle-pipe support and enough camera motion.
+The stock grid contains 618 distinct histories.
+
+Observe the first warp mapping change, any grounded mapping state
+on Y128 with Mario still above the middle pipe, and the subsequent
+leftward return. A viable return still needs both feet in the World 4
+mouth and a separate Down-entry and next-section measurement.
+
+```sh
+python3 experiments/E098-one-two-grounded-warp/landing.py
+```
