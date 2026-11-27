@@ -109,3 +109,24 @@ first fish-room control through 16420.
 python3 experiments/E089-eight-four-first-floor-jumps/late_pipe.py 220
 python3 experiments/E089-eight-four-first-floor-jumps/late_pipe.py 248
 ```
+
+Both later-takeoff batches reach the predicted last support on 16115,
+but their tested returns do not enter the raised pipe. Taking off on
+16115 instead uses only the first Left+B update. Both starting remainders
+can retain raw speed 40 while turning Mario left. This keeps the full
+horizontal line and permits a left-facing running jump. In the earlier
+E081 setup the Left+B update lost 1/16 pixel. Its full-speed alternative
+was facing right.
+
+From the same two exact movies, use Left+B on 16114 and Right+B+A on
+16115. Hold A for 29–32 updates. Test the same four walljump inputs and
+two Down presses as above, with one to five updates before restarting
+Right+B. The added waits can keep the feet west of the pipe until Mario
+is high enough to move right. This adds 640 changed entries and a
+213,207-update ceiling per movie. Compare the actual fish-room start
+against 16354.
+
+```sh
+python3 experiments/E089-eight-four-first-floor-jumps/late_pipe.py 220 --takeoff 16115
+python3 experiments/E089-eight-four-first-floor-jumps/late_pipe.py 248 --takeoff 16115
+```
