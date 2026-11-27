@@ -1,0 +1,368 @@
+{
+  "scope": "Source-only inventory. No emulation or gameplay reachability assertion.",
+  "sha256": {
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164",
+    "external/smb1-disassembly/src/levels/objects.asm": "b9fbea0d03404a66977e3f4f400db56e48ece23f104da5e5d383683573b3198b",
+    "external/smb1-disassembly/src/levels/levels.asm": "f7125720a2e991c401a4f4f5e65f7930160a7a0e949ebfb5a7561b8effbb6a5b",
+    "experiments/E019-code-inconsistencies/LOADING_AUDIT.md": "fdde994c541f342e4bef104f9ee132735aa01f9a7e95aa1886e26320c921c16d"
+  },
+  "vines": [
+    {
+      "level": "6-2",
+      "source_label": "L_GroundArea4",
+      "vine": {
+        "type": 5,
+        "x": 1296,
+        "y": 80,
+        "offset": 46,
+        "bytes": [
+          19,
+          5
+        ]
+      },
+      "nearby_item_records": [
+        {
+          "type": 4,
+          "x": 832,
+          "y": 144,
+          "offset": 28,
+          "bytes": [
+            71,
+            4
+          ],
+          "kind": "brick mushroom/flower",
+          "dx": -464
+        },
+        {
+          "type": 6,
+          "x": 2240,
+          "y": 80,
+          "offset": 82,
+          "bytes": [
+            195,
+            6
+          ],
+          "kind": "star",
+          "dx": 944
+        }
+      ]
+    },
+    {
+      "level": "3-1",
+      "source_label": "L_GroundArea5",
+      "vine": {
+        "type": 5,
+        "x": 2096,
+        "y": 80,
+        "offset": 66,
+        "bytes": [
+          51,
+          5
+        ]
+      },
+      "nearby_item_records": [
+        {
+          "type": 0,
+          "x": 1872,
+          "y": 80,
+          "offset": 54,
+          "bytes": [
+            83,
+            0
+          ],
+          "kind": "question mushroom/flower",
+          "dx": -224
+        },
+        {
+          "type": 0,
+          "x": 2496,
+          "y": 144,
+          "offset": 90,
+          "bytes": [
+            199,
+            0
+          ],
+          "kind": "question mushroom/flower",
+          "dx": 400
+        },
+        {
+          "type": 6,
+          "x": 1440,
+          "y": 80,
+          "offset": 40,
+          "bytes": [
+            163,
+            6
+          ],
+          "kind": "star",
+          "dx": -656
+        },
+        {
+          "type": 3,
+          "x": 1312,
+          "y": 80,
+          "offset": 30,
+          "bytes": [
+            35,
+            131
+          ],
+          "kind": "hidden1-up (conditional rendering)",
+          "dx": -784
+        },
+        {
+          "type": 0,
+          "x": 352,
+          "y": 128,
+          "offset": 8,
+          "bytes": [
+            102,
+            0
+          ],
+          "kind": "question mushroom/flower",
+          "dx": -1744
+        }
+      ]
+    },
+    {
+      "level": "2-1",
+      "source_label": "L_GroundArea9",
+      "vine": {
+        "type": 5,
+        "x": 1328,
+        "y": 80,
+        "offset": 42,
+        "bytes": [
+          51,
+          5
+        ]
+      },
+      "nearby_item_records": [
+        {
+          "type": 6,
+          "x": 1104,
+          "y": 80,
+          "offset": 32,
+          "bytes": [
+            83,
+            6
+          ],
+          "kind": "star",
+          "dx": -224
+        },
+        {
+          "type": 0,
+          "x": 848,
+          "y": 144,
+          "offset": 26,
+          "bytes": [
+            87,
+            0
+          ],
+          "kind": "question mushroom/flower",
+          "dx": -480
+        },
+        {
+          "type": 4,
+          "x": 2000,
+          "y": 80,
+          "offset": 60,
+          "bytes": [
+            211,
+            4
+          ],
+          "kind": "brick mushroom/flower",
+          "dx": 672
+        },
+        {
+          "type": 3,
+          "x": 448,
+          "y": 80,
+          "offset": 12,
+          "bytes": [
+            195,
+            3
+          ],
+          "kind": "hidden1-up (conditional rendering)",
+          "dx": -880
+        },
+        {
+          "type": 4,
+          "x": 256,
+          "y": 144,
+          "offset": 6,
+          "bytes": [
+            7,
+            132
+          ],
+          "kind": "brick mushroom/flower",
+          "dx": -1072
+        },
+        {
+          "type": 4,
+          "x": 2752,
+          "y": 80,
+          "offset": 80,
+          "bytes": [
+            195,
+            4
+          ],
+          "kind": "brick mushroom/flower",
+          "dx": 1424
+        }
+      ]
+    },
+    {
+      "level": "5-2",
+      "source_label": "L_GroundArea18",
+      "vine": {
+        "type": 5,
+        "x": 1360,
+        "y": 80,
+        "offset": 44,
+        "bytes": [
+          83,
+          5
+        ]
+      },
+      "nearby_item_records": [
+        {
+          "type": 6,
+          "x": 2000,
+          "y": 80,
+          "offset": 64,
+          "bytes": [
+            211,
+            6
+          ],
+          "kind": "star",
+          "dx": 640
+        },
+        {
+          "type": 4,
+          "x": 544,
+          "y": 80,
+          "offset": 20,
+          "bytes": [
+            35,
+            132
+          ],
+          "kind": "brick mushroom/flower",
+          "dx": -816
+        },
+        {
+          "type": 4,
+          "x": 2272,
+          "y": 176,
+          "offset": 72,
+          "bytes": [
+            233,
+            4
+          ],
+          "kind": "brick mushroom/flower",
+          "dx": 912
+        },
+        {
+          "type": 4,
+          "x": 2688,
+          "y": 144,
+          "offset": 80,
+          "bytes": [
+            135,
+            132
+          ],
+          "kind": "brick mushroom/flower",
+          "dx": 1328
+        }
+      ]
+    },
+    {
+      "level": "normal4-2",
+      "source_label": "L_UndergroundArea2",
+      "vine": {
+        "type": 5,
+        "x": 1024,
+        "y": 80,
+        "offset": 46,
+        "bytes": [
+          3,
+          133
+        ]
+      },
+      "nearby_item_records": [
+        {
+          "type": 0,
+          "x": 880,
+          "y": 144,
+          "offset": 36,
+          "bytes": [
+            119,
+            0
+          ],
+          "kind": "question mushroom/flower",
+          "dx": -144
+        },
+        {
+          "type": 6,
+          "x": 1296,
+          "y": 144,
+          "offset": 68,
+          "bytes": [
+            23,
+            6
+          ],
+          "kind": "star",
+          "dx": 272
+        },
+        {
+          "type": 4,
+          "x": 448,
+          "y": 144,
+          "offset": 22,
+          "bytes": [
+            199,
+            4
+          ],
+          "kind": "brick mushroom/flower",
+          "dx": -576
+        },
+        {
+          "type": 4,
+          "x": 1920,
+          "y": 80,
+          "offset": 100,
+          "bytes": [
+            131,
+            4
+          ],
+          "kind": "brick mushroom/flower",
+          "dx": 896
+        },
+        {
+          "type": 4,
+          "x": 2576,
+          "y": 144,
+          "offset": 126,
+          "bytes": [
+            23,
+            4
+          ],
+          "kind": "brick mushroom/flower",
+          "dx": 1552
+        }
+      ]
+    }
+  ],
+  "ordinary_vine_child": {
+    "id": 47,
+    "flag": 1,
+    "handler_requires_slot": 5,
+    "lifecycle_clear": "scene initialization, KillAllEnemies, or later primary-vine cleanup"
+  },
+  "retained_vine_fields": {
+    "flag_offset": "0x0398",
+    "height": "0x0399",
+    "object_offsets": "0x039a",
+    "start_y": "0x039d"
+  }
+}

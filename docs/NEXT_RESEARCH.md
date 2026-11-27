@@ -7,6 +7,23 @@ way around the 21-frame quantization. Wider ordinary movement grids are not the
 next step. A successful pre-final change must start the correct next section
 earlier; a final-world candidate must improve the calibrated displayed finish.
 
+[E054](../experiments/E054-route-prerequisite-audit/README.md) records five
+source/retained-evidence prerequisite audits, with zero new gameplay. Ordinary
+1-2 selector timing does not supply world8; ordinary pause freezes interval and
+ending progress together. Six occupied enemy slots would suppress the inspected
+parser/loop dispatch, but a useful reachable inventory is missing in both the
+castle and normal4-2 cases. An orphan vine child is a source-supported lifetime
+condition, not yet a controller-reached state or a net extra useful slot.
+Require a concrete inventory and affordable payoff before further trials.
+
+The separately checked room predicates hide no earlier arrival in123 retained
+histories or128 selected continuations. Their mutable future-destination fields
+are nevertheless unsuitable as persistent room identity. The next small
+[observer proposal](HARNESS_REVIEW.md) separates loaded-room identity, selected
+destination and readiness, with existing R000 fixtures; it is not implemented
+and does not change old scores. E054's separate independent agent review was
+stopped by an automatic content check and remains incomplete and unretried.
+
 [E053](../experiments/E053-powered-route-prerequisites/RESULTS.md) tested a new
 powered-route prerequisite. One of two fixed catches collects the mushroom the
 baseline already releases in8-2. However, it is upstream of useful Bill launch:
@@ -78,8 +95,9 @@ grids; and retain bounded before/after context around declared events. E044–E0
 provide acceptance fixtures for each. The initial V2-only offline index is now
 implemented: it recovers 1,292 distinct episode/frame snapshots from 1,411 stored
 observations, preserving the known useful states and all movie provenance.
-Automatic contact classification, older-run adapters, prerequisite checking and
-event-context capture remain proposed. The immediate payoff is less repeated
+Automatic contact classification, older-run adapters and prerequisite checking
+remain proposed. Event-context capture is implemented and verified in E052/V3;
+the offline index still supports V2 only. The immediate payoff is less repeated
 analysis and better retention of useful ties, rather than more trials.
 
 [E046](../experiments/E046-retimed-paratroopa/README.md) is its first new

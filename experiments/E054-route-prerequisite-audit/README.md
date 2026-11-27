@@ -56,20 +56,6 @@ retained histories /192858 rows and128 selected continuation terminals. This is
 not full per-frame coverage of the continuation searches. The combined checker
 will verify that the recorded first-hit scores do not change.
 
-## Reproduction and outcome
-
-After the definition commit:
-
-```sh
-python3 experiments/E054-route-prerequisite-audit/check.py
-```
-
-The checker validates pinned inputs and recomputes deterministic offline
-outputs in a temporary directory. It neither loads a ROM nor changes game
-state. Large source traces remain ignored, local-only prerequisites; compact
-facts and selected states are committed here. Results and the bounded decision
-will be appended after the check. No record or timing improvement is claimed.
-
 ### Normal 4-2 object inventory
 
 [The ordinary corridor audit](normal-four-two-slots/README.md) records132 slot
@@ -81,9 +67,33 @@ parent can preserve its inert child, but input reachability and a useful final
 inventory remain unestablished: the child can displace another needed enemy.
 This concerns the normal first-pipe corridor, not the parked bonus-roof arm.
 
+The appended [vine lifetime source notes](vine-lifetime/README.md) preserve
+the cleanup paths and nearest power-up inventory at all five stock vines.
+Its five source pins and generated inventory were checked separately; it adds
+no gameplay proof, and is outside the initial eight-artifact combined check.
+
 ### Incomplete independent review
 
 A separate agent assigned an independent review of the audit notes was stopped
 by an automatic content check. That review was not completed or retried and
 provides no validation evidence. Completed source/retained-evidence audits are
 recorded separately; no new emulator trial was launched in response.
+
+## Reproduction and outcome
+
+Definition commit: `bb416fa`. The combined check passed after that commit:
+
+```sh
+python3 experiments/E054-route-prerequisite-audit/check.py
+```
+
+It validates51 distinct source/evidence pins and reproduces eight deterministic
+artifacts byte for byte in temporary directories. The separate warp-state table
+also matches its pin and contains19 retained observations. No first-hit arrival
+score changes. See [RESULTS.md](RESULTS.md) for counts and scope.
+
+The checker neither loads a ROM nor changes game state. Large source traces
+remain ignored, local-only prerequisites; compact facts and selected states are
+committed here. Zero new input histories, emulator runs or timing improvements
+are claimed. The source-supported conditional mechanisms remain useful notes,
+with their missing input setups explicitly retained.

@@ -1,8 +1,36 @@
-# Testing priorities after E052
+# Testing priorities after E054
 
 Review date: 2026-11-26. This review separates implemented tooling from the next
 proposed additions. It used existing source and evidence and added no gameplay
 histories. R000 remains the 17,868-frame benchmark.
+
+## E054 follow-up: distinguish loaded room from next destination
+
+[E054's separate scoring audit](../experiments/E054-route-prerequisite-audit/route-state/room-predicate-audit.md)
+rechecks123 retained histories and128 selected continuation terminals. It finds
+no missed earlier arrival, but identifies a concrete requirement for future
+route experiments: AreaPointer/EntrancePage describe a prospective pipe
+destination and can change while Mario remains in the same room. Final8-4 loads
+from101/16, yet those live fields already read229/1 at first normal control17589.
+
+The next focused observer addition should retain three separate facts: the
+current selected destination; the last verified InitializeArea arguments and
+loaded AreaData/EnemyData pointers; and the first control-ready event for that
+initialization. Include a visit serial and entrance page because several8-4
+sections share the same castle data. Captured destination alone and loaded
+pointers alone are each insufficient as a general room label.
+
+Acceptance fixtures are R000 final-room initialization17468, first control17589,
+water's destination change17275 before its exit17415, and second-room destination
+change15967 after control15917. Preserve all existing first-hit scores; report
+a disagreement with bounded event context instead of silently rescoring it as
+a gain. E038/E039 archives have selected terminal evidence, not full per-frame
+continuation coverage, and must retain that limitation.
+
+This observer contract is **proposed, not implemented**. Keep the existing
+verified V3 harness until a separately defined regression establishes the new
+observations. No new instruction-hook behavior or broad search is justified
+solely by this audit.
 
 ## E051 breakpoint: bounded failure context now implemented
 
