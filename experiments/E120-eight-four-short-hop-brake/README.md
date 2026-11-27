@@ -77,3 +77,35 @@ done
 ```
 
 Bulk observations and unselected movies stay in `local/experiments/E120/`.
+
+## Scout result and fixed early-floor continuation
+
+All four scouts completed. Only one changed history reaches
+loaded running ground by 16531. This is the [phase-zero short
+hop](candidates/earlier-running-floor.fm2) with the original
+16491 brake and Left+Right on 16502. After a four-update jump
+from 16503, Mario lands on 16530 at X3446.375/Y128 with raw
+speed −23 and force 192. Left+B applies doubled friction and
+reaches X3444.8125 at raw speed −25 and force 248 on 16531.
+The next Right preparation is expected to drop raw speed to
+−24. An immediate jump would keep the high cache but begins
+with facing left, so its regular airtime acceleration is lower.
+
+From this exact original-start movie through 16531, jump on
+16532, 16533 or 16534. The first branch jumps immediately.
+On 16532 before a 16533 jump, choose Right, Left+Right,
+Left+B or neutral. Before a 16534 jump, test Left+B then
+Right, Left+Right or Left+B, Right then Left+B, and neutral
+then Right or Left+B. Jump with Left+A for four to eight
+updates. Use Left+B thereafter with or without a coast on
+16545–16547. Try Down or Left+Down+B on 16548 and Down alone
+on 16549–16551. This is 220 fixed histories, the direct and
+restored parent controls, and a ceiling of 59,377 advances
+through 16724. Score actual return clearance, pipe entry and
+playable water. Verify the earlier running pose and best
+return independently from power-on in pinned FCEUX.
+
+```sh
+python3 experiments/E120-eight-four-short-hop-brake/returning.py --check
+python3 experiments/E120-eight-four-short-hop-brake/returning.py
+```
