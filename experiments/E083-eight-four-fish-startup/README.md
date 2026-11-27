@@ -4,7 +4,7 @@
 
 R000 gains control in the fish room at frame 16354, X3128/Y144 with zero horizontal speed. It uses a one-update hop on 16356, leaves Right released on 16371, lands at X3145.6875/Y144 on 16376, then jumps from that support on 16379. It reaches the normal raw speed cap of 40 at X3165.75 on 16386. Camera X3345 loads water destination 2/0 on 16515. The return reaches the pipe on 16549 and playable water on 16719.
 
-The initial decorative pipe and adjacent floor support Mario at the same height. A grounded running schedule may change horizontal acceleration and depart on a single running jump. Alternatively, adjusting the first hop and ground preparation could give the upper pipe approach enough position, fractional force, or clearance to turn back earlier. `GetPlayerAnimSpeed` can reset low horizontal speed on a skid. `X_Physics` selects caps and friction from the grounded/airborne state, facing, moving direction, and running timer. `LandPlyr` clears vertical speed and movement force after support. `ScrollHandler` uses integer motion plus the prior relative X to decide how far to scroll. These are source facts. Achievable support, motion and transition timing require playback.
+The decorative pipe begins at X3120. Its Y176 top supports Mario at Y144 until X3148.9375. X3152–3167 has floor at Y208, and the raised floor from X3168 has top Y160. A grounded running schedule may change horizontal acceleration and depart on a single running jump that clears the step. Alternatively, adjusting the first hop and ground preparation could give the upper pipe approach enough position, fractional force, or clearance to turn back earlier. `GetPlayerAnimSpeed` can reset low horizontal speed on a skid. `X_Physics` selects caps and friction from the grounded/airborne state, facing, moving direction, and running timer. `LandPlyr` clears vertical speed and movement force after support. `ScrollHandler` uses integer motion plus the prior relative X to decide how far to scroll. These are source facts. Achievable support, motion and transition timing require playback.
 
 E039 and E063 change the turn approach after the startup, E067 changes the outbound launch from the earlier high pipe, and E073 changes fish births and contacts. This experiment changes the initial departure before any of those branch points. A leading position or changed camera load earns a bounded return test if the inherited suffix fails. Success is correct playable water by 16718 and a calibrated displayed finish below 17868 after original-start pinned FCEUX verification.
 
@@ -25,4 +25,16 @@ python3 scripts/try_inputs_v2.py --config local/experiments/E083/generated/groun
 
 ## Results
 
-Pending the fixed initial comparison.
+Both initial batches finished. Twelve changed hop histories tied R000's X3165.75 at 16386. The best ground-departure state at the same update was 4.875 pixels behind. The best ground history later reached X3253.75/Y96 with speed40 on 16424, seven pixels behind R000. The two inherited controls reproduced water selection on 16515, pipe latch on 16549 and water control on 16719. No changed history loaded water within the observation window.
+
+The initial generator replaced R000's Right+B on 16423 with neutral in the jump histories. At 16424 the best changed hop had already fallen to speed24 and was one pixel behind. That missing input biases the later comparison. Preserve 16423 in the next batch so the startup routes can be scored with the intended handoff.
+
+## Restore the ledge control and change the first jump phase
+
+Retest the hop family with R000's 16423 mask. The furthest first-hop parents tied the cap checkpoint with the same 16356 launch. An earlier or later launch could move the landing relative to the decorative pipe's right edge and permit a different running jump. In the new phase family, select 16355, 16357, 16358 or 16359 for the first jump with LR+A, R+A or R+B+A, held for one to three updates. Use Right on subsequent airborne updates, compare neutral or Right at 16371, and retain the same second-jump pattern with a Right+B then Left preparation, a fresh input on 16377–16381, and 30 held updates. Leave 16423 and the full later input history unchanged. There are 1,007 changed histories after filtering duplicates and the inherited control, at most 403,810 updates. The furthest defensible handoff needs either more than X3165.75 at cap or a distinct clearance that survives to the outbound pipe. At 16514 the stock run is X3456.875/camera3344, so 1/8 pixel can suffice for the next scroll under the same conditions. An earlier load still needs an actual pipe latch by 16548.
+
+```sh
+python3 experiments/E083-eight-four-fish-startup/phase.py
+python3 scripts/try_inputs_v2.py --config local/experiments/E083/generated/phase.json \
+  --out local/experiments/E083/phase-001 --timeout 240
+```
