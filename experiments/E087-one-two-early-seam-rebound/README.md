@@ -97,4 +97,31 @@ Right+B update between pulses. Hold Right+B on all other updates through
 3662. Observe the collision timer, raw speed, X and camera at 3605, 3616,
 3635 and 3662. R000 is at X2824.9375/Y64 on 3662. Check actual pipe timing
 only if there is a surviving new roof approach that leads R000 at the
-same frame. `retime.py` defines the complete batch.
+same frame. `retime.py` defines the complete 510-history batch (41,987
+native updates including controls).
+
+The two-frame LR pulses on 3599 and 3607 produced the best X and tied for
+the best camera at 3662. This [roof approach](candidates/retimed-roof-approach.fm2)
+reaches X2826.1875/Y64, 1.25 pixels beyond R000, with camera 2694 versus
+2696. On 3635 the camera deficit is three pixels (2626 versus 2629).
+An integer pixel of lead can change the takeoff when the foot probes
+leave the platform.
+
+### Roof transfer and return setup
+
+From the retimed approach through 3653, jump on 3661–3665 holding A for one,
+two or three updates. Use Right+B before the jump, Right+A during the hold,
+one Right update after it, and neutral through 3703. Try the direct jump
+and every one- to three-update Left or neutral brake beginning 3658–3662
+that ends before the jump. Record actual Y128 landings on the rightmost
+warp pipe, including arrival time, X speed and camera. The baseline lands
+at X2924.9375/Y128 on 3702 at raw speed 40 and camera 2796. A return from
+the western part of this pipe might be faster if the rightward brake is
+done on the ground instead of during the first hop. Choose landing seeds
+before defining that continuation. Use both the first playable 4-1 frame
+and the correct warp-load state to score the result.
+
+```sh
+python3 experiments/E087-one-two-early-seam-rebound/roof.py
+python3 experiments/E087-one-two-early-seam-rebound/roof.py --run
+```
