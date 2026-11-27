@@ -75,3 +75,37 @@ for seed in left right later-left lip; do
   python3 experiments/E089-eight-four-first-floor-jumps/transfer.py "$seed"
 done
 ```
+
+### Use the last supported position on the decorative pipe
+
+The second jump produces 26 full-speed decorative-pipe landings on 16099,
+four frames ahead of E044. The [retained movie](candidates/early-decorative-pipe.fm2)
+is X2261.0625/Y128 on 16099. At 16113 it is still grounded, with X2296.0625,
+raw speed 40 and horizontal force 220. Another tested route reaches that
+same position with force 248. The earliest following floor landing is still
+16131. The earlier pipe contacts give Mario more time on the pipe to
+prepare his next takeoff.
+
+At 16113, both remainders are large enough for one grounded Left+B update
+to change facing without reducing integer speed. A second Left+B update
+now uses the doubled friction and predicts raw speed 38 and X2300.9375,
+just before the left foot would lose the pipe at X2301. E081 tested a later
+takeoff after Left+B and neutral from a different force state. Try this
+full-speed preparation and the resulting fresh A on 16116 through the
+actual raised-pipe transition.
+
+Use the force-220 and force-248 movies through 16113. Use Left+B on 16114
+and 16115. Jump on 16116 with Right+B+A and hold A for 26–32 updates.
+Keep Right+B through 16163 except for the A hold. Attempt a fresh walljump
+on 16164 with A alone, Right+B+A, Left+B+A or Left+Right+B+A. Hold A for
+2, 3, 5 or 6 updates and start Right+B after one, two or three updates.
+Use Left+Right on 16175–16179, Right+B on 16180–16182, either Down alone
+or Right+Down+B on 16183, and Down alone on 16184–16185. Outside the
+declared edits, keep the parent rows. Each batch has 672 changed entries
+and at most 223,031 native updates. Score the actual raised-pipe entry and
+first fish-room control through 16420.
+
+```sh
+python3 experiments/E089-eight-four-first-floor-jumps/late_pipe.py 220
+python3 experiments/E089-eight-four-first-floor-jumps/late_pipe.py 248
+```
