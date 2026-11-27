@@ -55,9 +55,10 @@ def trial(launch, hold, pulse):
     return dict(id=f"{launch}-a{hold}-{pulse_name}", edits=edits)
 
 
-def config():
-    trials = [trial(*choices) for choices in product(LAUNCHES, range(1, 5), PULSES)]
-    assert len(trials) == len({json.dumps(test["edits"]) for test in trials}) == 1568
+def config(family):
+    launches = [name for name in LAUNCHES if name.startswith(family + "-")]
+    trials = [trial(*choices) for choices in product(launches, range(1, 5), PULSES)]
+    assert len(trials) == len({json.dumps(test["edits"]) for test in trials}) == 784
     profiles = {
         "middle_step": {**ROOM, "0x00ce": 96, "0x001d": 0, "0x0086": {"min": 36, "max": 60}},
         "cap": {**ROOM, "0x0057": 40},
@@ -75,19 +76,20 @@ def config():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("family", choices=("direct", "prepared"))
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
     assert sha256(MOVIE.read_bytes()).hexdigest() == MOVIE_HASH
-    job = config()
+    job = config(args.family)
     print(len(job["trials"]), job["limits"], flush=True)
     if args.check:
         return
     OUT.mkdir(parents=True, exist_ok=True)
-    cfg = OUT / "scout.json"
+    cfg = OUT / f"{args.family}.json"
     with cfg.open("x") as stream:
         stream.write(json.dumps(job, indent=2) + "\n")
     subprocess.run([sys.executable, "scripts/try_inputs_v2.py", "--movie", str(MOVIE),
-                    "--config", str(cfg), "--out", str(OUT / "scout-001"),
+                    "--config", str(cfg), "--out", str(OUT / f"{args.family}-001"),
                     "--timeout", "180"], cwd=ROOT, check=True)
 
 

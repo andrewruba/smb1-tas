@@ -34,9 +34,11 @@ on later updates unless replaced by a brief coast or brake.
 For each launch, use an uninterrupted rightward control and overlay
 one neutral or Left pulse starting on 15227, 15230, 15233, 15236,
 15239, or 15242 for one to four updates. Preserve the chosen A hold.
-Resume Right+B through 15275. This is 1,568 distinct changed histories,
-one parent episode and one restoration check, with 96,863 emulated
-updates. Controller 2 and movie commands are inherited.
+Resume Right+B through 15275. The first launch reported the V2 trial
+limit before any gameplay. Run the same 1,568 distinct changed histories
+in two batches of 784. Each batch has a parent episode and restoration
+check, with 56,095 emulated updates per batch. Controller 2 and movie
+commands are inherited.
 
 Record first Y96 support and full-running speed, and compare exact X
 against R000 through 15275. Check whether a promising support can
@@ -46,8 +48,10 @@ support in pinned FCEUX. A competitive displacement earns a separately
 defined continuation to the actual second room and calibrated finish.
 
 ```sh
-python3 experiments/E115-eight-four-first-middle-step/scout.py --check
-python3 experiments/E115-eight-four-first-middle-step/scout.py
+python3 experiments/E115-eight-four-first-middle-step/scout.py direct --check
+python3 experiments/E115-eight-four-first-middle-step/scout.py prepared --check
+python3 experiments/E115-eight-four-first-middle-step/scout.py direct
+python3 experiments/E115-eight-four-first-middle-step/scout.py prepared
 ```
 
 Full trial dumps stay under `local/experiments/E115/`.
