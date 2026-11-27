@@ -76,3 +76,63 @@ python3 scripts/try_inputs_v3.py --config local/experiments/E063/generated/pilot
 
 The initial catalog and definition precede emulator playback. Preserve selected
 input witnesses and compact evidence while keeping raw output local.
+
+## Initial observations
+
+The verified V3 executions completed 253 logical episodes, two unchanged
+restoration controls and 108,892 frames. The neutral-second-port donor run
+remained in title/demo mode at its terminal observation and had no qualifying
+milestone. This observation did not reproduce the public model's route. The
+raw donor still needs pinned FCEUX playback to distinguish a startup/core
+mismatch from a difference in that observer's input handling.
+
+Three R000 transfers loaded destination 2/0 by retreating from X3456 into
+pixel3455 and then re-crossing to X3456, without reaching X3457 first in the
+observed turnaround. The [fastest complete local transfer](candidates/o4-setup1-turn1-lr.fm2)
+first visits X3456.25 on16,510. The camera is3344, and Mario is still grounded
+at Y128. On16,512 X is3455.9375. On16,514 X is3456.0, the camera advances to3345,
+and destination2/0 is written. This is one frame earlier than R000's load.
+Correct pipe entry is16,553 and water readiness is16,723, both four frames
+later than R000. The other two re-crosses did not show correct water readiness
+by16,755 with their inherited return inputs. A fast camera load alone does
+not meet the timing target.
+
+## Grounded re-cross and original-start follow-up
+
+At16,513 the selected transfer is X3455.9375, grounded at Y128, with speed0
+and facing3 after L+R+B. Its first airborne rightward pixel move needs only
+1/16px. Grounded Right+B or Left+Right+B at16,514 can potentially cross the
+same integer position without the rising jump. This would remove that jump's
+airtime and permits an immediate leftward run followed by a single pipe jump.
+The prediction uses `GetPlayerAnimSpeed`, `ImposeFriction` and the
+grounded-versus-airborne path at prg.asm4735–4802 and5055–5135.
+
+The native parent is the selected pilot witness through16,512. Enumerate
+R+B and L+R+B independently on16,513 and16,514. Use Left+B after the re-cross
+with one Right preparation immediately before the return jump. Try jumps
+at16,527/29/31/33/35 with A held6/10/14 frames, and independent
+Down-only holds from16,546/48/50/52/54 through16,568. The twelve pairings
+where A would overlap Down are discarded. The resulting288 new histories
+end at16,755 with one unchanged baseline and restoration control, at most
+86,982 total updates. Native observations qualify only for the unchanged
+earlier-water and later calibrated-finish gates above.
+
+Two additional unchanged original-start FCEUX observations are defined. The
+raw Maru movie runs through16,800 to test whether its fish-room route actually
+plays on this core. The selected R000 transfer runs through19,000 to verify
+its re-cross, water control and any surviving finish. Neither run introduces
+controller edits. The FCEUX timing monitor records camera and player positions
+and room/timing fields. No further inputs are included in this definition.
+
+```sh
+python3 experiments/E063-fish-room-camera-recross/grounded.py
+python3 experiments/E063-fish-room-camera-recross/grounded.py --check
+python3 scripts/try_inputs_v3.py --config local/experiments/E063/generated/grounded.json \
+  --movie experiments/E063-fish-room-camera-recross/candidates/o4-setup1-turn1-lr.fm2 \
+  --out local/experiments/E063/grounded-001
+python3 scripts/measure_timing.py --movie local/reference/maru-rtarules-6456-related.fm2 \
+  --limit 16800 --out local/experiments/E063/fceux-donor-001
+python3 scripts/measure_timing.py \
+  --movie experiments/E063-fish-room-camera-recross/candidates/o4-setup1-turn1-lr.fm2 \
+  --out local/experiments/E063/fceux-air-001
+```
