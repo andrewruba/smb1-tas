@@ -64,3 +64,49 @@ python3 experiments/E093-eight-four-earlier-pivot/phase.py e063
 
 Generated configurations and full emulator observations are local-only
 under `local/experiments/E093/`.
+
+## Measured outcome
+
+Both batches completed all 1,631 changed histories and their two
+restoration checks. The earliest changed destination load is 16507.
+One E092 phase reaches X3457/Y128 with the destination loaded on
+16509, but its cached speed is 11. Left+Right on 16510 accelerates it
+right to raw 13 and the next jump continues right initially. The
+tested cached-speed-10 arrivals on 16509 are still short of the
+destination. An update that loads the destination and a jump that
+reverses promptly were separate constraints in these trials.
+
+Three histories reach running ground on 16532. Their furthest west
+position is X3444.0625/Y128 at raw −25 and facing left. R000 is at
+X3443.25 and raw −26 on that update. Even granting the changed
+left-facing route one raw speed unit of acceleration on every air
+update through 16548, it can travel only 33.4375 pixels, before
+charging any contact. It needs 39.125 pixels to reach the pipe mouth.
+
+The closest route uses the E063 outbound arc and Left+Right on
+16511. It loads water at X3457 exactly on that update, jumps with
+Left+B+A on 16512, and grounds on 16532 at X3436.9375/Y128 but
+raw −24. Left+B on 16533 reaches X3435.3125 at raw −26. This is
+3/8 pixel west of E092's corresponding running position. Its
+ordinary running takeoff still starts no earlier than 16534, and
+the east-side clearance bound in E092 still applies. No tested
+state qualified for a new return batch.
+
+Pinned FCEUX replays of the earliest running-floor history and the
+[closest turn](candidates/closest-floor.fm2) match all 308 compared
+values across their 22 checkpoints. Both observations stop at 16534.
+The first two launches of the running-floor replay timed out before
+recording a frame with the offscreen Qt backend. The minimal Qt
+backend completed the same replay. [Compact evidence](evidence.json)
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E017-acceleration-physics/physics/trace.py \
+  --movie experiments/E093-eight-four-earlier-pivot/candidates/closest-floor.fm2 \
+  --out local/experiments/E093/fceux-closest-floor-001 --start 16508 --end 16534
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 experiments/E017-acceleration-physics/physics/trace.py \
+  --movie local/experiments/E093/phase-e092-001/candidates/c6-l16492-j16510-both-left.fm2 \
+  --out local/experiments/E093/fceux-fast-floor-003 --start 16508 --end 16534
+python3 experiments/E093-eight-four-earlier-pivot/catalog.py
+```
