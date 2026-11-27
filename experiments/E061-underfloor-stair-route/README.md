@@ -73,4 +73,38 @@ definition. Any negative result closes only these160 contact policies.
 
 ## Results and conclusion
 
-Defined, not yet run. No timing gain or promoted record.
+The initial160 changed histories and automatic baseline completed29607 native
+updates, with107 independent baseline replay comparisons. No declared lower
+support milestone occurred. Every changed policy hit the staircase first at
+Y116–140 on12297–12304, lost horizontal speed, and later reached at most
+X3282.9375 in the usefulY188–207 window. That remains1.0625px short of the
+right-foot threshold. All160 finish below the playfield (Yhigh2), despite
+engine8 remaining set; they are not surviving continuation states. Small
+selected RAM and per-policy first-contact results are in `evidence/pilot.json`.
+This native-only result closes the declared family, not the proposed route.
+
+### Earlier braking follow-up, defined before execution
+
+The first family collided while still high. Genuine Left braking earlier in
+the airborne approach can instead change the location and departure time from
+the preceding isolated column, then restore positive speed before the lower
+first contact. Simultaneous Left+Right did not brake the measured airborne
+states; its observed slowdown was the later grounded walking-cap selection.
+The follow-up uses Left+B rather than assuming LR supplies airborne braking.
+
+`generate_early.py` defines starts12274/12276/12278/12280/12282, Left+B holds
+12/14/16/18/20/22 updates, and Right+B approach12300/12302/12304/12306/12308.
+Only nonoverlapping combinations are included, with B-only between brake and
+approach. The original prefix, no-jump constraint and four diagnostic milestones
+remain. The horizon extends to12410 to retain delayed contacts. A support
+event alone does not establish head-bonk overlap or the later ending payoff.
+`definition-early.json` pins this separately generated finite family and the
+completed pilot evidence before any follow-up playback.
+
+```sh
+python3 experiments/E061-underfloor-stair-route/generate_early.py --check
+python3 scripts/try_inputs_v3.py --config experiments/E061-underfloor-stair-route/early.json --check
+python3 scripts/try_inputs_v3.py --config experiments/E061-underfloor-stair-route/early.json --out local/experiments/E061/early-001
+```
+
+No section or full-run timing gain has been measured; no record promoted.
