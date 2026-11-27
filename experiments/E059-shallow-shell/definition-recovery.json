@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "E059",
+  "stage": "right kick and recovery",
+  "parent_movie": "experiments/E059-shallow-shell/candidates/shallow-left194.fm2",
+  "branch_frame": 12107,
+  "end_frame": 12220,
+  "explicit_trials": 24,
+  "logical_episodes": 25,
+  "max_emulated_frames": 15045,
+  "source_definition": "Clean commit introducing this definition before gameplay.",
+  "controller_only": true,
+  "family": "Left12108 for10/12/14 updates, thenRight+B; fresh A at12125/12128/12131/12134 held8/16 updates, Right+B elsewhere through12220.",
+  "success": "Preserve shallow state, kick right, recover ground and pass cannon; separately measure moving-shell recontact. These diagnostics do not demonstrate route saving.",
+  "stop_rule": "Follow measured survivors only. Define any further family and scoring horizon before new gameplay.",
+  "hashes_sha256": {
+    "experiments/E059-shallow-shell/candidates/shallow-left194.fm2": "1da72d804dc6e254342c21645c44e0939d460a6dd149087bbdd50f3789079108",
+    "experiments/E059-shallow-shell/recovery.json": "f62235545ece686dad7fcb450b20b202a15ffbf6ab784a689d592e5700912b9d",
+    "experiments/E059-shallow-shell/definition-phase.json": "6b9146bb7740ccf12a8692b3ff5eb425ee599c9ef180f10677973fee1ad55d0e",
+    "local/experiments/E059/phase-001/run.json": "0b2267e88b230f80daf215164dff7da4fa7e05df2990957db3a872c1a1276f9e",
+    "local/experiments/E059/phase-001/trace.csv": "ee2efe4a000471ea44f802faa16113bda1c82949645ee0ee9aacd85afe6ff561",
+    "local/experiments/E059/phase-001/episodes.csv": "59fed71ed41b1551771b0c19930b1863dab6c081b5bfc7708ce2d47bd9be5701"
+  }
+}

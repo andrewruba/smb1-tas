@@ -83,3 +83,25 @@ a fresh `local/experiments/E059/phase-001` output. This is untested preparation,
 not a prediction that the enemy trajectory remains unchanged.
 
 See `results.csv` for separately measured results. No promoted record.
+
+### Shallow shell found; recovery family defined
+
+The eight phase-correction histories completed13,144 native updates with123
+restoration comparisons. `early-left10-tail8` produces the intended state:
+third demotion12091 at enemyY169/MarioY167, shell stop12107 at Y194,
+unchanged shell Y through12122, and a left kick12123. Its selected full movie
+is `candidates/shallow-left194.fm2`. Mario then falls into the one-tile pit.
+This is a useful mechanism/setup candidate, not a surviving route or timing
+improvement. `phase-evidence.json` retains raw checkpoints. FCEUX verification
+is pending, and the inherited suffix is not a successful continuation.
+
+`definition-recovery.json` and `recovery.json` define24 policies from the
+completed12107 stop. Left holds of10/12/14 updates move Mario to the shell's
+left, then Right+B prepares recovery; first fresh jump12125/12128/12131/12134
+is held8/16 updates. The fixed12220 horizon measures kick direction, floor
+recovery, cannon clearance and a separate moving-shell restop. It does not
+assume the shell remains catchable: shell speed3 exceeds Mario's2.5px/update.
+The input-only budget is15,045 updates including automatic parent and replay
+control. Use the V3 command with `recovery.json`, `--movie
+experiments/E059-shallow-shell/candidates/shallow-left194.fm2` and a fresh
+`local/experiments/E059/recovery-001` output.
