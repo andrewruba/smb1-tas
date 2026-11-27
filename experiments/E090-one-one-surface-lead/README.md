@@ -125,3 +125,27 @@ for route in fast-floor early-floor stock-floor; do
 done
 python3 experiments/E090-one-one-surface-lead/timing.py
 ```
+
+## Verified outcomes
+
+The three Down-input batches record 1,024 presses from the intended
+grounded state, with zero direct low grabs. Their unchanged E047 control
+retains its 1288 contact. All 15 selected adaptive grabs replay with the
+same full grab-frame RAM and start playable 1-2 on frame 2486. The
+earliest changed low grab reaches the castle on 1415 and writes the
+six-interval timer on 1818. The 5/8-pixel approach with an ordinary
+flag descent starts 1-2 on 2507.
+
+Pinned FCEUX confirms the faster surface start, the 5/8-pixel lead on
+the last stair and the resulting landing on top of the base. The
+[quarter-pixel low grab](candidates/quarter-pixel-low-grab.fm2) also
+replays from power-on. It reaches 1-2 on 2486, the internal axe on
+17867, the displayed finish on 17868 and the ending on 18757. Its
+three captures around the displayed axe frame match R000 exactly.
+R000 remains the project best.
+
+This experiment adds 1,675 fixed entries, including the timing replays
+and their two explicit comparison movies, plus 702,912 adaptive gameplay
+branches. [Compact evidence](evidence.json) pins the input histories and
+verified events. Rebuild it with
+`python3 experiments/E090-one-one-surface-lead/catalog.py`.
