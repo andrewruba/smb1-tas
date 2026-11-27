@@ -1,0 +1,54 @@
+# E123 · Build speed on the 4-2 warp-room floor
+
+R000 remains the record at 17,868 displayed frames. The pinned
+[E122 full movie](../E122-four-two-facing-clip-exit/candidates/world-eight-7711.fm2)
+starts the warp room on 7236, enters the World 8 pipe on 7711,
+and starts playable 8-1 on 7933. Test a different opening of the
+warp room for a faster approach to the stairs and roof. World 8
+pipe entry by 7710 warrants measuring the actual 8-1 split from
+power-on. Only an earlier calibrated displayed finish completes
+the timing objective.
+
+## Opening hypothesis
+
+E122 is playable at X24/Y176 on 7236 with raw speed and force zero,
+facing right and no movement direction. It uses Left+Right first
+and takes off on 7238 at raw speed 2. Its first landing is 7258
+at X42/Y176, raw 24 and facing both ways. Right+B on 7259 crosses
+the running threshold to raw 26. Left on 7260 sets the opposite
+facing, and the next jump reaches raw speed 40 on 7268 at X62.0625.
+The last flat check before the terrain jump is 7300 at X142.0625.
+
+In `GetPlayerMovement`, `X_Physics` and `ImposeFriction`, the
+both-directions facing can double the acceleration without
+forcing an initial jump. Holding the ground across the first air
+landing may bring the running threshold one update earlier.
+Grounded Right+B can also use the doubled friction after a
+Left+Right preparation, with the next grounded input able to
+reset the facing. The same-start ordinary horizontal model
+places a 1.25-pixel ceiling on the 7268 improvement. A lead of
+that size may cross an integer threshold in later roof geometry.
+
+## Fixed opening scout
+
+Replay the stock E122 movie through 7236. For 12–22 updates,
+use Left+Right+B throughout, alternate it with Right+B, or
+alternate on the final six updates only. Follow with one or two
+Right+B updates, one Left or Left+B update, then Right+B+A for
+6, 9 or 14 updates. Fill the remaining scout interval with
+Right+B. End on 7302. The 396 parameter combinations give 366
+distinct changed movies. Include the unchanged parent and one
+restoration replay, bounded by 31,524 total advances. Record the first full-speed update, the
+last grounded state at 7300, and actual horizontal movement.
+Only controller 1 direction and jump masks change.
+
+A faster grounded approach earns a continuation across the
+climb with the terrain inputs copied at their original timing
+or one to two updates earlier. Score the attainable roof turn
+and actual World 8 transition. Preserve exhaustive output under
+`local/experiments/E123/`.
+
+```sh
+python3 experiments/E123-warp-room-ground-start/scout.py --check
+python3 experiments/E123-warp-room-ground-start/scout.py
+```
