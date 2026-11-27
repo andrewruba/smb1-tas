@@ -61,3 +61,45 @@ python3 experiments/E065-minimum-a-late-contacts/observe.py \
 
 The result is pending. No changed input, transfer or timing gain has been
 measured at definition time.
+
+## Observed routes
+
+The unchanged donor replay completed37,525 frames in pinned FCEUX. It
+produced16,274 late-game RAM samples and1,812 instruction snapshots, with
+zero unowned hook rows. It reached the internal axe at37,524. That event
+checks the donor's playback through the finale.
+
+In 8-2 an upper rightward Bill is stomped at donor24,501, with Mario at
+X3388.9375/Y139. Twenty frames later a lower rightward Bill is stomped at
+X3438.9375/Y173. Both contacts occur at horizontal speed40. The second
+stomp leads to the pole at24,524/Y165 and immediate ending task2.
+The donor has Fire Mario and one firework. Elapsed 8-2 control to 8-3
+is3,720 frames, versus2,143 in R000.
+
+The two-Bill setup yields concrete actor deadlines for an unchanged
+approach to the flag. Pair the two final cannon acceptances at X3056.5
+with the observed upper and lower stomps. Their travel times are213 and246
+frames. With the conditional E050 flag deadline of12,455, the same
+trajectories would require rightward upper acceptance by12,219 and lower
+acceptance by12,206. On12,206 R000 is only X3056.4375, short of the rightward
+acceptance threshold X3097. R000 is already moving at full speed over the
+preceding main-section approach. A transfer would need a different Bill
+trajectory/contact location, an earlier approach from upstream, or a different
+ending path. The arithmetic does not assume that every two-Bill ending
+must use these coordinates or the E050 timer path.
+
+In the flying-fish room the replay observes11 Cheep Cheep spawns and nine
+actual stomps. The last three contacts land at player Y128,112,96, all with
+rising Cheeps. The final fish is at X3429.25/Y110, and Mario subsequently
+enters the water pipe at34,260, X3404.9375/Y80 with destination2/0. The
+donor takes1,310 elapsed frames from fish-room control to water control,
+versus365 in R000. It has315 paused frames before the pipe. The measured
+three-contact ascent identifies real support geometry for a shorter route,
+whose prerequisite is an earlier low or intermediate fish on a competitive
+approach. The published setup is much slower over the measured horizon.
+
+`python3 experiments/E065-minimum-a-late-contacts/review.py` checks the
+saved observations and [selected evidence](evidence.json). The original
+preflight pins this README at definition commit `e406df5` and precedes the
+observations appended here. Both routes remain observations of external
+inputs. There was no R000-start transfer or verified improvement this round.
