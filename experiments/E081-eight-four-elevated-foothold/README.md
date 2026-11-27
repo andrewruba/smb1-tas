@@ -107,3 +107,50 @@ done
 Generated configurations, exhaustive snapshots and unselected movies stay
 in ignored `local/experiments/E081/`. Keep selected exact input exports and
 compact evidence with the experiment.
+
+## Independent observation of the new foothold
+
+The native screen found a second grounded update and a delayed walljump
+from the elevated route. Replay one such history, `forward-a32-delayed-left-h6-r3-p16183-rbd`,
+and one of the earliest complete changed routes, `reverse-a32-immediate-a-h2-r3-p16183-d`,
+from the original start in pinned FCEUX 2.8.0 with NTSC and the original PPU.
+Use the E017 read-only physics observer. The first replay covers the approach
+and fresh jump. The second continues through the actual playable fish room.
+Both reuse exact native-exported controller histories.
+
+```sh
+env QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E017-acceleration-physics/physics/trace.py \
+  --movie local/experiments/E081/elevated-forward-001/candidates/forward-a32-delayed-left-h6-r3-p16183-rbd.fm2 \
+  --out local/experiments/E081/fceux-delayed-001 --start 16113 --end 16184
+env QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E017-acceleration-physics/physics/trace.py \
+  --movie local/experiments/E081/elevated-reverse-001/candidates/reverse-a32-immediate-a-h2-r3-p16183-d.fm2 \
+  --out local/experiments/E081/fceux-earliest-room-001 --start 16113 --end 16420
+```
+
+## Results
+
+All 1,872 changed histories and four native restoration controls completed
+within 641,612 updates. The changed routes produce 312 inner wall supports
+on 16163. Of these, 130 remain grounded on 16164 and accept a fresh A on
+16165. The [retained forward witness](candidates/delayed-walljump.fm2) starts
+that extra update at X2420.0625/Y96 with cached speed 40 and remains grounded
+at X2420/Y96 with cached speed 1. The next jump begins at Y92. The alternate
+delayed route with the greatest final approach arrives at X2431.75/Y64 on
+16183, 4.25 pixels before the left edge of the entrance alignment.
+
+The [earliest changed room witness](candidates/first-fish-room.fm2) starts
+the ordinary walljump immediately from the reverse approach. It reaches
+X2433.375/Y64 on 16183, still 2.625 pixels short, enters the pipe on 16185
+and reaches playable fish-room control on 16355. All 36 changed pipe entries
+have that same arrival time, one frame later than the inherited parent and R000.
+
+Pinned FCEUX verifies the retained two-update foothold, the delayed jump
+and the reverse approach's actual 16355 split. All 522 compared native field
+values match. Playback ends in the tested section, with no full-run timing
+claim. See the [native evidence](evidence.json) and [FCEUX evidence](fceux-evidence.json).
+
+```sh
+python3 experiments/E081-eight-four-elevated-foothold/catalog.py
+```

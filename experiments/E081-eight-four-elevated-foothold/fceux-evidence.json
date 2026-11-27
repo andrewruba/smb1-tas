@@ -1,0 +1,115 @@
+{
+  "scope": "Read-only original-start FCEUX section observations in pinned 2.8.0, NTSC and original PPU.",
+  "replays": [
+    {
+      "id": "forward-a32-delayed-left-h6-r3-p16183-rbd",
+      "selected_movie": "candidates/delayed-walljump.fm2",
+      "movie_sha256": "c27f62402bae30955ffeba43cfa09330f1de58a52e5b6836553d6736797434c3",
+      "validation_path": "local/experiments/E081/fceux-delayed-001/validation.json",
+      "validation_sha256": "c5bd0be01be5fd67d24645b9799d45207ab88d430ff06813d350f90dc55e4a5d",
+      "trace_sha256": "a88833ba8a84e0d803339000c9239a396a23fa0dff4e9af97207c7ced6aa7788",
+      "hook_sha256": "bdae2f159edd054f213fec4ccc69d9a32653006ec5fc10811999ed841f928229",
+      "matched_native_frames": 9,
+      "native_fields": 29,
+      "flagged_pipe": null,
+      "playable_fish_room": null,
+      "points": [
+        {
+          "frame": 16163,
+          "x": 2420.0625,
+          "y": 96,
+          "state": 0,
+          "cached_speed": 40,
+          "raw_speed": 0
+        },
+        {
+          "frame": 16164,
+          "x": 2420.0,
+          "y": 96,
+          "state": 0,
+          "cached_speed": 1,
+          "raw_speed": -1
+        },
+        {
+          "frame": 16165,
+          "x": 2419.9375,
+          "y": 92,
+          "state": 1,
+          "cached_speed": 1,
+          "raw_speed": -1
+        },
+        {
+          "frame": 16182,
+          "x": 2427.5,
+          "y": 63,
+          "state": 1,
+          "cached_speed": 20,
+          "raw_speed": 20
+        },
+        {
+          "frame": 16183,
+          "x": 2428.875,
+          "y": 64,
+          "state": 0,
+          "cached_speed": 22,
+          "raw_speed": 22
+        }
+      ]
+    },
+    {
+      "id": "reverse-a32-immediate-a-h2-r3-p16183-d",
+      "selected_movie": "candidates/first-fish-room.fm2",
+      "movie_sha256": "e6218b8caafc47c99670476cbd6405ab8cb1d71a9417a919b5d27f2042331bc1",
+      "validation_path": "local/experiments/E081/fceux-earliest-room-001/validation.json",
+      "validation_sha256": "7d27cc86bdfb130c14f0c040351f031c73fe198893a24be51022fa0a5f634f6c",
+      "trace_sha256": "b3ffd06e60d5b52a8a3cacffbe80dcf15967fc02c04067631bbe416381439c83",
+      "hook_sha256": "907ac598834b71c071add2695468b72c3a75f237b3b821c5050e4e4790d865dd",
+      "matched_native_frames": 9,
+      "native_fields": 29,
+      "flagged_pipe": 16185,
+      "playable_fish_room": 16355,
+      "points": [
+        {
+          "frame": 16163,
+          "x": 2420.0,
+          "y": 96,
+          "state": 0,
+          "cached_speed": 40,
+          "raw_speed": 0
+        },
+        {
+          "frame": 16164,
+          "x": 2419.0,
+          "y": 91,
+          "state": 1,
+          "cached_speed": 40,
+          "raw_speed": 0
+        },
+        {
+          "frame": 16165,
+          "x": 2418.0,
+          "y": 86,
+          "state": 1,
+          "cached_speed": 40,
+          "raw_speed": 0
+        },
+        {
+          "frame": 16182,
+          "x": 2431.875,
+          "y": 64,
+          "state": 0,
+          "cached_speed": 25,
+          "raw_speed": 25
+        },
+        {
+          "frame": 16183,
+          "x": 2433.375,
+          "y": 64,
+          "state": 0,
+          "cached_speed": 24,
+          "raw_speed": 24
+        }
+      ]
+    }
+  ]
+}

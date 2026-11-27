@@ -1,0 +1,1026 @@
+{
+  "schema_version": 1,
+  "definition_commit": "3c30aa565ee24c3356786e0c273b47ed3cd42ac7",
+  "parent_movie": {
+    "path": "experiments/E044-upstream-paratroopa/recovery/candidates/jump-16090-h6.fm2",
+    "sha256": "0b5ed75e1ef7592c3955883f1b06d2487a736ddc9fe693de20d264da10ffc538"
+  },
+  "counters": {
+    "episodes": 1876,
+    "control_replays": 4,
+    "emulated_frames": 641612,
+    "comparison_frames": 1228
+  },
+  "distinct_changed_movies": 1872,
+  "verified_output_file_hashes": 32,
+  "batches": {
+    "early": {
+      "local_run": "local/experiments/E081/elevated-early-001",
+      "run_sha256": "c25c6835177013e2cca11c4afbd6af80577def1be6e2d52202ca09a592162ad0",
+      "input_and_runtime_sha256": {
+        "movie": "0b5ed75e1ef7592c3955883f1b06d2487a736ddc9fe693de20d264da10ffc538",
+        "config": "eea7de2ba741f6721eac30f0fdcdf120636fa882f60dfc0e058e928c6ac912d0",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+        "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+        "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+      },
+      "outputs_sha256": {
+        "runner.log": "264a495402b141f93a2611213d14ea483d12bbf182237d8ba02ead76a5c4da05",
+        "complete.txt": "2f03cbed33adf5755f44003e379105ace429fa67d1febbd24070d429cdacee82",
+        "trace.csv": "3d7224ce22c46d07769b8a3795387d8ce5e6107c90956eb4b1c750d00432f816",
+        "milestones-raw.csv": "e8082cc14b5a0c108525d6da10f192fb72f192cfb2fdac2c855c044c959e4e20",
+        "episodes.csv": "ccc4aa63089292c0283990af061b90610b06adb668cb490959c9a59c7a77fea4",
+        "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+        "job.lua": "a17e26938b3434d4be9861c06584494a35408ca36085f009d22c7c8ee9ac2d90",
+        "milestones.csv": "9916c242ae94618f5b12e2710e4a0871f56d250e29a01d5a946dc104589c2b61"
+      },
+      "counters": {
+        "episodes": 469,
+        "control_replays": 1,
+        "emulated_frames": 160403,
+        "comparison_frames": 307
+      },
+      "changed_episode_milestone_frames": {
+        "wall_support_16163": {},
+        "inner_wall_support": {},
+        "two_update_support": {},
+        "accepted_walljump": {},
+        "high_at_side_gate": {},
+        "airborne_approach_16182": {},
+        "raised_top_support": {},
+        "pipe_entry": {},
+        "airborne_pipe_entry": {},
+        "fish_room": {}
+      },
+      "failure_engine_counts": {
+        "11": 468
+      },
+      "arrival_terminal_ram_difference_counts": {},
+      "sampled_full_ram_frames": 4221
+    },
+    "forward": {
+      "local_run": "local/experiments/E081/elevated-forward-001",
+      "run_sha256": "1482e764d02068c4a121d7d6970861cad4fc2099c61d3c63d635a5fd34b80c3c",
+      "input_and_runtime_sha256": {
+        "movie": "0b5ed75e1ef7592c3955883f1b06d2487a736ddc9fe693de20d264da10ffc538",
+        "config": "4607cd8ea1ae19e95837750dafc5eb0bf7b4277bb8566018903cc985bfd631dd",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+        "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+        "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+      },
+      "outputs_sha256": {
+        "runner.log": "264a495402b141f93a2611213d14ea483d12bbf182237d8ba02ead76a5c4da05",
+        "complete.txt": "2f03cbed33adf5755f44003e379105ace429fa67d1febbd24070d429cdacee82",
+        "trace.csv": "abb27d110281cecbd81635c793365ac542d411d04f00e9546d5fc3b320094a91",
+        "milestones-raw.csv": "53d7eba3a952d31975067674d7db80f44dcb3fa007bbc82288cf0f35233dedce",
+        "episodes.csv": "b775ccdf094e90e4a89ffe099d989d186b0f8c416a6407f4a1a19c9ada1d2fb5",
+        "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+        "job.lua": "3a5628e2d54a332dcff8239f5057c96e286b582b68a8c0b232d1a06d53c56beb",
+        "milestones.csv": "757eee3f88a286583bb69e11ecdbebff870b46d8dfa9cf35824e5d841c44c8a3"
+      },
+      "counters": {
+        "episodes": 469,
+        "control_replays": 1,
+        "emulated_frames": 160403,
+        "comparison_frames": 307
+      },
+      "changed_episode_milestone_frames": {
+        "wall_support_16163": {
+          "16163": 156
+        },
+        "inner_wall_support": {
+          "16163": 156
+        },
+        "two_update_support": {
+          "16164": 78
+        },
+        "accepted_walljump": {
+          "16164": 78,
+          "16165": 78
+        },
+        "high_at_side_gate": {},
+        "airborne_approach_16182": {},
+        "raised_top_support": {
+          "16174": 12,
+          "16175": 2,
+          "16176": 16,
+          "16177": 8,
+          "16178": 20,
+          "16180": 24,
+          "16182": 24,
+          "16183": 18,
+          "16184": 18
+        },
+        "pipe_entry": {},
+        "airborne_pipe_entry": {},
+        "fish_room": {}
+      },
+      "failure_engine_counts": {
+        "11": 326
+      },
+      "arrival_terminal_ram_difference_counts": {},
+      "sampled_full_ram_frames": 4221
+    },
+    "reverse": {
+      "local_run": "local/experiments/E081/elevated-reverse-001",
+      "run_sha256": "3573a47c1c13842bb5422fed2874602feb7ee2a331e531fa03c53ba2da4ea102",
+      "input_and_runtime_sha256": {
+        "movie": "0b5ed75e1ef7592c3955883f1b06d2487a736ddc9fe693de20d264da10ffc538",
+        "config": "d642e2307b03d60220944ffc1942552167bfe9551627264395c2010ca5724c12",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+        "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+        "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+      },
+      "outputs_sha256": {
+        "runner.log": "264a495402b141f93a2611213d14ea483d12bbf182237d8ba02ead76a5c4da05",
+        "complete.txt": "2f03cbed33adf5755f44003e379105ace429fa67d1febbd24070d429cdacee82",
+        "trace.csv": "715525eaef59cbee11eea2d9aba33fe53efafbe40bdf07730e8c24fa431adb51",
+        "milestones-raw.csv": "41a81650c4fa42a264c180ac8f4a337c2bc8c396519196f26f58b784644686b3",
+        "episodes.csv": "90797574a56db7520ccb5dcb534596a869769e1f1478aff9fa28aa27a3397129",
+        "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+        "job.lua": "a7fb7a77898564d7d38d0f66c11f4748e0877763f16f55e00effbe369f3947a6",
+        "milestones.csv": "3e3680d12a89ddee431cbf9759c95b607a608f4cb5c329977d94096084c02570"
+      },
+      "counters": {
+        "episodes": 469,
+        "control_replays": 1,
+        "emulated_frames": 160403,
+        "comparison_frames": 307
+      },
+      "changed_episode_milestone_frames": {
+        "wall_support_16163": {
+          "16163": 156
+        },
+        "inner_wall_support": {
+          "16163": 156
+        },
+        "two_update_support": {
+          "16164": 52
+        },
+        "accepted_walljump": {
+          "16164": 78,
+          "16165": 52
+        },
+        "high_at_side_gate": {},
+        "airborne_approach_16182": {},
+        "raised_top_support": {
+          "16174": 16,
+          "16175": 2,
+          "16176": 6,
+          "16177": 18,
+          "16178": 22,
+          "16180": 16,
+          "16182": 24,
+          "16183": 12,
+          "16184": 18
+        },
+        "pipe_entry": {
+          "16185": 36
+        },
+        "airborne_pipe_entry": {},
+        "fish_room": {
+          "16355": 36
+        }
+      },
+      "failure_engine_counts": {
+        "11": 334
+      },
+      "arrival_terminal_ram_difference_counts": {
+        "223": 36
+      },
+      "sampled_full_ram_frames": 4221
+    },
+    "lip": {
+      "local_run": "local/experiments/E081/elevated-lip-001",
+      "run_sha256": "263ae578dedf870acdbf6c30e3de1367b2cfe662a69336db2701962c1ba3e33b",
+      "input_and_runtime_sha256": {
+        "movie": "0b5ed75e1ef7592c3955883f1b06d2487a736ddc9fe693de20d264da10ffc538",
+        "config": "907445e6ad5f5587e4da0ddb1b17b9ba60c8ca28c117d8434ca36bbc7b7278bc",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+        "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+        "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+      },
+      "outputs_sha256": {
+        "runner.log": "264a495402b141f93a2611213d14ea483d12bbf182237d8ba02ead76a5c4da05",
+        "complete.txt": "2f03cbed33adf5755f44003e379105ace429fa67d1febbd24070d429cdacee82",
+        "trace.csv": "7dc757f9792d778c02b23f73c628b6ccc9992d93ea9a110429b76fa86e5cdca4",
+        "milestones-raw.csv": "32db0fa7ba54656f4531f8ad93d887faff12c9c9f0e3cba6aa4b66026b634bce",
+        "episodes.csv": "e3694680011b7eb23027f81ccdcc5fd4166fe1d3b3a9d81d7b95f24e2ebff2db",
+        "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+        "job.lua": "a83c3466e02c4db7975456b9c19973b6f0b7c07be9eb2d23c983ddc89a35c0b5",
+        "milestones.csv": "847a2d0774fcf8bff6bc2e9fd839993df2ed19b5d30bcb4a31178b2927799354"
+      },
+      "counters": {
+        "episodes": 469,
+        "control_replays": 1,
+        "emulated_frames": 160403,
+        "comparison_frames": 307
+      },
+      "changed_episode_milestone_frames": {
+        "wall_support_16163": {
+          "16163": 156
+        },
+        "inner_wall_support": {},
+        "two_update_support": {},
+        "accepted_walljump": {
+          "16164": 78
+        },
+        "high_at_side_gate": {},
+        "airborne_approach_16182": {},
+        "raised_top_support": {
+          "16174": 12,
+          "16175": 6,
+          "16178": 18,
+          "16182": 24,
+          "16184": 18
+        },
+        "pipe_entry": {},
+        "airborne_pipe_entry": {},
+        "fish_room": {}
+      },
+      "failure_engine_counts": {
+        "11": 390
+      },
+      "arrival_terminal_ram_difference_counts": {},
+      "sampled_full_ram_frames": 4221
+    }
+  },
+  "baseline": {
+    "milestones": {
+      "wall_support_16163": 16163,
+      "accepted_walljump": 16164,
+      "raised_top_support": 16174,
+      "pipe_entry": 16184,
+      "fish_room": 16354
+    },
+    "same_milestone_trace_and_terminal_ram_across_batches": true,
+    "terminal_ram_sha256": "70db73eb1a1f6b0db6e227cb31255dec69e9bdd0a335a75b3c21e7833bcc90f2",
+    "checkpoints": [
+      {
+        "frame": 16163,
+        "x": 2419.1875,
+        "y": 96,
+        "raw_x_speed": 0,
+        "raw_y_speed": 0,
+        "state": 0,
+        "engine": 8,
+        "cached_x_speed": 38,
+        "x_force": 224,
+        "y_dummy": 224,
+        "y_force": 0,
+        "facing": 2,
+        "moving": 1,
+        "collision": 254,
+        "side_timer": 16,
+        "saved_pad": 0,
+        "ram_sha256": "9940dd63da20dfccb5cda2b621b5257b0e4b8575b9505fa21631acb24562f63e"
+      },
+      {
+        "frame": 16168,
+        "x": 2418.875,
+        "y": 73,
+        "raw_x_speed": 5,
+        "raw_y_speed": -3,
+        "state": 1,
+        "engine": 8,
+        "cached_x_speed": 5,
+        "x_force": 232,
+        "y_dummy": 200,
+        "y_force": 0,
+        "facing": 2,
+        "moving": 1,
+        "collision": 255,
+        "side_timer": 12,
+        "saved_pad": 1,
+        "ram_sha256": "9d300e33ed0cef6459f600405fe926effa76f0c709d0837f4873cda2cf713cd0"
+      },
+      {
+        "frame": 16183,
+        "x": 2434.9375,
+        "y": 64,
+        "raw_x_speed": 20,
+        "raw_y_speed": 0,
+        "state": 0,
+        "engine": 8,
+        "cached_x_speed": 20,
+        "x_force": 200,
+        "y_dummy": 56,
+        "y_force": 0,
+        "facing": 3,
+        "moving": 1,
+        "collision": 255,
+        "side_timer": 0,
+        "saved_pad": 0,
+        "ram_sha256": "2c82fea649d0c34a9817f39495c9628f9903144c5790ee08618d82376f3842ed"
+      },
+      {
+        "frame": 16184,
+        "x": 2436.125,
+        "y": 64,
+        "raw_x_speed": 19,
+        "raw_y_speed": 0,
+        "state": 0,
+        "engine": 3,
+        "cached_x_speed": 19,
+        "x_force": 40,
+        "y_dummy": 56,
+        "y_force": 0,
+        "facing": 3,
+        "moving": 1,
+        "collision": 255,
+        "side_timer": 0,
+        "saved_pad": 4,
+        "ram_sha256": "1e6c40c1c7fbf06513b0f2190a105e2e530519752cf6f33ee8ef1a76174054bf"
+      }
+    ]
+  },
+  "changed_milestone_counts": {
+    "wall_support_16163": 468,
+    "inner_wall_support": 312,
+    "two_update_support": 130,
+    "accepted_walljump": 364,
+    "high_at_side_gate": 0,
+    "airborne_approach_16182": 0,
+    "raised_top_support": 354,
+    "pipe_entry": 36,
+    "airborne_pipe_entry": 0,
+    "fish_room": 36
+  },
+  "changed_pipe_entry_frames": {
+    "16185": 36
+  },
+  "changed_fish_room_frames": {
+    "16355": 36
+  },
+  "changed_room_earlier_than_r000": 0,
+  "changed_missing_room_by_horizon": 1836,
+  "comparison_to_entry_alignment": {
+    "effective_down_16183_pixels_short": 2.625,
+    "airborne_16182_optimistic_pixels_short": 3.25,
+    "airborne_actual_16183_pixels_short": 4.25
+  },
+  "diagnostics": {
+    "side_gate_16168": {
+      "batch": "lip",
+      "episode": "lip-a30-immediate-lr-h3-r3-p16183-d",
+      "movie_sha256": "e72b9e06c13d4116cb1f6614e0439d9add4d3e183eb26094fa70ed0b68e62193",
+      "milestones": {
+        "wall_support_16163": 16163,
+        "accepted_walljump": 16164,
+        "raised_top_support": 16178
+      },
+      "sampled_frames": [
+        {
+          "frame": 16163,
+          "x": 2419.75,
+          "y": 96,
+          "raw_x_speed": 0,
+          "raw_y_speed": 0,
+          "state": 0,
+          "engine": 8,
+          "cached_x_speed": 40,
+          "x_force": 32,
+          "y_dummy": 104,
+          "y_force": 0,
+          "facing": 2,
+          "moving": 1,
+          "collision": 254,
+          "side_timer": 16,
+          "saved_pad": 65,
+          "ram_sha256": "555a1d8c8010c01fae7d13fdac3f64ba9b5edbba6ab1eeeb55f740b56949c8cc"
+        },
+        {
+          "frame": 16165,
+          "x": 2419.5,
+          "y": 86,
+          "raw_x_speed": -2,
+          "raw_y_speed": -5,
+          "state": 1,
+          "engine": 8,
+          "cached_x_speed": 2,
+          "x_force": 88,
+          "y_dummy": 40,
+          "y_force": 80,
+          "facing": 2,
+          "moving": 2,
+          "collision": 254,
+          "side_timer": 14,
+          "saved_pad": 128,
+          "ram_sha256": "c360fff1312c95f93e17e950954e4d7bea09612b403ee9ca1d24e010003521f3"
+        },
+        {
+          "frame": 16168,
+          "x": 2419.25,
+          "y": 72,
+          "raw_x_speed": -1,
+          "raw_y_speed": -4,
+          "state": 1,
+          "engine": 8,
+          "cached_x_speed": 1,
+          "x_force": 248,
+          "y_dummy": 248,
+          "y_force": 152,
+          "facing": 2,
+          "moving": 2,
+          "collision": 254,
+          "side_timer": 11,
+          "saved_pad": 65,
+          "ram_sha256": "c50349b2e0d426b60db98f1fd5a7289a09af5a3873aed203923a9c9a704b305d"
+        },
+        {
+          "frame": 16169,
+          "x": 2419.25,
+          "y": 69,
+          "raw_x_speed": 0,
+          "raw_y_speed": -3,
+          "state": 1,
+          "engine": 8,
+          "cached_x_speed": 0,
+          "x_force": 200,
+          "y_dummy": 144,
+          "y_force": 40,
+          "facing": 2,
+          "moving": 2,
+          "collision": 255,
+          "side_timer": 10,
+          "saved_pad": 65,
+          "ram_sha256": "85de89e163319eb661572c95b7dd6efa034ef7a5e0358acd70f51efd858bd890"
+        },
+        {
+          "frame": 16183,
+          "x": 2429.125,
+          "y": 64,
+          "raw_x_speed": 19,
+          "raw_y_speed": 0,
+          "state": 0,
+          "engine": 8,
+          "cached_x_speed": 19,
+          "x_force": 48,
+          "y_dummy": 56,
+          "y_force": 0,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255,
+          "side_timer": 0,
+          "saved_pad": 4,
+          "ram_sha256": "55d606d88843fb31c5e1573a5db4b80fe750b0c221486945f19e0233e765ea42"
+        }
+      ]
+    },
+    "effective_down_16183": {
+      "batch": "reverse",
+      "episode": "reverse-a32-immediate-a-h2-r3-p16183-d",
+      "movie_sha256": "e6218b8caafc47c99670476cbd6405ab8cb1d71a9417a919b5d27f2042331bc1",
+      "milestones": {
+        "wall_support_16163": 16163,
+        "inner_wall_support": 16163,
+        "accepted_walljump": 16164,
+        "raised_top_support": 16174,
+        "pipe_entry": 16185,
+        "fish_room": 16355
+      },
+      "sampled_frames": [
+        {
+          "frame": 16168,
+          "x": 2418.3125,
+          "y": 73,
+          "raw_x_speed": 3,
+          "raw_y_speed": -3,
+          "state": 1,
+          "engine": 8,
+          "cached_x_speed": 3,
+          "x_force": 240,
+          "y_dummy": 200,
+          "y_force": 0,
+          "facing": 2,
+          "moving": 1,
+          "collision": 255,
+          "side_timer": 13,
+          "saved_pad": 65,
+          "ram_sha256": "5b663afb60fa46ae786f11a1d5d55af4a373297f0800f14ca648d7c26dfde10b"
+        },
+        {
+          "frame": 16182,
+          "x": 2431.875,
+          "y": 64,
+          "raw_x_speed": 25,
+          "raw_y_speed": 0,
+          "state": 0,
+          "engine": 8,
+          "cached_x_speed": 25,
+          "x_force": 96,
+          "y_dummy": 56,
+          "y_force": 0,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255,
+          "side_timer": 0,
+          "saved_pad": 65,
+          "ram_sha256": "674e4a9ad4407b2403d4066adfa75e203c237053f5f8eede20567829f29f5821"
+        },
+        {
+          "frame": 16183,
+          "x": 2433.375,
+          "y": 64,
+          "raw_x_speed": 24,
+          "raw_y_speed": 0,
+          "state": 0,
+          "engine": 8,
+          "cached_x_speed": 24,
+          "x_force": 200,
+          "y_dummy": 56,
+          "y_force": 0,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255,
+          "side_timer": 0,
+          "saved_pad": 4,
+          "ram_sha256": "68793953fd2b147ee10b072f55f3b31ffa7b4e935d48b9d07f99267c1f58153c"
+        }
+      ]
+    },
+    "delayed_support_forward": {
+      "batch": "forward",
+      "episode": "forward-a32-delayed-left-h6-r3-p16183-rbd",
+      "movie_sha256": "c27f62402bae30955ffeba43cfa09330f1de58a52e5b6836553d6736797434c3",
+      "milestones": {
+        "wall_support_16163": 16163,
+        "inner_wall_support": 16163,
+        "two_update_support": 16164,
+        "accepted_walljump": 16165,
+        "raised_top_support": 16183
+      },
+      "sampled_frames": [
+        {
+          "frame": 16163,
+          "x": 2420.0625,
+          "y": 96,
+          "raw_x_speed": 0,
+          "raw_y_speed": 0,
+          "state": 0,
+          "engine": 8,
+          "cached_x_speed": 40,
+          "x_force": 152,
+          "y_dummy": 64,
+          "y_force": 0,
+          "facing": 1,
+          "moving": 1,
+          "collision": 254,
+          "side_timer": 16,
+          "saved_pad": 65,
+          "ram_sha256": "af2e8f13cfc4032b7b221b1deffa30ddbd9abab508cc195a832693fa021b3340"
+        },
+        {
+          "frame": 16164,
+          "x": 2420.0,
+          "y": 96,
+          "raw_x_speed": -1,
+          "raw_y_speed": 0,
+          "state": 0,
+          "engine": 8,
+          "cached_x_speed": 1,
+          "x_force": 200,
+          "y_dummy": 64,
+          "y_force": 0,
+          "facing": 2,
+          "moving": 2,
+          "collision": 254,
+          "side_timer": 15,
+          "saved_pad": 66,
+          "ram_sha256": "dbe3afb34be645e270b6d148f384dc14c22e45d5c80cfa365a2777e09b3ddd15"
+        },
+        {
+          "frame": 16165,
+          "x": 2419.9375,
+          "y": 92,
+          "raw_x_speed": -1,
+          "raw_y_speed": -4,
+          "state": 1,
+          "engine": 8,
+          "cached_x_speed": 1,
+          "x_force": 200,
+          "y_dummy": 0,
+          "y_force": 32,
+          "facing": 2,
+          "moving": 2,
+          "collision": 254,
+          "side_timer": 14,
+          "saved_pad": 128,
+          "ram_sha256": "fe508c2bf89c397f3afc7ff48f15d53648e0633bbea00510aed76723b8557da8"
+        },
+        {
+          "frame": 16168,
+          "x": 2418.8125,
+          "y": 80,
+          "raw_x_speed": 0,
+          "raw_y_speed": -4,
+          "state": 1,
+          "engine": 8,
+          "cached_x_speed": 0,
+          "x_force": 152,
+          "y_dummy": 192,
+          "y_force": 128,
+          "facing": 2,
+          "moving": 2,
+          "collision": 254,
+          "side_timer": 16,
+          "saved_pad": 193,
+          "ram_sha256": "71b126859bc081f50c00654eed8b8c1e30d4f7c6aef626513013254b07375664"
+        },
+        {
+          "frame": 16182,
+          "x": 2427.5,
+          "y": 63,
+          "raw_x_speed": 20,
+          "raw_y_speed": 2,
+          "state": 1,
+          "engine": 8,
+          "cached_x_speed": 20,
+          "x_force": 232,
+          "y_dummy": 192,
+          "y_force": 0,
+          "facing": 2,
+          "moving": 1,
+          "collision": 255,
+          "side_timer": 2,
+          "saved_pad": 65,
+          "ram_sha256": "b417b90d347a2d3bb6b337730ff54b68d44df3bda39b66dd701e4840ca9ae2db"
+        },
+        {
+          "frame": 16183,
+          "x": 2428.875,
+          "y": 64,
+          "raw_x_speed": 22,
+          "raw_y_speed": 0,
+          "state": 0,
+          "engine": 8,
+          "cached_x_speed": 22,
+          "x_force": 136,
+          "y_dummy": 192,
+          "y_force": 0,
+          "facing": 2,
+          "moving": 1,
+          "collision": 255,
+          "side_timer": 1,
+          "saved_pad": 69,
+          "ram_sha256": "4f53cdf21a10a1060b2206bea1fd81a4dc3e5b75cb18d7c1dcdca8ba640c9734"
+        }
+      ]
+    },
+    "airborne_16182_to_ground_16183": {
+      "batch": "reverse",
+      "episode": "reverse-a32-delayed-idle-h6-r3-p16183-d",
+      "movie_sha256": "4895fe665e4b0b77cd60f2b872fd0911c94b54fe172e9853bba3726dfd9cea4e",
+      "milestones": {
+        "wall_support_16163": 16163,
+        "inner_wall_support": 16163,
+        "two_update_support": 16164,
+        "accepted_walljump": 16165,
+        "raised_top_support": 16183
+      },
+      "sampled_frames": [
+        {
+          "frame": 16163,
+          "x": 2420.0,
+          "y": 96,
+          "raw_x_speed": 0,
+          "raw_y_speed": 0,
+          "state": 0,
+          "engine": 8,
+          "cached_x_speed": 40,
+          "x_force": 136,
+          "y_dummy": 64,
+          "y_force": 0,
+          "facing": 2,
+          "moving": 1,
+          "collision": 254,
+          "side_timer": 16,
+          "saved_pad": 65,
+          "ram_sha256": "df6ea9d689c87adbecedef9ca95c14980dd715aa91f81b1eb47ddbc997657359"
+        },
+        {
+          "frame": 16164,
+          "x": 2419.0,
+          "y": 96,
+          "raw_x_speed": 0,
+          "raw_y_speed": 0,
+          "state": 0,
+          "engine": 8,
+          "cached_x_speed": 0,
+          "x_force": 136,
+          "y_dummy": 64,
+          "y_force": 0,
+          "facing": 2,
+          "moving": 1,
+          "collision": 254,
+          "side_timer": 16,
+          "saved_pad": 0,
+          "ram_sha256": "ed4a33e78ef076ed63e3ae83c7a10a1a6c052098fa59ece69178e69f98408bf1"
+        },
+        {
+          "frame": 16165,
+          "x": 2418.0,
+          "y": 92,
+          "raw_x_speed": 0,
+          "raw_y_speed": -4,
+          "state": 1,
+          "engine": 8,
+          "cached_x_speed": 0,
+          "x_force": 136,
+          "y_dummy": 0,
+          "y_force": 32,
+          "facing": 2,
+          "moving": 1,
+          "collision": 254,
+          "side_timer": 16,
+          "saved_pad": 128,
+          "ram_sha256": "edad8aee112545174d443623f4a152d906b888811730bd80417875469c21099d"
+        },
+        {
+          "frame": 16168,
+          "x": 2418.125,
+          "y": 80,
+          "raw_x_speed": 2,
+          "raw_y_speed": -4,
+          "state": 1,
+          "engine": 8,
+          "cached_x_speed": 2,
+          "x_force": 40,
+          "y_dummy": 192,
+          "y_force": 128,
+          "facing": 2,
+          "moving": 1,
+          "collision": 255,
+          "side_timer": 13,
+          "saved_pad": 193,
+          "ram_sha256": "619015d0211c361846be7c7975a7d42ba34f3c16836d787435b97b6a315c206b"
+        },
+        {
+          "frame": 16182,
+          "x": 2430.25,
+          "y": 63,
+          "raw_x_speed": 24,
+          "raw_y_speed": 2,
+          "state": 1,
+          "engine": 8,
+          "cached_x_speed": 24,
+          "x_force": 232,
+          "y_dummy": 192,
+          "y_force": 0,
+          "facing": 2,
+          "moving": 1,
+          "collision": 255,
+          "side_timer": 0,
+          "saved_pad": 65,
+          "ram_sha256": "88df5704b8216324f2a338305099cb1d6aaa24f60de619bca5fb180760e39f75"
+        },
+        {
+          "frame": 16183,
+          "x": 2431.75,
+          "y": 64,
+          "raw_x_speed": 24,
+          "raw_y_speed": 0,
+          "state": 0,
+          "engine": 8,
+          "cached_x_speed": 24,
+          "x_force": 232,
+          "y_dummy": 192,
+          "y_force": 0,
+          "facing": 2,
+          "moving": 1,
+          "collision": 255,
+          "side_timer": 0,
+          "saved_pad": 4,
+          "ram_sha256": "c170dc565e690bcc082d62ed125c1cee35f9ad03672629613d9487477696fe6f"
+        }
+      ]
+    },
+    "best_changed_room": {
+      "batch": "reverse",
+      "episode": "reverse-a32-immediate-a-h2-r3-p16183-d",
+      "movie_sha256": "e6218b8caafc47c99670476cbd6405ab8cb1d71a9417a919b5d27f2042331bc1",
+      "milestones": {
+        "wall_support_16163": 16163,
+        "inner_wall_support": 16163,
+        "accepted_walljump": 16164,
+        "raised_top_support": 16174,
+        "pipe_entry": 16185,
+        "fish_room": 16355
+      },
+      "sampled_frames": [
+        {
+          "frame": 16168,
+          "x": 2418.3125,
+          "y": 73,
+          "raw_x_speed": 3,
+          "raw_y_speed": -3,
+          "state": 1,
+          "engine": 8,
+          "cached_x_speed": 3,
+          "x_force": 240,
+          "y_dummy": 200,
+          "y_force": 0,
+          "facing": 2,
+          "moving": 1,
+          "collision": 255,
+          "side_timer": 13,
+          "saved_pad": 65,
+          "ram_sha256": "5b663afb60fa46ae786f11a1d5d55af4a373297f0800f14ca648d7c26dfde10b"
+        },
+        {
+          "frame": 16182,
+          "x": 2431.875,
+          "y": 64,
+          "raw_x_speed": 25,
+          "raw_y_speed": 0,
+          "state": 0,
+          "engine": 8,
+          "cached_x_speed": 25,
+          "x_force": 96,
+          "y_dummy": 56,
+          "y_force": 0,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255,
+          "side_timer": 0,
+          "saved_pad": 65,
+          "ram_sha256": "674e4a9ad4407b2403d4066adfa75e203c237053f5f8eede20567829f29f5821"
+        },
+        {
+          "frame": 16183,
+          "x": 2433.375,
+          "y": 64,
+          "raw_x_speed": 24,
+          "raw_y_speed": 0,
+          "state": 0,
+          "engine": 8,
+          "cached_x_speed": 24,
+          "x_force": 200,
+          "y_dummy": 56,
+          "y_force": 0,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255,
+          "side_timer": 0,
+          "saved_pad": 4,
+          "ram_sha256": "68793953fd2b147ee10b072f55f3b31ffa7b4e935d48b9d07f99267c1f58153c"
+        },
+        {
+          "frame": 16184,
+          "x": 2434.875,
+          "y": 64,
+          "raw_x_speed": 24,
+          "raw_y_speed": 0,
+          "state": 0,
+          "engine": 8,
+          "cached_x_speed": 24,
+          "x_force": 48,
+          "y_dummy": 56,
+          "y_force": 0,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255,
+          "side_timer": 0,
+          "saved_pad": 4,
+          "ram_sha256": "93ee770fbf0e6a07827e39efbee883aeb1a5097efb1873a960a003e4ef1db7ba"
+        }
+      ]
+    },
+    "delayed_support_reverse": {
+      "batch": "reverse",
+      "episode": "reverse-a32-delayed-idle-h6-r3-p16183-d",
+      "movie_sha256": "4895fe665e4b0b77cd60f2b872fd0911c94b54fe172e9853bba3726dfd9cea4e",
+      "milestones": {
+        "wall_support_16163": 16163,
+        "inner_wall_support": 16163,
+        "two_update_support": 16164,
+        "accepted_walljump": 16165,
+        "raised_top_support": 16183
+      },
+      "sampled_frames": [
+        {
+          "frame": 16163,
+          "x": 2420.0,
+          "y": 96,
+          "raw_x_speed": 0,
+          "raw_y_speed": 0,
+          "state": 0,
+          "engine": 8,
+          "cached_x_speed": 40,
+          "x_force": 136,
+          "y_dummy": 64,
+          "y_force": 0,
+          "facing": 2,
+          "moving": 1,
+          "collision": 254,
+          "side_timer": 16,
+          "saved_pad": 65,
+          "ram_sha256": "df6ea9d689c87adbecedef9ca95c14980dd715aa91f81b1eb47ddbc997657359"
+        },
+        {
+          "frame": 16164,
+          "x": 2419.0,
+          "y": 96,
+          "raw_x_speed": 0,
+          "raw_y_speed": 0,
+          "state": 0,
+          "engine": 8,
+          "cached_x_speed": 0,
+          "x_force": 136,
+          "y_dummy": 64,
+          "y_force": 0,
+          "facing": 2,
+          "moving": 1,
+          "collision": 254,
+          "side_timer": 16,
+          "saved_pad": 0,
+          "ram_sha256": "ed4a33e78ef076ed63e3ae83c7a10a1a6c052098fa59ece69178e69f98408bf1"
+        },
+        {
+          "frame": 16165,
+          "x": 2418.0,
+          "y": 92,
+          "raw_x_speed": 0,
+          "raw_y_speed": -4,
+          "state": 1,
+          "engine": 8,
+          "cached_x_speed": 0,
+          "x_force": 136,
+          "y_dummy": 0,
+          "y_force": 32,
+          "facing": 2,
+          "moving": 1,
+          "collision": 254,
+          "side_timer": 16,
+          "saved_pad": 128,
+          "ram_sha256": "edad8aee112545174d443623f4a152d906b888811730bd80417875469c21099d"
+        },
+        {
+          "frame": 16168,
+          "x": 2418.125,
+          "y": 80,
+          "raw_x_speed": 2,
+          "raw_y_speed": -4,
+          "state": 1,
+          "engine": 8,
+          "cached_x_speed": 2,
+          "x_force": 40,
+          "y_dummy": 192,
+          "y_force": 128,
+          "facing": 2,
+          "moving": 1,
+          "collision": 255,
+          "side_timer": 13,
+          "saved_pad": 193,
+          "ram_sha256": "619015d0211c361846be7c7975a7d42ba34f3c16836d787435b97b6a315c206b"
+        },
+        {
+          "frame": 16182,
+          "x": 2430.25,
+          "y": 63,
+          "raw_x_speed": 24,
+          "raw_y_speed": 2,
+          "state": 1,
+          "engine": 8,
+          "cached_x_speed": 24,
+          "x_force": 232,
+          "y_dummy": 192,
+          "y_force": 0,
+          "facing": 2,
+          "moving": 1,
+          "collision": 255,
+          "side_timer": 0,
+          "saved_pad": 65,
+          "ram_sha256": "88df5704b8216324f2a338305099cb1d6aaa24f60de619bca5fb180760e39f75"
+        },
+        {
+          "frame": 16183,
+          "x": 2431.75,
+          "y": 64,
+          "raw_x_speed": 24,
+          "raw_y_speed": 0,
+          "state": 0,
+          "engine": 8,
+          "cached_x_speed": 24,
+          "x_force": 232,
+          "y_dummy": 192,
+          "y_force": 0,
+          "facing": 2,
+          "moving": 1,
+          "collision": 255,
+          "side_timer": 0,
+          "saved_pad": 4,
+          "ram_sha256": "c170dc565e690bcc082d62ed125c1cee35f9ad03672629613d9487477696fe6f"
+        }
+      ]
+    }
+  }
+}
