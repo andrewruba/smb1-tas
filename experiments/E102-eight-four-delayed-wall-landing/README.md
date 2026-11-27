@@ -1,0 +1,43 @@
+# E102 — Shift the first 8-4 wall landing by one frame
+
+R000 enters the raised pipe on 16184, starts playable fish-room control
+on 16354, and finishes at 17,868 displayed frames. E017's closest Down
+input on 16183 reaches X2435.9375. The mouth needs X2436–2444 with a
+valid foot landing. The goal is actual earlier fish-room control and a
+full original-start FCEUX replay with an earlier displayed axe.
+
+E018 verifies that Right+Down survives the input filter if the update
+starts airborne. A five-update walljump from the usual 16164 takeoff
+starts descending early enough to ground on 16182. Six A updates can
+stay airborne through the 16184 pipe latch. Shift the first actual
+Y96 wall support from 16163 to 16164 and use a fresh A on 16165. This
+could shift the five-update arc onto the 16183 landing. The original
+horizontal recovery first presses Right on 16166, leaving room to
+shift the A press without necessarily losing a Right update.
+
+Waiting an extra update after the ordinary wall support can erase its
+running jump cache. Instead tune the preceding coast and brake. The
+verified `DoFootCheck` uses the feet at X+3 and X+12, and `LandPlyr`
+accepts the low four bits of Y below 5 on a descending update.
+`ImpedePlayerMove` may clear actual speed while preserving cached speed.
+Score the actual first support, not just the time of a pressed A.
+
+Branch after 16134 of the [E017 near-miss movie](../E017-acceleration-physics/wall/candidates/pipe-one-sixteenth-short.fm2).
+Start the usual jump on 16135 and hold A for 23–29 updates. End the first
+Right phase on 16144, 16145, 16146 or 16147, using neutral from that row.
+Separately apply one to four Left updates starting 16154–16160. Preserve
+scheduled A until its chosen release. Observe through 16165. The 784
+controller histories use the unmodified PRG0 ROM, inherit the original
+power-on and controller 2, and read emulator state for scoring. Retain
+an original-start movie and exact state for each viable first 16164
+Y96 support. Keep the normal baseline and restore controls.
+
+```sh
+python3 experiments/E102-eight-four-delayed-wall-landing/support.py
+```
+
+Raw observations and unselected replays stay in `local/experiments/E102/`.
+
+## Results
+
+Pending. [Selected measurements](results.csv).
