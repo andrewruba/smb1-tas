@@ -193,3 +193,47 @@ required by the ordinary pipe approach. The [shelf evidence](shelf-evidence.json
 checks all four selected original-start FCEUX replays and their
 overlap with the corresponding native outputs. In these movies,
 the observation horizon ends before the inherited inputs matter.
+
+## Earlier contacts and lift transfer
+
+A 160-history scout moved the second-brick takeoff back to
+6925 or 6926. The selected 6925 path and a four-update
+simultaneous-direction pulse reached running speed by 6984.
+Two jumps, Right+B+A on 6978–6986 and 7011–7017, transfer this
+route onto and off the gap's lift. The [lift movie](candidates/early-lift-crossing.fm2)
+reaches X1072.25/Y176 on 7045 at raw 40, camera 941 and
+integer separation 131. That is 3.125 pixels ahead of the
+ordinary cap projection needed from this checkpoint. The
+lift screen had 567 changed histories, 531 of which met the
+position threshold. None also reached 132 pixels of separation.
+
+The upper shelf itself permits a left-facing setup before
+the drop. Left+B on 6903–6905, B alone on 6906, then Right+B
+through 6923 yields a [grounded X814.4375/Y176 start](candidates/earliest-lower-launch.fm2)
+with raw 40, force 68, and left facing on 6923. Among 484
+native approach histories, a fresh A on 6924 held for 11
+updates with Right+B stops at X855.9375/Y118 on 6940,
+with force 140 and camera 744. A twelve-update hold lands
+on top at running speed. The eleven-update arc gives a
+distinct earlier camera hold with the lower recovery open.
+
+From the 6923 setup test fresh A on 6924 or 6925, held eleven
+updates. On the later launch use B alone on 6924 and two
+initial Right+B+A updates. Vary the consecutive initial
+B-only coast through the estimated stop update, keeping A
+as specified. The airborne capped motion code keeps speed
+without a direction and skips friction, permitting different
+force at the first stop. Try Left+B one update after the
+estimated stop, then restart Right+B six to nine updates
+after the stop. On the lower floor try no simultaneous
+directions or a pulse of two to five updates beginning 36
+updates after launch. The screen has 680 configured histories
+and two restored controls. Compare running speed, integer
+separation, and the cap projection on 6978 before moving a
+selected history across the lift.
+
+```sh
+for launch in 6924 6925; do
+  python3 experiments/E128-four-two-clip-steering/early_edge.py "$launch"
+done
+```
