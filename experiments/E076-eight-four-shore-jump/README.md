@@ -64,3 +64,28 @@ The leading valid movie through the second room gets an original-start
 replay through 19000 in pinned FCEUX. This tests the inherited continuation
 and displayed finish. Generated configs and exhaustive output stay in
 ignored `local/experiments/E076/`.
+
+## Native result and full-run validation
+
+All 153 native episodes and the restoration control finished. Twenty-seven
+changed histories cross the gap directly and enter the correct pipe on
+15747, reaching playable second-room control on 15917. Eleven of those land
+as early as R000 on 15703. The selected [direct-shore movie](candidates/direct-shore.fm2)
+jumps on 15647 from grounded X1047.5625/Y128 and holds A for 31 updates.
+It is at X1097.5625/Y57 on 15666, with R000 grounded at Y176 on platform slot4
+at the same X. It lands at X1190.0625/Y128 on 15703 with raw speed40.
+Nineteen late press trials instead fall off the ledge and land on the
+platform a frame early at X1094.0625, one pixel behind the normal line.
+
+Replay the selected direct-shore movie through 19000 from power-on in pinned
+FCEUX. Compare all common player, input, camera and timing bytes across
+15645–15751, then check the actual second-room readiness, water readiness,
+internal axe, displayed endpoint and ending. Validate the playfield sprite
+transition against E001's three endpoint captures. The selected movie and
+timing worker are pinned in [definition-validation.json](definition-validation.json).
+
+```sh
+python3 scripts/measure_timing.py --limit 19000 \
+  --movie experiments/E076-eight-four-shore-jump/candidates/direct-shore.fm2 \
+  --out local/experiments/E076/direct-shore-fceux-001
+```
