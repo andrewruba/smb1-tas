@@ -1,0 +1,134 @@
+{
+  "opening": {
+    "manifest_sha256": "374f2e40459b7ff2d694235079327706d3618ba940313e78530033b865f4a53d",
+    "changed_milestones": {
+      "settled-floor/7300": 100
+    },
+    "counters": {
+      "episodes": 367,
+      "control_replays": 1,
+      "emulated_frames": 31524,
+      "comparison_frames": 66
+    },
+    "outputs": {
+      "runner.log": "89cd859a939cda948f5272b7548cb1b217babe303d4972702967f4b7d503f16f",
+      "complete.txt": "36d426d683bd372c798d937050023f88b74eebbbb87e94a0bfb4f8397c782757",
+      "trace.csv": "07009a3489be3a22a48ad3a3cb3486e54275dcc999bf614a266f75c83a84757b",
+      "milestones-raw.csv": "8bf7b802a830ccf153eed93b4c9ffc261210d5b065745cf1837d20e93c0c4187",
+      "episodes.csv": "85d8450c8ea90c878bc3afe36f51f09f56126cac5ee8f8964aef6a7d8c5c0ce3",
+      "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+      "job.lua": "094ba236546daa3ed490e2f9025d7258a90a789d1ae6db57d958a42453d27918",
+      "milestones.csv": "0a8e63c6243a409a3590432566713f06c01a04446afd69ae3004ff5468139f2b"
+    }
+  },
+  "earlier_terrain": {
+    "manifest_sha256": "0704c9c8b0d0f99aa99589121b3a020a85e5336d5f168a027be38ac5cb0d96b7",
+    "changed_milestones": {
+      "eight-one-ready/7933": 1,
+      "far-side-floor/7294": 13,
+      "far-side-floor/7296": 13,
+      "far-side-floor/7297": 13,
+      "far-side-floor/7298": 16,
+      "far-side-floor/7300": 13,
+      "first-high-floor/7316": 24,
+      "first-high-floor/7317": 12,
+      "first-high-floor/7318": 5,
+      "warp-active/7596": 1,
+      "world-eight-latch/7711": 1
+    },
+    "counters": {
+      "episodes": 69,
+      "control_replays": 1,
+      "emulated_frames": 54308,
+      "comparison_frames": 672
+    },
+    "outputs": {
+      "runner.log": "3cfe94948d8e2bf5778a652cf5e482e9db36b3174d124dfb48d36af564740234",
+      "complete.txt": "d325183e6bcfc4f9e3faaec8781c7eb4c1466b173dc6371eb192381e4a9de7f0",
+      "trace.csv": "472df9e2869a2dee23b1f570d61f265596f889e4ab8feb9bb96aa69ae9eb2f84",
+      "milestones-raw.csv": "47c169524db83105ffa546e33552e254cb918f8013ae68171ed771a9ef5af0a5",
+      "episodes.csv": "965b305a51d5ef18d3f4b27019352988b695222778c29cba9dff1a4d48366451",
+      "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+      "job.lua": "c1237d5f87ff9c28a96a1ffd839ff0091c3ebf1631d3a81ad2afd5ff41bf38ba",
+      "milestones.csv": "b326e7a507be8b7599b75ed9e8cd005b1d43f74eb5b70c253bb91a9cc4b211a8"
+    }
+  },
+  "replay": {
+    "hashes": {
+      "movie": "b99164e0af62427c6d02ec3a8b6f1145af6a8f111d83ff48f409f9d7e3229d75",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+      "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+    },
+    "trace_sha256": "1e82c629d2edf8d0ea729db10881ef0a1ce522648eed08984cbca6e67df8a2ae",
+    "native_overlap": 33,
+    "checkpoints": [
+      {
+        "frame": 7298,
+        "x": 137.0625,
+        "y": 176,
+        "speed": 40,
+        "force": 96,
+        "player_state": 0,
+        "world": 4,
+        "engine": 8,
+        "task": 3,
+        "area_pointer": 47,
+        "camera": 33
+      },
+      {
+        "frame": 7316,
+        "x": 182.0625,
+        "y": 112,
+        "speed": 40,
+        "force": 96,
+        "player_state": 0,
+        "world": 4,
+        "engine": 8,
+        "task": 3,
+        "area_pointer": 47,
+        "camera": 70
+      },
+      {
+        "frame": 7596,
+        "x": 882.0625,
+        "y": 32,
+        "speed": 40,
+        "force": 72,
+        "player_state": 0,
+        "world": 4,
+        "engine": 8,
+        "task": 3,
+        "area_pointer": 47,
+        "camera": 770
+      },
+      {
+        "frame": 7711,
+        "x": 812.6875,
+        "y": 128,
+        "speed": 216,
+        "force": 228,
+        "player_state": 0,
+        "world": 8,
+        "engine": 3,
+        "task": 3,
+        "area_pointer": 48,
+        "camera": 770
+      },
+      {
+        "frame": 7933,
+        "x": 40.0,
+        "y": 176,
+        "speed": 0,
+        "force": 0,
+        "player_state": 0,
+        "world": 8,
+        "engine": 8,
+        "task": 3,
+        "area_pointer": 48,
+        "camera": 0
+      }
+    ]
+  }
+}

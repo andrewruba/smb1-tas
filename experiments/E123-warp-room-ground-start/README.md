@@ -81,3 +81,32 @@ with both parent controls.
 ```sh
 python3 experiments/E123-warp-room-ground-start/terrain.py
 ```
+
+## Verified result
+
+All 68 changed terrain movies and the restoration check
+completed. A shorter hop reaches the flat floor on 7294, six
+updates earlier. Twenty-four changed histories reach the
+first raised floor on 7316, two updates earlier.
+
+The [neutral witness](candidates/earlier-high-floor.fm2)
+lands on the flat floor at X137.0625 on 7298, then launches
+on 7299 and reaches the raised floor at X182.0625/Y112 on
+7316. It rejoins the normal route at full speed and reaches
+the same warp trigger on 7596 at X882.0625. It is the only
+changed history to enter the World 8 pipe and start 8-1 this
+batch. Pinned FCEUX confirms entry on 7711 and playable 8-1
+on 7933. The earlier footing is available for another jump
+setup. This use of it yields the same transition timing.
+
+The [compact evidence](evidence.json) checks both native
+batches and compares the selected original-start FCEUX
+replay against the native trace.
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E123-warp-room-ground-start/candidates/earlier-high-floor.fm2 \
+  --out local/experiments/E123/fceux-earlier-high-floor-001 --start 7268 --end 7940
+python3 experiments/E123-warp-room-ground-start/catalog.py
+```
