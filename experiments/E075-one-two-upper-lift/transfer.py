@@ -22,7 +22,7 @@ def config():
     milestones = [
         dict(id="upper_support", kind="diagnostic", start_frame=3475, end_frame=END,
              when={**PLAY, "0x006d": 9, "0x0086": {"min": 154, "max": 214},
-                   "0x00ce": {"max": 63}, "0x001d": 0, "0x009f": 0,
+                   "0x00ce": {"min": 0, "max": 63}, "0x001d": 0, "0x009f": 0,
                    "0x0010": 1, "0x0017": 38, "0x03a3": 0}),
     ]
     return dict(schema_version=3, branch_frame=BRANCH, end_frame=END, trials=trials,
