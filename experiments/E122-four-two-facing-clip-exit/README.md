@@ -1,0 +1,71 @@
+# E122 · Face both ways before leaving the early 4-2 clip
+
+E117 still supplies the fastest correct source-pipe entry on
+7162. An entry by 7160 could put the World 8 pipe on the earlier
+7710 gate with the measured E118 roof drop. The actual playable
+8-1 split and displayed axe from power-on decide the timing.
+
+## Why change the direction before the exit jump
+
+E121's [earlier foothold](../E121-four-two-opening-acceleration/candidates/earlier-clip-floor.fm2)
+is at X479/Y128 on 6796 with raw and cached speed 0, force
+192, facing and moving left, camera 361, side timer 16 and
+collision mask 253. Its 6798 exit is one frame earlier than
+E117's exit and ultimately reaches X1333.25 on 7152, but the
+camera is at 1202. The 131-pixel integer separation is one
+short of the normal source-pipe requirement. On the last
+frozen-camera update, 6813, it is at X492.75 with raw 24.
+X493 on that update would provide the missing integer pixel.
+
+On grounded 6797, Left+Right+B sets facing to 3 before the
+collision mask is applied to horizontal movement. Mask 253
+keeps effective Right for `ImposeFriction`. A predicted
+fractional addition should leave raw speed zero and still
+allow the one-pixel inward correction to X480. A+B without
+directions on 6798 preserves the facing and force during
+takeoff and may gain the next correction to X481. On 6799,
+Right+B would then use doubled friction while starting with
+leftward moving direction. The both-directions facing remains
+opposed after actual movement flips right. This could get the
+extra scroll separation during the existing timer hold.
+Try one additional B-only update on 6799. At Y120 the left-side
+probe still samples the same row. Holding raw speed at zero
+may add a third one-pixel correction and refresh the side timer
+for another update before accelerating.
+
+An independent earlier branch uses A+B alone on 6797 to keep
+raw speed zero and test a correction on the launch update.
+These are predictions from `X_Physics`, `OnGroundStateSub`,
+`JumpSwimSub`, `ImpedePlayerMove` and `ScrollHandler`. The
+same-frame position, facing and timer require playback.
+
+## Bounded launch scout
+
+Replay the exact original-start E121 foothold through 6796.
+Launch on 6797, 6798 or 6799. For each grounded update before
+launch, independently choose B, neutral, Left+B, Right+B
+or Left+Right+B. On launch choose A+B alone or with Left,
+Right or Left+Right. Keep A for one to three updates. Before
+continuous Right+B, use zero, one or two B-only updates after
+launch, preserving the A hold. Inherit all other rows, the
+second controller and original commands. No altered game
+state is used.
+
+The early batch has 216 changed histories through 6819. The
+later batch has 900. Each includes the direct parent and a
+restored control. The total ceiling is 39,352 frame advances.
+Observe the corrections, camera, force and moving direction
+after launch, last frozen camera update, and first stable
+ground speed. A live lead with the required separation earns
+a fixed continuation across the middle route and actual
+source-pipe entry. Use pinned FCEUX to verify selected input
+witnesses from power-on.
+
+```sh
+for family in early later; do
+  python3 experiments/E122-four-two-facing-clip-exit/scout.py "$family" --check
+  python3 experiments/E122-four-two-facing-clip-exit/scout.py "$family"
+done
+```
+
+Keep exhaustive logs and unselected movies in `local/experiments/E122/`.
