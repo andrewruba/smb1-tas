@@ -59,3 +59,35 @@ python3 experiments/E109-eight-four-early-foot-corrections/search.py
 
 Bulk observations and unselected movies stay under
 `local/experiments/E109/`.
+
+## Follow-up from the earlier footholds
+
+The scout completed 972 changed histories with 144 first
+correction markers and 222 reported first Y96 supports. It
+reached airborne X2424/Y95 on 16167 and grounded X2423/Y96
+on 16168, each one update before the E096 witness. An earlier
+history grounds at X2421 on 16166. Test those two footholds
+and the intermediate X2422 on 16167. Include a second
+16166 movie with a different horizontal force.
+
+Use all four exact scout movies through their first specified
+landing. Take off on the next update, or wait one update with
+Left, Left+Right or Right. For the fresh A update choose
+neutral, Left, Right or Left+Right. Hold A for three to six
+updates. Begin Right+B one, three, five or seven updates
+after takeoff and coast in between. Preserve A through its
+scheduled hold. On 16183 use Down or Right+Down+B, then Down
+alone through 16185. Retain the original later inputs.
+
+Each batch has at most 512 changed histories before duplicate
+removal. Observe the actual pipe and fish room through 16420.
+Record the earlier path and the closest changed pose on 16183.
+The original-start pinned FCEUX replays of those selected
+movies will check the actual contact and the closest approach.
+
+```sh
+python3 experiments/E109-eight-four-early-foot-corrections/follow.py --check
+for seed in shallow middle deep force; do
+  python3 experiments/E109-eight-four-early-foot-corrections/follow.py "$seed"
+done
+```
