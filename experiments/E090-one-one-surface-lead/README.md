@@ -86,3 +86,42 @@ for surface in shift combined combined-force; do
   python3 experiments/E090-one-one-surface-lead/contact.py "$surface"
 done
 ```
+
+### Grounded Down inputs and actual section timing
+
+The adaptive search completes 702,912 branches. The quarter-pixel
+schedule yields 128 direct grabs on 1288–1290, each at Y164 with leftward
+movement stored. The two larger leads yield no direct grab in their sampled
+histories. Try a distinct input available only while standing. `PlayerCtrlRoutine`
+clears the effective directions when Down and a horizontal direction are
+held on the ground. `GetPlayerAnimSpeed` still sees the saved controller
+directions. Below the running-speed threshold, this can change the skid
+or stored movement direction while leaving facing alone.
+
+Use E090's fast run-off at frame 1278, E080's earlier floor on 1284 and
+E047's forward-movement control on 1285. Replace one update in
+1281–1285, 1285–1287 or 1286–1288 respectively with Down, Down+Left,
+Down+Right or Down+Left+Right. Remove A from the preceding rows.
+Jump one or two updates later with A alone or any of the three
+horizontal choices. Hold A for one or two updates and use Right
+beginning two or three updates after the jump. Remain neutral between
+the chosen pulse, jump and steering changes. The three batches add
+1,408 changed histories through 1296. Record whether the Down input
+actually found grounded speed below 28 and whether a direct flag grab
+follows.
+
+Time the direct grabs from both searches through 2520. Group by the
+observed height, horizontal and movement state, clock and camera bytes.
+Use up to 128 representatives, preferring high direct grabs and then
+the earliest grab with the lowest timer units, rightward movement and
+largest fraction. Also time the original and E047 controls and the
+faster approach with its ordinary flag grab. The score is actual
+playable 1-2, with the castle arrival and six-interval timer retained
+as intermediate evidence.
+
+```sh
+for route in fast-floor early-floor stock-floor; do
+  python3 experiments/E090-one-one-surface-lead/pulse.py "$route"
+done
+python3 experiments/E090-one-one-surface-lead/timing.py
+```
