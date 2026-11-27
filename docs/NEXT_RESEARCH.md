@@ -7,6 +7,23 @@ way around the 21-frame quantization. Wider ordinary movement grids are not the
 next step. A successful pre-final change must start the correct next section
 earlier; a final-world candidate must improve the calibrated displayed finish.
 
+[E057](../experiments/E057-retention-prerequisites/RESULTS.md) completes four
+source/retained-evidence checks with no new gameplay. Current E056oldSpiny0 has
+no ordinary turn partner: the others cannot close the63px gap, its projected
+last eligible enemy collision is8018, and the next8008 birth has neither a free
+slot nor enough descent time. A later replacement is a distinct hypothesis;
+do not repeat a departure or current-oldest rescue grid from7900.
+
+The affordable4-1 cadence audit finds only the existing4653/5008 special-slot
+resets. The4611 timer reload produces no egg becauseMarioY33 fails the later
+height check. Ordinary item carrying cannot delay a useful reset to the ending
+camera within the5517 budget. Final8-4's normal initialization leaves Bowser's
+duplicate a free special slot; stale rear IDs/collision aliases supply no new
+movement handler. Coin-above-block payload suppression is source-supported but
+has no qualifying retained item fixture or route payoff. Require a new object,
+position, collision or timer interaction before spending more inputs on these
+specific branches. R000 remains the17,868-frame reference.
+
 [E056](../experiments/E056-five-enemy-retreat/RESULTS.md) turns E051's fatal
 waiting state into a living five-slot fixture through7900. Three fixed
 controller histories establish retreat, active braking and an early in-place

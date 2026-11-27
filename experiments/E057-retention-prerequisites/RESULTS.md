@@ -3,6 +3,7 @@
 Three offline checks pass with21 distinct pinned source/evidence inputs. No new
 controller history, emulator run or time saving was produced. This audit changes
 which experiments are justified; it does not finish the faster-TAS goal.
+The separately defined block appendix also passes using two of those same pins.
 
 ## Current E056 pack
 
@@ -52,6 +53,15 @@ remains outside this scope.
 
 ## Verification and correction
 
+The [block-dispatch appendix](block-dispatch/README.md) confirms a conditional
+scratch-byte interaction: an ordinary coin above a bumped block makes the
+graphics routine replace the saved payload byte with a nametable high byte.
+That value matches no payload entry, suppressing creation rather than choosing
+another item.2,044 retained column observations include74 dispatch locations,
+21 of them items/vines; none has the qualifying ordinary coin above it. The
+source condition is not replay-verified and supplies no new slot5/timer/route
+writer. It does not justify a modified-terrain or arbitrary-input trial.
+
 The original collector assumed every arm printed JSON and failed on cadence's
 plain successful `PASS` line. It is preserved. The separate corrected collector
 retains stdout as text; all source facts and bounds remain byte-identical.
@@ -60,4 +70,5 @@ scoped calculations; manually reviewed source reachability is not gameplay proof
 
 ```sh
 python3 experiments/E057-retention-prerequisites/check_v2.py
+python3 experiments/E057-retention-prerequisites/check_appendix.py
 ```

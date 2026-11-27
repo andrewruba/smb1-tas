@@ -1,4 +1,4 @@
-# Testing priorities after E056
+# Testing priorities after E057
 
 Review date: 2026-11-26. This review separates implemented tooling from the next
 proposed additions. The review itself adds no gameplay; the separately defined
@@ -34,6 +34,21 @@ flag an unreachable immediate-retention gate without inventing a score or
 rejecting explicitly defined contact-changing children. Existing pinned FCEUX
 original-start controls remain necessary for this donor; native equivalence is
 not assumed. This extension is **proposed**, not implemented as shared tooling.
+
+E057 adds a concrete acceptance case for that proposed inventory report. At
+R0004611 the shared frenzy timer reloads128, but MarioY33 fails the later spawn
+height check and no enemy becomes active. Record timer reload, attempted
+initialization and actual active-slot creation separately. An ID written into an
+inactive slot is likewise insufficient proof of a birth. Use the existing
+4653→4654 and5008→5009 item-reset/birth sequences as positive comparisons.
+
+Collision eligibility also ends before slot erasure. E057 uses the observed
+oldslot3 mask transition at7741 to derive the currentold0's conditional8020 mask
+and8149 erasure times. Preserve offscreen mask, actual bounding box and internal
+counter phase alongside lifespan. Projected times must remain marked as source
+calculations until a new controller history observes them. These checks improve
+candidate selection; they must not silently count hypothetical future states as
+successful milestones or forbid a child that explicitly changes the interaction.
 
 ## E054 follow-up: distinguish loaded room from next destination
 

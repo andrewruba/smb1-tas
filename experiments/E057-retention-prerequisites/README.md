@@ -19,3 +19,9 @@ timing saving was added. A negative prerequisite
 does not prove that all controller histories or other mechanisms are impossible.
 Any next gameplay experiment must name the new interaction that changes the
 specific constraint rather than widening the same wait or steering grid.
+
+The separately frozen [block-dispatch appendix](block-dispatch/README.md) also
+passes. Its two inputs are already among the21 source pins. The conditional
+payload-suppression path has no matching retained dispatch-block/overhead-coin
+fixture and supplies no new item writer. `check_appendix.py` verifies all four
+arms; final-evidence.json retains the completed report. R000 remains unchanged.

@@ -1,0 +1,52 @@
+{
+  "id": "E057",
+  "status": "verified_three_core_checks_and_block_appendix",
+  "unique_source_pins": 21,
+  "frozen_package_pins": 14,
+  "new_input_histories": 0,
+  "new_emulator_runs": 0,
+  "summaries": [
+    {
+      "arm": "turns",
+      "report": "{\n  \"pins\": 6,\n  \"inventory_slots\": 5,\n  \"first_masked\": 8020,\n  \"last_enemy_collision\": 8018,\n  \"erasure\": 8149\n}"
+    },
+    {
+      "arm": "cadence",
+      "report": "PASS: 10 pins; 1470 RAM rows; 17 states; 13 deviations; 12 stores; 3 item tiles; zero gameplay"
+    },
+    {
+      "arm": "finalroom",
+      "report": "{\"pins\": 13, \"full_cap_steps\": 241, \"observed_rows\": 279, \"stale_rear_id_frame\": 17757, \"proposed_new_conditions\": 0, \"emulator_runs\": 0}"
+    },
+    {
+      "arm": "block-dispatch",
+      "report": "{\n  \"scope\": \"Offline source and saved R000 loaded columns only; no gameplay\",\n  \"source_sha256\": \"01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137\",\n  \"columns_sha256\": \"4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477\",\n  \"column_rows\": 2044,\n  \"dispatch_locations_count\": 74,\n  \"item_or_vine_locations_count\": 21,\n  \"coin_above_nonblank_locations_count\": 36,\n  \"nametable_high_matches_dispatch\": false\n}\nCoin above any dispatch tile: 0"
+    }
+  ],
+  "source_input_sha256": {
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164",
+    "local/experiments/E056/stair-pass-001/trace.csv": "ca9f970420e08e71dc214f7a1f731b61ddf88b6a5b55fcebd95af41c246eada0",
+    "experiments/E056-five-enemy-retreat/final-summary.json": "277a8aaaefbe3eaf3a2d80e97190208b5796e9f7ea396f55514b61b0c5bb5061",
+    "experiments/E056-five-enemy-retreat/stair-pass/evidence.json": "8800f4dae510e3103dfc4734299b6e35d433905ce5eb4de88ad037ddec57329c",
+    "experiments/E056-five-enemy-retreat/RESULTS.md": "a67e36be321108a8417637f8984f2fab0caa23869c5440350b43208f51a8604f",
+    "experiments/E051-castle-star-slot-overwrite/slot-pressure-review/README.md": "73aff77dd8ac724c2d690d05d6bf1270e4e487ee2d19915c495f7b967ef050e3",
+    "experiments/E051-castle-star-slot-overwrite/slot-pressure-review/facts.json": "48712c2ec94fe09f6a1f57116565ecd48eab875a5f07be7b0991682d89367611",
+    "external/smb1-disassembly/src/levels/enemies.asm": "6757f4541c62467555302e26135faad42ef2ecc4ae6a267b29ad20c52615efe2",
+    "external/smb1-disassembly/src/levels/objects.asm": "b9fbea0d03404a66977e3f4f400db56e48ece23f104da5e5d383683573b3198b",
+    "local/experiments/E025/fresh-r000-001/columns.csv": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "local/experiments/E043/r000-001/observation.json": "f00007256bab79e462c6605c2c1e3b0c97bc5cefbe3d077e108e15f5e2ebfdc0",
+    "local/experiments/E043/r000-001/ram.csv": "ece0537e34dfcae517852232f5076e19d822adf35daeabf41a359481455b9329",
+    "movies/reference/happylee-smb-warps-1715M.fm2": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+    "local/experiments/E025/fresh-r000-001/trace.csv": "558082d7de5a2e64159893bd3df96615c9a5f66593e85c964a45489f894a919c",
+    "experiments/E035-grounded-final-startup/README.md": "25bd8957e54635e37632c55887d18069d18ae996281db0afc6c17c0321d72413",
+    "experiments/E033-position-geometry-audit/README.md": "07eccc41dc2a4f7f3d3fa524bd53fb9689ac983c5ac34bce9c4b1252d615c6eb",
+    "experiments/E053-powered-route-prerequisites/RESULTS.md": "e121924a8f10ac1d03db74d1600ef38e1509c92995c4c15cfacc9165e8a27824",
+    "experiments/E054-route-prerequisite-audit/RESULTS.md": "2b8a5a53cfb981ce5c73b0b2b9e44e8a44f58ce96a34e3ee03370f1a31e27807",
+    "experiments/E055-alternate-contact-routes/RESULTS.md": "30bdbd747ca3d4b3fd488b5f85e3c09b16f6a36ee3a769456508d08152874987",
+    "docs/NEXT_RESEARCH.md": "293e21507286d0a10fd68ffa03786a5f311aa2dd5df8dec50b856ddbb9c8de74"
+  },
+  "appendix_package_pins": 9,
+  "definition_commit": "04572b8ce66e94eb18edba716459ea45f3716cf5",
+  "scope": "All three core source/retained-evidence checks and separately defined appendix. No gameplay, new input history, timing gain or record promotion."
+}
