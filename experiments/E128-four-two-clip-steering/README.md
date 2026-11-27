@@ -181,3 +181,15 @@ speed, and camera separation on the lower floor.
 ```sh
 python3 experiments/E128-four-two-clip-steering/acceleration.py
 ```
+
+All 255 changed recovery histories reached the lower floor and
+the restoration passed. Four consecutive Left+Right+B updates
+on 6963–6966 gave the greatest position. The [recovery
+movie](candidates/thin-strip-recovery.fm2) reached X902.5625/Y176
+at raw 36 on 6979, 2.5625 pixels ahead of the original contact
+with the same 131 pixels of camera separation. Even immediate
+cap through 7152 projects X1335.0625, 1.5625 below the position
+required by the ordinary pipe approach. The [shelf evidence](shelf-evidence.json)
+checks all four selected original-start FCEUX replays and their
+overlap with the corresponding native outputs. In these movies,
+the observation horizon ends before the inherited inputs matter.
