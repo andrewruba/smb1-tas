@@ -48,7 +48,8 @@ def configuration(branch, parent):
         assert changes and changes not in seen
         seen.add(changes)
         edits = [dict(frame=frame, length=1, buttons=mask) for frame, mask in changes]
-        trials.append(dict(id=f"j{takeoff}-{setup.strip('.').lower()}-h{hold}-{label}{duration}",
+        prep = "right" if setup == RIGHT else "left"
+        trials.append(dict(id=f"j{takeoff}-{prep}-h{hold}-{label}{duration}",
                            edits=edits))
     return dict(schema_version=2, branch_frame=branch, end_frame=END, trials=trials,
                 milestones=[
