@@ -71,4 +71,49 @@ python3 scripts/try_inputs_v2.py --config local/experiments/E086/generated/scout
 
 ## Results
 
-Pending the bounded contact scout.
+All 418 changed histories and the restoration control completed. Five reach
+the Y80 body support on 7104. The source-ranked history matches the predicted
+X1247.3125/Y80 on that frame, with raw speed0, cache2, force104, facing and
+moving left, collision253 and camera1130. Its output then advances by one
+pixel per B-only update through X1257.3125 on 7114. The camera stays fixed
+and the side timer remains16. The support is lower than the normal top
+landing at Y64 and begins seven updates earlier than that landing.
+
+## Test the interior and western exit
+
+Use two exact full histories from the scout. From the source-ranked contact,
+branch after 7104 at X1247.3125/Y80. From the adjacent western contact
+`j7085-h5-pnone-l7098`, branch after 7103 at X1244.4375/Y80 with collision254,
+raw and cached speeds0, force100, and facing and movement left. The west
+version can rise farther from the Piranha. Compare actual survival and speed
+through the pipe, landings on the far step and the lead at the source.
+
+For every initial exit from the first editable frame through 7117, keep
+B-only until departure. Try fresh A held for 1, 4, 7, 10, 14, 20 or 26
+updates. The departure mask is Right+B+A, A alone, Left+B+A or Left+Right+B+A.
+Use Right+B thereafter, preserving the chosen A hold. Separately test no
+jump with immediate Right+B, one initial LR+B followed by Right+B, or
+seven alternations of LR+B and Right+B. Keep the original controller 2
+and reset rows. Run 403 inside and 434 western histories through 7165,
+with one automatic parent comparison and one restoration per batch. The
+limits are 31,809 and 34,135 updates, respectively.
+
+This fixed screen measures the first correct-destination alignment. It
+earns a separate Down and full timing continuation only if an actual
+competitive pose reaches the mouth by the deadline. Replay the successful
+scout witness unchanged from the original start in pinned FCEUX through
+7114 and compare its same-frame correction states.
+
+```sh
+python3 experiments/E086-four-two-tall-pipe-offset/recover.py
+python3 scripts/try_inputs_v2.py --config local/experiments/E086/generated/recover-inside.json \
+  --movie local/experiments/E086/scout-001/candidates/source-ranked-contact.fm2 \
+  --out local/experiments/E086/recover-inside-001 --timeout 240
+python3 scripts/try_inputs_v2.py --config local/experiments/E086/generated/recover-west.json \
+  --movie local/experiments/E086/scout-001/candidates/j7085-h5-pnone-l7098.fm2 \
+  --out local/experiments/E086/recover-west-001 --timeout 240
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E017-acceleration-physics/physics/trace.py \
+  --movie local/experiments/E086/scout-001/candidates/source-ranked-contact.fm2 \
+  --out local/experiments/E086/fceux-contact-001 --start 7093 --end 7114
+```
