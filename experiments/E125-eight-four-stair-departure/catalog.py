@@ -98,10 +98,15 @@ def main():
     floor = point(15251, pinned[15251])
     assert (floor["x"], floor["y"], floor["state"], floor["raw_speed"]) == (60.9375, 96, 0, 21)
     assert pinned[15238][0x1D] == 2 and pinned[15239][0x1D] == 2 and pinned[15239][0x6FC] & 128
+    models = [read(OUT / name) for name in ("model-evidence.json", "model-all-evidence.json")]
+    assert all(model["model_sha256"] == digest(HERE / "model.cpp") and model["checked_updates"] == 198
+               for model in models)
+    assert [(model["includes_first_two_launches"], model["remaining_states"], model["final_frame"],
+             model["transitions"]) for model in models] == [(False, 0, 15251, 21073820), (True, 0, 15253, 23470516)]
     return dict(native=dict(early=early, late=late), replay=dict(hashes=report["hashes"],
                 trace_sha256=report["trace_sha256"], overlap=len(native),
                 checkpoints=[point(f, pinned[f]) for f in (15223, 15235, 15238, 15239, 15251, 15263)]),
-                selected_optimistic_x_15263=projected(floor), required_x_15263=92.5)
+                selected_optimistic_x_15263=projected(floor), required_x_15263=92.5, models=models)
 
 
 if __name__ == "__main__":

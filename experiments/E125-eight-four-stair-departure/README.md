@@ -80,6 +80,44 @@ earns a real controller trajectory and replay before it can
 be counted as an earlier pipe opportunity.
 
 ```sh
-python3 experiments/E125-eight-four-stair-departure/check_model.py
-python3 experiments/E125-eight-four-stair-departure/check_model.py --all-starts
+python3 experiments/E125-eight-four-stair-departure/check_model.py \
+  > local/experiments/E125/model-evidence.json
+python3 experiments/E125-eight-four-stair-departure/check_model.py --all-starts \
+  > local/experiments/E125/model-all-evidence.json
+```
+
+## Verified result
+
+Both batches completed all 840 changed histories and both
+restoration checks. The strongest changed position on 15263
+is X86.625. The best ordinary projection from a recorded
+middle or lower support is X89.0625.
+
+The [no-hop catch](candidates/middle-step-coast.fm2) uses
+B alone on 15238 while airborne. A on 15239 does not launch.
+Mario reaches X60.9375/Y96 at raw 21 on 15251, inside the
+ledge that the straight E034 run-off missed. Even allowing
+two raw speed units per update afterward gives X85.875 on
+15263. Pinned FCEUX confirms all 53 full RAM samples from
+the native replay. No earlier pipe continuation qualifies.
+
+Both arithmetic screens pass all 198 saved updates. With
+the first two jumps excluded, 21,073,820 transitions leave
+no state that can reach the gate on 15251. With all initial
+jump inputs available, 23,470,516 transitions exhaust the
+same reachability test by 15253. This broader run includes
+49,248 transitions with a ceiling head contact. These bounds
+cover the modeled staircase, its ceiling and the saved
+entrance. A different room arrival or object interaction
+requires its own evidence.
+
+[`catalog.py`](catalog.py) checks the [evidence](evidence.json)
+against both native batches and the original-start replay.
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E125-eight-four-stair-departure/candidates/middle-step-coast.fm2 \
+  --out local/experiments/E125/fceux-middle-step-coast-001 --start 15223 --end 15275
+python3 experiments/E125-eight-four-stair-departure/catalog.py
 ```
