@@ -16,7 +16,7 @@ MOVIE_SHA256 = "0d24eade017b1957a273c94f8c0c7e20fd8ccb439f06d2421016364c114d325a
 BRANCH, END = 16134, 16165
 NEUTRAL, RIGHT, LEFT = "........", "R.......", ".L......"
 PLAY = {"0x075f": 7, "0x075c": 3, "0x0770": 1, "0x0772": 3, "0x074e": 3}
-ACTIVE = {**PLAY, "0x000e": 8, "0x00b5": 1, "0x006d": 9, "0x0750": 101, "0x0751": 1}
+ACTIVE = {**PLAY, "0x000e": 8, "0x00b5": 1, "0x006d": 9, "0x0750": 101, "0x0751": 12}
 
 
 def digest(path):
@@ -66,4 +66,4 @@ def run(name, movie, config):
 
 if __name__ == "__main__":
     assert digest(MOVIE) == MOVIE_SHA256
-    run("support", MOVIE, plan())
+    run("support-checked", MOVIE, plan())

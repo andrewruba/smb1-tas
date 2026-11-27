@@ -40,4 +40,11 @@ Raw observations and unselected replays stay in `local/experiments/E102/`.
 
 ## Results
 
-Pending. [Selected measurements](results.csv).
+The first 784 histories completed with no milestone rows because the
+measurement expected entrance page 1. The full observations show the
+parser has already loaded entrance 12 at the raised pipe. Those rows
+show 72 grounded Y96 supports with running cache on 16164. Repeat the
+same rows with the corrected watcher and keep the two archives. The
+experiment still distinguishes the current room by Mario's page 9.
+
+[Selected measurements](results.csv).
