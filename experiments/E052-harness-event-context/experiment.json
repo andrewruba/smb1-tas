@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "E052",
   "title": "Regress bounded event context and failure history",
-  "status": "planned",
+  "status": "completed",
   "baseline_record": "R000",
   "created_at": "2026-11-26",
-  "summary": "Defined V3 replay of unchanged E051 failure and selected E045 parent/child histories. Six episodes, four replay controls, at most29,864 updates and476 context snapshots; zero new controller histories. Recover failure context without changing inputs, milestones or scoring.",
+  "summary": "V3 context capture verified on six unchanged historical episodes and five exact movies:29,864 updates, four controls,3,473 replay comparisons,864 historical RAM pairs.159 snapshots retain12 event references. Newly observed E051 death is consistent with slot2 Spiny contact on even counter220; later five-slot state correctly labeled after failure. Zero new inputs or timing gain.",
   "record_ids": []
 }

@@ -1,39 +1,29 @@
-# Testing priorities after E045–E047
+# Testing priorities after E052
 
 Review date: 2026-11-26. This review separates implemented tooling from the next
 proposed additions. It used existing source and evidence and added no gameplay
 histories. R000 remains the 17,868-frame benchmark.
 
-## E051 breakpoint: make failure context the next small upgrade
+## E051 breakpoint: bounded failure context now implemented
 
-E051 supplies a concrete reason to bring the event-context proposal below
-forward. Its one donor-input transplant completed the bounded runner correctly
-but reached death engine 11 at frame 4292. The declared trace windows covered
-the entry and intended late staircase, so the first-failure time is known while
-the preceding collision states are absent. The first ten observed movement
-states matched the donor; that was insufficient to certify the later setup.
-Repeating a whole replay merely to recover this context spends time without
-adding a new controller history.
+The separate [V3 runner](HARNESS_V3.md) implements the event-context upgrade.
+[E052](../experiments/E052-harness-event-context/README.md) verifies it against
+unchanged E051/E045 histories:6 episodes,29,864 updates,4 restoration controls,
+864 historical RAM observations and exact complete movies.159 context snapshots
+retain12 event references; capture adds zero emulator updates. V1/V2 pins remain
+unchanged. The initial serializer preflight failed before emulation and is
+preserved alongside the corrected definition.
 
-For a separately versioned runner, make the next increment a bounded RAM window
-around the first failure signal and named milestones: for example eight frames
-before and eight after, clipped to the declared episode horizon. Include the
-trigger frame even if execution ends there; deduplicate overlapping snapshots
-while preserving every event reference. Predeclare the maximum snapshot count
-and report actual counts. Keep the original V2 runner and its pins unchanged.
+The original E051 donor-input transfer reached death4292 outside its declared
+trace windows. V3's before8/after8 window now retains4284–4300. It shows Mario
+first overlapping slot2 Spiny on odd counter219, then death on even counter220,
+consistent with the verified collision branch. First ten movement-state matches
+to a donor still do not certify that a controller sequence transfers.
 
-The evidence should retain exact input masks, complete movie provenance, room,
-engine, internal counter, RNG, object slots and full RAM. Label the trigger as
-an observed failure signal; it does not identify the responsible enemy or
-collision instruction by itself. Do not treat matching projected entry fields
-as a guarantee that a transplanted controller sequence transfers.
-
-Acceptance fixture: replay the unchanged E051 failed movie and recover frames
-4284–4300, including the engine transition at 4292, with exact exported inputs
-and restoration checks. Overlapping events, an event at the final frame and a
-missed event need coverage. This feature remains proposed, not implemented.
-For the current mechanism diagnostic, the canonical FCEUX donor prefix is the
-established starting history; the failed transplant is preserved separately.
+V3 records exact masks, full RAM, clipped windows, snapshot bounds and actual
+counts. Shared rows retain all event references. It checks final-frame/missed
+events, archive integrity, predicates, lineage and exact replay schedules. A
+failure signal remains an observation, not automatic proof of its cause.
 
 Two further E051 observations sharpen how to spend the next search budget:
 
@@ -46,18 +36,18 @@ Two further E051 observations sharpen how to spend the next search budget:
   This uses identical full input history and a stated experiment requirement;
   it does not merge different histories based on RAM equality or rule out
   experiments that deliberately use death.
-- **Keep original-attempt and post-death milestones distinct.** The transplant
+- **Keep pre-failure and post-failure milestones distinct.** The transplant
   reached a five-slot milestone after restarting near the first pipe, whereas
   the needed state was near castle creation. Report the event's location and
   whether a failure/area reset occurred earlier. For E051 the decisive objective
   is five occupied slots at the star allocation, followed by a measured ending;
   a five-slot count anywhere in the level is only a diagnostic.
 
-The next implementation order is bounded failure/event context, explicit
-attempt-context labels, then shared-prefix checkpoint scheduling where the
-existing continuation interface cannot express it. New timing searches still
-require source-supported mechanics and full continuation scoring. None of these
-proposed additions is represented as an implemented feature.
+V3 now labels events before, at and after the first observed failure along the
+original input/checkpoint lineage. It does not count exact attempts or infer
+area resets. More detailed reset labels and shared-prefix scheduling remain
+proposals where V2/V3 continuation checkpoints cannot express the required gate.
+New timing searches still require source-supported mechanics and full scoring.
 
 ## Already implemented and verified
 
@@ -163,19 +153,15 @@ mismatch blocks rejection based on the affected rule. Keep this checker narrow:
 the purpose is to avoid large invalid grids, not to delay cheap decisive pilots
 while building a second game implementation.
 
-## Priority 3 — Retain bounded context around events and first movement loss
+## Implemented event context; future diagnostic predicates
 
-**Expected benefit:** shorten diagnosis and make previous-frame predicates
-independently inspectable without full-horizon dumps or instruction hooks.
-Propose an optional event-context setting in a later version of the V2 contract:
-a small capped RAM ring buffer before an event and a fixed number of samples
-after it, within the already declared episode horizon. Overlaps share rows;
-snapshot counts/limits are derived before execution.
+Bounded rolling RAM context is implemented in V3 as described above. Existing
+first-match scoring and episode-local `first_failure` remain unchanged. Authors
+can select named milestones with previous-frame conditions; automatic contact
+classification or discovery of new diagnostic predicates is not implemented.
+A first speed reset can be a diagnostic without declaring the route unrecoverable.
 
-Keep first-match scoring and the existing engine/death `first_failure` unchanged.
-Add only predeclared diagnostic transitions, such as the first speed reset with
-collision-bit change in a specified contact window. Such a signal identifies a
-continuation problem, not an unrecoverable failure or automatic search expansion.
+Additional historical fixtures for future focused diagnostics:
 
 Acceptance fixtures:
 
@@ -188,8 +174,8 @@ Acceptance fixtures:
 - E045: preserve existing export hashes, event scores, controls and frame budgets.
   Context capture must not advance extra frames or change continuation boundaries.
 
-Test context assembly against existing traces first. Any subsequent runtime
-regression must be separately declared; this document authorizes no replay.
+E052 validates capture against existing traces and fixed new observations. Any
+additional runtime regression must still be separately declared.
 
 ## Boundaries and success measures
 

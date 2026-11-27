@@ -1,0 +1,13 @@
+run,episode_id,event_kind,event_id,frame,start_frame,end_frame,history_first_failure_frame,failure_phase
+failure-002,donor-four-one-inputs,first_failure,first_failure,4292,4284,4300,4292,at_first_observed_failure
+failure-002,donor-four-one-inputs,milestone,five_ordinary_slots,6285,6277,6293,4292,after_first_observed_failure
+children-001,baseline,milestone,checkpoint,16085,16077,16093,,before_first_observed_failure
+children-001,baseline,milestone,useful_ground,16133,16125,16141,,before_first_observed_failure
+children-001,baseline,milestone,correct_room,16354,16346,16362,,before_first_observed_failure
+children-001,hold-5,milestone,slot0_stomp,16069,16061,16077,,before_first_observed_failure
+children-001,hold-5,milestone,checkpoint,16085,16077,16093,,before_first_observed_failure
+children-001,hold-5,milestone,useful_ground,16086,16078,16094,,before_first_observed_failure
+children-001,hold-5--recovery--jump-16087-h6,milestone,useful_ground,16086,16085,16094,,before_first_observed_failure
+children-001,hold-5--recovery--jump-16087-h6,first_failure,first_failure,16089,16085,16097,16089,at_first_observed_failure
+children-001,hold-5--recovery--jump-16090-h6,milestone,useful_ground,16086,16085,16094,,before_first_observed_failure
+children-001,hold-5--recovery--jump-16090-h6,milestone,correct_room,16354,16346,16362,,before_first_observed_failure

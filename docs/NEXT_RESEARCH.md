@@ -22,11 +22,14 @@ state, not a missing-flag ending or timing improvement. A new survival/retention
 route and an affordable setup are still required; longer neutral waits alone
 repeat the observed failure.
 
-The requested [harness breakpoint review](HARNESS_REVIEW.md) now prioritizes
-automatic bounded failure context, clear original-attempt/post-death event
-labels, and evaluating shared input prefixes before their later variants.
-E051 provides concrete regression fixtures for each. The shared V2 runner and
-its historical evidence remain unchanged.
+The requested [harness breakpoint review](HARNESS_REVIEW.md) now has a verified
+implementation: [E052/V3](../experiments/E052-harness-event-context/README.md)
+adds bounded event context and first-observed-failure history. Six historical
+episodes preserve every input and score;159 snapshots retain12 event references.
+The E051 failed transfer now has an observed Spiny-contact window rather than an
+unexplained death time. Use a living, usable continuation checkpoint before
+expanding release variants. Exact attempt/reset counts and automatic shared-prefix
+scheduling remain proposed; V1/V2 and their evidence remain unchanged.
 
 [E050](../experiments/E050-eight-two-screen-edge/README.md) closes the ordinary
 8-2 screen-edge replacement within its stated scope. A loaded-star low wrap

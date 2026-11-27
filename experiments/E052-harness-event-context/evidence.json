@@ -1,0 +1,98 @@
+{
+  "kind": "historical observer regression; no new controller histories",
+  "new_input_histories": 0,
+  "definition_sha256": "24c3bb1dc52714d8519c8ce54f58909ea7d41d522e4ebb5b5f087af4a556b2b7",
+  "runs": {
+    "failure-002": {
+      "manifest_sha256": "2fdc2a1b73e12e0d6706da07b6db45c7d49dc81cb6f4e4026e8bd125d9310a68",
+      "counters": {
+        "episodes": 2,
+        "control_replays": 1,
+        "emulated_frames": 11238,
+        "comparison_frames": 2419,
+        "context_snapshots": 34,
+        "context_events": 2
+      },
+      "historical_ram_pairs": 825,
+      "historical_field_values": 2851,
+      "candidate_sha256": {
+        "baseline.fm2": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "donor-four-one-inputs.fm2": "5d575fd59bf7ecac45700c6eb32947912689d563ded445fbb67381188e10e4f6"
+      },
+      "outputs_sha256": {
+        "runner.log": "e231da9d075b0e0bbe3064508c7f700b7d168aeeaa21f3d07930bd7ed9382c70",
+        "context.csv": "6bfa243b3322ccdd02356bcc2d19a914c677a470b54a57d4e643224d890adf0e",
+        "complete.txt": "d06f8c81a5f17a1d9e80e1a52a7f0e9b156991d81d28aba5891390040335331b",
+        "trace.csv": "38bd1610a6c1e9ead577a7d1a28d665a69df118f8ab535e43c7d639fa5bd6cd6",
+        "context-events.csv": "89972f518c3f45e541bde984e75bd91bb484a39b658e8991531e02c152077ce2",
+        "milestones-raw.csv": "6be918863892524e2d379d18dcc451bc0af983a4ddac03c291459e52f6fe77ed",
+        "episodes.csv": "fd4f5178856037b10a3ba249df3961351bb8e404437faf321318617855441909",
+        "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+        "job.lua": "b09b32ee8c8844438ef1af2e529666265da7b5caddce8ddc29dbc5e7613429ee",
+        "milestones.csv": "a1237cf9ce4cc75d1ff49b382dabe8551c4e48c6cff4b12dad530014379bf06b"
+      }
+    },
+    "children-001": {
+      "manifest_sha256": "d21b3bb688c1146669c9ceab275d8d52e0dfb572ca620fc896ba634557454a03",
+      "counters": {
+        "episodes": 4,
+        "control_replays": 3,
+        "emulated_frames": 18626,
+        "comparison_frames": 1054,
+        "context_snapshots": 125,
+        "context_events": 10
+      },
+      "historical_ram_pairs": 39,
+      "historical_field_values": 1107,
+      "candidate_sha256": {
+        "baseline.fm2": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "hold-5.fm2": "a926a2d945e45865c9a21b77a3f1bbae2264c98d866dc644a48e902cd40421c8",
+        "hold-5--recovery--jump-16087-h6.fm2": "4cb5d570e79cf64f0eee4065f1c0259c36fd6d624bef8740189bae9e30fb3861",
+        "hold-5--recovery--jump-16090-h6.fm2": "0b5ed75e1ef7592c3955883f1b06d2487a736ddc9fe693de20d264da10ffc538"
+      },
+      "outputs_sha256": {
+        "runner.log": "674f3091a99cc2a6d0b66d71d8cd3b09645286443c94e84f3554f38bb76f632e",
+        "context.csv": "697fdcd44378f827d2704d24b29b32fe714a8b1f6cc3b45a7aada55c5fadb7a1",
+        "complete.txt": "02d68ad3226e0b03c48ac945b9da324dfe4e30637e53f8cc8cb00c98c4da1641",
+        "trace.csv": "30aea59db752111876481e5b0052d03dbb94886dd7bb386d641587bf8967cac3",
+        "context-events.csv": "b6e31a3b325e792faf94eef482a19eaa74892869b99af7164de7844d5209d9fa",
+        "milestones-raw.csv": "955532b233a632a60cd8c01edcd13cd5ad4297278e0af1a152ec84c6eddc5605",
+        "episodes.csv": "f5d2a1a7b833f4a861d4b2847a1cf232dd2993545c171774dac7a9e7b52cd756",
+        "families.csv": "2ddd00a00a80cec4f6238a1e375d606f83922a5664e80c2433fe7ac16d3f9d28",
+        "job.lua": "cc728b730ea5bef5f3b43fa50d679e2dedbfcb856132d49e6f10063d934250a5",
+        "milestones.csv": "d8ed9ec21fa93d3c71fc98b911fb62b8fabf991e34ec53b1c659b9f8ba88132f"
+      }
+    }
+  },
+  "source_sha256": {
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164",
+    "external/smb1-disassembly/src/defs.asm": "06c93238854f642036aca200be8d2ca4c7521cb4c858dbb0379023bd29876b29"
+  },
+  "totals": {
+    "episodes": 6,
+    "control_replays": 4,
+    "emulated_frames": 29864,
+    "comparison_frames": 3473,
+    "context_snapshots": 159,
+    "context_events": 12,
+    "historical_ram_pairs": 864,
+    "historical_field_values": 3958
+  },
+  "distinct_complete_movies": 5,
+  "preflight_failure": {
+    "manifest_sha256": "887ffe00cb7ce1e27818467d76ee37809a262bd0fcfe6c8a1abba3a12a601503",
+    "emulator_launched": false,
+    "emulated_frames": 0
+  },
+  "diagnosis": {
+    "failure_frame": 4292,
+    "first_saved_geometric_overlap": 4291,
+    "failure_counter": 220,
+    "enemy_slot": 2,
+    "enemy_id": 18,
+    "late_five_slot_frame": 6285,
+    "late_five_slot_x": 369,
+    "limit": "Full end-of-frame RAM plus verified source support Spiny contact on the next even collision update; no instruction hook was run."
+  }
+}
