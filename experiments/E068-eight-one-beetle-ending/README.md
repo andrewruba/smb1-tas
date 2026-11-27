@@ -29,7 +29,8 @@ covers the full-run endpoint.
 
 One unchanged donor replay from power-on in pinned FCEUX 2.8.0, original PPU,
 NTSC and the verified PRG0 ROM. Stop on 21,440 completed frames with a
-180-second wall limit. Retain 8-1 through 28 updates after 8-2 becomes playable. Record post-frame RAM from 14942 through 21440; read-only
+180-second wall limit. Retain 8-1 through 28 updates after 8-2 becomes playable.
+Record post-frame RAM from 14942 through 21440; read-only
 instruction observations are confined to active 8-1, at stomp, grounding,
 collision correction and first flag attachment address sites. Track all six
 ordinary object slots; compare overlapping snapshots with E064 at
@@ -51,3 +52,63 @@ Keep raw RAM, copied FM2 and replay logs under ignored `local/experiments/E068/`
 The source and byte checks are pinned in `definition.json`. Reconstruct compact
 results separately from the retained observation. No verified timing gain
 exists at definition time.
+
+## Original-start result
+
+Pinned FCEUX finished 21,440 updates and retained 6,499 full post-frame RAM
+snapshots and 7,748 read-only instruction observations. All 248 overlapping
+RAM snapshots match the earlier E064 and E065 replays byte for byte. The donor
+is Fire Mario. There were zero changed histories.
+
+The last Beetle starts in slot 1 at X4528/Y184 on 17197. The same continuously
+active slot turns right, falls to Y195 at the floor edge and is stomped at
+X4637 on 17546. At Y195, adding 62 wraps to 1, so `SubtEnemyYPos` sends it past
+the background collision checks. It later revives and continues at 0.5px per
+update while staying at Y195. On 18934 a second stomp near X5171 lets Mario
+contact the adjacent floor edge, and he settles at Y192/X5185 on 18948. The
+Beetle passes both late pipes at Y195 and crosses the gaps in the broken stair
+without changing Y. After jumping out of the floor and crossing the stairs,
+Mario stomps the Beetle at X5949 on 20806. From X5961.9375/Y173, the −4
+vertical-speed write gives Y165 two updates later. The flag grab is 18 updates
+after the bounce, at pre-attachment X6006.9375/Y158 with positive Y speed.
+The low contact routes into engine 4, then spends 62 frames before engine 5.
+
+| Measured elapsed segment | Donor | R000 | Donor change |
+| --- | ---: | ---: | ---: |
+| 8-1 control → first flag attachment | 5,881 | 2,411 | +3,470 |
+| Flag attachment → castle countdown | 160 | 126 | +34 |
+| Castle countdown → clock finished | 56 | 201 | −145 |
+| Clock finished → six-interval timer | 32 | 32 | 0 |
+| Six-interval timer → next-level load | 180 | 110 | +70 |
+| Next-level load → playable 8-2 | 160 | 166 | −6 |
+| **Playable 8-1 → playable 8-2** | **6,469** | **3,046** | **+3,423** |
+
+The donor freezes clock 055 and takes the no-fireworks path (counter $FF).
+The six-interval timer reaches zero at 21182. Ending music clears at 21251
+and permits the next load, 69 updates after the timer is ready. The shorter
+clock conversion accounts for the donor's 47-frame post-flag advantage.
+At the observed
+bounce velocity and gravity, an exact two-update rising Y165 transfer to the
+same left-side shaft would need Mario at X6006 rather than X5966.9375, an
+additional 39.0625px at contact. The observed descending attachment does not
+supply the early castle trigger proposed in E017.
+
+## Transfer limits
+
+At the measured R000 spawn on 9669, grant the Beetle an immediate rightward
+turn and uninterrupted 0.5px/update. The walk from X4528 to the observed
+final-bounce X5949 still takes 2,842 updates, putting the earliest arrival
+at 12511, 2,167 frames after R000's flag and before charging Mario's bounce.
+
+A single continuous rightward shell kick from the observed shallow-contact
+X4637 also lacks a late recontact. Grant Mario the same initial X and
+continuous speed 2.5px/update, and grant the shell intact retention at
+3px/update through every obstacle. When the shell first reaches or passes
+X5949 after 438 updates, it is at least 219px ahead, outside stomp range.
+This bound assumes no shell stop, speed change or extra displacement.
+The measured floor-bypass mechanism leaves open a distinct late actor source
+or fast transport with a later recontact. No section or full-run gain was
+verified.
+
+Run `python3 experiments/E068-eight-one-beetle-ending/analyze.py` to check
+[the compact evidence](evidence.json) against the retained local replay.

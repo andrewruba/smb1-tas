@@ -1,0 +1,264 @@
+{
+  "definition_commit": "ebabc537073a00305ec7f6504dcae28011f916b5",
+  "verification": {
+    "completed_frames": 21440,
+    "trace_rows": 6499,
+    "hook_rows": 7748,
+    "full_ram_overlaps": {
+      "local/experiments/E064/donor-001/trace.csv": 59,
+      "local/experiments/E065/official-001/trace.csv": 189
+    }
+  },
+  "replay_output_sha256": {
+    "contacts.csv": "251848e129fee0c2a1c123c8ea1d5f13eaca8a0ffbb5ff0b4a6a8c2c0ae127fa",
+    "run.log": "2d3486ff5f3a8290779a273b04edacf62d046c9093fe6f797c40804ebac0f359",
+    "complete.txt": "9b0160dc211630e6a6e9f8a91c7d9115d5bc379122399f7c8840c43b539c2c82",
+    "trace.csv": "26bafe6c01b0aa8b94bf8d292c73eff61b87bfa0c9b8948d0543ee1ea8791c7b",
+    "movie.fm2": "6af3ac15b09ac6117d5e1517cb5c8a5c9721104a0941acaccd2212837ecda3be"
+  },
+  "donor": {
+    "8-1 control": 14943,
+    "flag": 20824,
+    "castle countdown": 20984,
+    "clock finished": 21040,
+    "six-interval timer": 21072,
+    "next-level load": 21252,
+    "8-2 control": 21412
+  },
+  "r000": {
+    "8-1 control": 7933,
+    "flag": 10344,
+    "castle countdown": 10470,
+    "clock finished": 10671,
+    "six-interval timer": 10703,
+    "next-level load": 10813,
+    "8-2 control": 10979
+  },
+  "elapsed_8-1_to_8-2_deficit": 3423,
+  "stages_donor": {
+    "8-1 control to flag": 5881,
+    "flag to castle countdown": 160,
+    "castle countdown to clock finished": 56,
+    "clock finished to six-interval timer": 32,
+    "six-interval timer to next-level load": 180,
+    "next-level load to 8-2 control": 160
+  },
+  "stages_r000": {
+    "8-1 control to flag": 2411,
+    "flag to castle countdown": 126,
+    "castle countdown to clock finished": 201,
+    "clock finished to six-interval timer": 32,
+    "six-interval timer to next-level load": 110,
+    "next-level load to 8-2 control": 166
+  },
+  "donor_postflag_delta": -47,
+  "donor_ending_gates": {
+    "fireworks_raw_at_countdown": 255,
+    "end_music_started": 20927,
+    "end_music_buffer_cleared": 21251,
+    "six_interval_timer_expired": 21182,
+    "extra_wait_after_timer_expired": 69
+  },
+  "donor_flag": {
+    "before": {
+      "x": 6006.9375,
+      "y": 158,
+      "y_page": 1,
+      "mode": 8,
+      "pose": 2,
+      "speed": 40,
+      "vertical_speed": 2,
+      "clock": 55,
+      "interval": 0,
+      "star_task": 0,
+      "fireworks_raw": 0
+    },
+    "after": {
+      "x": 6009.9375,
+      "y": 158,
+      "y_page": 1,
+      "mode": 4,
+      "pose": 3,
+      "speed": 0,
+      "vertical_speed": 2,
+      "clock": 55,
+      "interval": 0,
+      "star_task": 0,
+      "fireworks_raw": 0
+    },
+    "frame_engine5": 20886,
+    "frames_to_engine5": 62
+  },
+  "beetle_spawn_donor": {
+    "frame": 17197,
+    "slot": 1,
+    "id": 2,
+    "active": 1,
+    "x": 4528.0,
+    "y": 184,
+    "state": 0,
+    "speed": -8,
+    "direction": 2
+  },
+  "beetle_contacts_donor": [
+    {
+      "frame": 17546,
+      "before": {
+        "x": 4649.9375,
+        "y": 173,
+        "y_page": 1,
+        "mode": 8,
+        "pose": 1,
+        "speed": 39,
+        "vertical_speed": 4,
+        "clock": 192,
+        "interval": 2,
+        "star_task": 0,
+        "fireworks_raw": 0
+      },
+      "after": {
+        "x": 4649.9375,
+        "y": 173,
+        "y_page": 1,
+        "mode": 8,
+        "pose": 1,
+        "speed": 39,
+        "vertical_speed": -4,
+        "clock": 192,
+        "interval": 2,
+        "star_task": 0,
+        "fireworks_raw": 0
+      },
+      "enemy_before": {
+        "slot": 1,
+        "id": 2,
+        "active": 1,
+        "x": 4637.0,
+        "y": 195,
+        "state": 1,
+        "speed": 8,
+        "direction": 1
+      },
+      "enemy_after": {
+        "slot": 1,
+        "id": 2,
+        "active": 1,
+        "x": 4637.0,
+        "y": 195,
+        "state": 4,
+        "speed": 8,
+        "direction": 1
+      }
+    },
+    {
+      "frame": 18934,
+      "before": {
+        "x": 5161.375,
+        "y": 197,
+        "y_page": 1,
+        "mode": 8,
+        "pose": 1,
+        "speed": 38,
+        "vertical_speed": 4,
+        "clock": 134,
+        "interval": 0,
+        "star_task": 0,
+        "fireworks_raw": 0
+      },
+      "after": {
+        "x": 5161.375,
+        "y": 197,
+        "y_page": 1,
+        "mode": 8,
+        "pose": 1,
+        "speed": 38,
+        "vertical_speed": -4,
+        "clock": 134,
+        "interval": 0,
+        "star_task": 0,
+        "fireworks_raw": 0
+      },
+      "enemy_before": {
+        "slot": 1,
+        "id": 2,
+        "active": 1,
+        "x": 5171.5,
+        "y": 195,
+        "state": 0,
+        "speed": 8,
+        "direction": 1
+      },
+      "enemy_after": {
+        "slot": 1,
+        "id": 2,
+        "active": 1,
+        "x": 5171.5,
+        "y": 195,
+        "state": 4,
+        "speed": 8,
+        "direction": 1
+      }
+    },
+    {
+      "frame": 20806,
+      "before": {
+        "x": 5961.9375,
+        "y": 173,
+        "y_page": 1,
+        "mode": 8,
+        "pose": 2,
+        "speed": 40,
+        "vertical_speed": 4,
+        "clock": 56,
+        "interval": 18,
+        "star_task": 0,
+        "fireworks_raw": 0
+      },
+      "after": {
+        "x": 5961.9375,
+        "y": 173,
+        "y_page": 1,
+        "mode": 8,
+        "pose": 2,
+        "speed": 40,
+        "vertical_speed": -4,
+        "clock": 56,
+        "interval": 18,
+        "star_task": 0,
+        "fireworks_raw": 0
+      },
+      "enemy_before": {
+        "slot": 1,
+        "id": 2,
+        "active": 1,
+        "x": 5949.0,
+        "y": 195,
+        "state": 0,
+        "speed": 8,
+        "direction": 1
+      },
+      "enemy_after": {
+        "slot": 1,
+        "id": 2,
+        "active": 1,
+        "x": 5949.0,
+        "y": 195,
+        "state": 4,
+        "speed": 8,
+        "direction": 1
+      }
+    }
+  ],
+  "walking_bound": {
+    "spawn_r000": 9669,
+    "target_x": 5949.0,
+    "minimum_updates": 2842,
+    "target_at_earliest": 12511,
+    "late_vs_r000_flag_even_before_bounce": 2167
+  },
+  "single_right_kick_relaxation": {
+    "start_enemy_x": 4637.0,
+    "min_update_count": 438,
+    "min_separation_at_target_with_equal_start_x": 219.0
+  }
+}
