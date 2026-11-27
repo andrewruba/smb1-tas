@@ -1,0 +1,75 @@
+{
+  "id": "E056",
+  "arm": "retreat-survival",
+  "kind": "One fixed controller-only survival and turnover fixture; no timing candidate",
+  "source": {
+    "path": "experiments/E043-screen-edge-ending/source/mars608-happylee-10180S.fm2",
+    "sha256": "5c0e6031e36509fc0638dfd0ff440162459a49a742441e3cdb9f02f602c3b59a",
+    "input_rows": 24429,
+    "attribution": "Canonical walkathon donor by Mars608 and HappyLee, TASVideos10180S /6972M. Local diagnostic only; not a speed improvement or publication claim.",
+    "provenance": "experiments/E043-screen-edge-ending/source/provenance.json"
+  },
+  "hypothesis": "Left-only7670\u20137717 walks down the stairs away from the known landing Spiny, while camera3188 initially remains fixed. Neutral continuation to7900 measures survival and actual enemy turnover. Existing left-moving slot3 cannot simply catch up to the castle; any transfer requires fresh measured inventory. No departure or ending payoff is assumed.",
+  "bounds": {
+    "waits": [
+      512
+    ],
+    "insert_after": 7469,
+    "left_only_frames": [
+      7670,
+      7717
+    ],
+    "frames_each": 7900,
+    "replays": 1,
+    "completed_frames_total": 7900,
+    "trace_windows": [
+      [
+        1,
+        32
+      ],
+      [
+        7300,
+        7900
+      ]
+    ],
+    "snapshots_each": 633,
+    "snapshots_total": 633,
+    "changed_input_histories": 1,
+    "prefix_comparison_end": 7669,
+    "prefix_comparison_snapshots_each": 402,
+    "historical_full_ram_pairs_total": 402,
+    "timeout_seconds": 180,
+    "extra_yields_each": 8,
+    "bootstrap_after_callbacks_each": 2
+  },
+  "movies": [
+    {
+      "wait": 512,
+      "input_rows": 24941,
+      "sha256": "2701bab35a6207cbbd85af5c9e6e1f3adc6dfadcebe26f84a9b78fda46677f6c",
+      "resume_original_row7470_at": 7982
+    }
+  ],
+  "references": {
+    "512": {
+      "old_wait": 512,
+      "run": "local/experiments/E051/donor-wait512-001/run.json",
+      "start": "local/experiments/E051/donor-wait512-001/start.json",
+      "trace": "local/experiments/E051/donor-wait512-001/trace.csv"
+    }
+  },
+  "runtime": {
+    "binary": "/opt/homebrew/Cellar/fceux/2.8.0/libexec/fceux",
+    "binary_sha256": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+    "rom": "roms/Super Mario Bros. (Japan, USA).nes",
+    "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "settings": {
+      "SDL.PAL": 0,
+      "SDL.NewPPU": 0
+    },
+    "callback_basis": "experiments/E048-tied-entry-phase/observer-v2/observe.lua"
+  },
+  "input_policy": "Preserve complete donor header and rows; insert512rows after7469, neutral except Left-only7670\u20137717. All commands0 and disconnectedP2 preserved. Original suffix resumes7982 beyond this7900 horizon. No A/B, feedback, reset or state writes.",
+  "measurement_policy": "Original-start pinnedFCEUX, read-only fullRAM fixedwindows and callback-owned actualframes. Compare402 sampled prefixsnapshots through7669 to completedE051wait512. Distinguish original-life events from all later failure/restart states. Report actual living inventory and enemy changes, not merely countanywhere.",
+  "launch_policy": "Root commits and serially launches one defined movie from clean tree. No retry or adaptive continuation allocated. Existing completedwait512 is historicalcontrol. Record death and continue fixedhorizon; runtime/controlfailure stops. A further continuation requires a separately committed definition from observed usable state."
+}
