@@ -105,3 +105,30 @@ for seed in facing correction; do
   python3 experiments/E122-four-two-facing-clip-exit/carry.py "$seed"
 done
 ```
+
+## Earlier source pipe from the leading approach
+
+The [leading approach](candidates/leading-approach.fm2) uses
+the immediate acceleration exit, Left+B on 6816, four
+Right+B+A updates, and copies E117 two updates earlier.
+Pinned FCEUX confirms X1334.875/Y128 on 7152 at raw 40,
+force 24, camera 1202 and destination 47/0. This is 2.75
+pixels ahead of E121's grounded entry with the same integer
+separation of 132 pixels. The extra correction exit reached
+X1333.1875 with 133 pixels of separation in the native carry.
+
+From the pinned leading approach, enumerate stock directional
+and B masks without jumping through 7161. Reuse the ground
+movement model and the integer camera movement rule from E121.
+While Mario stays on the floor and the camera follows his
+integer X, the entry needs X1348–1356, zero integer scroll on
+Down, and camera at most 1216. Down only passes the filter
+with neither horizontal direction held. The model is bounded
+to 150,000 distinct states per frame and five million transitions.
+Replay up to 24 distinct modeled entry states per frame through
+7242 in the native harness. Confirm any early warp-room control
+from power-on in pinned FCEUX.
+
+```sh
+python3 experiments/E122-four-two-facing-clip-exit/pipe.py
+```
