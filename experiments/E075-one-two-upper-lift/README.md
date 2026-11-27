@@ -189,3 +189,39 @@ python3 scripts/try_inputs_v3.py --config local/experiments/E075/generated/seam.
   --movie experiments/E075-one-two-upper-lift/candidates/upper-runoff.fm2 \
   --out local/experiments/E075/seam-001
 ```
+
+The seam test completed all 649 logical episodes and its restored control.
+There were 498 grounded Y64 events and no X2688 crossing. One selected contact
+reaches X2676.4375/Y64 on 3571, seven frames earlier than R000 first grounds at
+that height. It is 4.875 pixels farther left than R000's later first support.
+The next neutral update after one Left+Right pulse brings Mario back outside
+the wall. The earlier landing by itself provides too little overlap to begin
+the existing rebound sequence.
+
+## One rebound from a near-apex wall contact
+
+The measured early landing loses the invalid-foot ejections before it can
+move Mario far enough inside the wall. The prior direct jump grid also has
+alternate arcs at Y53–57 near the apex during first contact. Use that height
+and the measured three-frame Left+B shift from 3563 to get both probes inside
+together, then preserve R000's left-facing ejection on 3572. The wrong-height
+foot branch can now move Mario farther into the wall before grounding. Enough
+inward travel could let one short rebound replace R000's two.
+
+For twelve fixed new jump holds from the direct grid, use the same run-off
+prefix through 3540 and exactly Left+B on 3563–3565. Hold A as scheduled on
+the jump, including any overlap with those Left+B rows. Preserve neither A
+nor B on the single Left+Right row 3572. For each seed, use one A-only
+rebound on 3577–3582, followed 3, 4, or 5 frames later by four Left+Right
+updates and then Right+B. Intermediate rows from 3573 are neutral. Evaluate
+216 histories and two controls through 3635, with at most 24,250 native
+updates. Score grounded Y64, accepted rebound, exit crossing and surviving
+camera separation. A qualifying continuation needs an actual pipe and
+playable 4-1 measurement.
+
+```sh
+python3 experiments/E075-one-two-upper-lift/rebound.py
+python3 scripts/try_inputs_v3.py --config local/experiments/E075/generated/rebound.json \
+  --movie experiments/E075-one-two-upper-lift/candidates/upper-runoff.fm2 \
+  --out local/experiments/E075/rebound-001
+```
