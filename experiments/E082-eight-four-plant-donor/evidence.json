@@ -1,0 +1,353 @@
+{
+  "movie_sha256": {
+    "r000": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+    "asumeh": "c48ed443117a484fb065fa450a5a2a8b247c28f6558560d51a20dc72b8e9abb3"
+  },
+  "output_sha256": {
+    "r000": {
+      "trace.csv": "d55d8691bd4b00640b28968b0f7d63652d4aee0797c3d27cd2f9054c6efd963a",
+      "events.csv": "86d727942950397af545a665fd9b5f22ac2b6e77334eae021ab7c06554d0c7d3"
+    },
+    "asumeh": {
+      "trace.csv": "736fa9b1a39103ba2eafeb93993c94745cbb95aa5d2108002cbe028de74f8d7c",
+      "events.csv": "ad0b6cfb3a139a7e1f402527fec597d0c682627638498d22d278afb63ca3d868"
+    }
+  },
+  "observations": {
+    "r000": {
+      "first_ready": 15223,
+      "second_ready": 15917,
+      "second_pipe": 16184,
+      "fish_ready": 16354,
+      "water_ready": 16719
+    },
+    "asumeh": {
+      "first_ready": 15391,
+      "second_ready": 16085,
+      "second_pipe": 16352,
+      "fish_ready": 16522,
+      "water_ready": 16887
+    }
+  },
+  "donor_offset": 168,
+  "second_ready_to_pipe_frames": 267,
+  "second_ready_to_fish_frames": 437,
+  "differing_controller_rows_aligned_to_r000": [
+    15962,
+    15972,
+    15973,
+    15974,
+    15975,
+    15976,
+    15977,
+    15978,
+    16026,
+    16027,
+    16036,
+    16037,
+    16038,
+    16039,
+    16072,
+    16073,
+    16074,
+    16075,
+    16076,
+    16101,
+    16102,
+    16103,
+    16104,
+    16105,
+    16106,
+    16107,
+    16108,
+    16115,
+    16132,
+    16133,
+    16146,
+    16147,
+    16148,
+    16149,
+    16156,
+    16157,
+    16159,
+    16182,
+    16183
+  ],
+  "matching_enemy_ram_frames": 550,
+  "enemy_ram_fields": [
+    "flag0",
+    "id0",
+    "state0",
+    "page0",
+    "x0",
+    "y0",
+    "y_high0",
+    "y_speed0",
+    "flag1",
+    "id1",
+    "state1",
+    "page1",
+    "x1",
+    "y1",
+    "y_high1",
+    "y_speed1",
+    "flag2",
+    "id2",
+    "state2",
+    "page2",
+    "x2",
+    "y2",
+    "y_high2",
+    "y_speed2",
+    "flag3",
+    "id3",
+    "state3",
+    "page3",
+    "x3",
+    "y3",
+    "y_high3",
+    "y_speed3",
+    "flag4",
+    "id4",
+    "state4",
+    "page4",
+    "x4",
+    "y4",
+    "y_high4",
+    "y_speed4",
+    "flag5",
+    "id5",
+    "state5",
+    "page5",
+    "x5",
+    "y5",
+    "y_high5",
+    "y_speed5"
+  ],
+  "matching_second_room_events": [
+    {
+      "relative_frame": -112,
+      "site": "pipe_slot_return",
+      "slot": 0,
+      "carry": 0,
+      "plant_x": 1848,
+      "normal_slots": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "relative_frame": -112,
+      "site": "plant_init",
+      "slot": 0,
+      "carry": 0,
+      "plant_x": 1848,
+      "plant_y": 176,
+      "camera_x": 1792
+    },
+    {
+      "relative_frame": -108,
+      "site": "pipe_slot_return",
+      "slot": 1,
+      "carry": 0,
+      "plant_x": 1960,
+      "normal_slots": [
+        [
+          1,
+          13,
+          1848
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "relative_frame": -108,
+      "site": "plant_init",
+      "slot": 1,
+      "carry": 0,
+      "plant_x": 1960,
+      "plant_y": 160,
+      "camera_x": 1792
+    },
+    {
+      "relative_frame": -103,
+      "site": "pipe_slot_return",
+      "slot": 2,
+      "carry": 0,
+      "plant_x": 2120,
+      "normal_slots": [
+        [
+          1,
+          13,
+          1848
+        ],
+        [
+          1,
+          13,
+          1960
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "relative_frame": -103,
+      "site": "plant_init",
+      "slot": 2,
+      "carry": 0,
+      "plant_x": 2120,
+      "plant_y": 176,
+      "camera_x": 1792
+    },
+    {
+      "relative_frame": 69,
+      "site": "plant_erase",
+      "slot": 0,
+      "carry": 0,
+      "plant_x": 1848,
+      "plant_y": 156,
+      "camera_x": 1866
+    },
+    {
+      "relative_frame": 91,
+      "site": "pipe_slot_return",
+      "slot": 5,
+      "carry": 1,
+      "plant_x": 2280,
+      "normal_slots": [
+        [
+          1,
+          14,
+          2224
+        ],
+        [
+          1,
+          13,
+          1960
+        ],
+        [
+          1,
+          13,
+          2120
+        ],
+        [
+          1,
+          2,
+          1989
+        ],
+        [
+          1,
+          2,
+          2021
+        ]
+      ]
+    },
+    {
+      "relative_frame": 114,
+      "site": "plant_erase",
+      "slot": 1,
+      "carry": 0,
+      "plant_x": 1960,
+      "plant_y": 160,
+      "camera_x": 1979
+    },
+    {
+      "relative_frame": 155,
+      "site": "pipe_slot_return",
+      "slot": 5,
+      "carry": 1,
+      "plant_x": 2440,
+      "normal_slots": [
+        [
+          1,
+          14,
+          2192
+        ],
+        [
+          1,
+          14,
+          2236
+        ],
+        [
+          1,
+          13,
+          2120
+        ],
+        [
+          1,
+          2,
+          2021
+        ],
+        [
+          1,
+          2,
+          2021
+        ]
+      ]
+    },
+    {
+      "relative_frame": 178,
+      "site": "plant_erase",
+      "slot": 2,
+      "carry": 0,
+      "plant_x": 2120,
+      "plant_y": 175,
+      "camera_x": 2139
+    }
+  ]
+}
