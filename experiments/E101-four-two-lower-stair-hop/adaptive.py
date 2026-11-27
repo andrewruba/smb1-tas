@@ -26,7 +26,9 @@ ACTIONS = sorted(sum(parts) for parts in product((0, 128), (0, 64), (0, 2), (0, 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("seed", choices=SEEDS)
-    seed = parser.parse_args().seed
+    parser.add_argument("--attempt", type=int, default=1)
+    args = parser.parse_args()
+    seed = args.seed
     branch, movie, expected = SEEDS[seed]
     assert digest(movie) == expected
     tools = runpy.run_path(str(ROOT / "experiments/E037-startup-input-beam/search.py"))
@@ -39,11 +41,11 @@ def main():
     assert digest(rom) == harness.ROM_SHA256 == toolchain["baseline"]["rom_file_sha256"]
     assert digest(runner) == "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71"
     worker = ROOT / "experiments/E099-one-two-wall-contact-search/search.lua"
-    out = OUT / f"adaptive-{seed}-001"
+    out = OUT / f"adaptive-{seed}-{args.attempt:03d}"
     out.mkdir(parents=True)
     limit = (END - branch) * WIDTH * len(ACTIONS)
     job = dict(rom=str(rom), out=str(out), inputs=inputs, branch=branch, last=END,
-               tail=END, width=WIDTH, actions=ACTIONS, expansion_limit=limit, target_chamber=True)
+               tail=END, width=WIDTH, actions=ACTIONS, expansion_limit=limit, target_chamber=1)
     job_path = out / "job.lua"
     job_path.write_text("return " + harness.lua_value(job) + "\n")
     source = harness.git_provenance()

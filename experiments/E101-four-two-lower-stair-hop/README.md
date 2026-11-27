@@ -104,6 +104,10 @@ Keep the best Y48 support and deepest low position on each update.
 The two ceilings are 117,504 and 55,296 expansions.
 
 ```sh
-python3 experiments/E101-four-two-lower-stair-hop/adaptive.py early
-python3 experiments/E101-four-two-lower-stair-hop/adaptive.py cached
+python3 experiments/E101-four-two-lower-stair-hop/adaptive.py early --attempt 2
+python3 experiments/E101-four-two-lower-stair-hop/adaptive.py cached --attempt 2
 ```
+
+The first attempts stopped before emulation because the job serializer
+does not accept a Boolean. The retry uses the same finite definition
+with an integer mode flag.
