@@ -142,6 +142,7 @@ R000 is the published reference. Later entries are locally verified project best
 | [E123: Build speed on the 4-2 warp-room floor](experiments/E123-warp-room-ground-start/README.md) | partial_gain | R000 | A shorter gap hop reaches raised warp-room footing two updates earlier in pinned FCEUX. The tested continuation still enters the World 8 pipe on 7711 and starts 8-1 on 7933. |
 | [E124: Recover from the earlier shallow 4-2 clip](experiments/E124-four-two-shallow-clip-recovery/README.md) | partial_gain | R000 | Pinned FCEUX verifies the shallow 6790 clip floor and 123-pixel separation after its exit. The intermediate heights stay on the shallow side and the tested exits fall short of the ordinary earlier pipe approach. |
 | [E125: Test the intervening 8-4 staircase launches](experiments/E125-eight-four-stair-departure/README.md) | partial_gain | R000 | Pinned FCEUX verifies the middle stair catch at X60.9375. Across 840 changed movies and 23.47 million transitions in the broader staircase model, no opening from this entrance meets the earlier first-pipe gate. |
+| [E126: Change direction on the last 4-2 clip landing](experiments/E126-four-two-landing-direction/README.md) | active | R000 | Tests whether a Right input on or before the deep clip landing prepares moving direction for an earlier jump while retaining enough camera separation. |
 
 See [the workflow](docs/WORKFLOW.md) for experiment setup, promotion, and commit conventions.
 Regenerate with `python3 scripts/update_progress.py`; verify with `python3 scripts/update_progress.py --check`.
