@@ -1,0 +1,51 @@
+{
+  "kind": "two controller-only acquisition diagnostics; no verified timing gain",
+  "manifest_sha256": "c3d6de47f8cd376d3917031daab66c5ffe09617e6272244a7bc4889737e1eda0",
+  "definition_sha256": "656a54b8141b21aa04a44a095efe78dbb0e5565a376cbcac67522c2ce17ff449",
+  "counters": {
+    "episodes": 3,
+    "control_replays": 1,
+    "emulated_frames": 12087,
+    "comparison_frames": 119,
+    "context_snapshots": 80,
+    "context_events": 5
+  },
+  "outputs_sha256": {
+    "runner.log": "c366d626933d0bb2d53dfa683e0f8b2b80fc73f6609e005c9e2c830d99ec6db5",
+    "context.csv": "915b20c5d7d8df6da6a30420a1d55213cfdd744a68a3ff008b0318175866fbc1",
+    "complete.txt": "60d32d1da6d8f589e98e018ca775fb9a3fd2d91cde8dc0cf76651831bbb96564",
+    "trace.csv": "3ff02f8e765b0cff09909065c2c0b6fa2c61e12370abbc23ba244b72a982ba04",
+    "context-events.csv": "fd28f24fe64bdd98dac93daaf7682d80093429477e52115ea37e0d03215ef7c6",
+    "milestones-raw.csv": "73e6bf962662c2cd6691017be4204f0f358fd51a545065cdb3e34fffeb2166c8",
+    "episodes.csv": "4790e47230be412adf8778b633bef73fbf85332a48f8571e24b0bd1756095d7a",
+    "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+    "job.lua": "ec58e9f6d4cb7fe5eadfa7eb109e448083f68d1d697ffdc9ea419a6494b9d0cd",
+    "milestones.csv": "47b84f3fc1e85d383597f56108b9cb28f5862948dadac949ba03e2e1369c6358"
+  },
+  "candidate_sha256": {
+    "baseline.fm2": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+    "catch-11636.fm2": "16a80df3f03f26eaffff14d46c77c31a3fdc903fd40acfc6ba54467fcddd9a5b",
+    "catch-11637.fm2": "bfa0fde47cf90f5831c75fc0a9782cafd732e13f882cf2d4b979ce4323a63c5b"
+  },
+  "historical_baseline_field_comparisons": 1608,
+  "events": {
+    "baseline": {
+      "mushroom_collectible": 11639
+    },
+    "catch-11636": {
+      "mushroom_collectible": 11639,
+      "growth_started": 11651,
+      "powered_control": 11710
+    },
+    "catch-11637": {
+      "mushroom_collectible": 11639
+    }
+  },
+  "primary_end_x_256": 411856,
+  "baseline_end_x_256": 480144,
+  "gap_256": 68288,
+  "growth_cleanup_frame": 11710,
+  "first_normal_control_update": 11711,
+  "previous_ab_at_cleanup": 128,
+  "limitation": "Setup-only native observation. No input changes after horizon; no complete continuation, FCEUX replay or timing gain claimed."
+}

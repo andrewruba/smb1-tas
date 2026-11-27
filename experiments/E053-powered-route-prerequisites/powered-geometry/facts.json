@@ -1,0 +1,702 @@
+{
+  "kind": "source and retained-state audit; zero emulation/new input histories",
+  "pins": {
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164",
+    "local/experiments/E025/fresh-r000-001/trace.csv": "558082d7de5a2e64159893bd3df96615c9a5f66593e85c964a45489f894a919c",
+    "local/experiments/E025/fresh-r000-001/columns.csv": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "local/experiments/E046/pilot-001/trace.csv": "933f7ac9504503b02664bcab03cef084dcd6800d0fa249a6e8f398dbdaeeeddd",
+    "local/experiments/E046/pilot-001/run.json": "360afdc8add642ad3c16d4c352593232b7ce33513b92b23f1ad4d8e035526717",
+    "local/experiments/E053/acquisition-001/run.json": "c3d6de47f8cd376d3917031daab66c5ffe09617e6272244a7bc4889737e1eda0",
+    "local/experiments/E053/acquisition-001/episodes.csv": "4790e47230be412adf8778b633bef73fbf85332a48f8571e24b0bd1756095d7a",
+    "local/experiments/E053/acquisition-001/trace.csv": "3ff02f8e765b0cff09909065c2c0b6fa2c61e12370abbc23ba244b72a982ba04",
+    "local/experiments/E053/acquisition-001/milestones.csv": "47b84f3fc1e85d383597f56108b9cb28f5862948dadac949ba03e2e1369c6358",
+    "experiments/E049-enemy-assisted-endings/damage-source-review/README.md": "5966db5ef2c503bf4b1f81df2e915f6428555df0e7d09324352533d432b63bba",
+    "experiments/E047-flag-moving-direction/big-mario-contact-audit.md": "5329a96b7c21f37058899183518c9d802e5b076fbcdf13e1ea8b62ef91821f76",
+    "experiments/E033-position-geometry-audit/entrance-prerequisites.md": "dcb288e634e4c80b09462d95a166868ac5500edaa99a23e0e399d087a28e78fc",
+    "experiments/E044-upstream-paratroopa/coast-audit.md": "0e4e00b5cd0c633e76abbe118bfa103b4f92d939e322e709db5b136bebd9495d",
+    "experiments/E046-retimed-paratroopa/source-audit.md": "322970cfc78690702101f6e06dd31a2a1270e147f28ed3505799ff87a189f848"
+  },
+  "background_probes": {
+    "x": [
+      8,
+      3,
+      12,
+      2,
+      2,
+      13,
+      13,
+      8,
+      3,
+      12,
+      2,
+      2,
+      13,
+      13,
+      8,
+      3,
+      12,
+      2,
+      2,
+      13,
+      13
+    ],
+    "y": [
+      4,
+      32,
+      32,
+      8,
+      24,
+      8,
+      24,
+      2,
+      32,
+      32,
+      8,
+      24,
+      8,
+      24,
+      18,
+      32,
+      32,
+      24,
+      24,
+      24,
+      24
+    ]
+  },
+  "player_boxes": {
+    "big": [
+      2,
+      8,
+      14,
+      32
+    ],
+    "small": [
+      3,
+      20,
+      13,
+      32
+    ],
+    "big_crouched": [
+      2,
+      20,
+      14,
+      32
+    ]
+  },
+  "loaded_castle_terrain": {
+    "14": {
+      "columns": 100,
+      "metatiles": [
+        0,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        98
+      ]
+    },
+    "15": {
+      "columns": 58,
+      "metatiles": [
+        0,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        95,
+        98
+      ]
+    },
+    "16": {
+      "columns": 40,
+      "metatiles": [
+        0,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        98
+      ]
+    },
+    "17": {
+      "columns": 80,
+      "metatiles": [
+        0,
+        18,
+        19,
+        20,
+        21,
+        98,
+        107,
+        108
+      ]
+    },
+    "18": {
+      "columns": 54,
+      "metatiles": [
+        0,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        98,
+        137,
+        197
+      ]
+    }
+  },
+  "retained_pre_stomp_states": [
+    {
+      "episode_id": "baseline",
+      "frame": 16065,
+      "counter": 12,
+      "x_256": 557072,
+      "y": 158,
+      "vy": 4,
+      "player_bbox": [
+        115,
+        178,
+        125,
+        190
+      ],
+      "enemy0_id": 14,
+      "enemy0_bbox": [
+        134,
+        194,
+        146,
+        206
+      ],
+      "enemy0_x": 2195,
+      "enemy0_y": 181,
+      "ram_sha256": "37cf60853685281f7963cb8ffd6b9d8ef197d5234eb532ef520d17988fd7e5bd"
+    },
+    {
+      "episode_id": "baseline",
+      "frame": 16066,
+      "counter": 13,
+      "x_256": 557712,
+      "y": 162,
+      "vy": 4,
+      "player_bbox": [
+        115,
+        182,
+        125,
+        194
+      ],
+      "enemy0_id": 14,
+      "enemy0_bbox": [
+        131,
+        190,
+        143,
+        202
+      ],
+      "enemy0_x": 2195,
+      "enemy0_y": 178,
+      "ram_sha256": "68ebf29d19b83d3e0ec27474565e83aefc10fe9fec668f3afb265c3c51f94f30"
+    },
+    {
+      "episode_id": "baseline",
+      "frame": 16067,
+      "counter": 14,
+      "x_256": 558352,
+      "y": 166,
+      "vy": 4,
+      "player_bbox": [
+        115,
+        186,
+        125,
+        198
+      ],
+      "enemy0_id": 14,
+      "enemy0_bbox": [
+        128,
+        187,
+        140,
+        199
+      ],
+      "enemy0_x": 2194,
+      "enemy0_y": 175,
+      "ram_sha256": "1173d4eca5e1862d0c1b399843d1dd919f6f4ff9f86fe4b60cd10732d8df5bb4"
+    },
+    {
+      "episode_id": "baseline",
+      "frame": 16068,
+      "counter": 15,
+      "x_256": 558992,
+      "y": 170,
+      "vy": 4,
+      "player_bbox": [
+        115,
+        190,
+        125,
+        202
+      ],
+      "enemy0_id": 14,
+      "enemy0_bbox": [
+        125,
+        184,
+        137,
+        196
+      ],
+      "enemy0_x": 2194,
+      "enemy0_y": 172,
+      "ram_sha256": "c483dc29383225792a6ecbe17fbf3b65b31746834983a53c0772b6d57378116c"
+    },
+    {
+      "episode_id": "baseline",
+      "frame": 16069,
+      "counter": 16,
+      "x_256": 559632,
+      "y": 174,
+      "vy": 4,
+      "player_bbox": [
+        115,
+        194,
+        125,
+        206
+      ],
+      "enemy0_id": 14,
+      "enemy0_bbox": [
+        122,
+        181,
+        134,
+        193
+      ],
+      "enemy0_x": 2193,
+      "enemy0_y": 170,
+      "ram_sha256": "2a64b6bedbbaa60678bc1088b606329f4620f58a173fbbe1f76f5e82eaf73912"
+    },
+    {
+      "episode_id": "baseline",
+      "frame": 16070,
+      "counter": 17,
+      "x_256": 560272,
+      "y": 176,
+      "vy": 0,
+      "player_bbox": [
+        115,
+        198,
+        125,
+        210
+      ],
+      "enemy0_id": 14,
+      "enemy0_bbox": [
+        119,
+        179,
+        131,
+        191
+      ],
+      "enemy0_x": 2193,
+      "enemy0_y": 167,
+      "ram_sha256": "a48dd847b43d5c9a9052da303035db6bbc90ba864e65bb74bda832027407b9cc"
+    },
+    {
+      "episode_id": "baseline",
+      "frame": 16071,
+      "counter": 18,
+      "x_256": 560912,
+      "y": 176,
+      "vy": 0,
+      "player_bbox": [
+        115,
+        196,
+        125,
+        208
+      ],
+      "enemy0_id": 14,
+      "enemy0_bbox": [
+        116,
+        176,
+        128,
+        188
+      ],
+      "enemy0_x": 2192,
+      "enemy0_y": 165,
+      "ram_sha256": "f33cf964b5e61dc409d316b260d967a2761d76b6d353a6cabbf3d964f0416dbc"
+    },
+    {
+      "episode_id": "j16036-h1-j16065-h32",
+      "frame": 16065,
+      "counter": 12,
+      "x_256": 557072,
+      "y": 171,
+      "vy": 251,
+      "player_bbox": [
+        115,
+        191,
+        125,
+        203
+      ],
+      "enemy0_id": 14,
+      "enemy0_bbox": [
+        134,
+        194,
+        146,
+        206
+      ],
+      "enemy0_x": 2195,
+      "enemy0_y": 181,
+      "ram_sha256": "24818690247459591aeb75a258256f1f678e2a2db67aaba01272f9f297abcf1d"
+    },
+    {
+      "episode_id": "j16036-h1-j16065-h32",
+      "frame": 16066,
+      "counter": 13,
+      "x_256": 557712,
+      "y": 166,
+      "vy": 251,
+      "player_bbox": [
+        115,
+        186,
+        125,
+        198
+      ],
+      "enemy0_id": 14,
+      "enemy0_bbox": [
+        131,
+        190,
+        143,
+        202
+      ],
+      "enemy0_x": 2195,
+      "enemy0_y": 178,
+      "ram_sha256": "d391c8ebda329ebab2770d3812e361849c56d3e5264836ab5503f56ac6586bd1"
+    },
+    {
+      "episode_id": "j16036-h1-j16065-h32",
+      "frame": 16067,
+      "counter": 14,
+      "x_256": 558352,
+      "y": 161,
+      "vy": 251,
+      "player_bbox": [
+        115,
+        181,
+        125,
+        193
+      ],
+      "enemy0_id": 14,
+      "enemy0_bbox": [
+        128,
+        187,
+        140,
+        199
+      ],
+      "enemy0_x": 2194,
+      "enemy0_y": 175,
+      "ram_sha256": "a286878dfc92d2909b0550eee5691559c990efdc5b7027a32770bbad354090bb"
+    },
+    {
+      "episode_id": "j16036-h1-j16065-h32",
+      "frame": 16068,
+      "counter": 15,
+      "x_256": 558992,
+      "y": 156,
+      "vy": 251,
+      "player_bbox": [
+        115,
+        176,
+        125,
+        188
+      ],
+      "enemy0_id": 14,
+      "enemy0_bbox": [
+        125,
+        184,
+        137,
+        196
+      ],
+      "enemy0_x": 2194,
+      "enemy0_y": 172,
+      "ram_sha256": "6af114785bd74a4ca03de8b752c5677c162a8d5f8c2717fe4bc53a93961d1bc9"
+    },
+    {
+      "episode_id": "j16036-h1-j16065-h32",
+      "frame": 16069,
+      "counter": 16,
+      "x_256": 559632,
+      "y": 152,
+      "vy": 252,
+      "player_bbox": [
+        115,
+        172,
+        125,
+        184
+      ],
+      "enemy0_id": 0,
+      "enemy0_bbox": [
+        122,
+        181,
+        134,
+        193
+      ],
+      "enemy0_x": 2194,
+      "enemy0_y": 172,
+      "ram_sha256": "6e776056595fd3081d72b883e86ea4bb1ebeef80b568f84cf908c079dd7ed144"
+    },
+    {
+      "episode_id": "j16036-h1-j16065-h32",
+      "frame": 16070,
+      "counter": 17,
+      "x_256": 560272,
+      "y": 149,
+      "vy": 252,
+      "player_bbox": [
+        115,
+        169,
+        125,
+        181
+      ],
+      "enemy0_id": 0,
+      "enemy0_bbox": [
+        120,
+        181,
+        132,
+        193
+      ],
+      "enemy0_x": 2195,
+      "enemy0_y": 172,
+      "ram_sha256": "ab94bb2b56913b03972431cad92538c977aa3c9a51527a57a0568963b0fb4b4e"
+    },
+    {
+      "episode_id": "j16036-h1-j16065-h32",
+      "frame": 16071,
+      "counter": 18,
+      "x_256": 560912,
+      "y": 146,
+      "vy": 253,
+      "player_bbox": [
+        115,
+        166,
+        125,
+        178
+      ],
+      "enemy0_id": 0,
+      "enemy0_bbox": [
+        118,
+        181,
+        130,
+        193
+      ],
+      "enemy0_x": 2195,
+      "enemy0_y": 172,
+      "ram_sha256": "817d68fb8c632058d2d4f9d120bbaeff691786aed59223ad724aa59ff98f9929"
+    },
+    {
+      "episode_id": "j16037-h1-j16066-h32",
+      "frame": 16065,
+      "counter": 12,
+      "x_256": 557072,
+      "y": 176,
+      "vy": 0,
+      "player_bbox": [
+        115,
+        197,
+        125,
+        209
+      ],
+      "enemy0_id": 14,
+      "enemy0_bbox": [
+        134,
+        194,
+        146,
+        206
+      ],
+      "enemy0_x": 2195,
+      "enemy0_y": 181,
+      "ram_sha256": "3f3ef2b1430685b3f81235d6cf12a69a3850ecd0092c0abec700e1e1966457c9"
+    },
+    {
+      "episode_id": "j16037-h1-j16066-h32",
+      "frame": 16066,
+      "counter": 13,
+      "x_256": 557712,
+      "y": 171,
+      "vy": 251,
+      "player_bbox": [
+        115,
+        191,
+        125,
+        203
+      ],
+      "enemy0_id": 14,
+      "enemy0_bbox": [
+        131,
+        190,
+        143,
+        202
+      ],
+      "enemy0_x": 2195,
+      "enemy0_y": 178,
+      "ram_sha256": "4d4094866e164ba976453cf88d3aabc7113a82005ffac7ddf84b13ca40f223d6"
+    },
+    {
+      "episode_id": "j16037-h1-j16066-h32",
+      "frame": 16067,
+      "counter": 14,
+      "x_256": 558352,
+      "y": 166,
+      "vy": 251,
+      "player_bbox": [
+        115,
+        186,
+        125,
+        198
+      ],
+      "enemy0_id": 14,
+      "enemy0_bbox": [
+        128,
+        187,
+        140,
+        199
+      ],
+      "enemy0_x": 2194,
+      "enemy0_y": 175,
+      "ram_sha256": "4ccc5ce959496bc1adea797ff5ad5a1bc9af266f4e2ef03cd876b1d33bee0eb5"
+    },
+    {
+      "episode_id": "j16037-h1-j16066-h32",
+      "frame": 16068,
+      "counter": 15,
+      "x_256": 558992,
+      "y": 161,
+      "vy": 251,
+      "player_bbox": [
+        115,
+        181,
+        125,
+        193
+      ],
+      "enemy0_id": 14,
+      "enemy0_bbox": [
+        125,
+        184,
+        137,
+        196
+      ],
+      "enemy0_x": 2194,
+      "enemy0_y": 172,
+      "ram_sha256": "0897b191d264c3851bb12938c1c27c699037a97f61d238b6fec864dc6341bb3b"
+    },
+    {
+      "episode_id": "j16037-h1-j16066-h32",
+      "frame": 16069,
+      "counter": 16,
+      "x_256": 559632,
+      "y": 156,
+      "vy": 252,
+      "player_bbox": [
+        115,
+        176,
+        125,
+        188
+      ],
+      "enemy0_id": 0,
+      "enemy0_bbox": [
+        122,
+        181,
+        134,
+        193
+      ],
+      "enemy0_x": 2194,
+      "enemy0_y": 172,
+      "ram_sha256": "ff2230e441d07e15720d3936aa96a4ca80ae8bc2f91f3db23bf53ba078f00fc4"
+    },
+    {
+      "episode_id": "j16037-h1-j16066-h32",
+      "frame": 16070,
+      "counter": 17,
+      "x_256": 560272,
+      "y": 153,
+      "vy": 252,
+      "player_bbox": [
+        115,
+        173,
+        125,
+        185
+      ],
+      "enemy0_id": 0,
+      "enemy0_bbox": [
+        120,
+        181,
+        132,
+        193
+      ],
+      "enemy0_x": 2195,
+      "enemy0_y": 172,
+      "ram_sha256": "b378ee804f45ca830f75983a4242d31c07fb7585e52a18f402531d6fd1f4e02d"
+    },
+    {
+      "episode_id": "j16037-h1-j16066-h32",
+      "frame": 16071,
+      "counter": 18,
+      "x_256": 560912,
+      "y": 150,
+      "vy": 252,
+      "player_bbox": [
+        115,
+        170,
+        125,
+        182
+      ],
+      "enemy0_id": 0,
+      "enemy0_bbox": [
+        118,
+        181,
+        130,
+        193
+      ],
+      "enemy0_x": 2195,
+      "enemy0_y": 172,
+      "ram_sha256": "f6934bc382721fdd6dd2192105aec1468e72610b26347b4d8d1daa16b7cfa276"
+    }
+  ],
+  "contact_bound": {
+    "start_frame": 11730,
+    "start_x_256": 411856,
+    "raw_speed": 5,
+    "flag_min_presnap_x": 3446,
+    "optimistic_steps": 743,
+    "earliest_contact": 12473,
+    "clock_if_59_freeze": 341,
+    "zero_firework_task4_lower_bound": 12848,
+    "shifted_ticks": [
+      12825,
+      12846,
+      12867
+    ],
+    "next_first_tick": 12867,
+    "first_tick_change_vs_baseline": 17,
+    "assumptions": [
+      "ordinary signed horizontal movement and no new position/speed writer",
+      "full immediate cap40 and raw acceleration+2 every update are deliberately generous",
+      "single completed59-update growth freeze; no other timer hold, death or altered clock service",
+      "loaded ordinary star and immediate Bill/no-walk countdown; grants away the1-firework cost",
+      "star startsY144 and ordinary raise/task sequencing remains"
+    ]
+  },
+  "conditional_flag_clock_windows": {
+    "342": [
+      12431,
+      12454
+    ],
+    "341": [
+      12455,
+      12478
+    ],
+    "340": [
+      12479,
+      12499
+    ]
+  }
+}

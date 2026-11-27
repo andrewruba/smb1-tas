@@ -1,0 +1,56 @@
+{
+  "created_at": "2026-11-27T00:11:09.278797+00:00",
+  "scope": "Source-only predictor frozen independently of the running E053 acquisition pilot; no replay or candidate data used.",
+  "new_input_histories_by_this_audit": 0,
+  "emulator_runs_by_this_audit": 0,
+  "pins": {
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164",
+    "local/experiments/E025/fresh-r000-001/trace.csv": "558082d7de5a2e64159893bd3df96615c9a5f66593e85c964a45489f894a919c",
+    "local/experiments/E025/fresh-r000-001/columns.csv": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "local/experiments/E017/physics-baseline-001/trace.csv": "551204508b9b531f15a69e2222653daab85caa1a2b6a32d34d6af648e37aced1",
+    "experiments/E016-bill-synchronization/README.md": "3a5df00dcd7093caacacb7a50694d101670c4daa095c29f19c1163a71461340e",
+    "experiments/E016-bill-synchronization/pace-control/README.md": "e1192bc09b75680c58e021967e6131e6b8a890d7d7bcebe3cedfd0c660559bb6",
+    "experiments/E046-retimed-paratroopa/RESULTS.md": "94c6c7e7221195ee614e4a6d757689881f4f4213fbc4eddae84c039f6fbded97",
+    "experiments/E049-enemy-assisted-endings/damage-source-review/README.md": "5966db5ef2c503bf4b1f81df2e915f6428555df0e7d09324352533d432b63bba",
+    "local/experiments/E050/timeline-review/README.md": "bc3de4c2cbc230d322dde691d44bdd585d33f797448783b4f9c492091a15db3b"
+  },
+  "baseline": {
+    "branch": 11611,
+    "x": 1578.0625,
+    "y": 176,
+    "speed": 40,
+    "force": 244,
+    "facing": 1,
+    "moving": 1,
+    "running_speed": 40,
+    "running_timer": 0,
+    "state": 0,
+    "mushroom_spawn": 11620,
+    "mushroom_collectible": 11639,
+    "mushroom_moves": 11688,
+    "mushroom_erased": 11699
+  },
+  "predictions": {
+    "delayed_head_bump": 11621,
+    "landing": 11634,
+    "ground_skid": {
+      "frame": 11635,
+      "x": 1608.875,
+      "speed": 1,
+      "force": 160,
+      "facing": 3
+    },
+    "a11636": {
+      "pickup_frame_estimate": 11651,
+      "pickup_y_estimate": 127,
+      "powered_control_estimate": 11711,
+      "bill_contact_prediction": "avoids at11641 by horizontal gap;11643 by vertical gap"
+    },
+    "a11637": {
+      "bill_stomp_possible": 11643,
+      "bill_overlap_player_y_estimate": 150,
+      "subsequent_pickup": "not established; -3 bounce reduces rising height"
+    }
+  }
+}

@@ -1,7 +1,7 @@
 # E053 — Powered-route prerequisites
 
-Parent record R000,17,868 displayed frames. This first stage is source and
-retained-state research: zero new controller histories or emulator updates.
+Parent record R000,17,868 displayed frames. The initial source stage added no gameplay; the completed bounded acquisition
+pilot later executed exactly two new controller histories.
 The objective is a genuinely different route or transition behavior, with setup
 cost included, rather than a larger ordinary movement search.
 
@@ -39,11 +39,12 @@ a specific reachable contact and payoff. Never charge growth59 as an unavoidable
 net loss if it might replace an existing wait; equally, do not assume the whole
 wait is available slack after cannon/enemy phase and altered movement change.
 
-Current results are the two source audits above. Their hashes and selected
-unchanged E025 rows are retained. Further acquisition and geometry prerequisites
-are being reviewed; no timing gain, new movie or record is claimed.
+See [measured results and bounded conclusion](RESULTS.md). One catch produces a
+powered state, but the lower-Bill launch prerequisite prevents ordinary repayment
+through the downstream wait. The source audits and selected unchanged rows are
+retained alongside the new native evidence. No timing gain or new record is claimed.
 
-## Defined acquisition pilot
+## Completed acquisition pilot
 
 The separate [two-history plan](acquisition-pilot/PLAN.md) now defines the first
 new observations: start11611, two fixed catches, horizon11730, at most12,087
@@ -56,3 +57,12 @@ python3 experiments/E053-powered-route-prerequisites/check_source.py
 python3 experiments/E053-powered-route-prerequisites/acquisition-pilot/check_definition.py
 python3 scripts/try_inputs_v3.py --config experiments/E053-powered-route-prerequisites/acquisition-pilot/config.json --out local/experiments/E053/acquisition-001
 ```
+
+Offline checks:
+
+```sh
+python3 experiments/E053-powered-route-prerequisites/acquisition-pilot/check_results.py
+```
+
+The fresh post-growth jump remains an unexecuted source hypothesis. No recovery
+input was added after the cannon dependency ruled out its assumed ordinary payoff.

@@ -7,7 +7,16 @@ way around the 21-frame quantization. Wider ordinary movement grids are not the
 next step. A successful pre-final change must start the correct next section
 earlier; a final-world candidate must improve the calibrated displayed finish.
 
-The newest prerequisite is [E051 castle-star slot fallback](../experiments/E051-castle-star-slot-overwrite/README.md): if all five ordinary
+[E053](../experiments/E053-powered-route-prerequisites/RESULTS.md) tested a new
+powered-route prerequisite. One of two fixed catches collects the mushroom the
+baseline already releases in8-2. However, it is upstream of useful Bill launch:
+even instant full-speed recovery reaches the shot requirement at least80 frames
+late. The later slowdown waits for that projectile and cannot absorb the pickup.
+Preserve the powered setup and untested fresh growth-jump condition; require a
+different concrete payoff before more recovery inputs. Larger enemy contact
+boxes are a source distinction, not a demonstrated faster room or ending.
+
+The prior prerequisite is [E051 castle-star slot fallback](../experiments/E051-castle-star-slot-overwrite/README.md): if all five ordinary
 enemy slots are occupied when the castle creates its star, it overwrites slot
 5, normally the pole flag. `FlagpoleSlide` then explicitly advances to the
 ending routine without the normal slide. Reachable slot occupancy, the resulting
