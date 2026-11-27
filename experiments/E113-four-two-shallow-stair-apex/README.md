@@ -54,3 +54,44 @@ python3 experiments/E113-four-two-shallow-stair-apex/scout.py
 ```
 
 Bulk observations stay under `local/experiments/E113/`.
+
+## Result
+
+All 160 changed input histories and the parent restoration check
+completed. All 160 reached Y37–39, three produced an inward
+contact, and 61 found support on the highest stair. None reached
+the chamber. The exact predicted input sequence tied for the
+furthest contact and was selected for replay.
+
+| Frame | X | Y | Observation |
+| ---: | ---: | ---: | --- |
+| 7542 | 738.9375 | 56 | Clears the lower stair at raw X speed 24 |
+| 7552 | 752.875 | 37 | Shallow apex |
+| 7555 | 756.375 | 39 | First side contact clears horizontal speed |
+| 7556 | 757.25 | 41 | First inward foot correction |
+| 7559 | 760.25 | 47 | Fourth inward foot correction |
+| 7560 | 759.25 | 48 | Lands on the stair and moves one pixel west |
+| 7563 | 756.25 | 48 | Side contact continues moving Mario west |
+
+The furthest shallow contact is 1.0625 pixels east of the
+[E072 native observation](../E072-warp-room-stair-side/README.md)
+and 5.75 pixels short of Mario's X766 inner-probe position.
+The Y48 landing is 6.75 pixels short. The sequence confirms
+that a one-update A press can create four inward corrections
+from below the roof. It produced no chamber entry, pipe entry,
+or new timing split within the tested horizon.
+
+Pinned FCEUX replayed the [selected movie](candidates/shallow-stair-contact.fm2)
+from power-on through 7563. The full 2 KiB of internal RAM
+matched the native trial on all 24 changed updates. Read-only
+collision observations confirm the four inward corrections on
+7556–7559. See the [compact evidence](evidence.json) and
+[catalog script](catalog.py).
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E113-four-two-shallow-stair-apex/candidates/shallow-stair-contact.fm2 \
+  --out local/experiments/E113/fceux-contact-001 --start 7539 --end 7563
+python3 experiments/E113-four-two-shallow-stair-apex/catalog.py
+```
