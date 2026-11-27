@@ -54,3 +54,31 @@ python3 experiments/E100-one-two-running-roof-hop/hop.py --seed aligned
 ```
 
 [Selected measurements](results.csv).
+
+The 640 immediate-jump histories test both supports. The ceiling bump
+first occurs on 3575 at Y28, three frames before the corresponding E099
+bump. Forward seeds produce 112 grounded Y32 observations, with 96 on
+3578. The farthest is X2678.3125, at zero actual X speed and camera
+X2563. The aligned seed bumps the ceiling but does not reach that support.
+
+### Accelerate from the earlier Y32 support
+
+Branch from X2678.3125 moving right and X2678.1875 moving left, both
+grounded Y32 with raw X speed zero on 3578. The two worlds differ in
+horizontal force and movement direction. Retain both original-start
+movies. Try the 16 horizontal/A/B masks on each update through 3607
+with width 160 and the usual full-state restore checks. Run one priority
+for faster rightward progress and one that also favors separation at
+most 124 pixels after crossing the safe part of the shaft. The E099
+worker ranks paths near Y32 and penalizes a refreshed side timer. Its
+adaptive policy is warranted because the next useful A edge depends
+on landing. Continue each retained state with Right+B through 3662.
+Each seed and ranking has at most 74,240 expansions. Score both camera
+position and approach height and verify any worthwhile continuation.
+
+```sh
+python3 experiments/E100-one-two-running-roof-hop/release.py --seed east --ranking progress
+python3 experiments/E100-one-two-running-roof-hop/release.py --seed east --ranking close-camera
+python3 experiments/E100-one-two-running-roof-hop/release.py --seed west --ranking progress
+python3 experiments/E100-one-two-running-roof-hop/release.py --seed west --ranking close-camera
+```
