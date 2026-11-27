@@ -81,3 +81,49 @@ Report startup sync and the observed contact and section timings with selected
 evidence. A transfer grid, startup adaptation, longer horizon or record
 promotion requires its own definition. No new gameplay observation, local
 saving or record claim exists at definition time.
+
+## Observed route and timing
+
+The official movie synced from the original start in pinned FCEUX 2.8.0.
+The observer recorded15,000 completed frames,1,300 read-only instruction
+snapshots and zero unowned hooks. The donor enters 4-2 with Fire Mario.
+
+| Event | R000 elapsed from main 4-2 control | Donor elapsed | Donor deficit |
+| --- | ---: | ---: | ---: |
+| Active main 4-2 | 0 | 0 | 0 |
+| Correct source pipe | 588 | 655 | 67 |
+| Playable warp area | 663 | 730 | 67 |
+| Final warp pipe | 1,139 | 1,209 | 70 |
+| Playable 8-1 | 1,349 | 1,412 | 63 |
+
+The first side collision at donor13,860 samples the floating tile at X800.
+It removes one pixel and resets speed. Mario reaches the upper ground at
+Y176. The later ground clip uses the lift at X940. The lift first appears
+at donor13,840/Y80, then lowers Mario to X986.625/Y207 by14,010.
+A fresh crouched jump reaches the floor edge at14,021 with pre-ejection
+X1000.9375/Y181. Left sets moving direction2 for the next foot check.
+Seven one-pixel right ejections then move Mario through the edge with a
+fixed camera. Grounded Y192 begins14,029 and the route continues along
+the lower floor. The crouched ejections use sampler14, the same geometry
+selected by small Mario. Separate reachability and post-clip recovery checks
+would be needed for a small-Mario transfer.
+
+On ordinary pre-lift movement, the donor's exact lift launch comes too
+late for the existing faster warp-zone continuation. The area's enemy stream
+loads the lift's logical X928 at camera625 or later, then adds12 pixels.
+Ordinary scroll adds at most3 pixels per update and checks the prior
+screen-relative X against80. Granting instant full speed from X40, this
+puts the first load at elapsed266 or later. The lift uses240/256 pixels per
+update, so descending from Y80 to239 needs at least169 updates even with
+maximal initial fraction. From the donor's jump X986.625, also granting
+instant full speed and zero clip cost, reaching source-pipe X1348 needs145
+more updates. The optimistic source entry lands on R000's frame7,164 or
+later, five frames beyond the conditional 7,159 gate for the existing
+warp-zone duration. A shallower launch, an earlier lift phase from different
+movement, or a shorter warp-zone route lies outside this bound. The replay
+verifies the donor mechanic and its setup cost. R000 remains17,868.
+
+Run `python3 experiments/E064-minimum-a-ground-clip/analyze.py` to
+reconstruct [the compact evidence](evidence.json) from the ignored original
+trace and output hashes. The original preflight pinned this README on the
+definition commit `0130db9`, before these observations were appended.

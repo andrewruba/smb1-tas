@@ -1,0 +1,1121 @@
+{
+  "original_start_commit": "0130db933c0e7e217549512503f90159d4ef15fa",
+  "run_manifest_sha256": "ed608b6a7c5231f9b1f5d58b0bfccc1a7ad296706cc485238cde7322cd2e53e7",
+  "checked_archive_sha256": {
+    "run.log": "602e47f7d1e167142f6048cf8669073a4cdb8c9fe408a8435f1d71fff42835d3",
+    "trace.csv": "32be1d6764458bfd4faf9eb37fc1116ce5b4779d69a4f98a98d2ee0a49b81cbd",
+    "sequence.csv": "bd0919f627e67e34080eb2ac42cd73e4d86dd4b5abdfd9e9fd5443c27eb9bcfd",
+    "movie.fm2": "6af3ac15b09ac6117d5e1517cb5c8a5c9721104a0941acaccd2212837ecda3be",
+    "timeline.json": "7ae3b83ae8b5afa054f429a220884fc467ca44c3def6f1b475adaa3917b06310",
+    "complete.json": "8ff86668b2e2bf4213f5460a680783c64f14e67c1761c514c645c78b9829aa72",
+    "hooks.csv": "a6043e256752110c550c96c3bfd34564524f8abc7e040e9d9547de29313d5b0b"
+  },
+  "section_timing": [
+    {
+      "event": "main_control",
+      "donor_frame": 13531,
+      "r000_frame": 6584,
+      "donor_elapsed": 0,
+      "r000_elapsed": 0,
+      "donor_elapsed_deficit": 0
+    },
+    {
+      "event": "source_pipe",
+      "donor_frame": 14186,
+      "r000_frame": 7172,
+      "donor_elapsed": 655,
+      "r000_elapsed": 588,
+      "donor_elapsed_deficit": 67
+    },
+    {
+      "event": "warp_area",
+      "donor_frame": 14261,
+      "r000_frame": 7247,
+      "donor_elapsed": 730,
+      "r000_elapsed": 663,
+      "donor_elapsed_deficit": 67
+    },
+    {
+      "event": "final_warp",
+      "donor_frame": 14740,
+      "r000_frame": 7723,
+      "donor_elapsed": 1209,
+      "r000_elapsed": 1139,
+      "donor_elapsed_deficit": 70
+    },
+    {
+      "event": "world8_1",
+      "donor_frame": 14943,
+      "r000_frame": 7933,
+      "donor_elapsed": 1412,
+      "r000_elapsed": 1349,
+      "donor_elapsed_deficit": 63
+    }
+  ],
+  "after_frame": [
+    {
+      "frame": 13840,
+      "x256": 189040,
+      "y": 112,
+      "y_high": 1,
+      "camera": 626,
+      "speed": 40,
+      "vertical_speed": 0,
+      "state": 0,
+      "side_timer": 0,
+      "facing": 1,
+      "moving": 1,
+      "crouch": 0,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": [
+        {
+          "slot": 3,
+          "x": 940,
+          "y": 80,
+          "y_high": 1,
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "frame": 13859,
+      "x256": 201168,
+      "y": 128,
+      "y_high": 1,
+      "camera": 673,
+      "speed": 40,
+      "vertical_speed": 4,
+      "state": 2,
+      "side_timer": 0,
+      "facing": 2,
+      "moving": 1,
+      "crouch": 4,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": [
+        {
+          "slot": 3,
+          "x": 940,
+          "y": 97,
+          "y_high": 1,
+          "fraction": 208
+        }
+      ]
+    },
+    {
+      "frame": 13860,
+      "x256": 201552,
+      "y": 132,
+      "y_high": 1,
+      "camera": 676,
+      "speed": 0,
+      "vertical_speed": 4,
+      "state": 2,
+      "side_timer": 16,
+      "facing": 2,
+      "moving": 1,
+      "crouch": 4,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": [
+        {
+          "slot": 3,
+          "x": 940,
+          "y": 98,
+          "y_high": 1,
+          "fraction": 192
+        }
+      ]
+    },
+    {
+      "frame": 13871,
+      "x256": 203088,
+      "y": 176,
+      "y_high": 1,
+      "camera": 676,
+      "speed": 17,
+      "vertical_speed": 0,
+      "state": 0,
+      "side_timer": 5,
+      "facing": 2,
+      "moving": 1,
+      "crouch": 4,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": [
+        {
+          "slot": 3,
+          "x": 940,
+          "y": 109,
+          "y_high": 1,
+          "fraction": 16
+        }
+      ]
+    },
+    {
+      "frame": 13981,
+      "x256": 237168,
+      "y": 180,
+      "y_high": 1,
+      "camera": 804,
+      "speed": 40,
+      "vertical_speed": 0,
+      "state": 0,
+      "side_timer": 0,
+      "facing": 2,
+      "moving": 1,
+      "crouch": 0,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": [
+        {
+          "slot": 3,
+          "x": 940,
+          "y": 212,
+          "y_high": 1,
+          "fraction": 48
+        }
+      ]
+    },
+    {
+      "frame": 13982,
+      "x256": 237808,
+      "y": 181,
+      "y_high": 1,
+      "camera": 806,
+      "speed": 40,
+      "vertical_speed": 0,
+      "state": 0,
+      "side_timer": 0,
+      "facing": 1,
+      "moving": 1,
+      "crouch": 0,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": [
+        {
+          "slot": 3,
+          "x": 940,
+          "y": 213,
+          "y_high": 1,
+          "fraction": 32
+        }
+      ]
+    },
+    {
+      "frame": 14009,
+      "x256": 252352,
+      "y": 206,
+      "y_high": 1,
+      "camera": 863,
+      "speed": 16,
+      "vertical_speed": 0,
+      "state": 0,
+      "side_timer": 0,
+      "facing": 3,
+      "moving": 1,
+      "crouch": 0,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": [
+        {
+          "slot": 3,
+          "x": 940,
+          "y": 238,
+          "y_high": 1,
+          "fraction": 112
+        }
+      ]
+    },
+    {
+      "frame": 14010,
+      "x256": 252576,
+      "y": 207,
+      "y_high": 1,
+      "camera": 864,
+      "speed": 14,
+      "vertical_speed": 0,
+      "state": 0,
+      "side_timer": 0,
+      "facing": 3,
+      "moving": 1,
+      "crouch": 0,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": [
+        {
+          "slot": 3,
+          "x": 940,
+          "y": 239,
+          "y_high": 1,
+          "fraction": 96
+        }
+      ]
+    },
+    {
+      "frame": 14011,
+      "x256": 252800,
+      "y": 203,
+      "y_high": 1,
+      "camera": 865,
+      "speed": 14,
+      "vertical_speed": -4,
+      "state": 1,
+      "side_timer": 0,
+      "facing": 3,
+      "moving": 1,
+      "crouch": 4,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": [
+        {
+          "slot": 3,
+          "x": 940,
+          "y": 240,
+          "y_high": 1,
+          "fraction": 80
+        }
+      ]
+    },
+    {
+      "frame": 14020,
+      "x256": 255856,
+      "y": 181,
+      "y_high": 1,
+      "camera": 877,
+      "speed": 24,
+      "vertical_speed": -1,
+      "state": 1,
+      "side_timer": 0,
+      "facing": 3,
+      "moving": 1,
+      "crouch": 4,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": [
+        {
+          "slot": 3,
+          "x": 940,
+          "y": 248,
+          "y_high": 1,
+          "fraction": 192
+        }
+      ]
+    },
+    {
+      "frame": 14021,
+      "x256": 255984,
+      "y": 181,
+      "y_high": 1,
+      "camera": 878,
+      "speed": 0,
+      "vertical_speed": 0,
+      "state": 1,
+      "side_timer": 16,
+      "facing": 3,
+      "moving": 1,
+      "crouch": 4,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": [
+        {
+          "slot": 3,
+          "x": 940,
+          "y": 249,
+          "y_high": 1,
+          "fraction": 176
+        }
+      ]
+    },
+    {
+      "frame": 14022,
+      "x256": 256208,
+      "y": 181,
+      "y_high": 1,
+      "camera": 878,
+      "speed": 0,
+      "vertical_speed": 0,
+      "state": 1,
+      "side_timer": 16,
+      "facing": 3,
+      "moving": 2,
+      "crouch": 4,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": [
+        {
+          "slot": 3,
+          "x": 940,
+          "y": 250,
+          "y_high": 1,
+          "fraction": 160
+        }
+      ]
+    },
+    {
+      "frame": 14023,
+      "x256": 256464,
+      "y": 181,
+      "y_high": 1,
+      "camera": 878,
+      "speed": 0,
+      "vertical_speed": 1,
+      "state": 1,
+      "side_timer": 16,
+      "facing": 3,
+      "moving": 2,
+      "crouch": 4,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": [
+        {
+          "slot": 3,
+          "x": 940,
+          "y": 251,
+          "y_high": 1,
+          "fraction": 144
+        }
+      ]
+    },
+    {
+      "frame": 14024,
+      "x256": 256720,
+      "y": 183,
+      "y_high": 1,
+      "camera": 878,
+      "speed": 0,
+      "vertical_speed": 1,
+      "state": 1,
+      "side_timer": 16,
+      "facing": 3,
+      "moving": 2,
+      "crouch": 4,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": [
+        {
+          "slot": 3,
+          "x": 940,
+          "y": 252,
+          "y_high": 1,
+          "fraction": 128
+        }
+      ]
+    },
+    {
+      "frame": 14025,
+      "x256": 256976,
+      "y": 184,
+      "y_high": 1,
+      "camera": 878,
+      "speed": 0,
+      "vertical_speed": 1,
+      "state": 1,
+      "side_timer": 16,
+      "facing": 3,
+      "moving": 2,
+      "crouch": 4,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": [
+        {
+          "slot": 3,
+          "x": 940,
+          "y": 253,
+          "y_high": 1,
+          "fraction": 112
+        }
+      ]
+    },
+    {
+      "frame": 14026,
+      "x256": 257232,
+      "y": 186,
+      "y_high": 1,
+      "camera": 878,
+      "speed": 0,
+      "vertical_speed": 2,
+      "state": 1,
+      "side_timer": 16,
+      "facing": 3,
+      "moving": 2,
+      "crouch": 4,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": [
+        {
+          "slot": 3,
+          "x": 940,
+          "y": 254,
+          "y_high": 1,
+          "fraction": 96
+        }
+      ]
+    },
+    {
+      "frame": 14027,
+      "x256": 257488,
+      "y": 188,
+      "y_high": 1,
+      "camera": 878,
+      "speed": 0,
+      "vertical_speed": 2,
+      "state": 1,
+      "side_timer": 16,
+      "facing": 3,
+      "moving": 2,
+      "crouch": 4,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": [
+        {
+          "slot": 3,
+          "x": 940,
+          "y": 255,
+          "y_high": 1,
+          "fraction": 80
+        }
+      ]
+    },
+    {
+      "frame": 14028,
+      "x256": 257744,
+      "y": 191,
+      "y_high": 1,
+      "camera": 878,
+      "speed": 0,
+      "vertical_speed": 3,
+      "state": 1,
+      "side_timer": 16,
+      "facing": 3,
+      "moving": 2,
+      "crouch": 4,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": [
+        {
+          "slot": 3,
+          "x": 940,
+          "y": 0,
+          "y_high": 1,
+          "fraction": 64
+        }
+      ]
+    },
+    {
+      "frame": 14029,
+      "x256": 257776,
+      "y": 192,
+      "y_high": 1,
+      "camera": 878,
+      "speed": 2,
+      "vertical_speed": 0,
+      "state": 0,
+      "side_timer": 15,
+      "facing": 3,
+      "moving": 1,
+      "crouch": 4,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": [
+        {
+          "slot": 3,
+          "x": 940,
+          "y": 1,
+          "y_high": 1,
+          "fraction": 48
+        }
+      ]
+    },
+    {
+      "frame": 14030,
+      "x256": 257840,
+      "y": 192,
+      "y_high": 1,
+      "camera": 878,
+      "speed": 4,
+      "vertical_speed": 0,
+      "state": 0,
+      "side_timer": 14,
+      "facing": 1,
+      "moving": 1,
+      "crouch": 0,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": [
+        {
+          "slot": 3,
+          "x": 940,
+          "y": 2,
+          "y_high": 1,
+          "fraction": 32
+        }
+      ]
+    },
+    {
+      "frame": 14045,
+      "x256": 260592,
+      "y": 192,
+      "y_high": 1,
+      "camera": 880,
+      "speed": 19,
+      "vertical_speed": 0,
+      "state": 0,
+      "side_timer": 0,
+      "facing": 3,
+      "moving": 1,
+      "crouch": 0,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": [
+        {
+          "slot": 3,
+          "x": 940,
+          "y": 16,
+          "y_high": 1,
+          "fraction": 48
+        }
+      ]
+    },
+    {
+      "frame": 14186,
+      "x256": 345328,
+      "y": 128,
+      "y_high": 1,
+      "camera": 1211,
+      "speed": 15,
+      "vertical_speed": 0,
+      "state": 0,
+      "side_timer": 0,
+      "facing": 3,
+      "moving": 1,
+      "crouch": 4,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": []
+    },
+    {
+      "frame": 14261,
+      "x256": 6144,
+      "y": 176,
+      "y_high": 1,
+      "camera": 0,
+      "speed": 0,
+      "vertical_speed": 0,
+      "state": 0,
+      "side_timer": 0,
+      "facing": 1,
+      "moving": 0,
+      "crouch": 0,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": []
+    },
+    {
+      "frame": 14740,
+      "x256": 208112,
+      "y": 128,
+      "y_high": 1,
+      "camera": 769,
+      "speed": -39,
+      "vertical_speed": 0,
+      "state": 0,
+      "side_timer": 0,
+      "facing": 2,
+      "moving": 2,
+      "crouch": 4,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 48,
+      "entrance": 0,
+      "lifts": []
+    },
+    {
+      "frame": 14943,
+      "x256": 10240,
+      "y": 176,
+      "y_high": 1,
+      "camera": 0,
+      "speed": 0,
+      "vertical_speed": 0,
+      "state": 0,
+      "side_timer": 0,
+      "facing": 1,
+      "moving": 0,
+      "crouch": 0,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 48,
+      "entrance": 0,
+      "lifts": []
+    }
+  ],
+  "instruction_snapshots": [
+    {
+      "site": "impede",
+      "cpu_x": 3,
+      "sampler": 19,
+      "scratch": [
+        1,
+        0,
+        112,
+        192,
+        4
+      ],
+      "frame": 13860,
+      "x256": 201808,
+      "y": 132,
+      "y_high": 1,
+      "camera": 676,
+      "speed": 40,
+      "vertical_speed": 4,
+      "state": 2,
+      "side_timer": 0,
+      "facing": 2,
+      "moving": 1,
+      "crouch": 4,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": [
+        {
+          "slot": 3,
+          "x": 940,
+          "y": 97,
+          "y_high": 1,
+          "fraction": 208
+        }
+      ]
+    },
+    {
+      "site": "impede",
+      "cpu_x": 1,
+      "sampler": 14,
+      "scratch": [
+        1,
+        0,
+        176,
+        84,
+        5
+      ],
+      "frame": 14021,
+      "x256": 256240,
+      "y": 181,
+      "y_high": 1,
+      "camera": 878,
+      "speed": 24,
+      "vertical_speed": 0,
+      "state": 1,
+      "side_timer": 0,
+      "facing": 3,
+      "moving": 1,
+      "crouch": 4,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": [
+        {
+          "slot": 3,
+          "x": 940,
+          "y": 248,
+          "y_high": 1,
+          "fraction": 192
+        }
+      ]
+    },
+    {
+      "site": "impede",
+      "cpu_x": 1,
+      "sampler": 14,
+      "scratch": [
+        2,
+        0,
+        176,
+        84,
+        5
+      ],
+      "frame": 14022,
+      "x256": 255952,
+      "y": 181,
+      "y_high": 1,
+      "camera": 878,
+      "speed": -2,
+      "vertical_speed": 0,
+      "state": 1,
+      "side_timer": 15,
+      "facing": 3,
+      "moving": 2,
+      "crouch": 4,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": [
+        {
+          "slot": 3,
+          "x": 940,
+          "y": 249,
+          "y_high": 1,
+          "fraction": 176
+        }
+      ]
+    },
+    {
+      "site": "impede",
+      "cpu_x": 1,
+      "sampler": 14,
+      "scratch": [
+        2,
+        0,
+        176,
+        84,
+        5
+      ],
+      "frame": 14023,
+      "x256": 256208,
+      "y": 181,
+      "y_high": 1,
+      "camera": 878,
+      "speed": 0,
+      "vertical_speed": 1,
+      "state": 1,
+      "side_timer": 15,
+      "facing": 3,
+      "moving": 2,
+      "crouch": 4,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": [
+        {
+          "slot": 3,
+          "x": 940,
+          "y": 250,
+          "y_high": 1,
+          "fraction": 160
+        }
+      ]
+    },
+    {
+      "site": "impede",
+      "cpu_x": 1,
+      "sampler": 14,
+      "scratch": [
+        2,
+        0,
+        176,
+        84,
+        7
+      ],
+      "frame": 14024,
+      "x256": 256464,
+      "y": 183,
+      "y_high": 1,
+      "camera": 878,
+      "speed": 0,
+      "vertical_speed": 1,
+      "state": 1,
+      "side_timer": 15,
+      "facing": 3,
+      "moving": 2,
+      "crouch": 4,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": [
+        {
+          "slot": 3,
+          "x": 940,
+          "y": 251,
+          "y_high": 1,
+          "fraction": 144
+        }
+      ]
+    },
+    {
+      "site": "impede",
+      "cpu_x": 1,
+      "sampler": 14,
+      "scratch": [
+        2,
+        0,
+        176,
+        84,
+        8
+      ],
+      "frame": 14025,
+      "x256": 256720,
+      "y": 184,
+      "y_high": 1,
+      "camera": 878,
+      "speed": 0,
+      "vertical_speed": 1,
+      "state": 1,
+      "side_timer": 15,
+      "facing": 3,
+      "moving": 2,
+      "crouch": 4,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": [
+        {
+          "slot": 3,
+          "x": 940,
+          "y": 252,
+          "y_high": 1,
+          "fraction": 128
+        }
+      ]
+    },
+    {
+      "site": "impede",
+      "cpu_x": 1,
+      "sampler": 14,
+      "scratch": [
+        2,
+        0,
+        176,
+        84,
+        10
+      ],
+      "frame": 14026,
+      "x256": 256976,
+      "y": 186,
+      "y_high": 1,
+      "camera": 878,
+      "speed": 0,
+      "vertical_speed": 2,
+      "state": 1,
+      "side_timer": 15,
+      "facing": 3,
+      "moving": 2,
+      "crouch": 4,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": [
+        {
+          "slot": 3,
+          "x": 940,
+          "y": 253,
+          "y_high": 1,
+          "fraction": 112
+        }
+      ]
+    },
+    {
+      "site": "impede",
+      "cpu_x": 1,
+      "sampler": 14,
+      "scratch": [
+        2,
+        0,
+        176,
+        84,
+        12
+      ],
+      "frame": 14027,
+      "x256": 257232,
+      "y": 188,
+      "y_high": 1,
+      "camera": 878,
+      "speed": 0,
+      "vertical_speed": 2,
+      "state": 1,
+      "side_timer": 15,
+      "facing": 3,
+      "moving": 2,
+      "crouch": 4,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": [
+        {
+          "slot": 3,
+          "x": 940,
+          "y": 254,
+          "y_high": 1,
+          "fraction": 96
+        }
+      ]
+    },
+    {
+      "site": "impede",
+      "cpu_x": 1,
+      "sampler": 14,
+      "scratch": [
+        2,
+        84,
+        176,
+        84,
+        15
+      ],
+      "frame": 14028,
+      "x256": 257488,
+      "y": 191,
+      "y_high": 1,
+      "camera": 878,
+      "speed": 0,
+      "vertical_speed": 3,
+      "state": 1,
+      "side_timer": 15,
+      "facing": 3,
+      "moving": 2,
+      "crouch": 4,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": [
+        {
+          "slot": 3,
+          "x": 940,
+          "y": 255,
+          "y_high": 1,
+          "fraction": 80
+        }
+      ]
+    },
+    {
+      "site": "land",
+      "cpu_x": 1,
+      "sampler": 14,
+      "scratch": [
+        84,
+        84,
+        192,
+        84,
+        2
+      ],
+      "frame": 14029,
+      "x256": 257776,
+      "y": 194,
+      "y_high": 1,
+      "camera": 878,
+      "speed": 2,
+      "vertical_speed": 3,
+      "state": 1,
+      "side_timer": 15,
+      "facing": 3,
+      "moving": 1,
+      "crouch": 4,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": [
+        {
+          "slot": 3,
+          "x": 940,
+          "y": 0,
+          "y_high": 1,
+          "fraction": 64
+        }
+      ]
+    },
+    {
+      "site": "impede",
+      "cpu_x": 1,
+      "sampler": 17,
+      "scratch": [
+        2,
+        84,
+        176,
+        84,
+        14
+      ],
+      "frame": 14029,
+      "x256": 257776,
+      "y": 192,
+      "y_high": 1,
+      "camera": 878,
+      "speed": 2,
+      "vertical_speed": 0,
+      "state": 0,
+      "side_timer": 15,
+      "facing": 3,
+      "moving": 1,
+      "crouch": 4,
+      "size": 0,
+      "power_status": 2,
+      "area_pointer": 47,
+      "entrance": 0,
+      "lifts": [
+        {
+          "slot": 3,
+          "x": 940,
+          "y": 0,
+          "y_high": 1,
+          "fraction": 64
+        }
+      ]
+    }
+  ],
+  "conditional_timing_bound": {
+    "scope": "Ordinary pre-lift movement and scrolling, same lift and launch X/Y, same warp-zone duration",
+    "lift_minimum_camera_x": 625,
+    "max_camera_step": 3,
+    "prior_min_player_screen_x": 80,
+    "earliest_lift_load_elapsed": 266,
+    "earliest_lift_descent_updates": 169,
+    "minimum_remaining_horizontal_updates": 145,
+    "earliest_source_r000_axis": 7164,
+    "required_source_r000_axis": 7159,
+    "misses_by": 5
+  }
+}
