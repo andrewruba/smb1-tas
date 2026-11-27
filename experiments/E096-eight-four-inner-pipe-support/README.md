@@ -63,3 +63,38 @@ for seed in outer inner-air inner-floor early-ground long-air; do
   python3 experiments/E096-eight-four-inner-pipe-support/continue.py "$seed"
 done
 ```
+
+## Verified contacts
+
+All 2,535 changed histories completed. The inner-floor batch's first
+launch was rejected because the grounded milestone already matched
+at the branch. Moving the observation window one update later let
+the same controller histories run. No changed history entered the
+raised pipe by 16190 or reached playable fish-room control by 16420.
+
+Pinned FCEUX verifies the [long airborne contact](candidates/inner-wall.fm2).
+Right+A on 16165 produces a one-pixel rightward correction. Neutral
+on 16166–16168 repeats it, reaching X2424/Y95 with actual and cached
+horizontal speed zero.
+On 16169 the foot check grounds him at Y96 and the side correction
+returns him to X2423. The furthest rightward pose is still airborne.
+The landing loses the depth and starts with a walking-speed jump cache.
+
+The [best tested launch](candidates/late-jump.fm2) uses Left+Right on
+16164 from the earlier E081 wall support, then Right+A on 16165.
+It reaches X2431.6875/Y64 on the 16183 Down update, 4.3125 pixels
+short of the pipe. The two original-start FCEUX observations agree
+with all 490 compared native values. Playback ends in the tested
+section. [Compact evidence](evidence.json)
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E017-acceleration-physics/physics/trace.py \
+  --movie experiments/E096-eight-four-inner-pipe-support/candidates/inner-wall.fm2 \
+  --out local/experiments/E096/fceux-inner-001 --start 16162 --end 16420
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E017-acceleration-physics/physics/trace.py \
+  --movie experiments/E096-eight-four-inner-pipe-support/candidates/late-jump.fm2 \
+  --out local/experiments/E096/fceux-jump-001 --start 16162 --end 16420
+python3 experiments/E096-eight-four-inner-pipe-support/catalog.py
+```
