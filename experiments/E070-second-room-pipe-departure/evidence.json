@@ -1,0 +1,137 @@
+{
+  "native": {
+    "counters": {
+      "episodes": 776,
+      "control_replays": 1,
+      "emulated_frames": 406748,
+      "comparison_frames": 503,
+      "context_snapshots": 5340,
+      "context_events": 1068
+    },
+    "counts": {
+      "low_floor": 278,
+      "first_following_pipe": 7,
+      "raised_pipe_entry": 1,
+      "fish_room_ready": 1,
+      "arrival_pipe_jump": 644
+    },
+    "baseline": {
+      "low_floor": 15954,
+      "first_following_pipe": 15971,
+      "raised_pipe_entry": 16184,
+      "fish_room_ready": 16354
+    },
+    "first_support": [
+      {
+        "episode": "baseline",
+        "frame": 15971,
+        "x": 1941.0625,
+        "y": 128,
+        "speed": 40
+      },
+      {
+        "episode": "alternate-30-launch15942-hold13-turn0",
+        "frame": 15975,
+        "x": 1945.0625,
+        "y": 128,
+        "speed": 40
+      },
+      {
+        "episode": "alternate-30-launch15942-hold17-turn0",
+        "frame": 15980,
+        "x": 1957.5625,
+        "y": 128,
+        "speed": 40
+      },
+      {
+        "episode": "alternate-30-launch15943-hold13-turn1",
+        "frame": 15976,
+        "x": 1950.0,
+        "y": 128,
+        "speed": 40
+      },
+      {
+        "episode": "alternate-30-launch15943-hold17-turn1",
+        "frame": 15981,
+        "x": 1962.5,
+        "y": 128,
+        "speed": 40
+      },
+      {
+        "episode": "alternate-32-launch15942-hold13-turn0",
+        "frame": 15975,
+        "x": 1944.125,
+        "y": 128,
+        "speed": 40
+      },
+      {
+        "episode": "alternate-32-launch15942-hold17-turn0",
+        "frame": 15980,
+        "x": 1956.625,
+        "y": 128,
+        "speed": 40
+      }
+    ]
+  },
+  "fceux": {
+    "completed_frames": 16420,
+    "comparisons": 456,
+    "checkpoints": [
+      {
+        "frame": 15941,
+        "x": 1866.875,
+        "y": 144,
+        "speed": 26,
+        "facing": 1,
+        "pose": 0
+      },
+      {
+        "frame": 15942,
+        "x": 1868.5625,
+        "y": 139,
+        "speed": 27,
+        "facing": 1,
+        "pose": 1
+      },
+      {
+        "frame": 15975,
+        "x": 1945.0625,
+        "y": 128,
+        "speed": 40,
+        "facing": 1,
+        "pose": 0
+      },
+      {
+        "frame": 15976,
+        "x": 1947.5625,
+        "y": 128,
+        "speed": 40,
+        "facing": 1,
+        "pose": 0
+      }
+    ],
+    "movie_sha256": "230441610e164f88cb743c3ae0aeaa46f0a59e2b316d087634e6d694c403beb8",
+    "trace_sha256": "95f15757b2ca225a22eea144513e10b38b673dd69a3852dd63da0d799d348a68"
+  },
+  "minimum_a_comparison": {
+    "events": {
+      "second_room": 32256,
+      "raised_pipe": 32950,
+      "fish_room": 33120
+    },
+    "elapsed": 864,
+    "r000_elapsed": 437,
+    "later_paratroopa": {
+      "frame": 32916,
+      "previous_completed_frame": 32915,
+      "slot": 2,
+      "x_before": 2435.5,
+      "y_before": 142,
+      "mario_x": 2423.0625,
+      "mario_y": 123,
+      "mario_vertical_speed": -4,
+      "updates_to_pipe": 34,
+      "exact_transfer_stomp_deadline": 16149
+    }
+  }
+}

@@ -116,3 +116,24 @@ It costs substantially more than the baseline when measured from each
 run's playable second-room start. Compare exact retained states and the
 actual third-room readiness, using the unchanged E065 archive.
 [TASVideos #7094S](https://tasvideos.org/7094S)
+
+Pinned FCEUX completed the 16,420-frame original-start replay. All 456
+compared fields across 24 active frames agree with the native witness.
+They include the grounded 15941 position, the 15942 ascent and the
+15975 landing at X1945.0625/Y128. The fish room is absent through the
+replay limit. The witness confirms the route and the failure to carry it
+through the unchanged later inputs.
+
+The archived minimum-A replay starts this room at 32256 and the fish room
+at 33120, an elapsed 864 frames versus R000's 437. At 32915 the last useful
+Paratroopa is X2435.5/Y142, and on 32916 its slot changes from ID 14 to 0
+as Mario's vertical speed changes to −4 at X2423.0625/Y123. These are
+consecutive completed-frame observations consistent with a stomp. The donor
+then enters the raised pipe at 32950. An exact 34-update continuation would
+need that bounce by 16149 to enter by 16183. At 16149 R000 is X2386.0625
+and its corresponding Paratroopa is around X2461/Y146. A different actor
+phase or cheaper ascent would require its own test.
+
+Check the retained timing and positions with
+`python3 experiments/E070-second-room-pipe-departure/catalog.py`.
+No calibrated finish improvement or faster playable section was verified.

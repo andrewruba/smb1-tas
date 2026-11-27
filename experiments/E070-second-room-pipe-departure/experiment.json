@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "E070",
   "title": "Jump directly from the 8-4 second-room arrival pipe",
-  "status": "active",
+  "status": "no_gain",
   "baseline_record": "R000",
   "created_at": "2026-11-27",
-  "summary": "Defined a direct jump from the second-room arrival pipe to the next pipe, bypassing the lower floor. 775 fixed controller histories, no observations yet.",
+  "summary": "775 changed controller histories. FCEUX verifies a direct arrival-pipe jump that skips the lower floor and lands on the next pipe at full speed, four frames late. The other direct supports also trail R000; none starts the fish room earlier. No calibrated finish gain.",
   "record_ids": []
 }
