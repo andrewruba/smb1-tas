@@ -103,3 +103,44 @@ python3 scripts/try_inputs_v3.py --config local/experiments/E071/generated/over-
   --movie experiments/E071-four-two-one-bump/candidates/transferred-control.fm2 \
   --out local/experiments/E071/over-block-001
 ```
+
+The 681 upper episodes completed with a passing restoration check. There
+were 447 full-speed clearances of the west edge, 431 full-speed landings on
+top, 312 observed fresh jumps from the blocks and 312 far-floor arrivals.
+The selected movie first clears the west side at X853.4375/Y117 on 6953,
+lands at X885.9375/Y112 on 6966, jumps again on 6970 and is grounded across
+the gap at X1025.9375/Y176 on 7022. It reaches 7045 grounded at X1083.4375
+with raw speed 40, camera 961 and destination 47/0. This is 33.875px ahead
+of the imported two-bump control and 44px ahead of R000 on the same frame.
+
+## First-pipe transfer and original-start replay
+
+The next pipe begins at X1152/Y160, with a Piranha at X1160. The verified
+[E042 measured-contact geometry](../E042-top-clip-force-phase/direct-pipe/README.md)
+identifies Y135 as the last height that clears the near side, and its
+ordinary jump held A for 26 frames starting at X1106.8125. That passage
+landed on raised blocks at X1204.3125/Y112 at full speed. The earlier route's
+phase and fractional X differ. At the current X1083.4375 state test fresh
+A on 7054–7065 inclusive with 20, 22, 24, 26 or 28 held updates. Hold
+Right+B continuously from completed 7045 through 7099. There are 60 changed
+histories and two controls, a 10,393-update budget and at most 610 context
+snapshots. The milestone is grounded cap speed on the raised blocks,
+with the source pipe target still 47/0. These ordinary transfers test
+whether the new block route retains its time advantage into the next
+piece of distinct terrain.
+
+Replay the selected upper movie from power-on in pinned FCEUX to 7045.
+Compare common player, input and timing bytes across the recorded native
+trace windows. Original-start replay stops before any later inherited
+controller inputs become relevant. The caps and file pins are in
+[the continuation definition](definition-first-pipe.json).
+
+\`\`\`sh
+python3 experiments/E071-four-two-one-bump/pipes.py
+python3 scripts/try_inputs_v3.py --config local/experiments/E071/generated/first-pipe.json \
+  --movie experiments/E071-four-two-one-bump/candidates/over-block.fm2 \
+  --out local/experiments/E071/first-pipe-001
+python3 scripts/measure_timing.py --limit 7045 \
+  --movie experiments/E071-four-two-one-bump/candidates/over-block.fm2 \
+  --out local/experiments/E071/over-block-fceux-001
+\`\`\`
