@@ -67,3 +67,29 @@ python3 scripts/measure_timing.py --limit 16515 \
   --movie experiments/E067-early-pipe-departure/candidates/ceiling-contact.fm2 \
   --out local/experiments/E067/fceux-ceiling-001
 ```
+
+## Ceiling clearance bracket
+
+FCEUX matches the rising witness and its wall speed reset on16,472 at
+X3379.75/Y96. Source recurrence using `ImposeGravity`, the held-A
+force branch and the ceiling head probe reproduces witness Y88/92/96 on
+16,470–16,472 before feedback from the pipe. From the exact16,437 launch,
+the three omitted A holds 13/14/15 predict Y88/83/78 on16,472. The longer
+holds sample the ceiling and lose their upward velocity. Holds14–15 can
+stay above the pipe's left side and potentially catch its top without
+visiting the lower floor between pipes.
+
+The new bracket is24 changed histories. From the same16,427 branch,
+select A on16,434–16,437 for13/14/15 updates with or without a Left+B
+preparation on the preceding update. Keep Right+B outside the preparation
+and A hold through16,487. Test actual Y80 support X3380–3420, record
+the preceding ceiling approach, and include a baseline plus one
+restoration check within17,987 total native updates. No return scenario
+is part of this bracket.
+
+```sh
+python3 experiments/E067-early-pipe-departure/skim.py
+python3 experiments/E067-early-pipe-departure/skim.py --check
+python3 scripts/try_inputs_v3.py --config local/experiments/E067/generated/skim.json \
+  --out local/experiments/E067/skim-001
+```
