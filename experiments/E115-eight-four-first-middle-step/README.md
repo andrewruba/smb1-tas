@@ -55,3 +55,46 @@ python3 experiments/E115-eight-four-first-middle-step/scout.py prepared
 ```
 
 Full trial dumps stay under `local/experiments/E115/`.
+
+## Result
+
+Both 784-history batches and both restoration checks completed. In
+total, 1,376 changed histories landed on the middle step. There were
+174 contacts on 15248 from the first-update jump. Its rightmost
+contact was X52.1875 at raw speed 15, three updates before the
+no-hop route missed the step in E034. The stronger prepared jump landed on 15249
+at X60.8125 and raw speed 24. It uses Left+Right on 15224, Right+A
+on 15225, and three neutral updates beginning on 15230.
+
+| Middle-step witness | Landing frame | X | Raw X speed | Optimistic X on 15263 |
+| --- | ---: | ---: | ---: | ---: |
+| [First-update hop](candidates/early-middle.fm2) | 15248 | 52.1875 | 15 | 80.6875 |
+| [Prepared hop and coast](candidates/fast-middle.fm2) | 15249 | 60.8125 | 24 | 92.3125 |
+
+For this geometry, the earlier pipe needs X92.5 on 15263 even if
+every later step immediately moves at the cap. Granting the prepared
+support two raw speed units on every following update still falls
+0.1875 pixels short. Even X60.9375, the furthest possible position on
+the step, would fall 1/16 pixel short from raw speed 24 on 15249.
+These projections cover ordinary acceleration after the support.
+A different displacement is outside that projection.
+
+Across all tested starts the furthest actual X on 15263 is 88.6875,
+1.375 pixels behind R000. One prepared history briefly led by
+1/8 pixel on 15256 and lost that lead by 15263. No start passed the timing gate or
+earned a pipe continuation.
+
+Pinned FCEUX 2.8.0 replayed both selected movies from power-on.
+All 2 KiB of internal RAM matched the native trace on each of the
+52 changed updates per movie. See the [compact evidence](evidence.json)
+and [catalog script](catalog.py).
+
+```sh
+for label in early-middle fast-middle; do
+  QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+    python3 experiments/E105-eight-four-nearer-fish/verify.py \
+    --movie "experiments/E115-eight-four-first-middle-step/candidates/$label.fm2" \
+    --out "local/experiments/E115/fceux-$label-001" --start 15223 --end 15275
+done
+python3 experiments/E115-eight-four-first-middle-step/catalog.py
+```
