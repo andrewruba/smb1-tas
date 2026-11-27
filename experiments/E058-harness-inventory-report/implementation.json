@@ -1,0 +1,17 @@
+{
+  "id": "E058",
+  "shared_tooling_commit": "592c7b123fdf7f80f43f1e05db869f23f6228cee",
+  "scope": "Six archived runs in definition.json; no emulator or new controller histories",
+  "unit_validation": {
+    "command": "python3 -m unittest discover -s tests",
+    "passed": 102,
+    "new_inventory_tests": 46
+  },
+  "files_sha256": {
+    "scripts/report_inventory_events.py": "b3be987825a58cb486dd4997cbd99a5724202bea4de7659099aad0c59c75c7eb",
+    "tests/test_report_inventory_events.py": "4c512ea3cb84f0e16b129e8048f40227d1ad81a16ac5b2db38c278e08f7246ca",
+    "tests/test_report_inventory_adapters.py": "5caf9e45bb6aaf28bb3f6f3e9ae38395fab98fca0c0cb6a57e62626f5325c009",
+    "docs/INVENTORY_REPORT.md": "5aabee523a08b7b1e1cba4de1ec933e8a98376b05f7fdb2f4b8bb6e5f9a091af",
+    "experiments/E058-harness-inventory-report/check.py": "663f8a4b65402ee3ebba1420727e48af71afa99aae9b78916b14c7400cb36a20"
+  }
+}
