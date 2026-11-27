@@ -216,3 +216,24 @@ QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
 python3 experiments/E121-four-two-opening-acceleration/pipe.py > local/experiments/E121/pipe-model.json
 python3 experiments/E121-four-two-opening-acceleration/pipe.py --replay
 ```
+
+## Verified outcome
+
+All 2,328 fixed controller histories and four restoration
+comparisons completed. Pinned FCEUX from power-on verifies
+full speed on 6632, the far-side floor on 6680, the retuned
+clip floor on 6796, and X1332.125/Y128 at raw speed 40 on
+7152. All 54 overlapping native snapshots match full internal
+RAM. The approach retains 132 integer pixels of separation.
+
+The [Down screen](evidence.json) evaluated 4,249,031 ordinary
+ground transitions. It finds no zero-scroll Down entry from
+that grounded approach through 7162, so no modeled input earns
+a pipe replay. This result covers the exact retained approach
+with ordinary flat-top movement. It leaves changed air or
+collision states outside the calculation. No earlier warp-room
+arrival, transition or displayed finish has been measured.
+
+```sh
+python3 experiments/E121-four-two-opening-acceleration/catalog.py
+```

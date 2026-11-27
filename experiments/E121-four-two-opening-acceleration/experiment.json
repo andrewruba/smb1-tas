@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "E121",
   "title": "Check for a faster opening before the 4-2 clips",
-  "status": "active",
+  "status": "partial_gain",
   "baseline_record": "R000",
   "created_at": "2026-11-27",
-  "summary": "Checks for a different falling or grounded acceleration sequence before the first gap in 4-2, where a lead can survive the later speed cap.",
+  "summary": "Pinned FCEUX verifies full speed two frames earlier, a clip floor on 6796, and a 7/16-pixel source approach lead with 132 pixels of camera separation. The grounded Down screen finds no zero-scroll entry through 7162.",
   "record_ids": []
 }

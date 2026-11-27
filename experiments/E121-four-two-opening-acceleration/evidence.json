@@ -1,0 +1,531 @@
+{
+  "batches": {
+    "carry": {
+      "manifest_sha256": "17e3ee969d74cf3ef2860cad7bfaebd5d165242fa6ff402fd6d6778a878602d8",
+      "source": {
+        "commit": "f765e861b8f26889b16b3d526fb17aad62d5d405",
+        "dirty": false
+      },
+      "counters": {
+        "episodes": 241,
+        "control_replays": 1,
+        "emulated_frames": 69746,
+        "comparison_frames": 261
+      },
+      "milestones": {
+        "far-gap-ground/6680": 36,
+        "far-gap-ground/6681": 66,
+        "far-gap-ground/6682": 54,
+        "far-gap-ground/6683": 42,
+        "far-gap-ground/6684": 30,
+        "far-gap-ground/6685": 12,
+        "first-cap/6632": 48,
+        "first-cap/6633": 96,
+        "first-cap/6634": 96,
+        "usable-recovery/6843": 1
+      },
+      "hashes": {
+        "movie": "a98f40b4baf33cf0e1e7a2fe37c58f11009da2455edfb3aff21485c48f089834",
+        "config": "eb5a960fa87092da4e14bd90088d50a7891a46a2f9e9dd7a174217da5001413d",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+        "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+        "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+      },
+      "outputs": {
+        "runner.log": "649b94f68c74b8efe4e0d8977d821919fd02b81b1fe98fab35e7cf5c03618ae7",
+        "complete.txt": "94829dba18fb5152628ac6180018346eee7497a3c42e5dd7290aa33c78bd3ec0",
+        "trace.csv": "c1f1c36d8e8db63dc087e63d1415455dc4dbe676c36272cc4eafe09bec4a3f54",
+        "milestones-raw.csv": "320b92db242121469e80ef81999e9d0878ba6ca0349391a403e45f6a27d7b966",
+        "episodes.csv": "a73b965dbb04de256faae31908a0aaa8b01d05b007e7ff0b7c6d369acdb18e60",
+        "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+        "job.lua": "37cc38a514a5a5983abdcbba5117b28e411ca7c4a9a1e404e6a809857966174c",
+        "milestones.csv": "ebab5e8818151828d715381b6e7f1f65e2ce5eac9c0ec5b8d15dd97253a64a51"
+      }
+    },
+    "clip-model": {
+      "manifest_sha256": "771506ccd2b203da9d42afa9fbf2d4ccff1b4df78f3104cda7e3d51b16049892",
+      "source": {
+        "commit": "c6e390535a1d73f7579851b3a5e4dbec9f6a9a2f",
+        "dirty": false
+      },
+      "counters": {
+        "episodes": 865,
+        "control_replays": 1,
+        "emulated_frames": 34482,
+        "comparison_frames": 32
+      },
+      "milestones": {
+        "clip-floor/6796": 1,
+        "top-contact/6789": 3,
+        "top-contact/6790": 1,
+        "top-contact/6792": 2,
+        "top-contact/6793": 2,
+        "top-contact/6794": 1,
+        "top-contact/6795": 1
+      },
+      "hashes": {
+        "movie": "03f902062cb3009320a1c3cc0abfd608dca28ab70f23df1034dc0f272965ea50",
+        "config": "5381059f391f1e6e4c042864c0fb226d12d735826cd1a78b27849307a5021f19",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+        "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+        "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+      },
+      "outputs": {
+        "runner.log": "c3b4ec9334ed156e5326343185b7ffe74ec51b268fe141545111ce69cef29dab",
+        "complete.txt": "afdc8c2b21d33df8def748db8e47ace4c694db7aa16f10eb70efab87f5e7f040",
+        "trace.csv": "f03495682b8d9daaa935278425d03868fcb6e9e21fecd996db690148451b7138",
+        "milestones-raw.csv": "2ad948283b781611de2783f45fdc6163f73b4d2aba89c742a93c7927a376186a",
+        "episodes.csv": "a00691bc075e94e65ab0643c5e5acfb55f6342afe322f7cd4541a17c90297f68",
+        "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+        "job.lua": "1fcdfac41b903ef9d20624904791e7f97b343df5e0848ba22dc5c2e679986f0f",
+        "milestones.csv": "f89264c997621ec236fa1038b7b112cc9e19340b52ee9dd69156fb74d8c35e75"
+      }
+    },
+    "clip-right": {
+      "manifest_sha256": "83d1fe88dda1698cbc94568bbdaec22d7bc5275d64cd8bc3613d2ed3362407f5",
+      "source": {
+        "commit": "c6e390535a1d73f7579851b3a5e4dbec9f6a9a2f",
+        "dirty": false
+      },
+      "counters": {
+        "episodes": 865,
+        "control_replays": 1,
+        "emulated_frames": 34482,
+        "comparison_frames": 32
+      },
+      "milestones": {
+        "top-contact/6793": 2,
+        "top-contact/6795": 1
+      },
+      "hashes": {
+        "movie": "e8f7758edfea444459979fa8636e78a440494928bdc4b4d68e4ff4f3f97f12ad",
+        "config": "5381059f391f1e6e4c042864c0fb226d12d735826cd1a78b27849307a5021f19",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+        "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+        "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+      },
+      "outputs": {
+        "runner.log": "c3b4ec9334ed156e5326343185b7ffe74ec51b268fe141545111ce69cef29dab",
+        "complete.txt": "afdc8c2b21d33df8def748db8e47ace4c694db7aa16f10eb70efab87f5e7f040",
+        "trace.csv": "839b36ba4a5227d7331fb11e1d9dae6c6baa5b0b1bfeac584e78c543b9b8d0c7",
+        "milestones-raw.csv": "1bdac1673957f395ed1e55a1a47bf2928cef18213f842813666f4deb880be916",
+        "episodes.csv": "ad790a6d53819dca9595547c274334a2bb0bc198a2c2e8721ba4b33e3caa7953",
+        "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+        "job.lua": "cc2d0eb08790ab434b05624bdc44c48b5b1310c35eaedcc7421cc5d38b10c9e5",
+        "milestones.csv": "cdf0725a4d7c746ae15e585cb1f1b09b5e9e5e8caede468f41b2593b28cd041f"
+      }
+    },
+    "recover": {
+      "manifest_sha256": "5e298ce55ddb36917e3c217fdb6609a1fb08a41ef7859d88b9ece17d768af082",
+      "source": {
+        "commit": "b26044d56bb557ef1ab623607a9826381b594b64",
+        "dirty": false
+      },
+      "counters": {
+        "episodes": 361,
+        "control_replays": 1,
+        "emulated_frames": 135668,
+        "comparison_frames": 356
+      },
+      "milestones": {
+        "settled-recovery/6843": 234,
+        "source-approach/7152": 58
+      },
+      "hashes": {
+        "movie": "dc5667f13f18da5fde78b7343f8b926324126cca06eba04f0979cbc6248dfdb9",
+        "config": "10c3633e158fc40683c0c2c746b8b24db68401c6d21a89a5231b11f6c48a7428",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+        "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+        "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+      },
+      "outputs": {
+        "runner.log": "8e54b02930e1ea2c9d57a2f6acea821cb139da8c005a166e95bb68c93c34bfb2",
+        "complete.txt": "539cd1df8cefd80a7318cf1d826fd8eef24ab934b624da89c40b3daed517a17d",
+        "trace.csv": "448958bc4e0e560174ff9030fbba554a5d470c23331b178eb8b0a728ce8467eb",
+        "milestones-raw.csv": "57dd9f130cba01be3b6d7daae9faa5941961df83ce3c6e6ec92d1141ee9ce994",
+        "episodes.csv": "1632db73e14dfc536a7ccb37e99e133ad52ddcf5d016b650172f1b6be772d3ed",
+        "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+        "job.lua": "692bb70152efedfe0f326c9700df8a0094fc93a1fbc8ecd5726f3e021896ab9e",
+        "milestones.csv": "11935ba7bd26a6dca0ba50c0f03ebe0eeff149deb191ab38e913f42f86fae104"
+      }
+    }
+  },
+  "opening_replay": {
+    "hashes": {
+      "movie": "e8f7758edfea444459979fa8636e78a440494928bdc4b4d68e4ff4f3f97f12ad",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+      "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+    },
+    "trace_sha256": "57fcc9a93a1a89e53f9d8589bb1b719f2b2daa12a2f21807c391426ed09cc39f",
+    "overlap": 30,
+    "checkpoints": [
+      {
+        "frame": 6618,
+        "x": 62.3125,
+        "y": 176,
+        "camera": 0,
+        "separation": 62.3125,
+        "raw_x": 20,
+        "x_force": 200,
+        "cache": 20,
+        "facing": 1,
+        "moving": 1,
+        "state": 0,
+        "side_timer": 0,
+        "pointer": 65,
+        "entrance": 6
+      },
+      {
+        "frame": 6624,
+        "x": 71.25,
+        "y": 176,
+        "camera": 0,
+        "separation": 71.25,
+        "raw_x": 26,
+        "x_force": 32,
+        "cache": 26,
+        "facing": 2,
+        "moving": 1,
+        "state": 0,
+        "side_timer": 0,
+        "pointer": 65,
+        "entrance": 6
+      },
+      {
+        "frame": 6625,
+        "x": 72.9375,
+        "y": 171,
+        "camera": 0,
+        "separation": 72.9375,
+        "raw_x": 27,
+        "x_force": 232,
+        "cache": 27,
+        "facing": 2,
+        "moving": 1,
+        "state": 1,
+        "side_timer": 0,
+        "pointer": 65,
+        "entrance": 6
+      },
+      {
+        "frame": 6632,
+        "x": 88.0625,
+        "y": 140,
+        "camera": 5,
+        "separation": 83.0625,
+        "raw_x": 40,
+        "x_force": 96,
+        "cache": 40,
+        "facing": 2,
+        "moving": 1,
+        "state": 1,
+        "side_timer": 0,
+        "pointer": 65,
+        "entrance": 6
+      },
+      {
+        "frame": 6636,
+        "x": 98.0625,
+        "y": 126,
+        "camera": 11,
+        "separation": 87.0625,
+        "raw_x": 40,
+        "x_force": 128,
+        "cache": 40,
+        "facing": 2,
+        "moving": 1,
+        "state": 1,
+        "side_timer": 0,
+        "pointer": 65,
+        "entrance": 6
+      },
+      {
+        "frame": 6680,
+        "x": 208.0625,
+        "y": 176,
+        "camera": 96,
+        "separation": 112.0625,
+        "raw_x": 40,
+        "x_force": 224,
+        "cache": 40,
+        "facing": 2,
+        "moving": 1,
+        "state": 0,
+        "side_timer": 0,
+        "pointer": 65,
+        "entrance": 6
+      },
+      {
+        "frame": 6774,
+        "x": 443.0625,
+        "y": 171,
+        "camera": 331,
+        "separation": 112.0625,
+        "raw_x": 40,
+        "x_force": 28,
+        "cache": 40,
+        "facing": 2,
+        "moving": 1,
+        "state": 1,
+        "side_timer": 0,
+        "pointer": 47,
+        "entrance": 0
+      },
+      {
+        "frame": 6787,
+        "x": 467.75,
+        "y": 121,
+        "camera": 356,
+        "separation": 111.75,
+        "raw_x": 0,
+        "x_force": 252,
+        "cache": 32,
+        "facing": 2,
+        "moving": 1,
+        "state": 1,
+        "side_timer": 16,
+        "pointer": 47,
+        "entrance": 0
+      }
+    ]
+  },
+  "clip_replay": {
+    "hashes": {
+      "movie": "dc5667f13f18da5fde78b7343f8b926324126cca06eba04f0979cbc6248dfdb9",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+      "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+    },
+    "trace_sha256": "71202b6ebb010974b5252a19a9801427279d8d1240cf613d342118fbdbaa3dec",
+    "overlap": 5,
+    "checkpoints": [
+      {
+        "frame": 6789,
+        "x": 472.125,
+        "y": 118,
+        "camera": 361,
+        "separation": 111.125,
+        "raw_x": 0,
+        "x_force": 136,
+        "cache": 36,
+        "facing": 2,
+        "moving": 1,
+        "state": 1,
+        "side_timer": 16,
+        "pointer": 47,
+        "entrance": 0
+      },
+      {
+        "frame": 6796,
+        "x": 479.0,
+        "y": 128,
+        "camera": 361,
+        "separation": 118.0,
+        "raw_x": 0,
+        "x_force": 192,
+        "cache": 0,
+        "facing": 2,
+        "moving": 2,
+        "state": 0,
+        "side_timer": 16,
+        "pointer": 47,
+        "entrance": 0
+      },
+      {
+        "frame": 6797,
+        "x": 480.0,
+        "y": 128,
+        "camera": 361,
+        "separation": 119.0,
+        "raw_x": 0,
+        "x_force": 0,
+        "cache": 0,
+        "facing": 2,
+        "moving": 2,
+        "state": 0,
+        "side_timer": 16,
+        "pointer": 47,
+        "entrance": 0
+      },
+      {
+        "frame": 6798,
+        "x": 481.0,
+        "y": 128,
+        "camera": 361,
+        "separation": 120.0,
+        "raw_x": 0,
+        "x_force": 0,
+        "cache": 0,
+        "facing": 2,
+        "moving": 2,
+        "state": 0,
+        "side_timer": 16,
+        "pointer": 47,
+        "entrance": 0
+      }
+    ]
+  },
+  "approach_replay": {
+    "hashes": {
+      "movie": "133b9f3f4de46eab4864561ca3bfbcd77d74f1ab7754c19fdcb250ea9b3fe58e",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+      "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+    },
+    "trace_sha256": "4c9d67ea8e309c60f82a58e56106d574b7d80e413ba47ed2660fb70859dc238c",
+    "overlap": 19,
+    "checkpoints": [
+      {
+        "frame": 6843,
+        "x": 559.6875,
+        "y": 112,
+        "camera": 427,
+        "separation": 132.6875,
+        "raw_x": 40,
+        "x_force": 240,
+        "cache": 40,
+        "facing": 1,
+        "moving": 1,
+        "state": 0,
+        "side_timer": 0,
+        "pointer": 47,
+        "entrance": 0
+      },
+      {
+        "frame": 7149,
+        "x": 1324.625,
+        "y": 116,
+        "camera": 1192,
+        "separation": 132.625,
+        "raw_x": 40,
+        "x_force": 184,
+        "cache": 40,
+        "facing": 2,
+        "moving": 1,
+        "state": 1,
+        "side_timer": 0,
+        "pointer": 47,
+        "entrance": 0
+      },
+      {
+        "frame": 7152,
+        "x": 1332.125,
+        "y": 128,
+        "camera": 1200,
+        "separation": 132.125,
+        "raw_x": 40,
+        "x_force": 184,
+        "cache": 40,
+        "facing": 2,
+        "moving": 1,
+        "state": 0,
+        "side_timer": 0,
+        "pointer": 47,
+        "entrance": 0
+      }
+    ]
+  },
+  "fastest_approach": {
+    "trial": "j6797-p18-a1-h2-t1",
+    "frame": 7152,
+    "x": 1336.0625,
+    "y": 128,
+    "camera": 1207,
+    "separation": 129.0625,
+    "raw_x": 40,
+    "x_force": 160,
+    "cache": 40,
+    "facing": 1,
+    "moving": 1,
+    "state": 0,
+    "side_timer": 0,
+    "pointer": 47,
+    "entrance": 0
+  },
+  "best_approach_with_separation": {
+    "trial": "j6799-p18-a1-h1-t0",
+    "frame": 7152,
+    "x": 1332.125,
+    "y": 128,
+    "camera": 1200,
+    "separation": 132.125,
+    "raw_x": 40,
+    "x_force": 156,
+    "cache": 40,
+    "facing": 2,
+    "moving": 1,
+    "state": 0,
+    "side_timer": 0,
+    "pointer": 47,
+    "entrance": 0
+  },
+  "down_screen": {
+    "source_trace_sha256": "4c9d67ea8e309c60f82a58e56106d574b7d80e413ba47ed2660fb70859dc238c",
+    "transitions": 4249031,
+    "frames": [
+      {
+        "frame": 7153,
+        "active_states": 4,
+        "zero_scroll_entries": 0
+      },
+      {
+        "frame": 7154,
+        "active_states": 21,
+        "zero_scroll_entries": 0
+      },
+      {
+        "frame": 7155,
+        "active_states": 103,
+        "zero_scroll_entries": 0
+      },
+      {
+        "frame": 7156,
+        "active_states": 457,
+        "zero_scroll_entries": 0
+      },
+      {
+        "frame": 7157,
+        "active_states": 1884,
+        "zero_scroll_entries": 0
+      },
+      {
+        "frame": 7158,
+        "active_states": 7208,
+        "zero_scroll_entries": 0
+      },
+      {
+        "frame": 7159,
+        "active_states": 24448,
+        "zero_scroll_entries": 0
+      },
+      {
+        "frame": 7160,
+        "active_states": 72263,
+        "zero_scroll_entries": 0
+      },
+      {
+        "frame": 7161,
+        "active_states": 143554,
+        "zero_scroll_entries": 0
+      },
+      {
+        "frame": 7162,
+        "active_states": 110992,
+        "zero_scroll_entries": 0
+      }
+    ],
+    "leaders": []
+  }
+}

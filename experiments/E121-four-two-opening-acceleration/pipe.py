@@ -94,7 +94,9 @@ def main():
         print(json.dumps(result, indent=2))
         return
     assert result == json.loads(MODELED.read_text())
-    assert result["leaders"], "No model entries earn native replay"
+    if not result["leaders"]:
+        print("No modeled entry reaches the replay gate.")
+        return
     path = OUT / "pipe.json"
     with path.open("x") as stream:
         stream.write(json.dumps(config(result["leaders"]), indent=2) + "\n")
