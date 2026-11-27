@@ -1,0 +1,217 @@
+{
+  "conditional_bound": {
+    "earliest_head": 16152,
+    "entry_min": 16184,
+    "fall_floor_min": 9,
+    "floor_to_support_min": 13,
+    "required_entry": 16183,
+    "scope": "same fullspeed envelope; ordinary small-Mario terrain only; no enemy bounce or external position writer",
+    "support_to_pipe_min": 10
+  },
+  "e038": {
+    "entry_tile_counts": {
+      "95": 414
+    },
+    "paths.csv": {
+      "logged_y112_support": [],
+      "postframe_head_region": [],
+      "rows": 211
+    },
+    "search": {
+      "adaptive_expansions": 925728,
+      "best_room_ready": 16354,
+      "generated_entry_states": 414,
+      "status": "complete",
+      "terminal_continuations": 64
+    },
+    "useful.csv": {
+      "logged_y112_support": [],
+      "postframe_head_region": [],
+      "rows": 41078
+    }
+  },
+  "e044": {
+    "observed-001": {
+      "history_rows": {
+        "baseline": 384,
+        "hold-5": 384,
+        "hold-6": 384,
+        "hold-7": 384,
+        "noop": 384
+      },
+      "postframe_head_region": [],
+      "rows": 1920,
+      "tile_counts": {
+        "0": 680,
+        "95": 1240
+      },
+      "tile_counts_16125_16183": {
+        "95": 295
+      }
+    },
+    "recovery-observed-001": {
+      "history_rows": {
+        "baseline": 335,
+        "jump-16087-h10": 335,
+        "jump-16087-h12": 335,
+        "jump-16087-h16": 335,
+        "jump-16087-h24": 335,
+        "jump-16087-h6": 335,
+        "jump-16087-h8": 335,
+        "jump-16088-h10": 335,
+        "jump-16088-h12": 335,
+        "jump-16088-h16": 335,
+        "jump-16088-h24": 335,
+        "jump-16088-h6": 335,
+        "jump-16088-h8": 335,
+        "jump-16089-h10": 335,
+        "jump-16089-h12": 335,
+        "jump-16089-h16": 335,
+        "jump-16089-h24": 335,
+        "jump-16089-h6": 335,
+        "jump-16089-h8": 335,
+        "jump-16090-h10": 335,
+        "jump-16090-h12": 335,
+        "jump-16090-h16": 335,
+        "jump-16090-h24": 335,
+        "jump-16090-h6": 335,
+        "jump-16090-h8": 335,
+        "jump-16091-h10": 335,
+        "jump-16091-h12": 335,
+        "jump-16091-h16": 335,
+        "jump-16091-h24": 335,
+        "jump-16091-h6": 335,
+        "jump-16091-h8": 335,
+        "noop": 335
+      },
+      "postframe_head_region": [],
+      "rows": 10720,
+      "tile_counts": {
+        "0": 3202,
+        "95": 7518
+      },
+      "tile_counts_16125_16183": {
+        "95": 1888
+      }
+    }
+  },
+  "envelope_anchor": {
+    "bounce_timer": 0,
+    "engine": 8,
+    "frame": 16070,
+    "speed": 40,
+    "state": 0,
+    "tile": 95,
+    "vy": 0,
+    "x": 2188.5625,
+    "y": 176
+  },
+  "new_emulated_frames": 0,
+  "new_histories": 0,
+  "pins": {
+    "experiments/E038-raised-pipe-input-beam/search.lua": "06485b878f9d5182b7ca89ec13a3bc774a5968828368359e213cb9f3bed099e6",
+    "experiments/E044-upstream-paratroopa/coast-audit.md": "0e4e00b5cd0c633e76abbe118bfa103b4f92d939e322e709db5b136bebd9495d",
+    "experiments/E044-upstream-paratroopa/earlier-floor-audit.md": "e7855bf78ac80a1a0284628f4932a1dcb0be90309c3937a0de346d6946e600b4",
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164",
+    "local/experiments/E038/approach-001/entries.csv": "3071f4242e6d343d9f0d0fde122050d340b25230c604d082dc3ea511991fdd49",
+    "local/experiments/E038/approach-001/paths.csv": "12d19a26b33152f93f0bfe715728fd8bb4a9bfd2ab184ea691351d9d17be60da",
+    "local/experiments/E038/approach-001/search.json": "03607296fc73bd0cc36be47ad19941f195387aed499099fbb6d7e545ce5f8ee6",
+    "local/experiments/E038/approach-001/useful.csv": "f863a8b0c17a21721f1bd0f04bac60e4fb1ed025c739f62398c97cb39054c51e",
+    "local/experiments/E044/observed-001/geometry-ram.csv": "47a62926b6b91462d2e2a8b57b1e6ec7b3e345660f37e8485371fcc67bc02554",
+    "local/experiments/E044/observed-001/observation.json": "9f729fc39b11987ddba13722d4c03aed0218e989a04fae70ddf4005aa0f8f4cc",
+    "local/experiments/E044/recovery-observed-001/geometry-ram.csv": "c0eb0eb81c09d16754c6873ae59029e303a2dca5f2cff72b90666be37ef47742",
+    "local/experiments/E044/recovery-observed-001/observation.json": "94913a917c4e9fd5786af4a6e9bdda824e3d175d70c0737ecfee457d3fe1266b"
+  },
+  "terrain_witness": {
+    "columns": {
+      "2384": {
+        "112": 0,
+        "128": 0,
+        "144": 0,
+        "160": 0,
+        "176": 0,
+        "192": 0,
+        "208": 98,
+        "224": 98,
+        "32": 98,
+        "48": 0,
+        "64": 0,
+        "80": 0,
+        "96": 0
+      },
+      "2400": {
+        "112": 0,
+        "128": 0,
+        "144": 95,
+        "160": 0,
+        "176": 0,
+        "192": 0,
+        "208": 98,
+        "224": 98,
+        "32": 98,
+        "48": 0,
+        "64": 0,
+        "80": 0,
+        "96": 0
+      },
+      "2416": {
+        "112": 0,
+        "128": 0,
+        "144": 0,
+        "160": 0,
+        "176": 0,
+        "192": 0,
+        "208": 98,
+        "224": 98,
+        "32": 98,
+        "48": 0,
+        "64": 0,
+        "80": 0,
+        "96": 0
+      },
+      "2432": {
+        "112": 20,
+        "128": 20,
+        "144": 98,
+        "160": 0,
+        "176": 0,
+        "192": 0,
+        "208": 98,
+        "224": 98,
+        "32": 98,
+        "48": 0,
+        "64": 0,
+        "80": 0,
+        "96": 16
+      },
+      "2448": {
+        "112": 21,
+        "128": 21,
+        "144": 98,
+        "160": 0,
+        "176": 0,
+        "192": 0,
+        "208": 98,
+        "224": 98,
+        "32": 98,
+        "48": 0,
+        "64": 0,
+        "80": 0,
+        "96": 17
+      }
+    },
+    "frame": 16150,
+    "state": {
+      "bounce_timer": 0,
+      "engine": 8,
+      "speed": 40,
+      "state": 1,
+      "tile": 95,
+      "vy": -3,
+      "x": 2388.5625,
+      "y": 114
+    },
+    "trial_id": "jump-16090-h6"
+  }
+}

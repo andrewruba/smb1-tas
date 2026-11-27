@@ -1,0 +1,49 @@
+{
+  "experiment": "E055",
+  "kind": "source and retained-evidence audit",
+  "baseline_record": "R000",
+  "new_input_histories": 0,
+  "new_emulator_runs": 0,
+  "audit_inputs_and_scripts_sha256": {
+    "experiments/E055-alternate-contact-routes/PLAN.md": "6782e523abbf140aab4fff3a614194cdca15a0ba519803435cd0d703d39de859",
+    "experiments/E055-alternate-contact-routes/check.py": "99fef880db7b2d8038678ae053c627a0e709c84bba9291e29c800334c51514fa",
+    "experiments/E055-alternate-contact-routes/entrance-pose-route/README.md": "70f3fcdb356ec714de8ebca431c9b60e8ea71600b283c2d13c7e197235fefe52",
+    "experiments/E055-alternate-contact-routes/entrance-pose-route/facts.json": "eb284e1aa622c49546f4e181f37b515ff3648eb0ef8542cb94764956a92a6459",
+    "experiments/E055-alternate-contact-routes/entrance-pose-route/route-records.csv": "8c4a5d588e3e548610d29e8a840efb93a2ad1c1d94724e3246d42936312913b5",
+    "experiments/E055-alternate-contact-routes/entrance-pose-route/selected-states.csv": "9ee4bb4b47da032dcc1a867ac91201cef92d1e96cf817a6af0c4d7011821d9d7",
+    "experiments/E055-alternate-contact-routes/powered-pipe-route/README.md": "454622f1f162d5d49ecfbcb471a90adfdf2b582cb43b7436a0fc2ca1d2421318",
+    "experiments/E055-alternate-contact-routes/powered-pipe-route/audit.py": "ad8e92c63514452894d7e4c9b7e1a09040257cf7ffc4fd4fee96e7427b863638",
+    "experiments/E055-alternate-contact-routes/powered-pipe-route/facts.json": "2d65097078e3abf8548decb330df7b66adaa4339cc6b728e466595e5d2de2505",
+    "experiments/E055-alternate-contact-routes/revealed-block-route/README.md": "d789b38134bee1b842ec770d0e7bf392509e0012b7a6ae95830daf5529addc8f",
+    "experiments/E055-alternate-contact-routes/revealed-block-route/audit.py": "c7dab6fc64bc1470349eb70064ff851bfcd52d1ec2f08133833731c40169037b",
+    "experiments/E055-alternate-contact-routes/revealed-block-route/facts.json": "ed14e07fd59097acb31f108adf62c32053cfff67197efb311100cf197a222fa8",
+    "experiments/E055-alternate-contact-routes/shell-flag-route/README.md": "8565f4e29d7ecbe7f1f4e04e31409ff22b8e8bbe453b93e15dec88e7b06c88ef",
+    "experiments/E055-alternate-contact-routes/shell-flag-route/audit.py": "09144a334ebd3bbcebf4fdce0a0372bd0d0f314d106aa78877c4dbb49b0dbffd",
+    "experiments/E055-alternate-contact-routes/shell-flag-route/facts.json": "ed14ee497e6ada1eb8b0b96dcd0b3b07c775a7feed78558bb8cf7bbf86dd6492",
+    "experiments/E055-alternate-contact-routes/shell-flag-route/inherited-vertical-prerequisite.md": "c57866f72f90b5d46b9008440d6f59efc2d373c81d38279e42f088f2a29aa432",
+    "experiments/E055-alternate-contact-routes/shell-pipe-route/README.md": "ea0ea6e25c2eceadbcc65f1b90952ff28d79e1c77424f5b88890c5bd66ef5044",
+    "experiments/E055-alternate-contact-routes/shell-pipe-route/audit.py": "e99b7d307073c7bbc83c2dcff9c98dd0eac372bd893271d8f069c8084f728393",
+    "experiments/E055-alternate-contact-routes/shell-pipe-route/facts.json": "021f50f2bfe359a0b934ce7fedfbe0fe0bae27ca164f3efd69cab290280d81a3"
+  },
+  "fact_files": [
+    "powered-pipe-route/facts.json",
+    "entrance-pose-route/facts.json",
+    "shell-pipe-route/facts.json",
+    "shell-flag-route/facts.json",
+    "revealed-block-route/facts.json"
+  ],
+  "reproduction_scripts": {
+    "powered-pipe-route/audit.py": [
+      "powered-pipe-route/facts.json"
+    ],
+    "shell-pipe-route/audit.py": [
+      "shell-pipe-route/facts.json"
+    ],
+    "shell-flag-route/audit.py": [
+      "shell-flag-route/facts.json"
+    ]
+  },
+  "verification_scripts": [
+    "revealed-block-route/audit.py"
+  ]
+}

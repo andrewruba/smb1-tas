@@ -1,0 +1,581 @@
+{
+  "scope": "Source arithmetic and existing traces only; no input trials or replay.",
+  "sha256": {
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/levels/enemies.asm": "6757f4541c62467555302e26135faad42ef2ecc4ae6a267b29ad20c52615efe2",
+    "local/experiments/E025/fresh-r000-001/trace.csv": "558082d7de5a2e64159893bd3df96615c9a5f66593e85c964a45489f894a919c",
+    "local/experiments/E025/fresh-r000-001/columns.csv": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "local/experiments/E016/fceux-upstream-tie-001/trace.csv": "2ca9a9af309155e6223a1128f1cc862b809f985d65f8d791bdef75679593b8b0",
+    "local/experiments/E016/fceux-upstream-transient-001/trace.csv": "7a871df8fd88efd39f94e014cf0372107c6e8b3c3d0b857c4b8c40e980441ed0",
+    "experiments/E015-bill-route-rebuild/shell/README.md": "60065ae15e271fae5d624a62bc2612ea82319c8cba9ccc7811941d271e89626d",
+    "experiments/E015-bill-route-rebuild/double-stomp/CONTINUATION.md": "94e81cae3b2fec4215a9f778493bdc598a244dfca9500ce4549fe5f8230d3502",
+    "experiments/E049-enemy-assisted-endings/source-review/shell-flag-prerequisites.md": "d4d75a3bedfa86d79fd926a2169549870b230013b84d42d85f6187aefef51fad",
+    "experiments/E050-eight-two-screen-edge/timeline-review/README.md": "bc3de4c2cbc230d322dde691d44bdd585d33f797448783b4f9c492091a15db3b",
+    "experiments/E051-castle-star-slot-overwrite/slot-pressure-review/README.md": "73aff77dd8ac724c2d690d05d6bf1270e4e487ee2d19915c495f7b967ef050e3"
+  },
+  "traces": {
+    "R000": {
+      "first": {
+        "frame": 12208,
+        "slot": 1,
+        "flag": 1,
+        "id": 14,
+        "state": 0,
+        "x": 3248,
+        "y": 104,
+        "direction": 2
+      },
+      "last": {
+        "frame": 12272,
+        "slot": 1,
+        "flag": 1,
+        "id": 14,
+        "state": 0,
+        "x": 3216,
+        "y": 99,
+        "direction": 2
+      },
+      "minimum_y": 62,
+      "minimum_rows": [
+        {
+          "frame": 12243,
+          "slot": 1,
+          "flag": 1,
+          "id": 14,
+          "state": 0,
+          "x": 3231,
+          "y": 62,
+          "direction": 2
+        },
+        {
+          "frame": 12244,
+          "slot": 1,
+          "flag": 1,
+          "id": 14,
+          "state": 0,
+          "x": 3230,
+          "y": 62,
+          "direction": 2
+        },
+        {
+          "frame": 12245,
+          "slot": 1,
+          "flag": 1,
+          "id": 14,
+          "state": 0,
+          "x": 3230,
+          "y": 62,
+          "direction": 2
+        },
+        {
+          "frame": 12246,
+          "slot": 1,
+          "flag": 1,
+          "id": 14,
+          "state": 0,
+          "x": 3229,
+          "y": 62,
+          "direction": 2
+        },
+        {
+          "frame": 12247,
+          "slot": 1,
+          "flag": 1,
+          "id": 14,
+          "state": 0,
+          "x": 3229,
+          "y": 62,
+          "direction": 2
+        },
+        {
+          "frame": 12248,
+          "slot": 1,
+          "flag": 1,
+          "id": 14,
+          "state": 0,
+          "x": 3228,
+          "y": 62,
+          "direction": 2
+        },
+        {
+          "frame": 12249,
+          "slot": 1,
+          "flag": 1,
+          "id": 14,
+          "state": 0,
+          "x": 3228,
+          "y": 62,
+          "direction": 2
+        }
+      ],
+      "changes": [
+        {
+          "frame": 12208,
+          "slot": 1,
+          "flag": 1,
+          "id": 14,
+          "state": 0,
+          "x": 3248,
+          "y": 104,
+          "direction": 2
+        },
+        {
+          "frame": 12273,
+          "slot": 1,
+          "flag": 1,
+          "id": 0,
+          "state": 0,
+          "x": 3216,
+          "y": 99,
+          "direction": 2
+        },
+        {
+          "frame": 12274,
+          "slot": 1,
+          "flag": 1,
+          "id": 0,
+          "state": 1,
+          "x": 3215,
+          "y": 99,
+          "direction": 2
+        },
+        {
+          "frame": 12298,
+          "slot": 1,
+          "flag": 1,
+          "id": 0,
+          "state": 0,
+          "x": 3204,
+          "y": 152,
+          "direction": 1
+        },
+        {
+          "frame": 12299,
+          "slot": 1,
+          "flag": 1,
+          "id": 0,
+          "state": 0,
+          "x": 3204,
+          "y": 152,
+          "direction": 2
+        },
+        {
+          "frame": 12325,
+          "slot": 1,
+          "flag": 1,
+          "id": 0,
+          "state": 1,
+          "x": 3191,
+          "y": 152,
+          "direction": 2
+        },
+        {
+          "frame": 12337,
+          "slot": 1,
+          "flag": 1,
+          "id": 0,
+          "state": 0,
+          "x": 3186,
+          "y": 168,
+          "direction": 1
+        },
+        {
+          "frame": 12338,
+          "slot": 1,
+          "flag": 1,
+          "id": 0,
+          "state": 0,
+          "x": 3185,
+          "y": 168,
+          "direction": 2
+        },
+        {
+          "frame": 12359,
+          "slot": 1,
+          "flag": 1,
+          "id": 0,
+          "state": 1,
+          "x": 3175,
+          "y": 168,
+          "direction": 2
+        },
+        {
+          "frame": 12371,
+          "slot": 1,
+          "flag": 1,
+          "id": 0,
+          "state": 0,
+          "x": 3170,
+          "y": 184,
+          "direction": 1
+        },
+        {
+          "frame": 12372,
+          "slot": 1,
+          "flag": 1,
+          "id": 0,
+          "state": 0,
+          "x": 3169,
+          "y": 184,
+          "direction": 2
+        },
+        {
+          "frame": 12424,
+          "slot": 1,
+          "flag": 0,
+          "id": 0,
+          "state": 0,
+          "x": 3143,
+          "y": 184,
+          "direction": 2
+        }
+      ]
+    },
+    "E016_upstream_tie": {
+      "first": {
+        "frame": 12208,
+        "slot": 3,
+        "flag": 1,
+        "id": 14,
+        "state": 0,
+        "x": 3248,
+        "y": 104,
+        "direction": 2
+      },
+      "last": {
+        "frame": 12272,
+        "slot": 3,
+        "flag": 1,
+        "id": 14,
+        "state": 0,
+        "x": 3216,
+        "y": 99,
+        "direction": 2
+      },
+      "minimum_y": 61,
+      "minimum_rows": [
+        {
+          "frame": 12245,
+          "slot": 3,
+          "flag": 1,
+          "id": 14,
+          "state": 0,
+          "x": 3230,
+          "y": 61,
+          "direction": 2
+        },
+        {
+          "frame": 12246,
+          "slot": 3,
+          "flag": 1,
+          "id": 14,
+          "state": 0,
+          "x": 3229,
+          "y": 61,
+          "direction": 2
+        },
+        {
+          "frame": 12247,
+          "slot": 3,
+          "flag": 1,
+          "id": 14,
+          "state": 0,
+          "x": 3229,
+          "y": 61,
+          "direction": 2
+        }
+      ],
+      "changes": [
+        {
+          "frame": 12208,
+          "slot": 3,
+          "flag": 1,
+          "id": 14,
+          "state": 0,
+          "x": 3248,
+          "y": 104,
+          "direction": 2
+        },
+        {
+          "frame": 12273,
+          "slot": 3,
+          "flag": 1,
+          "id": 0,
+          "state": 0,
+          "x": 3216,
+          "y": 99,
+          "direction": 2
+        },
+        {
+          "frame": 12274,
+          "slot": 3,
+          "flag": 1,
+          "id": 0,
+          "state": 1,
+          "x": 3215,
+          "y": 99,
+          "direction": 2
+        },
+        {
+          "frame": 12298,
+          "slot": 3,
+          "flag": 1,
+          "id": 0,
+          "state": 0,
+          "x": 3204,
+          "y": 152,
+          "direction": 1
+        },
+        {
+          "frame": 12299,
+          "slot": 3,
+          "flag": 1,
+          "id": 0,
+          "state": 0,
+          "x": 3204,
+          "y": 152,
+          "direction": 2
+        }
+      ]
+    },
+    "E016_upstream_transient": {
+      "first": {
+        "frame": 12208,
+        "slot": 3,
+        "flag": 1,
+        "id": 14,
+        "state": 0,
+        "x": 3248,
+        "y": 104,
+        "direction": 2
+      },
+      "last": {
+        "frame": 12272,
+        "slot": 3,
+        "flag": 1,
+        "id": 14,
+        "state": 0,
+        "x": 3216,
+        "y": 99,
+        "direction": 2
+      },
+      "minimum_y": 61,
+      "minimum_rows": [
+        {
+          "frame": 12245,
+          "slot": 3,
+          "flag": 1,
+          "id": 14,
+          "state": 0,
+          "x": 3230,
+          "y": 61,
+          "direction": 2
+        },
+        {
+          "frame": 12246,
+          "slot": 3,
+          "flag": 1,
+          "id": 14,
+          "state": 0,
+          "x": 3229,
+          "y": 61,
+          "direction": 2
+        },
+        {
+          "frame": 12247,
+          "slot": 3,
+          "flag": 1,
+          "id": 14,
+          "state": 0,
+          "x": 3229,
+          "y": 61,
+          "direction": 2
+        }
+      ],
+      "changes": [
+        {
+          "frame": 12208,
+          "slot": 3,
+          "flag": 1,
+          "id": 14,
+          "state": 0,
+          "x": 3248,
+          "y": 104,
+          "direction": 2
+        },
+        {
+          "frame": 12273,
+          "slot": 3,
+          "flag": 1,
+          "id": 0,
+          "state": 0,
+          "x": 3216,
+          "y": 99,
+          "direction": 2
+        },
+        {
+          "frame": 12274,
+          "slot": 3,
+          "flag": 1,
+          "id": 0,
+          "state": 1,
+          "x": 3215,
+          "y": 99,
+          "direction": 2
+        },
+        {
+          "frame": 12298,
+          "slot": 3,
+          "flag": 1,
+          "id": 0,
+          "state": 0,
+          "x": 3204,
+          "y": 152,
+          "direction": 1
+        },
+        {
+          "frame": 12299,
+          "slot": 3,
+          "flag": 1,
+          "id": 0,
+          "state": 0,
+          "x": 3204,
+          "y": 152,
+          "direction": 2
+        }
+      ]
+    }
+  },
+  "terrain": {
+    "3056": {
+      "frame": 12108,
+      "tiles_hex": "00000000000000006465645454"
+    },
+    "3072": {
+      "frame": 12117,
+      "tiles_hex": "00000000000000000000005454"
+    },
+    "3088": {
+      "frame": 12121,
+      "tiles_hex": "00000000000000000000005454"
+    },
+    "3104": {
+      "frame": 12130,
+      "tiles_hex": "00000000000000000000005454"
+    },
+    "3120": {
+      "frame": 12134,
+      "tiles_hex": "00000000000000000000005454"
+    },
+    "3136": {
+      "frame": 12142,
+      "tiles_hex": "00000000000000000000005454"
+    },
+    "3152": {
+      "frame": 12146,
+      "tiles_hex": "00000000000000000000005454"
+    },
+    "3168": {
+      "frame": 12155,
+      "tiles_hex": "00000000000000000000005454"
+    },
+    "3184": {
+      "frame": 12159,
+      "tiles_hex": "00000000000000000000615454"
+    },
+    "3200": {
+      "frame": 12168,
+      "tiles_hex": "00000000000000000061615454"
+    },
+    "3216": {
+      "frame": 12172,
+      "tiles_hex": "00000000000000006161615454"
+    },
+    "3232": {
+      "frame": 12181,
+      "tiles_hex": "00000000000000000000000000"
+    },
+    "3248": {
+      "frame": 12185,
+      "tiles_hex": "00000000000061616161615454"
+    },
+    "3264": {
+      "frame": 12194,
+      "tiles_hex": "00000000000000000000000000"
+    },
+    "3280": {
+      "frame": 12198,
+      "tiles_hex": "00000000000000000000000000"
+    },
+    "3296": {
+      "frame": 12206,
+      "tiles_hex": "00000061616161616161615454"
+    },
+    "3312": {
+      "frame": 12210,
+      "tiles_hex": "00000061616161616161615454"
+    },
+    "3328": {
+      "frame": 12219,
+      "tiles_hex": "00000000000000000000005454"
+    },
+    "3344": {
+      "frame": 12223,
+      "tiles_hex": "00000000000000000000005454"
+    },
+    "3360": {
+      "frame": 12232,
+      "tiles_hex": "00000000000000000000005454"
+    },
+    "3376": {
+      "frame": 12236,
+      "tiles_hex": "00000000000000000000005454"
+    },
+    "3392": {
+      "frame": 12245,
+      "tiles_hex": "00000000000000000000005454"
+    },
+    "3408": {
+      "frame": 12249,
+      "tiles_hex": "00000000000000000000005454"
+    },
+    "3424": {
+      "frame": 12258,
+      "tiles_hex": "00000000000000000000005454"
+    },
+    "3440": {
+      "frame": 12262,
+      "tiles_hex": "00000000000000000000005454"
+    },
+    "3456": {
+      "frame": 12270,
+      "tiles_hex": "24252525252525252525615454"
+    },
+    "3472": {
+      "frame": 12274,
+      "tiles_hex": "00000000000000000000005454"
+    }
+  },
+  "ordinary_hop": {
+    "initial_y": 104,
+    "initial_vy": -3,
+    "initial_force": 0,
+    "gravity": 28,
+    "inherited_position_fraction_cases": 256,
+    "minimum_y_counts": {
+      "61": 168,
+      "62": 88
+    }
+  },
+  "final_wall": {
+    "x": 3296,
+    "top_y": 80,
+    "forward_probe_y_offset": 20,
+    "maximum_clearing_enemy_y": 59
+  },
+  "limits": [
+    "Arbitrary inherited initial velocity is not covered by the ordinary-hop enumeration.",
+    "No affordable changed launch source or final shell conversion has been demonstrated.",
+    "Correct next-section readiness and full-run displayed axe remain scoring authorities."
+  ]
+}
