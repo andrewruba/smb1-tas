@@ -156,3 +156,12 @@ python3 scripts/measure_timing.py --limit 16800 \
   --movie experiments/E066-pipe-top-turn/candidates/late-water-repair.fm2 \
   --out local/experiments/E066/refinement-fceux-001
 ```
+
+Original-start FCEUX independently confirms the branch's loaded turn, pipe
+entry16,556 and playable water16,726. Across all three native stages, 1,176
+changed schedules were tested. The grounded turn moved20 frames earlier in
+the selected rebuilt route. Its leftward acceleration and final jump still
+cost seven frames by playable water. This closes the measured support and
+return schedules. A faster route would need an earlier/cached-speed turn,
+a cheaper return jump or another position or height change. Baseline finish
+remains17,868. [FCEUX checkpoints](verification.json)
