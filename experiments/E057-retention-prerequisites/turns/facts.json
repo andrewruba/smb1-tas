@@ -1,0 +1,479 @@
+{
+  "scope": "Offline current E0567900 pack; no emulator, inputs, or game-state writes.",
+  "pins_sha256": {
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164",
+    "local/experiments/E056/stair-pass-001/trace.csv": "ca9f970420e08e71dc214f7a1f731b61ddf88b6a5b55fcebd95af41c246eada0",
+    "experiments/E056-five-enemy-retreat/final-summary.json": "277a8aaaefbe3eaf3a2d80e97190208b5796e9f7ea396f55514b61b0c5bb5061",
+    "experiments/E056-five-enemy-retreat/stair-pass/evidence.json": "8800f4dae510e3103dfc4734299b6e35d433905ce5eb4de88ad037ddec57329c",
+    "experiments/E056-five-enemy-retreat/RESULTS.md": "a67e36be321108a8417637f8984f2fab0caa23869c5440350b43208f51a8604f"
+  },
+  "player": {
+    "x": 3372.25,
+    "y": 112,
+    "size": 1,
+    "status": 0,
+    "state": 0,
+    "speed": 0,
+    "camera": 3188,
+    "side_timer": 0,
+    "frenzy_timer": 108
+  },
+  "inventory": [
+    {
+      "slot": 0,
+      "flag": 1,
+      "id": 18,
+      "state": 0,
+      "x": 3240.0,
+      "y": 184,
+      "y_high": 1,
+      "raw_speed": 248,
+      "direction": 2,
+      "vy": 0,
+      "force": 0,
+      "position_fraction": 233,
+      "offscreen_mask": 0,
+      "collision_bits": 0,
+      "box": [
+        55,
+        198,
+        65,
+        204
+      ]
+    },
+    {
+      "slot": 1,
+      "flag": 1,
+      "id": 17,
+      "state": 0,
+      "x": 3401.875,
+      "y": 40,
+      "y_high": 1,
+      "raw_speed": 13,
+      "direction": 1,
+      "vy": 1,
+      "force": 0,
+      "position_fraction": 0,
+      "offscreen_mask": 0,
+      "collision_bits": 0,
+      "box": [
+        215,
+        49,
+        227,
+        61
+      ]
+    },
+    {
+      "slot": 2,
+      "flag": 1,
+      "id": 18,
+      "state": 0,
+      "x": 3303.0,
+      "y": 184,
+      "y_high": 1,
+      "raw_speed": 248,
+      "direction": 2,
+      "vy": 0,
+      "force": 0,
+      "position_fraction": 155,
+      "offscreen_mask": 0,
+      "collision_bits": 0,
+      "box": [
+        118,
+        198,
+        128,
+        204
+      ]
+    },
+    {
+      "slot": 3,
+      "flag": 1,
+      "id": 18,
+      "state": 5,
+      "x": 3382.5,
+      "y": 252,
+      "y_high": 0,
+      "raw_speed": 0,
+      "direction": 1,
+      "vy": 255,
+      "force": 128,
+      "position_fraction": 88,
+      "offscreen_mask": 0,
+      "collision_bits": 0,
+      "box": [
+        197,
+        10,
+        207,
+        16
+      ]
+    },
+    {
+      "slot": 4,
+      "flag": 1,
+      "id": 18,
+      "state": 0,
+      "x": 3328.0,
+      "y": 168,
+      "y_high": 1,
+      "raw_speed": 248,
+      "direction": 2,
+      "vy": 0,
+      "force": 0,
+      "position_fraction": 42,
+      "offscreen_mask": 0,
+      "collision_bits": 0,
+      "box": [
+        143,
+        182,
+        153,
+        188
+      ]
+    }
+  ],
+  "terrain": {
+    "3104": {
+      "208": 84,
+      "224": 84
+    },
+    "3120": {
+      "208": 84,
+      "224": 84
+    },
+    "3136": {
+      "208": 84,
+      "224": 84
+    },
+    "3152": {
+      "208": 84,
+      "224": 84
+    },
+    "3168": {
+      "208": 84,
+      "224": 84
+    },
+    "3184": {
+      "208": 84,
+      "224": 84
+    },
+    "3200": {
+      "208": 84,
+      "224": 84
+    },
+    "3216": {
+      "208": 84,
+      "224": 84
+    },
+    "3232": {
+      "208": 84,
+      "224": 84
+    },
+    "3248": {
+      "208": 84,
+      "224": 84
+    },
+    "3264": {
+      "208": 84,
+      "224": 84
+    },
+    "3280": {
+      "208": 84,
+      "224": 84
+    },
+    "3296": {
+      "208": 84,
+      "224": 84
+    },
+    "3312": {
+      "208": 84,
+      "224": 84
+    },
+    "3328": {
+      "192": 97,
+      "208": 84,
+      "224": 84
+    },
+    "3344": {
+      "176": 97,
+      "192": 97,
+      "208": 84,
+      "224": 84
+    },
+    "3360": {
+      "160": 97,
+      "176": 97,
+      "192": 97,
+      "208": 84,
+      "224": 84
+    },
+    "3376": {
+      "144": 97,
+      "160": 97,
+      "176": 97,
+      "192": 97,
+      "208": 84,
+      "224": 84
+    },
+    "3392": {
+      "128": 97,
+      "144": 97,
+      "160": 97,
+      "176": 97,
+      "192": 97,
+      "208": 84,
+      "224": 84
+    },
+    "3408": {
+      "112": 97,
+      "128": 97,
+      "144": 97,
+      "160": 97,
+      "176": 97,
+      "192": 97,
+      "208": 84,
+      "224": 84
+    },
+    "3424": {
+      "96": 97,
+      "112": 97,
+      "128": 97,
+      "144": 97,
+      "160": 97,
+      "176": 97,
+      "192": 97,
+      "208": 84,
+      "224": 84
+    },
+    "3440": {
+      "80": 97,
+      "96": 97,
+      "112": 97,
+      "128": 97,
+      "144": 97,
+      "160": 97,
+      "176": 97,
+      "192": 97,
+      "208": 84,
+      "224": 84
+    },
+    "3456": {
+      "80": 97,
+      "96": 97,
+      "112": 97,
+      "128": 97,
+      "144": 97,
+      "160": 97,
+      "176": 97,
+      "192": 97,
+      "208": 84,
+      "224": 84
+    },
+    "3472": {
+      "208": 84,
+      "224": 84
+    },
+    "3488": {
+      "208": 84,
+      "224": 84
+    }
+  },
+  "oldslot3_mask_transition": [
+    {
+      "frame": 7738,
+      "slot": 3,
+      "flag": 1,
+      "id": 18,
+      "state": 0,
+      "x": 3181.5,
+      "y": 184,
+      "y_high": 1,
+      "raw_speed": 248,
+      "direction": 2,
+      "vy": 0,
+      "force": 0,
+      "position_fraction": 152,
+      "offscreen_mask": 0,
+      "collision_bits": 0,
+      "box": [
+        0,
+        198,
+        7,
+        204
+      ]
+    },
+    {
+      "frame": 7739,
+      "slot": 3,
+      "flag": 1,
+      "id": 18,
+      "state": 0,
+      "x": 3181.0,
+      "y": 184,
+      "y_high": 1,
+      "raw_speed": 248,
+      "direction": 2,
+      "vy": 0,
+      "force": 0,
+      "position_fraction": 152,
+      "offscreen_mask": 0,
+      "collision_bits": 0,
+      "box": [
+        0,
+        198,
+        6,
+        204
+      ]
+    },
+    {
+      "frame": 7740,
+      "slot": 3,
+      "flag": 1,
+      "id": 18,
+      "state": 0,
+      "x": 3180.5,
+      "y": 184,
+      "y_high": 1,
+      "raw_speed": 248,
+      "direction": 2,
+      "vy": 0,
+      "force": 0,
+      "position_fraction": 152,
+      "offscreen_mask": 0,
+      "collision_bits": 0,
+      "box": [
+        0,
+        198,
+        6,
+        204
+      ]
+    },
+    {
+      "frame": 7741,
+      "slot": 3,
+      "flag": 1,
+      "id": 18,
+      "state": 0,
+      "x": 3180.0,
+      "y": 184,
+      "y_high": 1,
+      "raw_speed": 248,
+      "direction": 2,
+      "vy": 0,
+      "force": 0,
+      "position_fraction": 152,
+      "offscreen_mask": 4,
+      "collision_bits": 0,
+      "box": [
+        255,
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "frame": 7742,
+      "slot": 3,
+      "flag": 1,
+      "id": 18,
+      "state": 0,
+      "x": 3179.5,
+      "y": 184,
+      "y_high": 1,
+      "raw_speed": 248,
+      "direction": 2,
+      "vy": 0,
+      "force": 0,
+      "position_fraction": 152,
+      "offscreen_mask": 4,
+      "collision_bits": 0,
+      "box": [
+        255,
+        255,
+        255,
+        255
+      ]
+    }
+  ],
+  "current_gaps": {
+    "slot2_minus_old0": 63,
+    "slot4_minus_old0": 88,
+    "egg3_minus_old0": 142.5
+  },
+  "conditional_old0_projection": {
+    "first_masked": 8020,
+    "last_odd_collision": 8018,
+    "left_erasure": 8149,
+    "next_empty_slot_visit": 8150,
+    "next_frenzy_expiry": 8008,
+    "selected": [
+      {
+        "frame": 8008,
+        "pre_x": 3186.5,
+        "post_x": 3186.0,
+        "masked": false,
+        "counter": 209,
+        "enemy_collision_eligible": true,
+        "erased": false
+      },
+      {
+        "frame": 8018,
+        "pre_x": 3181.5,
+        "post_x": 3181.0,
+        "masked": false,
+        "counter": 219,
+        "enemy_collision_eligible": true,
+        "erased": false
+      },
+      {
+        "frame": 8019,
+        "pre_x": 3181.0,
+        "post_x": 3180.5,
+        "masked": false,
+        "counter": 220,
+        "enemy_collision_eligible": false,
+        "erased": false
+      },
+      {
+        "frame": 8020,
+        "pre_x": 3180.5,
+        "post_x": 3180.0,
+        "masked": true,
+        "counter": 221,
+        "enemy_collision_eligible": false,
+        "erased": false
+      },
+      {
+        "frame": 8148,
+        "pre_x": 3116.5,
+        "post_x": 3116.0,
+        "masked": true,
+        "counter": 93,
+        "enemy_collision_eligible": false,
+        "erased": false
+      },
+      {
+        "frame": 8149,
+        "pre_x": 3116.0,
+        "post_x": 3115.5,
+        "masked": true,
+        "counter": 94,
+        "enemy_collision_eligible": false,
+        "erased": true
+      },
+      {
+        "frame": 8150,
+        "pre_x": 3115.5,
+        "post_x": 3115.0,
+        "masked": true,
+        "counter": 95,
+        "enemy_collision_eligible": false,
+        "erased": true
+      }
+    ]
+  },
+  "limits": [
+    "Projection assumes normal unfrozen updates, unchanged camera and no new writer/contact.",
+    "Camera advance can only shorten these left-side windows.",
+    "A replacement after old0 erases is a different objective from turning old0 alive."
+  ]
+}

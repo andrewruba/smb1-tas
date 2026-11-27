@@ -1,0 +1,961 @@
+{
+  "indexed_and_direct_writers": [
+    {
+      "instruction": "STA EnemyFrameTimer,x",
+      "label": "SetupBB",
+      "line": 5755
+    },
+    {
+      "instruction": "STA FrenzyEnemyTimer",
+      "label": "LakituAndSpinyHandler",
+      "line": 7266
+    },
+    {
+      "instruction": "STA FrenzyEnemyTimer",
+      "label": "InitFlyingCheepCheep",
+      "line": 7422
+    },
+    {
+      "instruction": "STA EnemyFrameTimer,x",
+      "label": "InitBowser",
+      "line": 7518
+    },
+    {
+      "instruction": "STA FrenzyEnemyTimer",
+      "label": "SetFrT",
+      "line": 7576
+    },
+    {
+      "instruction": "STA FrenzyEnemyTimer",
+      "label": "InitFireworks",
+      "line": 7643
+    },
+    {
+      "instruction": "STA FrenzyEnemyTimer",
+      "label": "AddFBit",
+      "line": 7740
+    },
+    {
+      "instruction": "STA EnemyFrameTimer,x",
+      "label": "EraseEnemyObject",
+      "line": 8217
+    },
+    {
+      "instruction": "STA EnemyFrameTimer,x",
+      "label": "HJump",
+      "line": 8311
+    },
+    {
+      "instruction": "STA EnemyFrameTimer,x",
+      "label": "B_FaceP",
+      "line": 9295
+    },
+    {
+      "instruction": "STA EnemyFrameTimer,x",
+      "label": "SetHmrTmr",
+      "line": 9351
+    },
+    {
+      "instruction": "STA EnemyFrameTimer,x",
+      "label": "RiseFallPiranhaPlant",
+      "line": 9769
+    }
+  ],
+  "item_tiles": [
+    {
+      "kind": "mushroom/flower",
+      "observed_parse_frame": 4039,
+      "tile": 193,
+      "x": 400,
+      "y": 144
+    },
+    {
+      "kind": "hidden1up",
+      "observed_parse_frame": 4475,
+      "tile": 96,
+      "x": 1472,
+      "y": 80
+    },
+    {
+      "kind": "mushroom/flower",
+      "observed_parse_frame": 4833,
+      "tile": 193,
+      "x": 2368,
+      "y": 144
+    }
+  ],
+  "new_emulated_frames": 0,
+  "new_input_histories": 0,
+  "ordinary_item_bound": {
+    "deadline": 5517,
+    "earliest_live_at_camera3200": 5669,
+    "earliest_reveal_grant": 4909,
+    "max_camera_for_live_item": 3048,
+    "max_integer_item_x": 2976
+  },
+  "pins": {
+    "experiments/E051-castle-star-slot-overwrite/slot-pressure-review/README.md": "73aff77dd8ac724c2d690d05d6bf1270e4e487ee2d19915c495f7b967ef050e3",
+    "experiments/E051-castle-star-slot-overwrite/slot-pressure-review/facts.json": "48712c2ec94fe09f6a1f57116565ecd48eab875a5f07be7b0991682d89367611",
+    "external/smb1-disassembly/src/levels/enemies.asm": "6757f4541c62467555302e26135faad42ef2ecc4ae6a267b29ad20c52615efe2",
+    "external/smb1-disassembly/src/levels/objects.asm": "b9fbea0d03404a66977e3f4f400db56e48ece23f104da5e5d383683573b3198b",
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164",
+    "local/experiments/E025/fresh-r000-001/columns.csv": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "local/experiments/E043/r000-001/observation.json": "f00007256bab79e462c6605c2c1e3b0c97bc5cefbe3d077e108e15f5e2ebfdc0",
+    "local/experiments/E043/r000-001/ram.csv": "ece0537e34dfcae517852232f5076e19d822adf35daeabf41a359481455b9329",
+    "movies/reference/happylee-smb-warps-1715M.fm2": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b"
+  },
+  "selected_states": [
+    {
+      "camera": 0,
+      "frame": 3981,
+      "ordinary_slots": [
+        [
+          1,
+          13,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "player_x": 40.0,
+      "player_y": 176,
+      "powerup_type": 0,
+      "slot5_flag": 0,
+      "slot5_id": 0,
+      "slot5_state": 0,
+      "slot5_x": 0.0,
+      "slot5_y": 0,
+      "timer": 0
+    },
+    {
+      "camera": 1353,
+      "frame": 4568,
+      "ordinary_slots": [
+        [
+          1,
+          18,
+          5
+        ],
+        [
+          1,
+          17,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ]
+      ],
+      "player_x": 1465.5625,
+      "player_y": 76,
+      "powerup_type": 3,
+      "slot5_flag": 1,
+      "slot5_id": 46,
+      "slot5_state": 2,
+      "slot5_x": 1472.0,
+      "slot5_y": 71,
+      "timer": 43
+    },
+    {
+      "camera": 1458,
+      "frame": 4610,
+      "ordinary_slots": [
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          1,
+          17,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ]
+      ],
+      "player_x": 1570.5625,
+      "player_y": 32,
+      "powerup_type": 3,
+      "slot5_flag": 1,
+      "slot5_id": 46,
+      "slot5_state": 12,
+      "slot5_x": 1472.0,
+      "slot5_y": 61,
+      "timer": 1
+    },
+    {
+      "camera": 1461,
+      "frame": 4611,
+      "ordinary_slots": [
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          1,
+          17,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ]
+      ],
+      "player_x": 1573.0625,
+      "player_y": 33,
+      "powerup_type": 3,
+      "slot5_flag": 1,
+      "slot5_id": 46,
+      "slot5_state": 12,
+      "slot5_x": 1472.0,
+      "slot5_y": 61,
+      "timer": 128
+    },
+    {
+      "camera": 1463,
+      "frame": 4612,
+      "ordinary_slots": [
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          1,
+          17,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ]
+      ],
+      "player_x": 1575.5625,
+      "player_y": 35,
+      "powerup_type": 3,
+      "slot5_flag": 1,
+      "slot5_id": 46,
+      "slot5_state": 13,
+      "slot5_x": 1472.0,
+      "slot5_y": 60,
+      "timer": 127
+    },
+    {
+      "camera": 1566,
+      "frame": 4653,
+      "ordinary_slots": [
+        [
+          1,
+          13,
+          0
+        ],
+        [
+          1,
+          17,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ]
+      ],
+      "player_x": 1678.0625,
+      "player_y": 69,
+      "powerup_type": 3,
+      "slot5_flag": 0,
+      "slot5_id": 0,
+      "slot5_state": 0,
+      "slot5_x": 1493.0,
+      "slot5_y": 75,
+      "timer": 0
+    },
+    {
+      "camera": 1568,
+      "frame": 4654,
+      "ordinary_slots": [
+        [
+          1,
+          13,
+          0
+        ],
+        [
+          1,
+          17,
+          0
+        ],
+        [
+          1,
+          18,
+          5
+        ],
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ]
+      ],
+      "player_x": 1680.5625,
+      "player_y": 66,
+      "powerup_type": 3,
+      "slot5_flag": 0,
+      "slot5_id": 0,
+      "slot5_state": 0,
+      "slot5_x": 1493.0,
+      "slot5_y": 75,
+      "timer": 128
+    },
+    {
+      "camera": 2261,
+      "frame": 4931,
+      "ordinary_slots": [
+        [
+          1,
+          18,
+          5
+        ],
+        [
+          1,
+          17,
+          0
+        ],
+        [
+          1,
+          13,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ]
+      ],
+      "player_x": 2373.0625,
+      "player_y": 141,
+      "powerup_type": 0,
+      "slot5_flag": 1,
+      "slot5_id": 46,
+      "slot5_state": 1,
+      "slot5_x": 2368.0,
+      "slot5_y": 136,
+      "timer": 107
+    },
+    {
+      "camera": 2423,
+      "frame": 4996,
+      "ordinary_slots": [
+        [
+          1,
+          18,
+          0
+        ],
+        [
+          1,
+          17,
+          0
+        ],
+        [
+          1,
+          13,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ]
+      ],
+      "player_x": 2535.5625,
+      "player_y": 176,
+      "powerup_type": 0,
+      "slot5_flag": 1,
+      "slot5_id": 46,
+      "slot5_state": 128,
+      "slot5_x": 2368.0,
+      "slot5_y": 119,
+      "timer": 42
+    },
+    {
+      "camera": 2451,
+      "frame": 5007,
+      "ordinary_slots": [
+        [
+          1,
+          18,
+          0
+        ],
+        [
+          1,
+          17,
+          0
+        ],
+        [
+          1,
+          13,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ]
+      ],
+      "player_x": 2563.0625,
+      "player_y": 176,
+      "powerup_type": 0,
+      "slot5_flag": 1,
+      "slot5_id": 46,
+      "slot5_state": 128,
+      "slot5_x": 2379.0,
+      "slot5_y": 120,
+      "timer": 31
+    },
+    {
+      "camera": 2453,
+      "frame": 5008,
+      "ordinary_slots": [
+        [
+          1,
+          18,
+          0
+        ],
+        [
+          1,
+          17,
+          0
+        ],
+        [
+          1,
+          13,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ]
+      ],
+      "player_x": 2565.5625,
+      "player_y": 176,
+      "powerup_type": 0,
+      "slot5_flag": 0,
+      "slot5_id": 0,
+      "slot5_state": 0,
+      "slot5_x": 2380.0,
+      "slot5_y": 120,
+      "timer": 0
+    },
+    {
+      "camera": 2456,
+      "frame": 5009,
+      "ordinary_slots": [
+        [
+          1,
+          18,
+          0
+        ],
+        [
+          1,
+          17,
+          0
+        ],
+        [
+          1,
+          13,
+          0
+        ],
+        [
+          1,
+          18,
+          5
+        ],
+        [
+          0,
+          18,
+          0
+        ]
+      ],
+      "player_x": 2568.0625,
+      "player_y": 176,
+      "powerup_type": 0,
+      "slot5_flag": 0,
+      "slot5_id": 0,
+      "slot5_state": 0,
+      "slot5_x": 2380.0,
+      "slot5_y": 120,
+      "timer": 128
+    },
+    {
+      "camera": 3096,
+      "frame": 5265,
+      "ordinary_slots": [
+        [
+          1,
+          18,
+          5
+        ],
+        [
+          1,
+          17,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ]
+      ],
+      "player_x": 3208.0625,
+      "player_y": 176,
+      "powerup_type": 0,
+      "slot5_flag": 0,
+      "slot5_id": 18,
+      "slot5_state": 0,
+      "slot5_x": 2380.0,
+      "slot5_y": 128,
+      "timer": 128
+    },
+    {
+      "camera": 3206,
+      "frame": 5309,
+      "ordinary_slots": [
+        [
+          1,
+          18,
+          5
+        ],
+        [
+          1,
+          17,
+          1
+        ],
+        [
+          0,
+          24,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ]
+      ],
+      "player_x": 3318.0,
+      "player_y": 161,
+      "powerup_type": 0,
+      "slot5_flag": 0,
+      "slot5_id": 18,
+      "slot5_state": 0,
+      "slot5_x": 2380.0,
+      "slot5_y": 184,
+      "timer": 84
+    },
+    {
+      "camera": 3243,
+      "frame": 5324,
+      "ordinary_slots": [
+        [
+          1,
+          18,
+          5
+        ],
+        [
+          1,
+          17,
+          1
+        ],
+        [
+          0,
+          24,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ]
+      ],
+      "player_x": 3355.5,
+      "player_y": 110,
+      "powerup_type": 0,
+      "slot5_flag": 1,
+      "slot5_id": 48,
+      "slot5_state": 0,
+      "slot5_x": 3592.0,
+      "slot5_y": 48,
+      "timer": 69
+    },
+    {
+      "camera": 3338,
+      "frame": 5362,
+      "ordinary_slots": [
+        [
+          1,
+          18,
+          5
+        ],
+        [
+          1,
+          17,
+          1
+        ],
+        [
+          1,
+          49,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ]
+      ],
+      "player_x": 3450.4375,
+      "player_y": 17,
+      "powerup_type": 0,
+      "slot5_flag": 1,
+      "slot5_id": 48,
+      "slot5_state": 0,
+      "slot5_x": 3592.0,
+      "slot5_y": 48,
+      "timer": 31
+    },
+    {
+      "camera": 3478,
+      "frame": 5424,
+      "ordinary_slots": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          49,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ]
+      ],
+      "player_x": 3593.1875,
+      "player_y": 164,
+      "powerup_type": 0,
+      "slot5_flag": 1,
+      "slot5_id": 48,
+      "slot5_state": 0,
+      "slot5_x": 3592.0,
+      "slot5_y": 48,
+      "timer": 0
+    }
+  ],
+  "timer_deviations": [
+    {
+      "after": 128,
+      "before": 0,
+      "frame": 4099,
+      "slot5_after": [
+        0,
+        0
+      ],
+      "slot5_before": [
+        0,
+        0
+      ]
+    },
+    {
+      "after": 128,
+      "before": 1,
+      "frame": 4227,
+      "slot5_after": [
+        0,
+        0
+      ],
+      "slot5_before": [
+        0,
+        0
+      ]
+    },
+    {
+      "after": 128,
+      "before": 1,
+      "frame": 4355,
+      "slot5_after": [
+        0,
+        0
+      ],
+      "slot5_before": [
+        0,
+        0
+      ]
+    },
+    {
+      "after": 128,
+      "before": 1,
+      "frame": 4483,
+      "slot5_after": [
+        0,
+        0
+      ],
+      "slot5_before": [
+        0,
+        0
+      ]
+    },
+    {
+      "after": 128,
+      "before": 1,
+      "frame": 4611,
+      "slot5_after": [
+        1,
+        46
+      ],
+      "slot5_before": [
+        1,
+        46
+      ]
+    },
+    {
+      "after": 0,
+      "before": 87,
+      "frame": 4653,
+      "slot5_after": [
+        0,
+        0
+      ],
+      "slot5_before": [
+        1,
+        46
+      ]
+    },
+    {
+      "after": 128,
+      "before": 0,
+      "frame": 4654,
+      "slot5_after": [
+        0,
+        0
+      ],
+      "slot5_before": [
+        0,
+        0
+      ]
+    },
+    {
+      "after": 128,
+      "before": 1,
+      "frame": 4782,
+      "slot5_after": [
+        0,
+        0
+      ],
+      "slot5_before": [
+        0,
+        0
+      ]
+    },
+    {
+      "after": 128,
+      "before": 1,
+      "frame": 4910,
+      "slot5_after": [
+        0,
+        0
+      ],
+      "slot5_before": [
+        0,
+        0
+      ]
+    },
+    {
+      "after": 0,
+      "before": 31,
+      "frame": 5008,
+      "slot5_after": [
+        0,
+        0
+      ],
+      "slot5_before": [
+        1,
+        46
+      ]
+    },
+    {
+      "after": 128,
+      "before": 0,
+      "frame": 5009,
+      "slot5_after": [
+        0,
+        0
+      ],
+      "slot5_before": [
+        0,
+        0
+      ]
+    },
+    {
+      "after": 128,
+      "before": 1,
+      "frame": 5137,
+      "slot5_after": [
+        0,
+        0
+      ],
+      "slot5_before": [
+        0,
+        0
+      ]
+    },
+    {
+      "after": 128,
+      "before": 1,
+      "frame": 5265,
+      "slot5_after": [
+        0,
+        18
+      ],
+      "slot5_before": [
+        0,
+        18
+      ]
+    }
+  ]
+}

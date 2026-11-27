@@ -1,0 +1,902 @@
+{
+  "new_histories": 0,
+  "new_emulator_runs": 0,
+  "proposed_new_conditions": 0,
+  "input_sha256": {
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164",
+    "external/smb1-disassembly/src/levels/enemies.asm": "6757f4541c62467555302e26135faad42ef2ecc4ae6a267b29ad20c52615efe2",
+    "external/smb1-disassembly/src/levels/objects.asm": "b9fbea0d03404a66977e3f4f400db56e48ece23f104da5e5d383683573b3198b",
+    "local/experiments/E025/fresh-r000-001/trace.csv": "558082d7de5a2e64159893bd3df96615c9a5f66593e85c964a45489f894a919c",
+    "local/experiments/E025/fresh-r000-001/columns.csv": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "experiments/E035-grounded-final-startup/README.md": "25bd8957e54635e37632c55887d18069d18ae996281db0afc6c17c0321d72413",
+    "experiments/E033-position-geometry-audit/README.md": "07eccc41dc2a4f7f3d3fa524bd53fb9689ac983c5ac34bce9c4b1252d615c6eb",
+    "experiments/E053-powered-route-prerequisites/RESULTS.md": "e121924a8f10ac1d03db74d1600ef38e1509c92995c4c15cfacc9165e8a27824",
+    "experiments/E054-route-prerequisite-audit/RESULTS.md": "2b8a5a53cfb981ce5c73b0b2b9e44e8a44f58ce96a34e3ee03370f1a31e27807",
+    "experiments/E055-alternate-contact-routes/RESULTS.md": "30bdbd747ca3d4b3fd488b5f85e3c09b16f6a36ee3a769456508d08152874987",
+    "experiments/E056-five-enemy-retreat/RESULTS.md": "a67e36be321108a8417637f8984f2fab0caa23869c5440350b43208f51a8604f",
+    "docs/NEXT_RESEARCH.md": "293e21507286d0a10fd68ffa03786a5f311aa2dd5df8dec50b856ddbb9c8de74"
+  },
+  "final_room_enemy_records": [
+    {
+      "offset": 44,
+      "encoded_x": 4336,
+      "row": 14,
+      "id": 37,
+      "third": 225
+    },
+    {
+      "offset": 47,
+      "encoded_x": 4368,
+      "row": 11,
+      "id": 5
+    },
+    {
+      "offset": 49,
+      "encoded_x": 4464,
+      "row": 11,
+      "id": 12
+    },
+    {
+      "offset": 51,
+      "encoded_x": 4688,
+      "row": 11,
+      "id": 21
+    },
+    {
+      "offset": 53,
+      "encoded_x": 4720,
+      "row": 8,
+      "id": 45
+    },
+    {
+      "offset": 55,
+      "encoded_x": 5008,
+      "row": 0,
+      "id": 53
+    }
+  ],
+  "final_room_area_records": [
+    {
+      "offset": 88,
+      "encoded_x": 4144,
+      "row": 9,
+      "raw_second": 243
+    },
+    {
+      "offset": 90,
+      "encoded_x": 4256,
+      "row": 9,
+      "raw_second": 123
+    },
+    {
+      "offset": 92,
+      "encoded_x": 4416,
+      "row": 14,
+      "raw_second": 138
+    },
+    {
+      "offset": 94,
+      "encoded_x": 4496,
+      "row": 14,
+      "raw_second": 7
+    },
+    {
+      "offset": 96,
+      "encoded_x": 4592,
+      "row": 14,
+      "raw_second": 10
+    },
+    {
+      "offset": 98,
+      "encoded_x": 4608,
+      "row": 13,
+      "raw_second": 196
+    },
+    {
+      "offset": 100,
+      "encoded_x": 4800,
+      "row": 13,
+      "raw_second": 67
+    },
+    {
+      "offset": 102,
+      "encoded_x": 4800,
+      "row": 14,
+      "raw_second": 9
+    },
+    {
+      "offset": 104,
+      "encoded_x": 4816,
+      "row": 14,
+      "raw_second": 11
+    },
+    {
+      "offset": 106,
+      "encoded_x": 4816,
+      "row": 13,
+      "raw_second": 66
+    },
+    {
+      "offset": 108,
+      "encoded_x": 4848,
+      "row": 14,
+      "raw_second": 2
+    },
+    {
+      "offset": 110,
+      "encoded_x": 4944,
+      "row": 13,
+      "raw_second": 199
+    }
+  ],
+  "earlier_frenzy_records": [
+    {
+      "offset": 76,
+      "encoded_x": 3536,
+      "row": 13,
+      "raw_second": 72
+    },
+    {
+      "offset": 84,
+      "encoded_x": 3744,
+      "row": 13,
+      "raw_second": 74
+    }
+  ],
+  "selected_states": [
+    {
+      "frame": 17589,
+      "mario_x": 4152.0,
+      "mario_y": 144,
+      "speed": 0,
+      "engine": 8,
+      "mode": 1,
+      "camera": 4096,
+      "slots": [
+        {
+          "slot": 0,
+          "flag": 1,
+          "id": 13,
+          "state": 0,
+          "x": 4152,
+          "y": 176
+        },
+        {
+          "slot": 1,
+          "flag": 1,
+          "id": 13,
+          "state": 0,
+          "x": 4264,
+          "y": 152
+        },
+        {
+          "slot": 2,
+          "flag": 0,
+          "id": 0,
+          "state": 0,
+          "x": 4464,
+          "y": 0
+        },
+        {
+          "slot": 3,
+          "flag": 0,
+          "id": 0,
+          "state": 0,
+          "x": 4464,
+          "y": 0
+        },
+        {
+          "slot": 4,
+          "flag": 1,
+          "id": 5,
+          "state": 0,
+          "x": 4362,
+          "y": 184
+        },
+        {
+          "slot": 5,
+          "flag": 0,
+          "id": 0,
+          "state": 0,
+          "x": 1328,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "frame": 17626,
+      "mario_x": 4202.5625,
+      "mario_y": 176,
+      "speed": 40,
+      "engine": 8,
+      "mode": 1,
+      "camera": 4111,
+      "slots": [
+        {
+          "slot": 0,
+          "flag": 1,
+          "id": 13,
+          "state": 0,
+          "x": 4152,
+          "y": 172
+        },
+        {
+          "slot": 1,
+          "flag": 1,
+          "id": 13,
+          "state": 0,
+          "x": 4264,
+          "y": 164
+        },
+        {
+          "slot": 2,
+          "flag": 0,
+          "id": 0,
+          "state": 0,
+          "x": 4464,
+          "y": 0
+        },
+        {
+          "slot": 3,
+          "flag": 0,
+          "id": 0,
+          "state": 0,
+          "x": 4464,
+          "y": 0
+        },
+        {
+          "slot": 4,
+          "flag": 1,
+          "id": 5,
+          "state": 0,
+          "x": 4368,
+          "y": 184
+        },
+        {
+          "slot": 5,
+          "flag": 0,
+          "id": 0,
+          "state": 0,
+          "x": 1328,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "frame": 17658,
+      "mario_x": 4282.5625,
+      "mario_y": 85,
+      "speed": 40,
+      "engine": 8,
+      "mode": 1,
+      "camera": 4170,
+      "slots": [
+        {
+          "slot": 0,
+          "flag": 0,
+          "id": 0,
+          "state": 0,
+          "x": 4152,
+          "y": 156
+        },
+        {
+          "slot": 1,
+          "flag": 1,
+          "id": 13,
+          "state": 0,
+          "x": 4264,
+          "y": 176
+        },
+        {
+          "slot": 2,
+          "flag": 1,
+          "id": 12,
+          "state": 0,
+          "x": 4464,
+          "y": 2
+        },
+        {
+          "slot": 3,
+          "flag": 0,
+          "id": 0,
+          "state": 0,
+          "x": 4688,
+          "y": 0
+        },
+        {
+          "slot": 4,
+          "flag": 1,
+          "id": 5,
+          "state": 0,
+          "x": 4376,
+          "y": 184
+        },
+        {
+          "slot": 5,
+          "flag": 0,
+          "id": 0,
+          "state": 0,
+          "x": 1328,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "frame": 17703,
+      "mario_x": 4395.0625,
+      "mario_y": 151,
+      "speed": 40,
+      "engine": 8,
+      "mode": 1,
+      "camera": 4283,
+      "slots": [
+        {
+          "slot": 0,
+          "flag": 0,
+          "id": 0,
+          "state": 0,
+          "x": 4688,
+          "y": 156
+        },
+        {
+          "slot": 1,
+          "flag": 0,
+          "id": 0,
+          "state": 0,
+          "x": 4264,
+          "y": 176
+        },
+        {
+          "slot": 2,
+          "flag": 1,
+          "id": 12,
+          "state": 0,
+          "x": 4464,
+          "y": 95
+        },
+        {
+          "slot": 3,
+          "flag": 0,
+          "id": 0,
+          "state": 0,
+          "x": 4688,
+          "y": 0
+        },
+        {
+          "slot": 4,
+          "flag": 1,
+          "id": 5,
+          "state": 32,
+          "x": 4368,
+          "y": 191
+        },
+        {
+          "slot": 5,
+          "flag": 0,
+          "id": 0,
+          "state": 0,
+          "x": 1328,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "frame": 17725,
+      "mario_x": 4450.0625,
+      "mario_y": 123,
+      "speed": 40,
+      "engine": 8,
+      "mode": 1,
+      "camera": 4338,
+      "slots": [
+        {
+          "slot": 0,
+          "flag": 0,
+          "id": 0,
+          "state": 0,
+          "x": 4688,
+          "y": 156
+        },
+        {
+          "slot": 1,
+          "flag": 0,
+          "id": 0,
+          "state": 0,
+          "x": 4688,
+          "y": 176
+        },
+        {
+          "slot": 2,
+          "flag": 1,
+          "id": 12,
+          "state": 0,
+          "x": 4464,
+          "y": 76
+        },
+        {
+          "slot": 3,
+          "flag": 0,
+          "id": 0,
+          "state": 0,
+          "x": 4688,
+          "y": 0
+        },
+        {
+          "slot": 4,
+          "flag": 0,
+          "id": 0,
+          "state": 0,
+          "x": 4368,
+          "y": 0
+        },
+        {
+          "slot": 5,
+          "flag": 0,
+          "id": 0,
+          "state": 0,
+          "x": 1328,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "frame": 17744,
+      "mario_x": 4497.5625,
+      "mario_y": 128,
+      "speed": 40,
+      "engine": 8,
+      "mode": 1,
+      "camera": 4385,
+      "slots": [
+        {
+          "slot": 0,
+          "flag": 1,
+          "id": 21,
+          "state": 0,
+          "x": 4672,
+          "y": 144
+        },
+        {
+          "slot": 1,
+          "flag": 0,
+          "id": 21,
+          "state": 0,
+          "x": 4720,
+          "y": 176
+        },
+        {
+          "slot": 2,
+          "flag": 1,
+          "id": 12,
+          "state": 0,
+          "x": 4464,
+          "y": 103
+        },
+        {
+          "slot": 3,
+          "flag": 0,
+          "id": 21,
+          "state": 0,
+          "x": 4720,
+          "y": 0
+        },
+        {
+          "slot": 4,
+          "flag": 0,
+          "id": 21,
+          "state": 0,
+          "x": 4720,
+          "y": 0
+        },
+        {
+          "slot": 5,
+          "flag": 0,
+          "id": 0,
+          "state": 0,
+          "x": 1328,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "frame": 17756,
+      "mario_x": 4527.5625,
+      "mario_y": 128,
+      "speed": 40,
+      "engine": 8,
+      "mode": 1,
+      "camera": 4415,
+      "slots": [
+        {
+          "slot": 0,
+          "flag": 1,
+          "id": 21,
+          "state": 0,
+          "x": 4655,
+          "y": 144
+        },
+        {
+          "slot": 1,
+          "flag": 0,
+          "id": 21,
+          "state": 0,
+          "x": 4720,
+          "y": 176
+        },
+        {
+          "slot": 2,
+          "flag": 1,
+          "id": 12,
+          "state": 0,
+          "x": 4464,
+          "y": 139
+        },
+        {
+          "slot": 3,
+          "flag": 0,
+          "id": 21,
+          "state": 0,
+          "x": 4720,
+          "y": 0
+        },
+        {
+          "slot": 4,
+          "flag": 0,
+          "id": 21,
+          "state": 0,
+          "x": 4720,
+          "y": 0
+        },
+        {
+          "slot": 5,
+          "flag": 0,
+          "id": 0,
+          "state": 0,
+          "x": 1328,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "frame": 17757,
+      "mario_x": 4530.0625,
+      "mario_y": 128,
+      "speed": 40,
+      "engine": 8,
+      "mode": 1,
+      "camera": 4418,
+      "slots": [
+        {
+          "slot": 0,
+          "flag": 1,
+          "id": 21,
+          "state": 0,
+          "x": 4654,
+          "y": 144
+        },
+        {
+          "slot": 1,
+          "flag": 1,
+          "id": 45,
+          "state": 0,
+          "x": 4720,
+          "y": 128
+        },
+        {
+          "slot": 2,
+          "flag": 1,
+          "id": 12,
+          "state": 0,
+          "x": 4464,
+          "y": 142
+        },
+        {
+          "slot": 3,
+          "flag": 129,
+          "id": 21,
+          "state": 0,
+          "x": 4720,
+          "y": 128
+        },
+        {
+          "slot": 4,
+          "flag": 0,
+          "id": 21,
+          "state": 0,
+          "x": 5008,
+          "y": 0
+        },
+        {
+          "slot": 5,
+          "flag": 0,
+          "id": 0,
+          "state": 0,
+          "x": 1328,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "frame": 17758,
+      "mario_x": 4532.5625,
+      "mario_y": 128,
+      "speed": 40,
+      "engine": 8,
+      "mode": 1,
+      "camera": 4420,
+      "slots": [
+        {
+          "slot": 0,
+          "flag": 1,
+          "id": 21,
+          "state": 0,
+          "x": 4652,
+          "y": 144
+        },
+        {
+          "slot": 1,
+          "flag": 1,
+          "id": 45,
+          "state": 0,
+          "x": 4720,
+          "y": 128
+        },
+        {
+          "slot": 2,
+          "flag": 1,
+          "id": 12,
+          "state": 0,
+          "x": 4464,
+          "y": 145
+        },
+        {
+          "slot": 3,
+          "flag": 129,
+          "id": 45,
+          "state": 0,
+          "x": 4704,
+          "y": 136
+        },
+        {
+          "slot": 4,
+          "flag": 0,
+          "id": 21,
+          "state": 0,
+          "x": 5008,
+          "y": 0
+        },
+        {
+          "slot": 5,
+          "flag": 0,
+          "id": 0,
+          "state": 0,
+          "x": 1328,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "frame": 17773,
+      "mario_x": 4570.0625,
+      "mario_y": 128,
+      "speed": 40,
+      "engine": 8,
+      "mode": 1,
+      "camera": 4458,
+      "slots": [
+        {
+          "slot": 0,
+          "flag": 1,
+          "id": 21,
+          "state": 0,
+          "x": 4632,
+          "y": 144
+        },
+        {
+          "slot": 1,
+          "flag": 1,
+          "id": 45,
+          "state": 0,
+          "x": 4728,
+          "y": 128
+        },
+        {
+          "slot": 2,
+          "flag": 1,
+          "id": 12,
+          "state": 0,
+          "x": 4464,
+          "y": 194
+        },
+        {
+          "slot": 3,
+          "flag": 129,
+          "id": 45,
+          "state": 0,
+          "x": 4744,
+          "y": 136
+        },
+        {
+          "slot": 4,
+          "flag": 0,
+          "id": 21,
+          "state": 0,
+          "x": 5008,
+          "y": 0
+        },
+        {
+          "slot": 5,
+          "flag": 0,
+          "id": 0,
+          "state": 0,
+          "x": 1328,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "frame": 17866,
+      "mario_x": 4802.5625,
+      "mario_y": 106,
+      "speed": 40,
+      "engine": 8,
+      "mode": 1,
+      "camera": 4588,
+      "slots": [
+        {
+          "slot": 0,
+          "flag": 0,
+          "id": 0,
+          "state": 0,
+          "x": 5008,
+          "y": 144
+        },
+        {
+          "slot": 1,
+          "flag": 1,
+          "id": 45,
+          "state": 0,
+          "x": 4726,
+          "y": 129
+        },
+        {
+          "slot": 2,
+          "flag": 0,
+          "id": 0,
+          "state": 0,
+          "x": 5008,
+          "y": 41
+        },
+        {
+          "slot": 3,
+          "flag": 129,
+          "id": 45,
+          "state": 0,
+          "x": 4710,
+          "y": 137
+        },
+        {
+          "slot": 4,
+          "flag": 0,
+          "id": 21,
+          "state": 0,
+          "x": 5008,
+          "y": 0
+        },
+        {
+          "slot": 5,
+          "flag": 0,
+          "id": 0,
+          "state": 0,
+          "x": 1328,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "frame": 17867,
+      "mario_x": 4805.0625,
+      "mario_y": 110,
+      "speed": 24,
+      "engine": 8,
+      "mode": 2,
+      "camera": 4588,
+      "slots": [
+        {
+          "slot": 0,
+          "flag": 0,
+          "id": 0,
+          "state": 0,
+          "x": 5008,
+          "y": 144
+        },
+        {
+          "slot": 1,
+          "flag": 1,
+          "id": 45,
+          "state": 0,
+          "x": 4726,
+          "y": 129
+        },
+        {
+          "slot": 2,
+          "flag": 0,
+          "id": 0,
+          "state": 0,
+          "x": 5008,
+          "y": 41
+        },
+        {
+          "slot": 3,
+          "flag": 129,
+          "id": 45,
+          "state": 0,
+          "x": 4710,
+          "y": 137
+        },
+        {
+          "slot": 4,
+          "flag": 0,
+          "id": 21,
+          "state": 0,
+          "x": 5008,
+          "y": 0
+        },
+        {
+          "slot": 5,
+          "flag": 0,
+          "id": 0,
+          "state": 0,
+          "x": 1328,
+          "y": 0
+        }
+      ]
+    }
+  ],
+  "full_cap_steps": 241,
+  "full_cap_after_frames": [
+    17626,
+    17867
+  ],
+  "active_enemy_ids": [
+    5,
+    12,
+    13,
+    21,
+    45
+  ],
+  "final_room_observed_rows": 279,
+  "slot5_always_empty": true,
+  "hammer_stomp_frame": 17695,
+  "loaded_tiles": [
+    0,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    98,
+    137,
+    197
+  ],
+  "axe_column": {
+    "frame": "17773",
+    "visit": "18",
+    "world": "7",
+    "level": "3",
+    "area_type": "3",
+    "area_pointer": "229",
+    "entrance": "1",
+    "world_column": "301",
+    "buffer_column": "13",
+    "tiles_hex": "620000000000c5626262626262"
+  },
+  "earlier_axe_required_extra_x": 1.4375,
+  "limitations": [
+    "Retained trace does not include Enemy_CollisionBits; no actual inherited collision bit is claimed.",
+    "Slot5 invariant concerns normal page16 final-room initialization and the pending Bowser record.",
+    "No global route-optimality claim; altered initialization/new object source lies outside this audit."
+  ]
+}
