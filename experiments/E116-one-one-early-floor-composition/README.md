@@ -57,3 +57,40 @@ done
 ```
 
 Unselected exports and full traces stay under `local/experiments/E116/`.
+
+## Results
+
+All 1,440 changed histories and four restored parent checks completed.
+There were 840 early floor contacts and 510 initial flag grabs. All of
+the changed grabs occurred at Y157 or Y160 and entered engine 4 for
+flag lowering. None supplied the early low grab or a Y165–167 contact
+to time through the earlier 1-2 boundary.
+
+The best early floor improved on E080 by 1/16 pixel, reaching
+X3157.375/Y176 on 1284. A fresh Left+A on 1285 produced the intended
+rise to Y164 on 1287, at X3157.25, still 0.75 pixel short of the shaft.
+The faster approach retained its 5/8-pixel lead on 1280, before the
+right foot overlapped the base on 1281. That contact zeroed horizontal
+speed one update earlier. A side correction took another pixel on 1282,
+and the selected route landed at X3154.25 on 1284.
+
+| Pinned FCEUX witness | 1280 X | First base correction | 1284 floor X | Rising 1287 X/Y |
+| --- | ---: | ---: | ---: | ---: |
+| [Early floor](candidates/early-floor.fm2) | 3153.4375 | 1282 | 3157.375 | 3157.25 / 164 |
+| [Faster approach](candidates/faster-approach.fm2) | 3154.0625 | 1281 | 3154.25 | 3153.5625 / 164 |
+
+Both selected movies replay from power-on in pinned FCEUX 2.8.0.
+All 2 KiB of internal RAM match the native traces on all 17 observed
+updates per movie. See the [compact evidence](evidence.json) and
+[catalog script](catalog.py). The tested compositions produced no
+qualifying timing replay.
+
+```sh
+for label in early-floor faster-approach; do
+  QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+    python3 experiments/E105-eight-four-nearer-fish/verify.py \
+    --movie "experiments/E116-one-one-early-floor-composition/candidates/$label.fm2" \
+    --out "local/experiments/E116/fceux-$label-001" --start 1279 --end 1295
+done
+python3 experiments/E116-one-one-early-floor-composition/catalog.py
+```
