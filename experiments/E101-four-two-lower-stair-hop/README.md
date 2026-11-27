@@ -41,4 +41,42 @@ python3 experiments/E101-four-two-lower-stair-hop/scout.py
 
 ## Results
 
-Pending. [Selected measurements](results.csv).
+The 144-history scout finds 36 Y64 contacts, 15 at raw speed 40 in
+the scored stair band. It reproduces X737.0625/Y64 at raw 40 on 7540
+with a three-update A hold. A shorter launch on 7526 is already grounded
+at X727.0625/Y64 on 7536. Use that [lower-step movie](candidates/lower-step.fm2)
+to test a second fresh jump before the first side collision.
+
+### Early jump and cached jump
+
+For the early family, branch after 7535. Jump on 7536–7541, with A
+held for one to six or eight updates, using running right, A alone,
+or Left+B with A. Also test an optional three- or six-update Left+B
+brake beginning 7546, 7550, or 7554. Preserve scheduled A during each
+brake. Run the 882 histories through 7586.
+
+For the cached family, branch from E017 after 7525 with the first A
+held 7526–7528. Omit Right, preserving B and any A, on the last 0, 9,
+12, 13 or 14 of the rows through 7540 to change fractional force along
+the running line. Press Left+B on 7541 to make the first side contact
+while facing left. Jump on 7542 with holds of two, four, five, six or
+eight updates. Hold A+B for the first one or three updates of that hold,
+then Right+B+A. Try an uninterrupted Right+B tail and the bounded brake
+options in `hop.py`. When a brake is used, release the horizontal
+direction for two updates before resuming Right+B.
+
+The cached sequence with 14 omissions, A held six, three initial A+B
+updates and Left+B on 7564 is the strongest modeled shallow contact.
+It predicts two inward corrections through X758.125/Y46 on 7565.
+That would be useful evidence about the wall even without reaching the
+X766 inner side probe. Read-only source analysis puts a simple new
+uninterrupted jump from the western Y48 foothold short of X766. Actual
+inner support and the live chamber are scored separately in both
+batches. Observe through 7586 before defining a pipe continuation.
+
+```sh
+python3 experiments/E101-four-two-lower-stair-hop/hop.py early
+python3 experiments/E101-four-two-lower-stair-hop/hop.py cached
+```
+
+[Selected measurements](results.csv).
