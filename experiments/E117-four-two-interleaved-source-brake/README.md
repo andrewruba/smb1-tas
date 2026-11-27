@@ -122,3 +122,32 @@ the original 8-1 trajectory. Make no other controller edits.
 ```sh
 python3 experiments/E117-four-two-interleaved-source-brake/continuation.py standard --export-full local/experiments/E117/repaired-standard.fm2
 ```
+
+## Verified results
+
+| Movie | 4-2 source pipe | Warp room playable | World 8 pipe | 8-1 playable | Displayed axe |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| R000 | 7172 | 7247 | 7723 | 7933 | 17,868 |
+| E017 retimed | 7163 | 7238 | 7714 | 7933 | — |
+| [E117 roof drop](candidates/earlier-world-eight-pipe.fm2) | 7162 | 7237 | 7712 | 7933 | — |
+| [E117 standard return](candidates/verified-standard-return.fm2) | 7162 | 7237 | 7713 | 7933 | 17,868 |
+
+Both E117 continuations were replayed from power-on in pinned FCEUX 2.8.0.
+The verified standard return reaches the internal axe event on 17,867,
+shows the calibrated single-frame sprite disappearance on 17,868 and
+reaches the ending on 18,757. Its Y trajectory agrees with R000 at the
+first divergent drop-route rebound on 8027. The native standard and drop
+controls respectively report internal frame counters 170 and 171 at
+8-1 control. The evidence is consistent with a shifted enemy update phase.
+
+The source scout tested 576 changed histories. The standard-return batch
+tested 180, with 22 changed valid latches on 7713 and 24 on 7714. The
+roof-drop batch tested 180, with 14 changed valid latches on 7712, 28 on
+7713 and 30 on 7714. All of these correct final-pipe latches led to
+playable 8-1 on 7933. The route needs two more pipe-entry updates to
+test the earlier intermission boundary.
+
+[`catalog.py`](catalog.py) verifies the [compact evidence](evidence.json)
+against the local native logs, pinned timing measurements and selected
+movies. Full traces, timing images and the first unsuccessful continuation
+remain under `local/experiments/E117/`.

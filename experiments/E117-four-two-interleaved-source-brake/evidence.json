@@ -1,0 +1,223 @@
+{
+  "scout": {
+    "manifest_sha256": "778aa6cd422f5facd46dee9ff45a265d2d61240049d4a484a7286b8c9bb6359d",
+    "source": {
+      "commit": "e78528f312543cdccf9e2bc84f5b83d45f4c22d5",
+      "dirty": false
+    },
+    "hashes": {
+      "movie": "f7beb0a28fad47d8d3f2625ca788fa08f39c65bd106bddca4c69dce2fb79d556",
+      "config": "b0a2f4b52d2f42b43abf982a2a5fdcfb69af4022fd72898311ee2e855f833650",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+      "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+      "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+      "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+    },
+    "counters": {
+      "episodes": 577,
+      "control_replays": 1,
+      "emulated_frames": 83405,
+      "comparison_frames": 132
+    },
+    "changed_milestones": {
+      "latch/7161": 56,
+      "latch/7162": 168,
+      "latch/7163": 100,
+      "latch/7164": 46,
+      "warp-ready/7237": 2,
+      "wrong-destination/7163": 166,
+      "wrong-destination/7164": 168,
+      "wrong-destination/7165": 66,
+      "wrong-destination/7166": 138,
+      "zero-scroll-latch/7162": 2
+    },
+    "parent_milestones": {
+      "latch": {
+        "frame": 7163,
+        "frame_counter": 108
+      },
+      "wrong-destination": {
+        "frame": 7164,
+        "frame_counter": 109
+      }
+    },
+    "outputs": {
+      "runner.log": "ac46d5b3dfb703d65d1280666875b51cfba64234f96dd079720f4d2dcd431e0a",
+      "complete.txt": "824cf03f95e7e40aaa0561621a49b6c549405cfe11b18eaebcb069c7b869f3f3",
+      "trace.csv": "863a34194ad8eee794dd5476f3dbaf97d7d8dd8f8a270834c0244ec62613cda9",
+      "milestones-raw.csv": "007f214d95c3faa50661e17f7b35d3b20a62e6636826bd5aa4ca6805f6a144f9",
+      "episodes.csv": "82ef1e55893b570640c0c6dc420eb7f6d051178a9f4995df09bd35903d14e860",
+      "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+      "job.lua": "48a3cfb3aae59b3b3c6b1ebb51b4a42ea32cfa3e1d78a744ea8a3d7b9a99d6b1",
+      "milestones.csv": "c30feb9b8911af1ad56c2cc91ea3418842e063057d875eff64d080d2663f6ca9"
+    }
+  },
+  "source_replay": {
+    "validation_sha256": "82ef37a2b808afd157b9e9245cdfe879ec35e1420127a21e554285c18662bec1",
+    "hashes": {
+      "movie": "ac31a126f0854794ec06ce8340b6c69e01fb6bcd2ffa2a65da2868385d29a4cf",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+      "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+    },
+    "trace_sha256": "cf5f3e2abfb730e0d27ac1ec98465fe942fe3d9273d767187b15803cb809b79d",
+    "overlapping_ram_frames": 48,
+    "unchanged_descent_frames": 48
+  },
+  "standard_batch": {
+    "manifest_sha256": "64a6d96c0e7d80220d8b1ea5b860b6c849dbd2641d78c5b41b36140415286be9",
+    "source": {
+      "commit": "0fc0b04b97de52eaadcf8598fdeca230d1bdfa26",
+      "dirty": false
+    },
+    "hashes": {
+      "movie": "2b206cf29a33e890996215c7314d137ebf29f61cc4df467c558c9b3458abbb6c",
+      "config": "4d398b55d609c5a8af4d273ba0b39a3b70bf8fcbafba9a91a2d09d6b98a6a171",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+      "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+      "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+      "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+    },
+    "counters": {
+      "episodes": 181,
+      "control_replays": 1,
+      "emulated_frames": 54276,
+      "comparison_frames": 256
+    },
+    "changed_milestones": {
+      "eight-one-ready/7933": 46,
+      "world-eight-latch/7713": 22,
+      "world-eight-latch/7714": 24
+    },
+    "parent_milestones": {
+      "world-eight-latch": {
+        "frame": 7713,
+        "frame_counter": 245
+      },
+      "eight-one-ready": {
+        "frame": 7933,
+        "frame_counter": 170
+      }
+    },
+    "outputs": {
+      "runner.log": "94d4bb42d702289e0c15d6e7b10ee4fbf7117303708c1c72bbadf0c49d7066bb",
+      "complete.txt": "680d479f386bb42237c9f686584e69ea0503eb6ffd4cbb1a7bdfc85fbf4e57c4",
+      "trace.csv": "5081fb37f5de488528e72c7196989ed4ccc98ee71b0d8aae117246da54302512",
+      "milestones-raw.csv": "277f4af2fba3a5c9d3e1c0958ba3ee8cb4a4cfef15c0eecce5948288101e719d",
+      "episodes.csv": "c1de0516f450139940f06269ac411637e78b1fcf46f5480a52204ac363781424",
+      "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+      "job.lua": "ead995785fe26f8443273e3c609ea391f08b101b4bfede1e39d55b42cd94c7c2",
+      "milestones.csv": "1b9556c8fce8c62ea4e04fc211fbdfad3fac213d52b4a12b2cc32bd510f484b6"
+    }
+  },
+  "drop_batch": {
+    "manifest_sha256": "b8ade036304d0d2dcf6e03c5d4550a925696cc690fba6ac26d57432cd61a1273",
+    "source": {
+      "commit": "0fc0b04b97de52eaadcf8598fdeca230d1bdfa26",
+      "dirty": false
+    },
+    "hashes": {
+      "movie": "574c3e7297e031a2f65f08a841665a887a363617a84dfbb9a2b87345f30b5f69",
+      "config": "4d398b55d609c5a8af4d273ba0b39a3b70bf8fcbafba9a91a2d09d6b98a6a171",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+      "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+      "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+      "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+    },
+    "counters": {
+      "episodes": 181,
+      "control_replays": 1,
+      "emulated_frames": 54276,
+      "comparison_frames": 256
+    },
+    "changed_milestones": {
+      "eight-one-ready/7933": 72,
+      "world-eight-latch/7712": 14,
+      "world-eight-latch/7713": 28,
+      "world-eight-latch/7714": 30
+    },
+    "parent_milestones": {
+      "world-eight-latch": {
+        "frame": 7712,
+        "frame_counter": 244
+      },
+      "eight-one-ready": {
+        "frame": 7933,
+        "frame_counter": 171
+      }
+    },
+    "outputs": {
+      "runner.log": "94d4bb42d702289e0c15d6e7b10ee4fbf7117303708c1c72bbadf0c49d7066bb",
+      "complete.txt": "680d479f386bb42237c9f686584e69ea0503eb6ffd4cbb1a7bdfc85fbf4e57c4",
+      "trace.csv": "1a3725fa0df1658307b04c81d10f997363b73ce00952c8f1ddba1ee4e00a569e",
+      "milestones-raw.csv": "5fc68df76a184a30dfc7b134207bbd9c1b7650a50b2974d3a4338db2d578d166",
+      "episodes.csv": "c1f862a45716e5300b24bce7971161dbd6ce97097f793b67a86c52a3f2d52734",
+      "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+      "job.lua": "f88b071c2dc7e620ecf32b0ea6fe4825304e3a7a3f3a7cee3d1ebea51ce8b351",
+      "milestones.csv": "1e009bf453d95005ae887abf7b89ea0375289510961158267215547798c63a6b"
+    }
+  },
+  "inherited_replay": {
+    "measurement_sha256": "84248a0a08c42ad217dad6b81bd7ad2ce72c4a19181ac67d49417c465ed14709",
+    "hashes": {
+      "movie": "574c3e7297e031a2f65f08a841665a887a363617a84dfbb9a2b87345f30b5f69",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "worker": "6d9871aaf122bff46c11a7533e473ab40eb470b2d04f9c08ab6a596bbf0adfc0",
+      "driver": "51d8271b7f94a5de58e4eee326cdee414dafa9850e140dfb92ce66ca5da9bb8d"
+    },
+    "trace_sha256": "41eef5d2a8f3a68931d8fc37d34f931d8c2b7a1dbf8c45c413c1b9334a4d14f8",
+    "final_pipe": 7712,
+    "eight_one_ready": 7933,
+    "y_8027": 176,
+    "first_death": 8172,
+    "internal_axe": null,
+    "displayed_axe": null,
+    "ending": null
+  },
+  "restored_drop_replay": {
+    "measurement_sha256": "d69d48208ffeb3d481cf784bc6ab79bedb2c2a7ebcf370ded1dfee1904471806",
+    "hashes": {
+      "movie": "ff849dd0cefc37417535bc432fb8f1b7bcd79d65d2240f62af4e87448b6be3ac",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "worker": "6d9871aaf122bff46c11a7533e473ab40eb470b2d04f9c08ab6a596bbf0adfc0",
+      "driver": "51d8271b7f94a5de58e4eee326cdee414dafa9850e140dfb92ce66ca5da9bb8d"
+    },
+    "trace_sha256": "5fc52d4edbaa6945737be7657bbdd70964a2ed6b0eab5a0b3039b665a8898f59",
+    "final_pipe": 7712,
+    "eight_one_ready": 7933,
+    "y_8027": 165,
+    "first_death": 9105,
+    "internal_axe": null,
+    "displayed_axe": null,
+    "ending": null
+  },
+  "verified_standard_replay": {
+    "measurement_sha256": "3cbc660b6086de914a9bdf6dcbcb09a2951f4efa08aad2c20c984d77db03af74",
+    "hashes": {
+      "movie": "a98f40b4baf33cf0e1e7a2fe37c58f11009da2455edfb3aff21485c48f089834",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "worker": "6d9871aaf122bff46c11a7533e473ab40eb470b2d04f9c08ab6a596bbf0adfc0",
+      "driver": "51d8271b7f94a5de58e4eee326cdee414dafa9850e140dfb92ce66ca5da9bb8d"
+    },
+    "trace_sha256": "a63a0ed9a6658365996ccbaf095a29231749cd654044bb10bbd4e756187e1653",
+    "final_pipe": 7713,
+    "eight_one_ready": 7933,
+    "y_8027": 173,
+    "first_death": null,
+    "internal_axe": 17867,
+    "displayed_axe": 17868,
+    "ending": 18757,
+    "axe_screenshot_sha256": {
+      "17867": "838caf5463949eb4fb9b48f98bc37a5b76634d4c2ba43dafe3ddf044e214d62c",
+      "17868": "fa7e9dad33e305aa9fafd4735830eaf7bfe9034d9d97b2ee04de4f3cf0ff40dc",
+      "17869": "e34857dba95bfd72dc310c8887392b2c7c5c31fa4115d38454a5f8b606078f1a"
+    }
+  }
+}
