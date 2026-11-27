@@ -49,3 +49,40 @@ python3 experiments/E090-one-one-surface-lead/scout.py
 
 Generated configs, full trial logs and unselected movies stay in ignored
 `local/experiments/E090/`.
+
+## Adapt the low flag contact to the measured lead
+
+The 250 fixed histories complete. Moving the Right input forward gives
+X2634.0 at 1070, 1/4 pixel ahead of R000 with the same speed 24, force 240
+and grounded Y144. The combined speed and force changes leave the
+[retained surface movie](candidates/faster-surface-start.fm2) 5/8 pixel
+ahead on the final stair at 1231. The unaltered final jump reaches
+X3156.5625 and lands on the top of the flagpole base at Y160 on 1281.
+Only the stock-position variants get the direct low grab with their
+inherited contact inputs. The best matches E047's 7/16-pixel fraction
+and rightward movement at 1288.
+
+Search from 18 measured states after 1278. For each of the three faster
+surface schedules (`shift`, `combined`, `combined-force`), use the
+no-final-jump, 1232 single-frame jump and 1233 single-frame jump. Keep
+each with its two existing force preparations. This pairs full-speed
+approaches at Y149 or Y153 with a lower route where Mario is already on
+the floor. The ground route can build a different jump from the floor
+while the full-speed approaches can change the direction of the first
+base contact.
+
+Use the unchanged E080 native search worker. Each seed keeps up to
+256 controller histories per frame and tries all 16 combinations of
+Left, Right, B and A through 1293. Preserve a still-live unchanged seed
+and record the position, height, horizontal fraction and movement
+direction of every direct low flag grab. The width and state grouping
+are search heuristics. Each batch of six has a ceiling of 368,640
+branches plus the fixed prefix and replay comparisons. The total
+adaptive ceiling is 1,105,920 branches. Compare actual castle arrival,
+timer write and playable 1-2 in a separate fixed replay for useful grabs.
+
+```sh
+for surface in shift combined combined-force; do
+  python3 experiments/E090-one-one-surface-lead/contact.py "$surface"
+done
+```
