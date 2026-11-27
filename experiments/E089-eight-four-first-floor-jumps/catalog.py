@@ -78,7 +78,8 @@ def replay(name, batch_name, episode, retained, checkpoints):
     source = OUT / f"{batch_name}-001"
     assert sha(source / "candidates" / f"{episode}.fm2") == info["hashes"]["movie"]
     native = {int(row["frame"]): bytes.fromhex(row["ram_hex"])
-              for row in rows(source / "trace.csv") if row["episode_id"] == episode}
+              for filename in ("trace.csv", "milestones.csv") for row in rows(source / filename)
+              if row["episode_id"] == episode}
     counts = 0
     sample = {}
     for row in rows(trace):
@@ -91,6 +92,14 @@ def replay(name, batch_name, episode, retained, checkpoints):
         if frame in checkpoints:
             sample[frame] = pose(ram)
     assert len(sample) == len(checkpoints)
+    if name == "fish-room":
+        ready = next(int(row["frame"]) for row in rows(trace)
+                     if all(row[key] == value for key, value in {
+                         "world": "7", "level": "3", "mode": "1", "task": "3", "engine": "8",
+                         "area_type": "3", "area_pointer": "101", "entrance_page": "12",
+                         "x_page": "12",
+                     }.items()))
+        assert ready == 16355
     return dict(episode=episode, values_matched=counts, frames=sample, hashes=info["hashes"],
                 trace_sha256=info["trace_sha256"], settings=info["settings"])
 
@@ -101,6 +110,10 @@ if __name__ == "__main__":
                                 "first-east-pipe-landing.fm2", (16047, 16048, 16049)),
         "decorative_pipe": replay("decorative", "transfer-later-left", "j16050h28-coast",
                                   "early-decorative-pipe.fm2", (16050, 16051, 16099, 16113)),
+        "last_edge": replay("last-edge", "late-pipe-220", "h30-walll5-r1-d",
+                            "last-edge-takeoff.fm2", (16115, 16116, 16163, 16168, 16183)),
+        "fish_room": replay("fish-room", "early-takeoff-248", "h31-walla2-r3-d",
+                            "first-fish-room.fm2", (16163, 16183, 16185, 16355)),
     }
     print(json.dumps(dict(changed=sum(BATCHES.values()),
                           batches={name: batch(name, count) for name, count in BATCHES.items()},

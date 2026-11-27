@@ -130,3 +130,30 @@ against 16354.
 python3 experiments/E089-eight-four-first-floor-jumps/late_pipe.py 220 --takeoff 16115
 python3 experiments/E089-eight-four-first-floor-jumps/late_pipe.py 248 --takeoff 16115
 ```
+
+## Verified results
+
+Pinned FCEUX reproduces the east plant-pipe landing on 16048 and the
+decorative-pipe landing on 16099. This is the first frame with a foot
+overlapping the decorative pipe on the full-speed line. Twenty-six changed histories get
+that contact. The earliest subsequent floor landing is 16131, matching
+the earlier routes in E044 and E088.
+
+FCEUX confirms the [last-edge jump](candidates/last-edge-takeoff.fm2)
+from X2300.9375/Y128 on 16115. Mario reaches X2303.4375/Y123 at full speed
+on 16116, then loses speed at the raised pipe. This route reaches
+X2431.875/Y64 on 16183, 4.125 pixels short of the mouth. The two later
+takeoff batches produce no entry.
+
+Of the 1,280 full-speed left-facing takeoffs on 16115, 134 enter the
+raised pipe on 16185 and reach the fish room on 16355. The
+[retained continuation](candidates/first-fish-room.fm2) is at
+X2433.375/Y64 on 16183, 2.625 pixels short. Original-start FCEUX
+independently verifies its 16185 entry and 16355 fish-room start, both
+one frame after R000. The replay ends in that room. This experiment
+verified a different route to the raised pipe, with the current record
+still at 17,868 displayed frames.
+
+The nine batches add 3,520 changed controller histories. Run
+`python3 experiments/E089-eight-four-first-floor-jumps/catalog.py` to
+rebuild [compact evidence](evidence.json) from the ignored local runs.
