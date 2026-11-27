@@ -57,4 +57,34 @@ under ignored `local/experiments/E098/`.
 
 ## Results
 
-Pending. [Selected measurements](results.csv).
+The first batch completed 336 changed histories and both controls.
+Thirty-six histories carry separation 124 into the grounded roof band.
+The fastest is X2823.25 at camera X2699 on 3673, twelve updates after
+the straight-release control reaches the band with separation 130.
+The E097 example reaches the band on 3674 at separation 124. The
+native observations confirm its preceding X2688.0625/camera X2564 and
+raw speed 3 on 3601, with the initial side timer expiring as predicted.
+
+### Earlier stock wall support
+
+R000's grounded 3586 state is X2686.375/Y64, raw speed 1, force 204,
+facing left, at camera X2563 with side timer 15. The source's skid and
+direction checks allow repeated Left+Right to maintain raw speed 1
+while preserving the side timer in the movement calculation. That
+shifts the start of the slow advance earlier than the E097 release.
+It could let Mario accelerate sooner without increasing separation.
+
+Branch after 3586 of R000. Hold Left+Right until the chosen release
+on 3594–3599. At release hold Right alone for 0–4 updates, then Right+B
+through 3678. Test the base schedules and each added Left+Right pulse
+starting 3610–3621 for one or two updates. Observe wall timer expiry,
+separation after scrolling, and the same grounded roof band. The 750
+histories include release on 3597 with two Right-only inputs from the
+movement calculation, which predicts X2688.3125 and camera X2564 on
+3601, then X2801.375 at camera X2677 on 3662.
+
+```sh
+python3 experiments/E098-one-two-grounded-warp/stock.py
+```
+
+[Selected measurements](results.csv).
