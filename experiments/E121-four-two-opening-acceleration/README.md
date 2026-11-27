@@ -153,3 +153,36 @@ for phase in right model; do
   python3 experiments/E121-four-two-opening-acceleration/clip.py "$phase"
 done
 ```
+
+## Earlier foothold and fixed recovery test
+
+The [retuned contact](candidates/earlier-clip-floor.fm2) starts
+the clip jump on 6773. The model-phase prefix touches the top
+on 6789 at X472.125/Y118, then holds the camera at 361 during
+the inward corrections. It lands at X479/Y128 on 6796. On the
+usual prior-exit frame 6798 it is at X481, 7/16 pixel ahead of
+E117 at the same camera position. Leaving two updates earlier
+could carry more horizontal progress but would start with less
+camera separation. Measure both parts of that tradeoff.
+
+Use this exact original-start movie through 6796. Test exit A
+on 6797–6801, with one, two or four held updates. Use B-only
+before departure and Right+B afterward. On the 17th–20th
+update after departure use Left+B to prepare the second jump.
+Use Right+B+A on the next update and hold A for one or two
+updates. Continue Right+B through the handoff to the E117
+middle route. Copy that route starting with its 6837 update,
+shifted by the exit's offset from 6799 plus −1, 0 or 1. Once
+the E117 donor reaches its 7152 setup, use Right+B until the
+scout horizon. Do not copy its later pipe controls in this test.
+
+This is 360 histories plus the automatic parent and restored
+comparison, with a ceiling of 135,668 frame advances. Measure
+the X and camera pair at the settled 6843 benchmark and again
+at 7152. A live competitive position with the required
+separation earns a separately defined approach and Down test.
+
+```sh
+python3 experiments/E121-four-two-opening-acceleration/recover.py --check
+python3 experiments/E121-four-two-opening-acceleration/recover.py
+```
