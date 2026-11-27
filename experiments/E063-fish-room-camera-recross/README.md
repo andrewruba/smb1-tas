@@ -231,3 +231,26 @@ python3 scripts/try_inputs_v3.py --config local/experiments/E063/generated/skid-
   --movie experiments/E063-fish-room-camera-recross/candidates/o4-setup0-turn3-r.fm2 \
   --out local/experiments/E063/skid-prefix-001
 ```
+
+## Earlier skid result and independent replay
+
+All896 native changes loaded the water destination on16,512, **three frames
+earlier than R000**. The measured path reaches X3456.0/velocity10 on16,509,
+skids to X3455.875 on16,510, then crosses to X3456.0 on16,512 at velocity2
+with the camera moving3344→3345. Running flag40 stays set throughout.
+The fastest of10 correct water arrivals is16,725, six frames late. Its
+second jump leaves the ground with walking speed and approaches the pipe at
+raw−24. At16,548 it remains X3414.5, outside the pipe center. The loaded
+destination lead did not survive the return.
+
+The [selected earlier-skid movie](candidates/early-skid-recross.fm2) receives
+one unchanged independent FCEUX replay through16,800, pinned by
+`definition-skid-fceux.json`. This section replay verifies the measured
+turnaround and water checkpoint. It is outside a full-run record comparison
+because its independently scored water arrival is later.
+
+```sh
+python3 scripts/measure_timing.py \
+  --movie experiments/E063-fish-room-camera-recross/candidates/early-skid-recross.fm2 \
+  --limit 16800 --out local/experiments/E063/fceux-skid-001
+```
