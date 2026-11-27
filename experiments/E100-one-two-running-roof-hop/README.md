@@ -64,7 +64,7 @@ X2563. The aligned seed bumps the ceiling but does not reach that support.
 ### Accelerate from the earlier Y32 support
 
 Branch from X2678.3125 moving right and X2678.1875 moving left, both
-grounded Y32 with raw X speed zero on 3578. The two worlds differ in
+grounded Y32 with raw X speed zero on 3578. The two seeds differ in
 horizontal force and movement direction. Retain both original-start
 movies. Try the 16 horizontal/A/B masks on each update through 3607
 with width 160 and the usual full-state restore checks. Run one priority
@@ -82,3 +82,11 @@ python3 experiments/E100-one-two-running-roof-hop/release.py --seed east --ranki
 python3 experiments/E100-one-two-running-roof-hop/release.py --seed west --ranking progress
 python3 experiments/E100-one-two-running-roof-hop/release.py --seed west --ranking close-camera
 ```
+
+In the first four runs, the timer cost was applied only after X2686.
+The abrupt score drop pruned movement into the seam. Both priorities
+returned identical observations per seed. All four remained below X2688
+at the adaptive cutoff. The best roof result was X2770.25 at camera X2637
+on 3662, behind E099. Repeat both rankings and both seeds with the same
+bounds and a timer cost applied consistently across the window. Add
+`--attempt 2` to the commands to preserve the first outputs.

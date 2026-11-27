@@ -26,6 +26,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--seed", choices=SEEDS, required=True)
     parser.add_argument("--ranking", choices=RANKINGS, required=True)
+    parser.add_argument("--attempt", type=int, default=1)
     args = parser.parse_args()
     name, expected = SEEDS[args.seed]
     movie = HERE / "candidates" / name
@@ -40,7 +41,7 @@ def main():
     assert digest(rom) == harness.ROM_SHA256 == toolchain["baseline"]["rom_file_sha256"]
     assert digest(runner) == "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71"
     worker = ROOT / "experiments/E099-one-two-wall-contact-search/search.lua"
-    out = OUT / f"release-{args.seed}-{args.ranking}-001"
+    out = OUT / f"release-{args.seed}-{args.ranking}-{args.attempt:03d}"
     out.mkdir(parents=True)
     limit = (LAST - BRANCH) * WIDTH * len(ACTIONS)
     job = dict(rom=str(rom), out=str(out), inputs=inputs, branch=BRANCH, last=LAST,
