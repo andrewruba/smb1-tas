@@ -46,3 +46,24 @@ python3 scripts/try_inputs_v3.py --config local/experiments/E067/generated/appro
 python3 scripts/try_inputs_v3.py --config local/experiments/E067/generated/approach.json \
   --out local/experiments/E067/approach-001
 ```
+
+## Native result and frozen independent replay
+
+All 756 changed histories were evaluated. The ceiling-contact predicate fires
+in 648 of them. None clears the outgoing pipe and reaches X3424 in normal
+control within the defined first-pass window. The baseline clears it at
+16,490. There are no changed grounded leftward turns with the water
+destination loaded. The engine remained in normal control at the diagnostic
+horizon, so these were obstruction results rather than observed deaths.
+
+The [retained witness](candidates/ceiling-contact.fm2) samples the low ceiling
+near X3335/Y29 on 16,454, changing vertical speed from negative to +1.
+Replay that exact movie once from power-on in pinned FCEUX through16,515.
+This changes zero controller rows and observes the outbound obstruction and
+subsequent position; there is no later return family from this batch.
+
+```sh
+python3 scripts/measure_timing.py --limit 16515 \
+  --movie experiments/E067-early-pipe-departure/candidates/ceiling-contact.fm2 \
+  --out local/experiments/E067/fceux-ceiling-001
+```
