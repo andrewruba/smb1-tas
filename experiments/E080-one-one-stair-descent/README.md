@@ -61,3 +61,56 @@ The initial horizon scores contact only. A changed competitive contact will
 be evaluated in a fixed follow-up through 1-2 and independently replayed from
 the original start if it improves actual section timing. Full trial dumps and
 unselected movies remain in `local/experiments/E080/`.
+
+## Stair-descent observations
+
+The three scouting batches completed 1,614 changed policies and three exact
+parent repeats, with three baseline restoration checks and 133,476 native
+updates. Five changed histories reach engine 5 at 1288. They all preserve
+moving direction 2 and reach the pole with at most 1/16-pixel X fraction.
+E047's retained partial gain uses moving direction 1 and fraction 7/16.
+
+Two changed phase-parent histories reach Y176 ground on 1284, a frame
+earlier than R000. They reach X3157.3125 with zero raw X speed, force 56,
+moving direction 2 and right collision mask 254. The inherited Right
+update on 1285 causes another leftward ejection. This gives a measured
+start for a separate input search that can change the timing of the fresh
+jump and its horizontal input. The [native scout evidence](scout-evidence.json)
+records the exact candidates, observed masks and counts.
+
+## Bounded contact continuations
+
+The inherited tail misses the turn or fresh A timing for these descent poses.
+The separate contact search begins after 1278, before the first base collision.
+It uses 27 exact original-start scout histories. For each parent, select its
+control, three specific measured approaches (including the early floor or
+no-final-leap setup), and the furthest-right qualifying live state in each
+populated Y band from 145 through 176. Break position ties by raw rightward
+speed and trial ID. The Y-band selection requires X at least 3146 and raw
+rightward speed at least 24. Exact branch RAM duplicates within each parent
+are grouped before selection. The [frozen plan](contact-plan.json) lists every
+seed and pins the full branch RAM, movie bytes and verified source.
+
+Use controller-only branching over frames 1279–1293. Each seed has its own
+maximum width 192, and each retained path tries all 16 combinations of
+Left, Right, B, and A, including opposite directions. The ranking rewards
+proximity to integer X3158–3161, floor support and rising Y162–167. Keep
+diversity across X, Y, movement state, direction and velocity using the
+fixed phase quotas in [the worker](contact.lua). This is a finite heuristic.
+A changing route can be pruned even if its later inputs would improve.
+
+An active child's full savestate supplies its continuations. The worker
+uses full RAM equality only as a within-layer search heuristic and protects
+the unchanged seed when it is still live. It validates the exact scout
+branch and repeats each complete 1078–1293 suffix using the original common
+state. It logs every generated direct engine-5 grab before pruning and counts
+the ordinary engine-4 grabs separately. The cap is 1,244,160 expansions plus
+12,741 common-prefix and fixed validation updates. No writes to game RAM
+or registers are used. A changed viable grab earns a bounded timing replay
+through 1-2 under its own definition.
+
+```sh
+python3 experiments/E080-one-one-stair-descent/contact.py --check
+python3 experiments/E080-one-one-stair-descent/contact.py \
+  --out local/experiments/E080/contact-001
+```
