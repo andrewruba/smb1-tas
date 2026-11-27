@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "E069",
   "title": "Test the 1-1 bonus-room double walljump route",
-  "status": "active",
+  "status": "no_gain",
   "baseline_record": "R000",
   "created_at": "2026-11-27",
-  "summary": "FCEUX confirms Asumeh\u2019s two walljumps, but the bonus exit is 106 frames late and playable 1-2 is 84 late. A bounded test now targets the left wall during the initial fall, before the bottom floor.",
+  "summary": "513 changed controller histories plus three FCEUX observations. Input-only wall support before the bottom floor is verified at 677, with a jump at 678. It precedes the donor walljump by 31 frames; the tested routes miss the exit. No frame-rule or calibrated finish gain.",
   "record_ids": []
 }

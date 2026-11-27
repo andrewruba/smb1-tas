@@ -151,3 +151,11 @@ python3 scripts/measure_timing.py --limit 820 \
   --movie experiments/E069-bonus-double-walljump/candidates/first-fall-walljump.fm2 \
   --out local/experiments/E069/walljump-fceux-001
 ```
+
+Pinned FCEUX replayed the exported first-fall route through 820. The 20
+comparison frames match 19 native fields each, including the Y128 stop on
+677 and rise to Y124 on 678. The unchanged R000 re-observation also matches
+42,220 archived values. The selected movie verifies the early wall contact
+and jump only. No changed input reached an earlier section or calibrated
+finish. Recheck the frozen [compact evidence](evidence.json) with
+`python3 experiments/E069-bonus-double-walljump/catalog.py`.

@@ -1,0 +1,153 @@
+{
+  "original_start": {
+    "baseline": {
+      "metadata": {
+        "completed_frames": 2650,
+        "trace_rows": 2111,
+        "hook_rows": 27932
+      },
+      "definition_commit": "fdb24a51699154561d478f50c727387fc00a397f",
+      "events": {
+        "bonus_control": 655,
+        "side_pipe": 766,
+        "surface_control": 1048,
+        "flag": 1288,
+        "six_interval_timer": 1817,
+        "1-2_control": 2486
+      },
+      "trace_sha256": "5b36885ba6a7e745bf8aae9b0fd0d7759ae2d6f4896afd430457aba27067e351"
+    },
+    "donor": {
+      "metadata": {
+        "completed_frames": 2650,
+        "trace_rows": 2111,
+        "hook_rows": 26864
+      },
+      "definition_commit": "fdb24a51699154561d478f50c727387fc00a397f",
+      "events": {
+        "bonus_control": 655,
+        "side_pipe": 872,
+        "surface_control": 1154,
+        "flag": 1394,
+        "six_interval_timer": 1919,
+        "1-2_control": 2570
+      },
+      "trace_sha256": "4818a6df86275296a6d4e997015fb9f3a72de9c9329dd42b62a09ca1e089d3eb",
+      "wall_contacts": [
+        {
+          "frame": 708,
+          "x": 13.9375,
+          "y": 128,
+          "speed": 0,
+          "pose": 0
+        },
+        {
+          "frame": 709,
+          "x": 14.0,
+          "y": 124,
+          "speed": 1,
+          "pose": 1
+        },
+        {
+          "frame": 741,
+          "x": 13.9375,
+          "y": 64,
+          "speed": 0,
+          "pose": 0
+        },
+        {
+          "frame": 742,
+          "x": 14.0625,
+          "y": 60,
+          "speed": 2,
+          "pose": 1
+        }
+      ]
+    }
+  },
+  "historical_baseline_values": 42220,
+  "native_pilot": {
+    "counters": {
+      "episodes": 514,
+      "control_replays": 1,
+      "emulated_frames": 75330,
+      "comparison_frames": 145,
+      "context_snapshots": 2710,
+      "context_events": 542
+    },
+    "milestone_counts": {
+      "bottom_support": 514,
+      "ledge_support": 1,
+      "bonus_exit": 1,
+      "descending_wall_support": 26
+    },
+    "verified_witness": "right1-neutral2-launch678-hold18",
+    "transition": [
+      {
+        "frame": 676,
+        "x": 14.1875,
+        "y": 124,
+        "native_pose": 2,
+        "native_y_speed": 4,
+        "x_speed": 237
+      },
+      {
+        "frame": 677,
+        "x": 13.9375,
+        "y": 128,
+        "native_pose": 0,
+        "native_y_speed": 0,
+        "x_speed": 0
+      },
+      {
+        "frame": 678,
+        "x": 14.0,
+        "y": 124,
+        "native_pose": 1,
+        "native_y_speed": 252,
+        "x_speed": 1
+      },
+      {
+        "frame": 688,
+        "x": 16.6875,
+        "y": 90,
+        "native_pose": 1,
+        "native_y_speed": 253,
+        "x_speed": 7
+      }
+    ]
+  },
+  "verification": {
+    "frames": [
+      669,
+      670,
+      671,
+      672,
+      673,
+      674,
+      675,
+      676,
+      677,
+      678,
+      679,
+      680,
+      681,
+      682,
+      683,
+      684,
+      685,
+      686,
+      687,
+      688
+    ],
+    "fields_per_frame": 19,
+    "movie_sha256": "64aa7790b9c71f125f23856201de42079381827b8274bacdebda9a5dd9cfd87b",
+    "trace_sha256": "5ee71aa835539879c3a87f5b83d52134414271accf325a10ed6a90bdd0fd8af0"
+  },
+  "direct_flight_bound": {
+    "first_possible_ledge_frame": 708,
+    "maximum_x_on_707": 50.6875,
+    "maximum_x_on_765": 194.6875,
+    "required_pipe_x": 195
+  }
+}
