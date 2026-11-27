@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "E059",
+  "stage": "phase correction",
+  "previous_definition": "definition.json",
+  "reason": "Early A-only prep removed original Left, gained4.375px and demoted slot4 at12089 rather than12091; one-stop Y193 then falling was observed. Preserve Left with A, or extend early braking one/two updates.",
+  "branch_frame": 12037,
+  "end_frame": 12160,
+  "trials": 7,
+  "logical_episodes": 8,
+  "max_emulated_frames": 13144,
+  "controller_only": true,
+  "source_definition": "Clean commit introducing this appendix, before playback.",
+  "hashes_sha256": {
+    "experiments/E059-shallow-shell/definition.json": "f916045f1ec5753fed1194b58a91421fe663bb42023e4cc8e5d103f10ff4c8f2",
+    "experiments/E059-shallow-shell/phase.json": "af4f286fe2e8d794ccf2dbf14ac35ea63e7317f5d73270363f4288173fdb8902",
+    "local/experiments/E059/pilot-001/run.json": "985b180c95fe859a6a891bc226aa8578191ce9e3cddd501ff93d4e5d7c88ad85",
+    "local/experiments/E059/pilot-001/trace.csv": "19e06d2860d60be8ea968eabd36dce64113745dcc882f818d20a6bf4ee05c228",
+    "local/experiments/E059/pilot-001/milestones.csv": "cb7d367a35f4635e7647b9dd645b575586a5f75406d11d41285bc175d220d584"
+  }
+}

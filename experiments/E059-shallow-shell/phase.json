@@ -1,0 +1,386 @@
+{
+  "schema_version": 3,
+  "branch_frame": 12037,
+  "end_frame": 12160,
+  "trials": [
+    {
+      "id": "leftjump-deep",
+      "edits": [
+        {
+          "frame": 12038,
+          "length": 1,
+          "buttons": ".L.....A"
+        },
+        {
+          "frame": 12039,
+          "length": 1,
+          "buttons": "........"
+        },
+        {
+          "frame": 12040,
+          "length": 8,
+          "buttons": ".L......"
+        },
+        {
+          "frame": 12048,
+          "length": 54,
+          "buttons": "R.....B."
+        },
+        {
+          "frame": 12102,
+          "length": 4,
+          "buttons": "R.....BA"
+        }
+      ]
+    },
+    {
+      "id": "leftjump1-coast",
+      "edits": [
+        {
+          "frame": 12038,
+          "length": 1,
+          "buttons": ".L.....A"
+        },
+        {
+          "frame": 12039,
+          "length": 1,
+          "buttons": "........"
+        },
+        {
+          "frame": 12040,
+          "length": 8,
+          "buttons": ".L......"
+        },
+        {
+          "frame": 12048,
+          "length": 44,
+          "buttons": "R.....B."
+        },
+        {
+          "frame": 12092,
+          "length": 69,
+          "buttons": "........"
+        }
+      ]
+    },
+    {
+      "id": "leftjump1-left8",
+      "edits": [
+        {
+          "frame": 12038,
+          "length": 1,
+          "buttons": ".L.....A"
+        },
+        {
+          "frame": 12039,
+          "length": 1,
+          "buttons": "........"
+        },
+        {
+          "frame": 12040,
+          "length": 8,
+          "buttons": ".L......"
+        },
+        {
+          "frame": 12048,
+          "length": 44,
+          "buttons": "R.....B."
+        },
+        {
+          "frame": 12092,
+          "length": 8,
+          "buttons": ".L......"
+        },
+        {
+          "frame": 12100,
+          "length": 61,
+          "buttons": "........"
+        }
+      ]
+    },
+    {
+      "id": "leftjump1-left16",
+      "edits": [
+        {
+          "frame": 12038,
+          "length": 1,
+          "buttons": ".L.....A"
+        },
+        {
+          "frame": 12039,
+          "length": 1,
+          "buttons": "........"
+        },
+        {
+          "frame": 12040,
+          "length": 8,
+          "buttons": ".L......"
+        },
+        {
+          "frame": 12048,
+          "length": 44,
+          "buttons": "R.....B."
+        },
+        {
+          "frame": 12092,
+          "length": 16,
+          "buttons": ".L......"
+        },
+        {
+          "frame": 12108,
+          "length": 53,
+          "buttons": "........"
+        }
+      ]
+    },
+    {
+      "id": "leftjump1-right14",
+      "edits": [
+        {
+          "frame": 12038,
+          "length": 1,
+          "buttons": ".L.....A"
+        },
+        {
+          "frame": 12039,
+          "length": 1,
+          "buttons": "........"
+        },
+        {
+          "frame": 12040,
+          "length": 8,
+          "buttons": ".L......"
+        },
+        {
+          "frame": 12048,
+          "length": 44,
+          "buttons": "R.....B."
+        },
+        {
+          "frame": 12092,
+          "length": 14,
+          "buttons": "R.....B."
+        },
+        {
+          "frame": 12106,
+          "length": 55,
+          "buttons": "........"
+        }
+      ]
+    },
+    {
+      "id": "early-left9-tail8",
+      "edits": [
+        {
+          "frame": 12038,
+          "length": 1,
+          "buttons": ".......A"
+        },
+        {
+          "frame": 12039,
+          "length": 1,
+          "buttons": "........"
+        },
+        {
+          "frame": 12040,
+          "length": 9,
+          "buttons": ".L......"
+        },
+        {
+          "frame": 12049,
+          "length": 43,
+          "buttons": "R.....B."
+        },
+        {
+          "frame": 12092,
+          "length": 8,
+          "buttons": ".L......"
+        },
+        {
+          "frame": 12100,
+          "length": 61,
+          "buttons": "........"
+        }
+      ]
+    },
+    {
+      "id": "early-left10-tail8",
+      "edits": [
+        {
+          "frame": 12038,
+          "length": 1,
+          "buttons": ".......A"
+        },
+        {
+          "frame": 12039,
+          "length": 1,
+          "buttons": "........"
+        },
+        {
+          "frame": 12040,
+          "length": 10,
+          "buttons": ".L......"
+        },
+        {
+          "frame": 12050,
+          "length": 42,
+          "buttons": "R.....B."
+        },
+        {
+          "frame": 12092,
+          "length": 8,
+          "buttons": ".L......"
+        },
+        {
+          "frame": 12100,
+          "length": 61,
+          "buttons": "........"
+        }
+      ]
+    }
+  ],
+  "milestones": [
+    {
+      "id": "shallow_stop",
+      "kind": "diagnostic",
+      "start_frame": 12092,
+      "end_frame": 12160,
+      "when": {
+        "0x075f": 7,
+        "0x075c": 1,
+        "0x0770": 1,
+        "0x0772": 3,
+        "0x000e": 8,
+        "0x0013": 1,
+        "0x001a": 0,
+        "0x00ba": 1,
+        "0x0022": 4,
+        "0x00d3": {
+          "min": 194,
+          "max": 198
+        },
+        "0x00b5": 1,
+        "0x00ce": {
+          "min": 0,
+          "max": 207
+        },
+        "0x0747": 0
+      },
+      "previous": {
+        "0x0013": 1,
+        "0x001a": 0,
+        "0x0022": 4,
+        "0x00ba": 1,
+        "0x00d3": {
+          "min": 194,
+          "max": 198
+        },
+        "0x0747": 0
+      }
+    },
+    {
+      "id": "shallow_kick",
+      "kind": "diagnostic",
+      "start_frame": 12092,
+      "end_frame": 12160,
+      "when": {
+        "0x075f": 7,
+        "0x075c": 1,
+        "0x0770": 1,
+        "0x0772": 3,
+        "0x000e": 8,
+        "0x0013": 1,
+        "0x001a": 0,
+        "0x00ba": 1,
+        "0x0022": 132,
+        "0x00d3": {
+          "min": 194,
+          "max": 198
+        },
+        "0x00b5": 1,
+        "0x00ce": {
+          "min": 0,
+          "max": 207
+        },
+        "0x0747": 0
+      }
+    },
+    {
+      "id": "deep_stop",
+      "kind": "diagnostic",
+      "start_frame": 12092,
+      "end_frame": 12160,
+      "when": {
+        "0x075f": 7,
+        "0x075c": 1,
+        "0x0770": 1,
+        "0x0772": 3,
+        "0x000e": 8,
+        "0x0013": 1,
+        "0x001a": 0,
+        "0x00ba": 1,
+        "0x0022": 4,
+        "0x00d3": 206,
+        "0x00b5": 1,
+        "0x00ce": {
+          "min": 0,
+          "max": 207
+        },
+        "0x0747": 0
+      },
+      "previous": {
+        "0x0013": 1,
+        "0x001a": 0,
+        "0x0022": 4,
+        "0x00ba": 1,
+        "0x00d3": 206,
+        "0x0747": 0
+      }
+    }
+  ],
+  "references": {},
+  "continuations": [],
+  "limits": {
+    "max_episodes": 8,
+    "max_emulated_frames": 13144
+  },
+  "trace_windows": [
+    {
+      "start_frame": 12038,
+      "end_frame": 12160
+    }
+  ],
+  "watches": {
+    "enemy_flag4": "0x13",
+    "enemy_id4": "0x1a",
+    "enemy_state4": "0x22",
+    "enemy_page4": "0x72",
+    "enemy_x4": "0x8b",
+    "enemy_xfraction4": "0x405",
+    "enemy_y4": "0xd3",
+    "enemy_yhigh4": "0xba",
+    "enemy_vx4": "0x5c",
+    "enemy_vy4": "0xa4",
+    "enemy_yfraction4": "0x438",
+    "enemy_ydummy4": "0x41b",
+    "enemy_collision4": "0x495",
+    "enemy_box4": "0x49e",
+    "internal_counter": "0x9",
+    "stomp_timer": "0x0791",
+    "enemy_dir4": "0x004a",
+    "enemy_interval4": "0x079a",
+    "enemy_frame_timer4": "0x078e",
+    "timer_control": "0x0747"
+  },
+  "event_context": {
+    "before_frames": 8,
+    "after_frames": 12,
+    "first_failure": true,
+    "milestones": [
+      "shallow_stop",
+      "shallow_kick",
+      "deep_stop"
+    ],
+    "max_snapshots": 672
+  }
+}

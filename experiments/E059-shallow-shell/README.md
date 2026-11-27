@@ -59,7 +59,27 @@ being treated as verified. Native playback alone cannot promote a record.
 
 ## Results and conclusion
 
-Defined; no new gameplay results yet. Existing deep-shell evidence and source
-reasoning motivate a small pilot, not a claim that shallow transport works.
-See `results.csv` for separately measured local, section and full-run results.
-No promoted record.
+The initial15 native histories completed14,005 emulator updates with123
+independent baseline restoration comparisons. None produced a shallow stop or
+kick. Five original-jump histories reproduced the suspended Y206 shell; these
+later fall with Mario, so engine8 alone would incorrectly imply survival.
+
+The early jump advanced Mario by4.375px and changed the third demotion from
+12091/Y169 to12089/Y162. The `early1-left8` history stopped the shell at Y193
+on12107, but it resumed falling as state2 on12108. This confirms why a one-frame
+state4 test would select a false positive. Compact raw evidence is retained in
+`pilot-evidence.json`; the full native output is local-only at
+`local/experiments/E059/pilot-001/`. No section or finish was measured.
+
+### Phase correction, defined before playback
+
+`phase.json` and `definition-phase.json` append seven policies plus the automatic
+R000 baseline. Five replace the early jump's A-only mask with Left+A, retaining
+the original horizontal input while advancing the jump. Two keep A-only but
+extend the early Left hold from8 to9/10 updates before the later eight-update
+brake. Branch, horizon, observations and acceptance gates remain unchanged.
+Budget:13,144 emulator updates. Run the V3 commands above with `phase.json` and
+a fresh `local/experiments/E059/phase-001` output. This is untested preparation,
+not a prediction that the enemy trajectory remains unchanged.
+
+See `results.csv` for separately measured results. No promoted record.
