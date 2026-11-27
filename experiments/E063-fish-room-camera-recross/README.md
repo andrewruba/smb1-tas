@@ -254,3 +254,12 @@ python3 scripts/measure_timing.py \
   --movie experiments/E063-fish-room-camera-recross/candidates/early-skid-recross.fm2 \
   --limit 16800 --out local/experiments/E063/fceux-skid-001
 ```
+
+Pinned FCEUX independently matched the earlier skid's crossing, first
+destination at16,512, pipe entry16,555 and water readiness16,725. The four
+native R000 families evaluated 2,208 changed controller histories. The
+fastest measured water transition among their re-crosses is16,723, four
+frames later than R000. These bounds close the tested grounded-start
+setup and return schedules. A useful earlier crossing now needs a different
+return height, an earlier airborne re-cross, or another way through the pipe.
+No candidate beat the water checkpoint or the calibrated full-run benchmark.
