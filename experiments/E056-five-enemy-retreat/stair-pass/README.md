@@ -31,5 +31,11 @@ python3 experiments/E056-five-enemy-retreat/stair-pass/observe.py --check
 python3 experiments/E056-five-enemy-retreat/stair-pass/observe.py --wait 512 --out local/experiments/E056/stair-pass-001
 ```
 
-Not executed at definition. Keep full trace/manifests local-only; append compact
-results after validation. Any continuation beyond7900 needs its own definition.
+Completed7900frames with633snapshots and508exactcontrolpairs. Mario passes
+oldslot4 and lands7828, survives slot3 retirement7870/replacement7880, and
+remains groundedX3372.25/Y112 with five slots at7900. No death or castle object
+is observed. Oldslot0 isX3240 movingleft, already16px behind the earlieststar
+retention requirement3256. This particular departure therefore needs a new turn
+or replacement mechanism. See evidence.json/check_results.py. The selected full
+movie is validated only through7900; its later suffix is unverified. No ending
+or timing gain has been shown. Any further history needs a new definition.

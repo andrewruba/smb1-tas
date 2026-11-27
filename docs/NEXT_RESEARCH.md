@@ -7,6 +7,21 @@ way around the 21-frame quantization. Wider ordinary movement grids are not the
 next step. A successful pre-final change must start the correct next section
 earlier; a final-world candidate must improve the calibrated displayed finish.
 
+[E056](../experiments/E056-five-enemy-retreat/RESULTS.md) turns E051's fatal
+waiting state into a living five-slot fixture through7900. Three fixed
+controller histories establish retreat, active braking and an early in-place
+jump; two slot replacements are observed on a surviving history.23,700 verified
+FCEUXframes,1,899 RAMsnapshots and1,353 controlpairs support those conclusions.
+The scoped braking model's360 changed-path fields also match actual playback.
+
+The fixture still does not carry five slots to castle creation: at7900 the
+oldest SpinyX3240 is16pixels below the earlieststar retention requirement3256,
+and it is walking left. Require a new observed turn/replacement/retention
+mechanism before departing or broadening waits. The selected full movie's
+suffix after7900 is unverified; this slower donor is not an R000 timing candidate.
+E056's separate8-2 source check finds the known missing fifth slot, with no
+additional Bill frenzy allocator. No new affordable overwrite route is proved.
+
 [E055](../experiments/E055-alternate-contact-routes/RESULTS.md) checks five
 distinct contact/route ideas without new gameplay. Powered crouch preserves the
 ordinary pipe thresholds, while the existing small route already clears the

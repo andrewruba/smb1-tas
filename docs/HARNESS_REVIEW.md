@@ -1,8 +1,39 @@
-# Testing priorities after E055
+# Testing priorities after E056
 
 Review date: 2026-11-26. This review separates implemented tooling from the next
-proposed additions. It used existing source and evidence and added no gameplay
-histories. R000 remains the 17,868-frame benchmark.
+proposed additions. The review itself adds no gameplay; the separately defined
+E056 fixtures below do. R000 remains the17,868-frame benchmark.
+
+## E056 follow-up: validate the continuation state before branching
+
+E056 applied the shared-prefix lesson manually: one retreat, then one braking
+continuation from measured living state, then one early jump from the measured
+stop. It avoided scheduling many release variants from the same untested
+survival prefix. Each new original-start FCEUX run checked its complete sampled
+RAM prefix against the previous completed run (402,443 and508 pairs).
+
+Two distinct diagnostics matter for future harness objectives:
+
+- A movement checkpoint should include grounded state and horizontal speed,
+  not just position. Neutral input in air does not brake. The first retreat
+  briefly touched a useful stair but coasted to the floor; active braking
+  established a real stop. Its narrow source model matched372 existing fields,
+  then360 new observed fields. Preserve that limited validation scope rather
+  than treating the model as a general replacement for replay.
+- An inventory checkpoint should retain slot identity, position, direction and
+  creation/retirement events alongside count. The final live five-slot state
+  includes an enemy already too far behind for castle loading. A position
+  warning is a prerequisite diagnostic, not a universal prune: future contacts
+  can turn enemies and must remain testable.
+
+V3 already records the full RAM needed for these checks; no new emulator hook
+or shared scheduler was added. The next justified extension is an offline
+inventory-event report with creation/retirement lineage and loaded-room scope,
+tested against E056's actual replacements7752/7880 and deaths7859/7793. It should
+flag an unreachable immediate-retention gate without inventing a score or
+rejecting explicitly defined contact-changing children. Existing pinned FCEUX
+original-start controls remain necessary for this donor; native equivalence is
+not assumed. This extension is **proposed**, not implemented as shared tooling.
 
 ## E054 follow-up: distinguish loaded room from next destination
 

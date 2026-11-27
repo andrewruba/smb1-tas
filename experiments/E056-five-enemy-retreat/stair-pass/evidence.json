@@ -1,0 +1,46 @@
+{
+  "id": "E056",
+  "arm": "stair-pass",
+  "completed_frames": 7900,
+  "snapshots": 633,
+  "control_pairs": 508,
+  "first_failure": null,
+  "observed_horizon": 7900,
+  "min_jump_y": 46,
+  "landing": 7828,
+  "slot3_retired": 7870,
+  "slot3_replacement": {
+    "frame": 7880,
+    "x": 3382.5
+  },
+  "terminal": {
+    "player_x": 3372.25,
+    "player_y": 112,
+    "raw_speed": 0,
+    "normal_slots": 5,
+    "camera": 3188
+  },
+  "castle_objects_observed": false,
+  "timing_gain": null,
+  "transfer_prerequisite": {
+    "kind": "source_bound_not_departure_replay",
+    "earliest_star_camera": 3328,
+    "spiny_min_x_at_that_camera": 3256,
+    "actual_slot0_x": 3240,
+    "shortfall_even_before_travel": 16,
+    "actual_slot0_speed_pixels": -0.5,
+    "required": "A new turn/replacement/retention mechanism; unchanged leftward travel cannot carry this slot to castle creation."
+  },
+  "files_sha256": {
+    "local/experiments/E056/stair-pass-001/run.json": "226ca3c321db50777700cd4c47f43749373e6db9d91bef4842f042509275f841",
+    "local/experiments/E056/stair-pass-001/start.json": "bbcbcbed550b2e21a086f7380fcdb4a17478b7efec3216363287caeff700f5ae",
+    "local/experiments/E056/stair-pass-001/trace.csv": "ca9f970420e08e71dc214f7a1f731b61ddf88b6a5b55fcebd95af41c246eada0",
+    "local/experiments/E056/stair-pass-001/sequence.csv": "89c0f6f1c153c0c3fbc2c00fa223c6fa6316d757a01671664b9b973772065312",
+    "local/experiments/E056/stair-pass-001/movie.fm2": "5b3f2eb5c89e19515b1205a6b66ed8b312d1ae32ab1dbe5d2a37782f3c7be537",
+    "local/experiments/E056/stair-pass-001/complete.json": "9d3ed6c2413a969ed003eee22d42ea710d699fe00677e5923d8846afadb9a27c",
+    "experiments/E051-castle-star-slot-overwrite/donor-wait-pilot/evidence/check.py": "674f8f6eb47d7d0a4bd47a7bed10bcd10dc65b67dd322145a47304f821024919",
+    "experiments/E056-five-enemy-retreat/stair-pass/definition.json": "753b8bf99456c99022d0ea3e0578502846489e5a4d0d4541dfad016dbd6bd89b",
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "experiments/E051-castle-star-slot-overwrite/slot-pressure-review/README.md": "73aff77dd8ac724c2d690d05d6bf1270e4e487ee2d19915c495f7b967ef050e3"
+  }
+}

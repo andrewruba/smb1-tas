@@ -1,0 +1,225 @@
+{
+  "new_histories": 0,
+  "new_emulator_runs": 0,
+  "input_sha256": {
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/levels/enemies.asm": "6757f4541c62467555302e26135faad42ef2ecc4ae6a267b29ad20c52615efe2",
+    "external/smb1-disassembly/src/levels/objects.asm": "b9fbea0d03404a66977e3f4f400db56e48ece23f104da5e5d383683573b3198b",
+    "local/experiments/E025/fresh-r000-001/trace.csv": "558082d7de5a2e64159893bd3df96615c9a5f66593e85c964a45489f894a919c",
+    "local/experiments/E025/fresh-r000-001/columns.csv": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "local/experiments/E016/fceux-upstream-tie-001/trace.csv": "2ca9a9af309155e6223a1128f1cc862b809f985d65f8d791bdef75679593b8b0",
+    "experiments/E051-castle-star-slot-overwrite/slot-pressure-review/README.md": "73aff77dd8ac724c2d690d05d6bf1270e4e487ee2d19915c495f7b967ef050e3",
+    "experiments/E051-castle-star-slot-overwrite/slot-pressure-review/facts.json": "48712c2ec94fe09f6a1f57116565ecd48eab875a5f07be7b0991682d89367611",
+    "experiments/E051-castle-star-slot-overwrite/slot-pressure-review/slot3-route.csv": "d060cbd9bd0b72b0ee0939b0d74f739e401b74b46c6a6c0a8165890a16cdc006",
+    "experiments/E051-castle-star-slot-overwrite/nofp-payoff-review/README.md": "09ef1b305669b7b211dbf966802e8b854fbe1ce5afc29367a47e1304a307a037",
+    "experiments/E050-eight-two-screen-edge/README.md": "ba6f21863dbe7061c1cc291861f569a740440940496e765271cf93d483108ea3",
+    "experiments/E015-bill-route-rebuild/shell/README.md": "60065ae15e271fae5d624a62bc2612ea82319c8cba9ccc7811941d271e89626d"
+  },
+  "status": "Previously covered formation; no new pilot justified.",
+  "enemy_records": [
+    {
+      "offset": 0,
+      "encoded_x": 288,
+      "row": 9,
+      "id": 14
+    },
+    {
+      "offset": 2,
+      "encoded_x": 336,
+      "row": 2,
+      "id": 17
+    },
+    {
+      "offset": 4,
+      "encoded_x": 384,
+      "row": 3,
+      "id": 14
+    },
+    {
+      "offset": 8,
+      "encoded_x": 912,
+      "row": 11,
+      "id": 14
+    },
+    {
+      "offset": 10,
+      "encoded_x": 1056,
+      "row": 11,
+      "id": 14
+    },
+    {
+      "offset": 12,
+      "encoded_x": 1104,
+      "row": 11,
+      "id": 14
+    },
+    {
+      "offset": 14,
+      "encoded_x": 1472,
+      "row": 11,
+      "id": 14
+    },
+    {
+      "offset": 16,
+      "encoded_x": 1520,
+      "row": 11,
+      "id": 14
+    },
+    {
+      "offset": 18,
+      "encoded_x": 1776,
+      "row": 11,
+      "id": 2
+    },
+    {
+      "offset": 20,
+      "encoded_x": 1936,
+      "row": 11,
+      "id": 2
+    },
+    {
+      "offset": 22,
+      "encoded_x": 1968,
+      "row": 11,
+      "id": 2
+    },
+    {
+      "offset": 27,
+      "encoded_x": 2224,
+      "row": 11,
+      "id": 14
+    },
+    {
+      "offset": 31,
+      "encoded_x": 2720,
+      "row": 11,
+      "id": 14
+    },
+    {
+      "offset": 33,
+      "encoded_x": 2752,
+      "row": 11,
+      "id": 14
+    },
+    {
+      "offset": 35,
+      "encoded_x": 2800,
+      "row": 9,
+      "id": 14
+    },
+    {
+      "offset": 37,
+      "encoded_x": 2944,
+      "row": 8,
+      "id": 6
+    },
+    {
+      "offset": 39,
+      "encoded_x": 2976,
+      "row": 6,
+      "id": 6
+    },
+    {
+      "offset": 41,
+      "encoded_x": 3024,
+      "row": 11,
+      "id": 2
+    },
+    {
+      "offset": 43,
+      "encoded_x": 3248,
+      "row": 6,
+      "id": 14
+    }
+  ],
+  "row13_area_records": [
+    {
+      "offset": 40,
+      "encoded_x": 992,
+      "code": 74
+    },
+    {
+      "offset": 116,
+      "encoded_x": 3456,
+      "code": 65
+    }
+  ],
+  "area_frenzy_records": [
+    {
+      "offset": 40,
+      "encoded_x": 992,
+      "code": 74
+    }
+  ],
+  "r000_lakitu": {
+    "first": {
+      "frame": 11035,
+      "x": 336,
+      "y": 40,
+      "state": 0,
+      "camera": 35
+    },
+    "last": {
+      "frame": 11265,
+      "x": 530,
+      "y": 1,
+      "state": 32,
+      "camera": 601
+    },
+    "first_defeated": {
+      "frame": 11191,
+      "x": 530,
+      "y": 38,
+      "state": 32,
+      "camera": 416
+    }
+  },
+  "retained_e016_buzzy": [
+    {
+      "frame": 12270,
+      "camera": 3103,
+      "flag": 1,
+      "id": 2,
+      "state": 0,
+      "x": 3030,
+      "y": 184
+    },
+    {
+      "frame": 12271,
+      "camera": 3105,
+      "flag": 0,
+      "id": 0,
+      "state": 0,
+      "x": 3030,
+      "y": 184
+    }
+  ],
+  "barrier": {
+    "x": 3056,
+    "tiles_at_y160_176_192_208": [
+      100,
+      101,
+      100,
+      84
+    ],
+    "minimum_buzzy_x_at_star_camera3200": 3127
+  },
+  "formation": {
+    "cannon_slots": [
+      0,
+      1,
+      2
+    ],
+    "last_paratroopa_slot": 3,
+    "required_fifth_occupant": "Unestablished; Buzzy/grounded Goombas blocked before X3127."
+  },
+  "conditional_payoff": {
+    "ideal_contact": 12427,
+    "clock": 340,
+    "task4_lower_bound": 12824,
+    "required_task4": 12828,
+    "optimistic_margin": 4,
+    "latest_clean_contact": 12431
+  },
+  "scope": "Retained routes and source inventory only. No universal bound on arbitrary changed early input histories."
+}

@@ -1,5 +1,12 @@
 # E056 — Retreat from the five-enemy staircase setup
 
+Completed diagnostic: [RESULTS.md](RESULTS.md) combines the original retreat,
+[active braking](active-brake/README.md) and [early jump](stair-pass/README.md).
+The final history is alive with five slots through7900, but its oldest Spiny is
+already16pixels behind the earliest castle-retention gate. No ending or runtime
+improvement is verified. The sections below preserve the original experiment
+definition; follow-ups each have separately committed definitions and evidence.
+
 ## Hypothesis and objective
 
 Parent: R000 and E051's canonical donor wait512. This is a reachability fixture,
@@ -79,5 +86,5 @@ coasting carries Mario down to the floor. This is162 additional survival frames,
 not a run-time gain. A living original-life checkpoint at7770 is retained in
 `candidates/retreat48-diagnostic.fm2`; the same full movie later dies.
 
-No record promoted. Active braking is a separate proposed continuation, not yet
-executed. A failed bounded retreat does not rule out other routes.
+Both later continuations have now completed; see RESULTS.md and their own
+checks. No record promoted. A bounded failure does not rule out other routes.

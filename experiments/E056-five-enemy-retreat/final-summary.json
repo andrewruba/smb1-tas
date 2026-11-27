@@ -1,0 +1,35 @@
+{
+  "id": "E056",
+  "status": "completed_reachability_fixture_no_timing_gain",
+  "changed_controller_histories": 3,
+  "completed_original_start_replays": 3,
+  "failed_display_initializations": 1,
+  "verified_completed_frames": 23700,
+  "full_ram_snapshots": 1899,
+  "historical_full_ram_pairs": 1353,
+  "live_fixture_horizon": 7900,
+  "first_observed_deaths": [
+    7859,
+    7793,
+    null
+  ],
+  "new_movement_model_fields": 360,
+  "earliest_star_retention_shortfall_at_terminal": 16,
+  "castle_overwrite_observed": false,
+  "next_section_saving": null,
+  "full_run_saving": null,
+  "record_ids": [],
+  "separate_eight_two_check": {
+    "new_input_histories": 0,
+    "new_emulator_runs": 0,
+    "pins": 12,
+    "enemy_records": 19
+  },
+  "next_requirement": "Concrete controller-reachable turn/replacement or different retention interaction, followed by actual castle allocation and timing. Current oldest left-moving Spiny cannot follow unchanged.",
+  "files_sha256": {
+    "experiments/E056-five-enemy-retreat/evidence.json": "164ad3db3083e28f12406636707d64b7ff0c4666215ffbe25b77bad5d30e6fde",
+    "experiments/E056-five-enemy-retreat/active-brake/evidence.json": "0959d06d2c19fd7939172980b886c02e47f546260efb89c5f20a1d52e1944e99",
+    "experiments/E056-five-enemy-retreat/stair-pass/evidence.json": "8800f4dae510e3103dfc4734299b6e35d433905ce5eb4de88ad037ddec57329c",
+    "experiments/E056-five-enemy-retreat/eight-two-inventory-review/facts.json": "6fde0fe77caa48778c4b64d8645a32fd2b31227abfc28c49eed8acddd340b20b"
+  }
+}
