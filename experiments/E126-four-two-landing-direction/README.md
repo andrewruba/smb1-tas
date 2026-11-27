@@ -50,3 +50,29 @@ for seed in leading phase3 wider; do
   python3 experiments/E126-four-two-landing-direction/nudge.py "$seed"
 done
 ```
+
+## Transfer the earlier running support
+
+The three native scouts reached upper floor on 6813, one
+frame earlier than the wider parent. The earliest leads with
+enough camera separation are the [phase-3 departure](candidates/phase3-early-floor.fm2)
+at X493.125, force 120, and the [wider departure](candidates/wider-early-floor.fm2)
+at X493, force 24. Both have raw 24 and camera 361. The
+farther X494.625 early support has only 129 separation.
+
+From each selected movie through 6813, run Right+B with one
+Left+B preparation on 6814–6818. Start Right+B+A on the next
+update and hold A for one to six updates. Transfer E117's
+middle route beginning with its 6837 input, shifted by three,
+two or one updates earlier, unshifted, or one update later.
+Keep the same commands and controller 2. This is 150 changed
+histories per seed with two parent controls, bounded to 58,341
+frame advances each. End on 7152 and compare actual X and
+camera with the wider E122 approach and the earlier latch
+bound. Pin the best useful approach from the original start.
+
+```sh
+for seed in phase3 wider; do
+  python3 experiments/E126-four-two-landing-direction/transfer.py "$seed"
+done
+```
