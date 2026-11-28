@@ -77,3 +77,35 @@ deficit before choosing a raised-pipe continuation.
 ```sh
 python3 experiments/E153-eight-four-paratroopa-load-timing/bounce.py
 ```
+
+The 864 continuations produce 129 second-actor stomps and
+no running decorative-pipe support. The best one-update
+shift stomps on 16087 at Y144, four pixels higher than
+E152. It reaches the first decorative foot check at Y133
+on 16099, one pixel below the landing band. The best two-
+update delay still grounds on 16037 at the plant pipe.
+Its next jump cannot begin on that grounding update.
+
+## Retiming the high-pipe launch
+
+Keep the same input through 15984, coast with B on 15985,
+and jump on 15986 with 21 updates of A. Use Right+B on
+takeoff, followed by 9–13 B-only updates while retaining A.
+Use a two-update Left+B brake starting 16000–16003, then
+B alone until the rightward recovery on 16011–16013.
+The 11-update coast and 16001 brake with 16012 recovery
+project a 2.25-pixel horizontal deficit and the same two-
+update actor delay. Shifting the first jump can put the
+plant-pipe foot in the legal band on 16036. From there,
+try a fresh A on 16037 or 16038, held 25–30 updates. The
+specific 16037, 27-update jump projects a second-actor
+contact on 16089 and a decorative landing on 16100.
+
+These 720 fixed histories end on 16105, before a separate
+jump would be needed for the extra plant near X2280.
+Observe the actual load, first foot, stomp and next foot.
+An untested longer route and its timing stay conditional.
+
+```sh
+python3 experiments/E153-eight-four-paratroopa-load-timing/retime.py
+```
