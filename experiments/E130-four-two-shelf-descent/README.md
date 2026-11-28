@@ -51,3 +51,29 @@ traces in ignored `local/experiments/E130/`.
 ```sh
 python3 experiments/E130-four-two-shelf-descent/scout.py
 ```
+
+## Earlier Goomba jump and descent
+
+All 341 changed schedules in the first screen and the restored
+control completed. The greatest falling Y on 6903 is 92 with
+vertical speed 4. The run-off comparison and 136 jump variants
+hit the west side of the first strip. No changed history reaches
+Y176 ground with raw speed at least 39 by 6930. The first jump
+in this screen starts too late to carry downward speed from a
+height near the edge.
+
+In the separate Goomba scout, a one-update A on 6850 avoids
+the later landing delay and yields [ground on 6885](candidates/early-shelf-ground.fm2)
+at X720.5625/Y112 and raw speed 40. Right+B fills the remaining
+updates after 6843. From this exact 6885 floor, repeat the fixed
+screen with fresh A on 6886–6890. Use 1–20 updates of A and,
+when there is a preceding update in the window, optionally
+use Left+B to face left. The 180 hop histories, the explicit
+run-off, automatic parent and restoration control use at most
+15,120 native advances. A candidate needs enough height and
+downward speed by 6903 to miss the X800 side, with a useful
+running pose by 6923.
+
+```sh
+python3 experiments/E130-four-two-shelf-descent/scout.py --early
+```
