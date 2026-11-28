@@ -55,3 +55,39 @@ while a neutral directional update preserves it. `DoFootCheck` and
 
 Keep generated inputs, bulk observations, and trial movies under
 `local/experiments/E258/`. Keep simultaneous directions intact throughout.
+
+## Verified result
+
+All 64 preparations reach the first stair on 1198 and the upper stair on
+1217, three and fourteen frames ahead of the unchanged E090 movie. Mario
+keeps raw and cached speed 40 and faces right at both landings. The six-update
+calculation reproduces all 64 arrivals and finds another 527 full-speed
+poses. All 591 match native replay at 1278 and are distinct from the checked
+archives. The contact model finishes after 1,869,742 advances and yields 13
+direct-grab classes. One retains rightward movement.
+
+The [selected movie](candidates/leading-contact.fm2) coasts on 1200–1216,
+uses Left+B on 1273–1275, then Right+B on 1276–1278. It reaches X3148.5/Y149
+on 1278. The resulting grab at X3161.4375/Y164 on 1288 retains rightward
+movement and ties E235's X3266.75 on 1413, one quarter pixel short of the
+castle probe. The castle task starts on 1414, the timer is written on 1817,
+and playable 1-2 starts on 2486. Pinned FCEUX from power-on agrees with all
+21 full-RAM native samples, including the two earlier stair landings.
+
+A separate full replay with the inherited suffix reaches the internal axe on
+17,867, the displayed axe on **17,868**, and the ending on 18,757. The three
+images around the displayed axe match E001 byte for byte. The early stair
+sequence provides another reproducible approach to the quarter-pixel miss.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+for stage in check phases screen scout model timing verify; do
+  python3 -B experiments/E258-one-one-right-facing-stairs/right_stairs.py "$stage"
+done
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 scripts/measure_timing.py \
+  --movie experiments/E258-one-one-right-facing-stairs/candidates/leading-contact.fm2 \
+  --out local/experiments/E258/full-timing-001 --limit 19000
+python3 -B experiments/E258-one-one-right-facing-stairs/right_stairs.py report \
+  | diff -u experiments/E258-one-one-right-facing-stairs/evidence.json -
+```
