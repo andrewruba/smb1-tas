@@ -51,3 +51,35 @@ to confirm physical state. Continue a verified chamber entry
 through the actual warp and finish before claiming any gain.
 Keep raw search data and trial exports in ignored
 `local/experiments/E252/`.
+
+## Verified results
+
+The descent search completed **174,992** controller advances. Neutral
+on 7555, Left on 7556, then three neutral updates reaches
+[X760.3125/Y47 on 7559](candidates/descent-depth.fm2). This is
+1/16 pixel farther east than E113 and 5.6875 pixels short of the
+inner X766 probe. Right on the next update reaches the
+[X759.375/Y48 foothold](candidates/descent-top.fm2), 1/8 pixel farther
+east than E113's grounded state.
+
+The search starting on the original 7560 foothold completed **184,880**
+advances. Its best fresh jump uses Left+A and reaches X759.1875/Y44
+on 7561 with raw speed −1. Its farthest changed grounded state also
+reaches X759.1875. Neither search reached X766 or entered the chamber.
+
+Pinned FCEUX from power-on confirms the two improved contacts and the
+two best changes from the earlier grounded witness. Each replay
+matches all 2,048 RAM bytes of its archived starting state and agrees
+with the native search at the selected checkpoint. The search uses
+width and bucket limits. These inputs improve the shallow contact
+slightly without reaching a World 8 pipe or timing comparison.
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+export QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy
+python3 -B experiments/E252-four-two-shallow-stair-rebound/rebound.py check
+python3 -B experiments/E252-four-two-shallow-stair-rebound/rebound.py run
+python3 -B experiments/E252-four-two-shallow-stair-rebound/rebound.py verify
+python3 -B experiments/E252-four-two-shallow-stair-rebound/rebound.py report \
+  | diff -u experiments/E252-four-two-shallow-stair-rebound/evidence.json -
+```
