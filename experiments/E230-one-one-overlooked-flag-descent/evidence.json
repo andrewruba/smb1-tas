@@ -1,0 +1,137 @@
+{
+  "definition": "ad2b492215eaebe07c6da03455af0c095e36c573",
+  "archived_start_sha256": "211b8c0201fda0ca95c41653169565d0e3e06e1d3548b3a8361e27701cf91c5c",
+  "model_sha256": "41a1fa3de0654b9988d0418cc975772a860ebe47fdb5ecb093c39c4c495962d8",
+  "model_advances": 22572,
+  "modeled_direct_contacts": 8,
+  "modeled_contact": {
+    "frame": 1288,
+    "y": 164,
+    "x": 3161.0,
+    "fraction_ticks": 0,
+    "moving": 2,
+    "running": 40,
+    "cached_speed": 0,
+    "projected_castle_x": 3265.3125,
+    "root": {
+      "parent": "lead",
+      "episode": "j1202h14-j1230h3",
+      "sha256": "211b8c0201fda0ca95c41653169565d0e3e06e1d3548b3a8361e27701cf91c5c"
+    },
+    "pads": [
+      2,
+      2,
+      2,
+      1,
+      2,
+      0,
+      0,
+      130,
+      0,
+      1
+    ],
+    "projected_timer_start": 1818
+  },
+  "native_manifest_sha256": "406166c64d9ca466eac2279ee8e76d97b199998c1a653dcb2bc933ce3d680b5f",
+  "native_source": {
+    "commit": "ad2b492215eaebe07c6da03455af0c095e36c573",
+    "dirty": true
+  },
+  "native_timings": {
+    "baseline": {
+      "direct-flag": 1288,
+      "castle": 1414,
+      "timer-write": 1817,
+      "one-two": 2486
+    },
+    "stock-repeat": {
+      "direct-flag": 1288,
+      "castle": 1414,
+      "timer-write": 1817,
+      "one-two": 2486
+    },
+    "near-edge": {
+      "near-edge-pose": 1281
+    },
+    "model-02": {
+      "near-edge-pose": 1281,
+      "direct-flag": 1288,
+      "castle": 1415,
+      "timer-write": 1818,
+      "one-two": 2486
+    }
+  },
+  "castle_short_pixels": 1.6875,
+  "playable_frames_saved": 0,
+  "pinned": {
+    "movie_sha256": "155e9377ab21a048bb00fb4f50546541e0964684108b72fef96e7df6a82d8549",
+    "fceux_report_sha256": "ac589babf9c84457026691fa4e16c110b5850ff07f30b95fd2828203d33dc444",
+    "trace_sha256": "a2114372d84074bc8cf7e76fc77e154ab990d29e81297c08dcb94bf6b5f71b70",
+    "full_ram_matches": 43,
+    "checkpoints": {
+      "1278": {
+        "x": 3149.0625,
+        "y": 149,
+        "moving": 1,
+        "speed": 40,
+        "engine": 8,
+        "position_fraction": 16,
+        "horizontal_force": 144
+      },
+      "1281": {
+        "x": 3155.9375,
+        "y": 161,
+        "moving": 1,
+        "speed": 35,
+        "engine": 8,
+        "position_fraction": 240,
+        "horizontal_force": 56
+      },
+      "1288": {
+        "x": 3161.0,
+        "y": 164,
+        "moving": 2,
+        "speed": 0,
+        "engine": 5,
+        "position_fraction": 0,
+        "horizontal_force": 0
+      },
+      "1413": {
+        "x": 3265.3125,
+        "y": 176,
+        "moving": 1,
+        "speed": 24,
+        "engine": 5,
+        "position_fraction": 80,
+        "horizontal_force": 96
+      },
+      "1415": {
+        "x": 3267.3125,
+        "y": 176,
+        "moving": 1,
+        "speed": 0,
+        "engine": 5,
+        "position_fraction": 80,
+        "horizontal_force": 144
+      },
+      "1818": {
+        "x": 3266.375,
+        "y": 176,
+        "moving": 1,
+        "speed": 2,
+        "engine": 5,
+        "position_fraction": 96,
+        "horizontal_force": 144
+      },
+      "2486": {
+        "x": 40.0,
+        "y": 48,
+        "moving": 0,
+        "speed": 0,
+        "engine": 8,
+        "position_fraction": 0,
+        "horizontal_force": 0
+      }
+    }
+  }
+}

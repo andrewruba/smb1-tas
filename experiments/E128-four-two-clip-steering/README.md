@@ -270,7 +270,8 @@ Use Right+B between jumps and Left+B one update before the
 second jump. The two starting movies differ at the gap exit.
 The faster grounded lift exit leaves a Piranha at the source pipe.
 The vine-bearing exit uses Right+B+A on 6978–6985 and
-7003–7022. It hits the X1024 block from below on 7025. In that
+7003–7022. The X1024 vine is active on 7024 and begins growing
+on 7025. In that
 movie, the vine and enemy-slot timing leave the source pipe
 without the X1352 Piranha.
 

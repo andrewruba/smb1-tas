@@ -88,3 +88,31 @@ python3 experiments/E230-one-one-overlooked-flag-descent/contact.py play
 
 Generated trials and full observations stay under ignored
 `local/experiments/E230/`.
+
+## Result
+
+The eight-update model completes 22,572 advances. Eight
+direct contacts on 1288 reduce to one contact class. The
+[retained native continuation](candidates/left-facing-direct-grab.fm2)
+matches the archived 1278 state and reaches X3155.9375/Y161,
+raw speed 35 and force 56 on 1281. The independent fixed
+diagnostic reaches the same 1281 pose and stays outside the
+direct grab with its inherited later inputs.
+
+The retained movie takes a direct flag grab at X3161/Y164 on
+1288, with leftward moving direction and zero position
+fraction. On 1413 it reaches X3265.3125, 1.6875 pixels west of
+the castle probe. Castle task 2 runs on 1415 and the timer
+starts on 1818, each one update after R000 and E167. Playable
+1-2 still starts on 2486. The route confirms a different
+braking setup with the same section time. The replay ends on
+2520.
+
+Pinned FCEUX reproduces the direct grab and playable 1-2
+from power-on. All 43 shared full-RAM samples agree with the
+native run. [Compact evidence](evidence.json)
+
+```sh
+python3 experiments/E230-one-one-overlooked-flag-descent/catalog.py \
+  | diff -u experiments/E230-one-one-overlooked-flag-descent/evidence.json -
+```

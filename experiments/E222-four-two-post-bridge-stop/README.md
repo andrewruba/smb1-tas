@@ -145,3 +145,30 @@ archive hashes and per-frame late position limits.
 python3 experiments/E222-four-two-post-bridge-stop/audit.py \
   | diff -u experiments/E222-four-two-post-bridge-stop/evidence.json -
 ```
+
+### Ordinary attachment to the vine at X1024
+
+The pinned E218 transfer at X915.8125 on 6982 cannot reach the
+X1016 head-probe threshold for the X1024 vine block before 7023
+at ordinary running cap. Grant the vine a growth update on the same
+frame as the first possible bump. `VineObjectHandler` writes a climb
+tile only at height 32 or greater, and grows on at most two updates in
+each four-update cycle. The earliest 32nd growth update is 61
+updates after the first, so a climb tile cannot exist by 7083
+on this approach even if it survives.
+
+Grant an immediate ordinary attachment, a favorable side placement
+as far east as X1035, and full running speed. From 7084 that reaches
+X1225 on 7160, still 123 pixels before the source mouth. The last
+useful attachment at X1035 would have to occur by 7034. This checks
+the direct vine attachment as a camera-offset setup for the
+existing bridge and source pipe, with ordinary movement afterward.
+
+The separate original-start E128 plant-free trace starts the vine
+on 7024, grows first on 7025, and clears it after a maximum height
+of 28. It never writes a climb tile in the X1024 buffer column
+through 7152. This explains why that route keeps its running pace
+without a vine contact. The E218 and E128 trace hashes are
+`21faf713d30db815989fad4e86128cf4e5c6dcc484a7685b6731ed541bf90e4c`
+and `e694898d47fc8fbe6f17e845b3bcd17450a4bd3e9f6b77a5756037ee6aab83bf`.
+No new gameplay was run.
