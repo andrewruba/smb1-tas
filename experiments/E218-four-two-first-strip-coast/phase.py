@@ -2,6 +2,7 @@
 """Check or compare the stock 4-2 running coast schedules before X800."""
 
 import argparse
+from collections import Counter
 import csv
 from hashlib import file_digest
 import json
@@ -181,12 +182,18 @@ def inspect(key, traces):
                and row["end"]["separation"] >= SEPARATION]
     live = [row for row in coast if row["end"]]
     held = [row for row in coast if row["fixed_hold"]]
+    held_counts = Counter((row["last_hold"]["frame"], row["last_hold"]["separation"])
+                          for row in coast if row["last_hold"])
     return dict(counters=report["counters"], matching_pinned_control_samples=compared,
                 trace_sha256=digest(path), native_manifest_sha256=digest(manifest),
                 matched_capped_histories=line_matches, matched_shelf_forces=force_matches,
                 distinct_shelf_remainders=len({row["shelf"]["force"] for row in coast}),
                 held_132=sum(row["fixed_hold"]["separation"] >= SEPARATION for row in held),
+                last_held_counts=[dict(frame=frame, separation=separation, histories=histories)
+                                  for (frame, separation), histories in sorted(held_counts.items())],
+                bridge_position_passes=sum(row["end"]["x"] * 16 >= END_X for row in live),
                 control=observation("baseline"), qualified=bridges,
+                farthest_bridge=max(live, key=lambda row: row["end"]["x"], default=None),
                 best_bridge=max(live, key=lambda row: (row["end"]["separation"], row["end"]["x"]), default=None),
                 best_hold=max(held, key=lambda row: (row["fixed_hold"]["separation"], row["fixed_hold"]["x"]),
                               default=None))

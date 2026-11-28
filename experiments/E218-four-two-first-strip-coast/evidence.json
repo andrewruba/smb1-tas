@@ -1,0 +1,600 @@
+{
+  "transfer": {
+    "counters": {
+      "episodes": 64,
+      "control_replays": 1,
+      "emulated_frames": 24774,
+      "comparison_frames": 278
+    },
+    "matching_pinned_control_samples": 151,
+    "trace_sha256": "b12cfdb0d039fa70c5d96ed2990d9128f4b9918fea2378622f6291ceb6a646e7",
+    "native_manifest_sha256": "961350ff430336359cc7a833310860585a96623b2405f3dfcc7371634dfb2d1b",
+    "matched_capped_histories": 64,
+    "matched_shelf_forces": 64,
+    "distinct_shelf_remainders": 64,
+    "held_132": 0,
+    "last_held_counts": [
+      {
+        "frame": 6937,
+        "separation": 129,
+        "histories": 24
+      },
+      {
+        "frame": 6937,
+        "separation": 130,
+        "histories": 28
+      },
+      {
+        "frame": 6938,
+        "separation": 131,
+        "histories": 12
+      }
+    ],
+    "bridge_position_passes": 64,
+    "control": {
+      "episode": "baseline",
+      "early_force": 216,
+      "shelf": {
+        "frame": 6885,
+        "x": 720.5625,
+        "y": 112,
+        "camera": 608,
+        "separation": 112,
+        "speed": 40,
+        "force": 56,
+        "side_timer": 0,
+        "state": 0
+      },
+      "first_contact": {
+        "frame": 6915,
+        "x": 793.4375,
+        "y": 54,
+        "camera": 682,
+        "separation": 111,
+        "speed": 0,
+        "force": 232,
+        "side_timer": 16,
+        "state": 1
+      },
+      "last_hold": {
+        "frame": 6938,
+        "x": 813.25,
+        "y": 112,
+        "camera": 682,
+        "separation": 131,
+        "speed": 24,
+        "force": 128,
+        "side_timer": 1,
+        "state": 0
+      },
+      "fixed_hold": {
+        "frame": 6938,
+        "x": 813.25,
+        "y": 112,
+        "camera": 682,
+        "separation": 131,
+        "speed": 24,
+        "force": 128,
+        "side_timer": 1,
+        "state": 0
+      },
+      "end": {
+        "frame": 6982,
+        "x": 915.6875,
+        "y": 112,
+        "camera": 784,
+        "separation": 131,
+        "speed": 40,
+        "force": 148,
+        "side_timer": 0,
+        "state": 2
+      },
+      "movie_sha256": "02024509a48783e7905c7f0284c97390b25e84cf4ea73da0ee16dbfd7c2e8b7a"
+    },
+    "qualified": [],
+    "farthest_bridge": {
+      "episode": "coast-61",
+      "early_force": 176,
+      "shelf": {
+        "frame": 6885,
+        "x": 720.5625,
+        "y": 112,
+        "camera": 608,
+        "separation": 112,
+        "speed": 40,
+        "force": 228,
+        "side_timer": 0,
+        "state": 0
+      },
+      "first_contact": {
+        "frame": 6915,
+        "x": 793.125,
+        "y": 54,
+        "camera": 682,
+        "separation": 111,
+        "speed": 0,
+        "force": 148,
+        "side_timer": 16,
+        "state": 1
+      },
+      "last_hold": {
+        "frame": 6937,
+        "x": 811.6875,
+        "y": 112,
+        "camera": 682,
+        "separation": 129,
+        "speed": 24,
+        "force": 92,
+        "side_timer": 1,
+        "state": 0
+      },
+      "fixed_hold": null,
+      "end": {
+        "frame": 6982,
+        "x": 916.1875,
+        "y": 112,
+        "camera": 787,
+        "separation": 129,
+        "speed": 40,
+        "force": 16,
+        "side_timer": 0,
+        "state": 2
+      },
+      "movie_sha256": "d6e10240e9029086e90ffd4dd1c16a1f3cf21afd20e83385679b2980d9f07fc5"
+    },
+    "best_bridge": {
+      "episode": "coast-37",
+      "early_force": 16,
+      "shelf": {
+        "frame": 6885,
+        "x": 720.5625,
+        "y": 112,
+        "camera": 608,
+        "separation": 112,
+        "speed": 40,
+        "force": 68,
+        "side_timer": 0,
+        "state": 0
+      },
+      "first_contact": {
+        "frame": 6915,
+        "x": 793.4375,
+        "y": 54,
+        "camera": 682,
+        "separation": 111,
+        "speed": 0,
+        "force": 244,
+        "side_timer": 16,
+        "state": 1
+      },
+      "last_hold": {
+        "frame": 6938,
+        "x": 813.25,
+        "y": 112,
+        "camera": 682,
+        "separation": 131,
+        "speed": 24,
+        "force": 140,
+        "side_timer": 1,
+        "state": 0
+      },
+      "fixed_hold": {
+        "frame": 6938,
+        "x": 813.25,
+        "y": 112,
+        "camera": 682,
+        "separation": 131,
+        "speed": 24,
+        "force": 140,
+        "side_timer": 1,
+        "state": 0
+      },
+      "end": {
+        "frame": 6982,
+        "x": 915.8125,
+        "y": 112,
+        "camera": 784,
+        "separation": 131,
+        "speed": 40,
+        "force": 160,
+        "side_timer": 0,
+        "state": 2
+      },
+      "movie_sha256": "7215370a6f8e944edff468b09da4d5e1f6698fec8cf5619b404c5557ae0e52b7"
+    },
+    "best_hold": {
+      "episode": "baseline",
+      "early_force": 216,
+      "shelf": {
+        "frame": 6885,
+        "x": 720.5625,
+        "y": 112,
+        "camera": 608,
+        "separation": 112,
+        "speed": 40,
+        "force": 56,
+        "side_timer": 0,
+        "state": 0
+      },
+      "first_contact": {
+        "frame": 6915,
+        "x": 793.4375,
+        "y": 54,
+        "camera": 682,
+        "separation": 111,
+        "speed": 0,
+        "force": 232,
+        "side_timer": 16,
+        "state": 1
+      },
+      "last_hold": {
+        "frame": 6938,
+        "x": 813.25,
+        "y": 112,
+        "camera": 682,
+        "separation": 131,
+        "speed": 24,
+        "force": 128,
+        "side_timer": 1,
+        "state": 0
+      },
+      "fixed_hold": {
+        "frame": 6938,
+        "x": 813.25,
+        "y": 112,
+        "camera": 682,
+        "separation": 131,
+        "speed": 24,
+        "force": 128,
+        "side_timer": 1,
+        "state": 0
+      },
+      "end": {
+        "frame": 6982,
+        "x": 915.6875,
+        "y": 112,
+        "camera": 784,
+        "separation": 131,
+        "speed": 40,
+        "force": 148,
+        "side_timer": 0,
+        "state": 2
+      },
+      "movie_sha256": "02024509a48783e7905c7f0284c97390b25e84cf4ea73da0ee16dbfd7c2e8b7a"
+    },
+    "native_hashes": {
+      "movie": "02024509a48783e7905c7f0284c97390b25e84cf4ea73da0ee16dbfd7c2e8b7a",
+      "config": "99d8ef5b395e5c79f85301f692ffb590b355c67ae10d86bf9bf3aa6ec9df7ce4",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+      "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+      "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+      "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+    },
+    "original_start_fceux": {
+      "movie": "candidates/running-transfer-coast.fm2",
+      "episode": "coast-37",
+      "matching_full_ram_samples": 88,
+      "start_observation": 6885,
+      "end_observation": 6982,
+      "hashes": {
+        "movie": "7215370a6f8e944edff468b09da4d5e1f6698fec8cf5619b404c5557ae0e52b7",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+        "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+      },
+      "trace_sha256": "21faf713d30db815989fad4e86128cf4e5c6dcc484a7685b6731ed541bf90e4c",
+      "validation_sha256": "4b3adf981da75a6d5356c28523dbac60a13b3f12b6846109b6e5bc6662c62809"
+    }
+  },
+  "hold": {
+    "counters": {
+      "episodes": 65,
+      "control_replays": 1,
+      "emulated_frames": 25052,
+      "comparison_frames": 278
+    },
+    "matching_pinned_control_samples": 74,
+    "trace_sha256": "47c5e59d3c458af54a413cae6ee8a318aa344fbcf8edf4620282b707e162b8b7",
+    "native_manifest_sha256": "45fc61cca90ccee70841c32e8b0a6cd808fd6d416461830397feecbffae0ad74",
+    "matched_capped_histories": 64,
+    "matched_shelf_forces": 64,
+    "distinct_shelf_remainders": 64,
+    "held_132": 0,
+    "last_held_counts": [
+      {
+        "frame": 6936,
+        "separation": 126,
+        "histories": 8
+      },
+      {
+        "frame": 6936,
+        "separation": 127,
+        "histories": 32
+      },
+      {
+        "frame": 6936,
+        "separation": 128,
+        "histories": 12
+      },
+      {
+        "frame": 6938,
+        "separation": 130,
+        "histories": 2
+      },
+      {
+        "frame": 6938,
+        "separation": 131,
+        "histories": 10
+      }
+    ],
+    "bridge_position_passes": 64,
+    "control": {
+      "episode": "baseline",
+      "early_force": 216,
+      "shelf": {
+        "frame": 6885,
+        "x": 720.5625,
+        "y": 112,
+        "camera": 608,
+        "separation": 112,
+        "speed": 40,
+        "force": 56,
+        "side_timer": 0,
+        "state": 0
+      },
+      "first_contact": {
+        "frame": 6915,
+        "x": 792.9375,
+        "y": 54,
+        "camera": 681,
+        "separation": 111,
+        "speed": 0,
+        "force": 200,
+        "side_timer": 16,
+        "state": 1
+      },
+      "last_hold": {
+        "frame": 6972,
+        "x": 855.6875,
+        "y": 176,
+        "camera": 720,
+        "separation": 135,
+        "speed": 11,
+        "force": 252,
+        "side_timer": 1,
+        "state": 0
+      },
+      "fixed_hold": {
+        "frame": 6938,
+        "x": 812.625,
+        "y": 112,
+        "camera": 681,
+        "separation": 131,
+        "speed": 24,
+        "force": 96,
+        "side_timer": 1,
+        "state": 0
+      },
+      "end": {
+        "frame": 6982,
+        "x": 865.875,
+        "y": 168,
+        "camera": 730,
+        "separation": 135,
+        "speed": 20,
+        "force": 76,
+        "side_timer": 0,
+        "state": 1
+      },
+      "movie_sha256": "9445e41dc8557f59a3ee5ec39dec9ca1c417ca5ea6a30e6e8a97a48886199318"
+    },
+    "qualified": [],
+    "farthest_bridge": {
+      "episode": "coast-19",
+      "early_force": 216,
+      "shelf": {
+        "frame": 6885,
+        "x": 720.5625,
+        "y": 112,
+        "camera": 608,
+        "separation": 112,
+        "speed": 40,
+        "force": 76,
+        "side_timer": 0,
+        "state": 0
+      },
+      "first_contact": {
+        "frame": 6915,
+        "x": 792.9375,
+        "y": 54,
+        "camera": 681,
+        "separation": 111,
+        "speed": 0,
+        "force": 220,
+        "side_timer": 16,
+        "state": 1
+      },
+      "last_hold": {
+        "frame": 6938,
+        "x": 812.625,
+        "y": 112,
+        "camera": 681,
+        "separation": 131,
+        "speed": 24,
+        "force": 116,
+        "side_timer": 1,
+        "state": 0
+      },
+      "fixed_hold": {
+        "frame": 6938,
+        "x": 812.625,
+        "y": 112,
+        "camera": 681,
+        "separation": 131,
+        "speed": 24,
+        "force": 116,
+        "side_timer": 1,
+        "state": 0
+      },
+      "end": {
+        "frame": 6982,
+        "x": 914.125,
+        "y": 112,
+        "camera": 783,
+        "separation": 131,
+        "speed": 40,
+        "force": 164,
+        "side_timer": 0,
+        "state": 2
+      },
+      "movie_sha256": "34b561360c2b79f3d9f47b9b60d31508ed16b6c02d47787f82cf4f204fea8dc3"
+    },
+    "best_bridge": {
+      "episode": "coast-19",
+      "early_force": 216,
+      "shelf": {
+        "frame": 6885,
+        "x": 720.5625,
+        "y": 112,
+        "camera": 608,
+        "separation": 112,
+        "speed": 40,
+        "force": 76,
+        "side_timer": 0,
+        "state": 0
+      },
+      "first_contact": {
+        "frame": 6915,
+        "x": 792.9375,
+        "y": 54,
+        "camera": 681,
+        "separation": 111,
+        "speed": 0,
+        "force": 220,
+        "side_timer": 16,
+        "state": 1
+      },
+      "last_hold": {
+        "frame": 6938,
+        "x": 812.625,
+        "y": 112,
+        "camera": 681,
+        "separation": 131,
+        "speed": 24,
+        "force": 116,
+        "side_timer": 1,
+        "state": 0
+      },
+      "fixed_hold": {
+        "frame": 6938,
+        "x": 812.625,
+        "y": 112,
+        "camera": 681,
+        "separation": 131,
+        "speed": 24,
+        "force": 116,
+        "side_timer": 1,
+        "state": 0
+      },
+      "end": {
+        "frame": 6982,
+        "x": 914.125,
+        "y": 112,
+        "camera": 783,
+        "separation": 131,
+        "speed": 40,
+        "force": 164,
+        "side_timer": 0,
+        "state": 2
+      },
+      "movie_sha256": "34b561360c2b79f3d9f47b9b60d31508ed16b6c02d47787f82cf4f204fea8dc3"
+    },
+    "best_hold": {
+      "episode": "coast-00",
+      "early_force": 216,
+      "shelf": {
+        "frame": 6885,
+        "x": 720.5625,
+        "y": 112,
+        "camera": 608,
+        "separation": 112,
+        "speed": 40,
+        "force": 56,
+        "side_timer": 0,
+        "state": 0
+      },
+      "first_contact": {
+        "frame": 6915,
+        "x": 792.9375,
+        "y": 54,
+        "camera": 681,
+        "separation": 111,
+        "speed": 0,
+        "force": 200,
+        "side_timer": 16,
+        "state": 1
+      },
+      "last_hold": {
+        "frame": 6938,
+        "x": 812.625,
+        "y": 112,
+        "camera": 681,
+        "separation": 131,
+        "speed": 24,
+        "force": 96,
+        "side_timer": 1,
+        "state": 0
+      },
+      "fixed_hold": {
+        "frame": 6938,
+        "x": 812.625,
+        "y": 112,
+        "camera": 681,
+        "separation": 131,
+        "speed": 24,
+        "force": 96,
+        "side_timer": 1,
+        "state": 0
+      },
+      "end": {
+        "frame": 6982,
+        "x": 914.0,
+        "y": 112,
+        "camera": 783,
+        "separation": 131,
+        "speed": 40,
+        "force": 144,
+        "side_timer": 0,
+        "state": 2
+      },
+      "movie_sha256": "6a1a4665ae76f995aa8c57b7d4cdb2f492d73f7b3b836ef6f2c12b48b37c7d45"
+    },
+    "native_hashes": {
+      "movie": "9445e41dc8557f59a3ee5ec39dec9ca1c417ca5ea6a30e6e8a97a48886199318",
+      "config": "3e9e03915568fb54ca56a00602c8bb652359d98091238f77c715c62cbf35c24d",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+      "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+      "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+      "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+    },
+    "original_start_fceux": {
+      "movie": "candidates/west-camera-coast.fm2",
+      "episode": "coast-19",
+      "matching_full_ram_samples": 88,
+      "start_observation": 6885,
+      "end_observation": 6982,
+      "hashes": {
+        "movie": "34b561360c2b79f3d9f47b9b60d31508ed16b6c02d47787f82cf4f204fea8dc3",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+        "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+      },
+      "trace_sha256": "7e9a4a0ea957e43b8bb808fde2d7ed5995fcda60a67ab80398a2531dbc75a87d",
+      "validation_sha256": "851177b6d4f98f9a73d2ac10bcb4ed4f79c22a736851cb0a4e377c4a89ee556e"
+    }
+  }
+}

@@ -71,3 +71,45 @@ for route in transfer hold; do
   python3 experiments/E218-four-two-first-strip-coast/phase.py inspect "$route"
 done
 ```
+
+## Result
+
+Both batches completed all 129 histories and two restoration checks
+in 49,826 native advances. Each 64-history comparison preserved the
+measured capped movement and reached all 64 predicted force values at
+6885. All 128 comparison histories passed the position cutoff on 6982.
+The greatest separation was 131 pixels, both on the last held update
+and at 6982. Twenty-two histories held 131 pixels on 6938.
+
+The [running transfer coast](candidates/running-transfer-coast.fm2)
+releases Right on 6732–6733 and 6851–6885. It reaches X813.25 with
+camera X682 on the last held frame, 6938, and runs to X915.8125 at
+raw 40 on 6982. That is 1/8 pixel farther than its pinned parent with
+the same 131-pixel separation. A separate native transfer reaches
+X916.1875 on 6982 with 129 pixels of separation.
+
+The [west camera coast](candidates/west-camera-coast.fm2) releases
+Right on 6867–6885. It ties the E147 hold at X812.625 with camera
+X681 on 6938, 3/8 pixel short of the next integer camera separation.
+It runs to X914.125 at raw 40 with 131 pixels of separation on 6982.
+The same fixed bridge with no coasting reaches X914 on 6982.
+
+Pinned original-start FCEUX replays of the selected movies match all
+176 overlapping native full-RAM samples. The bridge results leave
+no qualifying route for the source-pipe timing test. The
+[compact evidence](evidence.json) records the exact scores and hashes.
+
+```sh
+for route in transfer hold; do
+  case "$route" in
+    transfer) movie=running-transfer-coast ;;
+    hold) movie=west-camera-coast ;;
+  esac
+  QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+    python3 experiments/E105-eight-four-nearer-fish/verify.py \
+    --movie "experiments/E218-four-two-first-strip-coast/candidates/$movie.fm2" \
+    --out "local/experiments/E218/fceux-$route-001" --start 6885 --end 6982
+done
+python3 experiments/E218-four-two-first-strip-coast/catalog.py \
+  | diff -u experiments/E218-four-two-first-strip-coast/evidence.json -
+```
