@@ -39,3 +39,40 @@ under ignored `local/experiments/E150/`.
 ```sh
 python3 experiments/E150-eight-two-upper-stair-entry/entry.py
 ```
+
+## Verified higher ground
+
+All 990 changed schedules produce a higher west-side stop.
+163 reach upper ground with X at least 3284. None produces
+an inward foot correction or reaches the X3288 head probe.
+The [furthest landing](candidates/upper-ground.fm2) reaches
+X3282.9375/Y112 at raw 38 on 12355. On 12356 the right foot
+lands on the Y112 row. The side correction leaves grounded
+X3284.375, raw zero and cached speed 39. The next rightward
+input leaves X3283.375 with another westward correction.
+Pinned FCEUX matches all 23 original-start RAM observations
+from 12348 through 12370. See [evidence](evidence.json).
+
+## Shallow jump to the west face
+
+From the same 12338 island movie, use the running jump's
+initial vertical speed of −5 and falling force 144. Releasing
+A early can leave the apex close to the Y69–79 deep-foot
+band above the standard Y64 snap. A slow descent there may
+allow several consecutive inward corrections after the first
+right-foot stop. The relevant side, foot and landing routines
+are `BlockBufferColli_Side`, `DoFootCheck` and `ImpedePlayerMove`.
+
+Use Right+B, with zero or one B-only or Left+B update on
+12339–12349. Start A on 12339–12346 and hold it for 1, 2,
+3, 4 or 6 updates. Preserve the special directional mask
+where it overlaps A. The 920 schedules and one control end
+on 12370. Observe first X3284 overlap at Y69–79 and speed
+sign. A real stop there with retained foot X earns a separate
+Left and neutral continuation. Ordinary stair-top support
+is a diagnostic. Score actual 8-3 or full-run timing only
+after original-start replay.
+
+```sh
+python3 experiments/E150-eight-two-upper-stair-entry/hop.py
+```
