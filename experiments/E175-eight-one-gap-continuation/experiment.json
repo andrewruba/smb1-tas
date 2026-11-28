@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "E175",
   "title": "Retain running speed at the first 8-1 gap after the earlier 4-2 warp",
-  "status": "planned",
+  "status": "partial_gain",
   "baseline_record": "R000",
   "created_at": "2026-11-28",
-  "summary": "Test a local controller repair for the early 4-2 warp continuation that loses running speed in 8-1, then measure next-level and full-run timing.",
+  "summary": "Pinned FCEUX verifies the earlier warp continuation crossing the first 8-1 gap at running speed. The next Koopa ends the selected run; a bounded follow-up tests retaining speed to that jump.",
   "record_ids": []
 }
