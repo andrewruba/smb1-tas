@@ -211,3 +211,37 @@ an exit. Preserve controller 2 and all reset commands.
 ```sh
 python3 experiments/E130-four-two-shelf-descent/pipe_contact.py
 ```
+
+The first test completes 540 changed histories and a restored
+control. It records 94 low stops and 61 Y144 supports. The
+furthest support reaches X1148.375 on 7061. The previous
+update at X1149.375 is 0.625 pixel short of X1150, where the
+left probe at X+2 would find the pipe. On 7061 the right
+probe instead sends Mario back to the west. None keeps the
+left-side contact needed for continued inward movement.
+
+## Deeper foot contact
+
+Shift the first jump to 7044, holding A for five updates.
+That arc reaches Y137 at 7053. A continuous cap line is
+already too far east and hits the side. The useful band is
+up to X1138.9375 on 7053, followed by running-speed updates
+to the first downward foot contact. The one-update shift
+permits position to be spent earlier in the jump to reach
+the band with higher speed. The side check below Y136 and
+the foot probes at X+3 and X+12 are the measured gates.
+
+Use the same 7038 movie. Try one to three previous Left+B
+updates, then a Left+B interval of two to six updates
+beginning on any of the first four jump updates. Add zero
+or one B-only update on 7050–7053. Resume Right+B, then
+switch to two Left+B updates beginning on 7056–7058 and
+B alone through 7068. Preserve the A schedule. This bounds
+the test to 900 changed histories before deduplication and
+a restored comparison. Require Y144 with the left-side
+collision mask and continued inward movement to select a
+shorter release from the pipe body.
+
+```sh
+python3 experiments/E130-four-two-shelf-descent/pipe_depth.py
+```
