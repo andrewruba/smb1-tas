@@ -289,3 +289,56 @@ for kind in above running; do
   python3 experiments/E130-four-two-shelf-descent/pipe_exit.py "$kind"
 done
 ```
+
+The two batches complete 1,324 changed histories and both
+restoration checks. All 700 early-jump inputs lose Mario at
+the Piranha. The running family preserves 20 live exits.
+The [fastest exit](candidates/fast-pipe-run.fm2) runs below
+the plant without a further jump. Pinned FCEUX confirms
+X1172.3125/Y144 with raw 23 on 7089 and X1215.6875/Y176 with
+raw 40 on 7110. It gains 18.1875 pixels over the E042 exit
+but falls 15.9375 pixels short of the projected position
+threshold, with 125 pixels of separation. The biggest retained
+separation is 127 at X1212.6875 on 7110. Neither exit is aligned
+for a source-pipe timing test.
+
+## Earlier camera hold at the stacked X800 bricks
+
+The first floating strip also has a row at Y80 above its Y144
+landing. From the earlier shelf movie, retain the full running
+position while preparing to face left. The observed 6898 jump
+with eleven A updates stops at X792.0625/Y54 on 6914. Left+B
+on 6915 starts six eastward foot corrections. They reach X798
+at Y63, and the left side then pushes east on both 6921 and
+6922. At the second row, Mario lands at X806.5/Y112 on 6933.
+Four simultaneous-direction inputs raise the running speed
+before scrolling resumes. Camera 681 and X811.875 on 6937
+give separation 130. Eleven changed contact inputs and a
+restored comparison measure the two distinct solid rows.
+
+The [upper-strip transfer](candidates/upper-strip-transfer.fm2)
+keeps that separation through a running hop on 6944. A second
+25-history native screen verifies the departure choices, and
+pinned FCEUX confirms the chosen upper landing on 6964 and
+X916.9375/Y113 with raw 40 and separation 130 on 6982. That X
+has 5.3125 pixels of margin against the optimistic 7152 cap
+projection. The continuous run-off gains 135 separation at
+6982 but is 49.125 pixels behind the running hop at speed 21.
+
+One later low contact shifts the jump to 6899. At Y57 on 6912
+it must stay west of integer X787, then run to the downward
+foot check on 6915. The source schedule uses Left twice, two
+neutral updates, Right once, neutral once, then Right, all
+with B. Test zero to four extra neutral updates from 6905,
+zero to three capped neutral updates from 6913, a rightward
+preload on 6922–6924, and zero or two to five simultaneous
+direction updates from 6935. Take a one-update running hop
+from the first strip on 6944–6946. The 900 changed controller
+histories and controls use at most 84,468 native advances
+from the 6896 state. Observe the contact and running separation
+through 6982. This tests a slightly deeper stop and its later
+release without adding a new horizontal reset.
+
+```sh
+python3 experiments/E130-four-two-shelf-descent/upper_contact.py
+```

@@ -6,6 +6,9 @@ import json
 import sys
 
 import edge
+import pipe_contact
+import pipe_depth
+import pipe_exit
 import recover
 import scout
 from scout import HERE, OUT, ROOT, digest
@@ -17,6 +20,7 @@ from catalog_clip import point, rows  # noqa: E402
 
 UPPER_SHA = "fa025e7518acd7217528d5b89d848c92e4a011c96124c54e623fd37b6cd3913d"
 STRIP_SHA = "4fc058e31f82ce3b837749b0f89fe52dc16796234e99001ffe6d894786368e0f"
+CORRECTION_SHA = "35955019844fa1b2ccfd3a170faf5b5a70bcd3f3b3493ee930849079919b03c5"
 
 
 def read(path):
@@ -32,9 +36,11 @@ def batch(relative, parent, config, rom):
     assert run["hashes_sha256"]["config"] == digest(local_config)
     assert run["hashes_sha256"]["movie"] == parent and run["hashes_sha256"]["rom"] == rom
     count = len(config["trials"])
+    span = config["end_frame"] - config["branch_frame"]
     assert run["counters"] == dict(episodes=count + 1, control_replays=1,
-                                   emulated_frames=config["limits"]["max_emulated_frames"],
-                                   comparison_frames=config["end_frame"] - config["branch_frame"])
+                                   emulated_frames=config["branch_frame"] + (count + 2) * span,
+                                   comparison_frames=span)
+    assert run["counters"]["emulated_frames"] <= config["limits"]["max_emulated_frames"]
     assert run["distinct_movie_count"] == count + 1
     outputs = {name: digest(folder / name) for name in ("complete.txt", "episodes.csv", "milestones.csv", "trace.csv")}
     assert all(run["outputs_sha256"][name] == sha for name, sha in outputs.items())
@@ -88,24 +94,62 @@ def recovery_frontier():
     return dict(best_endpoint=best, best_last_hold=near, live_endpoints=len(endpoints))
 
 
+def pipe_frontier():
+    candidates = []
+    failures = {}
+    for kind in pipe_exit.KINDS:
+        folder = OUT / f"pipe-exit-{kind}-001"
+        counts = Counter()
+        for row in rows(folder / "episodes.csv"):
+            trial = row["episode_id"]
+            if trial == "baseline":
+                continue
+            if row["first_failure_frame"]:
+                counts[row["first_failure_frame"]] += 1
+            ram = bytes.fromhex(row["terminal_ram_hex"])
+            if ram[0x0E] == 8 and (ram[0x750], ram[0x751], ram[0xB5]) == (47, 0, 1):
+                candidates.append(dict(kind=kind, trial=trial, **point(pipe_exit.END, ram)))
+        failures[kind] = dict(sorted(counts.items()))
+    fastest = max(candidates, key=lambda row: (row["x"], row["raw_speed"]))
+    separated = max(candidates, key=lambda row: (row["integer_separation"], row["x"]))
+    assert len(candidates) == 20 and len(failures["above"]) == 5
+    assert (fastest["x"], fastest["integer_separation"]) == (1215.6875, 125)
+    assert (separated["x"], separated["integer_separation"]) == (1212.6875, 127)
+    return dict(failure_updates=failures, live_exits=len(candidates), fastest=fastest,
+                largest_separation=separated, optimistic_required_x=1231.625)
+
+
 def main():
     runtime = read(ROOT / "toolchain.json")
     rom = runtime["baseline"]["rom_file_sha256"]
     jobs = [("descent", scout.MOVIE_SHA, scout.config()),
             ("early-descent", scout.EARLY_SHA, scout.config(scout.EARLY_BRANCH)),
             ("agent-goomba/first-jump", UPPER_SHA, read(OUT / "agent-goomba/first-jump.json")),
-            ("agent-top/jump", STRIP_SHA, read(OUT / "agent-top/jump.json"))]
+            ("agent-top/jump", STRIP_SHA, read(OUT / "agent-top/jump.json")),
+            ("agent-x800/x800-correction", scout.EARLY_SHA, read(OUT / "agent-x800/x800-correction.json")),
+            ("agent-x800/strip-transfer", CORRECTION_SHA, read(OUT / "agent-x800/strip-transfer.json"))]
     jobs.extend((f"edge-{launch}", edge.MOVIE_SHA, edge.config(launch)) for launch in edge.LAUNCHES)
     jobs.extend((f"recovery-{group}", recover.MOVIE_SHA, recover.config(group)) for group in (0, 1))
+    jobs.extend((("pipe-contact", pipe_contact.MOVIE_SHA, pipe_contact.config()),
+                 ("pipe-depth", pipe_depth.MOVIE_SHA, pipe_depth.config())))
+    jobs.extend((f"pipe-exit-{kind}", pipe_exit.MOVIE_SHA, pipe_exit.config(kind)) for kind in pipe_exit.KINDS)
     batches = {name: batch(name, parent, config, rom) for name, parent, config in jobs}
     selected = (("agent-goomba/first-jump", "j6850-h1", "early-shelf-ground", (6850, 6869, 6885)),
                 ("early-descent", "j6886-h5-none", "fast-descent", (6903, 6912, 6921, 6923)),
                 ("recovery-0", "prefix0-pulse6947-restart6949-g6960h4", "earlier-thin-strip", (6940, 6948, 6963, 6982)),
-                ("agent-top/jump", "j6960-h04", "fast-far-floor", (6939, 6960, 7001, 7040, 7044)))
+                ("agent-top/jump", "j6960-h04", "fast-far-floor", (6939, 6960, 7001, 7040, 7044)),
+                ("pipe-depth", "p1-l0h3-c7050-t7057", "near-pipe-interior", (7053, 7056, 7062, 7068)),
+                ("pipe-exit-running", "r7063-s0-d0-h0", "fast-pipe-run", (7062, 7089, 7103, 7110)),
+                ("agent-x800/strip-transfer", "j6944-h1", "upper-strip-transfer", (6914, 6922, 6933, 6937, 6964, 6982)))
     replays = {name: replay(relative, trial, name, frames, runtime) for relative, trial, name, frames in selected}
     assert (replays["fast-descent"]["checkpoints"][2]["x"], replays["fast-far-floor"]["checkpoints"][-1]["x"]) == (
         810.5625, 1118.0625)
-    return dict(batches=batches, replays=replays, low_recovery=recovery_frontier())
+    assert (replays["near-pipe-interior"]["checkpoints"][2]["x"],
+            replays["fast-pipe-run"]["checkpoints"][-1]["x"]) == (1151.375, 1215.6875)
+    upper = replays["upper-strip-transfer"]["checkpoints"]
+    assert [(upper[i]["frame"], upper[i]["x"], upper[i]["integer_separation"]) for i in (3, 5)] == [
+        (6937, 811.875, 130), (6982, 916.9375, 130)]
+    return dict(batches=batches, replays=replays, low_recovery=recovery_frontier(), pipe_exit=pipe_frontier())
 
 
 if __name__ == "__main__":
