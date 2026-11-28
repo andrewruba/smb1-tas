@@ -63,3 +63,48 @@ X812.9375 mouth bound earns a separately bounded return and
 actual Down-latch test. Keep the original commands and
 controller 2. Only controller 1 inputs change. Keep full
 runs and unselected logs under ignored `local/experiments/E131/`.
+
+```sh
+python3 experiments/E131-four-two-interleaved-roof-turn/screen.py
+python3 experiments/E131-four-two-interleaved-roof-turn/screen.py --replay
+```
+
+## Verified landings
+
+The model matches all 63 parent updates from the activation
+through the right-pipe landing. The grounded screen evaluates
+5,964,018 transitions and finds 797,681 distinct run-offs.
+Their seven fixed airborne policies give 5,583,767 modeled
+falls and 29,981 distinct right-pipe supports. No support
+reaches the optimistic World 8 mouth bound.
+
+Native playback confirms the modeled release and support
+frame, support X and Y, raw speed and stored force for all
+48 changed movies. Its parent and restoration check pass.
+The [first-ranked drop](candidates/first-ranked-drop.fm2)
+reaches X937.75/Y128 on 7659 with raw −24, tying the pinned
+parent's X, Y and speed with a different stored force. Its
+bound is X813.75 on 7710, 13/16 pixel east of the mouth.
+
+The [earlier clean drop](candidates/earlier-clean-drop.fm2)
+leaves the roof on 7629 at X957/Y32 with raw speed +16.
+It reaches X944.0625/Y128 on 7657 at raw −24. This lands
+two updates earlier than E122 and is 7.6875 pixels farther
+west than E118's selected same-frame support. The optimistic
+projection is X815.0625 on 7710, still 2.125 pixels east
+of the mouth. The earlier fall is available for investigating
+another corner contact.
+
+Pinned FCEUX 2.8.0 replays both changed movies from power-on
+through 7660. All 82 overlapping full internal RAM samples
+match native playback. No support earned a pipe continuation.
+The World 8 transition and displayed finish were not measured
+for these movies. See the [compact evidence](evidence.json).
+
+```sh
+cp experiments/E131-four-two-interleaved-roof-turn/candidates/first-ranked-drop.fm2 local/experiments/E131/first.fm2
+cp experiments/E131-four-two-interleaved-roof-turn/candidates/earlier-clean-drop.fm2 local/experiments/E131/early.fm2
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy python3 experiments/E105-eight-four-nearer-fish/verify.py --movie local/experiments/E131/first.fm2 --out local/experiments/E131/fceux-drop-001 --start 7620 --end 7660
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy python3 experiments/E105-eight-four-nearer-fish/verify.py --movie local/experiments/E131/early.fm2 --out local/experiments/E131/fceux-early-001 --start 7620 --end 7660
+python3 experiments/E131-four-two-interleaved-roof-turn/catalog.py
+```
