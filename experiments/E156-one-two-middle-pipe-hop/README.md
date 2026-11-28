@@ -37,7 +37,7 @@ the test. Add a fresh A to the first post-preparation update,
 held one through six or eight updates, or omit A for a
 grounded control. Preserve movie commands and controller 2.
 
-The batches contain 432 and 336 changed histories through
+The batches contain 432 and 336 configured trials through
 3745, plus the automatic replay comparisons. Measure actual
 warp control 4 at camera 2816 and the first leftward Y128
 support. A full return has to reach integer X2852–2860 at
@@ -53,4 +53,46 @@ that optimistic test. Exhaustive observations stay ignored.
 for seed in first later; do
   python3 experiments/E156-one-two-middle-pipe-hop/turn.py "$seed"
 done
+```
+
+## Results
+
+All 768 trials and both replay controls completed. They
+represent 738 distinct changed movies. The trials record
+426 active warps and 163 grounded westward supports. The
+later batch's initial observation window began
+on its branch frame and was rejected before any gameplay;
+the corrected window began on the next update.
+
+The [short turn](candidates/short-turn.fm2) uses Left+Right
+on 3712 and Left+B+A on 3713. It loads the warp on 3723
+and first heads left on the middle-pipe floor at
+X2935.625/Y128 and raw −15 on 3736. Even moving west at
+2.5 pixels per update after that would reach only X2880.625
+on 3758, 19.6875 pixels east of the mouth's far limit.
+
+The [two-update brake](candidates/running-brake.fm2) has no
+turnaround jump. It loads the warp on 3722 and reaches
+grounded X2940.8125/Y128 at raw −2 on 3723. An ordinary
+recovery that gains two raw speed units every update and
+keeps full speed across the gap still reaches only X2874.6875
+on 3758, 13.75 pixels east of the required alignment.
+
+Original-start FCEUX 2.8.0 matches all 41 shared full-RAM
+samples of the hop and all 37 of the ground return. No
+changed history meets the earlier mouth target under the
+ordinary movement comparison. No Down continuation or
+earlier 4-1 timing was measured. [Evidence](evidence.json)
+
+```sh
+cp experiments/E156-one-two-middle-pipe-hop/candidates/short-turn.fm2 local/experiments/E156/hop.fm2
+cp experiments/E156-one-two-middle-pipe-hop/candidates/running-brake.fm2 local/experiments/E156/ground.fm2
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie local/experiments/E156/hop.fm2 --out local/experiments/E156/verify-hop-repeat \
+  --start 3705 --end 3745
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie local/experiments/E156/ground.fm2 --out local/experiments/E156/verify-ground-repeat \
+  --start 3709 --end 3745
 ```

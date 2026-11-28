@@ -1,0 +1,71 @@
+{
+  "first": {
+    "restore_controls": 1,
+    "manifest_sha256": "1e73329d470b248b540abea31a731e9576e1ec9f8829a282f2280d8ea912b0a6",
+    "milestones": {
+      "warp4": 229,
+      "west-support": 84,
+      "west-running": 53
+    },
+    "verification": {
+      "episode": "t3712-p2-a1",
+      "movie": "candidates/short-turn.fm2",
+      "movie_sha256": "649801881f1a98e8f1e60b747f4f42658d3e89b1a8cc612d4399d9caa9bb0671",
+      "original_start_trace_frames": [
+        3705,
+        3745
+      ],
+      "matching_full_ram_samples": 41,
+      "validation_sha256": "28d4cc5f3ec57ad786f5c69cdf0c749c9df8e8b747cb6b85a35a24e57527da61",
+      "trace_sha256": "b9160cf182521c01de4d7e7b2c17a7ab4b98d6d88507868edf5d5e3224461c4a",
+      "warp_activation": 3723,
+      "first_leftward_support": {
+        "frame": 3736,
+        "x": 2935.625,
+        "y": 128,
+        "raw_speed": -15
+      }
+    },
+    "instant_cap_projection_on_3758": 2880.625,
+    "optimistic_running_recovery_on_3758": 2889.625,
+    "configured_trials": 432,
+    "distinct_changed_movies": 415
+  },
+  "later": {
+    "restore_controls": 1,
+    "manifest_sha256": "0372522e904646bd0c6c704e62633cfe6878e695b7deb67ba3da8b22c8ea883f",
+    "milestones": {
+      "warp4": 197,
+      "west-support": 79,
+      "west-running": 48
+    },
+    "verification": {
+      "episode": "t3712-p3-a0",
+      "movie": "candidates/running-brake.fm2",
+      "movie_sha256": "25335bcbeae11a26f617a5d76f4afa86933ba2e1eaeecc6e3c6a1c010e252fc3",
+      "original_start_trace_frames": [
+        3709,
+        3745
+      ],
+      "matching_full_ram_samples": 37,
+      "validation_sha256": "d592b2fbf70ce8a0ba10bb59a12c8a2d0387a553494218e51847ccc8afab7290",
+      "trace_sha256": "dc6da54933223014d6774e4c803f2687e7014a4ab633f8acc092c972663257cd",
+      "warp_activation": 3722,
+      "first_leftward_support": {
+        "frame": 3723,
+        "x": 2940.8125,
+        "y": 128,
+        "raw_speed": -2
+      }
+    },
+    "instant_cap_projection_on_3758": 2853.3125,
+    "optimistic_running_recovery_on_3758": 2874.6875,
+    "configured_trials": 336,
+    "distinct_changed_movies": 323
+  },
+  "later_preflight": {
+    "emulator_started": false,
+    "reason": "Diagnostic event start equaled the branch frame.",
+    "corrected_in": "965a841"
+  }
+}
