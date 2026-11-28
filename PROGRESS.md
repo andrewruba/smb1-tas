@@ -155,6 +155,7 @@ R000 is the published reference. Later entries are locally verified project best
 | [E136: Carry the faster 4-2 floor through both upstream pipes](experiments/E136-four-two-fast-pipe-crossing/README.md) | partial_gain | R000 | Pinned FCEUX verifies an uninterrupted running crossing of both pipes, reaching X1310 on 7121. The tested late brick contacts leave no usable camera offset or earlier source entry. |
 | [E137: Reach the inner 4-2 wall corner on an earlier jump](experiments/E137-four-two-earlier-corner/README.md) | no_gain | R000 | Earlier jumps lose height to the X448 brick. A clearance-aware source screen with 256 starting force values matches the wider E122 contact limit, with no earlier source entry. |
 | [E138: Jump earlier from the lower 8-3 flag approach](experiments/E138-eight-three-earlier-flag-jump/README.md) | no_gain | R000 | 611 earlier lower-route jumps vary the 8-3 grab from Y93 to Y160, with the same flag completion on 14550. Pinned FCEUX verifies playable 8-4 on 15223 and a 17,868-frame full-run tie. |
+| [E139: Use a two-update hop on the 8-4 turnaround](experiments/E139-eight-four-two-update-turn/README.md) | active | R000 | Pair the two-update fish-room turn hop with independent directional controls, multiple force phases, and grounded running recovery before the water pipe. |
 
 See [the workflow](docs/WORKFLOW.md) for experiment setup, promotion, and commit conventions.
 Regenerate with `python3 scripts/update_progress.py`; verify with `python3 scripts/update_progress.py --check`.
