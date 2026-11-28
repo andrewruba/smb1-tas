@@ -77,3 +77,38 @@ python3 experiments/E204-four-two-preclip-force/phase.py bound
 
 Keep generated configs, bulk traces, and unselected movies
 under ignored `local/experiments/E204/`.
+
+## Verified result
+
+All 63 changed preparation histories complete. The field
+before the 6772 grounded preparation takes all 64 expected
+remainder values. Eight histories, including the parent,
+reach the deep floor on 6796 at the same X479.5625, camera
+361 and zero speed, with remainders from 112 through 140
+in steps of four. All eight exit batches finish, testing
+1,280 changed controller histories.
+
+Ten distinct upper supports meet the coarse camera and
+pace screen. E200's relaxed model agrees with all 29
+checked control updates and evaluates 503,972 transitions.
+The best new [prepared clip exit](candidates/prepared-clip-exit.fm2)
+reaches the same X496/Y112 on 6814 as E200, with force 112,
+raw speed 24, and separation 132. Its projected X563.25 on
+6843 still misses the necessary approach by **7/8 pixel**.
+Lower initial phases change the recovery remainder without
+improving the position bound. This closes the tested phase
+combination on the fixed E122 contact geometry.
+
+Pinned FCEUX confirms the changed preparation and exit from
+power-on, matching 28 full game RAM observations. No tested
+support earns a new pipe or playable split comparison.
+See the [compact evidence](evidence.json).
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E204-four-two-preclip-force/candidates/prepared-clip-exit.fm2 \
+  --out local/experiments/E204/fceux-prepared-clip-exit-001 --start 6771 --end 6820
+python3 experiments/E204-four-two-preclip-force/catalog.py \
+  | diff -u experiments/E204-four-two-preclip-force/evidence.json -
+```
