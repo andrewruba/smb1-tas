@@ -105,3 +105,46 @@ python3 scripts/try_inputs_v2.py \
   --config local/experiments/E184/carry.json \
   --out local/experiments/E184/carry-001
 ```
+
+### Carry result
+
+All 24 repairs keep speed40 on the shelf and retain the 0.375-pixel lead
+through 2690. Twelve routes combining the startup repair with E180 reach
+grounded running X2050 on 3319, one update earlier than R000. The
+six-update repair on E180's earlier-exit route grounds on 3546 at
+X2618/Y128, raw speed40, force112 and camera X2504. R000 first grounds
+at this height on 3548. At frame 3546 the new route leads by 2.5625
+pixels and the camera leads by three. The unchanged wall variants remain
+west of X2688. Pinned FCEUX reproduces the six-update composite through
+4010 and matches all 119 compared native 2 KiB snapshots.
+
+## Follow-up: match the stock wall approach one frame earlier
+
+Resume the verified six-update composite at 3334. Four Right+B+A updates
+on 3335, 3336, 3507 and 3508 run the airborne motion routine at raw speed40.
+Removing Right from those updates preserves A and B, skips the addition
+of 228 to force and is predicted to leave motion unchanged. The first
+pair changes the force before the neutral one-unit loss on 3491, but
+both force values still borrow against 208, and the next Right+B still
+recovers raw speed40. The full four-update removal predicts force224
+on the 3546 landing. Right+B on 3547 would then reach X2620.5/Y128, raw
+speed40, camera X2506 and force196. R000 reaches X2620.4375 with that
+height, speed, camera and force on 3548. The predicted entrance depends
+on the composite's added speed and existing lift timing.
+
+Compare removing both pairs, only the early pair, only the late pair, or
+neither pair. All choices use Right+B on 3547. Replay the complete R000
+wall inputs or E099's faster roof approach one frame earlier, from 3548
+through 3645 or through the later return on 3766. Use independent Down on
+3758, 3765 or 3766. This is 48 changed movies through 4010 with a parent
+and its restoration check, at most 37,134 native updates. Score whether
+the entrance actually matches, wall crossing and correct World 4 pipe
+and playable 4-1. Verify a qualifying movie through the displayed finish.
+
+```sh
+python3 experiments/E184-one-two-entrance-acceleration/phase.py
+python3 scripts/try_inputs_v2.py \
+  --movie local/experiments/E184/carry-001/candidates/exit-r6-d3766.fm2 \
+  --config local/experiments/E184/phase.json \
+  --out local/experiments/E184/phase-001
+```
