@@ -1,0 +1,30 @@
+{
+  "model": {
+    "anchors": 161,
+    "anchor_run": "local/experiments/E142/anchors-decoded-001/run.json",
+    "anchor_run_sha256": "edecf86944186d3c95d7e1806d2fb0c29917de5d046817b0f5473f41335d2b45",
+    "report": "local/experiments/E142/ground-model.json",
+    "report_sha256": "86a794e6b85d8b50f4207375b53ecf7c7ae349db7eba5644c2d8947d6c6aa9cc",
+    "transitions": 631344,
+    "terminal_states": 1474,
+    "running_terminal_states": 0,
+    "qualifying": 0,
+    "earlier_latch_frame": 16548,
+    "mouth_final_x": 3404.9375,
+    "best_bound_x": 3408.25
+  },
+  "selected": {
+    "trial": "ground-01",
+    "movie": "candidates/closest-ground.fm2",
+    "movie_sha256": "6d6b75974d952b2f7e8515c8940f854efd8dae337fc4053fa5c325c7c0c0923e",
+    "matched_native_trials": 16,
+    "native_run_sha256": "4e1fc92f2efc68e1fdcfd8fa83c47b74d923cb3b871947c63fca46c4dd04b465",
+    "fceux_validation": "local/experiments/E142/fceux-near-001/validation.json",
+    "fceux_validation_sha256": "0c8670bc87ee6c853dd2797478493eb2ba8a96c7ddb5a18ef430ff3ec3bd0457",
+    "fceux_trace_sha256": "dfd23291270440ee9f8d67d32fa10901a4348edb23fb9fd76a8225d36815dfcc",
+    "fceux_version": "2.8.0",
+    "fceux_equal_ram_samples": 26,
+    "loaded": {"frame": 16511, "x": 3457.0625, "y": 128, "raw_speed": 7},
+    "final": {"frame": 16532, "x": 3442.625, "y": 128, "raw_speed": -20, "force": 144}
+  }
+}

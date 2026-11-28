@@ -47,4 +47,35 @@ The initial anchor run decoded the older E039 movie masks
 using the horizontal physics model's bit order. It restored
 only the E106 branches and stopped before running the model.
 The corrected anchor batch uses the E039 archive's original
-high-bit-first movie order.
+high-bit-first movie order, checked against its retained
+`loaded-left-setup.fm2` through 16512.
+
+## Observations and replay
+
+All 161 decoded prefixes reproduce qualifying loaded floor
+states. The model evaluates 631,344 transitions, with 1,474
+terminal movement states, zero at raw left speed 25, and no
+early west boundary contact. All 16 native replays match
+the full modeled terminal horizontal tuple and exact X.
+
+The [closest grounded return](candidates/closest-ground.fm2)
+loads water on 16511 at X3457.0625 with rightward raw 7.
+On 16532 it is at X3442.625/Y128 with leftward raw 20 and
+force 144. That is 0.625 pixel farther west than R000 at the
+same time, with six fewer units of leftward speed. The best
+relaxed deadline position is X3408.25 on 16548, 3.3125 pixels
+short. No modeled pose passed the gate for a return test.
+
+Pinned FCEUX 2.8.0 matches all 26 original-start full-RAM
+samples across the selected branch. The comparison ends on
+16532. No earlier water transition or full-run gain was
+measured. [Hashes and counts](evidence.json) record the
+corrected anchor run, model, and original-start verification.
+
+```sh
+cp experiments/E142-eight-four-ground-recovery/candidates/closest-ground.fm2 local/experiments/E142/near.fm2
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie local/experiments/E142/near.fm2 \
+  --out local/experiments/E142/fceux-near-repeat --start 16507 --end 16532
+```
