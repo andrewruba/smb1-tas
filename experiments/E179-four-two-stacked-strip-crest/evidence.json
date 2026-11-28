@@ -1,0 +1,322 @@
+{
+  "scout": {
+    "run": "scout-001",
+    "manifest_sha256": "f1a7bca16db1e015655d8e45c6411251944a59ec0d2af373fddceab57f449359",
+    "trace_sha256": "34f2725bce8a9918c24f56230276062d919f6d9b6fd1dcaf0f25ed2cd1afa09b",
+    "source": {
+      "commit": "333709f009b38a69d0df5071055171753f3ceb15",
+      "dirty": false
+    },
+    "counters": {
+      "episodes": 771,
+      "control_replays": 1,
+      "emulated_frames": 30828,
+      "comparison_frames": 31
+    },
+    "events": {
+      "live-end": 770,
+      "upper-contact": 40,
+      "upper-support": 252
+    }
+  },
+  "recoveries": [
+    {
+      "run": "recovery-01-6914-j6898-a11-p0-t1-c0-001",
+      "manifest_sha256": "366b07b458a97a2bc5c4f6ad2c020579309c4552cc89f207924f6af2412e2830",
+      "trace_sha256": "9c8c4a7989a2a4e981a56411c93cf6d783baacec0b9f0ec90bd5a9f311a8d4eb",
+      "source": {
+        "commit": "333709f009b38a69d0df5071055171753f3ceb15",
+        "dirty": false
+      },
+      "counters": {
+        "episodes": 193,
+        "control_replays": 1,
+        "emulated_frames": 20106,
+        "comparison_frames": 68
+      },
+      "events": {
+        "lower-row": 192,
+        "last-hold": 192,
+        "live-end": 192
+      }
+    },
+    {
+      "run": "recovery-02-6913-j6897-a11-p0-t0-c0-001",
+      "manifest_sha256": "07a8342f408791b4b3feabca39449a03e7747bf21759e0b43b253e4d87947435",
+      "trace_sha256": "6ff3b217ed4fbc9012d0449c07f944df69bf9d769ae878e955bb36bf3916d5ad",
+      "source": {
+        "commit": "333709f009b38a69d0df5071055171753f3ceb15",
+        "dirty": false
+      },
+      "counters": {
+        "episodes": 193,
+        "control_replays": 1,
+        "emulated_frames": 20299,
+        "comparison_frames": 69
+      },
+      "events": {
+        "lower-row": 192,
+        "last-hold": 192,
+        "live-end": 192
+      }
+    },
+    {
+      "run": "recovery-03-6913-j6899-a8-p1-t1-c0-001",
+      "manifest_sha256": "ee705439c7c064bc8da636a9dbd6088aefe99529d6a8aa20b3b6462911c353ed",
+      "trace_sha256": "e1ae89e664cde8d4270adf396544f7d0a4f4c3219c3727b197e3da0f228cdda2",
+      "source": {
+        "commit": "333709f009b38a69d0df5071055171753f3ceb15",
+        "dirty": true
+      },
+      "counters": {
+        "episodes": 193,
+        "control_replays": 1,
+        "emulated_frames": 20299,
+        "comparison_frames": 69
+      },
+      "events": {
+        "lower-row": 192,
+        "last-hold": 180,
+        "live-end": 192
+      }
+    },
+    {
+      "run": "recovery-04-6915-j6899-a11-p1-t1-c0-001",
+      "manifest_sha256": "4c107a450cd7e590c8d2a20f2d8f498659b54717a41812a3678e4fa80a040047",
+      "trace_sha256": "31888e6c48c438929705b3899ce5f279ed87fac277a1f391ad5626c7abfa85e2",
+      "source": {
+        "commit": "333709f009b38a69d0df5071055171753f3ceb15",
+        "dirty": true
+      },
+      "counters": {
+        "episodes": 193,
+        "control_replays": 1,
+        "emulated_frames": 19913,
+        "comparison_frames": 67
+      },
+      "events": {
+        "lower-row": 192,
+        "last-hold": 192,
+        "live-end": 192
+      }
+    }
+  ],
+  "changed_recoveries": 768,
+  "best_last_hold": {
+    "frame": 6938,
+    "x": 813.25,
+    "camera": 682,
+    "separation": 131,
+    "y": 112,
+    "raw_speed": 23,
+    "side_timer": 1,
+    "side_mask": 255,
+    "moving": 1,
+    "vertical_speed": 0
+  },
+  "position_qualified": 65,
+  "separation_qualified": 7,
+  "jointly_qualified": 0,
+  "best_x_at_required_separation": {
+    "frame": 6982,
+    "x": 868.5625,
+    "camera": 735,
+    "separation": 133,
+    "y": 176,
+    "raw_speed": 22,
+    "side_timer": 0,
+    "side_mask": 255,
+    "moving": 1,
+    "vertical_speed": 0
+  },
+  "fastest": {
+    "frame": 6982,
+    "x": 918.6875,
+    "camera": 789,
+    "separation": 129,
+    "y": 113,
+    "raw_speed": 40,
+    "side_timer": 0,
+    "side_mask": 255,
+    "moving": 1,
+    "vertical_speed": 1
+  },
+  "replays": {
+    "west": {
+      "movie": "candidates/west-camera-stop.fm2",
+      "movie_sha256": "552d840fde29132df49c4693a22b5d430ba287213e08f0900a11a9c76d527612",
+      "episode": "l1-r9-p0-g0-j6944",
+      "validation_sha256": "a2107ab6a04fcd79382742f0be15801233ad5ea8b260f814ee395595470d7999",
+      "trace_sha256": "7912b2c5ba2b39a5274170d327a7f930a69eb31a3034bbcf77dfc7a59cc6f342",
+      "matching_full_ram_frames": 74,
+      "checkpoints": [
+        {
+          "frame": 6914,
+          "x": 791.875,
+          "camera": 680,
+          "separation": 111,
+          "y": 54,
+          "raw_speed": 0,
+          "side_timer": 16,
+          "side_mask": 254,
+          "moving": 1,
+          "vertical_speed": 0
+        },
+        {
+          "frame": 6915,
+          "x": 792.8125,
+          "camera": 680,
+          "separation": 112,
+          "y": 54,
+          "raw_speed": 0,
+          "side_timer": 16,
+          "side_mask": 253,
+          "moving": 2,
+          "vertical_speed": 0
+        },
+        {
+          "frame": 6920,
+          "x": 797.8125,
+          "camera": 680,
+          "separation": 117,
+          "y": 63,
+          "raw_speed": 0,
+          "side_timer": 16,
+          "side_mask": 253,
+          "moving": 2,
+          "vertical_speed": 3
+        },
+        {
+          "frame": 6921,
+          "x": 796.8125,
+          "camera": 680,
+          "separation": 116,
+          "y": 66,
+          "raw_speed": 0,
+          "side_timer": 16,
+          "side_mask": 254,
+          "moving": 2,
+          "vertical_speed": 4
+        },
+        {
+          "frame": 6922,
+          "x": 795.8125,
+          "camera": 680,
+          "separation": 115,
+          "y": 70,
+          "raw_speed": 0,
+          "side_timer": 16,
+          "side_mask": 254,
+          "moving": 2,
+          "vertical_speed": 4
+        },
+        {
+          "frame": 6937,
+          "x": 802.25,
+          "camera": 680,
+          "separation": 122,
+          "y": 112,
+          "raw_speed": 13,
+          "side_timer": 1,
+          "side_mask": 255,
+          "moving": 1,
+          "vertical_speed": 0
+        },
+        {
+          "frame": 6982,
+          "x": 865.1875,
+          "camera": 743,
+          "separation": 122,
+          "y": 176,
+          "raw_speed": 24,
+          "side_timer": 0,
+          "side_mask": 255,
+          "moving": 1,
+          "vertical_speed": 0
+        }
+      ]
+    },
+    "deep": {
+      "movie": "candidates/deeper-foot-contact.fm2",
+      "movie_sha256": "1765757ef90de48419c1cbeadc41f11ed68179b536e4542aa1a1216cc2b12aaf",
+      "episode": "l1-r7-p0-g18-j6944",
+      "validation_sha256": "2e67b23ac8b4e0544c312b06fc6b0a7d6bad80a1432c77a88b1f369c36c9c0a2",
+      "trace_sha256": "ce247c48e45e69f44963f1154e4ea443b67e37a243564e315c1aec0f0aeaafad",
+      "matching_full_ram_frames": 74,
+      "checkpoints": [
+        {
+          "frame": 6913,
+          "x": 788.4375,
+          "camera": 677,
+          "separation": 111,
+          "y": 61,
+          "raw_speed": 0,
+          "side_timer": 16,
+          "side_mask": 254,
+          "moving": 1,
+          "vertical_speed": 0
+        },
+        {
+          "frame": 6914,
+          "x": 789.3125,
+          "camera": 677,
+          "separation": 112,
+          "y": 62,
+          "raw_speed": 0,
+          "side_timer": 16,
+          "side_mask": 253,
+          "moving": 2,
+          "vertical_speed": 0
+        },
+        {
+          "frame": 6915,
+          "x": 790.3125,
+          "camera": 677,
+          "separation": 113,
+          "y": 62,
+          "raw_speed": 0,
+          "side_timer": 16,
+          "side_mask": 253,
+          "moving": 2,
+          "vertical_speed": 1
+        },
+        {
+          "frame": 6916,
+          "x": 789.3125,
+          "camera": 677,
+          "separation": 112,
+          "y": 64,
+          "raw_speed": 0,
+          "side_timer": 16,
+          "side_mask": 254,
+          "moving": 2,
+          "vertical_speed": 1
+        },
+        {
+          "frame": 6934,
+          "x": 796.375,
+          "camera": 677,
+          "separation": 119,
+          "y": 112,
+          "raw_speed": 22,
+          "side_timer": 1,
+          "side_mask": 255,
+          "moving": 1,
+          "vertical_speed": 0
+        },
+        {
+          "frame": 6982,
+          "x": 906.625,
+          "camera": 787,
+          "separation": 119,
+          "y": 112,
+          "raw_speed": 40,
+          "side_timer": 0,
+          "side_mask": 255,
+          "moving": 1,
+          "vertical_speed": 0
+        }
+      ]
+    }
+  }
+}

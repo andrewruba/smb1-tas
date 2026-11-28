@@ -65,3 +65,47 @@ python3 experiments/E179-four-two-stacked-strip-crest/scout.py check
 python3 experiments/E179-four-two-stacked-strip-crest/scout.py scout
 python3 experiments/E179-four-two-stacked-strip-crest/scout.py recover
 ```
+
+## Results
+
+The scout completes 770 changed histories and its restoration comparison.
+Forty histories produce an eligible upper-row contact. Another diagnostic
+records 252 landings on top of that row. The four recovered contact groups
+cover frames 6913–6915 and Y54 or Y61. All 768 changed recoveries reach the
+lower row with one restoration comparison for each group.
+
+The [west-camera stop](candidates/west-camera-stop.fm2) reaches
+X791.875/Y54 on 6914 with camera 680. It holds the camera one pixel
+farther west than E130's 6898 line while giving up only 3/16 pixel of X
+at that frame. Six consecutive eastward foot corrections reach
+X797.8125/Y63 on 6920. When the feet drop below the row, X is 3/16
+pixel short of the X798 required to reach the upper brick with the left
+side probe. The next side collision pushes Mario west. The last held
+sample is X802.25 with camera 680 on 6937.
+
+The [deeper foot contact](candidates/deeper-foot-contact.fm2) stops at
+X788.4375/Y61 with camera 677 on 6913. It gets two eastward foot
+corrections to X790.3125/Y62 before the 6916 side response moves west.
+Its bridge reaches X906.625/Y112 at raw 40 on 6982 with 119 integer
+pixels of separation.
+
+The largest held offset across the recoveries is X813.25 with camera
+682 on 6938, matching the E130 replay's 131 integer pixels. Seven
+recoveries reach separation 132 or greater on 6982 after a later stop.
+The furthest of those reaches X868.5625. Sixty-five reach the
+X911.625 forward-position cutoff. None meets both.
+Pinned FCEUX 2.8.0 reproduces both new contact histories from power-on,
+matching all 148 overlapping full RAM samples. No qualifying source-pipe
+entry or new timing was measured. [Compact evidence](evidence.json)
+
+```sh
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E179-four-two-stacked-strip-crest/candidates/west-camera-stop.fm2 \
+  --out local/experiments/E179/fceux-west-001 --start 6909 --end 6982
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E179-four-two-stacked-strip-crest/candidates/deeper-foot-contact.fm2 \
+  --out local/experiments/E179/fceux-deep-001 --start 6909 --end 6982
+python3 experiments/E179-four-two-stacked-strip-crest/catalog.py
+```

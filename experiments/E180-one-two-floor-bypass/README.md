@@ -93,3 +93,53 @@ For each entry in the seed table, run the existing V2 harness with
 `--movie local/experiments/E180/floor-001/candidates/<native-movie>.fm2`,
 `--config local/experiments/E180/carry.json`, and a new `--out` path such
 as `local/experiments/E180/carry-ground-001`.
+
+### Carry result
+
+The three batches completed all 147 changed histories. The grounded seed
+with the A pattern shifted two updates earlier gives pipe support on
+3546 at X2617.6875, Y128 and speed40. This is two updates earlier than
+R000 first grounds at Y128, at an X lead of 2.25 pixels on 3546. Mario's
+camera is at X2498 against R000's X2501 on that update. Ten variants with
+this same grounded seed and A pattern survive to the wall. Sliding the
+whole inherited wall pattern still puts them west of the narrow footing
+where R000 jumps through. None crosses X2688 or activates the warp.
+
+## Follow-up: separate the two wall-approach jumps
+
+Resume the exact grounded seed with the advance in lift-jump timing
+through its Y128 pipe support on 3546. The stock sequence couples the
+first hop off that pipe, the running rise from the next ledge and the
+collision setup. Changing a whole sequence in the preceding screen could
+only move those timings together. This screen changes the short first hop
+and the running second hop independently. `CheckForJumping` requires a
+fresh A on support. `X_Physics` and the background collision check then
+determine the speed and height at the narrow footing.
+
+Use a one-update first A on 3548–3551. Compare three approaches through
+input 3568: continuous Right+B, neutral through 3554 followed by Right
+through 3566, and that same neutral approach with one Left on the update
+before the first A to prepare facing. The next A begins at 3557–3563
+with a hold of 4, 5 or 6 updates. Beyond 3566 the quiet approach inherits
+stock steering and may finish the second A hold. Inherit the rest of the
+wall and return inputs, with dedicated Down at either 3758 or 3766.
+This tests 504 changed controller histories through 4010, the unchanged
+parent and its restoration check, at most 238,330 frame updates.
+
+Treat wall crossing and Warp Zone activation as diagnostic. Score the
+correct World 4 pipe and first playable 4-1. If a candidate reaches both,
+use its exported movie as the parent of a separate no-op run through 4010,
+with the independent direct and restored comparisons both required to
+reproduce the correct pipe and playable arrival. Verify a measured timing
+candidate from the original start in pinned FCEUX.
+
+```sh
+python3 experiments/E180-one-two-floor-bypass/wall.py
+python3 scripts/try_inputs_v2.py \
+  --movie local/experiments/E180/carry-ground-001/candidates/lift-2-wall0-down3766.fm2 \
+  --config local/experiments/E180/wall.json \
+  --out local/experiments/E180/wall-001
+```
+
+A qualifying replay uses its exported movie with `wall-restore.json`
+instead of `wall.json` and a fresh output directory.

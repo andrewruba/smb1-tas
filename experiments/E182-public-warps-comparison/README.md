@@ -45,3 +45,46 @@ for name in dj-incendration flamexx cpt32; do
     --movie "local/experiments/E182/$name.fm2" --out "local/experiments/E182/$name-001"
 done
 ```
+
+## Verified results
+
+All three movies complete from power-on. The calibrated one-frame loss of
+playfield sprites is visible at 17,869 for DJ_Incendration, 17,872 for
+flamexx and 17,884 for cpt32. Sprites are visible on the adjacent frames
+in all three replays, and the late ending check completes. Relative to
+R000, the calibrated finishes are 1, 4 and 16 frames later. The posted
+input counts remain 17,868, 18,392 and 17,885 respectively.
+
+| Movie | 1-2 World 4 pipe | 4-2 source pipe | World 8 pipe | Playable 8-3 | Five 8-4 rooms elapsed | Displayed axe |
+| --- | ---: | ---: | ---: | ---: | --- | ---: |
+| R000 | 3766 | 7172 | 7723 | 13122 | 694 / 437 / 365 / 870 / 279 | 17868 |
+| DJ_Incendration | 3769 | 7173 | 7726 | 13123 | 694 / 437 / 365 / 870 / 279 | 17869 |
+| flamexx | 3768 | 7169 | 7721 | 13122 | 695 / 437 / 368 / 870 / 279 | 17872 |
+| cpt32 | 3775 | 7173 | 7730 | 13122 | 695 / 442 / 372 / 873 / 279 | 17884 |
+
+No donor advances a comparable playable split or shortens an elapsed
+8-4 room. DJ_Incendration's first later playable level is 8-3 on 13123.
+It retains that frame difference through the displayed axe. flamexx
+reaches the 4-2 source pipe and warp room three frames ahead of R000;
+the World 8 pipe stays two frames ahead before the 8-1 boundary absorbs
+the lead. E122's verified source and World 8 pipe entries on 7161 and
+7711 are earlier still.
+
+At frame 7100 flamexx has X1201, raw speed 40 and 132 integer pixels of
+camera separation. The late hop briefly slows to raw 39, and the route
+reaches X1327.875 on 7152 while keeping that separation. Granting cap on
+all 52 updates would reach X1331, still 5.625 pixels below E122's
+necessary X1336.625 checkpoint for the earlier grounded latch. A repair
+limited to speed on this late approach therefore cannot supply the target.
+
+The [compact comparison](evidence.json) records the original and adapted
+input checksums, exact playable predicates' first matches, elapsed
+differences, finish events and hashes of the inspected endpoint images.
+Download originals from the three referenced author pages and keep them
+under `local/reference/` as `<name>-warps-<id>.fm2`. The response body
+may arrive gzip-compressed. Verify the compact comparison after replay:
+
+```sh
+python3 experiments/E182-public-warps-comparison/catalog.py \
+  | diff -u experiments/E182-public-warps-comparison/evidence.json -
+```
