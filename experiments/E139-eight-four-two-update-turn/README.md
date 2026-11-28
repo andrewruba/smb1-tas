@@ -46,3 +46,44 @@ model covers ordinary movement and the specified turn geometry.
 
 Keep raw output under ignored `local/experiments/E139/`. The
 game, reset commands and second controller stay as recorded.
+
+```sh
+python3 experiments/E139-eight-four-two-update-turn/turn.py outbound
+python3 experiments/E139-eight-four-two-update-turn/turn.py screen
+python3 experiments/E139-eight-four-two-update-turn/turn.py replay
+```
+
+## Observations and replay
+
+All 128 outbound histories give a qualifying initial floor
+pose. Their four modeled takeoff and landing groups evaluate
+39,366,444 transitions. Two groups reach the destination gate,
+with 111,181 modeled terminal positions and movement states.
+None retains leftward raw speed 25 on 16532 or passes the
+relaxed reach limit on 16548. All 16 selected histories match
+the modeled landings, terminal movement and actual game
+destination in native playback.
+
+The [best two-update hop](candidates/early-floor.fm2) loads
+destination 2/0 on 16515 and lands on 16527 at X3450.3125/Y128
+with raw speed −18, four updates before R000's landing. On
+16532 Mario is X3443.625/Y128 at raw −23. Even with two raw
+speed units added leftward per subsequent update and immediate
+use of the resulting displacement, the projected X on 16548
+is 3407.625. The last eligible mouth position is 3404.9375,
+a remaining **2.6875 pixels**.
+
+Pinned FCEUX 2.8.0 independently replays the selected history
+from power-on. All 32 samples in the observation window agree
+with native playback across the full 2 KiB of game RAM. No
+selected two-update hop earned a return-jump continuation.
+There is no water or displayed timing gain. See the [compact
+evidence](evidence.json) for hashes and group counts.
+
+```sh
+cp experiments/E139-eight-four-two-update-turn/candidates/early-floor.fm2 local/experiments/E139/near.fm2
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie local/experiments/E139/near.fm2 \
+  --out local/experiments/E139/fceux-near-repeat --start 16501 --end 16532
+```
