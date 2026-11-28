@@ -1,0 +1,228 @@
+{
+  "scout": {
+    "manifest_sha256": "22dd6031e7f1a1328d570143e85e09d7f453384013f98ef5bb7742f30b4f37e2",
+    "source": {
+      "commit": "664e8722709e961c425927f888a58bbf1c4b4155",
+      "dirty": false
+    },
+    "counters": {
+      "episodes": 799,
+      "control_replays": 1,
+      "emulated_frames": 55855,
+      "comparison_frames": 69
+    },
+    "changed_milestones": {
+      "first-shelf": 361,
+      "running-shelf": 90
+    }
+  },
+  "pinned_replays": {
+    "high": {
+      "movie": "candidates/wall-high-jump.fm2",
+      "movie_sha256": "9e49fee0d6c35828cabcfaba086d0750a9a505cbc0703d4f83c55e3cf8be84d1",
+      "episode": "l0-both-alternating-a694h7",
+      "frame_range": [
+        689,
+        724
+      ],
+      "matching_full_ram_samples": 33,
+      "validation_sha256": "48e3547facce9e1c09f843bdb1650edd162e2fa0878d02c0e100c0efa45e4994",
+      "trace_sha256": "c45631d0ef71eed07bf3d956e931edb4c414e96e13d3ff036b6f98ad326d641a",
+      "checkpoints": {
+        "692": {
+          "x": 50.5,
+          "y": 176,
+          "raw_speed": 23,
+          "cached_speed": 23,
+          "state": 0,
+          "engine": 8
+        },
+        "693": {
+          "x": 51.0625,
+          "y": 176,
+          "raw_speed": 0,
+          "cached_speed": 25,
+          "state": 0,
+          "engine": 8
+        },
+        "694": {
+          "x": 50.0625,
+          "y": 171,
+          "raw_speed": 0,
+          "cached_speed": 0,
+          "state": 1,
+          "engine": 8
+        },
+        "703": {
+          "x": 50.125,
+          "y": 134,
+          "raw_speed": 0,
+          "cached_speed": 0,
+          "state": 1,
+          "engine": 8
+        },
+        "707": {
+          "x": 50.5625,
+          "y": 128,
+          "raw_speed": 3,
+          "cached_speed": 3,
+          "state": 1,
+          "engine": 8
+        }
+      }
+    },
+    "low": {
+      "movie": "candidates/low-shelf.fm2",
+      "movie_sha256": "c7a64d78d231651b6f845fa73a58b4698c158ee0ba2ccd838ecc78401dfd5117",
+      "episode": "l5-both-last-a692h10",
+      "frame_range": [
+        689,
+        724
+      ],
+      "matching_full_ram_samples": 33,
+      "validation_sha256": "7808fc4c0f8f1b07cf0afe616d1d671aa5dbf57cec7618d34a8f61a474ebe9c1",
+      "trace_sha256": "5cc891a5890b16ba7dc7bec71b815a05cb821e40e50b309de227d7e4b9b888e1",
+      "checkpoints": {
+        "692": {
+          "x": 36.125,
+          "y": 172,
+          "raw_speed": 17,
+          "cached_speed": 17,
+          "state": 1,
+          "engine": 8
+        },
+        "708": {
+          "x": 59.0625,
+          "y": 129,
+          "raw_speed": 24,
+          "cached_speed": 24,
+          "state": 1,
+          "engine": 8
+        },
+        "709": {
+          "x": 60.5625,
+          "y": 128,
+          "raw_speed": 24,
+          "cached_speed": 24,
+          "state": 0,
+          "engine": 8
+        },
+        "710": {
+          "x": 62.1875,
+          "y": 128,
+          "raw_speed": 26,
+          "cached_speed": 26,
+          "state": 0,
+          "engine": 8
+        }
+      }
+    },
+    "exit": {
+      "movie": "candidates/short-middle-hop.fm2",
+      "movie_sha256": "3e4f22cbc4a8c9daa133724fd00ff48642da47fca604550dff92ce8a941e08b8",
+      "episode": null,
+      "frame_range": [
+        706,
+        770
+      ],
+      "matching_full_ram_samples": 0,
+      "validation_sha256": "0f8015c0a438f1d315cfb23640923710317709dad9e1f4ada534dc9803fff498",
+      "trace_sha256": "199d3523d5f7d79b4dfff1b60632abd73b52b6d877d75db6e5137b18047e8f90",
+      "checkpoints": {
+        "730": {
+          "x": 113.375,
+          "y": 128,
+          "raw_speed": 40,
+          "cached_speed": 40,
+          "state": 0,
+          "engine": 8
+        },
+        "731": {
+          "x": 115.875,
+          "y": 128,
+          "raw_speed": 40,
+          "cached_speed": 40,
+          "state": 0,
+          "engine": 8
+        },
+        "732": {
+          "x": 118.375,
+          "y": 123,
+          "raw_speed": 40,
+          "cached_speed": 40,
+          "state": 1,
+          "engine": 8
+        },
+        "754": {
+          "x": 173.0,
+          "y": 130,
+          "raw_speed": 37,
+          "cached_speed": 37,
+          "state": 1,
+          "engine": 8
+        },
+        "765": {
+          "x": 194.9375,
+          "y": 174,
+          "raw_speed": 29,
+          "cached_speed": 29,
+          "state": 1,
+          "engine": 8
+        },
+        "766": {
+          "x": 196.75,
+          "y": 176,
+          "raw_speed": 29,
+          "cached_speed": 29,
+          "state": 0,
+          "engine": 2
+        }
+      }
+    }
+  },
+  "full_timing": {
+    "original_start": true,
+    "surface_control": 1048,
+    "playable_one_two": 2486,
+    "displayed_axe": 17868,
+    "events": {
+      "lua_start": 0,
+      "axe_handler": 17867,
+      "victory_transition": 17867,
+      "late_ending": 18757
+    },
+    "measurement_sha256": "0850821a812e516009ecb367e4f7240498dfc0f3e0198ca8a317ab46dde2d624",
+    "trace_sha256": "c92679b46d876fb3642954b8088fbc39e0482c8f1f349446c2e717cd500e0227",
+    "displayed_frame_image_sha256": "d84237e68acbc425ae56186de688b548c02a489b9abb5e0726be6527b0d197f3"
+  },
+  "clean_opening_envelope": {
+    "leftmost_670": 14.625,
+    "max_bottom_speed": 20,
+    "clean_floor": {
+      "690": {
+        "states": 918,
+        "first_running_x": null
+      },
+      "691": {
+        "states": 2411,
+        "first_running_x": null
+      },
+      "692": {
+        "states": 5122,
+        "first_running_x": null
+      },
+      "693": {
+        "states": 8567,
+        "first_running_x": 52.0
+      },
+      "694": {
+        "states": 12914,
+        "first_running_x": 50.625
+      },
+      "695": {
+        "states": 18808,
+        "first_running_x": 49.0625
+      }
+    }
+  }
+}

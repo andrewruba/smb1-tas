@@ -89,3 +89,59 @@ landing and pipe entry on 766. Replay the one variant from
 power-on twice in pinned FCEUX, once with a detailed trace
 on 706–770 and once to compare playable 1-2, displayed axe
 and the ending. No record claim follows from a local tie.
+
+## Verified outcome
+
+FCEUX matches all 33 shared full-RAM snapshots in each
+of the [high jump](candidates/wall-high-jump.fm2) and
+[low shelf](candidates/low-shelf.fm2) replays. On 693 the
+high jump history is X51.0625/Y176 with raw speed zero
+and cached speed 25. The following jump starts at Y171
+and the shelf pushes Mario west to X50.0625 again.
+The low route lands on 709 at X60.5625/Y128, with raw
+speed 24 and facing 3.
+
+The [opening motion envelope](opening_motion.py) reuses
+the E127 movement recurrence and grants horizontal motion
+without any terrain through the first floor and setup.
+From the ordinary 689 landing, the first possible raw
+speed +25 before launch is on 693. The minimum X at that
+speed for the 693–695 preparation states is 52.0, 50.625,
+or 49.0625, respectively. Even braking at two raw units
+per update covers 8.4375 pixels during the nine updates
+before the earliest safe height, too much to avoid the
+shelf side. A clean launch on 697 or later reaches at
+most X170.9375 on 753 even with full speed after
+clearance. This envelope covers collision-free launch
+preparation. The observed cached-speed launch after a
+side correction is a separate interaction.
+
+For a direct jump from the west wall, the first possible
+support is on 673. On the earlier 670 sample the leftmost
+unimpeded approach is X14.625, too far right for the foot.
+The verified E110 contact on 673 has X13.9375 and raw
+speed zero after correction. Granting a gain of two raw
+units per update up to 24, the earliest possible shelf
+touch is 704 at X52.1875. Granting the same acceleration
+up to 40 from there gives X171.1875 on 753. The bound
+covers the direct jump and a single shelf landing.
+
+The [shorter middle hop](candidates/short-middle-hop.fm2)
+lands on the shelf at 730 and clears the lip at
+X173/Y130 on 754. It enters the side pipe on 766,
+returns control on 1048 and reaches playable 1-2 on 2486.
+The full replay ties the displayed axe at **17,868** and
+the late ending at **18,757**. The captured display first
+shows the axe removed on 17,868. Two initial FCEUX
+launches produced no observations before timing out.
+The two serial reruns completed. The [compact evidence](evidence.json)
+records the successful replays and bounds.
+
+The tested first-shelf launches and the changed middle/final
+jump yielded no frame rule. A new route would need a way
+around the early shelf-side stop or an exit that avoids
+the ordinary clearance and fall sequence.
+
+```sh
+python3 experiments/E158-one-one-running-shelf/catalog.py
+```
