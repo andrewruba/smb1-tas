@@ -124,13 +124,17 @@ correction. Try zero or one intervening Right+B update between
 Other intervening inputs hold B alone. On the lower floor test
 the listed simultaneous-direction pulses around 6960. Observe
 the last camera hold and the running approach through 6982.
-The 1,705 changed histories and controls use at most 111,048
-native updates.
+The 1,705 changed histories run in two batches beneath the
+harness's 1,000-trial limit. With controls they use at most
+118,091 native updates. The initial single-batch submission
+was rejected during configuration validation before emulation.
 Use measured position and separation to decide whether a candidate
 can carry the movement through the lift and later pipes.
 
 ```sh
-python3 experiments/E130-four-two-shelf-descent/recover.py
+for group in 0 1; do
+  python3 experiments/E130-four-two-shelf-descent/recover.py "$group"
+done
 ```
 
 A separate line lands on top of the strip on 6939 from the

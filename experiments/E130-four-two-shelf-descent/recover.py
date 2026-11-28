@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Test recovery from selected earlier low contacts in stock World 4-2."""
 
+import argparse
 from itertools import groupby, product
 import json
 import subprocess
@@ -23,10 +24,11 @@ PREFIXES = (
 PULSES = ((0, 0), (6960, 3), (6960, 4), (6960, 5), (6961, 4))
 
 
-def config():
+def config(group):
     upstream = {trial["id"]: trial["edits"] for trial in edge_config(6924)["trials"]}
     histories = {}
-    for index, pulse, restart, board in product(range(len(PREFIXES)), (0, *range(6942, 6949)),
+    indices = range(5) if group == 0 else range(5, len(PREFIXES))
+    for index, pulse, restart, board in product(indices, (0, *range(6942, 6949)),
                                                  range(6946, 6951), PULSES):
         if pulse >= restart:
             continue
@@ -67,13 +69,17 @@ def config():
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("group", type=int, choices=(0, 1))
+    args = parser.parse_args()
     assert digest(MOVIE) == MOVIE_SHA
-    path = OUT / "recovery.json"
+    label = f"recovery-{args.group}"
+    path = OUT / f"{label}.json"
     with path.open("x") as stream:
-        json.dump(config(), stream, indent=2)
+        json.dump(config(args.group), stream, indent=2)
         stream.write("\n")
     subprocess.run([sys.executable, "scripts/try_inputs_v2.py", "--movie", str(MOVIE),
-                    "--config", str(path), "--out", str(OUT / "recovery-001"), "--timeout", "180"], cwd=ROOT, check=True)
+                    "--config", str(path), "--out", str(OUT / f"{label}-001"), "--timeout", "180"], cwd=ROOT, check=True)
 
 
 if __name__ == "__main__":
