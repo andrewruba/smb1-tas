@@ -61,6 +61,47 @@ python3 scripts/try_inputs_v2.py \
   --out local/experiments/E191/approach-001
 ```
 
-## Results
+## First approach result
 
-Gameplay pending.
+The initial model ranked 184,320 schedules and selected 168 changes plus
+the continuous-run control. Its separation-124 model leaders predicted
+running in the roof band on 3667–3670. All 169 changed native movies
+reached the band, but the smallest actual separation was 128. The lead
+from `sep128-p2-r7` reached X2824.1875/camera X2696 on 3661. That roof
+state is still four pixels wider than the supported activation target.
+
+The missing effect is wall contact while the player stalls. For example,
+`sep124-p1-r1` reaches raw speed zero on 3586. The real wall moves Mario
+right from X2686.25 to X2687.25 and refreshes the scroll timer to 16.
+Several neighboring preparations keep triggering that correction. The
+flat movement model leaves X fixed when speed reaches zero. Its inherited
+motion checks pass, but it overstates the clearance for those changed
+histories. Compare the model offset and native contact at the first
+changed update before using a close-camera prediction.
+
+## Follow-up: keep eastward movement through the wall contact
+
+Apply the same finite preparation and recovery profile model from the
+same branch. Require raw speed of at least 1 after **every** preparatory
+update. Rank only predicted separation 123–126 and keep the eight
+fastest states per width and profile. The replay traces the wall timer
+on every update through 3608. A timer reset or changed separation is a
+native result, even if the arithmetic predicts a faster roof arrival.
+Count the actual earliest zero timer and the number of wall refreshes
+before scoring usable grounded roof width.
+
+Use uninterrupted Right+B as the model's control. Include two distinct
+observed-control transfers from E098's pinned `grounded-warp.fm2`: copy
+its 3586–3666 inputs at the original updates or one update earlier from
+the E184 branch, and then continue Right+B through the horizon. This
+tests the longer continuous Left+Right drift that E098 used to avoid a
+stall. At most 99 changed movies plus parent and restored control run
+through 3684, with a ceiling of 13,584 native updates.
+
+```sh
+python3 experiments/E191-one-two-close-camera/clearance.py
+python3 scripts/try_inputs_v2.py \
+  --movie experiments/E184-one-two-entrance-acceleration/candidates/shifted-wall-approach.fm2 \
+  --config local/experiments/E191/clearance.json \
+  --out local/experiments/E191/clearance-001
+```

@@ -56,7 +56,7 @@ def prep_schedules():
                 yield other[:first]+(BOTH,)*hold+other[first:]
 
 
-def prep_states(seed):
+def prep_states(seed, minimum_speed=0):
     states = defaultdict(dict)
     trials = 0
     for masks in prep_schedules():
@@ -64,7 +64,7 @@ def prep_states(seed):
         state = seed
         for pad in masks:
             state = step(state,pad)
-            if state["speed"] < 0 or state["x256"]//256-CAMERA > 129:
+            if state["speed"] < minimum_speed or state["x256"]//256-CAMERA > 129:
                 break
         else:
             separation=state["x256"]//256-CAMERA
@@ -98,12 +98,14 @@ def encode(masks):
         frame+=length
 
 
-def definitions(seed):
-    prep = prep_states(seed)
+def definitions(seed, minimum_speed=0, nearest_separation=129):
+    prep = prep_states(seed,minimum_speed)
     runs={(RUN,)*(END-BRANCH):"continuous-run"}
     report={}
     groups=((0,0),(11,1),(14,2))
     for separation,states in sorted(prep.items()):
+        if separation > nearest_separation:
+            continue
         report[str(separation)]=dict(states=len(states),profiles={})
         for profile in groups:
             ranks=[]

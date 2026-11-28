@@ -73,3 +73,29 @@ for seed in early middle late coast; do
   python3 experiments/E194-eight-one-pipe-after-bounces/cross.py "$seed"
 done
 ```
+
+## Verified crossing and continuation
+
+The four crossing batches completed all 256 changed histories and
+produced 164 pipe-top contacts. The [first running support](candidates/early-pipe-top.fm2)
+reaches X2444.5625/Y112 at raw 40 on 8914, three updates after R000's
+first support. The route dies on 8956. The [farthest live crossing](candidates/farthest-crossing.fm2)
+lands on the pipe on 8921 and reaches X2594.75 at raw 4 on 9160,
+470.6875 pixels behind R000. None meets the pace criterion for a
+playable 8-2 timing replay.
+
+Both movies were replayed from power-on in pinned FCEUX 2.8.0
+through 9160. All 28 overlapping full RAM observations per movie
+match the native harness. The [compact evidence](evidence.json)
+pins their movies, checkpoints, and trace hashes.
+
+```sh
+for name in early-pipe-top farthest-crossing; do
+  QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+    python3 experiments/E105-eight-four-nearer-fish/verify.py \
+    --movie "experiments/E194-eight-one-pipe-after-bounces/candidates/$name.fm2" \
+    --out "local/experiments/E194/fceux-$name-001" --start 8894 --end 9160
+done
+python3 experiments/E194-eight-one-pipe-after-bounces/catalog.py \
+  | diff -u experiments/E194-eight-one-pipe-after-bounces/evidence.json -
+```
