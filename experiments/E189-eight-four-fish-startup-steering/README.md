@@ -67,3 +67,35 @@ python3 experiments/E189-eight-four-fish-startup-steering/start.py check
 python3 experiments/E189-eight-four-fish-startup-steering/start.py screen
 python3 experiments/E189-eight-four-fish-startup-steering/start.py play
 ```
+
+## Verified outcome
+
+The arithmetic completes 124,818 modeled updates and retains 19 launch
+profiles within one pixel of the running checkpoint. Its best endpoint
+reproduces R000's last supported X3148.9375 and running position X3165.75.
+All 57 native schedules complete and agree with their projected X and
+full horizontal motion on 16386, including the three earlier 16378
+launch profiles. One of those earlier launches briefly leads by 7/16
+pixel on 16380. No schedule leads at the 16386 running checkpoint or
+the 16449 outbound-floor handoff. Thirty-five changed movies land on
+the high pipe and the earliest support remains 16422.
+
+The [closest route with changed first-hop steering](candidates/earlier-coast.fm2)
+coasts on 16370 and restores Right on 16371. It lands on the starting
+pipe at X3145.5625 on 16376, starts the second jump at the usual update,
+and reaches X3165.625 at raw 40 on 16386. It lands on the high pipe on
+16422 and reaches the outbound floor on 16449 at X3323.125, still
+1/8 pixel behind R000. Pinned original-start FCEUX 2.8.0 matches all
+75 native full-RAM samples on 16375–16449. The comparison stops at this
+handoff. No changed route earns a camera or water continuation.
+
+[Compact evidence](evidence.json)
+
+```sh
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E189-eight-four-fish-startup-steering/candidates/earlier-coast.fm2 \
+  --out local/experiments/E189/fceux-earlier-coast-001 --start 16375 --end 16449
+python3 experiments/E189-eight-four-fish-startup-steering/catalog.py \
+  | diff -u experiments/E189-eight-four-fish-startup-steering/evidence.json -
+```

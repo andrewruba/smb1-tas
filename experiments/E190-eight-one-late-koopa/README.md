@@ -108,3 +108,36 @@ for seed in stomp late-landing bypass; do
   python3 experiments/E190-eight-one-late-koopa/second.py "$seed"
 done
 ```
+
+## Verified continuation
+
+The [delayed-stomp movie](candidates/delayed-stomp.fm2) reaches
+X1960.4375/Y173 at raw 40 on 8718. Pinned FCEUX observes the Koopa at
+X1966/Y184 in state 4 and a −4 vertical speed for Mario. The ordinary
+engine is still active. At the corresponding update of the unchanged
+E186 parent it enters the death routine at X1960.4375/Y176 with the
+Koopa still active. The repaired route returns to X2000.4375/Y176
+in running state on 8734, matching the baseline position and speed.
+
+The three follow-up groups complete 333 distinct changed histories.
+Sixteen have useful running position on 8900. The selected
+[longer route](candidates/longer-route.fm2) launches on 8736, holds
+A for eight updates and uses Right+B through 8778. It reaches
+X2408.0625/Y156 at raw 39 on 8900, 7.375 pixels short of R000's X.
+It remains near X2430 on 9050. None of the follow-ups qualifies at
+the 9050 pace checkpoint, so there is no 8-2 timing candidate.
+The two pinned replays match all 23 overlapping native RAM snapshots.
+[Compact evidence](evidence.json)
+
+```sh
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E190-eight-one-late-koopa/candidates/delayed-stomp.fm2 \
+  --out local/experiments/E190/fceux-stomp-001 --start 8714 --end 8900
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E190-eight-one-late-koopa/candidates/longer-route.fm2 \
+  --out local/experiments/E190/fceux-longer-001 --start 8734 --end 9050
+python3 experiments/E190-eight-one-late-koopa/catalog.py \
+  | diff -u experiments/E190-eight-one-late-koopa/evidence.json -
+```

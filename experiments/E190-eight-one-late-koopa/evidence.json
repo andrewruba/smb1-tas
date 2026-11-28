@@ -1,0 +1,154 @@
+{
+  "runs": {
+    "scout-001": {
+      "changed_movies": 314,
+      "advances": 75365,
+      "events": {},
+      "trace_sha256": "e0a2af3addb45c3b16462066264f99bcf7a75e92aaef2e3dc401a1804b1307e9",
+      "manifest_sha256": "5325e5e724cd0484769a938ef3d7bdcd817ada9e214dcd70950cbe8a2aba2c33"
+    },
+    "scout-002": {
+      "changed_movies": 314,
+      "advances": 75365,
+      "events": {
+        "bounce-near-koopa": 82,
+        "ground-after-koopa": 76
+      },
+      "trace_sha256": "e0a2af3addb45c3b16462066264f99bcf7a75e92aaef2e3dc401a1804b1307e9",
+      "manifest_sha256": "5c5c863ef77429a01ba59187375dd656c24716892ee3a24543ca521994453e4f"
+    },
+    "second-stomp-001": {
+      "changed_movies": 111,
+      "advances": 44442,
+      "events": {
+        "running-8900": 7
+      },
+      "trace_sha256": "c82b8a5a2501a5541ed7803f03a92a349b1e57a6f051903f8079aa511df1a167",
+      "manifest_sha256": "10045053c53266ed6333e68ad3a9f48bf7d955cbb74c97f6c1b7658fb33df8f2"
+    },
+    "second-late-landing-001": {
+      "changed_movies": 111,
+      "advances": 44442,
+      "events": {
+        "running-8900": 5
+      },
+      "trace_sha256": "6818fef8e9213c02e250ae63bbcdd0473b8da7fcc964cdb6a49fc47cc90d44fa",
+      "manifest_sha256": "bd5640a7b45a5f2169a1b6855bed34fd24d5a3f6d0f5e4b709e6e37e66ddcf77"
+    },
+    "second-bypass-001": {
+      "changed_movies": 111,
+      "advances": 44442,
+      "events": {
+        "running-8900": 4
+      },
+      "trace_sha256": "adef30930c81fa2251471fed2ae7728109ac63c04c45b116f410ce62fd7a89b9",
+      "manifest_sha256": "412f1820574ef2c64d8b3df27205cb6b6a1e548063e243e920e7f9f19e3244bd"
+    }
+  },
+  "unchanged_contact": [
+    {
+      "frame": 8717,
+      "frame_counter": 187,
+      "engine": 8,
+      "x": 1957.9375,
+      "y": 173,
+      "speed": 40,
+      "vertical_speed": 4,
+      "enemy_slot_one": {
+        "x": 1966,
+        "y": 184,
+        "id": 0,
+        "state": 0
+      }
+    },
+    {
+      "frame": 8718,
+      "frame_counter": 188,
+      "engine": 11,
+      "x": 1960.4375,
+      "y": 176,
+      "speed": 0,
+      "vertical_speed": -4,
+      "enemy_slot_one": {
+        "x": 1966,
+        "y": 184,
+        "id": 0,
+        "state": 0
+      }
+    }
+  ],
+  "recovered_stomp": {
+    "movie_sha256": "23030f8b6e1a59d9b08215e5211dba8dc9ee829455b5d38fc0f174c0e2cf9e1b",
+    "trace_sha256": "0e09d6dd1e0c46507be104c7c96e86b1f916cd507ea97f5a0b9779dec5562d44",
+    "full_ram_matches": 12,
+    "checkpoints": [
+      {
+        "frame": 8718,
+        "frame_counter": 188,
+        "engine": 8,
+        "x": 1960.4375,
+        "y": 173,
+        "speed": 40,
+        "vertical_speed": -4,
+        "enemy_slot_one": {
+          "x": 1966,
+          "y": 184,
+          "id": 0,
+          "state": 4
+        }
+      },
+      {
+        "frame": 8734,
+        "frame_counter": 204,
+        "engine": 8,
+        "x": 2000.4375,
+        "y": 176,
+        "speed": 40,
+        "vertical_speed": 0,
+        "enemy_slot_one": {
+          "x": 1966,
+          "y": 184,
+          "id": 0,
+          "state": 4
+        }
+      }
+    ]
+  },
+  "longer_route": {
+    "movie_sha256": "e5967eadacc31a537693e686a234adab1034d3b2403fa0e01dc1d6c908811722",
+    "trace_sha256": "4eed8ea08b7833dd89eb6df8c35eb0c0af952daba4ad6ec913f681f52d187608",
+    "full_ram_matches": 11,
+    "checkpoints": [
+      {
+        "frame": 8900,
+        "frame_counter": 114,
+        "engine": 8,
+        "x": 2408.0625,
+        "y": 156,
+        "speed": 39,
+        "vertical_speed": 0,
+        "enemy_slot_one": {
+          "x": 2354,
+          "y": 184,
+          "id": 6,
+          "state": 0
+        }
+      },
+      {
+        "frame": 9050,
+        "frame_counter": 8,
+        "engine": 8,
+        "x": 2430.125,
+        "y": 139,
+        "speed": -1,
+        "vertical_speed": 4,
+        "enemy_slot_one": {
+          "x": 2279,
+          "y": 184,
+          "id": 6,
+          "state": 0
+        }
+      }
+    ]
+  }
+}

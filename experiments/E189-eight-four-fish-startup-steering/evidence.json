@@ -1,0 +1,51 @@
+{
+  "input_sha256": {
+    "movies/reference/happylee-smb-warps-1715M.fm2": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+    "local/experiments/E085/r000-001/trace.csv": "75759d0e0d79149176729c11f512d7e0ccff705213e44e91c06074b28c444c60",
+    "experiments/E108-eight-four-final-acceleration-bound/model.py": "8cbb0a9f067f1f82e8c4c2dbc4a6b5dbdb87eb24cd1c406cb340cb2b44b7bed2",
+    "scripts/try_inputs_v2.py": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a"
+  },
+  "model": {
+    "archived_horizontal_checks": 30,
+    "supported_states": {
+      "16376": 101,
+      "16377": 278,
+      "16378": 498
+    },
+    "transitions": 124818,
+    "peak": 498,
+    "schedules_within_one_pixel": 19
+  },
+  "model_sha256": "024ca4a2b0fa3b0efcf691fa0b073be56971cf062eb1c955e59c328b68c2513b",
+  "native": {
+    "counters": {
+      "episodes": 58,
+      "control_replays": 1,
+      "emulated_frames": 21843,
+      "comparison_frames": 93
+    },
+    "manifest_sha256": "995e738e0eafcaeaf7f746cafec9aec3ff11d2c8278ee9e54a4b0a1e8a4505d1",
+    "matched_cap_profiles": 57,
+    "changed_high_pipe_supports": 35,
+    "earliest_high_pipe": 16422,
+    "highest_transient_lead": 0.4375,
+    "lead_frame": 16380,
+    "lead_trial": "launch-14-hold-34",
+    "furthest_at_cap": 3165.75,
+    "furthest_at_handoff": 3323.25
+  },
+  "selected": {
+    "trial": "launch-02-hold-30",
+    "movie_sha256": "53d74880b72ca69dd5670ff2a6384f1874c5df20d5ee115f710963da894f368d",
+    "fceux_trace_sha256": "1fdeea74d25aae55346d03f92a755590187de080481ba3f646cbfbd411a79c16",
+    "matched_full_ram_samples": 75,
+    "high_pipe_frame": 16422,
+    "positions": {
+      "16376": 3145.5625,
+      "16378": 3148.8125,
+      "16386": 3165.625,
+      "16422": 3255.625,
+      "16449": 3323.125
+    }
+  }
+}

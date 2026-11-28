@@ -1,0 +1,424 @@
+{
+  "scouts": [
+    {
+      "run": "scout-early-0-001",
+      "source": {
+        "commit": "531a4f5f08359ebd4ec116062596a1b31a77006b",
+        "dirty": false
+      },
+      "manifest_sha256": "0fafe367a295ead2e3ae90bdb1b971191e9a0d97cd68151073e8797bef463767",
+      "trace_sha256": "2922d6b6bc4b2e07f343b1d28d16f9d417edc0df2836f024ff9c4d24cfa9785c",
+      "counters": {
+        "episodes": 513,
+        "control_replays": 1,
+        "emulated_frames": 17200,
+        "comparison_frames": 20
+      },
+      "milestones": {
+        "east-side": 512,
+        "held-ground": 512,
+        "live-end": 512
+      }
+    },
+    {
+      "run": "scout-early-1-001",
+      "source": {
+        "commit": "531a4f5f08359ebd4ec116062596a1b31a77006b",
+        "dirty": false
+      },
+      "manifest_sha256": "c21d03b0ebab0824525992aa27638fb26aab1f88fbea574d447624642d40e17a",
+      "trace_sha256": "6767e6cc980ddf353997860e379a481d6d5c845940a5b4e39ff20d938bc48cf4",
+      "counters": {
+        "episodes": 513,
+        "control_replays": 1,
+        "emulated_frames": 17200,
+        "comparison_frames": 20
+      },
+      "milestones": {
+        "east-side": 512,
+        "held-ground": 512,
+        "live-end": 512
+      }
+    },
+    {
+      "run": "scout-later-0-001",
+      "source": {
+        "commit": "531a4f5f08359ebd4ec116062596a1b31a77006b",
+        "dirty": false
+      },
+      "manifest_sha256": "4281008560f00b3a517b1a51407d3e62aa223c389bf4841e96a18ceed3c3efa2",
+      "trace_sha256": "8887b099556ef10b5d82c980076514f8384d2aa18233d251433ec99640d9565b",
+      "counters": {
+        "episodes": 513,
+        "control_replays": 1,
+        "emulated_frames": 16687,
+        "comparison_frames": 19
+      },
+      "milestones": {
+        "east-side": 512,
+        "held-ground": 512,
+        "live-end": 512
+      }
+    },
+    {
+      "run": "scout-later-1-001",
+      "source": {
+        "commit": "531a4f5f08359ebd4ec116062596a1b31a77006b",
+        "dirty": false
+      },
+      "manifest_sha256": "b3e3d6582d8a21f4e342cd76e40eeef9038f11cfd8149820c2bec135f4999c77",
+      "trace_sha256": "15e7e4152de800b5c0a65184b2d186aa4808c4608ad325c6a3e3ff949f61a511",
+      "counters": {
+        "episodes": 513,
+        "control_replays": 1,
+        "emulated_frames": 16687,
+        "comparison_frames": 19
+      },
+      "milestones": {
+        "east-side": 512,
+        "held-ground": 512,
+        "live-end": 512
+      }
+    }
+  ],
+  "model_sha256": "66a658bcee4eed881607c09e31cdced81ac8c4a5cf394d8408d023765ee67350",
+  "model": {
+    "legacy_trace_sha256": "b77ece4c3500d3f48af7b4cd92b82d62639f6198eec359b8500196b2de5199bd",
+    "checked_native_updates": 507,
+    "new_ground_states": 78,
+    "transitions": 220864,
+    "held_states": 21524,
+    "qualified_holds": 0
+  },
+  "continuations": [
+    {
+      "run": "carry-01-001",
+      "source": {
+        "commit": "531a4f5f08359ebd4ec116062596a1b31a77006b",
+        "dirty": true
+      },
+      "manifest_sha256": "99834092fcbdbf128406dbd25e02056ac1f0f74c1fcc6145a8f4160f5d1c40a4",
+      "trace_sha256": "85fb6b67a211d047d68337cafeb87dd71585aa3c76cf7ce4ff193894e9dc560a",
+      "counters": {
+        "episodes": 4,
+        "control_replays": 1,
+        "emulated_frames": 7178,
+        "comparison_frames": 49
+      },
+      "milestones": {
+        "last-hold": 3,
+        "live-end": 3
+      }
+    },
+    {
+      "run": "carry-02-001",
+      "source": {
+        "commit": "531a4f5f08359ebd4ec116062596a1b31a77006b",
+        "dirty": true
+      },
+      "manifest_sha256": "7bdc1b5c6b4a86e7d9cb25d4b594e526f2ea199cab68bafc23f6798e1f06d77b",
+      "trace_sha256": "04bb27c3d3b1af571f1a26181792cc5c3f72a3490e6288bb3c7069556f51ee16",
+      "counters": {
+        "episodes": 4,
+        "control_replays": 1,
+        "emulated_frames": 7174,
+        "comparison_frames": 48
+      },
+      "milestones": {
+        "last-hold": 3,
+        "live-end": 3
+      }
+    },
+    {
+      "run": "carry-03-001",
+      "source": {
+        "commit": "531a4f5f08359ebd4ec116062596a1b31a77006b",
+        "dirty": true
+      },
+      "manifest_sha256": "dcbf8903b0396d70f94b6a1abd8c72284e1538369e0acfc8a21f67561ecd08fa",
+      "trace_sha256": "8e9e0e21bd9871274705310b9b0edf41633222d9333e5902611da1440a253e66",
+      "counters": {
+        "episodes": 4,
+        "control_replays": 1,
+        "emulated_frames": 7174,
+        "comparison_frames": 48
+      },
+      "milestones": {
+        "last-hold": 3,
+        "live-end": 3
+      }
+    },
+    {
+      "run": "carry-04-001",
+      "source": {
+        "commit": "531a4f5f08359ebd4ec116062596a1b31a77006b",
+        "dirty": true
+      },
+      "manifest_sha256": "8f83ae2349cddd00bd284c3369af6441603bd71466188a4bb1720fd7fda2e13f",
+      "trace_sha256": "e07449f59784d246678484a83bd58eab0d968eff2e7a152082babafc2318a766",
+      "counters": {
+        "episodes": 4,
+        "control_replays": 1,
+        "emulated_frames": 7174,
+        "comparison_frames": 48
+      },
+      "milestones": {
+        "last-hold": 3,
+        "live-end": 3
+      }
+    },
+    {
+      "run": "carry-05-001",
+      "source": {
+        "commit": "531a4f5f08359ebd4ec116062596a1b31a77006b",
+        "dirty": true
+      },
+      "manifest_sha256": "a123540b994856db64261ce1dd885291a47588ecd4b2d5af21b4f9ebec507bc2",
+      "trace_sha256": "dfa03f77e772af43d2f80996e9f4253470f52c245f5fdf5416af2e1f3df91d02",
+      "counters": {
+        "episodes": 4,
+        "control_replays": 1,
+        "emulated_frames": 7178,
+        "comparison_frames": 49
+      },
+      "milestones": {
+        "last-hold": 3,
+        "live-end": 3
+      }
+    },
+    {
+      "run": "carry-06-001",
+      "source": {
+        "commit": "531a4f5f08359ebd4ec116062596a1b31a77006b",
+        "dirty": true
+      },
+      "manifest_sha256": "54c9327b8093183f6ee741f711ce4d7ba06eb51da4727394884d329422e58ab1",
+      "trace_sha256": "a4fdbffff11df44830e0517f8b617cff1b9c68b0c17b14f2ed35bbc760d58656",
+      "counters": {
+        "episodes": 4,
+        "control_replays": 1,
+        "emulated_frames": 7178,
+        "comparison_frames": 49
+      },
+      "milestones": {
+        "last-hold": 3,
+        "live-end": 3
+      }
+    },
+    {
+      "run": "carry-07-001",
+      "source": {
+        "commit": "531a4f5f08359ebd4ec116062596a1b31a77006b",
+        "dirty": true
+      },
+      "manifest_sha256": "0ebe6c15a9c2fafb786a84163f835c05fbb00fa7f973a706446c7e95de1e6532",
+      "trace_sha256": "048f6b392a39795d630f5f36b0aec200712d32e9508b898e205817f8ad9973d5",
+      "counters": {
+        "episodes": 4,
+        "control_replays": 1,
+        "emulated_frames": 7178,
+        "comparison_frames": 49
+      },
+      "milestones": {
+        "last-hold": 3,
+        "live-end": 3
+      }
+    },
+    {
+      "run": "carry-08-001",
+      "source": {
+        "commit": "531a4f5f08359ebd4ec116062596a1b31a77006b",
+        "dirty": true
+      },
+      "manifest_sha256": "f78d89b3bd5ed2b4c6669f15625a89ad0b7c896e1864b0381df9301f521d11dd",
+      "trace_sha256": "4dc82e3f64975cd7bc272933261b660dd75a6664477d2ca9bd78d1c7e451fdf9",
+      "counters": {
+        "episodes": 4,
+        "control_replays": 1,
+        "emulated_frames": 7178,
+        "comparison_frames": 49
+      },
+      "milestones": {
+        "last-hold": 3,
+        "live-end": 3
+      }
+    }
+  ],
+  "matched_predicted_holds": 24,
+  "position_qualified": 18,
+  "jointly_qualified": 0,
+  "best_x": {
+    "frame": 6982,
+    "x": 917.5,
+    "y": 113,
+    "camera": 788,
+    "separation": 129,
+    "raw_speed": 40,
+    "force": 132,
+    "side_timer": 0
+  },
+  "replays": {
+    "hold": {
+      "movie": "candidates/matched-camera-hold.fm2",
+      "sha256": "7c6cbc598cc35d530b8ba07cdd32000cc014d2ba4e444b04cf9959b14c3b96cb",
+      "batch": "carry-01-001",
+      "episode": "bridge-6944",
+      "validation_sha256": "d9aaad54dac723e29f93144e5a72664bd1e7e0e45f8347b55b0a285aaaa00d91",
+      "trace_sha256": "ad1b075579fa6f00128c5c06e4f0c4e3722f4f1c08de4763a81ba3cbf3c7dd6e",
+      "matching_full_ram_frames": 62,
+      "checkpoints": [
+        {
+          "frame": 6921,
+          "x": 799.0,
+          "y": 66,
+          "camera": 681,
+          "separation": 118,
+          "raw_speed": 0,
+          "force": 44,
+          "side_timer": 16
+        },
+        {
+          "frame": 6922,
+          "x": 800.0,
+          "y": 70,
+          "camera": 681,
+          "separation": 119,
+          "raw_speed": 0,
+          "force": 252,
+          "side_timer": 16
+        },
+        {
+          "frame": 6923,
+          "x": 800.0625,
+          "y": 74,
+          "camera": 681,
+          "separation": 119,
+          "raw_speed": 1,
+          "force": 204,
+          "side_timer": 15
+        },
+        {
+          "frame": 6933,
+          "x": 806.5,
+          "y": 112,
+          "camera": 681,
+          "separation": 125,
+          "raw_speed": 18,
+          "force": 12,
+          "side_timer": 5
+        },
+        {
+          "frame": 6936,
+          "x": 810.375,
+          "y": 112,
+          "camera": 681,
+          "separation": 129,
+          "raw_speed": 22,
+          "force": 236,
+          "side_timer": 2
+        },
+        {
+          "frame": 6937,
+          "x": 811.875,
+          "y": 112,
+          "camera": 681,
+          "separation": 130,
+          "raw_speed": 24,
+          "force": 140,
+          "side_timer": 1
+        },
+        {
+          "frame": 6982,
+          "x": 916.0,
+          "y": 112,
+          "camera": 786,
+          "separation": 130,
+          "raw_speed": 40,
+          "force": 160,
+          "side_timer": 0
+        }
+      ]
+    },
+    "restart": {
+      "movie": "candidates/earlier-airborne-restart.fm2",
+      "sha256": "a274ab15daf613bdf21ef7cc036f8158d14254c94ef93184389f7d3e4907c29b",
+      "batch": "carry-05-001",
+      "episode": "bridge-6944",
+      "validation_sha256": "12fe0555c17002e2ed436ce448c2e8d0fe79290b865abc4a11ec2025d7a53ce7",
+      "trace_sha256": "57520516f6eea00b0ae8a76c3630c0d1404edfd827942e5f31583d848ff89c19",
+      "matching_full_ram_frames": 62,
+      "checkpoints": [
+        {
+          "frame": 6921,
+          "x": 799.0,
+          "y": 66,
+          "camera": 681,
+          "separation": 118,
+          "raw_speed": 0,
+          "force": 252,
+          "side_timer": 16
+        },
+        {
+          "frame": 6922,
+          "x": 799.0625,
+          "y": 70,
+          "camera": 681,
+          "separation": 118,
+          "raw_speed": 1,
+          "force": 204,
+          "side_timer": 15
+        },
+        {
+          "frame": 6923,
+          "x": 799.25,
+          "y": 74,
+          "camera": 681,
+          "separation": 118,
+          "raw_speed": 3,
+          "force": 108,
+          "side_timer": 14
+        },
+        {
+          "frame": 6933,
+          "x": 806.6875,
+          "y": 112,
+          "camera": 681,
+          "separation": 125,
+          "raw_speed": 19,
+          "force": 172,
+          "side_timer": 4
+        },
+        {
+          "frame": 6936,
+          "x": 810.875,
+          "y": 112,
+          "camera": 681,
+          "separation": 129,
+          "raw_speed": 24,
+          "force": 140,
+          "side_timer": 1
+        },
+        {
+          "frame": 6937,
+          "x": 812.4375,
+          "y": 112,
+          "camera": 683,
+          "separation": 129,
+          "raw_speed": 25,
+          "force": 112,
+          "side_timer": 0
+        },
+        {
+          "frame": 6982,
+          "x": 917.5,
+          "y": 113,
+          "camera": 788,
+          "separation": 129,
+          "raw_speed": 40,
+          "force": 132,
+          "side_timer": 0
+        }
+      ]
+    }
+  }
+}
