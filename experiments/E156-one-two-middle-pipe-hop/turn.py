@@ -32,8 +32,8 @@ def edits(pads, branch):
         start += length
 
 
-def event(name, when):
-    return dict(id=name, kind="diagnostic", start_frame=3709, end_frame=END, when={**ROOM, **when})
+def event(name, first, when):
+    return dict(id=name, kind="diagnostic", start_frame=first, end_frame=END, when={**ROOM, **when})
 
 
 def config(branch, start):
@@ -47,8 +47,9 @@ def config(branch, start):
     warp = {"0x06d6": 4, "0x071a": 11, "0x071c": 0}
     running_return = {**warp, "0x001d": 0, "0x00ce": 128, "0x0057": {"min": 216, "max": 255},
                       "0x0086": {"min": 92, "max": 124}}
-    events = [event("warp4", warp), event("west-support", running_return),
-              event("west-running", {**running_return, "0x0057": {"min": 216, "max": 232}})]
+    first = max(3709, branch + 1)
+    events = [event("warp4", first, warp), event("west-support", first, running_return),
+              event("west-running", first, {**running_return, "0x0057": {"min": 216, "max": 232}})]
     return dict(schema_version=2, branch_frame=branch, end_frame=END, trials=trials, milestones=events,
                 references={}, continuations=[],
                 trace_windows=[dict(start_frame=branch, end_frame=END)],
