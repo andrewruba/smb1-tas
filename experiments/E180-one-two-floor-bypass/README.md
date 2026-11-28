@@ -58,6 +58,9 @@ that make the first pipe support, 24 do so on 3154, two updates before
 R000. Eleven reach grounded running X2030 on 3311, one update ahead.
 The best 3325 position is X2065.1875, 2.25 pixels ahead of R000, in both
 a grounded state with camera X1953 and an airborne state with camera X1855.
+Pinned FCEUX confirms the three earlier landmarks in the
+[grounded route](candidates/floor-bypass.fm2), including X1637.6875/Y128
+at raw speed40 on 3154.
 
 ## Follow-up: carry the floor lead through the warp approach
 
@@ -104,6 +107,8 @@ camera is at X2498 against R000's X2501 on that update. Ten variants with
 this same grounded seed and A pattern survive to the wall. Sliding the
 whole inherited wall pattern still puts them west of the narrow footing
 where R000 jumps through. None crosses X2688 or activates the warp.
+Pinned FCEUX reproduces the [earlier exit support](candidates/early-exit-support.fm2)
+and subsequent ejection during the inherited wall sequence.
 
 ## Follow-up: separate the two wall-approach jumps
 
@@ -143,3 +148,30 @@ python3 scripts/try_inputs_v2.py \
 
 A qualifying replay uses its exported movie with `wall-restore.json`
 instead of `wall.json` and a fresh output directory.
+
+## Contact repair result and verification
+
+Sixteen of the 504 changed histories ground at Y64 on 3578. The retained
+[wall-footing route](candidates/wall-footing.fm2) reaches X2675.1875 on that
+update, 6.125 pixels west of R000's X2681.3125. No variant crosses X2688,
+activates warp control 4, or reaches the correct pipe or playable split by
+4010. The candidate restoration run had no qualifying movie.
+
+The five native batches cover 923 distinct changed histories and 434,240
+frame updates including controls. Three original-start replays in pinned
+FCEUX 2.8.0 match all 127 compared 2 KiB RAM snapshots. The wall-footing
+replay continues through 4010 and reproduces the failed carry. The
+[evidence bundle](evidence.json) provides the input, emulator and trace
+hashes, run counts, and measured checkpoints. Reproduce each replay using
+`experiments/E105-eight-four-nearer-fish/verify.py` with the movie and frame
+window below. Set `QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy` and use
+a fresh `--out` directory under `local/experiments/E180/`.
+
+| Movie under `candidates/` | `--start` | `--end` |
+| --- | ---: | ---: |
+| `floor-bypass.fm2` | 3108 | 3325 |
+| `early-exit-support.fm2` | 3545 | 3595 |
+| `wall-footing.fm2` | 3546 | 4010 |
+
+The lower route carries 2.25 pixels into the exit approach and reaches
+its support two frames early. The tested wall contacts lose that lead.
