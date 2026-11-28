@@ -102,3 +102,36 @@ or surviving lead for a separate source-entry test. The
 two batch ceilings are 17,756 and 19,797 emulator
 advances respectively, including their direct and
 restoration comparisons.
+
+## Verified result
+
+The late-contact batches complete 228 airborne and 280
+tall-pipe departure trials. Twelve first-grid schedules
+deduplicate. The best live 47/0 approach is
+X1330.25/Y152 at raw 24 with 112 pixels of separation
+on 7152. The camera is already 1218. No tested contact
+adds the required separation to a usable approach.
+
+Pinned FCEUX verifies the [full-speed crossing](candidates/full-speed-crossing.fm2)
+from power-on. It is grounded on the near pipe at
+X1180.5/Y128 on 7069 and clears the east brick edge at
+X1310.5/Y112 on 7121 with raw 40. The latter is 21
+updates before the verified wider E122 approach reaches
+integer X1310. It still carries separation 112, and
+its later inherited suffix loads the other pipe
+destination. All 43 overlapping full-RAM samples
+match native playback. The crossing remains a useful
+fast starting pose for a different source-lip contact.
+
+All five runs total 870 changed histories and five
+restoration checks. No earlier source-pipe entry,
+8-1 timing or displayed finish was established.
+See the [compact evidence](evidence.json).
+
+```sh
+python3 experiments/E136-four-two-fast-pipe-crossing/brick.py air
+python3 experiments/E136-four-two-fast-pipe-crossing/brick.py roof
+cp experiments/E136-four-two-fast-pipe-crossing/candidates/full-speed-crossing.fm2 local/experiments/E136/fast.fm2
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy python3 experiments/E105-eight-four-nearer-fish/verify.py --movie local/experiments/E136/fast.fm2 --out local/experiments/E136/fceux-fast-001 --start 7038 --end 7132
+python3 experiments/E136-four-two-fast-pipe-crossing/catalog.py
+```

@@ -1,0 +1,144 @@
+{
+  "parent_sha256": "f3f6c1d6afbf1dcf2f3d26a758bab75f4c371ccfb1ae241f8bd479731f1f3552",
+  "near": {
+    "manifest_sha256": "2c165cc7417b1960a1d1d9612fb7b397c827753f10d4cf6412028059e4e73e77",
+    "counters": {
+      "episodes": 171,
+      "control_replays": 1,
+      "emulated_frames": 14778,
+      "comparison_frames": 45
+    },
+    "milestones": {
+      "clear-first-pipe/7071": 66,
+      "pipe-top/7069": 4,
+      "running-pipe-top/7069": 4
+    }
+  },
+  "tall": {
+    "right": {
+      "manifest_sha256": "fa36e348f18465bd4528ce43e47950a830e037b1292c35cb03fce15b3befd034",
+      "counters": {
+        "episodes": 97,
+        "control_replays": 1,
+        "emulated_frames": 13243,
+        "comparison_frames": 63
+      },
+      "milestones": {
+        "far-brick-support/7120": 3,
+        "high-pipe-support/7094": 9,
+        "high-pipe-support/7096": 3,
+        "high-pipe-support/7107": 3,
+        "running-past-brick/7121": 15
+      }
+    },
+    "left": {
+      "manifest_sha256": "05f944068d91e166672e22998d55a99fd9e4fcfc737ca960730b7d0084a725df",
+      "counters": {
+        "episodes": 97,
+        "control_replays": 1,
+        "emulated_frames": 13243,
+        "comparison_frames": 63
+      },
+      "milestones": {
+        "far-brick-support/7120": 3,
+        "high-pipe-support/7094": 9,
+        "high-pipe-support/7096": 3,
+        "high-pipe-support/7107": 3,
+        "running-past-brick/7121": 15
+      }
+    }
+  },
+  "bricks": {
+    "air": {
+      "manifest_sha256": "aab0adc80f279f12c66318287b9aa3e8dd6338fd69442a453740f63a3b77139c",
+      "counters": {
+        "episodes": 229,
+        "control_replays": 1,
+        "emulated_frames": 17228,
+        "comparison_frames": 44
+      },
+      "milestones": {
+        "source-approach/7152": 8
+      },
+      "best_approach": {
+        "episode": "l7110-n1-r7129-b0",
+        "x": 1320.6875,
+        "y": 156,
+        "state": 2,
+        "raw_speed": 16,
+        "camera": 1208,
+        "separation": 112,
+        "pointer": 47,
+        "entrance": 0
+      },
+      "qualifying": 0
+    },
+    "roof": {
+      "manifest_sha256": "d14eca144ed4d9daa9659c35c9895ca9f1b6ec6ccbb2e8f31e461caa34843b42",
+      "counters": {
+        "episodes": 281,
+        "control_replays": 1,
+        "emulated_frames": 19797,
+        "comparison_frames": 45
+      },
+      "milestones": {
+        "source-approach/7152": 116
+      },
+      "best_approach": {
+        "episode": "d0-n1-r7127",
+        "x": 1330.25,
+        "y": 152,
+        "state": 2,
+        "raw_speed": 24,
+        "camera": 1218,
+        "separation": 112,
+        "pointer": 47,
+        "entrance": 0
+      },
+      "qualifying": 0
+    }
+  },
+  "replay": {
+    "hashes": {
+      "movie": "2a198f79dfcbeb2dd565a542e30e12834516e1219d3a66c9615ce5c236e4bfbf",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+      "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+    },
+    "trace_sha256": "ae899c4c411ed78b72e2e15289281b4ddfc104ccac67c1321d45d6d38766adec",
+    "matched_full_ram_observations": 43,
+    "checkpoints": {
+      "7069": {
+        "x": 1180.5,
+        "y": 128,
+        "state": 0,
+        "raw_speed": 40,
+        "camera": 1068,
+        "separation": 112,
+        "pointer": 47,
+        "entrance": 0
+      },
+      "7121": {
+        "x": 1310.5,
+        "y": 112,
+        "state": 1,
+        "raw_speed": 40,
+        "camera": 1198,
+        "separation": 112,
+        "pointer": 47,
+        "entrance": 0
+      },
+      "7132": {
+        "x": 1330.0,
+        "y": 144,
+        "state": 2,
+        "raw_speed": 0,
+        "camera": 1221,
+        "separation": 109,
+        "pointer": 66,
+        "entrance": 8
+      }
+    }
+  }
+}
