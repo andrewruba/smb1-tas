@@ -42,3 +42,45 @@ separately defined roof-edge comparison.
 python3 experiments/E162-four-two-roof-landing-phase/scout.py --check
 python3 experiments/E162-four-two-roof-landing-phase/scout.py
 ```
+
+## Compose the new fraction with measured departures
+
+All 60 changed scouts meet the stock X and warp
+activation on 7596 and reach X942.0625/Y32/raw 40 on
+7620. The distinct fractions from the changed routes
+are 0, 48, 112, 136, 144, 192, 200, 216, 240 and 248.
+The selected one-update jump on 7542 lands at
+X787.0625/Y32 on 7558 with fraction zero.
+
+Keep that exact movie through 7558. Until 7620 use
+Right+B or B alone on each update, retaining only
+motion that stays at raw 40. Keep one path per exact
+horizontal state. Match those states to the E132
+records on 7620 and carry their original masks to the
+first roof run-off. E132 keeps the same X on 7620,
+the same vertical force down and the same active warp.
+The only modeled change during the subsequent turn is
+the retained vertical position fraction.
+
+From each matched run-off, reuse E145's source
+movement and all four horizontal masks before Y56.
+Use Left below Y56 and stop on landing or 7662. Score
+the actual contact envelope and the X812.9375 mouth
+deadline under the two-unit acceleration allowance.
+Both new low fractions, 0 and 48, have the same
+collision bands in this fall and the same Y128 landing
+update. The calculation checks these bands against the
+loaded right-side roof and pipe. Use zero as the
+actual representative, with at most 12 million movement
+advances and one million retained states per update.
+Replay up to 20 distinct leaders from their exact
+controller histories, including a clean and a contact
+branch if both exist. Native playback must prove the
+composed 7620 state and modeled support. A qualifying
+return still needs a separately measured Down entry,
+8-1 control and full-run verification.
+
+```sh
+python3 experiments/E162-four-two-roof-landing-phase/turn.py screen
+python3 experiments/E162-four-two-roof-landing-phase/turn.py replay
+```
