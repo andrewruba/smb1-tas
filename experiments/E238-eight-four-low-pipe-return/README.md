@@ -62,3 +62,34 @@ Keep unselected movies and traces under `local/experiments/E238/`.
 python3 -B experiments/E238-eight-four-low-pipe-return/low_pipe.py check
 python3 -B experiments/E238-eight-four-low-pipe-return/low_pipe.py play
 ```
+
+## Wait for the plant to retract
+
+The first screen completed all 64 changed histories with the restored
+comparison. None latched the low pipe. Fifty-six were already injured
+by 15559. A three-update A hold from 15538 lands at X812.5625/Y144 on
+15552 and hits the X824 plant on the next update at X815/Y144. A
+separate survivor, `j15536-h1-neutral`, stops at X802.0625/Y176 and
+zero speed on 15563. Use its exact early inputs as the waiting seed.
+
+The source gives the plant bottom Y176 and upper limit Y152. It moves
+one vertical pixel every other game update when active. The retained
+seed sees its first descending pixel on 15566. At that pace the plant
+reaches Y176 on 15612. Once down, `ChkPlayerNearPipe` prevents it from
+rising within 32 integer X pixels. Allow two more updates at the
+observed branch position. Measure the actual buried pose on replay.
+
+Use the saved short-jump input through 15563, then neutral through
+15613. From 15614 hold Right+B and start A after 0, 4, 8, 12, 16, 20,
+or 24 updates. Hold A for 8, 12, 16, 20 or 24 updates. At each of
+three phases, replace the direction with effective Down on every third
+update from 15635, 15636 or 15637 through 15692, preserving the chosen
+A hold. Restore the inherited suffix on 15696. The 105 changed
+histories and both baseline comparisons run through 15922 with at most
+58,000 native advances. Independently replay the actual low pipe that
+scrolls farthest, or the earliest correct room-two arrival if one occurs.
+
+```sh
+python3 -B experiments/E238-eight-four-low-pipe-return/low_pipe.py check --wait
+python3 -B experiments/E238-eight-four-low-pipe-return/low_pipe.py play --wait
+```

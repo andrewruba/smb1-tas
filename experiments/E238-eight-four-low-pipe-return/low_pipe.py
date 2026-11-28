@@ -106,7 +106,7 @@ def references():
                 descent_camera_shortfall=checked[1]["camera"] - descent_camera)
 
 
-def config():
+def early_trials():
     trials = [dict(id="stock-repeat", edits=[])]
     for launch, hold, pad in product(range(15536, 15544), (1, 3, 5, 7), (".......A", "R.....BA")):
         edits = []
@@ -117,8 +117,31 @@ def config():
                 edits.append(dict(frame=start, length=end - start, buttons=mask))
         trials.append(dict(id=f"j{launch}-h{hold}-{'rb' if pad[0] == 'R' else 'neutral'}", edits=edits))
     assert len(trials) == 65
+    return trials
+
+
+def wait_trials():
+    trials = [dict(id="stock-repeat", edits=[])]
+    seed = next(trial["edits"] for trial in early_trials() if trial["id"] == "j15536-h1-neutral")
+    for delay, hold, phase in product(range(0, 25, 4), (8, 12, 16, 20, 24), range(3)):
+        launch = 15614 + delay
+        controls = dict.fromkeys(range(15614, 15696), RB)
+        controls.update(dict.fromkeys(range(launch, launch + hold), "R.....BA"))
+        for frame in range(15635 + phase, 15693, 3):
+            controls[frame] = "..D....A" if launch <= frame < launch + hold else DOWN
+        edits = [*seed, dict(frame=15564, length=15614 - 15564, buttons=NEUTRAL)]
+        edits.extend(dict(frame=frame, length=1, buttons=mask) for frame, mask in controls.items())
+        trials.append(dict(id=f"wait-d{delay}-a{hold}-p{phase}", edits=edits))
+    assert len(trials) == 106
+    return trials
+
+
+def config(wait=False):
+    trials = wait_trials() if wait else early_trials()
+    low_start, low_end = (15635, 15693) if wait else (15554, 15559)
+    trace_start, trace_end = (15608, 15741) if wait else (15551, 15610)
     milestones = [
-        dict(id="low-pipe", kind="diagnostic", start_frame=15554, end_frame=15559,
+        dict(id="low-pipe", kind="diagnostic", start_frame=low_start, end_frame=low_end,
              when={**ROOM, "0x000e": 3, "0x006d": 3, "0x0086": {"min": 52, "max": 60}, "0x00ce": 144},
              previous={"0x000e": 8}),
         dict(id="room-one-reload", kind="diagnostic", start_frame=15690, end_frame=END,
@@ -129,25 +152,27 @@ def config():
              previous={"0x000e": 7}),
     ]
     return dict(schema_version=2, branch_frame=BRANCH, end_frame=END, trials=trials, milestones=milestones,
-                continuations=[], references={}, trace_windows=[dict(start_frame=15551, end_frame=15610)],
-                limits=dict(max_episodes=66, max_emulated_frames=42_000))
+                continuations=[], references={}, trace_windows=[dict(start_frame=trace_start, end_frame=trace_end)],
+                limits=dict(max_episodes=107 if wait else 66, max_emulated_frames=58_000 if wait else 42_000))
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", choices=("check", "play"))
+    parser.add_argument("--wait", action="store_true")
     args = parser.parse_args()
     source = references()
-    job = config()
+    job = config(args.wait)
     checked = validate_config(job, h.read_movie(MOVIE)[3])
     print(json.dumps(dict(source=source, bounds=checked["bounds"]), indent=2), flush=True)
     if args.action == "play":
         OUT.mkdir(parents=True, exist_ok=True)
-        path = OUT / "config.json"
+        path = OUT / ("wait-config.json" if args.wait else "config.json")
+        output = OUT / ("wait-001" if args.wait else "run-001")
         with path.open("x") as stream:
             json.dump(job, stream, indent=2)
         subprocess.run([sys.executable, str(ROOT / "scripts/try_inputs_v2.py"), "--movie", str(MOVIE),
-                        "--config", str(path), "--out", str(OUT / "run-001"), "--timeout", "150"],
+                        "--config", str(path), "--out", str(output), "--timeout", "150"],
                        cwd=ROOT, check=True)
 
 
