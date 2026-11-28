@@ -77,3 +77,32 @@ running pose by 6923.
 ```sh
 python3 experiments/E130-four-two-shelf-descent/scout.py --early
 ```
+
+## Lower approach and second-strip contact
+
+The earlier descent screen has 21 changed running-floor arrivals.
+The [fast descent](candidates/fast-descent.fm2) holds A on 6886–6890
+and Right+B otherwise. On 6903 it is X765.5625/Y105 with
+downward speed 4. It clears the X800 side before grounding at
+X810.5625/Y176 with raw 40 on 6921. On 6923 it reaches X815.5625
+at raw 40, 1.125 pixels ahead of the strongest E128 lower pose.
+The E128 camera separation remains 112 on this lower segment.
+
+Try a fresh jump from this exact original-start movie on
+6922–6925 with A held 10–13 updates. Use Right+B, independently
+vary zero to 16 B-only updates starting two updates after the
+jump and optionally replace the direction on relative update
+0, 2, 4, 6 or 8 with Left. When it fits, independently try
+Left+B on the update before launch to face left. Preserve A
+when replacing horizontal input. The four batches contain at
+most 2,856 changed histories before removing duplicates.
+Observe first side or foot stop and any top landing through
+6951. A low, sufficiently deep contact qualifies for a
+separately defined inward-correction recovery. The original
+camera separation remains a measured outcome.
+
+```sh
+for launch in 6922 6923 6924 6925; do
+  python3 experiments/E130-four-two-shelf-descent/edge.py "$launch"
+done
+```
