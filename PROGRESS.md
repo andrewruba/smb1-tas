@@ -269,6 +269,7 @@ R000 is the published reference. Later entries are locally verified project best
 | [E259: Change the right-facing descent height into the 1-1 flag base](experiments/E259-one-one-higher-right-facing-descents/README.md) | no_gain | R000 | The four higher descents yield no direct grab across 3,072 native-verified and 5,104 additional modeled approaches. Pinned FCEUX confirms an ordinary Y160 flag attachment and playable 1-2 on 2507, one interval later than R000. |
 | [E260: Move Down one frame earlier in two archived 4-2 source entries](experiments/E260-four-two-remake-early-down/README.md) | no_gain | R000 | Both pinned early-Down replays latch on 7160 with destination 47/0, then saved scrolling advances the camera and the destination changes to 66/8 on 7162. Both unchanged controls retain 47/0 and reach intended room control on 7236. |
 | [E261: Compare crouched and standing contacts in 1-2 and 4-2](experiments/E261-two-underground-crouch-contacts/README.md) | planned | R000 | Measure whether switching collision probes lets powered Mario preserve horizontal movement through two underground passages. |
+| [E262: Preserve positive speed on two underground wall landings](experiments/E262-underground-positive-landing/README.md) | planned | R000 | Compare the same one-frame Right+B landing input on verified 1-2 and 4-2 clip positions. |
 
 See [the workflow](docs/WORKFLOW.md) for experiment setup, promotion, and commit conventions.
 Regenerate with `python3 scripts/update_progress.py`; verify with `python3 scripts/update_progress.py --check`.
