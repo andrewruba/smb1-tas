@@ -74,3 +74,46 @@ It needs the preceding subpixel setup to attach.
 The common branch moves to 6752. With this single extra
 history and the same two controls, the total ceiling is
 65,993 native advances through 6843.
+
+## Early-launch result and head-clearance constraint
+
+The 649 changed histories and restoration check complete.
+None reaches the defined lower or upper clip floor. In the
+exact 6771 and 6772 schedules, horizontal X initially
+matches the prediction but the jump turns downward early.
+The earlier rising head samples the X448–463 brick at
+Y144–159. Small Mario's head uses X+8/Y+18. At the
+first relevant Y140 update integer X must be at least
+456 to avoid this brick on an ordinary eastward pass.
+
+The fastest measured starting X through 6771 is 435.5625.
+Even eight immediate full-speed updates only reach
+455.5625 on 6779. E121's verified faster opening is already
+on this cap line from 6636. A departure on 6772 or earlier
+needs another interaction or a different vertical profile
+to change the head sample. The projected early corner
+heights did not include this observed contact.
+
+## Screen all early directions on the verified 6773 height
+
+Use the verified wider E122 movie through 6772, at
+X438.0625/Y176 with positive raw speed 40 and facing
+left. Use its eleven-update A profile and observed
+vertical coordinates through 6789. For each update
+enumerate Left, Right, and neutral. In this positive
+airborne region Left+Right gives Right precedence as
+long as the prior right side is clear. Hold B and check
+all possible starting force bytes as a source relaxation.
+The arithmetic never changes emulator state.
+
+Reject a head collision, solid foot contact or right-side
+speed reset before the first descending clip foot on 6789.
+The loaded block buffer and exact probe adders set these
+conditions. Compare all positions, speed, and force
+against the real wider parent first. Score pre-contact
+X and stored force at the first foot on 6789. Evaluate at
+most 500,000 states per layer and 15 million transitions.
+An improved pre-contact X earns a finite controller
+replay only when its starting force is attained by an
+observed input prefix. This bounds the fixed-date,
+fixed-height approach and its early footprint.
