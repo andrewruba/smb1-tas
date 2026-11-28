@@ -69,3 +69,49 @@ direct and restored controls. Retain only new observed states through
 the same contact and timing checks. Apply the existing per-height
 limits and raise the combined model cap across all four approaches
 to 96 million movements.
+
+## Verified outcomes
+
+Both 64-history scouts complete with restored controls. On 1278 all
+128 changed histories match their projected X3149.0625, raw speed 40,
+left facing, force and height. There are 32 exact poses in each of
+Y149, Y150, Y151 and Y152, with zero duplicate poses in the checked
+E164 and E248 coverage. For each of the four launches, 25 phase choices
+reach the deeper 1282 sample after three Left inputs, while seven
+land on the Y160 base on 1281.
+
+| Scout arm | Observed 1278 bands | Modeled moves | Direct grab classes |
+| --- | --- | ---: | ---: |
+| First two launches | Y151 and Y152 | 1,096,898 | 5 |
+| Added launches | Y149 and Y150 | 972,472 | 10 |
+
+All four height searches complete in 2,069,370 moves. The Y149,
+Y150 and Y151 arms each yield five direct classes at Y164. Every
+class retains leftward movement at the grab. Y152 yields no
+direct class in the modeled window. Three distinct histories run
+through the native timing comparison.
+
+The [Y151 witness](candidates/early-stair-contact.fm2) omits Right
+on the first four prepared coasting updates. The [Y149 witness](candidates/neighbor-stair-contact.fm2)
+uses the earlier four coasts on 1213–1216 and no additional coasts
+on 1240. Both grab at X3161.125/Y164 on 1288 with leftward movement,
+reach the castle on 1415, and write the timer on 1818.
+Pinned FCEUX from power-on matches 17 full-RAM native samples in
+each replay. Both start playable 1-2 on 2486.
+
+Their measured X3265.4375 on 1413 is 1.5625 pixels short of the
+earlier castle probe. E235 remains closer at X3266.75. The selected
+replays end on 2520. [Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+python3 -B experiments/E256-one-one-early-stair-phases/phases.py check
+python3 -B experiments/E256-one-one-early-stair-phases/phases.py scout
+python3 -B experiments/E256-one-one-early-stair-phases/phases.py scout-neighbor
+python3 -B experiments/E256-one-one-early-stair-phases/phases.py model
+python3 -B experiments/E256-one-one-early-stair-phases/phases.py replay
+python3 -B experiments/E256-one-one-early-stair-phases/phases.py replay-neighbor
+python3 -B experiments/E256-one-one-early-stair-phases/phases.py select
+python3 -B experiments/E256-one-one-early-stair-phases/phases.py verify
+python3 -B experiments/E256-one-one-early-stair-phases/phases.py report \
+  | diff -u experiments/E256-one-one-early-stair-phases/evidence.json -
+```

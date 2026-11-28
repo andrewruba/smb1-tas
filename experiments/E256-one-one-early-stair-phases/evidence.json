@@ -1,0 +1,367 @@
+{
+  "parent_sha256": "3baf33bbd2b9119d2e8c024c133a7054df3ac6eaa7c5808590448a808fd3cf59",
+  "parent_trace_sha256": "228ade95418842b4b49be0ab2b4ffc4f02d05c6700cdf3b834bbdab1534a679a",
+  "compared_archives_sha256": {
+    "local/experiments/E164/scout-stock-001/milestones.csv": "6a64be2d97bc894d1ee99710e5f2b9b39b859d8dfd8d60eff5f52b05b48d3dc8",
+    "local/experiments/E164/scout-lead-001/milestones.csv": "3e436214aad604053c34e5b51cddc8ede7938cf2cb32065a8ea1deaee0c18784",
+    "local/experiments/E248/scout-001/milestones.csv": "f21f1e133ecd9a2c63dc606caf81edfa355630050fddf0aedea8ab9cf03fe714"
+  },
+  "model_inputs_sha256": {
+    "experiments/E127-one-one-flag-contact-model/screen.py": "d8280cce22d5fdcee47b55eb4849e053880d568e6397956a768d97fd4d0ec539",
+    "experiments/E167-one-one-early-stair-input-screen/screen_contact.py": "cf7aeea8d0e726a44e2c483b7517cddbf679faab0b9c264a94a26aa16822ca8f",
+    "experiments/E235-one-one-remaining-flag-roots/ground.py": "e765d1ab9c86db21b0e0c92cdb0d885553477f3ea297516822a94a0a57c8ca82",
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137"
+  },
+  "scouts": {
+    "scout": {
+      "changed_histories": 64,
+      "matched_projected_approaches": 64,
+      "old_overlaps": 0,
+      "checkpoints": {
+        "a": {
+          "1278": {
+            "x": 3149.0625,
+            "y": 151,
+            "raw_speed": 40,
+            "cache": 40,
+            "force": 168,
+            "facing": 2,
+            "moving": 1,
+            "y_fraction": 48,
+            "y_speed": 4,
+            "collision": 255
+          },
+          "1281": {
+            "x": 3155.9375,
+            "y": 163,
+            "raw_speed": 35,
+            "cache": 35,
+            "force": 80,
+            "facing": 2,
+            "moving": 1,
+            "y_fraction": 48,
+            "y_speed": 4,
+            "collision": 255
+          },
+          "1282": {
+            "x": 3157.125,
+            "y": 167,
+            "raw_speed": 0,
+            "cache": 35,
+            "force": 80,
+            "facing": 2,
+            "moving": 1,
+            "y_fraction": 48,
+            "y_speed": 4,
+            "collision": 254
+          }
+        },
+        "b": {
+          "1278": {
+            "x": 3149.0625,
+            "y": 152,
+            "raw_speed": 40,
+            "cache": 40,
+            "force": 196,
+            "facing": 2,
+            "moving": 1,
+            "y_fraction": 192,
+            "y_speed": 4,
+            "collision": 255
+          },
+          "1281": {
+            "x": 3155.9375,
+            "y": 164,
+            "raw_speed": 35,
+            "cache": 35,
+            "force": 108,
+            "facing": 2,
+            "moving": 1,
+            "y_fraction": 192,
+            "y_speed": 4,
+            "collision": 255
+          },
+          "1282": {
+            "x": 3157.125,
+            "y": 168,
+            "raw_speed": 0,
+            "cache": 35,
+            "force": 108,
+            "facing": 2,
+            "moving": 1,
+            "y_fraction": 192,
+            "y_speed": 4,
+            "collision": 254
+          }
+        }
+      },
+      "restored_controls": 1,
+      "milestones_sha256": "331ec63333addfcd65c0608f486849c48eb9cb8202cb1e8c36989842b64173e9"
+    },
+    "scout-neighbor": {
+      "changed_histories": 64,
+      "matched_projected_approaches": 64,
+      "old_overlaps": 0,
+      "checkpoints": {
+        "c": {
+          "1278": {
+            "x": 3149.0625,
+            "y": 150,
+            "raw_speed": 40,
+            "cache": 40,
+            "force": 8,
+            "facing": 2,
+            "moving": 1,
+            "y_fraction": 216,
+            "y_speed": 4,
+            "collision": 255
+          },
+          "1281": {
+            "x": 3155.8125,
+            "y": 162,
+            "raw_speed": 34,
+            "cache": 34,
+            "force": 176,
+            "facing": 2,
+            "moving": 1,
+            "y_fraction": 216,
+            "y_speed": 4,
+            "collision": 255
+          },
+          "1282": {
+            "x": 3156.9375,
+            "y": 166,
+            "raw_speed": 0,
+            "cache": 34,
+            "force": 176,
+            "facing": 2,
+            "moving": 1,
+            "y_fraction": 216,
+            "y_speed": 4,
+            "collision": 254
+          }
+        },
+        "d": {
+          "1278": {
+            "x": 3149.0625,
+            "y": 149,
+            "raw_speed": 40,
+            "cache": 40,
+            "force": 108,
+            "facing": 2,
+            "moving": 1,
+            "y_fraction": 200,
+            "y_speed": 4,
+            "collision": 255
+          },
+          "1281": {
+            "x": 3155.875,
+            "y": 161,
+            "raw_speed": 35,
+            "cache": 35,
+            "force": 20,
+            "facing": 2,
+            "moving": 1,
+            "y_fraction": 200,
+            "y_speed": 4,
+            "collision": 255
+          },
+          "1282": {
+            "x": 3157.0625,
+            "y": 165,
+            "raw_speed": 0,
+            "cache": 35,
+            "force": 20,
+            "facing": 2,
+            "moving": 1,
+            "y_fraction": 200,
+            "y_speed": 4,
+            "collision": 254
+          }
+        }
+      },
+      "restored_controls": 1,
+      "milestones_sha256": "17ebe2c2cc7cdf2de6fbad7066563bda3e362822e124cac8264892ce15d5b40f"
+    }
+  },
+  "model_checks": {
+    "early-floor": 11,
+    "best-contact": 10
+  },
+  "modeled_advances": 2069370,
+  "model_sha256": "8c482d0470fd6f92b1ed7b62fe003aa3a5e1610c3348618f5038b0fff7a8ab4c",
+  "arms": {
+    "Y149": {
+      "roots": 32,
+      "complete": true,
+      "advances": 486678,
+      "direct_classes": 5
+    },
+    "Y150": {
+      "roots": 32,
+      "complete": true,
+      "advances": 485794,
+      "direct_classes": 5
+    },
+    "Y151": {
+      "roots": 32,
+      "complete": true,
+      "advances": 485794,
+      "direct_classes": 5
+    },
+    "Y152": {
+      "roots": 32,
+      "complete": true,
+      "advances": 611104,
+      "direct_classes": 0
+    }
+  },
+  "best": {
+    "trial": "contact-01",
+    "source": {
+      "batch": "scout",
+      "episode": "a-04",
+      "sha256": "0a39c6aeeb51290c423881cf90665986384f1ac328e7d9bc332cb6ea679e77dd",
+      "x": 3149.0625,
+      "y": 151,
+      "raw_speed": 40,
+      "cache": 40,
+      "force": 136,
+      "facing": 2,
+      "moving": 1,
+      "y_fraction": 48,
+      "y_speed": 4,
+      "collision": 255
+    },
+    "modeled_pads": [
+      2,
+      2,
+      0,
+      1,
+      2,
+      0,
+      1,
+      130,
+      1,
+      1
+    ],
+    "timing": {
+      "flag": 1288,
+      "castle": 1415,
+      "timer-write": 1818,
+      "one-two": 2486
+    },
+    "castle_x_1413": 3265.4375
+  },
+  "timing": [
+    {
+      "trial": "contact-01",
+      "source": {
+        "batch": "scout",
+        "episode": "a-04",
+        "sha256": "0a39c6aeeb51290c423881cf90665986384f1ac328e7d9bc332cb6ea679e77dd",
+        "x": 3149.0625,
+        "y": 151,
+        "raw_speed": 40,
+        "cache": 40,
+        "force": 136,
+        "facing": 2,
+        "moving": 1,
+        "y_fraction": 48,
+        "y_speed": 4,
+        "collision": 255
+      },
+      "modeled_pads": [
+        2,
+        2,
+        0,
+        1,
+        2,
+        0,
+        1,
+        130,
+        1,
+        1
+      ],
+      "timing": {
+        "flag": 1288,
+        "castle": 1415,
+        "timer-write": 1818,
+        "one-two": 2486
+      },
+      "castle_x_1413": 3265.4375
+    },
+    {
+      "trial": "contact-02",
+      "source": {
+        "batch": "scout",
+        "episode": "b-00",
+        "sha256": "0cbbb6534b833228558005eee7f4dbb21d42e840be9e59c07982e1c6356990f6",
+        "x": 3149.0625,
+        "y": 152,
+        "raw_speed": 40,
+        "cache": 40,
+        "force": 196,
+        "facing": 2,
+        "moving": 1,
+        "y_fraction": 192,
+        "y_speed": 4,
+        "collision": 255
+      },
+      "modeled_pads": [],
+      "timing": {},
+      "castle_x_1413": 3154.75
+    }
+  ],
+  "neighbor_timing": [
+    {
+      "trial": "contact-01",
+      "source": {
+        "batch": "scout-neighbor",
+        "episode": "d-00",
+        "sha256": "f0c88bc6879e235929d01075c84224e496e0a1569da9677e82ee74f3506a5a9d",
+        "x": 3149.0625,
+        "y": 149,
+        "raw_speed": 40,
+        "cache": 40,
+        "force": 108,
+        "facing": 2,
+        "moving": 1,
+        "y_fraction": 200,
+        "y_speed": 4,
+        "collision": 255
+      },
+      "modeled_pads": [
+        2,
+        2,
+        0,
+        1,
+        2,
+        0,
+        1,
+        130,
+        1,
+        1
+      ],
+      "timing": {
+        "flag": 1288,
+        "castle": 1415,
+        "timer-write": 1818,
+        "one-two": 2486
+      },
+      "castle_x_1413": 3265.4375
+    }
+  ],
+  "pinned_fceux": {
+    "primary": {
+      "movie_sha256": "ee6cc221fe22c90de98823a2df1e5ab05a82f815880ea142bfae87a536164991",
+      "trace_sha256": "875ad0036711985af9b7de16d78b791c9b5aaf9346edea1105aee7a7c1a9f4b6",
+      "matched_full_ram_samples": 17
+    },
+    "neighbor": {
+      "movie_sha256": "7033534598a2e237ba40bd788130bb839ed50298fa95b3db36b71741571b55a4",
+      "trace_sha256": "1e09c4fc039abed98a7bc03a7bf2847a58ea52af9107d08719f5b91070c056a8",
+      "matched_full_ram_samples": 17
+    }
+  }
+}
