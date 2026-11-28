@@ -93,3 +93,31 @@ scrolls farthest, or the earliest correct room-two arrival if one occurs.
 python3 -B experiments/E238-eight-four-low-pipe-return/low_pipe.py check --wait
 python3 -B experiments/E238-eight-four-low-pipe-return/low_pipe.py play --wait
 ```
+
+## Verified result
+
+After both comparisons, 169 changed histories completed. In the
+waiting batch, 76 latched the low pipe within the traced input window.
+The earliest was 15640. Every traced latch kept destination 101/1
+during the whole descent and returned to playable room one 170 updates
+later. Five other histories reached room-one control on 15917 with
+their pipe latch outside the captured window. Only the two unchanged
+controls reached playable room two in the waiting batch.
+
+The [farthest-scrolling witness](candidates/low-pipe-return.fm2) sees
+the plant fully buried on 15612. It enters on 15646 at X828.3125/Y144
+with camera X716. The camera continues to X749 before loading room
+one on 15816 at X312/Y144. That peak is 276 pixels below the correct
+room-two selector. Pinned FCEUX from power-on matches all 2,048 RAM
+bytes on 134 trace frames and at the playable reload. The immediate
+batch's only changed movie to reach room two passes over the low pipe
+and ties 15917. No earlier correct room or finish qualifies.
+
+```sh
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 -B experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E238-eight-four-low-pipe-return/candidates/low-pipe-return.fm2 \
+  --out local/experiments/E238/fceux-low-pipe-001 --start 15551 --end 15922
+python3 -B experiments/E238-eight-four-low-pipe-return/catalog.py \
+  | diff -u experiments/E238-eight-four-low-pipe-return/evidence.json -
+```
