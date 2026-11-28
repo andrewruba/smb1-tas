@@ -104,3 +104,42 @@ There are no new emulator invocations in this bound.
 ```sh
 python3 experiments/E159-eight-two-inner-stair-hop/bill_window.py
 ```
+
+## Verified outcome
+
+Pinned FCEUX replayed the [deep foot hop](candidates/deep-foot.fm2)
+and [early top](candidates/early-top.fm2) from power-on, with
+41 full RAM samples matching native playback for each.
+The best short hop is 1.1875 pixels short of the left side
+probe before landing, and 2.1875 pixels short once settled
+on Y64. The earliest top lands at X3286.75/Y48 on 12372.
+
+The exact local steering check matches 47 saved movement
+updates. Across 477,576 transitions it ties the best native
+short hop. The one-update A hold peaks at X3292.6875 in
+the target height band. The two-update hold peaks at
+X3292.8125. The other two holds return to ground before
+developing a deeper lower contact. No new threshold
+replay qualifies within this steering domain.
+
+The deeper-Bill calculation grants a stomp as low as Y184
+and finds at most 17 useful post-stomp updates for the
+earliest timing gate. The last suitable rightward flight
+would begin on 12214. The tighter opening movement bound
+allows at most X3091.0625 that frame, 5.9375 pixels short
+of the X3097 firing position. It permits the first eligible
+position on 12217. The observed terrain east of the stair
+is also continuous floor, which normally aligns a falling
+Mario to Y176 before the Bill contact. These bounds cover a
+small Mario bounce from the ordinary lower cannon on this
+ending path. Direct access to the pole from below or a new
+ending interaction would need separate evidence.
+
+The two movies establish new stair contacts through
+12400. There is no earlier measured 8-3 arrival or
+displayed finish. The [compact evidence](evidence.json)
+pins the actual observations and both calculations.
+
+```sh
+python3 experiments/E159-eight-two-inner-stair-hop/catalog.py
+```

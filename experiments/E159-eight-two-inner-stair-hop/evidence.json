@@ -1,0 +1,179 @@
+{
+  "native": {
+    "source": {
+      "commit": "6fac44ca827fef829d4a2f54e130129efc12320c",
+      "dirty": false
+    },
+    "manifest_sha256": "a3eb2cb9101e1ec3b9c78c83d2f0436f90732eacc2f068f88a573ec3189077d7",
+    "counters": {
+      "episodes": 911,
+      "control_replays": 1,
+      "emulated_frames": 48840,
+      "comparison_frames": 40
+    },
+    "events": {
+      "inward-foot": 49,
+      "inside-ground": 38,
+      "top": 712
+    }
+  },
+  "pinned_replays": {
+    "deep": {
+      "episode": "a2-r12369n1-l2",
+      "movie": "candidates/deep-foot.fm2",
+      "movie_sha256": "6341a941edf8564958e095291787cb7b19728eb1af533ca407fc2e02d147b4ac",
+      "matching_full_ram_frames": 41,
+      "validation_sha256": "8830d256fb959c0a796254255366ee6ec1f8e89e12eac5ac2001da5b3f0f020c",
+      "trace_sha256": "3f1331f0717c85c042567a03b3708d3d35df8148095041fe4061958f2cb960af",
+      "checkpoints": {
+        "12377": {
+          "x": 3292.8125,
+          "y": 61,
+          "state": 1,
+          "raw_speed": 0,
+          "collision_mask": 253,
+          "lower_bill_x": 3211.0625
+        },
+        "12378": {
+          "x": 3291.8125,
+          "y": 64,
+          "state": 0,
+          "raw_speed": 0,
+          "collision_mask": 254,
+          "lower_bill_x": 3212.5625
+        }
+      }
+    },
+    "top": {
+      "episode": "a4-r12367n8-l0",
+      "movie": "candidates/early-top.fm2",
+      "movie_sha256": "46625be845a1493b9be9e47242570438f40f1bb667b29c476e156bdbeed36f6e",
+      "matching_full_ram_frames": 41,
+      "validation_sha256": "41f7481a1f22ffd946a1a564a4075dbe88c7a2b29c98c391cddb464250e6c1ef",
+      "trace_sha256": "e747ce41289a17e545a0630fdb910739bd6efbf78898ae0dbe59e3600b2d3db5",
+      "checkpoints": {
+        "12372": {
+          "x": 3286.75,
+          "y": 48,
+          "state": 0,
+          "raw_speed": 4,
+          "collision_mask": 255,
+          "lower_bill_x": 3203.5625
+        }
+      }
+    }
+  },
+  "steering_model_sha256": "fb633e0df671688b21d8e438cb71ea1aac862f37b41f123bb655c3ded222c613",
+  "steering": {
+    "matching_native_updates": 47,
+    "searches": [
+      {
+        "hold": 1,
+        "updates": 153020,
+        "largest_layer": 7404,
+        "best": {
+          "frame": 12376,
+          "x": 3292.6875,
+          "y": 63,
+          "masks": [
+            130,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "reaches_left_probe": false
+      },
+      {
+        "hold": 2,
+        "updates": 160528,
+        "largest_layer": 8316,
+        "best": {
+          "frame": 12377,
+          "x": 3292.8125,
+          "y": 61,
+          "masks": [
+            130,
+            128,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "reaches_left_probe": false
+      },
+      {
+        "hold": 3,
+        "updates": 82620,
+        "largest_layer": 4564,
+        "best": {
+          "frame": 12361,
+          "x": 3286.25,
+          "y": 76,
+          "masks": [
+            130
+          ]
+        },
+        "reaches_left_probe": false
+      },
+      {
+        "hold": 4,
+        "updates": 81408,
+        "largest_layer": 4136,
+        "best": {
+          "frame": 12361,
+          "x": 3286.25,
+          "y": 76,
+          "masks": [
+            130
+          ]
+        },
+        "reaches_left_probe": false
+      }
+    ]
+  },
+  "bill_window_sha256": "d89497017e5d9b82da7ab0c98dd63e1dde14c3ad6fb1cb8b000efda3f427c331",
+  "bill_window": {
+    "observed_opening_updates": 16,
+    "trace_sha256": "551204508b9b531f15a69e2222653daab85caa1a2b6a32d34d6af648e37aced1",
+    "columns_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "relaxed_transitions": 668325,
+    "remaining_movement_states": 3608,
+    "granted_stomp_y": 184,
+    "latest_suitable_rightward_shot": {
+      "post_stomp_updates": 17,
+      "stomp_frame": 12438,
+      "bill_x_at_least": 3393,
+      "bill_updates": 225,
+      "latest_rightward_launch": 12214
+    },
+    "max_flat_x": 83.5625,
+    "max_x_on_latest_flight": 3091.0625,
+    "threshold_x": 3097,
+    "earliest_granted_flight": 12217
+  }
+}
