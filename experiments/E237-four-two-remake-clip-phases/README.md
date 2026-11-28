@@ -1,0 +1,94 @@
+# E237 · Carry new acceleration phases into the public 4-2 clip
+
+DJ Incendration's public remake reaches the correct 4-2 source
+pipe on 7161, the World 8 pipe on 7711 and playable 8-1 on 7933.
+The pinned displayed finish ties R000 at 17,868. A correct source
+entry by 7160 could reach the conditional 7710 World 8 pipe and
+7912 playable boundary. The first test is whether the clip can
+reach X564.125 with at least 132 integer camera pixels on 6843.
+
+## Exact archived approach
+
+Use E236's [public remake](https://tasvideos.org/UserFiles/Info/75351461061927446),
+with its verified idle port 2 adaptation and unchanged author
+input. The adapted FM2 SHA-256 is
+`5f437dd1c008536c4d2ca2a1d1a6589851c9621706de9cadd51736a8407e3f29`.
+It has the following measured states.
+
+| Update | Mario X / Y | Raw speed | Force | Camera |
+| --- | --- | ---: | ---: | ---: |
+| 6796 | 479.5625 / 128 | 0 | 96 | 361 |
+| 6814 | 496 / 112 | 24 | 208 | 364 |
+| 6843 | 563.5 / 84 | 40 | 24 | 431 |
+
+E204 observed force 112–140 on its deep Y128 floor. E200's
+X496/Y112 support has force 112 and projects X563.25 on 6843.
+The remake's actual 6843 arrives 1/4 pixel farther right at
+the same required camera separation. It still needs 5/8 pixel.
+The different force at an equal support is the exact new setup.
+
+Obtain one pinned original-start remake observation with full RAM
+over 6632–6843. Confirm the earlier E236 samples, airborne state,
+open side bits, raw and cached cap and 2.5 pixels of displacement
+in each candidate coast update. Match the movement arithmetic
+against the 29 real remake updates following the 6814 support.
+Then run the E200 generous calculation from that support alone
+before comparing other exit histories.
+
+## Finite remainder and exit comparison
+
+The archived cap-speed remainder rises by 200 modulo 256 on
+6633–6644 and by 228 on 6664–6682, 6687–6705 and 6715–6727.
+The first span has the old facing left, which doubles dry
+running friction to 456. Omitting Right should add 56 modulo
+256 in that span and 28 in the later spans while Mario
+continues in the air at cap. Retain A, B and all other
+inputs and original commands. Independently confirm the
+faces in full RAM before playback of any changed history.
+
+Use the first N later-span omissions for 0–51 units of 28.
+For 52–63 units add the smallest number of first-span omissions
+and use the appropriate first 50 or 51 later omissions.
+There are 63 changed movies plus the direct and restored remake
+controls. This samples all 64 possible forces modulo four
+under the verified cap-preserving arithmetic. Observe the
+individual omitted steps, 6771/6772 preclip approach, 6796
+contact, 6814 support and actual 6843 checkpoint using at most
+20,347 native updates. Retain only verified coasting histories
+with grounded Y128, X at least 479.375, camera at most 362,
+speed zero and Left blocked on 6796 for further exit trials.
+Keep the unchanged remake and up to eleven distinct
+such states ordered by farther X and earlier camera.
+
+Reuse E200 and E204's 160 exit schedules per retained movie.
+Test fresh A on 6797 or 6798, one or two held updates, all
+four horizontal masks with B before launch and on its first
+two updates, and Right+B through 6820. The aggregate maximum
+is 128,208 native advances with direct and restored controls
+and twelve starts. Observe actual upper Y112 support and
+camera. For each distinct plausible support, apply E200's
+checked relaxed running model with two million transitions
+total and 100,000 states per layer. It allows grounding or
+airborne movement independently of actual support and checks
+necessary forward position and held-camera budget. Any model
+limit marks the comparison incomplete. A qualifying
+calculation or an observed faster pose with 132 camera pixels
+earns a separately bounded actual pace and source-pipe test.
+A distinct leading observed phase also earns a short pinned
+original-start witness. No local checkpoint is a verified
+section or finish improvement.
+
+```sh
+python3 experiments/E237-four-two-remake-clip-phases/remainder.py check
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+    --movie local/experiments/E236/remake.fm2 \
+    --out local/experiments/E237/fceux-source-001 --start 6632 --end 6843
+python3 experiments/E237-four-two-remake-clip-phases/remainder.py support
+python3 experiments/E237-four-two-remake-clip-phases/remainder.py phase
+python3 experiments/E237-four-two-remake-clip-phases/remainder.py exit
+python3 experiments/E237-four-two-remake-clip-phases/remainder.py bound
+```
+
+Keep full observations and unselected movies under ignored
+`local/experiments/E237/`.
