@@ -169,3 +169,37 @@ separation. There is no qualifying source-pipe continuation.
 python3 experiments/E237-four-two-remake-clip-phases/catalog.py \
   | diff -u experiments/E237-four-two-remake-clip-phases/evidence.json -
 ```
+
+## One fixed early steering follow-up
+
+Use the existing force-208 original-start movie through
+6772. It reaches X438.0625/Y176 at raw speed 40 with force
+zero, facing left and moving right. The next three inputs
+are A only. Follow the same A hold and add Left on 6773
+and Right on 6775. Leave 6774 and every other row unchanged.
+The retained player-two mask and movie commands agree
+byte-for-byte with the measured phase parent.
+
+The predicted raw speeds over 6773–6775 are 38, 38 and 40.
+The opposing air steering spends exactly four sixteenths of
+a pixel while preserving the alternate force at the end of
+6775. It returns Mario to the remake's X445.3125 there.
+That should put the 6786 probe back at X466.9375, just west
+of the observed stop. The actual side probe, deep clip
+and resulting exit retain their own measured gates.
+
+Replay exactly one changed movie in pinned FCEUX from
+power-on through 6843. Require identical full RAM at 6772.
+Observe 6773–6775, the 6786 side, 6789 contact, the deep
+6796 pose, 6814 upper support and 6843 camera/position.
+If there is a live Y112 support on 6814, use the same
+relaxed running calculation with at most 100,000 model
+updates. An actual X564.125 with separation 132, or a
+distinct measured support whose bound can reach it, earns
+a separate real source and 8-1 continuation.
+
+```sh
+python3 experiments/E237-four-two-remake-clip-phases/rescue.py check
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E237-four-two-remake-clip-phases/rescue.py run
+```
