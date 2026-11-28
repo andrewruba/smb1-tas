@@ -44,3 +44,32 @@ and second controller. Store raw observations in ignored
 python3 experiments/E146-four-two-warp-opening-jumps/opening.py screen
 python3 experiments/E146-four-two-warp-opening-jumps/opening.py replay
 ```
+
+## First-gap result and fixed continuation
+
+The search matches 32 parent updates and evaluates 31,381
+transitions. Eight terminal states tie X62.0625 on 7268.
+All eight match their modeled movement and vertical tuples
+in native replay. There is no positive position lead through
+the cap checkpoint.
+
+The first-ranked short second jump reaches the far floor at
+X94.5625/Y176 and raw 40 on 7281 in pinned FCEUX. That is
+13 frames earlier than E123's earliest changed far floor.
+It matches E122's X on that update. With inherited neutral
+inputs it then slows on the floor. The original-start
+observation matches all 33 overlapping native RAM samples.
+
+Keep that exact prefix through 7268. Use Right+B through
+7300 and resume the original E122 inputs on 7301. This is
+one fixed continuation. It preserves full-speed running
+on the earlier floor while potentially changing the stored
+force before the roof. Measure its actual pipe latch, 8-1
+start and calibrated finish independently from power-on.
+
+```sh
+python3 experiments/E146-four-two-warp-opening-jumps/continue_gap.py
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 scripts/measure_timing.py --limit 19000 \
+  --movie local/experiments/E146/short-run.fm2 --out local/experiments/E146/timing-short-run-001
+```
