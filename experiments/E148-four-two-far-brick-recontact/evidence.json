@@ -1,0 +1,40 @@
+{
+  "batches": {
+    "left-001": {
+      "changed": 549,
+      "controls": 1,
+      "upper_supports": 549,
+      "lower_return_contacts": 0,
+      "lower_band_correct_destination_samples": 2413,
+      "wrong_destination_side_samples": 99,
+      "manifest_sha256": "f23847a302d1eb2fb2e0f624b84b58805df3461e6478e4f70a020589843f55a5"
+    },
+    "right-001": {
+      "changed": 549,
+      "controls": 1,
+      "upper_supports": 549,
+      "lower_return_contacts": 0,
+      "lower_band_correct_destination_samples": 2273,
+      "wrong_destination_side_samples": 99,
+      "manifest_sha256": "98a6c93587dde1d48820f092bcc7cbf0e5c862359989f047e0a9d5cae3e967d7"
+    }
+  },
+  "verification": {
+    "batch": "left-001",
+    "episode": "c12-f7113-n6-last7119",
+    "movie": "candidates/closest-return.fm2",
+    "movie_sha256": "bd31e9e43b796524450248b9fcad48cd2128c64ea3585f7de480425768fc908a",
+    "tool": "FCEUX 2.8.0",
+    "original_start": true,
+    "frame_range": [7116, 7139],
+    "matching_full_ram_samples": 24,
+    "observation_columns": ["frame", "x", "y", "raw_speed", "camera", "destination", "entrance"],
+    "observations": [
+      [7125, 1310.5625, 112, 18, 1198, 47, 0],
+      [7130, 1314.5625, 120, 10, 1202, 47, 0],
+      [7137, 1315.875, 148, -2, 1204, 47, 0]
+    ],
+    "trace_sha256": "de42f0a36f3ed85f55d2c4d3bf3e1c4c83695837fd6148763c75c761c5309031",
+    "validation_sha256": "9cf8f29d407f54cdddafa89a6b02f31fd01b70b541eed736dfe14b9909a6290d"
+  }
+}

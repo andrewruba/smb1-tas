@@ -43,3 +43,35 @@ done
 ```
 
 Bulk results stay under ignored `local/experiments/E148/`.
+
+## Results and replay
+
+Both facings completed 549 changed schedules and one
+native control each. All 1,098 changed schedules reached
+the upper support. None returned against the east face
+while holding destination 47/0. The full trace contains
+4,686 samples at Y120–143 and X1300–1375 with 47/0.
+Mario was still moving right in every one. Another 198
+side corrections occurred farther east at Y140 after the
+camera loaded destination 66/8.
+
+The [closest surviving movie](candidates/closest-return.fm2)
+is the left-facing twelve-update coast, with Left+B from
+7113 onward. It leaves support after 7125 at X1310.5625
+and raw 18. On 7130 it reaches X1314.5625/Y120 with raw
+10 and camera 1202. Speed becomes negative on 7137 at
+X1315.875/Y148, below the tested contact band. No pose
+earned a source-pipe continuation.
+
+Original-start playback in pinned FCEUX 2.8.0 matches all
+24 full game RAM samples from 7116 through 7139. The
+[compact evidence](evidence.json) pins both batches and
+that replay.
+
+```sh
+cp experiments/E148-four-two-far-brick-recontact/candidates/closest-return.fm2 local/experiments/E148/near.fm2
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie local/experiments/E148/near.fm2 \
+  --out local/experiments/E148/fceux-near-repeat --start 7116 --end 7139
+```
