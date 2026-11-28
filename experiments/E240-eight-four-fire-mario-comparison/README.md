@@ -56,3 +56,19 @@ QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 -B \
 QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 -B \
   experiments/E240-eight-four-fire-mario-comparison/observe.py play 3728M
 ```
+
+## Retry the 3728M observation
+
+The 3665M observer completed. The first 3728M process reached the
+E105 driver's 60-second wall-clock limit before the capture window.
+Its trace is empty. Keep that failed receipt. Rerun the same original
+3728M archive, ROM, settings, frame window and neutral tail with a
+145-second limit. Use an experiment-local observer that records the
+same full RAM after each frame without registering per-instruction
+callbacks through the early levels. The standalone observer is needed
+because the reused E105 driver has a fixed short wall-clock limit.
+
+```sh
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 -B \
+  experiments/E240-eight-four-fire-mario-comparison/observe_long.py
+```
