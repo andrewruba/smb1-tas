@@ -177,3 +177,37 @@ separate controller test for the real 16183 pipe latch.
 ```sh
 python3 experiments/E153-eight-four-paratroopa-load-timing/wall.py
 ```
+
+All 384 live running footings occur on 16163. There are 128
+at X2419.375 facing left and 256 at X2419.4375 facing right.
+Each carries running cache 40 and comes to a stop at the side.
+The older X2419.1875 foothold needs room to move west before
+its right side probe has risen above the brick. The new starts
+advance X and change the incoming force and facing. A short
+Left input may get the probe out of the face on the early rise.
+
+## Continue every measured footing profile
+
+The wall data give 125 representatives by footing position,
+direction, side mask, cached speed, acceleration remainder and
+previous action buttons. Branch from each of the two east-pipe
+histories at 16114. Preserve its route to the selected footing
+on 16163, then use fresh A for one, two or three updates. Through
+16167 try E129's neutral, neutral, Right, Right sequence, or
+replace exactly one of the first two inputs with Left or the
+third with neutral. Hold Right on 16168–16174 and use E129's
+Left+Right then Right+B tail through 16182. Use Down on 16183.
+Also test five and six A updates on E129's unaltered direction
+sequence, trying Right+B+Down on the sixth-hold variant for an
+airborne landing. Use Down alone on 16184 and 16185.
+
+These 1,875 changed histories and two controls end on 16185.
+Observe the side clearance, first Y64 support, effective Down
+and actual raised-pipe latch. Only an earlier live latch earns
+a full-run timing attempt.
+
+```sh
+for seed in 0 1; do
+  python3 experiments/E153-eight-four-paratroopa-load-timing/drop.py "$seed"
+done
+```
