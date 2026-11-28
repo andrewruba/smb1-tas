@@ -1,0 +1,58 @@
+# E240 · Compare two published Fire Mario approaches in 8-4
+
+R000 starts 8-4 on 15223, playable room two on 15917 and playable
+fish room on 16354. E129's best effective Down on 16183 reaches
+X2435.9375/Y64, 1/16 pixel short of the earlier latch. E155 varies the
+small-Mario wall footholds and retains that miss. E228 measures the
+slower walking-category Y112 rebounds. E055 verifies that large and
+small Mario have the same foot reaches. An exact running route with
+Fire Mario can still differ in its upper probe, enemy clearance and
+the state at the walljump.
+
+MrWint describes the same numerical miss and a test of a
+damage-assisted turnaround in his [warpless author notes](https://tasvideos.org/5862S).
+HappyLee and Mars608's later [publication](https://tasvideos.org/3728M)
+credits a faster turnaround. E029 already uses the latter movie for
+its late fireballs, so the new comparison starts before the castle.
+Measure the actual room-two and fish-room contacts in both author
+movies before considering any controller transfer or power-up route.
+
+## Fixed observations
+
+Use the original controller rows from [MrWint 3665M](https://tasvideos.org/3665M)
+and [HappyLee and Mars608 3728M](https://tasvideos.org/3728M). The
+verified ZIP members and input lengths are pinned in `sources.json`.
+Retain original power-on/reset behavior, both input ports and all
+existing directions. Store the extracted movies and large logs under
+ignored `local/`; do not change their input rows.
+
+Use the E105 original-start read-only FCEUX observer, with NTSC and
+the original PPU. Keep the last 3,500 input frames and a neutral tail
+of 1,100 frames per original. This is two power-on playbacks and at
+most 136,475 frame advances. The bounded input harness is unnecessary
+because there are no changed controller histories. Verify room entry
+using world, level, task, engine, area type and world position.
+
+Compare elapsed frames between each playable castle room, pipe latch
+and the internal axe event. Record raw and cached speed, size, crouch,
+active power, effective Down, and the latest Y96 wall and Y64 upper
+support before the raised entry. Observe the old 266-update latch
+deadline and compare the two exact pad sequences through that step.
+For the fish room, note size changes, camera selection and elapsed
+time to the actual correct water entrance. Describe an elapsed lead
+only where the intended destination and comparable room state match.
+Neither warpless movie is a full-run warps timing candidate.
+
+An earlier relevant transition or a genuinely different faster
+contact can earn a separate transfer test from a reachable stock
+warps state. A local elapsed lead does not pay for acquiring the
+power-up by assumption. A project record still needs a new complete
+warps movie and independently calibrated displayed-axe verification.
+
+```sh
+python3 -B experiments/E240-eight-four-fire-mario-comparison/observe.py check
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 -B \
+  experiments/E240-eight-four-fire-mario-comparison/observe.py play 3665M
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 -B \
+  experiments/E240-eight-four-fire-mario-comparison/observe.py play 3728M
+```
