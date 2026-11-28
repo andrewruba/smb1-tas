@@ -59,3 +59,39 @@ python3 experiments/E173-eight-four-turn-ground-prep/turn.py 5 screen
 python3 experiments/E173-eight-four-turn-ground-prep/turn.py 4 replay
 python3 experiments/E173-eight-four-turn-ground-prep/turn.py 5 replay
 ```
+
+## Verified outcome
+
+The four-update and five-update comparisons each retain 2,242 new launch
+poses. All eight groups complete, covering 15,071,516 modeled updates.
+The 16 selected native controller histories match the predicted ground
+update, X, raw speed, facing and force. Each loads the actual water
+destination. The two leading original-start FCEUX replays match all 64
+overlapping observations of the full 2 KiB of game RAM.
+
+The [leading four-update hop](candidates/four-update-frontier.fm2) uses
+Left+Right on 16502 and neutral on 16503. It jumps on 16504, loads water
+on 16515, and lands on 16531 at X3444.875/Y128 with raw speed −24.
+Left+B on 16532 reaches X3443.25 and raw speed −26. The relaxed return
+reaches X3405.875 on 16548, 7/16 pixel farther west than E140's best
+four-update projection. This ties E141's best five-update projection
+and remains 15/16 pixel east of the pipe mouth. The new [five-update
+hop](candidates/five-update-frontier.fm2) lands on 16532 at X3443.375
+with raw speed −24 and projects X3406.875 at the gate.
+
+No terminal pose qualifies for the return test. The comparison measures
+the changed floor preparation and hop through 16532. It establishes no
+new pipe latch, playable water arrival, or displayed finish. A different
+outbound starting state or contact remains outside the comparison.
+
+```sh
+for spec in 4:four 5:five; do
+  QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+    python3 experiments/E105-eight-four-nearer-fish/verify.py \
+    --movie "experiments/E173-eight-four-turn-ground-prep/candidates/${spec#*:}-update-frontier.fm2" \
+    --out "local/experiments/E173/hold-${spec%:*}/fceux-leading-001" --start 16501 --end 16532
+done
+python3 experiments/E173-eight-four-turn-ground-prep/catalog.py
+```
+
+[Compact evidence](evidence.json) records the model, batch and replay hashes.

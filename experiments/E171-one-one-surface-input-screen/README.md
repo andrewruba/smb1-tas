@@ -50,3 +50,24 @@ python3 experiments/E171-one-one-surface-input-screen/screen.py --check
 python3 experiments/E171-one-one-surface-input-screen/screen.py short
 python3 experiments/E171-one-one-surface-input-screen/screen.py long
 ```
+
+## Carry tied positions into the ending
+
+Both screens complete 327,616 controller updates. They briefly reach
+1/8 pixel ahead of E090, then tie X2669.0625 at 1086. Among the final
+leaders at that X and raw speed 40, the same horizontal position is
+reachable with different force and airborne or grounded states. Test
+whether those differences matter at the flag even when X ties.
+
+Take one actual controller history per Y, grounded state and stored
+force from the tied final leaders, up to 16 histories. Use each with
+the inherited E090 inputs from 1087 and with E167's selected early-stair
+and flag inputs from 1087. These are at most 32 changed schedules to
+2520 and two controls, for at most 51,096 native updates. Watch the
+first playable 1-2 update, castle contact and six-interval timer write.
+Replay a competitive endpoint and selected new movement from power-on.
+
+```sh
+python3 experiments/E171-one-one-surface-input-screen/carry.py --check
+python3 experiments/E171-one-one-surface-input-screen/carry.py
+```
