@@ -78,3 +78,36 @@ python3 experiments/E185-eight-four-elevated-return/route.py replay
 
 Raw output and unselected movies stay under ignored `local/experiments/E185/`.
 The definition precedes gameplay.
+
+## Observed ground and return projection
+
+All 504 configured schedules and both automatic checks completed. Of
+those schedules, 344 reach qualifying loaded ground. The earliest places
+Mario on the floor on 16506, while he is still moving right. The ground
+screen evaluates 1,524,272 updates and retains 2,309 terminal movement
+states. All twelve selected native replays match the predicted position
+and full horizontal movement state on 16532.
+
+The [leading controller history](candidates/elevated-recovery.fm2) uses four
+initial coasting updates, begins braking on 16491, and coasts again on
+16494–16495. On 16510 Mario is on the loaded floor at X3457.0 with raw
+speed 10 to the right. On 16532 the changed floor inputs give
+X3441.25 at raw speed −21. The relaxed 16548 return reaches **X3406.3125**,
+an eighth of a pixel farther west than the archived elevated route and
+**1.375 pixels east of the mouth**. No ground state qualifies for a
+jump and Down continuation within this comparison.
+
+Pinned FCEUX 2.8.0 replay from power-on matches all 33 native full-RAM
+observations on 16500–16532. This verifies the selected ground approach
+and recovery. The 16548 position is a projection from that verified state.
+There is no earlier pipe latch, water arrival, or displayed finish.
+[Compact evidence](evidence.json)
+
+```sh
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E185-eight-four-elevated-return/candidates/elevated-recovery.fm2 \
+  --out local/experiments/E185/fceux-elevated-001 --start 16500 --end 16532
+python3 experiments/E185-eight-four-elevated-return/catalog.py \
+  | diff -u experiments/E185-eight-four-elevated-return/evidence.json -
+```

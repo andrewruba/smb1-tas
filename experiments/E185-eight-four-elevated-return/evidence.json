@@ -1,0 +1,67 @@
+{
+  "input_sha256": {
+    "experiments/E066-pipe-top-turn/candidates/early-floor-turn.fm2": "393d5a2a82f14efc33b834c4f7dec700986460cacde1f95423bbc12bff7782a2",
+    "local/experiments/E066/refinement-001/trace.csv": "2ea85c2870802060bfc5320edc1b499d49d6ff18d0602de426602d31d7941b5a",
+    "scripts/try_inputs_v2.py": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+    "experiments/E121-four-two-opening-acceleration/opening.py": "939a7bae2a2c55bf490f3f910be15e231060bc66f1617748b8c85daa69f43dde",
+    "experiments/E134-eight-four-shorter-turn-recovery/recover.py": "85d997df00713071881e97925a205ad58367c3d6f536d875bef0ed866a637dc8"
+  },
+  "native": {
+    "scout": {
+      "episodes": 505,
+      "control_replays": 1,
+      "emulated_frames": 35708,
+      "comparison_frames": 38
+    },
+    "replay": {
+      "episodes": 13,
+      "control_replays": 1,
+      "emulated_frames": 17208,
+      "comparison_frames": 52
+    },
+    "scout_manifest": "3114a1093d62b9173ef70c8ff1a1d8fd42b636625ac525f829e42b81602281d2",
+    "replay_manifest": "2ec14aa39e906a9203c3cfb38846b8f0618fb417760930c594d92abfb06fc92a",
+    "schedules": 504,
+    "changed_schedules": 503
+  },
+  "modeled": {
+    "configured_input_schedules": 504,
+    "loaded_floor_roots": 344,
+    "earliest_loaded_floor": 16506,
+    "pinned_archived_updates": 22,
+    "transitions": 1524272,
+    "peak": 8574,
+    "terminal_states": 2309,
+    "qualifying": 0,
+    "first_west_contact": null
+  },
+  "best": {
+    "origin": "c4-b16491-s3x2",
+    "origin_frame": 16510,
+    "origin_x": 3457.0,
+    "origin_motion": [
+      10,
+      80,
+      10,
+      2,
+      1,
+      true,
+      0
+    ],
+    "x_at_16532": 3441.25,
+    "motion_at_16532": [
+      -21,
+      172,
+      21,
+      2,
+      2,
+      false,
+      1
+    ],
+    "projected_x_at_16548": 3406.3125,
+    "east_of_mouth": 1.375,
+    "movie_sha256": "3b2a10382124f97238cadb773c1fa4b4f6b74003b22c20860c7642aaa51299b2",
+    "fceux_trace_sha256": "d6357e5546b50368c25a07cad90762f0890743a621f52a87aac32a79e949bf71",
+    "matching_full_ram_samples": 33
+  }
+}

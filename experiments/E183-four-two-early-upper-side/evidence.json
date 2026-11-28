@@ -1,0 +1,512 @@
+{
+  "scouts": [
+    {
+      "run": "running-001",
+      "manifest_sha256": "e0ea1e85881098b35459dc10741bf7736f0005a2c30932252daa98ed4aa28e42",
+      "trace_sha256": "97d69a8fdf7e725f6dfa325bfb2db5200ecf3553ea48165420bde97d86be65aa",
+      "source": {
+        "commit": "35c0c76dc97991081fc2e46982720fbd6273b14c",
+        "dirty": false
+      },
+      "counters": {
+        "episodes": 325,
+        "control_replays": 1,
+        "emulated_frames": 16683,
+        "comparison_frames": 30
+      },
+      "events": {
+        "first-stop": 216,
+        "live-end": 324,
+        "foot-in-range": 124
+      }
+    },
+    {
+      "run": "walking-001",
+      "manifest_sha256": "406a137ba58b85bfc3e025a9952081c59f648f876891522ec363960373664d6c",
+      "trace_sha256": "2ea50187b41cb1792d283f7b7e69306a2d49cc231df32726ef1766c3fe2650b4",
+      "source": {
+        "commit": "35c0c76dc97991081fc2e46982720fbd6273b14c",
+        "dirty": false
+      },
+      "counters": {
+        "episodes": 331,
+        "control_replays": 1,
+        "emulated_frames": 19180,
+        "comparison_frames": 37
+      },
+      "events": {
+        "first-stop": 240,
+        "live-end": 330,
+        "foot-in-range": 25
+      }
+    }
+  ],
+  "recovery_runs": [
+    {
+      "run": "recovery-deep-001",
+      "manifest_sha256": "9c1d15e5490e83612a1977d4a7b81013add470c5ed554d9d350121eb6ae54c77",
+      "trace_sha256": "6139d2e22231dfeea054de4cf2b23bd47bf606ea7fa8b027b5dd2d308fe865d1",
+      "source": {
+        "commit": "c4aa45e0599787bb03d24f1efbdc1d0089b75313",
+        "dirty": true
+      },
+      "counters": {
+        "episodes": 181,
+        "control_replays": 1,
+        "emulated_frames": 17480,
+        "comparison_frames": 58
+      },
+      "events": {
+        "lower-row": 171,
+        "last-hold": 180,
+        "live-end": 180,
+        "upper-east-side": 36
+      }
+    },
+    {
+      "run": "recovery-running-01-6913-001",
+      "manifest_sha256": "5965d1a87c9acfcc247aba9bda6a2ba0fc9e8b463f9f522e913a1895105918cc",
+      "trace_sha256": "b7e900a03bb6c992c147cc4fd5bf2f3e3fe59b4d60049d392ac49956d7ee1378",
+      "source": {
+        "commit": "35c0c76dc97991081fc2e46982720fbd6273b14c",
+        "dirty": true
+      },
+      "counters": {
+        "episodes": 181,
+        "control_replays": 1,
+        "emulated_frames": 19471,
+        "comparison_frames": 69
+      },
+      "events": {
+        "lower-row": 117,
+        "last-hold": 171,
+        "live-end": 180
+      }
+    },
+    {
+      "run": "recovery-running-02-6914-001",
+      "manifest_sha256": "a3296b476570c05163a0c5f54bea64e219a594b2edf8a09c4ca63d2a9f24b53f",
+      "trace_sha256": "cb22cceedee27ac99e46f03d9bbab500368c993ec7f6ff9e9ea04eae8bcd5a1a",
+      "source": {
+        "commit": "35c0c76dc97991081fc2e46982720fbd6273b14c",
+        "dirty": true
+      },
+      "counters": {
+        "episodes": 181,
+        "control_replays": 1,
+        "emulated_frames": 19290,
+        "comparison_frames": 68
+      },
+      "events": {
+        "lower-row": 144,
+        "last-hold": 180,
+        "live-end": 180
+      }
+    },
+    {
+      "run": "recovery-running-03-6914-001",
+      "manifest_sha256": "1b94b08e7a180b6809a974994fe1d5d43ca1649a6824562ad42d34dd50910ae6",
+      "trace_sha256": "f3906838e4bfc73f764b768a9213fc223634c3adf624a47d6026eca79c166698",
+      "source": {
+        "commit": "35c0c76dc97991081fc2e46982720fbd6273b14c",
+        "dirty": true
+      },
+      "counters": {
+        "episodes": 181,
+        "control_replays": 1,
+        "emulated_frames": 19290,
+        "comparison_frames": 68
+      },
+      "events": {
+        "lower-row": 171,
+        "last-hold": 171,
+        "live-end": 180
+      }
+    },
+    {
+      "run": "recovery-walking-01-6923-001",
+      "manifest_sha256": "8e946679bd2be0bf4a899add0d0e762fe7cabbe1ebedf8a2014fc92ace2010a8",
+      "trace_sha256": "ed2c93cee837abe7c6f135ac60393e4d1d3eae0cac1acb99a62128b72febc1d4",
+      "source": {
+        "commit": "35c0c76dc97991081fc2e46982720fbd6273b14c",
+        "dirty": true
+      },
+      "counters": {
+        "episodes": 181,
+        "control_replays": 1,
+        "emulated_frames": 17661,
+        "comparison_frames": 59
+      },
+      "events": {
+        "lower-row": 180,
+        "last-hold": 144,
+        "live-end": 180
+      }
+    },
+    {
+      "run": "recovery-walking-02-6923-001",
+      "manifest_sha256": "00121dd55ecbe5c248d439038cdd7d6431f78dd5d4f3ee175629c9d263b2b376",
+      "trace_sha256": "11f4eb92b9e54100bedc7425e8291990b1018c4815357e9e9e3a549de5b1b4aa",
+      "source": {
+        "commit": "35c0c76dc97991081fc2e46982720fbd6273b14c",
+        "dirty": true
+      },
+      "counters": {
+        "episodes": 181,
+        "control_replays": 1,
+        "emulated_frames": 17661,
+        "comparison_frames": 59
+      },
+      "events": {
+        "lower-row": 135,
+        "last-hold": 171,
+        "live-end": 180
+      }
+    },
+    {
+      "run": "recovery-walking-03-6923-001",
+      "manifest_sha256": "7613cd17a190603d2c38d92a62a1b65c330739824654ddfa112236400c748257",
+      "trace_sha256": "18ac1c1bcee89964763ae31f25b638f6037f4c34d852cd54706e683e1915bac9",
+      "source": {
+        "commit": "35c0c76dc97991081fc2e46982720fbd6273b14c",
+        "dirty": true
+      },
+      "counters": {
+        "episodes": 181,
+        "control_replays": 1,
+        "emulated_frames": 17661,
+        "comparison_frames": 59
+      },
+      "events": {
+        "lower-row": 153,
+        "last-hold": 153,
+        "live-end": 180
+      }
+    }
+  ],
+  "changed_recoveries": 1260,
+  "east_side_responses": 36,
+  "best_hold": {
+    "frame": 6947,
+    "x": 812.125,
+    "camera": 680,
+    "separation": 132,
+    "y": 112,
+    "raw_speed": 24,
+    "vertical_speed": 0,
+    "fall_force": 96,
+    "side_timer": 1,
+    "side_mask": 255
+  },
+  "best_x": {
+    "frame": 6982,
+    "x": 892.9375,
+    "camera": 772,
+    "separation": 120,
+    "y": 112,
+    "raw_speed": 40,
+    "vertical_speed": 0,
+    "fall_force": 144,
+    "side_timer": 0,
+    "side_mask": 255
+  },
+  "best_x_with_required_separation": {
+    "frame": 6982,
+    "x": 891.0625,
+    "camera": 759,
+    "separation": 132,
+    "y": 112,
+    "raw_speed": 40,
+    "vertical_speed": 0,
+    "fall_force": 144,
+    "side_timer": 0,
+    "side_mask": 255
+  },
+  "best_separation": {
+    "frame": 6982,
+    "x": 856.0,
+    "camera": 720,
+    "separation": 136,
+    "y": 176,
+    "raw_speed": 12,
+    "vertical_speed": 0,
+    "fall_force": 96,
+    "side_timer": 0,
+    "side_mask": 255
+  },
+  "position_qualified": 0,
+  "separation_qualified": 13,
+  "jointly_qualified": 0,
+  "replays": {
+    "running": {
+      "movie": "candidates/earlier-running-side.fm2",
+      "movie_sha256": "d0fa0588b3456face39a5075c74d88efd378ea569b5f250f387a1bf2a71fe602",
+      "episode": "l1-r9-g22-j6952",
+      "validation_sha256": "e1d90b96ea4cfe068cf370dc2987cd9c644af538e703d2f18c1f91e1d66d75c2",
+      "trace_sha256": "b8ade814cc74d8b6509f3af4c011b1736d1ad7650fb716139945c60247794467",
+      "matching_full_ram_frames": 73,
+      "checkpoints": [
+        {
+          "frame": 6913,
+          "x": 788.4375,
+          "camera": 677,
+          "separation": 111,
+          "y": 56,
+          "raw_speed": 0,
+          "vertical_speed": -1,
+          "fall_force": 144,
+          "side_timer": 16,
+          "side_mask": 254
+        },
+        {
+          "frame": 6914,
+          "x": 789.375,
+          "camera": 677,
+          "separation": 112,
+          "y": 56,
+          "raw_speed": 0,
+          "vertical_speed": 0,
+          "fall_force": 144,
+          "side_timer": 16,
+          "side_mask": 253
+        },
+        {
+          "frame": 6918,
+          "x": 793.375,
+          "camera": 677,
+          "separation": 116,
+          "y": 62,
+          "raw_speed": 0,
+          "vertical_speed": 2,
+          "fall_force": 144,
+          "side_timer": 16,
+          "side_mask": 253
+        },
+        {
+          "frame": 6919,
+          "x": 792.375,
+          "camera": 677,
+          "separation": 115,
+          "y": 64,
+          "raw_speed": 0,
+          "vertical_speed": 3,
+          "fall_force": 144,
+          "side_timer": 16,
+          "side_mask": 254
+        },
+        {
+          "frame": 6935,
+          "x": 797.8125,
+          "camera": 677,
+          "separation": 120,
+          "y": 112,
+          "raw_speed": 13,
+          "vertical_speed": 0,
+          "fall_force": 144,
+          "side_timer": 1,
+          "side_mask": 255
+        },
+        {
+          "frame": 6982,
+          "x": 892.9375,
+          "camera": 772,
+          "separation": 120,
+          "y": 112,
+          "raw_speed": 40,
+          "vertical_speed": 0,
+          "fall_force": 144,
+          "side_timer": 0,
+          "side_mask": 255
+        }
+      ]
+    },
+    "walking": {
+      "movie": "candidates/walking-crest.fm2",
+      "movie_sha256": "91a585bf0260e1d29d3a77fefe0ad63fd89f7a1ef5ce4bd7beca9dc08a0f0bed",
+      "episode": "l1-r9-g18-j6952",
+      "validation_sha256": "484b0b298e81256b0dfebbc7320005c8c470da0d58db83feb5a44bf6262bd1bb",
+      "trace_sha256": "6d42c3810a533193eeb54da6318d7d32837fa45947ba0ad8e01b389ef49014b3",
+      "matching_full_ram_frames": 73,
+      "checkpoints": [
+        {
+          "frame": 6923,
+          "x": 788.9375,
+          "camera": 677,
+          "separation": 111,
+          "y": 53,
+          "raw_speed": 0,
+          "vertical_speed": 0,
+          "fall_force": 96,
+          "side_timer": 16,
+          "side_mask": 254
+        },
+        {
+          "frame": 6924,
+          "x": 789.875,
+          "camera": 677,
+          "separation": 112,
+          "y": 53,
+          "raw_speed": 0,
+          "vertical_speed": 0,
+          "fall_force": 96,
+          "side_timer": 16,
+          "side_mask": 253
+        },
+        {
+          "frame": 6930,
+          "x": 795.875,
+          "camera": 677,
+          "separation": 118,
+          "y": 63,
+          "raw_speed": 0,
+          "vertical_speed": 2,
+          "fall_force": 96,
+          "side_timer": 16,
+          "side_mask": 253
+        },
+        {
+          "frame": 6931,
+          "x": 794.875,
+          "camera": 677,
+          "separation": 117,
+          "y": 65,
+          "raw_speed": 0,
+          "vertical_speed": 3,
+          "fall_force": 96,
+          "side_timer": 16,
+          "side_mask": 254
+        },
+        {
+          "frame": 6947,
+          "x": 804.125,
+          "camera": 677,
+          "separation": 127,
+          "y": 112,
+          "raw_speed": 21,
+          "vertical_speed": 0,
+          "fall_force": 96,
+          "side_timer": 1,
+          "side_mask": 255
+        },
+        {
+          "frame": 6982,
+          "x": 879.8125,
+          "camera": 752,
+          "separation": 127,
+          "y": 112,
+          "raw_speed": 40,
+          "vertical_speed": 0,
+          "fall_force": 144,
+          "side_timer": 0,
+          "side_mask": 255
+        }
+      ]
+    },
+    "deep": {
+      "movie": "candidates/extended-walking-hold.fm2",
+      "movie_sha256": "0962b7a7d8d9747c5fc81310e47f93d136639fe55bb9ae01f71692bf42a9c5a3",
+      "episode": "l1-r9-g18-j6952",
+      "validation_sha256": "741a20eadea6c6530a4db86456316cfd6fe7ca0285b53b8db9519cbe34395a14",
+      "trace_sha256": "4ec1afd823d2cedffa141e698f0be438f6bc558e6a3de9de294cebab416cf045",
+      "matching_full_ram_frames": 73,
+      "checkpoints": [
+        {
+          "frame": 6924,
+          "x": 791.9375,
+          "camera": 680,
+          "separation": 111,
+          "y": 53,
+          "raw_speed": 0,
+          "vertical_speed": 0,
+          "fall_force": 96,
+          "side_timer": 16,
+          "side_mask": 254
+        },
+        {
+          "frame": 6925,
+          "x": 792.8125,
+          "camera": 680,
+          "separation": 112,
+          "y": 53,
+          "raw_speed": 0,
+          "vertical_speed": 0,
+          "fall_force": 96,
+          "side_timer": 16,
+          "side_mask": 253
+        },
+        {
+          "frame": 6931,
+          "x": 798.8125,
+          "camera": 680,
+          "separation": 118,
+          "y": 63,
+          "raw_speed": 0,
+          "vertical_speed": 2,
+          "fall_force": 96,
+          "side_timer": 16,
+          "side_mask": 253
+        },
+        {
+          "frame": 6932,
+          "x": 799.8125,
+          "camera": 680,
+          "separation": 119,
+          "y": 65,
+          "raw_speed": 0,
+          "vertical_speed": 3,
+          "fall_force": 96,
+          "side_timer": 16,
+          "side_mask": 253
+        },
+        {
+          "frame": 6944,
+          "x": 807.875,
+          "camera": 680,
+          "separation": 127,
+          "y": 112,
+          "raw_speed": 20,
+          "vertical_speed": 0,
+          "fall_force": 96,
+          "side_timer": 4,
+          "side_mask": 255
+        },
+        {
+          "frame": 6947,
+          "x": 812.125,
+          "camera": 680,
+          "separation": 132,
+          "y": 112,
+          "raw_speed": 24,
+          "vertical_speed": 0,
+          "fall_force": 96,
+          "side_timer": 1,
+          "side_mask": 255
+        },
+        {
+          "frame": 6948,
+          "x": 813.6875,
+          "camera": 681,
+          "separation": 132,
+          "y": 112,
+          "raw_speed": 25,
+          "vertical_speed": 0,
+          "fall_force": 96,
+          "side_timer": 0,
+          "side_mask": 255
+        },
+        {
+          "frame": 6982,
+          "x": 891.0625,
+          "camera": 759,
+          "separation": 132,
+          "y": 112,
+          "raw_speed": 40,
+          "vertical_speed": 0,
+          "fall_force": 144,
+          "side_timer": 0,
+          "side_mask": 255
+        }
+      ]
+    }
+  }
+}

@@ -91,3 +91,56 @@ next side contact. Use the same cutoffs and original-start replay rule.
 ```sh
 python3 experiments/E183-four-two-early-upper-side/scout.py recover-deep
 ```
+
+## Verified results
+
+Both scouts complete all 654 changed inputs. The running scout finds
+124 stopped contacts with the right foot in range. The walking scout
+finds 25. The [earlier running side](candidates/earlier-running-side.fm2)
+first touches at X788.4375/Y56 on 6913 with camera 677. The next update
+reverses the foot response. Five consecutive inward corrections reach
+X793.375/Y62 on 6918. This remains west of the side probe threshold
+when the feet drop below the upper row. It reaches X892.9375 at raw 40
+on 6982 with 120 integer camera pixels.
+
+The [walking crest](candidates/walking-crest.fm2) stops at X788.9375/Y53
+on 6923 with camera 677 and fall force 96. Seven consecutive inward
+foot responses carry it to X795.875/Y63 on 6930. It also loses the
+next side check and reaches X879.8125 at raw 40 on 6982 with 127 integer
+pixels. All 1,080 changed initial recoveries lack the follow-on east
+side response. Pinned FCEUX reproduces both of these histories from
+power-on, with 73 matching full game RAM snapshots each.
+
+The deeper walking stop adds 180 recoveries. Thirty-six reach the
+follow-on left side probe at Y65. The [extended walking hold](candidates/extended-walking-hold.fm2)
+reaches X798.8125/Y63 on 6931. The next side response adds one pixel
+at Y65 and refreshes the timer to 16 with camera 680. The lower row
+supports Mario at X807.875/Y112 on 6944. He reaches X812.125 with
+camera 680 and timer 1 on 6947 and carries the full 132 integer pixels
+to X891.0625 at raw 40 on 6982. That leaves 20.5625 pixels to the
+forward-position cutoff. Continuous running cap after 6947 alone
+could reach at most X899.625. Thirteen recoveries reach the required
+separation on 6982, and none reaches the position cutoff. Pinned
+FCEUX confirms the extended hold with 73 further matching snapshots.
+
+In total, the comparison completes 1,260 changed recoveries and proves
+that the lower-gravity arc can extend the west-camera hold. The tested
+way of producing that arc reaches the upper stop ten frames later than
+the E179 running jump. No route qualified for the source-pipe test.
+[Compact evidence](evidence.json)
+
+```sh
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E183-four-two-early-upper-side/candidates/earlier-running-side.fm2 \
+  --out local/experiments/E183/fceux-running-001 --start 6910 --end 6982
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E183-four-two-early-upper-side/candidates/walking-crest.fm2 \
+  --out local/experiments/E183/fceux-walking-001 --start 6910 --end 6982
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E183-four-two-early-upper-side/candidates/extended-walking-hold.fm2 \
+  --out local/experiments/E183/fceux-deep-001 --start 6910 --end 6982
+python3 experiments/E183-four-two-early-upper-side/catalog.py
+```
