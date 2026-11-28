@@ -67,3 +67,32 @@ when Mario is stopped or moving west. It cannot add a
 pixel to a capped forward step. A different object,
 earlier room control, or special transition still needs
 its own check.
+
+## Compare the matching pipe in the final room
+
+The water scout has a distinct pair of eastward corrections
+just after it drops off the starting pipe. Check whether
+the nearly identical opening geometry in the final dry
+room can apply that pair before full speed.
+
+Final control begins at X4152/Y144 on 17589. Its entrance
+pipe covers X4144–4175 with top Y176. E108's ordinary
+motion envelope is still west of the east departure at
+X4173 on 17612. A first east departure on 17613 cannot
+also reach the Y149 invalid-foot band. Before departure,
+descending feet still on the pipe would align at Y144
+through Y148. A last airborne sample above the surface is
+at most Y143, followed by at most five pixels of downward
+movement. This gives 17614 as the earliest candidate
+update for a horizontal eastward correction at the pipe.
+
+Both the rightmost pre-correction X4173.9375 and the +1
+response are generous. The resulting X4174.9375 on
+17614 has raw speed zero. Grant a full pixel on every
+remaining update to 17621. Starting from zero, even
++2 raw acceleration units every update through that
+window cannot exceed that displacement. The ordinary
+left-wall clamp and first pipe westward route have a
+separate bound. Check the relevant loaded columns,
+state envelope, and cap frame against the saved data.
+No new dry-room movie is introduced by this calculation.
