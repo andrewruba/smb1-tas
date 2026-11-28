@@ -62,12 +62,14 @@ def job(branch, trials, *, observe_launch=False):
                   "0x0086": {"min": 0, "max": 10}}
     flag = {**AREA, "0x000e": {"min": 4, "max": 5}, "0x001d": 3}
     start = max(5410, branch + 1)
-    milestones = [event("flag-floor", start, 5432, near_floor),
-                  event("running-flag-floor", start, 5432, {**near_floor, "0x0700": {"min": 25, "max": 40}}),
-                  event("flag", branch + 1, END, flag),
+    milestones = [event("flag", branch + 1, END, flag),
                   event("direct-flag", branch + 1, END, {**flag, "0x000e": 5}),
                   event("low-direct-flag", branch + 1, END,
                         {**flag, "0x000e": 5, "0x070f": {"min": 165, "max": 167}})]
+    if not observe_launch:
+        milestones[:0] = [event("flag-floor", start, 5432, near_floor),
+                          event("running-flag-floor", start, 5432,
+                                {**near_floor, "0x0700": {"min": 25, "max": 40}})]
     return dict(schema_version=2, branch_frame=branch, end_frame=END, trials=list(distinct.values()),
                 milestones=milestones, references={}, continuations=[],
                 trace_windows=[dict(start_frame=5418, end_frame=5424)] if observe_launch else [],
@@ -101,13 +103,17 @@ def cache(branch, original):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true")
+    parser.add_argument("--cache-only", action="store_true")
     args = parser.parse_args()
     sys.path.insert(0, str(ROOT / "scripts"))
     from try_inputs_v2 import h, validate_config
 
     selected, stop = archived_starts()
-    sources = [(f"brick-{index:02d}", support, point) for index, point in enumerate(selected, 1)]
-    sources.append(("cache", cache, stop))
+    if args.cache_only:
+        sources = [("cache-replay", cache, stop)]
+    else:
+        sources = [(f"brick-{index:02d}", support, point) for index, point in enumerate(selected, 1)]
+        sources.append(("cache", cache, stop))
     for batch, make, (branch, movie, _) in sources:
         original = [line.split("|")[2] for line in movie.read_text().splitlines() if line.startswith("|")]
         definition = make(branch, original)

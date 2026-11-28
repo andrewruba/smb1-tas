@@ -61,3 +61,44 @@ python3 experiments/E198-eight-four-east-lip-drop/drop.py check
 python3 experiments/E198-eight-four-east-lip-drop/drop.py play
 python3 experiments/E198-eight-four-east-lip-drop/drop.py inspect
 ```
+
+## Observed drop and return test
+
+All 488 configured schedules complete and reach the lower floor. The
+game selects water in 194. The earliest reaches loaded ground on 16505
+at X3457.9375/Y128 and raw +25, one update earlier than the earliest
+E185 result. The projected leader is on the floor at X3453.8125 and
+raw +19 on 16505, then selects water on 16509 at X3457.4375 and raw +12.
+As in E185, the early projection grants better braking and acceleration
+than any controller history yet measured. Straight Left+B through 16532
+gives a best deadline projection of X3408.25, 3.3125 pixels east of the
+mouth. There is no earlier pipe entry in this observation window.
+
+For the return check, use the first measured loaded floor state of each
+of the 194 controller histories. Verify the ordinary grounded update
+against the recorded follow-through in the earliest loaded, leading
+early-projection and leading 16532 histories. Enumerate the horizontal,
+B and Down masks without A while keeping the furthest-west X for each
+equal frame and horizontal movement state. The floor model runs only
+with water already selected, and assumes unobstructed terrain between
+X3422 and X3506. Prune a state that would still be more than eight pixels
+east of the mouth under the generous 16548 projection. Stop with an
+incomplete comparison beyond 15 million updates or 150,000 states in a
+layer.
+
+For each takeoff on 16528–16533, select up to four launch profiles by
+optimistic deadline position, distinct in raw horizontal speed and
+facing and moving left at raw speed at least 19. Replay the exact ground
+sequence, then use Left+B+A for four through eight updates. Hold Left+B
+or B alone after release through 16547. Use Down alone or Left+B+Down on
+16548 and Down alone on 16549–16550. This defines up to 480 distinct
+schedules and at most 129,758 native advances including the original
+prefix and two parent controls. Observe the actual vertical pipe latch
+and playable water through 16723. Verify any early latch and arrival in
+pinned FCEUX from power-on. A verified timing gain also requires an
+earlier calibrated displayed axe and the completed ending.
+
+```sh
+python3 experiments/E198-eight-four-east-lip-drop/follow.py screen
+python3 experiments/E198-eight-four-east-lip-drop/follow.py play
+```

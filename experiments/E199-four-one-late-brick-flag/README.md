@@ -105,3 +105,34 @@ early brick, cached stop, and any new competitive flag contact.
 python3 experiments/E199-four-one-late-brick-flag/follow.py --check
 python3 experiments/E199-four-one-late-brick-flag/follow.py
 ```
+
+## Verified geometry and bounded continuation result
+
+The [earliest brick support](candidates/early-brick.fm2) reaches
+X3510.5/Y112 at running speed on 5386. The [cached stop](candidates/cached-floor.fm2)
+reaches X3586.9375/Y176 on 5417 with raw speed zero and cache 40.
+Pinned FCEUX 2.8.0 independently confirms each from power-on
+and matches 12 native full-RAM snapshots per movie.
+
+The eight brick batches complete 728 changed controllers.
+Their 400 ordinary flag grabs are all engine 4, with the
+earliest on 5418, including a grab at Y84. The separate
+48-history cached jump batch
+reaches the desired Y166 on 5419, with the best X3587 still
+three pixels short of the shaft. Its earliest later grab is
+ordinary at Y140 on 5429. No input reaches a direct engine-5
+grab through 5440. Neither arm qualifies for new playable
+4-2 or calibrated finish timing.
+
+The initial cached batch rejected a milestone that was
+already true when playback branched. The completed repeat
+removes the redundant floor milestones for that batch and
+uses the same 48 inputs and update budget. Its failed run
+report and the two successful emulator traces are pinned
+in the [compact evidence](evidence.json).
+
+```sh
+python3 experiments/E199-four-one-late-brick-flag/follow.py --cache-only
+python3 experiments/E199-four-one-late-brick-flag/catalog.py \
+  | diff -u experiments/E199-four-one-late-brick-flag/evidence.json -
+```
