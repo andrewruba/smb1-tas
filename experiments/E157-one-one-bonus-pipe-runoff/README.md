@@ -80,3 +80,30 @@ with the first batch before transferring a new approach.
 ```sh
 python3 experiments/E157-one-one-bonus-pipe-runoff/runoff.py --ground
 ```
+
+The grounded batch completes 780 distinct changed histories.
+Its fastest route reaches X2664.3125/Y154 on 1086 with raw
+40. It is 4.1875 pixels behind R000 and remains airborne.
+It supplies a different drop but can no longer gain position
+through ordinary capped motion from that point.
+
+## Exact last-contact screen
+
+Start from the E090 comparison's 1069 X2632.5/Y141, with
+raw 24, force 240 and facing 3. Reuse the E127 movement
+and small-player terrain checks with the observed E025
+surface tiles. Compare the full modeled motion tuple with
+the native baseline, E090 comparison, fastest new hop,
+and the fastest new hop's pinned FCEUX observations.
+
+Enumerate every distinct direction, B and A input class
+through 1086, with the grounded Down filter. Keep paths
+that could reach the E090 position X2669.0625 under the
+optimistic motion limit. Measure the best full-speed floor
+position. Stop with incomplete evidence above 250,000
+retained states or two million transitions. A better pose
+would earn a native replay before the flag experiment.
+
+```sh
+python3 experiments/E157-one-one-bonus-pipe-runoff/lip.py
+```
