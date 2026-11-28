@@ -71,3 +71,27 @@ Replay a competitive endpoint and selected new movement from power-on.
 python3 experiments/E171-one-one-surface-input-screen/carry.py --check
 python3 experiments/E171-one-one-surface-input-screen/carry.py
 ```
+
+## Verified outcome
+
+The [early lead](candidates/early-lead.fm2) reaches X2639.0625/Y144
+on 1073 at raw speed 28. Pinned FCEUX confirms position, speed, stored
+force and falling state. The lead is 1/8 pixel over the E090 movie on
+that update. The best terminal position in either screen ties E090 on
+1086. The first pinned replay timed out before recording the window.
+An identical movie replayed through 1086 with the offscreen backend.
+
+The carry batch completes 26 changed histories from 13 tied phases.
+Twelve reach playable 1-2 on 2507, one interval behind R000, and none
+reaches the direct low flag grab. The [selected grounded phase](candidates/grounded-phase.fm2)
+holds X2669.0625 at raw 40 on 1086 with force 40. It reaches the castle
+on 1446, writes the timer on 1849 and reaches 1-2 on 2507. Pinned FCEUX
+matches all 17 overlapping full game RAM observations. There is no new
+timing candidate in the tested inputs or continuations.
+
+```sh
+python3 experiments/E171-one-one-surface-input-screen/catalog.py
+```
+
+[Compact evidence](evidence.json) records the native observations and
+both original-start replays. Full traces remain in ignored local storage.
