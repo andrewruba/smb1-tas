@@ -107,3 +107,38 @@ Left+B through 7665. Cap the supplement at 384 changed histories
 plus direct and restored controls. Confirm the best actual support
 from power-on in pinned FCEUX. If an actual support meets the bound,
 test its World 8 pipe entry and the calibrated finish in gameplay.
+
+### Verified lower-speed results
+
+The calculation matches support or no support on all 384 masks
+from the first six native batches, including all eight measured
+landing poses. Across 171 observed near-lip states, it evaluates
+10,944 three-input schedules and 343,673 movement updates.
+The slower pool has 111 starts at raw +1 through +24. Select the
+three strongest distinct projected pipe supports and three more
+from different reland frames. The selected starts span 7628–7632
+at raw +11 through +20.
+
+The six new batches complete 378 changed histories and six restored
+controls. They produce 165 right-pipe supports. All 384 input masks
+match the calculated support outcome and pose. The
+[strongest support](candidates/slow-support.fm2) relands on 7631 at
+X954.6875/Y32 with raw speed +13. Left+Right+B, B, and B put it
+over the lip on 7634 at X957.0625. It clears the roof at
+X958.375/Y56 on 7644 with raw −5 and reaches the right pipe
+on 7662 at X937.625/Y128 with raw −24.
+
+Pinned FCEUX from power-on matches all 2,048 RAM bytes at five native
+checkpoints. The relaxed return projects X821.125 on 7710, 3.4375
+pixels closer than E253's first continuation and **8.1875 pixels
+east** of the mouth cutoff. The replay ends at the support horizon.
+[Lower-speed evidence](slow-evidence.json) · [Result rows](results.csv)
+
+```sh
+python3 -B experiments/E253-four-two-earlier-roof-reland/slow.py check
+python3 -B experiments/E253-four-two-earlier-roof-reland/slow.py run
+python3 -B experiments/E253-four-two-earlier-roof-reland/slow.py select
+python3 -B experiments/E253-four-two-earlier-roof-reland/slow.py verify
+python3 -B experiments/E253-four-two-earlier-roof-reland/slow.py report \
+  | diff -u experiments/E253-four-two-earlier-roof-reland/slow-evidence.json -
+```
