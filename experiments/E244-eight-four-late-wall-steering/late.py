@@ -184,9 +184,41 @@ def replay_config(leaders, archive):
                             max_emulated_frames=prior.BRANCH + (len(trials) + 2) * (FISH_END - prior.BRANCH)))
 
 
+def confirmed(result):
+    selected = Path(__file__).with_name("candidates") / "late-steering.fm2"
+    native = OUT / "native-001"
+    native_report = json.loads((native / "run.json").read_text())
+    assert native_report["status"] == "complete" and native_report["counters"]["control_replays"] == 1
+    assert prior.digest(selected) == native_report["candidate_sha256"]["leader-1.fm2"]
+    pinned = OUT / "fceux-leading-001"
+    replay = json.loads((pinned / "validation.json").read_text())
+    trace = pinned / "trace.csv"
+    runtime = json.loads((ROOT / "toolchain.json").read_text())
+    assert replay["status"] == "complete" and replay["trace_sha256"] == prior.digest(trace)
+    assert replay["hashes"]["movie"] == prior.digest(selected)
+    assert replay["hashes"]["rom"] == runtime["baseline"]["rom_file_sha256"]
+    assert replay["hashes"]["emulator"] == runtime["fceux"]["binary_sha256"]
+    frames = {int(row["frame"]): row["ram_hex"] for row in wall.rows(trace)}
+    assert list(frames) == list(range(START, FISH_END + 1))
+    matches = {}
+    for file in ("trace.csv", "milestones.csv"):
+        path = native / file
+        assert prior.digest(path) == native_report["outputs_sha256"][file]
+        matches[file] = [int(row["frame"]) for row in wall.rows(path) if row["episode_id"] == "leader-1"
+                         and frames[int(row["frame"])] == row["ram_hex"]]
+    assert matches["trace.csv"] == list(range(START, 16186))
+    assert matches["milestones.csv"] == [16185, 16355]
+    at_deadline = bytes.fromhex(frames[END])
+    assert at_deadline[0x0B] & 4
+    assert wall.observed(at_deadline).x / 16 == result["observed"]["leaders"][0]["x"]
+    return dict(movie_sha256=prior.digest(selected), pinned_trace_sha256=prior.digest(trace),
+                native_fceux_match_frames=matches["trace.csv"],
+                pipe=matches["milestones.csv"][0], fish=matches["milestones.csv"][1])
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", choices=("check", "screen", "replay"))
+    parser.add_argument("action", choices=("check", "screen", "replay", "report"))
     action = parser.parse_args().action
     measured, archive = observations()
     checks = checked_model()
@@ -205,6 +237,9 @@ def main():
         return
     result = json.loads(path.read_text())
     assert result["checks"] == checks
+    if action == "report":
+        print(json.dumps(dict(**result, verified=confirmed(result)), indent=2))
+        return
     leaders = result["observed"]["leaders"]
     if not leaders:
         print("The measured screen found no path to the E102 comparison threshold.")

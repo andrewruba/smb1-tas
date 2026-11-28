@@ -65,3 +65,31 @@ python3 -B experiments/E244-eight-four-late-wall-steering/late.py replay
 
 Keep exhaustive model, replay and save output under
 `local/experiments/E244/`.
+
+## Verified result
+
+The model matches the 80 existing E155 updates and all 19 additional
+updates of the delayed E102 replay. The 24 measured starts complete
+41,840 modeled advances. The 9,216 hypothetical phases complete
+7,801,736 more. The closest hypothetical position with effective
+Down is X2434.1875, still 1.8125 pixels short.
+
+All four selected measured paths replay in the native game. Pinned
+FCEUX verifies the [leading controller movie](candidates/late-steering.fm2)
+from power-on and matches 22 native frame snapshots plus both transition
+observations. Mario reaches X2434.0625/Y64 on 16183 with effective Down,
+a quarter pixel farther than E102's fixed late route. He is already
+grounded before that update. Entry occurs on 16185 and playable fish
+room starts on 16355, one frame after R000. The earlier ordinary
+foothold in E129 retains its 1/16-pixel miss as the stronger route.
+
+[Compact evidence](evidence.json)
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 -B experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E244-eight-four-late-wall-steering/candidates/late-steering.fm2 \
+  --out local/experiments/E244/fceux-leading-001 --start 16164 --end 16365
+python3 -B experiments/E244-eight-four-late-wall-steering/late.py report \
+  | diff -u experiments/E244-eight-four-late-wall-steering/evidence.json -
+```

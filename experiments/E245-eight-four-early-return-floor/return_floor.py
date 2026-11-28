@@ -37,8 +37,11 @@ def read_rows(path):
 def control():
     report = json.loads((PIN / "validation.json").read_text())
     trace = PIN / "trace.csv"
+    runtime = json.loads((ROOT / "toolchain.json").read_text())
     assert report["status"] == "complete"
     assert report["hashes"]["movie"] == digest(MOVIE) == MOVIE_SHA
+    assert report["hashes"]["rom"] == runtime["baseline"]["rom_file_sha256"]
+    assert report["hashes"]["emulator"] == runtime["fceux"]["binary_sha256"]
     assert report["trace_sha256"] == digest(trace) == TRACE_SHA
     observed = {int(row["frame"]): bytes.fromhex(row["ram_hex"]) for row in read_rows(trace)}
     assert (x_ticks(observed[BRANCH]), ram_state(observed[BRANCH])[:4],
@@ -157,9 +160,13 @@ def roots(archived):
             names.add(candidate["id"])
         if len(chosen) == 8:
             break
+    best_left = {}
+    for frame in (16529, 16530, 16531, 16532):
+        best_left[frame] = min((row for row in ranked if row["frame"] == frame),
+                               key=lambda row: (row["speed"], row["x"]), default=None)
     return chosen + [stock], dict(selected=len(selections), earliest=min((item[2] for item in selections), default=None),
                                   distinct_floor=len(ranked), early_floor=len(earlier),
-                                  best_floor=ranked[:4])
+                                  best_floor=ranked[:4], best_left_by_frame=best_left)
 
 
 def return_inputs(chosen):
@@ -201,6 +208,51 @@ def summary(archived, chosen, scout):
                 best_deadline=deadline[:4])
 
 
+def verify_movie(label, native, trial, replay):
+    movie = Path(__file__).with_name("candidates") / f"{label}.fm2"
+    process = OUT / f"{native}-001" / "run.json"
+    manifest = json.loads(process.read_text())
+    movie_hash = digest(movie)
+    assert manifest["candidate_sha256"][f"{trial}.fm2"] == movie_hash
+    directory = OUT / replay
+    result = json.loads((directory / "validation.json").read_text())
+    trace = directory / "trace.csv"
+    runtime = json.loads((ROOT / "toolchain.json").read_text())
+    assert result["status"] == "complete" and result["trace_sha256"] == digest(trace)
+    assert result["hashes"]["movie"] == movie_hash
+    assert result["hashes"]["rom"] == runtime["baseline"]["rom_file_sha256"]
+    assert result["hashes"]["emulator"] == runtime["fceux"]["binary_sha256"]
+    observations = {int(row["frame"]): row["ram_hex"] for row in read_rows(trace)}
+    matches = {}
+    for file in ("trace.csv", "milestones.csv"):
+        expected = [row for row in records(native, file) if row["episode_id"] == trial]
+        assert all(observations[int(row["frame"])] == row["ram_hex"] for row in expected)
+        matches[file] = [int(row["frame"]) for row in expected]
+    assert matches["trace.csv"] and matches["milestones.csv"]
+    return dict(movie_sha256=movie_hash, trace_sha256=digest(trace), matched=matches)
+
+
+def finish(movie_hash):
+    out = OUT / "finish-001"
+    report = json.loads((out / "measurement.json").read_text())
+    runtime = json.loads((ROOT / "toolchain.json").read_text())
+    trace = out / "trace.csv"
+    assert report["status"] == "complete" and report["trace_sha256"] == digest(trace)
+    assert report["hashes"]["movie"] == movie_hash
+    assert report["hashes"]["rom"] == runtime["baseline"]["rom_file_sha256"]
+    assert report["hashes"]["emulator"] == runtime["fceux"]["binary_sha256"]
+    calibration = ROOT / "local/experiments/E001/calibration-001/baseline-a"
+    displayed = report["published_convention_frame"]
+    images_match = []
+    for frame in (17867, 17868, 17869):
+        name = f"frame-{frame}.png"
+        got = out / name
+        images_match.append(got.exists() and digest(got) == digest(calibration / name))
+    return dict(events=report["events"], displayed_axe=displayed, full_completion=report["full_completion"],
+                playable_water=report["underwater_ready_frame"], baseline_png_matches=images_match,
+                trace_sha256=digest(trace))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", choices=("check", "scout", "return", "report"))
@@ -221,7 +273,12 @@ def main():
             # 162 distinct input schedules per root, at most three roots per batch.
             run(f"return-{part}", config(paths[486 * part:486 * (part + 1)], False))
     else:
-        print(json.dumps(summary(archived, chosen, scout), indent=2))
+        data = summary(archived, chosen, scout)
+        selector = verify_movie("early-selector", "scout-1", "a16507-h1-p65-i64-r0", "fceux-selector-001")
+        water = verify_movie("water-tie", "return-0", "r3-d1-p66-a6-s0-e4", "fceux-return-001")
+        data["verified"] = dict(early_selector=selector, return_movie=water,
+                                finish=finish(water["movie_sha256"]))
+        print(json.dumps(data, indent=2))
 
 
 if __name__ == "__main__":

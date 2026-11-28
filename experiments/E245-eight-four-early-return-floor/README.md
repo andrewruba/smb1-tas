@@ -46,8 +46,8 @@ subpixel X and speed. Keep full trace frames 16524–16534. Compare
 to the exact E241 controls. Prioritize distinct loaded footings
 by relaxed leftward travel to 16548, then earlier floor; reserve
 one for the earliest distinct floor reached before 16531. Keep
-up to eight candidates, plus the exact 16531 E241 control root
-if it does not already appear. Eligible stock ground roots have
+up to eight candidates, plus a separate return using the exact
+16531 E241 control prefix. Eligible stock ground roots have
 X3426–3468 and are grounded no later than 16532. The return
 comparison below stays in actual emulator gameplay.
 
@@ -70,7 +70,46 @@ original-start finish attempt.
 python3 -B experiments/E245-eight-four-early-return-floor/return_floor.py check
 python3 -B experiments/E245-eight-four-early-return-floor/return_floor.py scout
 python3 -B experiments/E245-eight-four-early-return-floor/return_floor.py return
-python3 -B experiments/E245-eight-four-early-return-floor/return_floor.py report
 ```
 
 Bulk output remains under `local/experiments/E245/`.
+
+## Verified result
+
+The 504 scouts produce 425 changed histories that select water.
+Pinned FCEUX verifies the [early selector](candidates/early-selector.fm2)
+selects water on 16509 at X3457.4375/Y116 and raw speed +18.
+That is five updates before E241 and six before R000. Its ground
+contact on 16530 is much farther east and still moving right.
+The grounded scouts select water as early as 16510. Across all
+changed scouts, the strongest loaded ground speeds on 16529–16532
+are respectively −19, −21, −24 and −26. The last two tie the
+E241 return setup. None reaches leftward running speed a frame early.
+
+The 1,458 scheduled returns include 12 water arrivals. Eight tie
+playable water on 16719 and four arrive on 16720. The
+[retained return](candidates/water-tie.fm2) has effective Down at
+X3406.5/Y80 on 16548, 1.5625 pixels east of the mouth threshold.
+Pinned FCEUX matches the observed approach, the pipe entry on
+16549, and the playable water frame. The full original-start
+replay ties the displayed axe on 17,868 and the ending on
+18,757. All three axe-neighborhood images match E001 byte for
+byte. The tested earlier selector and floor histories leave
+insufficient westward pace for an earlier entry.
+
+[Compact evidence](evidence.json)
+
+```sh
+export QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy
+python3 -B experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E245-eight-four-early-return-floor/candidates/early-selector.fm2 \
+  --out local/experiments/E245/fceux-selector-001 --start 16501 --end 16534
+python3 -B experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E245-eight-four-early-return-floor/candidates/water-tie.fm2 \
+  --out local/experiments/E245/fceux-return-001 --start 16547 --end 16722
+python3 -B scripts/measure_timing.py \
+  --movie experiments/E245-eight-four-early-return-floor/candidates/water-tie.fm2 \
+  --out local/experiments/E245/finish-001 --limit 19000
+python3 -B experiments/E245-eight-four-early-return-floor/return_floor.py report \
+  | diff -u experiments/E245-eight-four-early-return-floor/evidence.json -
+```
