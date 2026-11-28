@@ -1,0 +1,214 @@
+{
+  "prior_e227_contacts": {
+    "j3559h5-b3560h4-standard-long": {
+      "last_support_x": 2924.1875,
+      "first_injury_frame": 3699
+    },
+    "j3559h5-b3560h4-standard-short": {
+      "last_support_x": 2922.375,
+      "first_injury_frame": 3699
+    },
+    "j3559h5-b3561h4-standard-long": {
+      "last_support_x": 2924.0625,
+      "first_injury_frame": 3699
+    },
+    "j3559h5-b3561h4-standard-short": {
+      "last_support_x": 2922.25,
+      "first_injury_frame": 3699
+    }
+  },
+  "roof": {
+    "native_manifest_sha256": "2a4981e12f83fd8f8a0abb715d677e0062ec38d256cae3a57dfaa916397c8ddc",
+    "trace_sha256": "3054862fc08fedcb7c764837e8d075e51b834904382bcde622bb18b875bce8c1",
+    "config_sha256": "dfef3e382042919a7bc1bb4c2039f2dfbbdf8e07d0ebdd866bf33bf663d30caa",
+    "counters": {
+      "episodes": 316,
+      "control_replays": 1,
+      "emulated_frames": 115242,
+      "comparison_frames": 352
+    },
+    "baseline_movie_sha256": "95d9e5dfc33fcb0b9f69b0739692aea523a11533f34b87d0c512875e52b7f8d3",
+    "changed_injuries_by_frame": {
+      "3693": 35,
+      "3695": 105,
+      "3697": 175
+    },
+    "milestones": {
+      "middle-support": {
+        "histories": 35,
+        "earliest_frame": 3696
+      },
+      "past-plant-live": {
+        "histories": 0,
+        "earliest_frame": null
+      },
+      "warp-four": {
+        "histories": 0,
+        "earliest_frame": null
+      },
+      "world-four-pipe": {
+        "histories": 0,
+        "earliest_frame": null
+      },
+      "world-four-playable": {
+        "histories": 0,
+        "earliest_frame": null
+      }
+    }
+  },
+  "rebound": {
+    "native_manifest_sha256": "68199c70d81c777724e9abb243f7fb32b388620c7c7666c3c3d509e8b73fabbe",
+    "trace_sha256": "70d834e744ce882eab6a7bfac31f8345f388fb2434ca4d11162825df7757e8e5",
+    "config_sha256": "7ed798e9729a256ae2370b947c607b1f6f1162cf1c2bac1d72c8082136cee38f",
+    "counters": {
+      "episodes": 141,
+      "control_replays": 1,
+      "emulated_frames": 48002,
+      "comparison_frames": 312
+    },
+    "baseline_movie_sha256": "c2354eb2ce2f65d8a94ad65115fa6670db5828445e16d23477acd228f4deb6d7",
+    "changed_injuries_by_frame": {},
+    "milestones": {
+      "middle-support": {
+        "histories": 0,
+        "earliest_frame": null
+      },
+      "past-plant-live": {
+        "histories": 140,
+        "earliest_frame": 3703
+      },
+      "warp-four": {
+        "histories": 140,
+        "earliest_frame": 3707
+      },
+      "world-four-pipe": {
+        "histories": 0,
+        "earliest_frame": null
+      },
+      "world-four-playable": {
+        "histories": 0,
+        "earliest_frame": null
+      }
+    }
+  },
+  "rebound_first_attempt": {
+    "log_sha256": "c085000fe47f3a8452b3cb52e03a19a16f7a45584a99b3e470b71735128fd4fa",
+    "changed_histories": 0,
+    "repaired_predicate": "middle-support previous airborne state"
+  },
+  "witness": {
+    "episode": "bounce-a1-neutral-edge-turn3704-hop0-cap0",
+    "movie": "candidates/middle-pipe-rebound.fm2",
+    "hashes": {
+      "movie": "38a4c5f3faaa605c23aadcfe9928f7b842a27b32120fd2fe48facadb8c3ab6dc",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+      "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+    },
+    "trace_sha256": "b384c269634451722c1125f8ee024f631c319a4b5e60190c8cbd677f5184f4e1",
+    "matching_full_ram_frames": 60,
+    "checkpoints": [
+      {
+        "frame": 3698,
+        "x": 2924.1875,
+        "y": 128,
+        "speed": 40,
+        "state": 0,
+        "engine": 8,
+        "camera": 2794,
+        "warp_control": 1
+      },
+      {
+        "frame": 3699,
+        "x": 2926.6875,
+        "y": 123,
+        "speed": 40,
+        "state": 1,
+        "engine": 8,
+        "camera": 2796,
+        "warp_control": 1
+      },
+      {
+        "frame": 3703,
+        "x": 2936.6875,
+        "y": 107,
+        "speed": 40,
+        "state": 1,
+        "engine": 8,
+        "camera": 2806,
+        "warp_control": 1
+      },
+      {
+        "frame": 3707,
+        "x": 2946.0625,
+        "y": 100,
+        "speed": 36,
+        "state": 1,
+        "engine": 8,
+        "camera": 2816,
+        "warp_control": 4
+      },
+      {
+        "frame": 3714,
+        "x": 2960.25,
+        "y": 109,
+        "speed": 30,
+        "state": 1,
+        "engine": 8,
+        "camera": 2816,
+        "warp_control": 4
+      },
+      {
+        "frame": 3733,
+        "x": 2978.5,
+        "y": 128,
+        "speed": -5,
+        "state": 0,
+        "engine": 8,
+        "camera": 2816,
+        "warp_control": 4
+      },
+      {
+        "frame": 3758,
+        "x": 2953.5625,
+        "y": 139,
+        "speed": -24,
+        "state": 2,
+        "engine": 8,
+        "camera": 2816,
+        "warp_control": 4
+      },
+      {
+        "frame": 3766,
+        "x": 2942.5625,
+        "y": 171,
+        "speed": 0,
+        "state": 2,
+        "engine": 8,
+        "camera": 2816,
+        "warp_control": 4
+      },
+      {
+        "frame": 4010,
+        "x": 2962.9375,
+        "y": 152,
+        "speed": 5,
+        "state": 1,
+        "engine": 8,
+        "camera": 2816,
+        "warp_control": 4
+      }
+    ],
+    "east_of_mouth_on_3758": 92.625
+  },
+  "ordinary_return_bound": {
+    "branch": 3698,
+    "deadline": 3758,
+    "branch_x": 2924.1875,
+    "observed_max_y_on_3714": 109,
+    "max_y_bound_through_3717": 124,
+    "westward_projection": 2867.1875,
+    "east_of_mouth": 6.25
+  }
+}

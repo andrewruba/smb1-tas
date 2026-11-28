@@ -157,6 +157,8 @@ def plan(case):
         event("world-four-playable", 3920, END,
               {**WORLD_FOUR, "0x000e": 8, "0x074e": 1, "0x0750": 194, "0x0751": 6}, "section"),
     ]
+    if case == "rebound":
+        events[0]["previous"] = {"0x001d": {"min": 1, "max": 2}}
     windows = ([window(3658, 3666), window(3693, 3714)] if case == "roof" else [window(3698, 3714)])
     windows.extend((window(3733, 3738), window(3757, 3767), window(3958, 3982)))
     return config(branch, END, list(schedules(case)), events, windows)
@@ -178,11 +180,12 @@ def main():
                               previous_contacts=preflight), indent=2))
         return
     OUT.mkdir(parents=True, exist_ok=True)
-    path = OUT / f"{args.case}.json"
+    run = "rebound-002" if args.case == "rebound" else "roof-001"
+    path = OUT / ("rebound-002.json" if args.case == "rebound" else "roof.json")
     with path.open("xb") as stream:
         stream.write(data)
     subprocess.run([sys.executable, "-B", str(HARNESS), "--config", str(path), "--movie", str(movie),
-                    "--out", str(OUT / f"{args.case}-001"), "--timeout", "240"], cwd=ROOT, check=True)
+                    "--out", str(OUT / run), "--timeout", "240"], cwd=ROOT, check=True)
 
 
 if __name__ == "__main__":

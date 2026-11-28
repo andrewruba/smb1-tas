@@ -82,3 +82,58 @@ for route in roof rebound; do
   python3 -B experiments/E231-one-two-middle-pipe-plant/clear.py play "$route"
 done
 ```
+
+## Verified result
+
+The roof batch completed all 315 changed histories. Thirty-five
+reach middle-pipe support and all 315 enter the injury engine.
+The rebound batch completed all 140 changed histories. Every
+rebound survives past the middle Piranha on 3703 and activates
+the correct warp mapping on **3707**, two updates ahead of E188.
+Neither batch reaches the World 4 pipe or playable 4-1 within
+the measured window.
+
+The [selected rebound](candidates/middle-pipe-rebound.fm2) presses
+A alone on 3699. It rises to Y123 at X2926.6875 and stays live.
+Left+B starts on 3704. On 3707 the camera reaches X2816 and the
+warp activates with Mario at X2946.0625/Y100 and raw speed 36.
+On 3733 Mario is on the farther pipe at X2978.5/Y128 with speed −5.
+Its Down attempt on 3758 is the farthest west of the rebound batch
+at X2953.5625/Y139, 92.625 pixels east of the World 4 mouth. Pinned
+FCEUX from power-on matches 59 trace samples and the 4010 terminal
+RAM state. The two-frame warp activation gain is local.
+
+### Ordinary return bound from the immediate jump
+
+The exact 3698 branch starts at raw and cached speed +40. The
+saved block-buffer columns X2912–2976 contain air in the tile
+rows Y48–144. The one-update A release gives the fastest ordinary
+descent and reaches Y109 on 3714. This agrees with the greatest
+Y across all 140 variants on that update. Granting five more
+pixels per update gives Y124 on 3717. That still leaves both the
+feet and side probes above the pipe tops during the first 19
+jump updates.
+
+Grant two units of raw braking on every update until speed −40.
+From 3718 onward also grant one full pixel west whenever the
+ordinary movement is smaller, without taking away speed. The
+result can cover 57 pixels west from the branch by 3758. Its
+X2867.1875 is still 6.25 pixels east of the mouth. This upper
+bound grants an ideal landing and covers ordinary movement with
+single terrain corrections from the exact immediate-jump root.
+
+The first rebound process stopped before changed inputs because
+the middle-support predicate was already true at the branch.
+The successful attempt records that diagnostic only after a prior
+airborne update. Both configs contain the same controller histories,
+starting movie, and horizon. The [compact evidence](evidence.json)
+checks the correction and the saved comparison.
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E231-one-two-middle-pipe-plant/candidates/middle-pipe-rebound.fm2 \
+  --out local/experiments/E231/fceux-rebound-001 --start 3698 --end 4010
+python3 -B experiments/E231-one-two-middle-pipe-plant/catalog.py \
+  | diff -u experiments/E231-one-two-middle-pipe-plant/evidence.json -
+```
