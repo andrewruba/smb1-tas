@@ -57,3 +57,36 @@ new contact in pinned FCEUX from the original start.
 python3 experiments/E201-four-two-last-lower-step/scout.py --check
 python3 experiments/E201-four-two-last-lower-step/scout.py
 ```
+
+## Verified results
+
+All 378 changed movies and the restoration comparison complete.
+Every trial obtains the intended X738.5625/Y64 support at raw and
+cached speed 24 on 7541 and starts the shallow jump on 7542. The
+next stair stops horizontal speed on that first jumping update at
+Y60 and refreshes the stop on 7543 at Y56 in every trial. Thirty-seven
+reach a normal Y48 landing. None records an inward foot correction
+or reaches the inner probe or chamber.
+
+Even with two raw units of braking on the launch, the lowest forward
+speed would move X738.5625 to X739.9375 before collision. The right
+side probe can already reach the stair there. E113 enters the
+equivalent rising Y56 at X738.9375, one sixteenth of a pixel west of
+the first integer X that puts the side probe inside the stair.
+
+The [best shallow witness](candidates/later-shallow-launch.fm2)
+is at X739.0625/Y60 with zero speed on 7542, then X738.0625/Y56 on
+7543. It reaches X751.875/Y47 on 7560, 8.375 pixels west of E113's
+deepest Y47 contact. Pinned FCEUX 2.8.0 matches all 28 overlapping
+full-RAM snapshots. The [compact evidence](evidence.json) pins the
+input histories and traces. No route qualifies for a warp latch or
+playable split test.
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E201-four-two-last-lower-step/candidates/later-shallow-launch.fm2 \
+  --out local/experiments/E201/fceux-later-shallow-launch-001 --start 7539 --end 7566
+python3 experiments/E201-four-two-last-lower-step/catalog.py \
+  | diff -u experiments/E201-four-two-last-lower-step/evidence.json -
+```
