@@ -220,6 +220,16 @@ frame and a final warp-pipe frame relative to E117's roof
 route. The suspected earlier 8-1 boundary still needs the
 World 8 pipe by 7710.
 
+The saved E122 replay also measures the missed tick directly. The World 8
+pipe starts its 48-update descent on 7711. On 7766 the lives-screen
+timer is still zero and the interval counter is zero. On 7767 the
+interval first reloads to 20 and the screen routine then sets its
+timer to seven. The first usable decrement is therefore on 7788.
+Holding the same loading path and interval phase, setting the lives
+timer by 7766 would catch the preceding tick and project playable
+8-1 on 7912. The [catalog evidence](evidence.json) retains these
+checkpoints from the original FCEUX replay.
+
 Two independent clip changes improve the approach further.
 [Right during the three earliest capped coast updates](candidates/phase3-approach.fm2)
 on 6773–6775 gives a 6796 clip X479.375 and a 7152 approach

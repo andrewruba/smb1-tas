@@ -116,6 +116,21 @@ def main():
     assert next(f for f, r in states.items() if r[0x75F] == 7 and r[0x0E] == 3) == 7711
     assert next(f for f, r in states.items() if r[0x75F] == 7 and r[0x0E] == 8) == 7933
 
+    # Record the tick missed by the fastest verified World 8 pipe entry.
+    samples = (7711, 7759, 7760, 7761, 7766, 7767, 7788, 7914, 7933)
+    transitions = [(states[frame][0x6DE], states[frame][0x73C],
+                    states[frame][0x77F], states[frame][0x7A0]) for frame in samples]
+    assert transitions == [
+        (48, 12, 12, 0), (0, 12, 6, 0), (0, 0, 5, 0), (0, 0, 5, 0),
+        (0, 6, 0, 0), (0, 7, 20, 7), (0, 7, 20, 6), (0, 8, 20, 7), (0, 12, 1, 7),
+    ]
+    assert all(states[frame][0x7A0] == 0 and states[frame][0x747] == 0
+               for frame in range(7711, 7767))
+    route["intermission"] = [
+        dict(frame=frame, pipe_timer=pipe, screen_task=task, interval=interval, screen_timer=timer)
+        for frame, (pipe, task, interval, timer) in zip(samples, transitions)
+    ]
+
     folder = OUT / "timing-retimed-roof-001"
     timing = read(folder / "measurement.json")
     verify_hashes(timing, movie)
