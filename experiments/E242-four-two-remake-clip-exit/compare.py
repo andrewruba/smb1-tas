@@ -2,7 +2,7 @@
 """Replay the exact remake clip with a bounded set of 4-2 jump inputs."""
 
 import argparse
-from concurrent.futures import ThreadPoolExecutor
+import os
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -19,6 +19,8 @@ from remainder import (CHECKPOINT, DEEP, MOVIE, MOVIE_SHA, TARGET, camera, cours
 
 OUT = ROOT / "local/experiments/E242"
 VERIFY = ROOT / "experiments/E105-eight-four-nearer-fish/verify.py"
+WORKER = Path(__file__).with_name("replay.lua")
+BATCH = OUT / "single-emulator-001"
 ROOT_SHA = "158aa17176ed1a61c2bd1b8834a7de5055d28e5254f612233c32f2f1e6f4ebda"
 MODEL_LIMIT = 2_000_000
 
@@ -45,26 +47,7 @@ def setup():
     return archived, jobs
 
 
-def replay(job):
-    name, data = job
-    folder = OUT / name
-    movie = folder / "trial.fm2"
-    folder.mkdir(exist_ok=True, parents=True)
-    if movie.exists():
-        assert movie.read_bytes() == data
-    else:
-        movie.write_bytes(data)
-    replay_dir = folder / "replay"
-    if (replay_dir / "validation.json").exists():
-        assert json.loads((replay_dir / "validation.json").read_text())["status"] == "complete"
-        return
-    subprocess.run([sys.executable, str(VERIFY), "--movie", str(movie), "--out", str(replay_dir),
-                    "--start", str(DEEP), "--end", str(CHECKPOINT)],
-                   cwd=ROOT, check=True, stdout=subprocess.DEVNULL)
-
-
-def snapshots(name, data, runtime):
-    folder = OUT / name / "replay"
+def cold_snapshots(folder, data, runtime):
     result = json.loads((folder / "validation.json").read_text())
     trace = folder / "trace.csv"
     assert result["status"] == "complete" and result["trace_sha256"] == digest(trace)
@@ -76,6 +59,73 @@ def snapshots(name, data, runtime):
     return ram, result["trace_sha256"]
 
 
+def batch_job(archived, jobs):
+    _, _, indexes, _ = h.read_movie(MOVIE)
+    parts = [f"return {{branch={DEEP},root={json.dumps(archived[DEEP].hex())},",
+             f"out={json.dumps(str(BATCH))},trials={{"]
+    for name in (*jobs, "repeat"):
+        lines = jobs["baseline" if name == "repeat" else name].splitlines()
+        parts.append(f"{{name={json.dumps(name)},pads={{")
+        for row in indexes[DEEP:CHECKPOINT]:
+            _, command, first, second, _, _ = lines[row].decode("ascii").split("|")
+            assert command == "0"
+            parts.append(f"{{{h.button_mask(first, True)},{h.button_mask(second, True)}}},")
+        parts.append("}},")
+    return "\n".join((*parts, "}}", ""))
+
+
+def run_batch(archived, jobs):
+    runtime = json.loads((ROOT / "toolchain.json").read_text())
+    rom = ROOT / runtime["baseline"]["local_rom_path"]
+    emulator = Path(runtime["fceux"]["binary_path"])
+    assert digest(rom) == runtime["baseline"]["rom_file_sha256"]
+    assert digest(emulator) == runtime["fceux"]["binary_sha256"]
+    BATCH.mkdir(parents=True)
+    config = BATCH / "config"
+    config.mkdir()
+    (config / "fceux.cfg").write_text("SDL.VideoDriver = 2\nSDL.PAL = 0\nSDL.NewPPU = 0\n")
+    qt = BATCH / "qt-config/TasEmulators.org"
+    qt.mkdir(parents=True)
+    (qt / "fceux.ini").write_text("[Application]\nLanguage=en\nNativeSettingsMigrated=true\n")
+    job = BATCH / "job.lua"
+    job.write_text(batch_job(archived, jobs))
+    command = [str(emulator), "--sound", "0", "--pal", "0", "--newppu", "0", "--no-config", "1",
+               "--playmov", str(MOVIE), "--loadlua", str(WORKER), str(rom)]
+    env = dict(os.environ, E242_REPLAY_JOB=str(job), FCEUX_CONFIG_DIR=str(config),
+               XDG_CONFIG_HOME=str(qt.parent))
+    with (BATCH / "run.log").open("w") as log:
+        subprocess.run(command, cwd=ROOT, env=env, stdout=log, stderr=subprocess.STDOUT,
+                       check=True, timeout=100)
+    assert (BATCH / "complete.txt").read_text() == "ok\n"
+    hashes = {key: digest(path) for key, path in dict(
+        job=job, emulator=emulator, rom=rom, worker=WORKER, movie=MOVIE).items()}
+    (BATCH / "validation.json").write_text(json.dumps(
+        dict(hashes=hashes, trace_sha256=digest(BATCH / "batch.csv")), indent=2) + "\n")
+
+
+def read_batch(archived, jobs, runtime):
+    validation = json.loads((BATCH / "validation.json").read_text())
+    hashes = validation["hashes"]
+    assert hashes["job"] == sha256(batch_job(archived, jobs).encode()).hexdigest()
+    assert hashes["movie"] == MOVIE_SHA and hashes["worker"] == digest(WORKER)
+    assert hashes["emulator"] == runtime["fceux"]["binary_sha256"]
+    assert hashes["rom"] == runtime["baseline"]["rom_file_sha256"]
+    path = BATCH / "batch.csv"
+    assert validation["trace_sha256"] == digest(path)
+    observed = {}
+    for row in rows(path):
+        name, frame = row["trial"], int(row["frame"])
+        samples = observed.setdefault(name, {})
+        assert frame not in samples
+        samples[frame] = bytes.fromhex(row["ram_hex"])
+    assert list(observed) == [*jobs, "repeat"]
+    expected_frames = list(range(DEEP, CHECKPOINT + 1))
+    assert all(list(samples) == expected_frames for samples in observed.values())
+    control = {frame: archived[frame] for frame in expected_frames}
+    assert observed.pop("repeat") == observed["baseline"] == control
+    return observed, validation["trace_sha256"]
+
+
 def describe(frame, ram):
     x, y, speed, force, cam = course(ram)
     return dict(frame=frame, x=x / 16, y=y, speed=speed, force=force, camera=cam,
@@ -85,12 +135,20 @@ def describe(frame, ram):
 
 def collect(archived, jobs):
     runtime = json.loads((ROOT / "toolchain.json").read_text())
+    observed, batch_hash = read_batch(archived, jobs, runtime)
     candidates, supports, distinct = [], {}, {}
+    cold_matches = 0
     for name, data in jobs.items():
-        ram, trace_hash = snapshots(name, data, runtime)
+        ram = observed[name]
+        trace_hash = sha256(b"".join(ram.values())).hexdigest()
         assert ram[DEEP] == archived[DEEP]
-        if name == "baseline":
-            assert all(state == archived[frame] for frame, state in ram.items())
+        for attempt in ("replay", "cold"):
+            folder = OUT / name / attempt
+            manifest = folder / "validation.json"
+            if manifest.exists() and json.loads(manifest.read_text())["status"] == "complete":
+                original, _ = cold_snapshots(folder, data, runtime)
+                assert original == ram, (name, "Cold FM2 differs from restored controller replay")
+                cold_matches += 1
         end = describe(CHECKPOINT, ram[CHECKPOINT])
         candidates.append(dict(id=name, pose=end, movie_sha256=sha256(data).hexdigest(),
                                trace_sha256=trace_hash))
@@ -126,6 +184,7 @@ def collect(archived, jobs):
                     key=lambda c: (-c["pose"]["x"], -c["pose"]["separation"]))
     credible = [c for c in ranked if c["pose"]["separation"] >= 132]
     return dict(parent_sha256=MOVIE_SHA, start_ram_sha256=ROOT_SHA, replays=len(candidates),
+                batch_trace_sha256=batch_hash, cold_matches=cold_matches,
                 distinct_open_supports=len(supports), relaxed_supports=modeled,
                 best_position=ranked[:4], best_with_offset=credible[:6],
                 actual_qualifiers=[c for c in credible if c["pose"]["x"] * 16 >= TARGET],
@@ -134,20 +193,26 @@ def collect(archived, jobs):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("stage", choices=("check", "run", "report"))
+    parser.add_argument("stage", choices=("check", "run", "report", "cold"))
+    parser.add_argument("trial", nargs="?")
     args = parser.parse_args()
     archived, jobs = setup()
     if args.stage == "check":
         print(f"Checked {len(jobs) - 1} changed movies and exact force-96 root.")
     elif args.stage == "run":
-        replay(("baseline", jobs["baseline"]))
-        runtime = json.loads((ROOT / "toolchain.json").read_text())
-        actual, _ = snapshots("baseline", jobs["baseline"], runtime)
-        assert all(state == archived[frame] for frame, state in actual.items())
-        with ThreadPoolExecutor(max_workers=3) as pool:
-            for index, _ in enumerate(pool.map(replay, tuple(jobs.items())[1:]), 1):
-                if index % 20 == 0:
-                    print(f"Replayed {index}/{len(jobs) - 1} changed movies.", flush=True)
+        run_batch(archived, jobs)
+    elif args.stage == "cold":
+        if args.trial not in jobs:
+            parser.error("Choose a trial name for the cold movie replay.")
+        folder = OUT / args.trial
+        folder.mkdir(parents=True, exist_ok=True)
+        movie = folder / "trial.fm2"
+        if movie.exists():
+            assert movie.read_bytes() == jobs[args.trial]
+        else:
+            movie.write_bytes(jobs[args.trial])
+        subprocess.run([sys.executable, str(VERIFY), "--movie", str(movie), "--out", str(folder / "cold"),
+                        "--start", str(DEEP), "--end", str(CHECKPOINT)], cwd=ROOT, check=True)
     else:
         print(json.dumps(collect(archived, jobs), indent=2))
 

@@ -48,3 +48,18 @@ QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
   python3 -B experiments/E242-four-two-remake-clip-exit/compare.py run
 python3 -B experiments/E242-four-two-remake-clip-exit/compare.py report
 ```
+
+## Single-emulator replay fallback
+
+Three parallel original-start FCEUX processes timed out in the first batch.
+Keep their logs and the completed runs. Run the same 160 schedules in one
+pinned FCEUX process. Play the unchanged remake from power-on through
+6796, stop movie input, and save that emulator state. Restore the state
+before each schedule and supply both controller ports from its FM2.
+Require all 2 KiB of RAM at the restored root to match the original-start
+archive. Run the unchanged suffix first and last and compare every frame
+with the direct archive. Compare every available completed cold replay
+with the corresponding branched history, including simultaneous inputs.
+A leading changed result also earns an independent cold movie replay.
+This fallback uses the same input rows and takes at most 14,410 gameplay
+updates in one process, including the original-start prefix.
