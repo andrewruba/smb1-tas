@@ -100,18 +100,30 @@ def camera_x(row):
     return 256 * int(row["camera_page"]) + int(row["camera_x"])
 
 
-def origins():
+def origins(deep=False):
     folder = OUT / "scout-001"
     manifest = json.loads((folder / "run.json").read_text())
     path = folder / "milestones.csv"
     assert manifest["status"] == "complete" and manifest["outputs_sha256"][path.name] == digest(path)
     stops = [row for row in read_rows(path) if row["milestone_id"] == "strip-stop" and row["episode_id"] != "baseline"]
-    groups = {}
-    for row in sorted(stops, key=lambda row: (x_ticks(row) - camera_x(row) * 16, x_ticks(row), -int(row["frame"])),
-                      reverse=True):
-        key = int(row["frame"]), camera_x(row), int(row["y"])
-        groups.setdefault(key, row)
-    for row in list(groups.values())[:6]:
+    if deep:
+        groups = {}
+        for row in stops:
+            if x_ticks(row) >= 852 * 16 and 117 <= int(row["y"]) <= 127 and int(row["y_speed"]) < 128:
+                key = (int(row["frame"]), x_ticks(row), camera_x(row), int(row["y"]), int(row["y_speed"]),
+                       int(row["y_fraction"]), int(row["y_dummy"]), int(row["force"]))
+                groups.setdefault(key, row)
+        ordered = sorted(groups, key=lambda key: (key[0], -key[1]))[:2]
+        deepest = sorted(groups, key=lambda key: (-key[1], key[0]))[:2]
+        selected = [groups[key] for key in dict.fromkeys(ordered + deepest)]
+    else:
+        groups = {}
+        for row in sorted(stops, key=lambda row: (x_ticks(row) - camera_x(row) * 16, x_ticks(row), -int(row["frame"])),
+                          reverse=True):
+            key = int(row["frame"]), camera_x(row), int(row["y"])
+            groups.setdefault(key, row)
+        selected = list(groups.values())[:6]
+    for row in selected:
         filename = row["episode_id"] + ".fm2"
         movie = folder / "candidates" / filename
         assert manifest["candidate_sha256"][filename] == digest(movie)
@@ -132,6 +144,7 @@ def main():
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--check", action="store_true")
     mode.add_argument("--recover", action="store_true")
+    mode.add_argument("--recover-deep", action="store_true")
     args = parser.parse_args()
     assert digest(PARENT) == PARENT_SHA256
     if args.check:
@@ -144,8 +157,8 @@ def main():
         return
 
     OUT.mkdir(parents=True, exist_ok=True)
-    if args.recover:
-        selected = list(origins())
+    if args.recover or args.recover_deep:
+        selected = list(origins(deep=args.recover_deep))
         print(f"{len(selected)} observed stop groups selected for recovery", flush=True)
         for row, movie in selected:
             branch = int(row["frame"])

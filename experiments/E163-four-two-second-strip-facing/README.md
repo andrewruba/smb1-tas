@@ -66,3 +66,26 @@ python3 experiments/E163-four-two-second-strip-facing/scout.py --recover
 Keep bulk observations in ignored `local/experiments/E163/`.
 Verify representative new movement histories from power-on
 with pinned FCEUX before drawing timing conclusions.
+
+## Additional inward-foot positions
+
+The routine scout finds 277 facing-3 stops. The six
+offset-first recoveries start west of integer X852, so
+the right foot at X+12 misses the X864 brick. Their
+best held camera is 739 at X861.125. The scout also
+produces deeper stops that already overlap the brick
+with the right-foot probe. The farthest is X855.75/Y117
+with camera 744 on 6950. These stops can test the inward
+foot response directly even though the starting offset
+is one pixel smaller than the western group's.
+
+Select two distinct earliest and two distinct deepest
+face-3 stops at X852 or farther right, Y117–127 and
+nonnegative vertical speed. Rank by frame then X, or X
+then frame, respectively. Deduplicate repeated states
+and run the same fixed recovery for each selected stop.
+Score the last held update and the live 6982 position.
+
+```sh
+python3 experiments/E163-four-two-second-strip-facing/scout.py --recover-deep
+```
