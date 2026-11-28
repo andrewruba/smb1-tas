@@ -113,15 +113,19 @@ def point(row):
     return 256 * ram[0x6D] + ram[0x86] + ram[0x400] / 256, 256 * ram[0x71A] + ram[0x71C], int(row["frame"]), ram
 
 
-def contacts():
+def contacts(prefix="scout", required=None):
     grouped = {}
     for seed in SEEDS:
-        folder = OUT / f"scout-{seed}-001"
+        folder = OUT / f"{prefix}-{seed}-001"
         manifest = json.loads((folder / "run.json").read_text())
         path = folder / "milestones.csv"
         assert manifest["status"] == "complete" and digest(path) == manifest["outputs_sha256"][path.name]
-        for row in rows(path):
+        observed = list(rows(path))
+        eligible = {row["episode_id"] for row in observed if row["milestone_id"] == required}
+        for row in observed:
             if row["episode_id"] == "baseline" or row["milestone_id"] != "low-ledge":
+                continue
+            if required and row["episode_id"] not in eligible:
                 continue
             x, camera, frame, ram = point(row)
             key = (seed, frame, camera, ram[0xCE], ram[0x9F], ram[0x416], ram[0x433])
@@ -153,6 +157,14 @@ def execute(label, movie, config):
                     "--out", str(OUT / f"{label}-001"), "--timeout", "180"], cwd=ROOT, check=True)
 
 
+def recover(prefix="scout", required=None):
+    label = "recovery" if prefix == "scout" else f"{prefix}-recovery"
+    for index, (seed, row, movie) in enumerate(contacts(prefix, required), start=1):
+        x, camera, frame, ram = point(row)
+        print(f"Recovering {seed}/{movie.stem}: {frame}, X={x}, Y={ram[0xce]}, camera {camera}", flush=True)
+        execute(f"{label}-{index:02d}-{seed}-{frame}", movie, recovery(frame))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("stage", choices=("check", "scout", "recover"))
@@ -176,10 +188,7 @@ def main():
         execute(f"scout-{args.seed}", movie, scout())
         return
 
-    for index, (seed, row, movie) in enumerate(contacts(), start=1):
-        x, camera, frame, ram = point(row)
-        print(f"Recovering {seed}/{movie.stem}: {frame}, X={x}, Y={ram[0xce]}, camera {camera}", flush=True)
-        execute(f"recovery-{index:02d}-{seed}-{frame}", movie, recovery(frame))
+    recover()
 
 
 if __name__ == "__main__":

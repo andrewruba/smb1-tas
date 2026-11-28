@@ -64,3 +64,72 @@ python3 experiments/E192-four-two-pipe-ledge-offset/ledge.py scout --seed left
 python3 experiments/E192-four-two-pipe-ledge-offset/ledge.py scout --seed right
 python3 experiments/E192-four-two-pipe-ledge-offset/ledge.py recover
 ```
+
+## Verified short-jump results
+
+Both batches complete 630 changed histories and one restoration check,
+for 53,322 emulated updates total. All 1,260 changed movies snap to the
+ordinary Y112 ledge support on 7086, 7088, 7089, 7091 or 7092. An
+independent scan of the raw snapshots finds no descending Y117–127
+pose at integer X1204–1224, even with no speed or side-timer requirement.
+The best camera separation on 7100 is 112 integer pixels. No movie
+qualifies for the defined low-contact recovery or the source-pipe test.
+
+The [westernmost ledge support](candidates/west-ledge-support.fm2)
+moves from X1205.8125/Y109 on 7085 to X1206.875/Y112 on 7086, with
+camera 1094 and speed 17 at support. The [fast witness](candidates/tall-pipe-side.fm2)
+reaches X1220.8125/Y112 at speed 40 on 7086. It meets the separate
+tall-pipe side on 7092, which sets the side timer to 16 and leaves Mario
+at X1234.8125 with camera 1123 and zero horizontal speed. Camera
+separation at that contact is 111 integer pixels.
+
+Pinned FCEUX 2.8.0 reproduces all 24 overlapping full-RAM observations
+for each movie from power-on. The bounded comparison establishes the
+ordinary ledge snap and the later tall-pipe stop. It measures no earlier
+source latch or playable split. The [compact evidence](evidence.json)
+records both configuration results and selected replay hashes.
+
+```sh
+for witness in west-ledge-support tall-pipe-side; do
+  QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+    python3 experiments/E105-eight-four-nearer-fish/verify.py \
+    --movie "experiments/E192-four-two-pipe-ledge-offset/candidates/$witness.fm2" \
+    --out "local/experiments/E192/fceux-$witness-001" --start 7077 --end 7100
+done
+python3 experiments/E192-four-two-pipe-ledge-offset/catalog.py \
+  | diff -u experiments/E192-four-two-pipe-ledge-offset/evidence.json -
+```
+
+## Earlier horizontal braking before the first-pipe landing
+
+The westernmost short jump is still 2.9375 pixels east of the last
+sixteenth-pixel position before integer X1204 on 7086. The unchanged
+E136 walk-off already reaches Y143 or 144 at X1203 on 7078, below the
+ledge's descending-contact band. Try changing the first-pipe landing
+position instead, so the second jump can descend deeper before its
+right foot reaches the ledge. This requires a real first-pipe landing
+and a live second jump.
+
+Use the same two exact E136 movies, through the last original A on
+7055. Insert Left+B or Left+Right+B on 7056–7061 for five through nine
+updates. Use uninterrupted Right+B outside that interval, with a
+fresh A on 7070 held for one or two updates. All braking thus ends on
+7069 or earlier. Preserve movie commands and controller 2. The two
+batches each define 120 changed histories through 7100 and one
+restoration comparison, at most 12,545 emulated updates per seed.
+
+Require Y128 ground at integer X1152–1180 on 7069, then measure any
+descending Y117–127 at integer X1204–1224. A low pose qualifies for
+the original recovery comparisons if it has zero horizontal speed
+and side timer 16, showing a correction before normal ledge support.
+Test up to four distinct eligible states in the previously specified
+recovery groups, with at most 132 changed inputs each through 7152.
+Replay selected witnesses from power-on in pinned FCEUX. A qualifying
+source approach still needs a separately defined latch test.
+
+```sh
+python3 experiments/E192-four-two-pipe-ledge-offset/west.py check
+python3 experiments/E192-four-two-pipe-ledge-offset/west.py scout --seed left
+python3 experiments/E192-four-two-pipe-ledge-offset/west.py scout --seed right
+python3 experiments/E192-four-two-pipe-ledge-offset/west.py recover
+```
