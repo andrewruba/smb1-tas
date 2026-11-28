@@ -1,0 +1,344 @@
+{
+  "stock": {
+    "entrance": {
+      "frame": 15223,
+      "x": 40.0,
+      "y": 80,
+      "speed": 0,
+      "interval": 1,
+      "pad": 0
+    },
+    "opening": {
+      "frame": 15263,
+      "x": 90.0625,
+      "y": 76,
+      "speed": 40,
+      "interval": 3,
+      "pad": 129
+    },
+    "pipe": {
+      "frame": 15747,
+      "x": 276.0625,
+      "y": 96,
+      "speed": 40,
+      "interval": 2,
+      "pad": 4
+    },
+    "room_two": {
+      "frame": 15917,
+      "x": 1848.0,
+      "y": 144,
+      "speed": 0,
+      "interval": 1,
+      "pad": 0
+    },
+    "descent": 170,
+    "world8_warp": 7723,
+    "displayed_axe": 17868,
+    "full_completion": true,
+    "underwater": 16719,
+    "movie_sha256": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+    "trace_sha256": "246a944d4053bf040c174ee5ddcfb4c272f45ea528cc734aa757b742b1097201",
+    "deadline": {
+      "frame": 15746,
+      "x": 273.5625,
+      "y": 96,
+      "speed": 40,
+      "interval": 3,
+      "pad": 0
+    },
+    "ending": 18757
+  },
+  "donors": {
+    "antony": {
+      "entrance": {
+        "frame": 15223,
+        "x": 40.0,
+        "y": 80,
+        "speed": 0,
+        "interval": 1,
+        "pad": 65
+      },
+      "opening": {
+        "frame": 15263,
+        "x": 87.875,
+        "y": 124,
+        "speed": 40,
+        "interval": 3,
+        "pad": 65
+      },
+      "pipe": {
+        "frame": 15748,
+        "x": 276.25,
+        "y": 96,
+        "speed": 40,
+        "interval": 1,
+        "pad": 68
+      },
+      "room_two": {
+        "frame": 15918,
+        "x": 1848.0,
+        "y": 144,
+        "speed": 0,
+        "interval": 0,
+        "pad": 65
+      },
+      "descent": 170,
+      "world8_warp": 7722,
+      "displayed_axe": 17882,
+      "full_completion": true,
+      "underwater": 16727,
+      "movie_sha256": "2c29a4504606faf61d37c9b43a7eef23e7cb8b99dcb6efdc1bd33f7dd4d9d921",
+      "trace_sha256": "a400c8e9fda0287a4b44dcd51d6108fed95100a6d274f6458f8cf79e3a76450c",
+      "deadline": {
+        "frame": 15746,
+        "x": 271.25,
+        "y": 93,
+        "speed": 40,
+        "interval": 3,
+        "pad": 65
+      },
+      "ending": 18778
+    },
+    "maru": {
+      "entrance": {
+        "frame": 15223,
+        "x": 40.0,
+        "y": 80,
+        "speed": 0,
+        "interval": 1,
+        "pad": 0
+      },
+      "opening": {
+        "frame": 15263,
+        "x": 87.875,
+        "y": 124,
+        "speed": 40,
+        "interval": 3,
+        "pad": 65
+      },
+      "pipe": {
+        "frame": 15748,
+        "x": 276.3125,
+        "y": 96,
+        "speed": 39,
+        "interval": 1,
+        "pad": 4
+      },
+      "room_two": {
+        "frame": 15918,
+        "x": 1848.0,
+        "y": 144,
+        "speed": 0,
+        "interval": 0,
+        "pad": 0
+      },
+      "descent": 170,
+      "world8_warp": 7726,
+      "displayed_axe": 17882,
+      "full_completion": true,
+      "underwater": 16727,
+      "movie_sha256": "fba0330e1912715ed6b2eacadd829b70559d6ea2b759927a891340575a194cdb",
+      "trace_sha256": "a98882277b74113e4a277891c45f7dfb184560dea0308c0386550124db52cad4",
+      "deadline": {
+        "frame": 15746,
+        "x": 271.375,
+        "y": 96,
+        "speed": 40,
+        "interval": 3,
+        "pad": 65
+      },
+      "ending": 18778
+    }
+  },
+  "transfers": {
+    "native": {
+      "changed": 31,
+      "timings": [
+        {
+          "entry": 15748,
+          "room_two": 15918,
+          "histories": 6
+        },
+        {
+          "entry": null,
+          "room_two": null,
+          "histories": 25
+        }
+      ],
+      "closest_down": []
+    },
+    "down": {
+      "changed": 116,
+      "timings": [
+        {
+          "entry": 15747,
+          "room_two": 15917,
+          "histories": 2
+        },
+        {
+          "entry": null,
+          "room_two": null,
+          "histories": 90
+        },
+        {
+          "entry": 15748,
+          "room_two": 15918,
+          "histories": 24
+        }
+      ],
+      "closest_down": [
+        {
+          "id": "stock-down-46",
+          "x": 273.5625,
+          "speed": 40,
+          "y": 96,
+          "effective_down": true,
+          "engine": 8
+        },
+        {
+          "id": "stock-right-down-46",
+          "x": 273.5625,
+          "speed": 40,
+          "y": 96,
+          "effective_down": true,
+          "engine": 8
+        },
+        {
+          "id": "maru-last-180-down-46",
+          "x": 272.5,
+          "speed": 39,
+          "y": 96,
+          "effective_down": true,
+          "engine": 8
+        },
+        {
+          "id": "maru-last-40-down-46",
+          "x": 272.5,
+          "speed": 39,
+          "y": 96,
+          "effective_down": true,
+          "engine": 8
+        },
+        {
+          "id": "maru-last-52-down-46",
+          "x": 272.5,
+          "speed": 39,
+          "y": 96,
+          "effective_down": true,
+          "engine": 8
+        },
+        {
+          "id": "maru-last-80-down-46",
+          "x": 272.5,
+          "speed": 39,
+          "y": 96,
+          "effective_down": true,
+          "engine": 8
+        }
+      ]
+    }
+  },
+  "verified": {
+    "id": "maru-last-180",
+    "batch": "native",
+    "entrance": {
+      "frame": 15223,
+      "x": 40.0,
+      "y": 80,
+      "speed": 0,
+      "interval": 1,
+      "pad": 0
+    },
+    "opening": {
+      "frame": 15263,
+      "x": 90.0625,
+      "y": 76,
+      "speed": 40,
+      "interval": 3,
+      "pad": 129
+    },
+    "pipe": {
+      "frame": 15748,
+      "x": 277.5,
+      "y": 96,
+      "speed": 39,
+      "interval": 1,
+      "pad": 4
+    },
+    "room_two": {
+      "frame": 15918,
+      "x": 1848.0,
+      "y": 144,
+      "speed": 0,
+      "interval": 0,
+      "pad": 3
+    },
+    "descent": 170,
+    "world8_warp": 7723,
+    "displayed_axe": null,
+    "full_completion": false,
+    "underwater": null,
+    "movie_sha256": "48b2048ac493f2fc7815d8594b4647a2211a860fa4325144250fd3da0142d16e",
+    "trace_sha256": "6b2bea5e94f0379b411f4b1881a33342b53e54a61b0a5111205dae43f8ef8c9a",
+    "deadline": {
+      "frame": 15746,
+      "x": 272.5625,
+      "y": 96,
+      "speed": 40,
+      "interval": 3,
+      "pad": 65
+    },
+    "ending": null
+  },
+  "early_down_control": {
+    "entrance": {
+      "frame": 15223,
+      "x": 40.0,
+      "y": 80,
+      "speed": 0,
+      "interval": 1,
+      "pad": 0
+    },
+    "opening": {
+      "frame": 15263,
+      "x": 90.0625,
+      "y": 76,
+      "speed": 40,
+      "interval": 3,
+      "pad": 129
+    },
+    "pipe": {
+      "frame": 15747,
+      "x": 276.0625,
+      "y": 96,
+      "speed": 40,
+      "interval": 2,
+      "pad": 4
+    },
+    "room_two": {
+      "frame": 15917,
+      "x": 1848.0,
+      "y": 144,
+      "speed": 0,
+      "interval": 1,
+      "pad": 0
+    },
+    "descent": 170,
+    "world8_warp": 7723,
+    "displayed_axe": 17868,
+    "full_completion": true,
+    "underwater": 16719,
+    "movie_sha256": "76a6a6fd0f3d5ab8280d0b0f0b732f54c930f4879cd7d2cfd226ee74b540016e",
+    "trace_sha256": "eaac5dbeb51802084ecb242db802408fa855ee80165a1ed5e645185510e91548",
+    "deadline": {
+      "frame": 15746,
+      "x": 273.5625,
+      "y": 96,
+      "speed": 40,
+      "interval": 3,
+      "pad": 4
+    },
+    "ending": 18757
+  }
+}
