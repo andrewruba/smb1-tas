@@ -1,0 +1,585 @@
+{
+  "schema_version": 1,
+  "baseline": "R000",
+  "baseline_trace_sha256": "246a944d4053bf040c174ee5ddcfb4c272f45ea528cc734aa757b742b1097201",
+  "baseline_checkpoints": {
+    "3655": {
+      "x": 2807.4375,
+      "y": 64,
+      "speed": 40,
+      "force": 220,
+      "camera": 2679
+    },
+    "3661": {
+      "x": 2822.4375,
+      "y": 64,
+      "speed": 40,
+      "force": 52,
+      "camera": 2694
+    },
+    "3662": {
+      "x": 2824.9375,
+      "y": 64,
+      "speed": 40,
+      "force": 24,
+      "camera": 2696
+    },
+    "3690": {
+      "x": 2894.9375,
+      "y": 82,
+      "speed": 40,
+      "force": 168,
+      "camera": 2766
+    },
+    "3700": {
+      "x": 2919.9375,
+      "y": 122,
+      "speed": 40,
+      "force": 168,
+      "camera": 2791
+    },
+    "3702": {
+      "x": 2924.9375,
+      "y": 128,
+      "speed": 40,
+      "force": 168,
+      "camera": 2796
+    },
+    "3709": {
+      "x": 2937.75,
+      "y": 116,
+      "speed": 19,
+      "force": 68,
+      "camera": 2809
+    },
+    "3720": {
+      "x": 2944.0,
+      "y": 91,
+      "speed": 1,
+      "force": 100,
+      "camera": 2816
+    },
+    "3758": {
+      "x": 2880.75,
+      "y": 98,
+      "speed": 216,
+      "force": 204,
+      "camera": 2816
+    },
+    "3766": {
+      "x": 2860.75,
+      "y": 128,
+      "speed": 216,
+      "force": 204,
+      "camera": 2816
+    },
+    "3981": {
+      "x": 40.0,
+      "y": 176,
+      "speed": 0,
+      "force": 0,
+      "camera": 0
+    }
+  },
+  "changed_movies": 1057,
+  "distinct_changed_movies": 1057,
+  "native_frame_updates": 300045,
+  "native_runs": {
+    "launch-001": {
+      "changed_movies": 193,
+      "source": {
+        "commit": "58c37ef7cb8e281568aea87234c3eeaad5b2a52b",
+        "dirty": false
+      },
+      "counters": {
+        "episodes": 194,
+        "control_replays": 1,
+        "emulated_frames": 18280,
+        "comparison_frames": 75
+      },
+      "hashes_sha256": {
+        "movie": "347032bce74d9c59820aa8d1332983a485fe0f0317a82f7df27f1fc30f6c863c",
+        "config": "b5286f8628625afc4bd60a712805d046287511b4d60e58cab70a56589b94ae89",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+        "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+        "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+      },
+      "trace_sha256": "6169ffa595b09dd6e80e7dec55b16561217b4e80c75587381b77382d9b99e3df",
+      "changed_events": {
+        "world-four-top-3706": 8,
+        "world-four-top-3705": 8,
+        "world-four-top-3703": 8,
+        "middle-top-3696": 14,
+        "middle-top-3698": 24,
+        "middle-top-3695": 1,
+        "middle-top-3700": 4,
+        "warp-four-3709": 1,
+        "warp-four-3710": 1,
+        "warp-four-3711": 1,
+        "warp-four-3718": 1
+      }
+    },
+    "return-run-001": {
+      "changed_movies": 336,
+      "source": {
+        "commit": "3f84fbbbb41906ee6f721dfc881eca0842b11d51",
+        "dirty": true
+      },
+      "counters": {
+        "episodes": 337,
+        "control_replays": 1,
+        "emulated_frames": 108480,
+        "comparison_frames": 310
+      },
+      "hashes_sha256": {
+        "movie": "a3d99140b7864e242dc44612623a0d0473a0cd47904ec1ae4ea1b16d04a1c0f7",
+        "config": "9481c04a0961b4dcb57048c0107274ff1dd5f816a4e2dbdc7276449aabc617cc",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+        "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+        "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+      },
+      "trace_sha256": "a0cdc1ffbe3379ae9cdc7f453fe81741e5afea60ca4d3211b998d47aa06729c0",
+      "changed_events": {
+        "warp-four-3710": 24,
+        "warp-four-3709": 168,
+        "grounded-west-3732": 8,
+        "grounded-west-3733": 12,
+        "grounded-west-3735": 17,
+        "grounded-west-3734": 16,
+        "grounded-west-3736": 13,
+        "grounded-west-3737": 3,
+        "warp-four-3714": 32,
+        "grounded-west-3738": 4,
+        "warp-four-3712": 32,
+        "grounded-west-3739": 2,
+        "warp-four-3711": 16
+      }
+    },
+    "return-face-001": {
+      "changed_movies": 336,
+      "source": {
+        "commit": "3f84fbbbb41906ee6f721dfc881eca0842b11d51",
+        "dirty": true
+      },
+      "counters": {
+        "episodes": 337,
+        "control_replays": 1,
+        "emulated_frames": 108480,
+        "comparison_frames": 310
+      },
+      "hashes_sha256": {
+        "movie": "91ffd85c7c81a9070504c4a9ab1f9ac5e20f99a870d5862ab5b7a99e60b27cd6",
+        "config": "a22b5c0072d3af9879080eaf7b027b6cebc8b84df27f8d99e226b03946a99f67",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+        "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+        "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+      },
+      "trace_sha256": "597fd12df460a76bfdbaeccec2afc39723f332d642cfdeb99a1e22b01be2aa92",
+      "changed_events": {
+        "warp-four-3711": 132,
+        "warp-four-3712": 44,
+        "warp-four-3717": 32,
+        "grounded-west-3732": 4,
+        "grounded-west-3734": 8,
+        "grounded-west-3730": 4,
+        "grounded-west-3733": 8,
+        "grounded-west-3735": 8,
+        "warp-four-3714": 32,
+        "grounded-west-3736": 8,
+        "warp-four-3713": 32
+      }
+    },
+    "return-early-001": {
+      "changed_movies": 192,
+      "source": {
+        "commit": "3f84fbbbb41906ee6f721dfc881eca0842b11d51",
+        "dirty": true
+      },
+      "counters": {
+        "episodes": 193,
+        "control_replays": 1,
+        "emulated_frames": 64805,
+        "comparison_frames": 315
+      },
+      "hashes_sha256": {
+        "movie": "c817ba5a790d45bee71d65b68eeade3982e44f436267dd70f96144ed08bcb83f",
+        "config": "751fe988b9111ffcbf87f7f2322f19c76ba9c0f1c67f26404278e1706d927abc",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+        "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+        "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+      },
+      "trace_sha256": "1d4d5de4b61b3b7fc8b27c49cfd40fbb82a6f1bc227a7a5f163bbf83d23cc38f",
+      "changed_events": {
+        "warp-four-3713": 8,
+        "warp-four-3712": 24,
+        "warp-four-3711": 116,
+        "grounded-west-3727": 8,
+        "warp-four-3710": 44,
+        "grounded-west-3728": 8,
+        "grounded-west-3729": 8,
+        "grounded-west-3730": 16,
+        "grounded-west-3731": 8
+      }
+    }
+  },
+  "replays": {
+    "activation": {
+      "movie": "candidates/activation-leader.fm2",
+      "movie_sha256": "a3d99140b7864e242dc44612623a0d0473a0cd47904ec1ae4ea1b16d04a1c0f7",
+      "native_id": "j3662-a2-run",
+      "checkpoints": {
+        "3655": {
+          "x": 2812.875,
+          "y": 64,
+          "speed": 40,
+          "force": 120,
+          "facing": 1,
+          "state": 0,
+          "camera": 2682,
+          "wall_timer": 0,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8
+        },
+        "3661": {
+          "x": 2827.875,
+          "y": 64,
+          "speed": 40,
+          "force": 208,
+          "facing": 1,
+          "state": 0,
+          "camera": 2697,
+          "wall_timer": 0,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8
+        },
+        "3662": {
+          "x": 2830.375,
+          "y": 59,
+          "speed": 40,
+          "force": 180,
+          "facing": 1,
+          "state": 1,
+          "camera": 2700,
+          "wall_timer": 0,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8
+        },
+        "3700": {
+          "x": 2925.375,
+          "y": 128,
+          "speed": 40,
+          "force": 140,
+          "facing": 1,
+          "state": 0,
+          "camera": 2795,
+          "wall_timer": 0,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8
+        },
+        "3709": {
+          "x": 2947.875,
+          "y": 129,
+          "speed": 40,
+          "force": 144,
+          "facing": 1,
+          "state": 2,
+          "camera": 2817,
+          "wall_timer": 0,
+          "warp_control": 4,
+          "world": 0,
+          "engine": 8
+        },
+        "3730": {
+          "x": 2962.625,
+          "y": 176,
+          "speed": 3,
+          "force": 188,
+          "facing": 1,
+          "state": 0,
+          "camera": 2817,
+          "wall_timer": 10,
+          "warp_control": 4,
+          "world": 0,
+          "engine": 8
+        }
+      },
+      "fceux": {
+        "out": "local/experiments/E188/activation-fceux-001",
+        "hashes_sha256": {
+          "movie": "a3d99140b7864e242dc44612623a0d0473a0cd47904ec1ae4ea1b16d04a1c0f7",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+          "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+        },
+        "trace_sha256": "042f9c40a4076bcac38d34865e0170e2d9775823b5611380d283652bdc395c7a",
+        "window": [
+          3655,
+          3730
+        ],
+        "full_ram_matches": 55
+      }
+    },
+    "grounded-return": {
+      "movie": "candidates/best-grounded-projection.fm2",
+      "movie_sha256": "ae0174a69b4dd89026b7a884a0db49fccc8042783479a5bc70087c9eb263499d",
+      "native_id": "t3705-p2-a1-d0-r3738",
+      "checkpoints": {
+        "3700": {
+          "x": 2925.375,
+          "y": 128,
+          "speed": 40,
+          "force": 172,
+          "facing": 2,
+          "state": 0,
+          "camera": 2795,
+          "wall_timer": 0,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8
+        },
+        "3710": {
+          "x": 2942.0,
+          "y": 113,
+          "speed": 16,
+          "force": 172,
+          "facing": 3,
+          "state": 1,
+          "camera": 2812,
+          "wall_timer": 0,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8
+        },
+        "3730": {
+          "x": 2940.9375,
+          "y": 128,
+          "speed": -16,
+          "force": 44,
+          "facing": 3,
+          "state": 0,
+          "camera": 2816,
+          "wall_timer": 0,
+          "warp_control": 4,
+          "world": 0,
+          "engine": 8
+        },
+        "3738": {
+          "x": 2930.3125,
+          "y": 124,
+          "speed": -24,
+          "force": 116,
+          "facing": 2,
+          "state": 1,
+          "camera": 2816,
+          "wall_timer": 0,
+          "warp_control": 4,
+          "world": 0,
+          "engine": 8
+        },
+        "3758": {
+          "x": 2900.3125,
+          "y": 95,
+          "speed": -24,
+          "force": 44,
+          "facing": 2,
+          "state": 1,
+          "camera": 2816,
+          "wall_timer": 0,
+          "warp_control": 4,
+          "world": 0,
+          "engine": 8
+        },
+        "4010": {
+          "x": 2898.9375,
+          "y": 152,
+          "speed": 5,
+          "force": 72,
+          "facing": 2,
+          "state": 1,
+          "camera": 2816,
+          "wall_timer": 11,
+          "warp_control": 4,
+          "world": 0,
+          "engine": 8
+        }
+      },
+      "fceux": {
+        "out": "local/experiments/E188/return-ground-fceux-001",
+        "hashes_sha256": {
+          "movie": "ae0174a69b4dd89026b7a884a0db49fccc8042783479a5bc70087c9eb263499d",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+          "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+        },
+        "trace_sha256": "f45aa54e8c4f4709cc485796dd036c967ff53cca9de8652a52803d37a298193a",
+        "window": [
+          3700,
+          4010
+        ],
+        "full_ram_matches": 44
+      }
+    },
+    "deadline-return": {
+      "movie": "candidates/closest-return-at-deadline.fm2",
+      "movie_sha256": "49978dd0c94cf7e9041c25c784e56cae47d5ca94f8ec6fee554e48a0855cfd86",
+      "native_id": "t3705-p2-a5-d0-r3738",
+      "checkpoints": {
+        "3700": {
+          "x": 2925.375,
+          "y": 128,
+          "speed": 40,
+          "force": 172,
+          "facing": 2,
+          "state": 0,
+          "camera": 2795,
+          "wall_timer": 0,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8
+        },
+        "3710": {
+          "x": 2942.0,
+          "y": 112,
+          "speed": 16,
+          "force": 172,
+          "facing": 3,
+          "state": 1,
+          "camera": 2812,
+          "wall_timer": 0,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8
+        },
+        "3730": {
+          "x": 2940.9375,
+          "y": 108,
+          "speed": -16,
+          "force": 44,
+          "facing": 3,
+          "state": 1,
+          "camera": 2816,
+          "wall_timer": 0,
+          "warp_control": 4,
+          "world": 0,
+          "engine": 8
+        },
+        "3738": {
+          "x": 2929.25,
+          "y": 123,
+          "speed": -28,
+          "force": 124,
+          "facing": 2,
+          "state": 1,
+          "camera": 2816,
+          "wall_timer": 0,
+          "warp_control": 4,
+          "world": 0,
+          "engine": 8
+        },
+        "3758": {
+          "x": 2883.875,
+          "y": 98,
+          "speed": -40,
+          "force": 144,
+          "facing": 2,
+          "state": 1,
+          "camera": 2816,
+          "wall_timer": 0,
+          "warp_control": 4,
+          "world": 0,
+          "engine": 8
+        },
+        "4010": {
+          "x": 2834.875,
+          "y": 157,
+          "speed": 3,
+          "force": 144,
+          "facing": 2,
+          "state": 1,
+          "camera": 2816,
+          "wall_timer": 6,
+          "warp_control": 4,
+          "world": 0,
+          "engine": 8
+        }
+      },
+      "fceux": {
+        "out": "local/experiments/E188/return-deadline-fceux-001",
+        "hashes_sha256": {
+          "movie": "49978dd0c94cf7e9041c25c784e56cae47d5ca94f8ec6fee554e48a0855cfd86",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+          "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+        },
+        "trace_sha256": "6c13005a0e130d03281d45cec7e61236c9fa68225a2d2532ab4d63a675c88d1a",
+        "window": [
+          3700,
+          4010
+        ],
+        "full_ram_matches": 44
+      }
+    }
+  },
+  "return_scores": {
+    "grounded_paths": 163,
+    "observed_at_deadline": 735,
+    "best_grounded": {
+      "run": "return-face-001",
+      "movie": "t3705-p2-a1-d0-r0",
+      "frame": 3730,
+      "pose": {
+        "x": 2940.9375,
+        "y": 128,
+        "speed": -16,
+        "force": 44,
+        "facing": 3,
+        "state": 0,
+        "camera": 2816,
+        "wall_timer": 0,
+        "warp_control": 4,
+        "world": 0,
+        "engine": 8
+      },
+      "instant_running_x": 2870.9375,
+      "instant_running_shortfall": 10.0,
+      "acceleration_x": 2879.1875,
+      "acceleration_shortfall": 18.25
+    },
+    "fastest_deadline": {
+      "run": "return-face-001",
+      "movie": "t3705-p2-a5-d0-r0",
+      "pose": {
+        "x": 2883.875,
+        "y": 133,
+        "speed": -40,
+        "force": 144,
+        "facing": 2,
+        "state": 2,
+        "camera": 2816,
+        "wall_timer": 0,
+        "warp_control": 4,
+        "world": 0,
+        "engine": 8
+      },
+      "shortfall": 22.9375
+    }
+  },
+  "early_pipe_deadline": 3758,
+  "mouth_east_limit": 2860.9375,
+  "world_four_pipe_candidates": 0
+}

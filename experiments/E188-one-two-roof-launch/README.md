@@ -63,7 +63,8 @@ The last usable roof takeoff, on 3662 with a two-update A hold, gives a
 surviving contact at X2925.375 on 3700. Continuing Right+B reaches
 correct warp control on 3709 at camera X2817. This is 11 updates before
 R000 and two before E097's earlier activation. Pinned FCEUX reproduces
-the early activation and matches all 55 overlapping native RAM samples.
+the [early activation](candidates/activation-leader.fm2) and matches all
+55 overlapping native RAM samples.
 
 ## Follow-up: brake from the earlier middle-pipe support
 
@@ -112,3 +113,36 @@ Run `scripts/try_inputs_v2.py` once per seed. Use the exact movie under
 `local/experiments/E188/launch-001/candidates/`, the corresponding
 `local/experiments/E188/return-<seed>.json`, and a new output path under
 `local/experiments/E188/`.
+
+## Return result and verification
+
+The 864 changed returns produce 736 correct warp activations and 163
+grounded leftward poses with that mapping. None of the actual Down-only
+inputs on 3758 enters the World 4 pipe, and none reaches playable 4-1
+by 4010. The [closest return on 3758](candidates/closest-return-at-deadline.fm2)
+is at X2883.875/Y98 and raw speed −40. This is 22.9375 pixels east of the
+World 4 pipe mouth limit X2860.9375, with Mario still above pipe height.
+
+The [best grounded starting pose](candidates/best-grounded-projection.fm2)
+is X2940.9375/Y128 at raw speed −16 on 3730. Grant instant leftward
+running speed of 2.5 pixels per update for all 28 remaining updates and
+the position still falls 10 pixels short. A flat projection that grants
+two raw speed units of leftward acceleration each update to raw −40
+places the same pose 18.25 pixels short. These projections describe the
+tested return pose and the stated unobstructed movement assumptions.
+
+The four native batches cover 1,057 distinct changed histories and
+300,045 frame updates with their controls. Three original-start FCEUX
+2.8.0 replays match all 143 compared 2 KiB RAM snapshots. Both return
+movies were replayed through 4010, including their actual attempted Down.
+The [evidence](evidence.json) records the checkpoints, trial counts,
+movement projections, and movie, emulator and trace hashes. Reproduce
+each replay using `experiments/E105-eight-four-nearer-fish/verify.py` with
+the movies and frame windows below, a fresh `--out` directory, and
+`QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy`.
+
+| Movie under `candidates/` | `--start` | `--end` |
+| --- | ---: | ---: |
+| `activation-leader.fm2` | 3655 | 3730 |
+| `best-grounded-projection.fm2` | 3700 | 4010 |
+| `closest-return-at-deadline.fm2` | 3700 | 4010 |
