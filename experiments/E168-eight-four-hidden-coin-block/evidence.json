@@ -1,0 +1,191 @@
+{
+  "run_sha256": "da62737bac22e9b2f0de58bb13759db4389114441d2152d88994b0ab4c07d4df",
+  "config_sha256": "0af4b98301fa87c0012d9221f54dd70c9ff23084991c08b922efa98f28995a43",
+  "native_counters": {
+    "episodes": 541,
+    "control_replays": 1,
+    "emulated_frames": 47567,
+    "comparison_frames": 58
+  },
+  "activation_frames": {
+    "16152": 80,
+    "16153": 30,
+    "16154": 22,
+    "16155": 20,
+    "16156": 25,
+    "16157": 43,
+    "16158": 11,
+    "16159": 12,
+    "16160": 9,
+    "16161": 3,
+    "16162": 1
+  },
+  "stopped_activation_heights": {
+    "126": 15,
+    "127": 14,
+    "132": 5,
+    "133": 16,
+    "134": 5,
+    "135": 9
+  },
+  "earliest_ground_after_activation": {
+    "frame": 16164,
+    "x": 2423.5625,
+    "y": 176,
+    "speed": 40,
+    "vertical_speed": 0,
+    "state": 0,
+    "engine": 8,
+    "hidden_tile": 35,
+    "coin_tally": 1,
+    "side_timer": 0
+  },
+  "minimum_y_at_raised_pipe_approach": 149,
+  "baseline_pipe": 16184,
+  "changed_pipe_entries": 0,
+  "replays": {
+    "foot": {
+      "movie_sha256": "c2def70f2966258c0141e5c4516a45a354a3ebe88c4988f9cbaf98bdb13adef0",
+      "trace_sha256": "d266c6bd897e31dfa713ce7d96f3e319c4bdc988c3a26e18d9f1cfe5397eda52",
+      "hooks_sha256": "8b92206d51d7660e83d9c291f5ad2d712029a0743d94173743b9f8c229148e5f",
+      "matching_ram_samples": 39,
+      "observations": [
+        {
+          "frame": 16151,
+          "x": 2391.0625,
+          "y": 127,
+          "speed": 40,
+          "vertical_speed": -1,
+          "state": 1,
+          "engine": 8,
+          "hidden_tile": 95,
+          "coin_tally": 0,
+          "side_timer": 0
+        },
+        {
+          "frame": 16152,
+          "x": 2392.5625,
+          "y": 126,
+          "speed": 0,
+          "vertical_speed": 0,
+          "state": 1,
+          "engine": 8,
+          "hidden_tile": 35,
+          "coin_tally": 1,
+          "side_timer": 16
+        },
+        {
+          "frame": 16163,
+          "x": 2388.4375,
+          "y": 158,
+          "speed": 4,
+          "vertical_speed": 4,
+          "state": 1,
+          "engine": 8,
+          "hidden_tile": 35,
+          "coin_tally": 1,
+          "side_timer": 10
+        },
+        {
+          "frame": 16168,
+          "x": 2390.5625,
+          "y": 176,
+          "speed": 8,
+          "vertical_speed": 0,
+          "state": 0,
+          "engine": 8,
+          "hidden_tile": 196,
+          "coin_tally": 1,
+          "side_timer": 5
+        },
+        {
+          "frame": 16183,
+          "x": 2405.0,
+          "y": 176,
+          "speed": 20,
+          "vertical_speed": 0,
+          "state": 0,
+          "engine": 8,
+          "hidden_tile": 196,
+          "coin_tally": 1,
+          "side_timer": 0
+        }
+      ],
+      "activated_foot_probe": {
+        "frame": 16152,
+        "tile": 35,
+        "nibble": 14,
+        "x_before_stop": 2393.5625,
+        "x_after_stop": 2392.5625
+      }
+    },
+    "pass": {
+      "movie_sha256": "30dc9e130721ac4a57ddc7ea4396e658df797a97117e9ac6dda5f45c1e737682",
+      "trace_sha256": "47cb3b943b39ede1a46cdc2fe6cf8478b55c943b233a51b0087a591ea3c3b977",
+      "hooks_sha256": "18b4602f0e812d854efdbe80cabd68349fff3eb5955e49abce024d6ca8e48c56",
+      "matching_ram_samples": 39,
+      "observations": [
+        {
+          "frame": 16156,
+          "x": 2403.5625,
+          "y": 144,
+          "speed": 40,
+          "vertical_speed": -4,
+          "state": 1,
+          "engine": 8,
+          "hidden_tile": 95,
+          "coin_tally": 0,
+          "side_timer": 0
+        },
+        {
+          "frame": 16157,
+          "x": 2406.0625,
+          "y": 140,
+          "speed": 40,
+          "vertical_speed": 0,
+          "state": 1,
+          "engine": 8,
+          "hidden_tile": 35,
+          "coin_tally": 1,
+          "side_timer": 0
+        },
+        {
+          "frame": 16163,
+          "x": 2421.0625,
+          "y": 149,
+          "speed": 40,
+          "vertical_speed": 3,
+          "state": 1,
+          "engine": 8,
+          "hidden_tile": 35,
+          "coin_tally": 1,
+          "side_timer": 0
+        },
+        {
+          "frame": 16170,
+          "x": 2438.5625,
+          "y": 176,
+          "speed": 40,
+          "vertical_speed": 0,
+          "state": 0,
+          "engine": 8,
+          "hidden_tile": 35,
+          "coin_tally": 1,
+          "side_timer": 0
+        },
+        {
+          "frame": 16183,
+          "x": 2441.0625,
+          "y": 176,
+          "speed": 0,
+          "vertical_speed": -4,
+          "state": 1,
+          "engine": 11,
+          "hidden_tile": 196,
+          "coin_tally": 1,
+          "side_timer": 0
+        }
+      ]
+    }
+  }
+}

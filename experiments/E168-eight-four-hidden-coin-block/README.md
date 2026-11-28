@@ -50,3 +50,45 @@ correct fish-room arrival and attempt the full calibrated finish.
 python3 experiments/E168-eight-four-hidden-coin-block/scout.py --check
 python3 experiments/E168-eight-four-hidden-coin-block/scout.py
 ```
+
+## Verified outcome
+
+All 540 changed histories and the native restoration control completed.
+256 histories reveal the block and increase the coin tally. The first
+activation is on 16152 in 80 histories. On the activation update,
+64 histories also stop horizontal speed. They include 29 stops at
+Y126–127, the range where both head and foot can use the same tile.
+
+Pinned FCEUX confirms that order in [the foot-contact movie](candidates/reveal-and-foot.fm2).
+On 16152, the head sees the original hidden tile. The right foot then
+sees the newly solid `$23` at X2393.5625/Y126 with nibble 14 and raw
+speed 40. The invalid-foot response leaves Mario at X2392.5625/Y126
+with zero horizontal speed and grounded state still unset. A later
+frame first reaches the Y176 floor on 16168, when the revealed tile
+has settled to `$c4`.
+
+[The running approach](candidates/reveal-and-pass.fm2) reveals the
+block on 16157 without losing running speed. At the first horizontal
+overlap for the right foot, Mario is X2421.0625/Y149 on 16163. His foot
+probe passes below the last solid pipe row. He first grounds at Y176 on 16170. Both
+original-start FCEUX replays match all 39 overlapping native RAM
+samples each. The offscreen backend timed out during the running
+approach replay. The successful replay uses the same pinned FCEUX and
+movie with the minimal Qt backend.
+
+All 256 activated paths first ground at Y176. The earliest such
+grounding is 16164. Even granting the 13-update floor-to-block and
+10-update block-to-pipe floors from E055 would reach 16187 from that
+state, outside the 16183 deadline. There is no changed early pipe or
+block-top support in this family. An alternative continuation needs
+another source of vertical support after the bump.
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E168-eight-four-hidden-coin-block/candidates/reveal-and-foot.fm2 \
+  --out local/experiments/E168/fceux-foot-001 --start 16150 --end 16189
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E168-eight-four-hidden-coin-block/candidates/reveal-and-pass.fm2 \
+  --out local/experiments/E168/fceux-pass-002 --start 16150 --end 16189
+python3 experiments/E168-eight-four-hidden-coin-block/catalog.py
+```
