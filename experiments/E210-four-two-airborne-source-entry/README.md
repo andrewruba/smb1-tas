@@ -60,3 +60,32 @@ change how the camera is held are outside this comparison.
 python3 experiments/E210-four-two-airborne-source-entry/entry.py check
 python3 experiments/E210-four-two-airborne-source-entry/entry.py screen
 ```
+
+## Result
+
+The movement calculation matched all nine updates in the pinned
+E122 control, including the correct 47/0 latch with zero saved
+scroll on 7161. The comparison evaluated 10,519,272 distinct
+state transitions and stayed below its layer and transition limits.
+
+| Earliest allowed latch frame | Minimum X on 7152 |
+| ---: | ---: |
+| 7158 | 1341.625 |
+| 7159 | 1339.125 |
+| 7160 | 1336.625 |
+
+The 7160 threshold equals the earlier ordinary grounded
+requirement. Even granting the landing, effective airborne
+Down with steering, and arbitrary ground/air transitions, the
+E200/E204 projection of X1335.75 is still **7/8 pixel short**.
+Earlier frames through 7157 have no qualifying braking state
+under the specified starts. These are movement limits for the
+ordinary approach with nonpositive saved scroll. A change to
+the earlier position or camera setup, or a terrain interaction
+that changes horizontal displacement, needs its own measurement.
+No new controller movies or emulator replays were required.
+
+```sh
+python3 experiments/E210-four-two-airborne-source-entry/entry.py screen \
+  | diff -u experiments/E210-four-two-airborne-source-entry/evidence.json -
+```
