@@ -53,3 +53,42 @@ ignored `local/experiments/E154/`.
 ```sh
 python3 experiments/E154-four-two-early-inward-strip/entry.py
 ```
+
+## Verified early foot response
+
+All 864 histories stop against the side on 6938. There are
+24 first inward responses on 6941, an update earlier than the
+selected E151 route. Pinned FCEUX matches all 32 shared game
+RAM observations for the [early response](candidates/early-response.fm2).
+It stops at X852.0625 on 6938, takes Left+B on 6941 and
+reaches X853/Y118 with camera 741. Six subsequent eastward
+foot checks reach X859 on 6947. On 6948 the left side needs
+X862 to overlap the strip. Mario remains west of that probe
+and the opposite side pushes him back. The best measured
+position when the camera hold ends is X860.5625/camera 741.
+No changed history reaches X911.625 on 6982.
+
+## Launch one update earlier from the faster floor
+
+E128's earlier 6924 jump began from X814.4375 and came up
+1/8 pixel short of the later left-side probe. This experiment's
+floor start can carry a projected X815.5625 into that launch.
+Unbraked speed should keep the first side probe just outside
+the strip on 6937. The earlier fall can then place the first
+foot stop near X857 on 6940. A few more pixels at first contact
+could carry across X862 while the side is still adjacent.
+Camera position may also advance, so score actual separation.
+
+Use the same 6921 start and A holds of 10–12 updates, but
+launch on 6924. Use no grounded preparation or one Left+B
+on 6922 or 6923. Use no air coast or one B-only update on
+6925–6935, retaining A as scheduled. Press Left+B on 6941
+or 6942 and coast with B until Right+B resumes on 6948–6950.
+Move the four-update floor boost one update earlier to 6960.
+The 648 changed histories and one comparison end on 6982.
+Measure the follow-on side contacts, separation and the two
+continuation gates from the first batch.
+
+```sh
+python3 experiments/E154-four-two-early-inward-strip/entry.py --launch 6924
+```

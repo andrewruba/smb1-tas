@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Test an earlier inward move at the second 4-2 brick strip."""
 
+import argparse
 from itertools import product
 import json
 from pathlib import Path
@@ -14,30 +15,34 @@ from underpass import B, BRANCH, LB, MOVIE, MOVIE_SHA256, RB, ROOT, digest, edit
 
 
 OUT = ROOT / "local/experiments/E154"
-START_JUMP, END = 6925, 6982
+END = 6982
 BOTH = "RL....B."
 
 
-def config():
+def config(launch):
+    early = launch == 6924
+    turns = (6941, 6942) if early else (6939, 6940, 6941)
+    restarts = (6948, 6949, 6950) if early else (6949, 6950)
+    floor_boost = 6960 if early else 6961
     trials = []
-    for prep, hold, coast, turn, restart in product((0, 6922, 6923, 6924), (10, 11, 12),
-                                                   (0, *range(6926, 6937)), range(6939, 6942), (6949, 6950)):
+    for prep, hold, coast, turn, restart in product(
+            (0, *range(6922, launch)), (10, 11, 12), (0, *range(launch + 1, launch + 12)), turns, restarts):
         pads = []
         for frame in range(BRANCH + 1, END + 1):
             if frame in (prep, turn):
                 buttons = LB
-            elif frame == coast or 6939 <= frame < restart:
+            elif frame == coast or min(turns) <= frame < restart:
                 buttons = B
-            elif 6961 <= frame <= 6964:
+            elif floor_boost <= frame < floor_boost + 4:
                 buttons = BOTH
             else:
                 buttons = RB
-            if START_JUMP <= frame < START_JUMP + hold:
+            if launch <= frame < launch + hold:
                 buttons = buttons[:-1] + "A"
             pads.append(buttons)
         name = f"p{prep}-h{hold}-c{coast}-l{turn}-r{restart}"
         trials.append(dict(id=name, edits=edits(pads)))
-    assert len(trials) == 864
+    assert len(trials) == (648 if early else 864)
     strip = {"0x006d": 3, "0x0086": {"min": 83, "max": 107}}
     events = [
         event("first-stop", 6936, 6944, {**strip, "0x0057": 0, "0x0785": 16, "0x0490": 254}),
@@ -55,14 +60,18 @@ def config():
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--launch", type=int, choices=(6924, 6925), default=6925)
+    launch = parser.parse_args().launch
     assert digest(MOVIE) == MOVIE_SHA256
     OUT.mkdir(parents=True, exist_ok=True)
-    path = OUT / "entry.json"
+    label = "early" if launch == 6924 else "entry"
+    path = OUT / f"{label}.json"
     with path.open("x") as stream:
-        json.dump(config(), stream, indent=2)
+        json.dump(config(launch), stream, indent=2)
         stream.write("\n")
     subprocess.run([sys.executable, "scripts/try_inputs_v2.py", "--movie", str(MOVIE),
-                    "--config", str(path), "--out", str(OUT / "entry-001"), "--timeout", "240"],
+                    "--config", str(path), "--out", str(OUT / f"{label}-001"), "--timeout", "240"],
                    cwd=ROOT, check=True)
 
 
