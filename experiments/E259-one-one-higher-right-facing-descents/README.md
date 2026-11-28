@@ -59,3 +59,17 @@ press and the number of consecutive updates held.
 
 Keep simultaneous directions and unchanged controller 2 and command
 rows. Keep bulk traces and trial movies under `local/experiments/E259/`.
+
+## Follow-up scope for the omitted poses
+
+The native cap selected 768 of 2,044 eligible poses per height. The
+contact model found zero direct classes from those 3,072 verified poses.
+Apply the same contact model, pruning and 1289 horizon to the other
+1,276 exact corridor endpoints per height. Use the measured preparation
+states and the already checked collision-free six-update recurrence.
+These extra endpoints are modeled. Bound the additional comparison to
+24 million contact advances and one million live poses per height.
+Any direct class that advances the modeled timing or changes the grab
+height earns a native root and timing replay followed by the same pinned
+verification. If no such class appears, retain the model coverage with
+the original native timing evidence.
