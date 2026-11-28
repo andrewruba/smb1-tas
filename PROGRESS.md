@@ -236,6 +236,7 @@ R000 is the published reference. Later entries are locally verified project best
 | [E223: Return with a three-update 8-4 turn hop](experiments/E223-eight-four-three-update-turn/README.md) | no_gain | R000 | Across 7,257,468 modeled updates, the best three-update turn projects 2.875 pixels short. None of 96 actual returns enters the pipe. Pinned FCEUX confirms the closest deadline pose is 15.375 pixels short. |
 | [E224: Couple the second 4-2 brick stop to every held-camera input](experiments/E224-four-two-second-strip-combined/README.md) | no_gain | R000 | Across 321,864 transitions from 64 exact poses, the joint foot, side, descent and floor comparison ties the prior quarter-pixel miss at X876.75. No new hold or source continuation qualifies. |
 | [E225: Land sooner from the lower 1-2 lift](experiments/E225-one-two-earlier-lift-landing/README.md) | planned | R000 | Combine the earlier running 1-2 approach with a short lift departure and compare an earlier running wall support, ceiling hop and later roof pace. |
+| [E226: Measure the archived 1-1 outtake](experiments/E226-one-one-archived-outtake/README.md) | planned | R000 | Replay two public 1-1 approaches from the 2009 release archive and check for an earlier bonus pipe or more useful surface state. |
 
 See [the workflow](docs/WORKFLOW.md) for experiment setup, promotion, and commit conventions.
 Regenerate with `python3 scripts/update_progress.py`; verify with `python3 scripts/update_progress.py --check`.
