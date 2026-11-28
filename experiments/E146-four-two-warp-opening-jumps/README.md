@@ -73,3 +73,23 @@ QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
   python3 scripts/measure_timing.py --limit 19000 \
   --movie local/experiments/E146/short-run.fm2 --out local/experiments/E146/timing-short-run-001
 ```
+
+The held-Right run preserves X142.0625/Y176 and raw 40 on
+7300. Its force 88 and facing right differ from E122's 96 and
+facing left. The later B-only coast loses one raw speed unit
+and the unchanged climb inputs miss the roof.
+
+Keep the same early landing. Substitute B alone on 7269–7280
+and on 7283 and preserve all other rows of that continuation.
+This gives force 68 on 7300 with the right facing and running
+timer 10. The first rightward ground advance at 7319 should
+then match E122's carried force even though the earlier
+facings differ. Check the climb, World 8 split and actual
+displayed finish in pinned FCEUX.
+
+```sh
+python3 experiments/E146-four-two-warp-opening-jumps/continue_gap.py --match-force
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 scripts/measure_timing.py --limit 19000 \
+  --movie local/experiments/E146/short-run-matched.fm2 --out local/experiments/E146/timing-short-matched-001
+```
