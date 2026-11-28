@@ -77,3 +77,30 @@ threshold-reaching input would earn a native continuation.
 ```sh
 python3 experiments/E159-eight-two-inner-stair-hop/steer.py
 ```
+
+## Bound the deeper lower-Bill alternative
+
+The early top is 24 updates ahead of R000, but this
+parent retains a later rightward lower Bill. A different
+route beneath the flat floor would have to change the
+bounce height or replace the bounce. Check the height
+case even granting Mario a valid stomp below the floor.
+
+The small-player box top is Y+20 and the Y184 Bill's
+box bottom is Y204. Grant the overlap at Y184 and
+every height allowed by that box. Shift the verified
+E114 rising envelope by eight pixels and use its exact
+horizontal overlap and flight equations. Compare the
+resulting latest flight with a tighter first movement
+bound. Start from the saved 8-2 control at 10979 and
+grant any ground or air movement state on each of the
+first 16 updates, using all B and directional masks in
+the ground phase. Check the recurrence against the 16
+saved stock updates and the loaded flat terrain. After
+that grant +2 raw units per update through the first
+32 flat updates and then full cap for every update.
+There are no new emulator invocations in this bound.
+
+```sh
+python3 experiments/E159-eight-two-inner-stair-hop/bill_window.py
+```
