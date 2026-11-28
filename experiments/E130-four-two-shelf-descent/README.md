@@ -1,0 +1,53 @@
+# E130 · Carry downward speed off the upper shelf in 4-2
+
+E128 reaches the source approach at X1339.6875 on 7152, ahead
+of E122. At camera 1217 all 16 tested pipe entries load 66/8.
+A source route needs its position lead with 132 integer pixels
+of separation. The project record is R000 at 17,868 displayed
+frames. Only the actual earlier 8-1 transition and an earlier
+calibrated finish qualify.
+
+## Starting state and hypothesis
+
+Use the original-start [E128 lower-launch movie](../E128-four-two-clip-steering/candidates/lower-launch.fm2)
+through 6888. A Goomba stomp followed by the air recovery gives
+X728.0625/Y112, raw speed 40 and true ground on 6888. On the
+ordinary run-off, Mario has X765.5625/Y112 and vertical speed zero
+when the left foot leaves the shelf on 6903. Continuous Right
+would hit X800 at Y132 on 6912. A five-update brake avoids the
+brick, at a cost of horizontal progress. E128's best left-facing
+lower launch reaches X814.4375/Y176 at raw 40 on 6923. Its
+6924 jump makes six inward moves against the second strip, but the
+following left-side probe reaches only X863 while Mario is falling.
+An earlier or farther-right lower launch changes that contact.
+
+The measured block buffer has the long shelf at Y144 and its
+ceiling down through Y95, both ending at X767. The first
+floating strip is at X800–831/Y144, with open space below.
+`JumpSwimSub`, `PlayerBGCollision`, `SolidOrClimb` and
+`DoFootCheck` allow a hop to contact the ceiling, then descend.
+If its feet pass the shelf edge while falling, Mario can carry
+downward velocity under the first strip. A jump too early lands
+back on the shelf. A late jump may pass above the brick or fall
+beside it. E128 explored the late jumps immediately before the
+edge. This test starts in the earlier post-Goomba window.
+
+## Fixed first screen
+
+Keep Right+B on 6889–6930. Press fresh A on 6889–6897 and hold
+it for 1–20 updates. For 6890–6897, also try replacing the
+previous update with Left+B. Preserve controller 2 and reset
+commands. The 340 hop histories, explicit Right+B run-off,
+automatic parent and restoration control use at most 21,294
+native advances.
+
+Observe the ceiling hit, Y and vertical speed at the edge,
+first side stop and first Y176 running ground. A qualifying
+lower pose must make a useful earlier or faster approach to the
+second strip, where continued inward correction and recovery
+must be measured separately. Keep unselected movies and full
+traces in ignored `local/experiments/E130/`.
+
+```sh
+python3 experiments/E130-four-two-shelf-descent/scout.py
+```
