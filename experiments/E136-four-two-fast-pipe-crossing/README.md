@@ -43,3 +43,28 @@ separation here must leave enough time and X for the
 source pipe. No such effect is inferred from a first-pipe
 landing. Keep bulk observations in ignored
 `local/experiments/E136/`.
+
+```sh
+python3 experiments/E136-four-two-fast-pipe-crossing/near.py --check
+python3 experiments/E136-four-two-fast-pipe-crossing/near.py
+```
+
+## Run from near-pipe support to the tall pipe
+
+The first batch completes 170 changed histories and its
+restoration check. Sixty-six cross the first pipe at raw
+40 on 7071. Four give genuine Y128 ground on 7069.
+Use the two earliest full-speed 7069 poses from
+`j7040-a16-pre0` and `j7042-a14-pre1`, at X1180.5625
+and X1180.5 respectively. The first faces right and the
+second faces left. A must start on 7070 because the next
+ordinary rightward step leaves the near-pipe support.
+
+Use a fresh running jump on 7070 and 1–32 updates of A.
+Use Right+B throughout, with the alternative of dropping
+Right and preserving B and A for the first four or twelve
+updates. Each seed has 96 changed histories and an
+unchanged/restored comparison. The total ceiling is
+26,486 advances through 7132. Check the first tall-pipe
+landings, raw speed, direction, next brick height and
+the ability to carry adequate position past X1280.
