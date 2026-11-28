@@ -57,3 +57,33 @@ python3 -B experiments/E248-one-one-stair-jump-holds/stair.py scout
 python3 -B experiments/E248-one-one-stair-jump-holds/stair.py model
 python3 -B experiments/E248-one-one-stair-jump-holds/stair.py replay
 ```
+
+## Verified result
+
+All 128 scout inputs and the restored parent completed. The
+permissive reachability cut retains 60 distinct new 1278 roots.
+All ten height groups finish, covering 1,713,238 modeled movements.
+Only Y150 supplies direct contacts, with seven classes at Y164.
+All retain leftward moving direction at the grab. Their best
+timer projection is 1817.
+
+The [selected history](candidates/late-stair-grab.fm2) jumps on
+1228 with four A updates and adds Left on 1275. It reaches
+X3148.8125/Y150 on 1278 and grabs at X3161.1875/Y164 on 1288.
+Pinned FCEUX matches the 12 native approach samples and four
+timing milestones from power-on. On 1413 it is X3265.5.
+The actual castle task starts on 1414, the timer on 1817 and
+playable 1-2 on 2486. The new descent gives a direct grab but
+ties the original section start. The earlier E235 castle probe
+still comes closest to the 1413 cutoff.
+
+[Compact evidence](evidence.json)
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 -B experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E248-one-one-stair-jump-holds/candidates/late-stair-grab.fm2 \
+  --out local/experiments/E248/fceux-leading-001 --start 1278 --end 2520
+python3 -B experiments/E248-one-one-stair-jump-holds/stair.py report \
+  | diff -u experiments/E248-one-one-stair-jump-holds/evidence.json -
+```

@@ -138,15 +138,51 @@ def replay_job(result):
             frame += length
         trials.append(dict(id=f"opening-{index}", edits=edits))
     trace = dict(start_frame=START, end_frame=240)
+    milestones = [dict(id="running-checkpoint", kind="diagnostic", start_frame=END, end_frame=END,
+                       when={"0x000e": 8, "0x075f": 0, "0x075c": 0, "0x0057": 40})]
     return dict(schema_version=2, branch_frame=START, end_frame=240, trials=trials,
-                milestones=[], references={}, continuations=[], trace_windows=[trace],
+                milestones=milestones, references={}, continuations=[], trace_windows=[trace],
                 limits=dict(max_episodes=len(trials) + 1,
                             max_emulated_frames=START + (len(trials) + 2) * (240 - START)))
 
 
+def verified(result, captured):
+    native = OUT / "native-001"
+    manifest = json.loads((native / "run.json").read_text())
+    assert manifest["status"] == "complete" and manifest["counters"]["control_replays"] == 1
+    assert manifest["config"] == replay_job(result)
+    movie = Path(__file__).with_name("candidates") / "equal-opening.fm2"
+    assert manifest["candidate_sha256"]["opening-1.fm2"] == drive.physics.digest(movie)
+    trace = native / "trace.csv"
+    assert manifest["outputs_sha256"]["trace.csv"] == drive.physics.digest(trace)
+    output = {int(row["frame"]): bytes.fromhex(row["ram_hex"]) for row in rows(trace)
+              if row["episode_id"] == "opening-1"}
+    for row in rows(trace):
+        if row["episode_id"] == "baseline":
+            assert bytes.fromhex(row["ram_hex"]) == captured[int(row["frame"])]
+    pinned = OUT / "fceux-leading-001"
+    report = json.loads((pinned / "validation.json").read_text())
+    path = pinned / "trace.csv"
+    tc = json.loads((ROOT / "toolchain.json").read_text())
+    assert report["status"] == "complete" and report["trace_sha256"] == drive.physics.digest(path)
+    assert report["hashes"]["movie"] == drive.physics.digest(movie)
+    assert report["hashes"]["rom"] == tc["baseline"]["rom_file_sha256"]
+    assert report["hashes"]["emulator"] == tc["fceux"]["binary_sha256"]
+    match = {int(row["frame"]): bytes.fromhex(row["ram_hex"]) for row in rows(path)}
+    assert match == output and list(match) == list(range(START, 241))
+    actual = match[END]
+    lead = next(row for row in result["leaders"] if row["different"])
+    assert tuple(lead["motion"]) == drive.physics.ram_state(actual)
+    assert tuple(lead["vertical"]) == drive.observed_vertical(actual)
+    assert drive.physics.position(actual) / 16 == lead["x"]
+    return dict(movie_sha256=drive.physics.digest(movie), trace_sha256=drive.physics.digest(path),
+                full_ram_matches=len(match), x=lead["x"], y=actual[0xCE], speed=actual[0x57],
+                stock_x=drive.physics.position(captured[END]) / 16, stock_y=captured[END][0xCE])
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", choices=("check", "model", "replay"))
+    parser.add_argument("action", choices=("check", "model", "replay", "report"))
     args = parser.parse_args()
     captured, trace_hash = control()
     if args.action == "check":
@@ -162,6 +198,9 @@ def main():
         return
     result = json.loads(path.read_text())
     assert result["reference_trace"] == trace_hash
+    if args.action == "report":
+        print(json.dumps(dict(**result, pinned=verified(result, captured)), indent=2))
+        return
     job = replay_job(result)
     if job is None:
         return

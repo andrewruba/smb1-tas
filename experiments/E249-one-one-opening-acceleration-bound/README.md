@@ -59,3 +59,35 @@ python3 -B experiments/E249-one-one-opening-acceleration-bound/opening_bound.py 
 python3 -B experiments/E249-one-one-opening-acceleration-bound/opening_bound.py model
 python3 -B experiments/E249-one-one-opening-acceleration-bound/opening_bound.py replay
 ```
+
+## Verified result
+
+The exact movement model matches all 32 pinned R000 updates and
+completes 31,381 transitions. All eight surviving motion states
+tie X78.0625 and raw speed 40 on 228. The count and furthest
+relative position agree with the E146 flat-entrance calculation.
+The change in level geometry does not create a lead before the
+1-1 speed cap.
+
+The [changed opening](candidates/equal-opening.fm2) reaches the
+same X and velocity on 228 at Y146, two pixels above R000.
+Its 45 native samples match every RAM byte in pinned FCEUX
+from power-on. The first diagnostic request was rejected before
+playback because it lacked the harness's required milestone.
+The accepted replay uses the running checkpoint on 228.
+
+The ordinary startup can supply zero of the 7/16 pixel needed
+for E104's earlier Down position. The bound covers the flat
+movement from playable frame 196. No modeled opening qualified
+for a changed bonus-pipe or section timing test.
+
+[Compact evidence](evidence.json)
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 -B experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E249-one-one-opening-acceleration-bound/candidates/equal-opening.fm2 \
+  --out local/experiments/E249/fceux-leading-001 --start 196 --end 240
+python3 -B experiments/E249-one-one-opening-acceleration-bound/opening_bound.py report \
+  | diff -u experiments/E249-one-one-opening-acceleration-bound/evidence.json -
+```

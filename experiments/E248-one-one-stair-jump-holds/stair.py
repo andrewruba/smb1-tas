@@ -177,9 +177,45 @@ def replay_job(result, observed):
     return job, candidates
 
 
+def evidence(result, observed):
+    job, candidates = replay_job(result, observed)
+    trace, native_receipt = native("contact", "trace.csv")
+    assert native_receipt["config"] == job
+    milestones, _ = native("contact", "milestones.csv")
+    rows = [row for row in trace if row["episode_id"] == "contact-01"]
+    events = [row for row in milestones if row["episode_id"] == "contact-01"]
+    movie = Path(__file__).with_name("candidates") / "late-stair-grab.fm2"
+    assert scout.digest(movie) == native_receipt["candidate_sha256"]["contact-01.fm2"]
+    pinned = OUT / "fceux-leading-001"
+    control = json.loads((pinned / "validation.json").read_text())
+    path = pinned / "trace.csv"
+    runtime = json.loads((ROOT / "toolchain.json").read_text())
+    assert control["status"] == "complete" and control["trace_sha256"] == scout.digest(path)
+    assert control["hashes"]["movie"] == scout.digest(movie)
+    assert control["hashes"]["rom"] == runtime["baseline"]["rom_file_sha256"]
+    assert control["hashes"]["emulator"] == runtime["fceux"]["binary_sha256"]
+    frames = {int(row["frame"]): row["ram_hex"] for row in physics.rows(path)}
+    assert list(frames) == list(range(CONTACT, 2521))
+    assert all(frames[int(row["frame"])] == row["ram_hex"] for row in rows + events)
+    castle = bytes.fromhex(frames[1413])
+    grab = bytes.fromhex(frames[1288])
+    picked = dict(episode=candidates[0]["root"]["episode"], movie_sha256=scout.digest(movie),
+                  trace_sha256=scout.digest(path), matched=len(rows) + len(events),
+                  timing={row["milestone_id"]: int(row["frame"]) for row in events},
+                  castle_x=castle[0x6D] * 256 + castle[0x86] + castle[0x400] / 256,
+                  grab=dict(x=grab[0x6D] * 256 + grab[0x86] + grab[0x400] / 256,
+                            y=grab[0xCE], moving=grab[0x45]))
+    arms = {name: dict(roots=len(value["starts"]), complete=value["complete"],
+                       advances=value["layers"][-1]["advances"], contacts=len(value["results"]))
+            for name, value in result["arms"].items()}
+    return dict(parent_sha256=PARENT_SHA, parent_trace_sha256=TRACE_SHA, controls=result["checks"],
+                roots=result["roots"], complete=result["complete"], advances=result["advances"],
+                arms=arms, pinned=picked, model_sha256=scout.digest(OUT / "model.json"))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", choices=("check", "scout", "model", "replay"))
+    parser.add_argument("action", choices=("check", "scout", "model", "replay", "report"))
     args = parser.parse_args()
     observed = archive()
     if args.action in ("check", "scout"):
@@ -201,6 +237,9 @@ def main():
         return
     result = json.loads(product_path.read_text())
     assert checks == result["checks"]
+    if args.action == "report":
+        print(json.dumps(evidence(result, observed), indent=2))
+        return
     job, _ = replay_job(result, observed)
     run("contact", scout.PARENTS["stock"][0], job)
 

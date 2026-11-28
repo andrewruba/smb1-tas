@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "E249",
   "title": "Bound the whole 1-1 opening acceleration through running cap",
-  "status": "active",
+  "status": "no_gain",
   "baseline_record": "R000",
   "created_at": "2026-11-28",
-  "summary": "Replace E104's heuristic opening comparison with exact movement states from the 196 original-start floor. Test the missing 7/16 pixel for Down at the first bonus pipe.",
+  "summary": "The exact flat-floor comparison completes 31,381 modeled moves from frame 196 and ties X78.0625 at the running cap. Pinned FCEUX verifies the alternate jump, leaving the first bonus pipe 7/16 pixel short on 563.",
   "record_ids": []
 }
