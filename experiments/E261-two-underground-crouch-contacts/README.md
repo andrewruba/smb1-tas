@@ -36,3 +36,26 @@ the pipes and relevant geometry. Before any changed-input replay, define
 the exact stance toggle and matched input control using those measured
 frames. Keep the author movies and exhaustive traces under
 `local/experiments/E261/` with attribution.
+
+## Fixed stance comparisons
+
+The unchanged 6899S replay is grounded with crouch set on 3942 at
+X2675.125/Y32, raw speed zero, cached speed 19, and the wall timer at
+16. The next input is Right+A with A already held. Compare two exact
+variants on 3943. Both remove Right and keep A; one adds Down. The
+matched pair has no directional horizontal request on that update.
+Continue the original suffix through 4350 and measure whether toggling
+the stance changes the wall corrections and subsequent acceleration.
+
+The 6785M control reaches X917.0625/Y128, grounded at raw −35, on
+9390. On 9391 it uses Down+B+A to launch while crouched and coasts at
+raw −35. Remove Down on that first jump update only. Keep B+A and all
+later original rows. This leaves the horizontal input unchanged and
+uses a standing jump. Observe the first diverging vertical contact,
+speed, actual World 8 latch and playable 8-1 through 9670.
+
+The first 6785M observer timed out at startup with no trace. The complete
+control uses the E182 neutral-controller adapter and the same author
+controller-1 input, ROM and timer. Retain that adaptation for its changed
+comparison. Three changed movies each earn one original-start replay and
+a full-RAM match at the last unchanged row before comparison.
