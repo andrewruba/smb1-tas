@@ -1,0 +1,49 @@
+# E135 · Reach the underside of the final 8-2 stair from the low ledge
+
+R000 reaches playable 8-3 on 13122 and finishes with the
+displayed axe on 17,868. A matching no-fireworks sequence
+needs its six-interval timer armed by 12828 for the earlier
+8-3 split. Measure actual section timing and the complete
+original-start finish and ending for any gain.
+
+## Low approach from an existing foothold
+
+The [E114 bound](../E114-eight-two-lower-bill-bounce-bound/README.md)
+places the ordinary low Bill launch beyond the earlier timing
+gate. The [E060 donor](../E060-full-flagpole-donor/README.md)
+demonstrates a different full pole ending from grounded Y192
+beneath a floor. R000 already obtains that height at a previous
+ledge on 12317, at X3261.9375 with raw speed 0, cache 21, force 64,
+facing 3, moving left and collision 253. The usual six-update A
+hold reaches the next step too high. E061's no-jump drops miss
+the lower landing.
+
+A one-update A hold is predicted to reach Y185 and sample the
+solid foot on 12339 at X3284.4375 before a westward correction.
+Omit Left on 12317 to get X3262/Y192 with force 224. The first
+fresh Right+A then gets raw 2 instead of 1, reaching X3285.0625
+before the 12339 foot check. The correction should leave
+X3284.0625 and collision 254. Left on 12340 is predicted to move
+1/16 pixel west before the falling foot pushes Mario east, preserving
+overlap through the legal Y192 foot band on 12341. Source anchors
+are `DoFootCheck`, `ImpedePlayerMove`, `X_Physics` and
+`JumpSwimSub`. Grounding and survival require playback.
+
+## Bounded controller check
+
+Replay R000 through 12307. On 12308–12317 use inherited Left,
+except keep all ten updates, replace any single with neutral or
+Right, or replace any pair with neutral. On 12318 use Right+A
+for one update, then Right through 12338. On 12339–12341 compare
+twelve fixed input triplets. The first contact uses Right, neutral
+or Left. The second tests Left, Left+Right or Right. The third uses
+neutral or horizontal directions. Continue neutral through 12344.
+The exact triplets are in the generator. Keep controller 2 and
+all movie commands.
+
+The 792 changed histories and parent/restoration checks allow
+at most 41,685 native advances. Observe the first ledge, exact
+foot corrections, and deeper Y192 support with X at least 3284.
+An available support earns a separate continuation toward X3288
+for the head probe and X3296 for the interior. Keep bulk output
+under ignored `local/experiments/E135/`.

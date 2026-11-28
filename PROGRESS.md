@@ -151,6 +151,7 @@ R000 is the published reference. Later entries are locally verified project best
 | [E132: Carry earlier acceleration phases to the 4-2 warp roof](experiments/E132-four-two-earlier-roof-force/README.md) | no_gain | R000 | Native replay verifies 76 acceleration force and timer pairs from earlier cap-preserving inputs. None of the twelve turns improves the E131 return bound, and pinned FCEUX confirms the closest support. |
 | [E133: Re-cross a camera pixel in the 8-4 turn hop](experiments/E133-eight-four-airborne-camera-recross/README.md) | partial_gain | R000 | Pinned FCEUX verifies two airborne crossings at X3456 that select water without reaching X3457. The fixed hop still falls four pixels short under the best optimistic return. |
 | [E134: Recover leftward running speed after a shorter 8-4 turn hop](experiments/E134-eight-four-shorter-turn-recovery/README.md) | partial_gain | R000 | A shorter turn gives loaded floor on 16526–16527. The best pinned recovery remains below running speed on 16532 and projects six pixels short of the water mouth by 16548. |
+| [E135: Reach the underside of the final 8-2 stair from the low ledge](experiments/E135-eight-two-low-stair-hop/README.md) | active | R000 | Test a one-update hop and a leftward foot correction from the existing Y192 ledge to a lower foothold under the final stair. |
 
 See [the workflow](docs/WORKFLOW.md) for experiment setup, promotion, and commit conventions.
 Regenerate with `python3 scripts/update_progress.py`; verify with `python3 scripts/update_progress.py --check`.
