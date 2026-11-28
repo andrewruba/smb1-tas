@@ -191,3 +191,38 @@ latch needs a separate definition.
 python3 experiments/E192-four-two-pipe-ledge-offset/edge.py --check
 python3 experiments/E192-four-two-pipe-ledge-offset/edge.py
 ```
+
+### Verified delayed-foot result
+
+All 64 changed histories and the restoration comparison complete.
+Twenty-nine record the predicted Y117 foot correction on 7090. The
+next correction on 7091 resets the side timer to 16 at Y121 in all
+29. Fifteen finish that update at integer X1203 and the other 14 at
+integer X1202, just west of the configured later-contact diagnostic.
+
+The [selected movie](candidates/delayed-ledge-foot.fm2) stays at
+X1203/Y114 on 7089, then reaches X1203.5/Y117 with zero speed and timer
+16 on 7090 after the west correction. The later correction pushes it
+back to X1202.5 on 7091. Camera 1092 stays held through 7100, where
+the movie has the best forward position of the deep-contact routes at
+X1206/Y158, raw speed 13 and 114 integer pixels of separation. Pinned
+FCEUX 2.8.0 matches all 22 overlapping full-RAM snapshots from power-on.
+
+The eastmost first contact is X1204.375 at zero speed on 7090. An
+optimistic continuation can gain two raw speed units per update up to
+40, or gain a pixel east and reset speed to zero. Even with those
+choices and no terrain constraints, it reaches at most X1335.625 on
+7152, one pixel short of the ordinary approach target. From the best
+measured 7100 contact route, even instant running speed would reach
+only X1336. The deep contact holds the camera as Mario falls below the
+ledge, leaving too little pace for this source approach. No route
+qualifies for a latch or playable split test. See the [contact evidence](edge-evidence.json).
+
+```sh
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E192-four-two-pipe-ledge-offset/candidates/delayed-ledge-foot.fm2 \
+  --out local/experiments/E192/fceux-delayed-ledge-foot-001 --start 7079 --end 7100
+python3 experiments/E192-four-two-pipe-ledge-offset/edge_catalog.py \
+  | diff -u experiments/E192-four-two-pipe-ledge-offset/edge-evidence.json -
+```

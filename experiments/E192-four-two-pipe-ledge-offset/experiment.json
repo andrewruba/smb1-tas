@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "E192",
   "title": "Build camera separation on the ledge between the 4-2 pipes",
-  "status": "active",
+  "status": "no_gain",
   "baseline_record": "R000",
   "created_at": "2026-11-28",
-  "summary": "Pinned FCEUX confirms ordinary ledge support and an upstream variant landing the first pipe six pixels farther west. A short airborne brake comparison tests the remaining 9/16-pixel gap to delay the first ledge foot sample.",
+  "summary": "Across 1564 changed controller histories, pinned FCEUX verifies the Y117 foot correction and camera hold between the 4-2 pipes. The best hold reaches 114 integer pixels of separation. Relaxed recovery still misses the ordinary source approach by one pixel, so no earlier latch or playable split qualifies.",
   "record_ids": []
 }
