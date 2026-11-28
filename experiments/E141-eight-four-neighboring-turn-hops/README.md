@@ -39,3 +39,38 @@ done
 ```
 
 Keep full trial output under ignored `local/experiments/E141/`.
+
+## Observations and replay
+
+The three- and five-update screens evaluate 22,437,468 and
+17,049,048 transitions respectively. Neither group has a
+projected pass. All 32 selected histories match their modeled
+floor frame and terminal motion in native playback and load
+actual destination 2/0.
+
+The [best three-update hop](candidates/three-update.fm2) lands
+on 16529 at X3447.8125 with raw −21. It recovers to X3443.3125
+at raw −25 on 16532. Its projected X3406.375 on 16548 is
+1.4375 pixels beyond the last legal entry position.
+
+The strongest five-update setups match the original horizontal
+pose on 16532 at X3443.25 and raw −26. The [selected changed
+movie](candidates/five-update.fm2) leaves force 104 compared
+with R000's 88. The projection reaches only X3405.875, a
+shortfall of 0.9375 pixel even for the unchanged parent.
+Neither arc earns an earlier-entry continuation.
+
+Pinned FCEUX 2.8.0 matches all 32 full game RAM samples per
+selected movie over 16501–16532 from power-on. No earlier
+water arrival or displayed time was measured. [Hashes and
+counts](evidence.json) identify the two selected replays.
+
+```sh
+for name in three-update five-update; do
+  cp "experiments/E141-eight-four-neighboring-turn-hops/candidates/$name.fm2" "local/experiments/E141/$name.fm2"
+  QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+    python3 experiments/E105-eight-four-nearer-fish/verify.py \
+    --movie "local/experiments/E141/$name.fm2" \
+    --out "local/experiments/E141/verify-$name-repeat" --start 16501 --end 16532
+done
+```
