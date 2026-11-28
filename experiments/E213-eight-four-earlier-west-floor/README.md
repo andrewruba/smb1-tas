@@ -85,7 +85,29 @@ ignored `local/experiments/E213/`.
 
 ## Results
 
-Gameplay pending.
+All 144 west histories and the restored comparison complete.
+Sixty-three skip the high pipe landing and reach the west
+floor at raw speed 40 before 16449. Eighteen reach it on
+16445. The [predicted route](candidates/west-floor.fm2)
+supports on the raised floor on 16395 at X3188.25 and crosses
+the high pipe without landing. Pinned FCEUX verifies west
+support on 16445 at X3313.25, camera 3201 and speed 40.
+The route gets four more grounded updates on the same running
+line as R000.
+
+All 750 east histories and the restored comparison complete.
+The earliest cap-speed lower floor ties R000's 16501.
+The game selects water in 684 histories, including 576
+beginning with new outbound jumps on 16446–16449. In 216
+histories it does so on 16503 while grounded. The
+[selected early load](candidates/early-selection.fm2)
+matches the earlier E066 selection frame with different
+ground support. The [selected recovery](candidates/early-loaded-return.fm2)
+selects water on 16508 while grounded and turns left on
+16512 at X3459.0625, raw speed -2 and camera 3347.
+The three original-start FCEUX replays match all 111 full-RAM
+samples shared with their native counterparts.
+These comparisons end at the approach and loaded turn states.
 
 ## Follow-up: leave the observed loaded east floor
 
@@ -138,4 +160,21 @@ calibrated displayed axe and ending.
 python3 experiments/E213-eight-four-earlier-west-floor/return_scout.py check
 python3 experiments/E213-eight-four-earlier-west-floor/return_scout.py screen
 python3 experiments/E213-eight-four-earlier-west-floor/return_scout.py play
+```
+
+### Return calculation result
+
+The comparison matches 25 archived game updates and completes
+1,047,776 modeled transitions from 14 observed starts. Its
+best selected takeoff is on 16532 from X3446 at raw speed
+-19. Even granting the return jump, acceleration, landing
+and Down, the projected X3409.75 on 16548 is **4.8125 pixels
+east** of the mouth. The separate native jump continuation
+was interrupted before it ran. No earlier pipe, playable
+water or full finish was observed. The verified result is
+the earlier west support and the changed loaded floor.
+
+```sh
+python3 experiments/E213-eight-four-earlier-west-floor/catalog.py \
+  | diff -u experiments/E213-eight-four-earlier-west-floor/evidence.json -
 ```

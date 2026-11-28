@@ -1,0 +1,134 @@
+{
+  "definition": "50b5ee8705bbb1e6d43abfb1f7b2c1766c9e806a",
+  "native_runs": {
+    "west": "e9799d70c8fa9727d503373e6f01a95a5f80645899b0c6c69a38126ace03d7ed",
+    "east": "d4c825219164971f6a5b76d4fc999f211f17a4c418cb29ac5a51bbc5f28d0a37"
+  },
+  "west_qualifying": 63,
+  "earliest_west_qualifying": 18,
+  "east_water_selections": 684,
+  "east_earliest_grounded_water_selections": 216,
+  "observed": {
+    "earliest_running_floor": {
+      "episode": "r1-j16461-a15-f0-c0-b0",
+      "frame": 16501,
+      "x": 3453.25,
+      "speed": 40,
+      "y": 128,
+      "camera": 3341,
+      "force": 180,
+      "facing": 1
+    },
+    "earliest_water": {
+      "episode": "r1-j16461-a15-f1-c1-b16500",
+      "frame": 16503,
+      "x": 3457.0,
+      "speed": 33,
+      "y": 128,
+      "camera": 3345,
+      "force": 60,
+      "facing": 2
+    },
+    "best_loaded_floor": {
+      "episode": "r1-j16461-a15-f1-c1-b16494",
+      "frame": 16508,
+      "x": 3457.1875,
+      "speed": 14,
+      "y": 128,
+      "camera": 3345,
+      "force": 108,
+      "facing": 2,
+      "projected_deadline_x": 3387.3125
+    }
+  },
+  "pinned": {
+    "west-floor": {
+      "movie_sha256": "72e5ea4bca80596b75ac05c2d6c1b6710afbbe33018895be86301d5a77766763",
+      "pinned_sha256": "02953c954ea71bb1001c6b9a0db6259d659f4ed1057d7c26989f6dcae805dbd0",
+      "trace_sha256": "4847e1951ce792bd8ea92b54357f32334ef0e8688577af5ebf24559449103151",
+      "full_ram_matches": 33,
+      "checkpoints": [
+        {
+          "episode": "west-floor",
+          "frame": 16395,
+          "x": 3188.25,
+          "speed": 40,
+          "y": 128,
+          "camera": 3093,
+          "force": 104,
+          "facing": 2
+        },
+        {
+          "episode": "west-floor",
+          "frame": 16445,
+          "x": 3313.25,
+          "speed": 40,
+          "y": 128,
+          "camera": 3201,
+          "force": 212,
+          "facing": 1
+        }
+      ]
+    },
+    "early-selection": {
+      "movie_sha256": "9eb48a21de18c7b3933f6af497ca393d0ec3a17b2d1a3ac1cdf4c128fb005999",
+      "pinned_sha256": "6490e579527655951a43c4577e0fd72c33ad7632f72853b0dc8910c5fa934602",
+      "trace_sha256": "50bad8fe2c2e9207d1d3af5208c02af5f968249b8602623d4a3b838ccce98b3b",
+      "full_ram_matches": 39,
+      "checkpoints": [
+        {
+          "episode": "early-selection",
+          "frame": 16503,
+          "x": 3457.0,
+          "speed": 33,
+          "y": 128,
+          "camera": 3345,
+          "force": 60,
+          "facing": 2
+        }
+      ]
+    },
+    "early-loaded-return": {
+      "movie_sha256": "68e77cea2e072ec11b076b0d77a37172d2e232649d0326bc23dc54662131461a",
+      "pinned_sha256": "6ed4f6ab444ec5501b4e00eb141b75d9a693cbc3cbed09193ba2201a571303d2",
+      "trace_sha256": "88d474d0ebbbe00ea9db1082f680eeafabc3a4fe9544ec430d7fbb08fe2756ef",
+      "full_ram_matches": 39,
+      "checkpoints": [
+        {
+          "episode": "early-loaded-return",
+          "frame": 16508,
+          "x": 3457.1875,
+          "speed": 14,
+          "y": 128,
+          "camera": 3345,
+          "force": 108,
+          "facing": 2
+        },
+        {
+          "episode": "early-loaded-return",
+          "frame": 16512,
+          "x": 3459.0625,
+          "speed": -2,
+          "y": 128,
+          "camera": 3347,
+          "force": 96,
+          "facing": 2
+        },
+        {
+          "episode": "early-loaded-return",
+          "frame": 16518,
+          "x": 3457.0625,
+          "speed": -7,
+          "y": 128,
+          "camera": 3347,
+          "force": 8,
+          "facing": 2
+        }
+      ]
+    }
+  },
+  "return_model_sha256": "684f1fa53a3956c1c147acb8a2ae470a2b606449c933be8c7dca47f80421fee3",
+  "return_model_updates": 1047776,
+  "return_best_x": 3409.75,
+  "return_missing_pixels": 4.8125
+}
