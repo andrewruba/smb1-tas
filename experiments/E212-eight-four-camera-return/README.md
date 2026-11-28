@@ -79,3 +79,41 @@ python3 experiments/E212-eight-four-camera-return/search.py --run
 ```
 
 Bulk intermediate output stays under `local/experiments/E212/`.
+
+## Verified result
+
+The comparison finishes every layer with 1,090,560 native
+controller expansions. The seven repeated controls match all
+271 updates each. There are 394 generated entry branches
+with destination 2/0, counting equivalent controller branches.
+The 21 distinct selected continuations start water on either
+16719 (four) or 16720 (seventeen). The first real latch is
+still 16549. No generated branch marked with additional
+camera movement below its previous peak reaches a latch in
+the defined window.
+
+On 16522 the best-ranked recross is grounded at
+X3453.25/Y128 with raw speed -7, camera 3345 and peak integer
+X3455. This position, speed and acceleration force reproduce
+the corresponding E106 observations. On the earlier 16548
+deadline, the best-ranked overall native position ties the
+stock X3407.375/Y80. The fixed beam is an input comparison
+with pruning, and different approach histories may offer
+different poses.
+
+The [alternate entry](candidates/alternate-entry-tie.fm2)
+latches at X3404.9375/Y80, 1/16 pixel farther east than the
+stock entry on 16549. Original-start pinned FCEUX independently
+verifies entry on 16549, playable water on 16719, displayed
+axe on 17,868 and full ending on 18,757. The three axe images
+match the E001 calibration byte for byte.
+[Compact evidence](evidence.json)
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 scripts/measure_timing.py --limit 19000 \
+  --movie experiments/E212-eight-four-camera-return/candidates/alternate-entry-tie.fm2 \
+  --out local/experiments/E212/fceux-entry-new
+python3 experiments/E212-eight-four-camera-return/catalog.py \
+  | diff -u experiments/E212-eight-four-camera-return/evidence.json -
+```
