@@ -1,0 +1,37 @@
+{
+  "native": {
+    "run": "local/experiments/E144/falling-koopa-001/run.json",
+    "run_sha256": "a802bcbf33f5f2b984a0f7df245630d49f016708d8200efd9441f24cad46d604",
+    "changed": 674,
+    "control_comparison_frames": 95,
+    "changed_demotions": 226,
+    "changed_west_gap": 290,
+    "changed_second_stomps": 2,
+    "changed_deep_bounces": 0,
+    "changed_low_ledge": 0
+  },
+  "selected": [
+    {
+      "trial": "right-h32-b12287-r12304",
+      "movie": "candidates/second-stomp.fm2",
+      "movie_sha256": "be21ab3fb6cfec53fd529872bf0f964ec816799424ec70d09d79c04888699df0",
+      "fceux_validation": "local/experiments/E144/fceux-bounce-001/validation.json",
+      "fceux_validation_sha256": "0f0219b928daa20eb491b81aba04c09551a996ad030f0e084ace5cf547e70089",
+      "fceux_trace_sha256": "a351dce63ea9889d8367e9a1bafb2f5530c2135b8998e37b322cc50dc65a9ffd",
+      "full_ram_samples_matched": 43,
+      "contact_cleared_frame": 12309,
+      "second_stomp": {"frame": 12311, "x": 3234.4375, "y": 111, "enemy_state": 4, "vertical_speed": -4}
+    },
+    {
+      "trial": "coast-12291",
+      "movie": "candidates/deep-follow.fm2",
+      "movie_sha256": "c066f11711517f753ba63e206bde97c26a75503a198c4d87244dacd1e6b198a2",
+      "fceux_validation": "local/experiments/E144/fceux-follow-001/validation.json",
+      "fceux_validation_sha256": "e371bf934ec914b8e0c5ef46609dffd3fc7c3e30197c06e9114e5a5ddf526e08",
+      "fceux_trace_sha256": "6f4007d266cac2a8ae9fde50a26367b5b36b329bbb6726d9ec031d4489f9b31f",
+      "full_ram_samples_matched": 43,
+      "last_deep_overlap": {"frame": 12334, "x": 3232.75, "y": 203, "koopa_x": 3230, "koopa_y": 205},
+      "contact_cleared_frame": 12335
+    }
+  ]
+}

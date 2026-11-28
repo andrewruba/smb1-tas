@@ -9,7 +9,7 @@ E143 reaches the gap west of the isolated X3248 column but
 loses speed on repeated side contact. The E015 slot-zero
 movie instead demotes the last Paratroopa on 12293 at
 X3212.375/Y96. The walking Koopa reaches X3232/Y192 on 12330
-and X3229/Y208 on 12335. Mario has already landed atop the
+and X3229.5/Y208 on 12335. Mario has already landed atop the
 isolated column by 12308 in that movie. A different retreat
 can miss its top, follow the actor downward and test whether
 a lower stomp yields a different approach to the ledge.
@@ -39,4 +39,44 @@ lower ledge support. Keep bulk output in `local/experiments/E144/`.
 
 ```sh
 python3 experiments/E144-eight-two-falling-koopa-gap/follow.py
+```
+
+## Observations and replay
+
+All 674 changed histories complete. 226 demote slot zero and
+290 reach the west gap. Two changed histories stomp the
+demoted Koopa again, both on 12311 at Y111. No changed
+history reaches a deep bounce or Y192 ledge support. The
+automatic baseline's fresh A on 12343 also triggers the
+broad vertical reversal diagnostic. The actor state identifies
+that sample as a normal jump and excludes it from the stomp
+count.
+
+The [second-stomp movie](candidates/second-stomp.fm2) clears
+the slot's contact bit on 12309 at X3236.4375/Y103, one update
+after missing the top floor. The next two side responses move
+Mario west. On 12311, Mario reaches X3234.4375/Y111, slot zero
+enters defeated state 4, and Mario's vertical speed becomes
+−4. The resulting bounce leads back to the upper floor.
+
+The [deep follow](candidates/deep-follow.fm2) reproduces the
+predicted X3232.75 stop on 12314. On 12334 Mario is at Y203
+and the Koopa is at Y205, with its contact bit still set. On
+12335 their boxes lose vertical overlap and the bit clears.
+Mario continues falling and does not make another contact.
+
+Pinned FCEUX 2.8.0 independently verifies both from power-on
+through 12343. All 43 shared full game RAM observations per
+movie match native playback. No earlier 8-3 or full-run timing
+was measured. [Compact evidence](evidence.json) pins the two
+replay observations and original inputs.
+
+```sh
+for name in second-stomp deep-follow; do
+  cp "experiments/E144-eight-two-falling-koopa-gap/candidates/$name.fm2" "local/experiments/E144/$name.fm2"
+  QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+    python3 experiments/E105-eight-four-nearer-fish/verify.py \
+    --movie "local/experiments/E144/$name.fm2" \
+    --out "local/experiments/E144/verify-$name-repeat" --start 12290 --end 12343
+done
 ```
