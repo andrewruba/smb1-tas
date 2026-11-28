@@ -69,3 +69,31 @@ real emulator trials only for newly modeled entry candidates.
 ```sh
 python3 experiments/E155-eight-four-wall-contact-model/screen.py --vary-air
 ```
+
+The second pass completes 247,848 modeled updates. No
+measured foothold gains an earlier Down entry. The strongest
+end position still ties the E129 miss.
+
+## Check unmeasured phases at an ordinary first contact
+
+To see whether preparing a different acceleration phase
+could help this route, replace the observed initial phases
+in the arithmetic only. Use every 1/16-pixel X from 2419 to
+2421.3125. The first value is the right-foot threshold
+after the one-pixel correction. The last grants the E129
+ordinary upper bound on movement through the contact update.
+Use speed zero, cache 40, rightward movement, the right
+side bit cleared, and all three nonzero facing values. Use
+both running-flag cases and every force divisible by four.
+The ordinary friction values preserve that divisibility
+from area initialization. The running timer has expired
+on the last jump's normal approach.
+
+These 14,592 hypothetical poses use the second pass's
+controller inputs and arithmetic limits. Their purpose is to
+identify a target for a future approach if one can pass the
+deadline. They are neither emulator inputs nor measured starts.
+
+```sh
+python3 experiments/E155-eight-four-wall-contact-model/screen.py --phase-bound
+```

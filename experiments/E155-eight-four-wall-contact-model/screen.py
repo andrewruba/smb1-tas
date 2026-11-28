@@ -206,6 +206,14 @@ def wall_starts():
     return list(cases.values()), sources
 
 
+def phase_starts(anchor):
+    for x, force, facing in product(range(2419 * 16, 2421 * 16 + 6), range(0, 256, 4), (1, 2, 3)):
+        for running in (False, True):
+            motion = (0, force, 40, facing, 1, running, 0)
+            pose = anchor._replace(x=x, motion=motion, sides=2)
+            yield pose, ("unmeasured", f"x{x / 16:.4f}-f{force}-face{facing}-run{int(running)}")
+
+
 @lru_cache(maxsize=None)
 def forward_bound(speed, length):
     if length == 0:
@@ -221,9 +229,12 @@ def describe(pose, witness):
                 sides=pose.sides, buttons=buttons)
 
 
-def screen(vary_air):
+def screen(vary_air, phase_bound=False):
     validation = validate()
     starts, sources = wall_starts()
+    if phase_bound:
+        starts = list(phase_starts(starts[0][0]))
+        sources = {}
     frontier = {(pose, hold): (source, b"") for pose, source in starts for hold in range(1, 7)}
     transitions = 0
     history = []
@@ -271,11 +282,13 @@ def screen(vary_air):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--vary-air", action="store_true")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--vary-air", action="store_true")
+    mode.add_argument("--phase-bound", action="store_true")
     args = parser.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
-    report = screen(args.vary_air)
-    output = "vary-air.json" if args.vary_air else "screen.json"
+    report = screen(args.vary_air or args.phase_bound, args.phase_bound)
+    output = "phase-bound.json" if args.phase_bound else "vary-air.json" if args.vary_air else "screen.json"
     with (OUT / output).open("x") as stream:
         json.dump(report, stream, indent=2)
         stream.write("\n")
