@@ -1,0 +1,60 @@
+# E250 — Prepare the 8-4 water-pipe turn from two archived approaches
+
+R000 enters the water pipe on 16549 and starts playable water on 16719.
+The target is a correct entry by 16548 and playable water by 16718,
+followed by an original-start displayed axe before 17,868.
+
+## Starting state and hypothesis
+
+E247 varied inputs from the E241 published turn. It reached loaded ground
+on 16530 at X3450.25 and raw speed −22. For the shifted R000 return, Mario
+needs an earlier running jump far enough west to clear the pipe's east
+face while still reaching the mouth on 16548. The camera must first
+reach X3345 and select destination 2/0.
+
+The E066 `late-water-repair.fm2` and E185 `c5-b16492-s3x1` approaches
+first reach Y128 ground on 16506 at X3454.3125 and X3454.25, respectively.
+Both have raw and cached speed 16 to the right with left facing. Their
+acceleration force differs (128 and 208). Both reach X3456 on 16508,
+5/8 pixel east of the E241 route at that update. Their higher rightward
+speed may cost the same time on the turn. Test whether grounded
+friction or the launch direction preserves enough of the lead while
+meeting the camera and return geometry.
+
+Use the tracked [E066 movie](../E066-pipe-top-turn/candidates/late-water-repair.fm2).
+Recreate the E185 movie from E066's tracked `early-floor-turn.fm2` by
+assigning B on 16481–16485 and 16495 and Left+B on 16492–16494.
+Check both movie hashes, replay from power-on in pinned NTSC/original-PPU
+FCEUX, and confirm the ground poses, the released A state and side mask.
+The ROM and emulator are pinned by [toolchain.json](../../toolchain.json).
+
+## Bounded movement and gameplay comparison
+
+Branch after 16506. Enumerate every grounded Left/Right/B mask and
+the four airborne horizontal masks with one A update on 16508, 16509,
+or 16510. On these launches, require cached speed below 16 so the
+short jump lands 20 updates after takeoff. In the verified disassembly,
+`PlayerPhysicsSub` chooses the jump class using cached horizontal speed,
+`ImposeFriction` uses facing and fractional force, and `ScrollHandler`
+uses rightward displacement and screen position. Reuse E247's checks
+against exact FCEUX movement and camera observations. Omit routes
+outside the flat part of the room or unable to reach X3452 on 16530
+under the relaxed westward motion bound.
+
+Test all retained loaded floors on 16530 against the original R000
+return shifted one update earlier. Cap each root and launch group at
+20 million advances and 400,000 poses per update. Replay up to eight
+leaders per group, including the best shifted returns and distinct
+western or faster floors, in the bounded native harness. If a leading
+floor can enter the mouth under E246's relaxed travel bound, also vary
+ground steering, the timing and duration of the return A press, air
+steering and Down independently with the E246 checked pipe model. Cap
+that comparison at six million advances and 260,000 poses. Replay its
+leaders in the same harness. Keep all added inputs after 16506 and
+preserve the original command and controller 2 rows.
+
+Read the actual latch, destination and playable-water event through
+16725. Verify the best live paths for each archived prefix from
+power-on in pinned FCEUX. For an earlier water arrival, retime the
+suffix and check the displayed axe and later ending against E001.
+Keep full trial artifacts in ignored `local/experiments/E250/`.

@@ -85,11 +85,11 @@ def ready_rows(frontier, shifted, available):
     return candidates, used
 
 
-def group(start, camera, launch, shifted):
+def group(start, camera, launch, shifted, *, first=START):
     floor_on = launch + 20
     frontier = {(start.x, start.motion): (camera, b"")}
-    advances, peak, last = 0, 1, START
-    for frame in range(START + 1, READY + 1):
+    advances, peak, last = 0, 1, first
+    for frame in range(first + 1, READY + 1):
         ground = frame < launch or frame > floor_on
         options = water.GROUND if ground else range(4)
         choices = [(raw, water.wall.horizontal.input_class(raw, ground, ground)) for raw in options]
