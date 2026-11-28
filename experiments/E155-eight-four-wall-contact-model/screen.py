@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Rank ordinary NES walljump inputs from real 8-4 pipe footholds."""
 
+import argparse
 import csv
 from functools import lru_cache
 from itertools import product
@@ -220,20 +221,21 @@ def describe(pose, witness):
                 sides=pose.sides, buttons=buttons)
 
 
-def screen():
+def screen(vary_air):
     validation = validate()
     starts, sources = wall_starts()
     frontier = {(pose, hold): (source, b"") for pose, source in starts for hold in range(1, 7)}
     transitions = 0
     history = []
     at_deadline = {}
+    earlier = []
     for frame in range(START + 1, END + 1):
         following = {}
         for (pose, hold), (source, pads) in frontier.items():
             grounded = pose.state == 0
             if frame == END:
                 masks = (4,) if grounded else (4, 69)
-            elif frame <= STEER_END:
+            elif frame <= STEER_END or vary_air and not grounded:
                 masks = range(4)
             else:
                 masks = GROUND if grounded else (1,)
@@ -249,6 +251,12 @@ def screen():
                     continue
                 remaining_hold = hold if frame < START + hold else 0
                 following.setdefault((after, remaining_hold), (source, pads + bytes((pad,))))
+            if vary_air and 16180 <= frame < END and pose.x + forward_bound(pose.motion[0], 1) >= 2436 * 16:
+                for pad in (4,) if grounded else (4, 69):
+                    after = step(pose, pad)
+                    transitions += 1
+                    if (after.y, after.state) == (64, 0) and 2436 <= after.x // 16 <= 2444:
+                        earlier.append(dict(frame=frame, **describe(after, (source, pads + bytes((pad,))))))
         assert transitions <= MAX_TRANSITIONS and len(following) <= MAX_STATES, (frame, transitions, len(following))
         frontier = following
         history.append({"frame": frame, "states": len(frontier), "transitions": transitions})
@@ -257,13 +265,18 @@ def screen():
     candidates = [describe(pose, at_deadline[pose]) for pose in ranked if 2436 <= pose.x // 16 <= 2444]
     return dict(pinned_matches=validation, source_counts=sources, distinct_starts=len(starts),
                 transitions=transitions, history=history, deadline_states=len(ranked),
-                best=describe(ranked[0], at_deadline[ranked[0]]), qualifying=len(candidates), candidates=candidates[:24])
+                best=describe(ranked[0], at_deadline[ranked[0]]), qualifying=len(candidates) + len(earlier),
+                earlier=earlier[:24], candidates=candidates[:24])
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--vary-air", action="store_true")
+    args = parser.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
-    report = screen()
-    with (OUT / "screen.json").open("x") as stream:
+    report = screen(args.vary_air)
+    output = "vary-air.json" if args.vary_air else "screen.json"
+    with (OUT / output).open("x") as stream:
         json.dump(report, stream, indent=2)
         stream.write("\n")
     print(json.dumps({k: report[k] for k in ("pinned_matches", "distinct_starts", "transitions", "best", "qualifying")}, indent=2))

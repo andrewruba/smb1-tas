@@ -50,3 +50,22 @@ controller prefix. Keep raw output in ignored local storage.
 ```sh
 python3 experiments/E155-eight-four-wall-contact-model/screen.py
 ```
+
+## Vary steering after the side clears
+
+The first pass matches all 80 original-start FCEUX updates
+and retains 222 distinct foothold profiles. Its 222,303
+modeled updates tie the old X2435.9375 Down position. This
+pass used Right exclusively after 16169 while airborne.
+
+From the same exact states, allow all independent airborne
+directions through the last landing. The control can now
+coast or move back after a repeated side contact, as well as
+vary the speed and force of the first support. Check Down
+on 16180–16183, retaining Right+B+Down as an alternative
+while airborne. The same finite model limits apply. Select
+real emulator trials only for newly modeled entry candidates.
+
+```sh
+python3 experiments/E155-eight-four-wall-contact-model/screen.py --vary-air
+```
