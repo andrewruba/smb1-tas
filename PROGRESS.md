@@ -159,6 +159,7 @@ R000 is the published reference. Later entries are locally verified project best
 | [E140: Recover running speed from a four-update 8-4 turn hop](experiments/E140-eight-four-four-update-turn/README.md) | no_gain | R000 | 18.65 million modeled transitions and 16 matched native replays produce a pinned earlier running pose. The four-update hop still projects 1.375 pixels short of the earlier water-pipe gate. |
 | [E141: Test the neighboring 8-4 turnaround hops](experiments/E141-eight-four-neighboring-turn-hops/README.md) | no_gain | R000 | 39.49 million modeled transitions and 32 matched native replays. The three-update hop projects 1.4375 pixels short. The five-update hop matches R000's best projected position, still 0.9375 pixel short. Pinned FCEUX confirms both prefixes. |
 | [E142: Build leftward speed after the grounded 8-4 turn](experiments/E142-eight-four-ground-recovery/README.md) | no_gain | R000 | 631,344 transitions from 161 loaded floor poses. The closest pinned recovery is 0.625 pixel farther west than R000 at 16532, with less leftward speed. Its projected return misses the water pipe by 3.3125 pixels. |
+| [E143: Drop west of the isolated 8-2 ledge](experiments/E143-eight-two-west-ledge-drop/README.md) | active | R000 | Change the jump before the final Paratroopa to seek a low west-side foothold on the isolated 8-2 column. |
 
 See [the workflow](docs/WORKFLOW.md) for experiment setup, promotion, and commit conventions.
 Regenerate with `python3 scripts/update_progress.py`; verify with `python3 scripts/update_progress.py --check`.
