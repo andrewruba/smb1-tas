@@ -64,4 +64,44 @@ Generated files and bulk observations are kept in ignored
 
 ## Results
 
-Gameplay pending.
+The native comparison completed all 864 changed movies and restored the
+parent on 50 sampled frames. Of the changed movies, 51 started the side
+pipe by 780 and four tied the earliest entry on 766. The deepest live,
+right-facing state on 765 was Y174, matching E158. The gate was an
+actual side-pipe start by 765.
+
+| Route | Lip on 754 | Last frame before entry on 765 | Side pipe | Surface control |
+| --- | --- | --- | ---: | ---: |
+| E158 shorter middle hop | X173 / Y130, raw speed 37 | X194.9375 / Y174 | 766 | 1048 |
+| [Running lip](candidates/running-lip.fm2) | X173.375 / Y130, raw speed 40 | X194.9375 / Y174 | 766 | 1048 |
+| [Aligned descent](candidates/aligned-descent.fm2) | X173.375 / Y129, raw speed 40 | X195.5 / Y173 | 766 | 1048 |
+
+The running lip carried an extra 0.375 pixels past the shelf on 754 but
+lost horizontal speed before the side-pipe floor. The aligned descent
+put Mario 0.5625 pixels farther right on 765 and one pixel higher.
+Both triggered the correct pipe when they snapped to Y176 on 766.
+Their pinned FCEUX replays from power-on matched 32 full-RAM samples
+each against the native run.
+
+The area-change timer started at 160 on 766 and decremented each update
+through 926 in both replays and R000. Mario had different horizontal
+positions during that countdown. Both selected routes resumed surface
+control on 1048 at the same X2616/Y144 as R000. The screen found no
+time gain through surface control. The selected replays ended on
+1050, so only the E158 parent has verified playable 1-2 and finish ties.
+[Compact evidence](evidence.json)
+
+Reproduce the two power-on observations with the pinned read-only FCEUX
+driver. The first launch with Qt offscreen timed out before observations.
+The two serial replays with Qt minimal completed.
+
+```sh
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E203-one-one-bonus-exit-descent/candidates/running-lip.fm2 \
+  --out local/experiments/E203/replay-running-lip --start 730 --end 1050
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E203-one-one-bonus-exit-descent/candidates/aligned-descent.fm2 \
+  --out local/experiments/E203/replay-aligned-descent --start 730 --end 1050
+```

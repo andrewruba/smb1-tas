@@ -1,0 +1,109 @@
+{
+  "parent_movie": "experiments/E158-one-one-running-shelf/candidates/short-middle-hop.fm2",
+  "parent_movie_sha256": "3e4f22cbc4a8c9daa133724fd00ff48642da47fca604550dff92ce8a941e08b8",
+  "definition_commit": "7dd5337",
+  "native": {
+    "run": "local/experiments/E203/exit-001/run.json",
+    "run_sha256": "0093e9c7f9a3ce2dab1f780dd80f5ba30d6550df3044b5231d75f4067104960b",
+    "trace_sha256": "18bb1d0968a43e950366d0e6fe55b220d6a10a08e5b05f8a077e1015affd9c8b",
+    "changed_movies": 864,
+    "episodes": 865,
+    "control_replays": 1,
+    "emulated_frames": 44030,
+    "comparison_frames": 50,
+    "changed_side_pipe_entries_by_frame": {
+      "766": 4,
+      "767": 9,
+      "768": 4,
+      "769": 3,
+      "770": 2,
+      "771": 1,
+      "772": 5,
+      "773": 19,
+      "774": 3,
+      "779": 1
+    },
+    "deepest_live_right_facing_y_on_765": 174,
+    "parent_samples": [
+      [730, 113.375, 128, 40, 0, 40, 0, 8, 2, 165, 0, 0],
+      [753, 170.6875, 126, 38, 4, 248, 1, 8, 1, 165, 0, 0],
+      [754, 173.0, 130, 37, 4, 248, 1, 8, 1, 165, 0, 0],
+      [765, 194.9375, 174, 29, 4, 248, 1, 8, 1, 165, 0, 0],
+      [766, 196.75, 176, 29, 0, 248, 0, 2, 1, 165, 0, 160],
+      [767, 197.3125, 176, 9, 0, 248, 0, 2, 1, 165, 0, 159],
+      [780, 204.3125, 176, 9, 0, 248, 0, 2, 1, 165, 0, 146]
+   ]
+  },
+  "fceux": {
+    "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "emulator_sha256": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+    "observer_sha256": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+    "observed_frames_in_each_replay": [
+      730,
+      1050
+   ],
+    "r000_archive_trace": "local/experiments/E079/fceux-r000-001/trace.csv",
+    "r000_archive_trace_sha256": "da3a315842b3d2a5f29838fd0257168e98e0ed71de5a5bcb19b6cc7fd087ebc1",
+    "r000_samples": [
+      [766, 196.75, 176, 29, 0, 40, 0, 2, 1, 165, 0, 160],
+      [767, 197.3125, 176, 9, 0, 40, 0, 2, 1, 165, 0, 159],
+      [787, 208.0625, 176, 9, 0, 40, 0, 2, 1, 165, 0, 139],
+      [1047, 2616.0, 145, 0, 0, 0, 0, 7, 1, 194, 2, 0],
+      [1048, 2616.0, 144, 0, 0, 0, 0, 8, 1, 194, 0, 0]
+   ],
+    "candidates": {
+      "running-lip": {
+        "native_id": "j732-a2-run",
+        "movie": "candidates/running-lip.fm2",
+        "movie_sha256": "f6e58cce761bddd1fcabe9e279741d1ffb26007726b2ffeb4f8aeb8cdae786ff",
+        "fceux_trace": "local/experiments/E203/running-lip-fceux-002/trace.csv",
+        "fceux_trace_sha256": "3b1e81e827666098fdae1a3c6d076161a3d1914d85a4bd114fddaa88ba8d9bb0",
+        "full_ram_matching_frames": 32,
+        "samples": [
+          [730, 113.375, 128, 40, 0, 40, 0, 8, 2, 165, 0, 0],
+          [753, 170.875, 126, 40, 4, 248, 1, 8, 1, 165, 0, 0],
+          [754, 173.375, 130, 40, 4, 248, 1, 8, 1, 165, 0, 0],
+          [765, 194.9375, 174, 1, 4, 248, 1, 8, 1, 165, 0, 0],
+          [766, 195.0625, 176, 2, 0, 248, 0, 2, 1, 165, 0, 160],
+          [767, 195.5625, 176, 8, 0, 248, 0, 2, 1, 165, 0, 159],
+          [787, 206.3125, 176, 8, 0, 248, 0, 2, 1, 165, 0, 139],
+          [1047, 2616.0, 145, 0, 0, 0, 0, 7, 1, 194, 2, 0],
+          [1048, 2616.0, 144, 0, 0, 0, 0, 8, 1, 194, 0, 0]
+       ]
+      },
+      "aligned-descent": {
+        "native_id": "j734-a1-757",
+        "movie": "candidates/aligned-descent.fm2",
+        "movie_sha256": "93d310878c9c7ad63bfc2e9ec6f6a0b1983e831933e6f6252017faa6286dcfaf",
+        "fceux_trace": "local/experiments/E203/alignment-fceux-001/trace.csv",
+        "fceux_trace_sha256": "bd8b3caeb93144a2099f9b2e7f6b35f3405ba4a02611c7b4c43066c2e007a182",
+        "full_ram_matching_frames": 32,
+        "samples": [
+          [730, 113.375, 128, 40, 0, 40, 0, 8, 2, 165, 0, 0],
+          [753, 170.875, 125, 40, 4, 40, 1, 8, 1, 165, 0, 0],
+          [754, 173.375, 129, 40, 4, 40, 1, 8, 1, 165, 0, 0],
+          [765, 195.5, 173, -1, 4, 40, 1, 8, 1, 165, 0, 0],
+          [766, 195.375, 176, -2, 0, 40, 0, 2, 1, 165, 0, 160],
+          [767, 195.4375, 176, 1, 0, 40, 0, 2, 1, 165, 0, 159],
+          [787, 206.1875, 176, 8, 0, 40, 0, 2, 1, 165, 0, 139],
+          [1047, 2616.0, 145, 0, 0, 0, 0, 7, 1, 194, 2, 0],
+          [1048, 2616.0, 144, 0, 0, 0, 0, 8, 1, 194, 0, 0]
+       ]
+      }
+    }
+  },
+  "sample_columns": [
+    "frame",
+    "x",
+    "y",
+    "x_speed_raw",
+    "y_speed_raw",
+    "y_fraction",
+    "state",
+    "engine",
+    "facing",
+    "area_pointer",
+    "entrance",
+    "change_area_timer"
+ ]
+}
