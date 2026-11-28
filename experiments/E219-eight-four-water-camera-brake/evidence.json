@@ -1,0 +1,284 @@
+{
+  "definition": "f343bb27af7518b030c4fbdf155a067478cc16f9",
+  "correction": "f217ae4ee655758394d4a49ba2826bd3d0fea65d",
+  "discarded": {
+    "run_sha256": "a544ea6d5aff3a05877c7318fd5d682f6ff2cd8739a197c3c1a3432d046360df",
+    "reason": "FM2 controller mask order changed the archived prefix"
+  },
+  "cap_run_sha256": "231b2a5aa6fded7aa783cb3a2d9ff52bc0866ee87abacc75cb57a3f14332ae21",
+  "return_run_sha256": "ec3c0c58adbd961363c503968dbf8e433d06e60f1b357e6cd70eaacf671b5ecc",
+  "screen_sha256": "ebceeb6be138acd091ebb2f8ef79e7ce7c2553d8786d2cc789919b474cc1b425",
+  "screen_updates": 2501216,
+  "screen_observed_starts": 272,
+  "return_histories": 96,
+  "changed_latches": 0,
+  "changed_playable_water": 0,
+  "baseline_latch_frame": 16549,
+  "baseline_playable_water_frame": 16719,
+  "return_short_pixels": 20.75,
+  "first_selection": [
+    {
+      "frame": 16503,
+      "speed": 24,
+      "histories": 68
+    },
+    {
+      "frame": 16503,
+      "speed": 40,
+      "histories": 17
+    },
+    {
+      "frame": 16504,
+      "speed": 20,
+      "histories": 5
+    },
+    {
+      "frame": 16504,
+      "speed": 21,
+      "histories": 12
+    },
+    {
+      "frame": 16504,
+      "speed": 22,
+      "histories": 22
+    },
+    {
+      "frame": 16504,
+      "speed": 23,
+      "histories": 21
+    },
+    {
+      "frame": 16504,
+      "speed": 24,
+      "histories": 8
+    },
+    {
+      "frame": 16504,
+      "speed": 25,
+      "histories": 15
+    },
+    {
+      "frame": 16504,
+      "speed": 26,
+      "histories": 2
+    }
+  ],
+  "pinned": {
+    "early_selection": {
+      "movie_sha256": "ab58c28ccc3bce94ecfc3e8e36c44b687932e4aaac58224f71ad68e9458cdc6b",
+      "verification_sha256": "193cef0b9228ffdc83d5a0eb73306172d18a9a08e2bcdd0898df48de43134dda",
+      "trace_sha256": "6dd528f9249c3a45d22bfbe4b30351fdbd16a110d76547d45a97ad29ecfc5ef1",
+      "full_ram_matches": 18,
+      "last_frame": 16518,
+      "samples": {
+        "16501": {
+          "x": 3453.1875,
+          "y": 128,
+          "movement_state": 0,
+          "speed": 40,
+          "force": 12,
+          "cached_speed": 40,
+          "facing": 2,
+          "camera": 3341,
+          "parser_task": 2,
+          "scroll_accumulator": 13,
+          "screen_right": 3596,
+          "enemy_row_offset": 39,
+          "destination": [
+            101,
+            1
+          ]
+        },
+        "16502": {
+          "x": 3455.5625,
+          "y": 128,
+          "movement_state": 0,
+          "speed": 38,
+          "force": 108,
+          "cached_speed": 38,
+          "facing": 2,
+          "camera": 3343,
+          "parser_task": 1,
+          "scroll_accumulator": 15,
+          "screen_right": 3598,
+          "enemy_row_offset": 39,
+          "destination": [
+            101,
+            1
+          ]
+        },
+        "16503": {
+          "x": 3457.0625,
+          "y": 128,
+          "movement_state": 0,
+          "speed": 24,
+          "force": 12,
+          "cached_speed": 24,
+          "facing": 3,
+          "camera": 3345,
+          "parser_task": 0,
+          "scroll_accumulator": 17,
+          "screen_right": 3600,
+          "enemy_row_offset": 42,
+          "destination": [
+            2,
+            0
+          ]
+        }
+      }
+    },
+    "best_return": {
+      "movie_sha256": "35cf589a425d597448b591360cc7aeaae19847eeab0a33f544ede4726e6be013",
+      "verification_sha256": "9106c223969189fa06219c8a62fa7f5e294f11273e8f4133e727b02779e52790",
+      "trace_sha256": "555b552e069e13756bbfae9b6b229c14b1e926e9fe254ec284ddf36fc897927b",
+      "full_ram_matches": 45,
+      "last_frame": 16723,
+      "samples": {
+        "16503": {
+          "x": 3456.0625,
+          "y": 128,
+          "movement_state": 0,
+          "speed": 22,
+          "force": 120,
+          "cached_speed": 22,
+          "facing": 2,
+          "camera": 3344,
+          "parser_task": 0,
+          "scroll_accumulator": 16,
+          "screen_right": 3599,
+          "enemy_row_offset": 39,
+          "destination": [
+            101,
+            1
+          ]
+        },
+        "16504": {
+          "x": 3457.3125,
+          "y": 128,
+          "movement_state": 0,
+          "speed": 20,
+          "force": 216,
+          "cached_speed": 20,
+          "facing": 2,
+          "camera": 3345,
+          "parser_task": 0,
+          "scroll_accumulator": 17,
+          "screen_right": 3600,
+          "enemy_row_offset": 42,
+          "destination": [
+            2,
+            0
+          ]
+        },
+        "16512": {
+          "x": 3463.25,
+          "y": 128,
+          "movement_state": 0,
+          "speed": -2,
+          "force": 96,
+          "cached_speed": 2,
+          "facing": 2,
+          "camera": 3351,
+          "parser_task": 0,
+          "scroll_accumulator": 23,
+          "screen_right": 3606,
+          "enemy_row_offset": 44,
+          "destination": [
+            2,
+            0
+          ]
+        },
+        "16518": {
+          "x": 3461.25,
+          "y": 128,
+          "movement_state": 0,
+          "speed": -7,
+          "force": 8,
+          "cached_speed": 7,
+          "facing": 2,
+          "camera": 3351,
+          "parser_task": 0,
+          "scroll_accumulator": 23,
+          "screen_right": 3606,
+          "enemy_row_offset": 44,
+          "destination": [
+            2,
+            0
+          ]
+        },
+        "16532": {
+          "x": 3448.9375,
+          "y": 128,
+          "movement_state": 0,
+          "speed": -20,
+          "force": 144,
+          "cached_speed": 20,
+          "facing": 2,
+          "camera": 3351,
+          "parser_task": 0,
+          "scroll_accumulator": 23,
+          "screen_right": 3606,
+          "enemy_row_offset": 44,
+          "destination": [
+            2,
+            0
+          ]
+        },
+        "16533": {
+          "x": 3447.625,
+          "y": 124,
+          "movement_state": 1,
+          "speed": -21,
+          "force": 248,
+          "cached_speed": 21,
+          "facing": 2,
+          "camera": 3351,
+          "parser_task": 0,
+          "scroll_accumulator": 23,
+          "screen_right": 3606,
+          "enemy_row_offset": 44,
+          "destination": [
+            2,
+            0
+          ]
+        },
+        "16548": {
+          "x": 3425.6875,
+          "y": 81,
+          "movement_state": 1,
+          "speed": -24,
+          "force": 168,
+          "cached_speed": 24,
+          "facing": 2,
+          "camera": 3351,
+          "parser_task": 0,
+          "scroll_accumulator": 23,
+          "screen_right": 3606,
+          "enemy_row_offset": 44,
+          "destination": [
+            2,
+            0
+          ]
+        },
+        "16551": {
+          "x": 3421.1875,
+          "y": 81,
+          "movement_state": 1,
+          "speed": -24,
+          "force": 168,
+          "cached_speed": 24,
+          "facing": 2,
+          "camera": 3351,
+          "parser_task": 0,
+          "scroll_accumulator": 23,
+          "screen_right": 3606,
+          "enemy_row_offset": 44,
+          "destination": [
+            2,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

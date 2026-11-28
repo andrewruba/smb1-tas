@@ -107,3 +107,47 @@ python3 experiments/E219-eight-four-water-camera-brake/route.py return
 
 Trial inputs and full observations stay under ignored
 `local/experiments/E219/`.
+
+## Result
+
+All 170 corrected histories selected water. In 68, Mario was
+grounded when the game selected destination 2/0 on 16503 at
+raw speed +24. The previous E213 minimum on that update was +33.
+Original-start FCEUX confirms the [earliest slow selection](candidates/early-slow-selection.fm2)
+at X3457.0625/Y128, camera X3345, force 12 and facing 3. The
+camera's right edge advances from X3598 to X3600. The enemy data
+offset for the water destination advances from 39 to 42 on the
+same update. All 18 FCEUX samples match the native run.
+
+Five other histories select 2/0 on 16504 at raw speed +20.
+The [strongest observed return](candidates/closest-return.fm2)
+does this at X3457.3125/Y128, camera X3345 and force 216.
+It starts moving west on 16512 at X3463.25/raw −2. E213's
+observed 16512 turn was at X3459.0625 at the same speed. The
+slower initial selection leaves this route 4.1875 pixels farther
+east at the reversal than that existing route.
+
+The ground calculation checks 510 observed updates and completes
+2,501,216 model updates from 272 observed starts. It finds no
+launch that meets the defined return envelope. The four
+straight Left+B preparations supply 96 actual return attempts.
+On 16548 the westernmost is X3425.6875/Y81, raw −24 and
+20.75 pixels east of the mouth. The changed histories have no
+correct pipe entry or playable water through 16723. The
+unchanged comparison enters on 16549 and reaches water on 16719.
+Pinned FCEUX verifies the strongest observed return from
+power-on, matching 45 shared full-RAM samples. The experiment
+improves the raw speed at the early selection, with no timing gain.
+
+The first batch used a harness-packed FM2 mask as ordinary
+game-order input and failed the full-RAM check at 16501.
+Its controller prefixes differed from the archived setup.
+The corrected preflight reconstructs and compares all 170
+original input prefixes byte-for-byte through 16501 before
+starting the replacement batch. Only the corrected batch
+contributes results.
+
+```sh
+python3 experiments/E219-eight-four-water-camera-brake/catalog.py \
+  | diff -u experiments/E219-eight-four-water-camera-brake/evidence.json -
+```
