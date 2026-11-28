@@ -1,0 +1,37 @@
+{
+  "native": {
+    "run": "local/experiments/E138/earlier-001/run.json",
+    "run_sha256": "1c9649611f857c3f8ce9544e1d20219c922b4565611828d144a6d0b80549e131",
+    "changed": 611,
+    "control_comparison_frames": 799,
+    "changed_attachments": 532,
+    "grab_frame": 14489,
+    "grab_clock": 244,
+    "grab_height_range": [93, 160],
+    "engine_5_frame": 14550,
+    "earliest_conversion": 14668,
+    "earliest_castle_timer_write": 14945,
+    "changed_playable_8_4_histogram": {"15223": 507, "15244": 25, "missed": 79}
+  },
+  "selected": {
+    "trial": "a14457-h16",
+    "movie": "candidates/early-tie.fm2",
+    "movie_sha256": "aaf1812b441792322e5b5eb92c5d0aca0b6a34624d07f4b5aad8d01ab1c3499d",
+    "measurement": "local/experiments/E138/early-tie-fceux-001/measurement.json",
+    "measurement_sha256": "402f85aa54f7609473fcc09a7a48facd1edd41fc2eb6bca5bc8fcc8b0b775e7b",
+    "fceux_version": "2.8.0",
+    "fceux_sha256": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+    "original_start": true,
+    "grab_y": 142,
+    "playable_8_4": 15223,
+    "internal_axe": 17867,
+    "displayed_axe": 17868,
+    "ending": 18757,
+    "axe_image_difference": {
+      "baseline": "local/experiments/E001/calibration-001/baseline-b",
+      "frames": [17867, 17868, 17869],
+      "pixel_count_per_frame": 39,
+      "bounds_xyxy_exclusive": [40, 16, 55, 23]
+    }
+  }
+}
