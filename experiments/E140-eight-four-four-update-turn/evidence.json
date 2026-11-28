@@ -1,0 +1,33 @@
+{
+  "model": {
+    "anchors": "local/experiments/E139/outbound-001/run.json",
+    "anchors_sha256": "d7a11bc07d5c1fd69ae0f7f8edd5e1363250cd40c776e49cc35f88c4470d2eca",
+    "report": "local/experiments/E140/turn-model.json",
+    "report_sha256": "5ce49a4cf87ec4924eab36f9aeb7eb2e00c2f4fda3c7c5fe114c826ecdde0717",
+    "groups": [
+      {"takeoff": 16502, "floor": 16529, "transitions": 4294700, "loaded": 0, "running": 0},
+      {"takeoff": 16503, "floor": 16530, "transitions": 7286500, "loaded": 33264, "running": 46},
+      {"takeoff": 16504, "floor": 16528, "transitions": 772648, "loaded": 0, "running": 0},
+      {"takeoff": 16504, "floor": 16531, "transitions": 6295624, "loaded": 12897, "running": 150}
+    ],
+    "qualifying": 0,
+    "deadline": 16548,
+    "latest_x": 3404.9375,
+    "best_bound_x": 3406.3125
+  },
+  "selected": {
+    "trial": "j16503-f16530-01",
+    "movie": "candidates/closest-four-update.fm2",
+    "movie_sha256": "7d898bf50f5a494e4b549b7bffb0f8e808879a2220892c505be40e98dc9a01a1",
+    "native_selected_histories": 16,
+    "native_run_sha256": "4fa35bc667cb5da16c2ca418da675d0d6e18bca6488726ff060a73af0c060cb5",
+    "fceux_validation": "local/experiments/E140/fceux-near-001/validation.json",
+    "fceux_validation_sha256": "04e73ca0159c471f7285b1ecbb70592d988c22183bacb3a418d1e8e942798301",
+    "fceux_version": "2.8.0",
+    "fceux_trace_sha256": "c110ffcf98db058a78395cb29f2f216cad6670bc98b791c65261ba926ab2f827",
+    "fceux_equal_ram_samples": 32,
+    "destination": {"frame": 16515, "area": 2, "entrance": 0},
+    "landing": {"frame": 16530, "x": 3446.375, "y": 128, "raw_speed": -23},
+    "final": {"frame": 16532, "x": 3443.25, "y": 128, "raw_speed": -25, "force": 20}
+  }
+}

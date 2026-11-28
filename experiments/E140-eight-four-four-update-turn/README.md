@@ -41,3 +41,37 @@ python3 experiments/E140-eight-four-four-update-turn/turn.py replay
 
 Native histories, model output, and read-only replay traces
 stay under ignored `local/experiments/E140/`.
+
+## Observations and replay
+
+The four landing groups evaluate 18,649,472 transitions.
+Two groups reach the water destination, with 46,161 modeled
+terminal movement states. Of those, 196 retain raw leftward
+speed 25 or faster on 16532. None reaches the earlier mouth
+gate even with the relaxed return. Native playback matches
+all 16 selected landings, terminal poses, and destination
+loads.
+
+The [closest history](candidates/closest-four-update.fm2)
+loads 2/0 on 16515, lands on 16530 at X3446.375 with raw −23,
+and reaches X3444.8125 at raw −25 on 16531, matching E120's
+early running checkpoint. Left on 16532 retains raw −25
+at X3443.25 and leaves force 20. At the same X, R000 already
+has raw −26. Even granting a two-unit leftward acceleration
+on each following update, the best modeled progression
+reaches only X3406.3125 on the gate, **1.375 pixels short**.
+No setup passed the gate for a separate return trial.
+
+The pinned original-start FCEUX replay matches all 32 full
+RAM observations in the selected prefix. The [compact
+evidence](evidence.json) records the model, runs, and saved
+movie hashes. No earlier water or displayed endpoint was
+measured.
+
+```sh
+cp experiments/E140-eight-four-four-update-turn/candidates/closest-four-update.fm2 local/experiments/E140/near.fm2
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie local/experiments/E140/near.fm2 \
+  --out local/experiments/E140/fceux-near-repeat --start 16501 --end 16532
+```
