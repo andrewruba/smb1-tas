@@ -102,3 +102,45 @@ python3 experiments/E221-eight-four-outbound-turn-recross/turn.py play
 
 Generated trials and unselected movies stay under ignored
 `local/experiments/E221/`.
+
+## Result
+
+All four turn groups complete, covering 13,108,892 modeled
+updates. The closest camera-eligible four- and five-update
+turns tie at X3444.25 on 16532 with raw speed −25 and force
+108. The relaxed position on 16548 is X3407.3125, **2.375
+pixels east** of the water mouth. E173 and E141 retain the
+closest modeled miss at 15/16 pixel. The candidates in this
+comparison use a different outbound jump and starting force.
+
+The best candidate of each group supplies 48 native return
+histories, 192 in total. All 192 match the archived 16501
+starting state and their chosen 16532 horizontal movement,
+Y128 support and camera. Each selects water on 16516 while
+moving east from X3456.9375 to X3457, a direct positive
+crossing. The actual camera reaches X3345 and the destination
+changes to 2/0. The two-pixel selection rule yields four
+diagnostic return preparations because no pose qualifies
+within two pixels.
+
+The [closest native return](candidates/closest-return.fm2)
+reaches X3411.5625/Y78 at raw speed −39 on 16548, **6.625
+pixels east** of the pipe mouth. It first lines up over the
+mouth at X3404.25/Y80 on 16551, three updates after the earlier
+entry deadline and one after the last scheduled Down.
+None of the changed histories enters the pipe or reaches
+playable water through 16723. The direct and restored R000
+comparison still enters on 16549 and reaches playable water
+on 16719.
+
+Pinned FCEUX confirms the strongest actual return from
+power-on through 16723, matching all 27 overlapping full-RAM
+samples with the native comparison. No timed improvement
+or earlier finish occurred.
+
+[Compact evidence](evidence.json)
+
+```sh
+python3 experiments/E221-eight-four-outbound-turn-recross/catalog.py \
+  | diff -u experiments/E221-eight-four-outbound-turn-recross/evidence.json -
+```
