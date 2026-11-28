@@ -80,9 +80,19 @@ def main():
     saved = {int(row["frame"]): bytes.fromhex(row["ram_hex"]) for row in rows(trace)}
     assert all(saved[frame] == state for frame, state in native.items())
     frames = (6939, 6940, 6942, 6950, 6961, 6965, 6966, END)
+    recovery_path = OUT / "recovery.json"
+    recovery = json.loads(recovery_path.read_text())
+    bound = recovery["result"]
+    assert bound["passing"] == 0
+    assert bound["best"]["offset"] == bound["best_jump"]["offset"] == 131.1875
     print(json.dumps(dict(batches=[first, second], replay_hashes=report["hashes"],
                           replay_trace_sha256=report["trace_sha256"], matched_frames=len(native),
-                          observations=[position(frame, saved[frame]) for frame in frames]), indent=2))
+                          observations=[position(frame, saved[frame]) for frame in frames],
+                          recovery=dict(sha256=digest(recovery_path),
+                                        roots=recovery["distinct_poses"],
+                                        matched_frames=recovery["pinned_updates_matched"],
+                                        processed=bound["updates"], terminal=bound["terminal"],
+                                        passing=bound["passing"], best_hold=bound["best"]["offset"])), indent=2))
 
 
 if __name__ == "__main__":

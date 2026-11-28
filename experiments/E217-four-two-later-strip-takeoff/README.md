@@ -93,12 +93,22 @@ of 120,000 states per layer and 12 million transitions. Test the
 last-held separation and the generous X911.625 projection to 6982.
 A passing bound earns an actual playback and source approach test.
 
+The recurrence matches 15 held-camera updates in the pinned
+replay. The bounded comparison evaluates 2,596 updates and
+415 terminal branches from ten exact poses. The best fresh
+hop and ordinary restart both tie X876.1875 at camera 745.
+No branch earns a gap-to-source test. This comparison covers
+the two later running launches, their named brake and recovery
+patterns, and the ordinary restart from the matching final
+vertical phase.
+
 ```sh
 QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
   python3 experiments/E105-eight-four-nearer-fish/verify.py \
   --movie experiments/E217-four-two-later-strip-takeoff/candidates/later-side-contact.fm2 \
   --out local/experiments/E217/fceux-later-contact-002 --start 6925 --end 6982
+python3 experiments/E217-four-two-later-strip-takeoff/recovery.py \
+  > local/experiments/E217/recovery.json
 python3 experiments/E217-four-two-later-strip-takeoff/catalog.py \
   | diff -u experiments/E217-four-two-later-strip-takeoff/evidence.json -
-python3 experiments/E217-four-two-later-strip-takeoff/recovery.py
 ```
