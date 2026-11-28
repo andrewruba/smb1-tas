@@ -50,6 +50,46 @@ python3 scripts/try_inputs_v2.py \
   --out local/experiments/E180/floor-001
 ```
 
-## Results
+## Floor screen
 
-Gameplay pending.
+All 272 changed movies completed the native horizon. On frame 3111, 152
+reach X1530 in grounded running state, one update before R000. Of the 91
+that make the first pipe support, 24 do so on 3154, two updates before
+R000. Eleven reach grounded running X2030 on 3311, one update ahead.
+The best 3325 position is X2065.1875, 2.25 pixels ahead of R000, in both
+a grounded state with camera X1953 and an airborne state with camera X1855.
+
+## Follow-up: carry the floor lead through the warp approach
+
+Use three measured original-start movies through frame 3325. The grounded
+route launches above the new Goomba group on 3113, first supports on the
+pipe on 3154, and reaches grounded X2030 on 3311. The two airborne seeds
+reach the same X with less camera progress and different acceleration force.
+The saved state may change the timing of the later jumps and the wall clip.
+
+| Seed | Native movie | Y | Camera X | Force |
+| --- | --- | ---: | ---: | ---: |
+| `ground` | `j3113-a28-shift-1-run` | 176 | 1953 | 48 |
+| `air` | `floor-stock-a` | 157 | 1855 | 48 |
+| `coast` | `j3112-a34-shiftp0-coast` | 157 | 1855 | 108 |
+
+Independently shift the final staircase/lift A pattern on 3326–3545 and
+the complete wall controller pattern on 3546–3645 by −2 to +2 updates.
+Preserve other inputs until the original pipe-entry request. Test a
+dedicated Down on 3758 or 3766, replacing the original single Down when
+using 3758. This is 49 genuinely changed movies per seed plus the
+unchanged continuation through 4010 and its restoration check. Each run
+allows up to 38,260 frame updates, for 114,780 across the three seeds.
+Observe wall crossing, warp mapping, grounded return at the pipe,
+correct World 4 pipe entry and first playable 4-1. R000 enters on 3766
+and reaches playable 4-1 on 3981. Confirm any earlier or equal split and
+the selected earlier lower-route landmarks in pinned FCEUX.
+
+```sh
+python3 experiments/E180-one-two-floor-bypass/carry.py
+```
+
+For each entry in the seed table, run the existing V2 harness with
+`--movie local/experiments/E180/floor-001/candidates/<native-movie>.fm2`,
+`--config local/experiments/E180/carry.json`, and a new `--out` path such
+as `local/experiments/E180/carry-ground-001`.
