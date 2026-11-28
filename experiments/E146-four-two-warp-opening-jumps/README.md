@@ -108,3 +108,29 @@ displayed endpoint is **17,868**, and the ending check passes
 on 18757. The three axe-neighborhood images match the pinned
 E122 comparison byte for byte. [Evidence](evidence.json)
 pins the diagnostic and both longer replays.
+
+## Left-edge opening bound
+
+The original screen excluded X below 16. The saved E122 warp-room
+replay shows that its first four columns are empty above the flat floor
+on 7236 and all enemy slots are inactive. The verified room enemy
+stream is the lone terminator under `E_GroundArea16`. The ordinary
+movement cap is raw 40, and horizontal acceleration is at most two raw
+units per update. The left screen clamp in `KeepOnscr` sets integer X
+to the camera's left edge at zero and can clear speed.
+
+Grant the retreat its first clamp as soon as X drops below 16, even
+though the actual clamp can require a farther retreat. With X24 and
+raw speed zero on 7236, ten maximum leftward steps reach only X17.125.
+The first eligible update is 7247. Grant X16.9375 and a free speed
+reset on that update. Twenty-one maximum rightward steps, capped at
+raw 40, add 28.75 pixels and reach at most X45.6875 on 7268. The
+observed ordinary opening is already at X62.0625 and then moves
+2.5 pixels per update to warp activation at X882.0625 on 7596.
+
+The saved game frame counter also increments on all 474 updates from
+7236 through 7710, including the warp-text activation. These checks
+use the existing E122 original-start trace with SHA-256
+`def79bd2360e3f03c8af84ffdbe19600819af1035c67159ad5059e8915f312e1`.
+The bound applies to an initial retreat toward the fixed left camera
+edge under ordinary movement. No changed controller inputs were run.
