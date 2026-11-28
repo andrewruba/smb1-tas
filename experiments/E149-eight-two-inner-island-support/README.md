@@ -34,3 +34,41 @@ continuation. Bulk observations stay in `local/experiments/E149/`.
 ```sh
 python3 experiments/E149-eight-two-inner-island-support/island.py
 ```
+
+## Change the Paratroopa's first stomp
+
+The first batch completed 128 changed histories. Thirty-two
+made both eastward corrections, reaching X3238.375/Y111
+on 12311. All 128 still stomped the Koopa that update. None
+reached the inside support. The widened X comes after the
+position used to decide the enemy overlap.
+
+E144's observed first stomps all occur on 12293. Brake before
+E144's earliest test to miss that contact while still west of
+the Paratroopa. An approach moving right on 12295 may stomp
+the bird from farther west and delay the walking Koopa's eastward
+progress. The collision direction, initial step and survival need
+native observations. This stage preserves the original enemy
+setup through 12253 from E015's `slot0-completed.fm2`.
+
+Use Left or Right+B on 12257. Start A on 12258 for 30–33
+updates. Use Left+B beginning on 12281–12286 and ending
+on 12290–12296, inclusive. Use Right+B elsewhere, retaining
+A during the overlap. Compare eight more routes using Left on
+12257, A on 12258–12289, and eight Left+B updates beginning
+on 12280 or 12281. Coast with B alone until Right+B resumes
+on 12308 or 12309. Use Left+B on 12314 or 12315, then two
+neutral updates before resuming Right+B. The slower coast can
+miss the Y112 landing and restore an eastward correction before
+the Y128 row. The predicted X3238/Y128 on 12316 only helps if
+the Koopa overlap and subsequent floor can be managed.
+
+This is 344 changed histories and one control through 12336.
+Record first stomp, position and direction of the Koopa, west
+face contact, and any inside support. Compare actual actor
+positions and X at the new collision frame before spending a
+continuation.
+
+```sh
+python3 experiments/E149-eight-two-inner-island-support/actor.py
+```
