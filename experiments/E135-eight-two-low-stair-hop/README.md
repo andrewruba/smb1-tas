@@ -47,3 +47,43 @@ foot corrections, and deeper Y192 support with X at least 3284.
 An available support earns a separate continuation toward X3288
 for the head probe and X3296 for the interior. Keep bulk output
 under ignored `local/experiments/E135/`.
+
+```sh
+python3 experiments/E135-eight-two-low-stair-hop/scout.py --check
+python3 experiments/E135-eight-two-low-stair-hop/scout.py
+```
+
+## First screen result
+
+All 792 changed histories and the restoration check complete.
+Only the twelve histories with the original ledge approach
+are grounded on 12317. Omitting Left on 12317 does reach
+X3262/Y192 and force 224, but the foot has already left the
+old column. The movement state is falling, so A on 12318
+does not launch a jump. No trial obtains Y192 support at
+X3284 or farther east. The closest real low crossing reaches
+X3283.1875/Y193, still airborne, on 12341.
+
+## Approach the low ledge while moving right
+
+The first screen arrives at the old low ledge moving left.
+The left-side correction clears actual speed and leaves a
+cached value. A new directional jump update replaces that
+cache with the small acceleration from rest. Turn left sooner
+relative to the fall, then steer right before the low foot
+contact. If Mario is still far enough west to land on the
+island, the left-side probe can leave positive speed intact.
+This can give the one-update jump a different speed and X
+rather than asking the stale ledge to hold a farther-east X.
+
+Replay from the existing paratroopa rebound on 12274 at
+X3226.4375/Y96, raw speed 40. Use Left for 1–14 consecutive
+updates starting on 12275, with neutral up to 12287.
+Use Left+Right on 12288 and coast for 0–5 updates. Use
+Left until 12308–12324 in steps of two. At the selected
+update begin Right+B and hold it through 12326. The 756
+changed histories and two parent passes allow 51,690
+native advances. Score the actual low floor, frame,
+subpixel, cached speed and positive raw speed. Record full
+frames 12312–12326. A living low pose with retained speed
+earns a defined one-update hop and lower-step comparison.
