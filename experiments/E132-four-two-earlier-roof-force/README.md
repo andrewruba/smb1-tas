@@ -48,3 +48,37 @@ Observe first roof departure and useful support. Apply E131's
 optimistic X812.9375 bound for 7710. Any support passing it
 earns a separate native return and pinned FCEUX replay.
 Keep full trial data under ignored `local/experiments/E132/`.
+
+```sh
+python3 experiments/E132-four-two-earlier-roof-force/scout.py --check
+python3 experiments/E132-four-two-earlier-roof-force/scout.py
+```
+
+## Verified result
+
+All 912 changed histories and the restoration check completed.
+Each changed route preserves the roof landing on 7560, the
+warp trigger on 7596 at camera 770, and raw speed 40 with
+the original X/Y on 7620. All 76 force and timer pairs
+match the source calculation. All changed histories found
+right-pipe support on 7657–7660.
+
+The [closest support](candidates/nearest-support.fm2) carries
+force 0 and timer 9 into frame 7620. It reaches X937.75/Y128
+with raw −24 and force 52 on 7659. It ties E131's best
+optimistic bound of X813.75 on 7710, 13/16 pixel east of the
+mouth. The earliest supports also tie E131's X944.0625/Y128
+on 7657. None of the twelve brake schedules paired with the
+new force states earns a World 8 pipe continuation.
+
+Pinned FCEUX 2.8.0 replayed the closest support from power-on
+through 7660 and matched all five overlapping full-RAM
+observations. This confirms the new capped start and the tied
+support. The actual World 8 latch and displayed finish were
+not measured. See the [compact evidence](evidence.json).
+
+```sh
+cp experiments/E132-four-two-earlier-roof-force/candidates/nearest-support.fm2 local/experiments/E132/near.fm2
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy python3 experiments/E105-eight-four-nearer-fish/verify.py --movie local/experiments/E132/near.fm2 --out local/experiments/E132/fceux-nearest-001 --start 7560 --end 7660
+python3 experiments/E132-four-two-earlier-roof-force/catalog.py
+```

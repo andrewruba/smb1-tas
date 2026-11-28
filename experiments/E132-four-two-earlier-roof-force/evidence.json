@@ -1,0 +1,95 @@
+{
+  "parent_movie_sha256": "b99164e0af62427c6d02ec3a8b6f1145af6a8f111d83ff48f409f9d7e3229d75",
+  "manifest_sha256": "0a600df964f2df23b434ccac33d5ae04e1352d33723e88338de903f9d4e25f79",
+  "outputs": {
+    "runner.log": "4fc64bf9334efcd9f8b1d86a4da25706c173918aad1bd222f0670d8ec998b968",
+    "complete.txt": "a54e028be8f3152fceb72c2bc24cd8340fe371beb950a2db056e1627ee5480de",
+    "trace.csv": "5642d485b558a8d92dc847059d905c379d80695b2a20199437190e36ff194f75",
+    "milestones-raw.csv": "84c2e3d99c684f101e63555dcc5faf2cbb3e8295d9c00a83fd7f9204b1d44cc0",
+    "episodes.csv": "cf15b8587a6475675d2b9289b7fc3f4219a05947f7a3ffc9889f39e4c94b7a20",
+    "families.csv": "c710d5441cdb2a80821a7b093afbc97f4a9fce446a03f7888db50938aff77920",
+    "job.lua": "7377fb5d38e73f55b4333ba9bef18907691cfad31dfd41763330f809c74713a0",
+    "milestones.csv": "cfbc80d3baaf3a1d950fb0c88ed81a7073b846015323d15359efab02f2049b33"
+  },
+  "counters": {
+    "episodes": 913,
+    "control_replays": 1,
+    "emulated_frames": 182043,
+    "comparison_frames": 191
+  },
+  "agreeing_geometry_by_frame": {
+    "7560": 912,
+    "7596": 912,
+    "7620": 912
+  },
+  "verified_force_timer_pairs": 76,
+  "milestone_counts": {
+    "first-drop/7629": 148,
+    "first-drop/7630": 308,
+    "first-drop/7631": 188,
+    "first-drop/7632": 268,
+    "right-support/7657": 148,
+    "right-support/7658": 308,
+    "right-support/7659": 188,
+    "right-support/7660": 268
+  },
+  "best_by_frame": {
+    "7659": {
+      "episode": "p000-t09-d7631-c2",
+      "frame": 7659,
+      "x": 937.75,
+      "y": 128,
+      "raw_speed": -24,
+      "force": 52,
+      "optimistic_x": 813.75
+    },
+    "7660": {
+      "episode": "p168-t10-d7632-c1",
+      "frame": 7660,
+      "x": 935.5625,
+      "y": 128,
+      "raw_speed": -24,
+      "force": 32,
+      "optimistic_x": 814.0625
+    },
+    "7657": {
+      "episode": "p196-t10-d7629-c1",
+      "frame": 7657,
+      "x": 944.0625,
+      "y": 128,
+      "raw_speed": -24,
+      "force": 160,
+      "optimistic_x": 815.0625
+    },
+    "7658": {
+      "episode": "p112-t10-d7630-c1",
+      "frame": 7658,
+      "x": 941.625,
+      "y": 128,
+      "raw_speed": -24,
+      "force": 192,
+      "optimistic_x": 815.125
+    }
+  },
+  "qualifying_supports": [],
+  "nearest_support": {
+    "episode": "p000-t09-d7631-c2",
+    "frame": 7659,
+    "x": 937.75,
+    "y": 128,
+    "raw_speed": -24,
+    "force": 52,
+    "optimistic_x": 813.75
+  },
+  "replay": {
+    "hashes": {
+      "movie": "2e1d24b6a2c0b7e96a22d1f54026049f0bbf461c464dbd442d5fd6f13d32f21d",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+      "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+    },
+    "trace_sha256": "1d16942bd885a6280065ba43d0dd165e7cc137dab8940ea8016f0e6642b081b1",
+    "matching_full_ram_observations": 5
+  }
+}
