@@ -92,3 +92,35 @@ python3 experiments/E223-eight-four-three-update-turn/turn.py play
 
 Keep generated files and unselected movies under ignored
 `local/experiments/E223/`.
+
+## Result
+
+The comparison completes 7,257,468 modeled updates. Neither
+launch has a prepared standing pose. The running groups have
+177 and 680 distinct prepared poses, but no running launch
+reaches a camera-eligible terminal pose within the return
+envelope. Both 16–24 groups reach X3444.3125 at raw speed
+−24 on 16532. Their most favorable projection is
+X3407.8125 on 16548, **2.875 pixels short**.
+
+The two prepared returns supply 96 actual controller
+histories. All 96 match the full archived start at 16501,
+their predicted 16529 or 16530 landing, and their expected
+16532 position, movement and camera. Each advances the
+camera to X3345 and selects destination 2/0 on 16516.
+
+The [closest return](candidates/closest-return.fm2) reaches
+X3420.3125/Y85 at raw speed −24 on 16548, **15.375 pixels
+east** of the water mouth. None of 96 modified histories
+latches or reaches playable water through 16723. R000's
+direct and restoration comparisons retain entry on 16549
+and playable water on 16719. Pinned original-start FCEUX
+reproduces the closest return through 16723 and matches
+all 31 shared full-RAM observations.
+
+[Compact evidence](evidence.json)
+
+```sh
+python3 experiments/E223-eight-four-three-update-turn/catalog.py \
+  | diff -u experiments/E223-eight-four-three-update-turn/evidence.json -
+```
