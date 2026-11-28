@@ -85,8 +85,9 @@ def ready_rows(frontier, shifted, available):
     return candidates, used
 
 
-def group(start, camera, launch, shifted, *, first=START):
-    floor_on = launch + 20
+def group(start, camera, launch, shifted, *, first=START, hold=1, flight=20,
+          cache_range=range(16), cut=CUT):
+    floor_on = launch + flight
     frontier = {(start.x, start.motion): (camera, b"")}
     advances, peak, last = 0, 1, first
     for frame in range(first + 1, READY + 1):
@@ -95,7 +96,7 @@ def group(start, camera, launch, shifted, *, first=START):
         choices = [(raw, water.wall.horizontal.input_class(raw, ground, ground)) for raw in options]
         following = {}
         for (x, motion), (view, pads) in frontier.items():
-            if frame == launch and motion[2] >= 16:
+            if frame == launch and motion[2] not in cache_range:
                 continue
             for raw, args in choices:
                 moved = water.wall.horizontal.step(motion, *args)
@@ -106,10 +107,10 @@ def group(start, camera, launch, shifted, *, first=START):
                 if frame >= launch:
                     flights_left = max(0, floor_on - frame)
                     land_moves = READY - max(frame, floor_on)
-                    if pos + projected_west(moved[0], flights_left, land_moves) > CUT:
+                    if pos + projected_west(moved[0], flights_left, land_moves) > cut:
                         continue
                 next_view = min(CAMERA, scroll(view, x, pos))
-                raw_input = raw | (128 if frame == launch else 0)
+                raw_input = raw | (128 if launch <= frame < launch + hold else 0)
                 retain(following, (pos, moved), next_view, pads + bytes((raw_input,)))
             if advances >= CAP_WORK or len(following) > CAP_ACTIVE:
                 break

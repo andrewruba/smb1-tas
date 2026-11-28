@@ -31,15 +31,24 @@ The ROM and emulator are pinned by [toolchain.json](../../toolchain.json).
 ## Bounded movement and gameplay comparison
 
 Branch after 16506. Enumerate every grounded Left/Right/B mask and
-the four airborne horizontal masks with one A update on 16508, 16509,
-or 16510. On these launches, require cached speed below 16 so the
-short jump lands 20 updates after takeoff. In the verified disassembly,
+the four airborne horizontal masks for the following jumps. The
+E246 checked vertical step gives the indicated landing delays.
+
+| Launch | A updates | Cached speed | Updates to landing after takeoff |
+| --- | ---: | ---: | ---: |
+| 16508–16510 | 1 | 0–15 | 20 |
+| 16508 | 2 | 0–15 | 22 |
+| 16507 | 1 | 16–24 | 23 |
+
+In the verified disassembly,
 `PlayerPhysicsSub` chooses the jump class using cached horizontal speed,
 `ImposeFriction` uses facing and fractional force, and `ScrollHandler`
 uses rightward displacement and screen position. Reuse E247's checks
 against exact FCEUX movement and camera observations. Omit routes
-outside the flat part of the room or unable to reach X3452 on 16530
-under the relaxed westward motion bound.
+outside the flat part of the room. The initial one-update slow-jump
+screen uses X3452 on 16530 as a deliberately favorable westward cut.
+The expanded screen uses X3460 to retain informative late landings
+for replay as well as potentially useful ones.
 
 Test all retained loaded floors on 16530 against the original R000
 return shifted one update earlier. Cap each root and launch group at
