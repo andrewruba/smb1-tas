@@ -46,3 +46,30 @@ python3 scripts/try_inputs_v2.py \
 ```
 
 Keep raw runs and generated configs under ignored `local/experiments/E194/`.
+
+## Retimed crossing from the recovered running landing
+
+All 90 changed scouts completed. A Right+B pulse on 8830 restores
+raw 40 immediately. The 8844 release gets grounded at Y176 on 8896,
+13 updates before the E190 predecessor. The first grounded X is
+2402.5 with the earliest pulse, or 2399.5625 with the later pulse
+on 8877. Both arrive at raw 40. One variant at X2398.3125 uses no
+acceleration pulse and retains raw 39. Test these real launch poses.
+
+Use the 8896 snapshots from `b8830-a8844`, `b8836-a8844`,
+`b8877-a8844` and `b0-a8844`. Launch a fresh A on 8897–8900,
+held for 10, 12, 14, 16, 20, 24, 28 or 32 updates. Compare
+continuous Right+B through 8931 with A and B alone during the
+hold and Right+B at other updates. Restore the inherited rows
+on 8932. This is 64 changed histories per seed, one parent and
+one restored comparison through 9160. Observe the first Y112
+support and subsequent live running progress. R000 reaches Y112
+support on 8911 and X3065.4375 on 9160. An observed live continuation
+near baseline pace earns the actual 8-2 replay.
+
+```sh
+for seed in early middle late coast; do
+  python3 experiments/E194-eight-one-pipe-after-bounces/cross.py "$seed" --check
+  python3 experiments/E194-eight-one-pipe-after-bounces/cross.py "$seed"
+done
+```
