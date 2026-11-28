@@ -76,3 +76,32 @@ after original-start replay.
 ```sh
 python3 experiments/E150-eight-two-upper-stair-entry/hop.py
 ```
+
+The 920 changed hops produce 74 shallow stops with the
+right foot still on the stair's horizontal span. The two
+furthest start their stop at X3284.3125 on 12356, one at
+Y69 and the other at Y70. The inherited motion gives them
+three more updates in Y69–79 before the next legal snap.
+The other reported contacts include 116 normal stair-top
+landings. No initial hop reaches the head-probe depth in
+the lower band.
+
+## Follow both shallow stops inward
+
+Use the `p12349-b-j12344-a1` and `p12349-b-j12342-a2`
+original-start histories through 12356. Compare every
+combination of the four horizontal masks on 12357–12360,
+with B held. Resume Right+B through 12370. Replay from the
+same 12338 branch, replacing the prefix with the exact
+controller masks from the two exports. Score the maximum
+inward X, ground at the next row, and probes at X3288 and
+X3294. This is 512 variants before removing any duplicate
+or unchanged history, plus one native comparison. The
+expected three corrections allow at most X3287.3125 before
+the next ordinary contact, even ignoring the left input's
+westward fraction. Native playback checks that bound and
+any difference in the collision sequence.
+
+```sh
+python3 experiments/E150-eight-two-upper-stair-entry/inward.py
+```
