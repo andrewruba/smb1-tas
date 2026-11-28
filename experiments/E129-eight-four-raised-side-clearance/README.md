@@ -70,3 +70,52 @@ done
 
 Generated configs, unselected movies and exhaustive traces
 stay under ignored `local/experiments/E129/`.
+
+## Results on the two wall footholds
+
+The 12 batches completed 6,143 changed histories and 12
+restoration checks. The earliest side clearance is 16169.
+The strongest such clearance ties X2419.375 at raw speed 7.
+There are 304 top supports on 16173. The most advanced of
+these, X2420.9375 at raw 10, trails E119's X2421.5625 at
+raw 13. With effective Down on 16183, the best X at Y64
+is still 2435.9375. Six-update holds remain above the pipe,
+with the furthest effective Down at X2435.4375/Y62. Of the
+changed inputs, 511 latch on 16184 and 688 latch on 16185.
+None latches early.
+
+The existing grounded movement model matches 19,087 observed
+updates. Of 836 distinct flat starting states, 18 reach the
+optimistic position cut. Across 6,090 model updates, 14 starts
+match the old near miss and none reach the mouth at 16183.
+This model covers the ground above the pipe. The controller
+screen separately evaluates the airborne pulse.
+
+Pinned FCEUX confirms the [three-update arc](candidates/three-update-arc.fm2)
+from power-on. It grounds on 16178 and misses the 16183
+entry by one sixteenth of a pixel, then reaches the pipe on
+16184 and the fish room on 16354. All 17 overlapping full
+RAM observations agree with the native replay. No earlier
+fish-room control or displayed finish was verified.
+
+## Earlier-footing prerequisite
+
+The [entrance calculation](entrance_bound.py) verifies 32
+measured FCEUX movement updates from the fixed 15917 room-two
+arrival. The arithmetic permits ground or air movement on
+each update, including impossible support schedules. It also
+checks a larger relaxation allowing any collision mask, and
+separately grants an artificial early correction with speed
+reset. The largest X at 15949 is 1887.3125, 1.25 pixels ahead
+of R000. Granting cap thereafter puts Mario at X2419.8125 on
+16162, still three sixteenths short of the raised pipe foot
+check. The ordinary actor and terrain evidence supplies no
+forward boost along this line. An altered arrival or a different
+contact geometry needs its own measurement.
+
+```sh
+python3 experiments/E129-eight-four-raised-side-clearance/entrance_bound.py --check
+python3 experiments/E129-eight-four-raised-side-clearance/catalog.py
+```
+
+[Controller evidence](evidence.json) · [Entrance evidence](entrance-evidence.json)
