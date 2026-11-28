@@ -17,7 +17,7 @@ OUT = ROOT / "local/experiments/E135"
 MOVIE = ROOT / "movies/reference/happylee-smb-warps-1715M.fm2"
 MOVIE_SHA = "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b"
 BRANCH, END = 12307, 12344
-MASK = {"N": "........", "L": ".L......", "R": "R.......", "B": "RL......", "A": "R......A"}
+MASK = {"N": "........", "L": ".L......", "R": "R.......", "B": "RL......", "A": "R......A", "G": "R.....B."}
 TRIPLETS = ("RLR", "RLN", "RLL", "RLB", "RBR", "RBN", "RBL", "RBB", "NLR", "NLN", "LLR", "RRR")
 AREA = {"0x075f": 7, "0x075c": 1, "0x0770": 1, "0x0772": 3,
         "0x074e": 1, "0x000e": 8, "0x00b5": 1}

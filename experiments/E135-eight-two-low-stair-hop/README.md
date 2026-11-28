@@ -77,7 +77,7 @@ This can give the one-update jump a different speed and X
 rather than asking the stale ledge to hold a farther-east X.
 
 Replay from the existing paratroopa rebound on 12274 at
-X3226.4375/Y96, raw speed 40. Use Left for 1–14 consecutive
+X3226.4375/Y96, raw speed 40. Use Left for 0–13 consecutive
 updates starting on 12275, with neutral up to 12287.
 Use Left+Right on 12288 and coast for 0–5 updates. Use
 Left until 12308–12324 in steps of two. At the selected
