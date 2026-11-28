@@ -37,3 +37,36 @@ carry its exact movie into the measured World 8 continuation and verify
 the actual split. An earlier playable 8-1 needs the calibrated full-run
 replay before promotion. Keep generated movies and bulk traces in
 `local/experiments/E260/`.
+
+## Verified result
+
+All four original-start replays complete through 7245. Each pair matches
+all 2,048 RAM bytes on the ten sampled updates before the edited input.
+Both unchanged movies latch on 7161 with zero saved scroll, preserve
+47/0 throughout the descent, and reach the intended playable room on
+7236.
+
+In both edited movies, Down latches on 7160 at X1348.0625/Y128 and
+camera 1216. Destination 47/0 is still present at the latch, with one
+pixel of saved scroll. The descent moves the camera to 1217 on 7161.
+On 7162 the camera reaches 1218, the enemy data offset advances from 15
+to 18, and the destination changes to 66/8. Ordinary slot 0 and slot 5
+are free at the rewrite. Neither edited descent has all six slots occupied
+in any recorded sample.
+
+Both edits load the underground entrance at X2072/Y32 on 7234. The
+intended warp room is absent through the 7245 horizon. These two earlier
+latches produce the same wrong destination. A future approach needs a
+way to stop the saved scroll or preserve 47/0 through the descent.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+python3 -B experiments/E260-four-two-remake-early-down/compare.py check
+for name in remake first; do
+  python3 -B experiments/E260-four-two-remake-early-down/compare.py play --movie "$name" --control
+  python3 -B experiments/E260-four-two-remake-early-down/compare.py play --movie "$name"
+done
+python3 -B experiments/E260-four-two-remake-early-down/compare.py report \
+  | diff -u experiments/E260-four-two-remake-early-down/evidence.json -
+```

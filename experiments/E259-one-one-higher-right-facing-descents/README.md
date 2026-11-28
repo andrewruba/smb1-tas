@@ -73,3 +73,32 @@ Any direct class that advances the modeled timing or changes the grab
 height earns a native root and timing replay followed by the same pinned
 verification. If no such class appears, retain the model coverage with
 the original native timing evidence.
+
+## Verified result
+
+All 256 preparations reach the intended heights, and both E258 restoration
+controls match their full-RAM snapshots. The corridor recurrence reproduces
+the straight arrivals and retains 2,044 distinct approaches per height.
+All 3,072 selected poses match native replay, including raw speeds 38 and
+39. The remaining 5,104 endpoints were evaluated by the model. Both passes
+complete through 1289, totaling 1,176,624 contact advances. No group yields
+a direct grab within that scope.
+
+The four selected timing movies each begin playable 1-2 on 2507, one
+21-frame interval after R000. In the pinned [Y145 replay](candidates/leading-contact.fm2),
+Mario is at X3156.5625/Y157 on 1281 and attaches at X3161.0625/Y160 on
+1282. The engine enters the ordinary flag-lowering routine and reaches
+engine 5 on 1344. The timer is written on 1850. Pinned FCEUX matches
+20 full-RAM native samples through 2520. The different descent changes
+the base contact, and this timing path still loses the interval. The
+full-run timing benchmark remains R000 at 17,868 displayed frames.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+for stage in check phases screen scout model omitted timing verify; do
+  python3 -B experiments/E259-one-one-higher-right-facing-descents/descents.py "$stage"
+done
+python3 -B experiments/E259-one-one-higher-right-facing-descents/descents.py report \
+  | diff -u experiments/E259-one-one-higher-right-facing-descents/evidence.json -
+```
