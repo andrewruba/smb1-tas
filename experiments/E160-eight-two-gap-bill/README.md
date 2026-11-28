@@ -1,0 +1,58 @@
+# E160 · Catch the lower Bullet Bill in the last 8-2 gap
+
+R000 reaches playable 8-3 on 13122 and the displayed
+axe on 17,868. The conditional 13101 split needs the
+six-interval ending timer by 12828. E159 rules out the
+earlier ordinary final bounce even if Mario could meet
+the lower Bill down at Y184. E060 demonstrates a separate
+flag route from Y192 below a floor. This experiment tests
+the lower Bill as an upstream bounce in the last gap to
+change the descent into the final stair.
+
+At 12317 R000 has a one-update Y192 foothold near the
+east edge of the isolated island, X3261.9375, actual
+speed 0, cached speed 21, facing 3 and collision mask 253.
+The low gap spans X3264–3295 and has no floor in the
+inspected tile map. The lower Bill moves east at 1.5
+pixels/update after its 12225 flight. It reaches
+X3252.5 on 12355, close enough to overlap Mario at the
+western lip with the inclusive boxes. The player and
+enemy observations must establish the actual stomp.
+
+A long hop from Y192 can return to Y173–184 while that
+Bill passes under the island's east edge. `EnemyStompedPts`
+sets vertical speed to −3 and retains the horizontal
+state. The critical stair right-side probe begins at X3283
+and the foot at X3284. The measured low takeoff's walking
+cap makes the ordinary westward ejection a substantial
+obstruction. The new contact would have to produce useful
+lower support or change the collision sequence. A bounce
+by itself does not establish an earlier split.
+
+## Fixed first batch
+
+Branch from the exact stock R000 input history after
+12317. Hold A on the next 14–25 updates. Use neutral
+horizontal input except for a Right pulse beginning on
+12323, 12328, 12334, 12340, 12344, 12348 or 12351,
+lasting 1, 2, 3, 4 or 6 updates. Replace all later
+updates beginning on 12356 or 12360 with Right+B.
+Preserve the A window where it overlaps horizontal
+inputs and leave the original controller 2 and movie
+commands intact.
+
+Run the 840 distinct histories through 12405, with
+the automatic control and restoration check. The
+ceiling is 86,413 native updates. Observe the live
+lower Bill's defeated-state transition, Mario's
+vertical reversal, first stair approach and actual
+ground at Y192 and X3284 or farther east. Retain
+ignored dumps under `local/experiments/E160/`.
+Replay a useful new contact from the original start
+in pinned FCEUX and define any downstream experiment
+before trying additional input families.
+
+```sh
+python3 experiments/E160-eight-two-gap-bill/screen.py --check
+python3 experiments/E160-eight-two-gap-bill/screen.py
+```
