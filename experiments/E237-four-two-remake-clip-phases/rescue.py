@@ -9,7 +9,7 @@ import sys
 
 from fallback import VERIFY
 from remainder import (CHECKPOINT, OUT, ROOT, SUPPORT, TARGET, camera, course, digest,
-                       h, movement, position, rows, search)
+                       h, movement, movie_and_archive, pinned, position, rows, search)
 
 
 SOURCE = OUT / "fallback-force-208.fm2"
@@ -84,8 +84,14 @@ def analyze(before):
             bound = dict(status="incomplete")
         else:
             bound = dict(status="complete", maximum_x=latest / 16, transitions=steps)
+    _, short_trace = movie_and_archive()
+    original = pinned(short_trace)
+    differences = {frame: [index for index, (a, b) in
+                           enumerate(zip(snapshots[frame], original[frame], strict=True)) if a != b]
+                   for frame in (6786, 6796, SUPPORT, CHECKPOINT)}
     return dict(movie_sha256=digest(MOVIE), report_sha256=digest(REPLAY / "validation.json"),
                 trace_sha256=digest(path), checkpoints=measured, separation=separation, support_bound=bound,
+                remake_different_ram_bytes=differences,
                 qualifies=(measured[CHECKPOINT]["engine"] == 8 and x >= TARGET and separation >= 132))
 
 

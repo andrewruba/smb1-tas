@@ -203,3 +203,22 @@ python3 experiments/E237-four-two-remake-clip-phases/rescue.py check
 QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
   python3 experiments/E237-four-two-remake-clip-phases/rescue.py run
 ```
+
+The pinned replay matches the full force-208 state on 6772
+and spends the predicted quarter pixel during the three
+updates. Mario passes X466.9375/Y121 on 6786 at raw speed
+32 with open side bits. He reaches the deep clip on 6796
+at X479.5625/Y128 and force 112. The remake's only
+different RAM byte at 6786 and 6796 is the horizontal
+force. All 2,048 bytes match the remake at the X496/Y112
+support on 6814 and again at X563.5/separation 132 on
+6843. The relaxed bound likewise ties X563.5. The
+changed entry survives the clip and provides no retained
+position or phase gain.
+
+[Fixed follow-up evidence](rescue-evidence.json)
+
+```sh
+python3 experiments/E237-four-two-remake-clip-phases/rescue.py report \
+  | diff -u experiments/E237-four-two-remake-clip-phases/rescue-evidence.json -
+```
