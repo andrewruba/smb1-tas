@@ -45,3 +45,15 @@ checkpoints. Replay the leading changed transfer in pinned FCEUX
 from power-on. Retiming from an earlier room-two start would require a
 full original-start replay to the calibrated axe. Large traces and
 unselected movies stay under `local/experiments/E251/`.
+
+## Independent pipe input
+
+The fixed transfers inherited each donor's Down timing or R000's later
+Down row. Repeat the distinct changed paths with one early Down request
+on either 15746 or 15747. Independently test Down alone and Right+B+Down
+because the latter loses Down on grounded updates but retains it in
+air. Include the same four variants on unmodified R000. Keep other
+rows as captured through the original transfer. The second batch is
+bounded to 156 changed episodes plus direct and restored controls and
+the same horizon. This distinguishes a late recorded button press from
+an actual position or height shortfall.
