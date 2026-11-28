@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Approach the last stock 8-2 stair from the verified island recovery."""
 
+import argparse
 from itertools import product
 import json
 import subprocess
@@ -29,11 +30,12 @@ def trial(name, prep, first, recover, coast):
     return dict(id=name, edits=edits(pads, BRANCH))
 
 
-def config():
+def config(coast):
     trials = [trial(f"{prep}-b{first}-r{recover}-c{int(coast)}", prep, first, recover, coast)
-              for prep, first, recover, coast in product(("rb", "lb", "lrb"), range(12340, 12354),
-                                                          range(12355, 12375), (False, True))]
-    trials.append(trial("run", "rb", 0, 0, False))
+              for prep, first, recover in product(("rb", "lb", "lrb"), range(12340, 12354),
+                                                    range(12355, 12375))]
+    if not coast:
+        trials.append(trial("run", "rb", 0, 0, False))
     events = [
         event("island-low-lip", 12350, END,
               {"0x001d": 0, "0x00ce": 192, "0x0086": {"min": 187, "max": 193}}),
@@ -52,14 +54,17 @@ def config():
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("mode", choices=("brake", "coast"))
+    args = parser.parse_args()
     assert digest(MOVIE) == MOVIE_SHA256
     OUT.mkdir(parents=True, exist_ok=True)
-    path = OUT / "gap.json"
+    path = OUT / f"gap-{args.mode}.json"
     with path.open("x") as stream:
-        json.dump(config(), stream, indent=2)
+        json.dump(config(args.mode == "coast"), stream, indent=2)
         stream.write("\n")
     subprocess.run([sys.executable, "scripts/try_inputs_v2.py", "--movie", str(MOVIE),
-                    "--config", str(path), "--out", str(OUT / "gap-001"), "--timeout", "240"],
+                    "--config", str(path), "--out", str(OUT / f"gap-{args.mode}-001"), "--timeout", "240"],
                    cwd=ROOT, check=True)
 
 

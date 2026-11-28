@@ -142,11 +142,15 @@ On 12339 use Right+B, Left+B or Left+Right+B. Otherwise
 use Right+B until a Left+B brake on 12340–12353. Hold
 Left+B throughout the brake or switch to B alone after
 the first update. Resume Right+B on 12355–12374. Also test
-uninterrupted Right+B. The 1,681 changed schedules and a
-control end on 12390. Score live Y192 support and any
+uninterrupted Right+B. The 1,681 changed schedules and one
+control per batch end on 12390. Score live Y192 support and any
 progress to the stair head probe at X3288. A viable result
 still needs the actual earlier 8-3 transition and finish.
+The initial combined job exceeded the harness's 1,000-trial
+limit before playback. Two batches preserve the same inputs.
 
 ```sh
-python3 experiments/E149-eight-two-inner-island-support/gap.py
+for mode in brake coast; do
+  python3 experiments/E149-eight-two-inner-island-support/gap.py "$mode"
+done
 ```
