@@ -36,6 +36,13 @@ def check_pins():
     pins = json.loads((HERE / "definition.json").read_text())["sha256"]
     for path, expected in pins.items():
         assert harness.sha(ROOT / path) == expected, path
+    trace = ROOT / "local/experiments/E184/composite-fceux-001/trace.csv"
+    with trace.open(newline="") as stream:
+        start = next(bytes.fromhex(row["ram_hex"]) for row in csv.DictReader(stream)
+                     if int(row["frame"]) == BRANCH)
+    assert all(start[int(addr, 16)] == value for addr, value in ROOM.items())
+    assert (start[0x6D], start[0x86], start[0x400], start[0xCE], start[0x1D], start[0x57],
+            start[0x700], start[0x705]) == (9, 214, 0, 148, 0, 40, 40, 168)
 
 
 def movie_masks(path):
@@ -117,7 +124,11 @@ def check_qualifier(movie):
     trace = scout / "trace.csv"
     manifest = json.loads((scout / "run.json").read_text())
     assert manifest["status"] == "complete" and harness.sha(trace) == manifest["outputs_sha256"][trace.name]
-    assert movie.stem in {trial["id"] for trial in scout_config()["trials"]}
+    plan = scout_config()
+    assert manifest["config"] == plan
+    assert movie.stem in {trial["id"] for trial in plan["trials"]}
+    _, lines, indices, _ = read_movie(PARENT)
+    assert movie.read_bytes() == harness.exports(plan, lines, indices)[movie.stem]
     with trace.open(newline="") as stream:
         samples = [bytes.fromhex(row["ram_hex"]) for row in csv.DictReader(stream)
                    if row["episode_id"] == movie.stem and int(row["frame"]) == ROOF]
@@ -183,13 +194,14 @@ def main():
         check_qualifier(movie)
         plan, label = timing_config(), f"timing-{movie.stem}"
     bounds = check_configs(plan, movie)
+    config_data = (json.dumps(plan, indent=2) + "\n").encode()
     if args.check:
-        print(json.dumps({"bounds": bounds, "config_sha256": hashlib.sha256(json.dumps(plan).encode()).hexdigest(),
+        print(json.dumps({"bounds": bounds, "config_sha256": hashlib.sha256(config_data).hexdigest(),
                           "emulation": False}, indent=2))
         return
     OUT.mkdir(parents=True, exist_ok=True)
     path = OUT / f"{label}.json"
-    path.write_text(json.dumps(plan, indent=2) + "\n")
+    path.write_bytes(config_data)
     subprocess.run([sys.executable, "-B", str(ROOT / "scripts/try_inputs_v2.py"), "--config", str(path),
                     "--movie", str(movie), "--out", str(OUT / f"{label}-001")], cwd=ROOT, check=True)
 

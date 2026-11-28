@@ -1,0 +1,288 @@
+{
+  "experiment": "E225",
+  "native": {
+    "manifest_sha256": "6b90c94ce59f102042eda64485fa1f770b3a300b544b48eefd546dd17111f233",
+    "trace_sha256": "84f7b43efcc88f4137418ecfa6a90a39c2958c259ba5ab5f69251e5476e84ade",
+    "source": {
+      "commit": "578e4c533aa1899fbd58c5c00b1e6b272ed25b81",
+      "dirty": true
+    },
+    "counters": {
+      "episodes": 5,
+      "control_replays": 1,
+      "emulated_frames": 4442,
+      "comparison_frames": 156
+    },
+    "qualifying_pipe_continuations": 0,
+    "cases": {
+      "direct-early": {
+        "running_floor": {
+          "frame": 3522,
+          "x": 2558.0,
+          "y": 128,
+          "state": 0,
+          "raw_speed": 40,
+          "cached_speed": 40,
+          "force": 232,
+          "camera": 2446,
+          "side_timer": 0
+        },
+        "seam": {
+          "frame": 3570,
+          "x": 2676.4375,
+          "y": 48,
+          "state": 0,
+          "raw_speed": 0,
+          "cached_speed": 40,
+          "force": 80,
+          "camera": 2563,
+          "side_timer": 16
+        },
+        "ceiling_floor": {
+          "frame": 3577,
+          "x": 2678.3125,
+          "y": 32,
+          "state": 0,
+          "raw_speed": 0,
+          "cached_speed": 2,
+          "force": 12,
+          "camera": 2563,
+          "side_timer": 16
+        },
+        "first_wall_crossing": null,
+        "at_3662": {
+          "frame": 3662,
+          "x": 2674.1875,
+          "y": 96,
+          "state": 0,
+          "raw_speed": 1,
+          "cached_speed": 1,
+          "force": 148,
+          "camera": 2563,
+          "side_timer": 14
+        }
+      },
+      "direct-roof": {
+        "running_floor": {
+          "frame": 3522,
+          "x": 2558.0,
+          "y": 128,
+          "state": 0,
+          "raw_speed": 40,
+          "cached_speed": 40,
+          "force": 232,
+          "camera": 2446,
+          "side_timer": 0
+        },
+        "seam": {
+          "frame": 3570,
+          "x": 2676.4375,
+          "y": 48,
+          "state": 0,
+          "raw_speed": 0,
+          "cached_speed": 40,
+          "force": 80,
+          "camera": 2563,
+          "side_timer": 16
+        },
+        "ceiling_floor": {
+          "frame": 3577,
+          "x": 2678.1875,
+          "y": 32,
+          "state": 0,
+          "raw_speed": 0,
+          "cached_speed": 1,
+          "force": 108,
+          "camera": 2563,
+          "side_timer": 16
+        },
+        "first_wall_crossing": 3603,
+        "at_3662": {
+          "frame": 3662,
+          "x": 2796.3125,
+          "y": 32,
+          "state": 0,
+          "raw_speed": 40,
+          "cached_speed": 40,
+          "force": 20,
+          "camera": 2669,
+          "side_timer": 0
+        }
+      },
+      "matched-early": {
+        "running_floor": {
+          "frame": 3522,
+          "x": 2558.0,
+          "y": 128,
+          "state": 0,
+          "raw_speed": 40,
+          "cached_speed": 40,
+          "force": 88,
+          "camera": 2446,
+          "side_timer": 0
+        },
+        "seam": {
+          "frame": 3570,
+          "x": 2676.4375,
+          "y": 48,
+          "state": 0,
+          "raw_speed": 0,
+          "cached_speed": 40,
+          "force": 104,
+          "camera": 2560,
+          "side_timer": 16
+        },
+        "ceiling_floor": {
+          "frame": 3577,
+          "x": 2678.3125,
+          "y": 32,
+          "state": 0,
+          "raw_speed": 0,
+          "cached_speed": 2,
+          "force": 36,
+          "camera": 2560,
+          "side_timer": 16
+        },
+        "first_wall_crossing": null,
+        "at_3662": {
+          "frame": 3662,
+          "x": 2674.1875,
+          "y": 96,
+          "state": 0,
+          "raw_speed": 1,
+          "cached_speed": 1,
+          "force": 148,
+          "camera": 2560,
+          "side_timer": 14
+        }
+      },
+      "matched-roof": {
+        "running_floor": {
+          "frame": 3522,
+          "x": 2558.0,
+          "y": 128,
+          "state": 0,
+          "raw_speed": 40,
+          "cached_speed": 40,
+          "force": 88,
+          "camera": 2446,
+          "side_timer": 0
+        },
+        "seam": {
+          "frame": 3570,
+          "x": 2676.4375,
+          "y": 48,
+          "state": 0,
+          "raw_speed": 0,
+          "cached_speed": 40,
+          "force": 104,
+          "camera": 2560,
+          "side_timer": 16
+        },
+        "ceiling_floor": {
+          "frame": 3577,
+          "x": 2678.1875,
+          "y": 32,
+          "state": 0,
+          "raw_speed": 0,
+          "cached_speed": 1,
+          "force": 132,
+          "camera": 2560,
+          "side_timer": 16
+        },
+        "first_wall_crossing": 3603,
+        "at_3662": {
+          "frame": 3662,
+          "x": 2796.3125,
+          "y": 32,
+          "state": 0,
+          "raw_speed": 40,
+          "cached_speed": 40,
+          "force": 20,
+          "camera": 2666,
+          "side_timer": 0
+        }
+      }
+    }
+  },
+  "selected_movie_sha256": "8357d61570473ed674362be5c973d3bc649908cff049c90a9df806c5f1c4e528",
+  "fceux": {
+    "trace_sha256": "f82b9e152e71ec7581c36151045058eafd6667d556aa87d018a010313f87ea5f",
+    "hashes": {
+      "movie": "8357d61570473ed674362be5c973d3bc649908cff049c90a9df806c5f1c4e528",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+      "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+    },
+    "matched_full_ram_samples": 78,
+    "observations": [
+      {
+        "frame": 3506,
+        "x": 2518.0,
+        "y": 148,
+        "state": 0,
+        "raw_speed": 40,
+        "cached_speed": 40,
+        "force": 168,
+        "camera": 2406,
+        "side_timer": 0
+      },
+      {
+        "frame": 3522,
+        "x": 2558.0,
+        "y": 128,
+        "state": 0,
+        "raw_speed": 40,
+        "cached_speed": 40,
+        "force": 232,
+        "camera": 2446,
+        "side_timer": 0
+      },
+      {
+        "frame": 3570,
+        "x": 2676.4375,
+        "y": 48,
+        "state": 0,
+        "raw_speed": 0,
+        "cached_speed": 40,
+        "force": 80,
+        "camera": 2563,
+        "side_timer": 16
+      },
+      {
+        "frame": 3577,
+        "x": 2678.1875,
+        "y": 32,
+        "state": 0,
+        "raw_speed": 0,
+        "cached_speed": 1,
+        "force": 108,
+        "camera": 2563,
+        "side_timer": 16
+      },
+      {
+        "frame": 3603,
+        "x": 2688.1875,
+        "y": 32,
+        "state": 0,
+        "raw_speed": 6,
+        "cached_speed": 6,
+        "force": 212,
+        "camera": 2563,
+        "side_timer": 6
+      },
+      {
+        "frame": 3662,
+        "x": 2796.3125,
+        "y": 32,
+        "state": 0,
+        "raw_speed": 40,
+        "cached_speed": 40,
+        "force": 20,
+        "camera": 2669,
+        "side_timer": 0
+      }
+    ]
+  }
+}

@@ -52,3 +52,27 @@ python3 experiments/E226-one-one-archived-outtake/observe.py prepare PATH_TO_REL
 python3 experiments/E226-one-one-archived-outtake/observe.py replay
 python3 experiments/E226-one-one-archived-outtake/observe.py catalog
 ```
+
+## Verified results
+
+Pinned FCEUX replays all three movies from power-on. All start playable
+1-1 on 196 and have the same 19 selected movement bytes at playable
+surface return. The outtake leaves the bonus room two frames after R000.
+The published movie leaves one frame late and starts playable 1-2 at
+2486. Its flag grab is one frame later and its six-interval timer
+starts two frames later than R000's. Neither donor improves the
+checkpoint needed for the earlier ending.
+
+| Input | Bonus side pipe | Surface control | Direct flag grab | Six-interval timer | Playable 1-2 |
+|---|---:|---:|---:|---:|---:|
+| R000 | 766 | 1048 | 1288 | 1817 | 2486 |
+| Archived outtake | 768 | 1050 | — | — | — |
+| Published warpless | 767 | 1049 | 1289 | 1819 | 2486 |
+
+The outtake's archived rows end before the surface, and the neutral
+continuation measures the rest of the pipe transition. Its later return
+with the baseline movement state does not qualify for either controller
+transfer. The checked archive provides no earlier 1-1 setup to import.
+The warpless author's local saving used a contemporary comparator, while
+these observations compare directly with R000. Full-run axe timing was
+outside these replay windows. [Compact evidence](evidence.json)
