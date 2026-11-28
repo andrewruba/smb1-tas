@@ -49,3 +49,23 @@ replay the strongest changed outcome in pinned NTSC/original-PPU
 FCEUX from power-on. Any earlier playable 1-2 earns a complete
 retimed replay through the calibrated axe and ending. Keep bulk
 logs and unused `.fm2` files under ignored `local/experiments/E256/`.
+
+## Additional earlier launches into the known contact heights
+
+Two other launches are projected to reach the known Y149 and Y150
+contact heights with a left-facing running pose. Check both for exact
+movement states absent from E235 and E248 before treating them as
+new contact roots.
+
+The first uses fresh Right+B+A on 1218–1228 from the verified 1217
+support, then Right+B. The second uses the original E164 movie
+through 1212, substitutes B alone on 1213–1216, inherits the parent
+on 1217–1219, uses Left+B on 1220 and holds Right+B+A on 1221–1229.
+The four coasts are on the measured airborne cap and change force
+before the grounded preparation. Use Right+B after each jump until
+the same 32 coasting-phase and flag-approach schedules in the first
+comparison. Run the 64 added schedules from 1212 through 1282, with
+direct and restored controls. Retain only new observed states through
+the same contact and timing checks. Apply the existing per-height
+limits and raise the combined model cap across all four approaches
+to 96 million movements.
