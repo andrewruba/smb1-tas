@@ -54,3 +54,42 @@ is a movement result. Trial traces and unselected movies stay under
 python3 -B experiments/E239-eight-three-lower-floor/drop.py check
 python3 -B experiments/E239-eight-three-lower-floor/drop.py play
 ```
+
+## Catch results and fresh-jump comparison
+
+The 468 changed histories and both controls completed. Seventy catch
+the lower row, 62 on 14453 and eight on 14454. The strongest catches
+reach X3316.4375/Y192 with raw horizontal speed zero, cache 40, and
+the right side masked. Under the inherited Right+B recovery, none
+reaches grounded Y192 inside the floor. Preserve the [running-cache
+catch](candidates/lower-catch.fm2) and a separate walking-cache catch
+at X3315.4375/Y192 with cache zero. Both are grounded on 14453 and
+accept a fresh A.
+
+A fresh short jump can clear the side check above Y184. On descent,
+ordinary overlap at Y176–180 lands on the top floor. Moving right
+late through Y181–191 instead invokes the invalid-foot response.
+If player motion has already turned left in that band, the correction
+can move Mario east without using rightward running speed. Test whether
+that sequence can reach X3326 at Y192. From X3326 the left-side probe
+samples the floor and runs before the right-side probe, so the previous
+right-side stop no longer describes the geometry.
+
+For each seed, press A immediately on 14454 and hold for 1, 2, 4 or
+8 updates. On the first update use A with Right+B, no direction,
+Left+B or Left+Right+B. Use Right+B otherwise, except for a Left+B
+pulse of 1, 3 or 5 updates beginning two updates before, on, or two
+or four updates after the model's first descending Y181-or-lower
+sample. Keep A while the chosen hold is active. The vertical model
+selects a steering window and grants no inferred terrain contact.
+Each of the two 192-history batches runs through 14506 with direct
+and restored controls. Limit each to 25,000 native advances. Score
+actual Y192/X3326 support and retained travel from there. Any new
+interior footing earns its own flag continuation and pinned replay.
+
+```sh
+for seed in fast slow; do
+  python3 -B experiments/E239-eight-three-lower-floor/recovery.py check "$seed"
+  python3 -B experiments/E239-eight-three-lower-floor/recovery.py play "$seed"
+done
+```
