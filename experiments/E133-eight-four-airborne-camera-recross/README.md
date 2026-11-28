@@ -53,3 +53,54 @@ controller replay through 16532. Score actual destination
 position bound earns a separately defined jump and Down
 continuation. Preserve movie commands and controller 2.
 Keep exhaustive data under ignored `local/experiments/E133/`.
+
+Keep separate score classes for routes that reach integer
+X3457 and those that remain west of it. At most twelve
+histories per class earn native playback.
+
+```sh
+python3 experiments/E133-eight-four-airborne-camera-recross/screen.py
+python3 experiments/E133-eight-four-airborne-camera-recross/screen.py --replay
+```
+
+## Verified result
+
+The source model matches the 27 pinned anchor updates and
+evaluates 661,026 directional transitions. It retains 40,314
+floor states predicted to reach camera 3345, including 1,039
+that never reach integer X3457. The best optimistic position
+is X3408.9375 on 16548, four pixels east of the mouth.
+No modeled state passes the timing bound.
+
+All 24 selected controller movies load the true destination
+2/0 and land on 16530 at their predicted X, raw speed, and
+stored force. The [closest loaded floor](candidates/closest-loaded-floor.fm2)
+loads water on 16517 and grounds at X3448.3125/Y128 with
+raw speed −20. The automatic parent and restoration checks pass.
+
+The [airborne recross](candidates/airborne-recross.fm2)
+moves from X3455.9375 to X3456 on both 16516 and 16518,
+without any ground contact between them. The two crossings
+advance the camera from 3343 to 3345 and load water on
+16518. The maximum X in this turn is 3456. On 16530 it is
+grounded at X3448.5625 with raw speed −19. Its optimistic
+deadline X is 3409.8125, 4.875 pixels outside the mouth.
+
+Pinned FCEUX 2.8.0 verifies both movies from power-on
+through 16532. All 58 overlapping full internal RAM
+observations match native playback. The new camera interaction
+does not earn an actual pipe or full-run timing trial.
+See the [compact evidence](evidence.json).
+
+```sh
+mkdir -p local/experiments/E133
+cp experiments/E133-eight-four-airborne-camera-recross/candidates/closest-loaded-floor.fm2 local/experiments/E133/near.fm2
+cp experiments/E133-eight-four-airborne-camera-recross/candidates/airborne-recross.fm2 local/experiments/E133/recross.fm2
+for name in near recross; do
+  QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+    python3 experiments/E105-eight-four-nearer-fish/verify.py \
+    --movie "local/experiments/E133/$name.fm2" \
+    --out "local/experiments/E133/fceux-$name-001" --start 16503 --end 16532
+done
+python3 experiments/E133-eight-four-airborne-camera-recross/catalog.py
+```
