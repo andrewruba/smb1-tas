@@ -62,3 +62,25 @@ python3 experiments/E224-four-two-second-strip-combined/strip.py screen
 
 Keep full model output and unselected movies under
 ignored `local/experiments/E224/`.
+
+## Results
+
+The recurrence matches 4,260 saved native updates across
+192 histories and 46 updates in pinned FCEUX replays.
+The 192 histories supply 64 distinct starting poses.
+The comparison uses 321,864 updates and records 80,008
+terminal holds. Neither ordinary movement nor the fresh-hop
+branch exceeds X876.75 at camera 745 on 6963. That ties the
+observed E215 best and leaves a quarter pixel to X877.
+The modeled ordinary bridge projection has enough forward
+position, but no hold supplies 132 integer camera pixels.
+
+No new hold qualified for replay or a source-pipe attempt.
+These results begin at the measured Y118 stop. They cover
+the exact E215 geometry and its force values, with different
+launch geometry outside this comparison.
+
+```sh
+python3 experiments/E224-four-two-second-strip-combined/strip.py screen \
+  | diff -u experiments/E224-four-two-second-strip-combined/evidence.json -
+```
