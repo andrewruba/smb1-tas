@@ -140,6 +140,23 @@
       ]
     },
     {
+      "frame": 7150,
+      "x": 1334.6875,
+      "y": 128,
+      "y_speed": 0,
+      "raw_speed": 40,
+      "camera": 1203,
+      "separation": 131,
+      "side_timer": 0,
+      "state": 0,
+      "engine": 8,
+      "saved_scroll": 2,
+      "destination": [
+        47,
+        0
+      ]
+    },
+    {
       "frame": 7152,
       "x": 1339.6875,
       "y": 128,
@@ -393,6 +410,34 @@
     ],
     "foot_y_offset": 32,
     "lower_side_y_offset": 24
+  },
+  "rising_west_reset": {
+    "small_player_adder_index": 14,
+    "side_probe_x_order": [
+      2,
+      13
+    ],
+    "side_probe_y_offset": 24,
+    "collision_kind_order": [
+      2,
+      1
+    ],
+    "pipe_row_y": [
+      160,
+      176,
+      192
+    ],
+    "pre_stop_integer_x_inclusive": [
+      1331,
+      1341
+    ],
+    "greatest_post_stop_x": 1340.9375,
+    "earliest_possible_stop": 7153,
+    "max_updates_after_stop": 7,
+    "greatest_x_on_deadline": 1347.9375,
+    "shortfall": 0.0625,
+    "e128_next_x_at_cap": 1342.1875,
+    "e128_next_x_after_two_unit_brake": 1342.0625
   },
   "new_input_histories": 0,
   "new_emulator_runs": 0

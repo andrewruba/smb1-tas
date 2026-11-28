@@ -8,6 +8,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[2]
+GAME_DIR = ROOT / "external/smb1-disassembly/src"
 E128 = "experiments/E128-four-two-clip-steering/candidates"
 SOURCES = {
     "bridge": ("E218/fceux-transfer-001",
@@ -101,9 +102,20 @@ def tile(ram, x, y):
     return ram[0x500 + page * 0xD0 + (y - 32) + column]
 
 
+def byte_table(source, label):
+    values = []
+    for line in source.split(f"\n{label}:\n", 1)[1].splitlines():
+        line = line.strip()
+        if not line.startswith(".db "):
+            break
+        values.extend(int(value.strip().removeprefix("$"), 16) for value in line[4:].split(","))
+    return values
+
+
 def main():
     for name, checksum in GAME_SOURCE.items():
-        assert digest(ROOT / "external/smb1-disassembly/src" / name) == checksum
+        assert digest(GAME_DIR / name) == checksum
+    source = (GAME_DIR / "prg.asm").read_text()
     runtime = json.loads((ROOT / "toolchain.json").read_text())
     bridge, lift, approach, latch = (archive(name, runtime) for name in SOURCES)
 
@@ -143,6 +155,33 @@ def main():
     for frame in range(7155, DEADLINE + 1):
         assert all([tile(latch[frame], x, y) for x in columns] == row for y, row in terrain.items())
 
+    small = byte_table(source, "BlockBufferAdderData")[2]
+    x_adders = byte_table(source, "BlockBuffer_X_Adder")
+    y_adders = byte_table(source, "BlockBuffer_Y_Adder")
+    assert x_adders[small + 3:small + 7] == [2, 2, 13, 13]
+    assert y_adders[small + 3:small + 7] == [24] * 4
+    left, right = x_adders[small + 3], x_adders[small + 5]
+    assert x_adders[small + 1:small + 3] == [3, 12] and y_adders[small + 1:small + 3] == [32, 32]
+    for y in (160, 176, 192):
+        # Kind 2 is tested first. Only air there lets the kind 1 face stop a rightward run.
+        west_face = [x for x in range(columns.start, cap_deadline // PIXEL + 1)
+                     if tile(approach[GATE], (x + left) & ~15, y) == 0
+                     and tile(approach[GATE], (x + right) & ~15, y) != 0]
+        assert west_face == list(range(1331, 1342))
+
+    earliest_stop = min(eligible)
+    greatest_post_stop_x = west_face[-1] * PIXEL + (PIXEL - 1) - PIXEL
+    max_recovery = DEADLINE - earliest_stop
+    assert MAX_ACCEL * max_recovery < PIXEL
+    best_late_x = greatest_post_stop_x + max_recovery * PIXEL
+    assert best_late_x == MOUTH - 1
+    actual_approach = approach[GATE]
+    assert (actual_approach[0xCE], actual_approach[0x1D], actual_approach[0x57]) == (128, 0, CAP)
+    actual_next_cap = x_ticks(actual_approach) + CAP
+    actual_next_brake = actual_next_cap - MAX_ACCEL
+    assert actual_next_cap == 21475 and actual_next_brake == 21473
+    assert actual_next_brake // PIXEL + left == 1344
+
     evidence = dict(
         sources={name: dict(receipt_folder=f"local/experiments/{source[0]}", movie=source[1],
                             movie_sha256=source[2], trace_sha256=source[3]) for name, source in SOURCES.items()},
@@ -150,7 +189,7 @@ def main():
         bridge=pose(START, start),
         lift=dict(enemy_id=0x27, enemy_x=940, platform_x_scroll=0,
                   samples=[pose(frame, lift[frame]) for frame in (6982, 7009, 7045)]),
-        plant_free=[pose(frame, approach[frame]) for frame in (7003, 7025, 7152)],
+        plant_free=[pose(frame, approach[frame]) for frame in (7003, 7025, 7150, 7152)],
         zero_scroll_wrong_destination=[pose(frame, latch[frame]) for frame in (7159, 7160, 7161)],
         ordinary_approach_frame=GATE, ordinary_approach_x=EARLIER_APPROACH / PIXEL,
         cap_x_at_approach=cap_gate / PIXEL, cap_margin_at_approach=(cap_gate - EARLIER_APPROACH) / PIXEL,
@@ -164,6 +203,14 @@ def main():
                               greatest_x_on_deadline=(cap_deadline - east_reset_cost) / PIXEL),
         terrain=dict(frame=GATE, columns=list(columns), rows_by_y=terrain,
                      foot_x_offsets=[3, 12], foot_y_offset=32, lower_side_y_offset=24),
+        rising_west_reset=dict(small_player_adder_index=small, side_probe_x_order=[left, right],
+                               side_probe_y_offset=24, collision_kind_order=[2, 1],
+                               pipe_row_y=[160, 176, 192], pre_stop_integer_x_inclusive=[west_face[0], west_face[-1]],
+                               greatest_post_stop_x=greatest_post_stop_x / PIXEL, earliest_possible_stop=earliest_stop,
+                               max_updates_after_stop=max_recovery, greatest_x_on_deadline=best_late_x / PIXEL,
+                               shortfall=(MOUTH - best_late_x) / PIXEL,
+                               e128_next_x_at_cap=actual_next_cap / PIXEL,
+                               e128_next_x_after_two_unit_brake=actual_next_brake / PIXEL),
         new_input_histories=0, new_emulator_runs=0,
     )
     print(json.dumps(evidence, indent=2))

@@ -91,16 +91,50 @@ returns through `ImpedePlayerMove` before the pipe-entry call. In
 the saved terrain, continuing down from there reaches no new
 support that can get Mario back to the pipe top in seven updates.
 
-The side sample at Y+24 can meet the pipe top from Y136. It can
-also hit while Mario is rising. The remaining case outside the
-screen is a first westward reset after 7152 while rising, followed
-by an eastward correction and a separate landing. No such winning
-movement is shown in the saved replays. `ScrollHandler` runs before
-the background samples. A
-normal top support can call `HandlePipeEntry` before the same
+The side sample at Y+24 can meet the pipe top from Y136, including
+during a rise. `ScrollHandler` runs before the background samples.
+A normal top support can call `HandlePipeEntry` before the same
 update's side checks, so a correction after the latch cannot undo
-camera movement that has already happened. The horizontal bound
-through 7152 is independent of this late falling or rising choice.
+camera movement that has already happened.
+
+### Follow-up on a rising westward contact
+
+While Y speed is negative at the foot check, `DoFootCheck` skips
+the ordinary landing and deep foot correction. For small Mario,
+`DoPlayerSideCheck` tests X+2 first with collision kind 2. Both
+small-player side probes use Y+24. A solid source-pipe tile at
+X+2 ends this check. With rightward speed, `ImpedePlayerMove`
+then preserves X and raw speed and clears the left collision bit.
+The X+13 probe, which can push Mario west and reset his speed, is
+tested only when the X+2 probe finds air at this pipe face.
+
+For the saved source pipe, the X+13 probe meets the west face while
+X+2 is still in air only at pre-collision integer X**1331–1341**,
+inclusive. The rightmost fractional position is X1341.9375.
+The one-pixel west correction leaves X**1340.9375** or less.
+The pinned source tables and block buffer reproduce the same
+range on the pipe's top and both body rows.
+
+The earliest first reset still allowed by the horizontal comparison
+is 7153. From raw speed zero, seven ordinary updates at the relaxed
+acceleration limit of two raw units reach raw 14, still below one
+pixel per update. Grant one full pixel east on every update,
+including an ideal pipe landing with Down on 7160. The result
+reaches at most **X1347.9375**, **1/16 pixel short** of the mouth.
+Later contacts leave fewer updates. Even a return to the required
+Y128–132 band with the correct destination would lack the position
+to latch. A sample whose vertical speed has reached zero uses the
+earlier descending foot geometry.
+
+The actual E128 plant-free route is grounded at Y128 from 7150
+and reaches X1339.6875 at raw 40 on 7152. Its next normal cap step
+would reach X1342.1875, and a two-unit brake would still reach
+X1342.0625. Either position is already in the X+2 probe's range
+if the side sample is low enough. An earlier brake could get into
+the west-face interval, whose recovery bound still applies. The
+conclusion applies to a single ordinary correction per update at
+the saved small-player source-pipe face and the two measured approach
+budgets.
 
 This reads existing pinned observations and the verified
 disassembly. It runs no controller histories and claims no earlier
