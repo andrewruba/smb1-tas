@@ -114,3 +114,32 @@ same replay and scoring prerequisites.
 ```sh
 python3 experiments/E152-eight-four-direct-high-pipe/bounce.py
 ```
+
+## Verified outcome
+
+The 864 tuned histories produce no decorative-pipe or
+following early-floor support. The [selected bounce](candidates/plant-bounce.fm2)
+demotes the second Paratroopa at X2231.0625/Y148 on 16087.
+The bounce retains raw 40. On 16099 the side response stops
+Mario at X2260.0625/Y137, five pixels below the landing band.
+It is the highest result at the first usable horizontal
+overlap in these batches. No schedule earns a raised-pipe
+continuation.
+
+Pinned FCEUX 2.8.0 matches all 28 shared full game RAM samples
+for this bounce from power-on. The initial offscreen launch
+timed out before observation. The completed replay uses the
+same ROM and movie with the minimal Qt platform. The four
+batches total 1,962 changed schedules. The direct west-lip
+landing and Paratroopa contact are verified local results.
+No earlier fish-room or finish timing was established.
+[Compact evidence](evidence.json) pins all three selected
+original-start replays.
+
+```sh
+cp experiments/E152-eight-four-direct-high-pipe/candidates/plant-bounce.fm2 local/experiments/E152/plant-bounce.fm2
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie local/experiments/E152/plant-bounce.fm2 \
+  --out local/experiments/E152/fceux-plant-bounce-repeat --start 16076 --end 16132
+```
