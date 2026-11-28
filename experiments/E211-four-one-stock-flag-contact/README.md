@@ -62,3 +62,37 @@ python3 experiments/E211-four-one-stock-flag-contact/compare.py check
 python3 experiments/E211-four-one-stock-flag-contact/compare.py model
 python3 experiments/E211-four-one-stock-flag-contact/compare.py replay
 ```
+
+## Verified result
+
+Both model arms complete. The stock approach evaluates 721,394
+transitions and yields ten distinct direct-contact classes, all
+at Y164. The cached brick floor evaluates 467,776 transitions
+and yields no direct contact through 5428. No contact reaches
+the modeled 5914 timer deadline. The controls match 17 saved
+movement updates and the stock timer write on 5923.
+
+Four changed stock histories replay in the native harness. The
+[furthest direct grab](candidates/farther-direct-grab.fm2)
+reaches X3593.3125 on 5424, **1/8 pixel farther east** than R000
+at the same height and moving direction. Castle task 2 remains
+5550 and the timer remains 5923. All four histories start
+playable 4-2 on 6584. The unchanged cached brick comparison
+does not reach the flag or the next section by 6605.
+
+Pinned FCEUX replays the selected changed movie from power-on
+and matches all 256 overlapping native values. The internal
+axe occurs on 17,867, the displayed axe on **17,868**, and the
+ending on 18,757. The three finish images match the baseline
+calibration byte for byte. The comparison applies to the two
+observed starting poses and the stated local input window.
+[Compact evidence](evidence.json)
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 scripts/measure_timing.py --limit 19000 \
+  --movie experiments/E211-four-one-stock-flag-contact/candidates/farther-direct-grab.fm2 \
+  --out local/experiments/E211/fceux-farther-grab-new
+python3 experiments/E211-four-one-stock-flag-contact/catalog.py \
+  | diff -u experiments/E211-four-one-stock-flag-contact/evidence.json -
+```

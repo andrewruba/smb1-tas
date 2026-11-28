@@ -1,0 +1,86 @@
+{
+  "definition": "9997242380c709dfb0e49805f3e1146ce15d85b0",
+  "model_sha256": "0979d2a2d76af57978a7b0c2b27dac2247be82679ac8c5f9d7049a7d2e2807f2",
+  "arms": {
+    "stock": {
+      "advances": 721394,
+      "distinct_contacts": 10
+    },
+    "brick": {
+      "advances": 467776,
+      "distinct_contacts": 0
+    }
+  },
+  "native": {
+    "stock": {
+      "run_sha256": "5b1aa4e301c6b5e6a897f6c0ad1d7b85f9c06fb2d5c05849a3818cb21d5ddeb4",
+      "counters": {
+        "episodes": 6,
+        "control_replays": 1,
+        "emulated_frames": 13733,
+        "comparison_frames": 1188
+      },
+      "timings": {
+        "baseline": {
+          "first-flag": 5424,
+          "castle": 5550,
+          "timer": 5923,
+          "next": 6584
+        },
+        "parent-repeat": {
+          "first-flag": 5424,
+          "castle": 5550,
+          "timer": 5923,
+          "next": 6584
+        },
+        "model-01": {
+          "first-flag": 5424,
+          "castle": 5550,
+          "timer": 5923,
+          "next": 6584
+        },
+        "model-02": {
+          "first-flag": 5424,
+          "castle": 5551,
+          "timer": 5924,
+          "next": 6584
+        },
+        "model-03": {
+          "first-flag": 5425,
+          "castle": 5551,
+          "timer": 5924,
+          "next": 6584
+        },
+        "model-04": {
+          "first-flag": 5425,
+          "castle": 5552,
+          "timer": 5925,
+          "next": 6584
+        }
+      }
+    },
+    "brick": {
+      "run_sha256": "14e4298ad9612fbd73214e4b96456f7d67b0034c263fd6b3cd5782fca2403fbe",
+      "counters": {
+        "episodes": 2,
+        "control_replays": 1,
+        "emulated_frames": 8981,
+        "comparison_frames": 1188
+      },
+      "timings": {}
+    }
+  },
+  "fceux": {
+    "measurement_sha256": "afbae9814ca23276675f380ce02aff6169c61e3e88b10031bb16df3cbd84af73",
+    "trace_sha256": "b6d94e1d13469a0ce773e97e5cefdd09d4e44c3c0cf06f822aac302ec46463fe",
+    "movie_sha256": "3cf287c6caef673fdabd888087c80ac4c78b1fd7b51146ed28a2ab76d0161d87",
+    "compared_values": 256,
+    "calibrated_images": {
+      "frame-17867.png": "5f5744260a964718a96a93ffdcadfdd012e6f436dd95183c8a121c9342955b47",
+      "frame-17868.png": "4732eb77d81fb2488eb63ab2d74c2b5822c0bca2650e32b1e8b276f070c77318",
+      "frame-17869.png": "fc080ba8664a490d1d6163f0d20a3edd9730bbd367777fea1c0cfaf93794f768"
+    },
+    "displayed_axe": 17868,
+    "later_ending": 18757
+  }
+}
