@@ -90,9 +90,13 @@ from area initialization. The running timer has expired
 on the last jump's normal approach.
 
 These 14,592 hypothetical poses use the second pass's
-controller inputs and arithmetic limits. Their purpose is to
-identify a target for a future approach if one can pass the
-deadline. They are neither emulator inputs nor measured starts.
+controller inputs. The first combined run exceeded the state
+limit on 16165 before scoring any entry. Use eight independent
+partitions of up to five neighboring X values, each within
+the original arithmetic limits. Keep every position and
+phase in the definition. The arithmetic can identify a target
+for a future approach if it passes the deadline. The starts
+are hypothetical and never loaded into an emulator.
 
 ```sh
 python3 experiments/E155-eight-four-wall-contact-model/screen.py --phase-bound

@@ -206,8 +206,8 @@ def wall_starts():
     return list(cases.values()), sources
 
 
-def phase_starts(anchor):
-    for x, force, facing in product(range(2419 * 16, 2421 * 16 + 6), range(0, 256, 4), (1, 2, 3)):
+def phase_starts(anchor, positions):
+    for x, force, facing in product(positions, range(0, 256, 4), (1, 2, 3)):
         for running in (False, True):
             motion = (0, force, 40, facing, 1, running, 0)
             pose = anchor._replace(x=x, motion=motion, sides=2)
@@ -229,12 +229,7 @@ def describe(pose, witness):
                 sides=pose.sides, buttons=buttons)
 
 
-def screen(vary_air, phase_bound=False):
-    validation = validate()
-    starts, sources = wall_starts()
-    if phase_bound:
-        starts = list(phase_starts(starts[0][0]))
-        sources = {}
+def screen(starts, vary_air):
     frontier = {(pose, hold): (source, b"") for pose, source in starts for hold in range(1, 7)}
     transitions = 0
     history = []
@@ -272,12 +267,25 @@ def screen(vary_air, phase_bound=False):
         frontier = following
         history.append({"frame": frame, "states": len(frontier), "transitions": transitions})
     ranked = sorted(at_deadline, key=lambda p: (p.x, p.motion), reverse=True)
-    assert ranked and ranked[0].x >= NEAR, "the existing near miss must remain reachable"
     candidates = [describe(pose, at_deadline[pose]) for pose in ranked if 2436 <= pose.x // 16 <= 2444]
-    return dict(pinned_matches=validation, source_counts=sources, distinct_starts=len(starts),
-                transitions=transitions, history=history, deadline_states=len(ranked),
-                best=describe(ranked[0], at_deadline[ranked[0]]), qualifying=len(candidates) + len(earlier),
+    return dict(distinct_starts=len(starts), transitions=transitions, history=history, deadline_states=len(ranked),
+                best=describe(ranked[0], at_deadline[ranked[0]]) if ranked else None,
+                qualifying=len(candidates) + len(earlier),
                 earlier=earlier[:24], candidates=candidates[:24])
+
+
+def phase_screen(anchor):
+    first, stop, width = 2419 * 16, 2421 * 16 + 6, 5
+    partitions = []
+    for lo in range(first, stop, width):
+        hi = min(lo + width, stop)
+        part = screen(list(phase_starts(anchor, range(lo, hi))), True)
+        partitions.append(dict(first_x=lo / 16, last_x=(hi - 1) / 16, **part))
+        print(f"Checked {lo / 16} through {(hi - 1) / 16}", flush=True)
+    best = max((p["best"] for p in partitions if p["best"]), key=lambda result: result["x"])
+    return dict(partitions=partitions, best=best,
+                **{name: sum(p[name] for p in partitions)
+                   for name in ("distinct_starts", "transitions", "qualifying")})
 
 
 if __name__ == "__main__":
@@ -287,7 +295,15 @@ if __name__ == "__main__":
     mode.add_argument("--phase-bound", action="store_true")
     args = parser.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
-    report = screen(args.vary_air or args.phase_bound, args.phase_bound)
+    validation = validate()
+    starts, sources = wall_starts()
+    if args.phase_bound:
+        report = phase_screen(starts[0][0])
+    else:
+        report = screen(starts, args.vary_air)
+        assert report["best"] and report["best"]["x"] * 16 >= NEAR, "the existing near miss must remain reachable"
+        report["source_counts"] = sources
+    report["pinned_matches"] = validation
     output = "phase-bound.json" if args.phase_bound else "vary-air.json" if args.vary_air else "screen.json"
     with (OUT / output).open("x") as stream:
         json.dump(report, stream, indent=2)
