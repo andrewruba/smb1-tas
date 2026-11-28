@@ -41,3 +41,37 @@ python3 experiments/E145-four-two-roof-corner-contact/corner.py replay
 ```
 
 Keep bulk observations under ignored `local/experiments/E145/`.
+
+## Observations and replay
+
+The source calculation matches 28 clean updates and six
+correction updates in the pinned controls. The new search
+evaluates 7,630,762 advances from the 912 observed departures.
+It reaches 91,034 distinct supports, including 352 with an
+intervening contact. None passes the optimistic mouth gate.
+All 24 native replays match modeled landing frame, exact X,
+raw speed and force.
+
+The [best contact branch](candidates/contact-drop.fm2) hits the
+roof's side on 7640 at Y48, gets pushed east to X958.875 and
+loses horizontal speed. It lands on 7660 at X940.625/Y128
+with raw −24. Its projected X819.125 on 7710 misses the mouth
+by 6.1875 pixels. The [best clear branch](candidates/clear-drop.fm2)
+lands on 7659 at X937.75/Y128 with raw −24, matching E131's
+position and speed. Even the relaxed return reaches only
+X813.75, **13/16 pixel east** of the latest eligible X.
+
+Pinned FCEUX 2.8.0 matches all 34 full game RAM observations
+in each selected replay from power-on. No branch qualified
+for a pipe-return trial or a run timing check. The [evidence
+file](evidence.json) records the model and replay hashes.
+
+```sh
+for name in contact-drop clear-drop; do
+  cp "experiments/E145-four-two-roof-corner-contact/candidates/$name.fm2" "local/experiments/E145/$name.fm2"
+  QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+    python3 experiments/E105-eight-four-nearer-fish/verify.py \
+    --movie "local/experiments/E145/$name.fm2" \
+    --out "local/experiments/E145/verify-$name-repeat" --start 7629 --end 7662
+done
+```
