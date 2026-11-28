@@ -117,3 +117,35 @@ An improved pre-contact X earns a finite controller
 replay only when its starting force is attained by an
 observed input prefix. This bounds the fixed-date,
 fixed-height approach and its early footprint.
+
+## Verified result
+
+Pinned FCEUX verifies the [6771 witness](candidates/earlier-head-contact.fm2)
+from power-on. On 6777 it is at X450.5/Y144 with raw Y
+speed −4. On 6778 it is at X453/Y140 with raw Y speed
+zero. The head probe is inside the X448 brick column.
+On 6785 it hits the right wall at Y153. All 32 overlapping
+full-RAM samples match native playback.
+
+The clearance calculation matches all 17 wider-parent
+updates. Across 1,635,600 direction and force transitions
+it identifies 79,208 distinct pre-contact states. The
+best is X473.6875, matching the wider parent. The
+source screen permits all 256 input force values, even
+values without a controller witness. No stronger
+pre-contact position earns a transfer trial. This result
+covers the positive-speed approach on the observed
+6773 jump height.
+
+No source pipe, World 8 transition or displayed finish
+improved in these bounds. See the [compact evidence](evidence.json).
+
+```sh
+python3 experiments/E137-four-two-earlier-corner/scout.py
+python3 experiments/E137-four-two-earlier-corner/clearance.py
+cp experiments/E137-four-two-earlier-corner/candidates/earlier-head-contact.fm2 local/experiments/E137/head.fm2
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie local/experiments/E137/head.fm2 --out local/experiments/E137/fceux-head-001 --start 6769 --end 6843
+python3 experiments/E137-four-two-earlier-corner/catalog.py
+```
