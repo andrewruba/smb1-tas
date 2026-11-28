@@ -34,3 +34,17 @@ python3 -B experiments/E227-one-two-lower-seam/seam.py timing PATH_TO_QUALIFYING
 ```
 
 Keep bulk traces and unselected movies under `local/experiments/E227/`.
+
+## Verified result
+
+The 108 scout histories and all four selected timing batches completed. The [lower-roof witness](candidates/faster-lower-roof.fm2) lands on the side-pipe lip on 3557 at X2645.5/Y96 and raw speed 40. It reaches Y64 inside the wall on 3577 and accelerates to running speed after crossing. On 3659 it is still grounded at X2826.6875/Y64. By 3662 it reaches X2834.1875/Y65 at camera X2704, 3.8125 player pixels and four camera pixels ahead of E188. Pinned FCEUX from power-on matches all 51 sampled full RAM states. The route runs beyond the supported roof before the old takeoff on 3662.
+
+Four movies qualified by forward pace. Each was tested with 16 pipe continuations. The 64 changed histories produced no correct warp activation, intended pipe entry or playable 4-1. Twenty-four enter the death engine. In the leading scout's shifted E188 comparison, Mario grounds on the middle pipe on 3698 at X2924.1875/Y128, raw speed 40 and camera X2794. On 3699 the player's bottom and the middle Piranha's top both reach Y160, and the death engine starts. The saved ground state has A released. The movement and collision calculation projects Y123 and a player bottom of Y155 if a fresh A is used on 3699, five pixels of clearance from the measured plant box. That input was outside these timing batches. No earlier section or calibrated finish was observed.
+
+```sh
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 -B experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E227-one-two-lower-seam/candidates/faster-lower-roof.fm2 \
+  --out local/experiments/E227/fceux-lower-roof-001 --start 3522 --end 3662
+python3 -B experiments/E227-one-two-lower-seam/catalog.py \
+  | diff -u experiments/E227-one-two-lower-seam/evidence.json -
+```
