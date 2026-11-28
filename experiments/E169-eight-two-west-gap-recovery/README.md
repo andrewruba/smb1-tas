@@ -68,3 +68,48 @@ python3 experiments/E169-eight-two-west-gap-recovery/scout.py late --check
 python3 experiments/E169-eight-two-west-gap-recovery/scout.py descent
 python3 experiments/E169-eight-two-west-gap-recovery/scout.py late
 ```
+
+## Verified results
+
+The descent and late batches completed 896 and 192 explicit
+histories, including one explicit match to the late reference.
+All 102,129 native updates and both restoration checks completed.
+Neither batch produced even a one-update ground state in the
+target low band. No fresh-A continuation qualified.
+
+The [new descent](candidates/descent-low-band.fm2) reaches
+X3234.875/Y188 with raw speed 9 on 12296. On the next update its
+cached speed becomes 10 and the right side response records
+X3234.5/Y192, actual speed zero, and side timer 16. The source
+reconstructs X3235.5 before the one-pixel ejection, still **half
+a pixel short of the right foot**. The same reconstruction uses
+the preceding X plus the positive cached travel. This response
+comes four updates before E143's lower-band wall response and
+moves 1/16 pixel farther inward before ejection. From the measured
+12296 pose, even adding two raw speed units for the last movement
+reaches only X3235.5625. A different preparation has to improve
+the earlier incoming position or speed.
+
+The [late recovery](candidates/late-low-band.fm2) reaches the same
+Y192 side response on 12300, one update before E143's, at inferred
+X3235.4375. Neither pose retains foot contact. Pinned FCEUX 2.8.0
+matches all 44 overlapping full RAM samples from the original start
+across the two movies. The observations end before the flag, with
+no earlier 8-3 or calibrated finish measured. [Compact evidence](evidence.json)
+
+The first descent replay timed out before capturing the observation
+window. Replaying the same movie in a fresh output directory supplied
+the retained observation. Both original-start replays use the pinned
+NTSC toolchain and read-only observer.
+
+```sh
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E169-eight-two-west-gap-recovery/candidates/descent-low-band.fm2 \
+  --out local/experiments/E169/fceux-descent-002 --start 12289 --end 12310
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E169-eight-two-west-gap-recovery/candidates/late-low-band.fm2 \
+  --out local/experiments/E169/fceux-late-001 --start 12289 --end 12310
+python3 experiments/E169-eight-two-west-gap-recovery/catalog.py
+```

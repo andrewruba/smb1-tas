@@ -1,0 +1,209 @@
+{
+  "batches": {
+    "held": {
+      "source": {
+        "commit": "429ca7cf90383ccef5d05d8e33be0977c3796a4a",
+        "dirty": true
+      },
+      "changed_histories": 679,
+      "milestones": {
+        "stop": 165,
+        "lower-floor": 665,
+        "live-end": 680
+      },
+      "qualifying": 0,
+      "baseline_end": {
+        "episode": "baseline",
+        "frame": 6982,
+        "x": 914.125,
+        "y": 177,
+        "raw_speed": 40,
+        "camera": 783,
+        "integer_separation": 131,
+        "side_timer": 0,
+        "collision": 255
+      },
+      "largest_changed_separation": 129,
+      "largest_interrupted_separation": 113,
+      "milestone_sha256": "abf1483fe44192abea2b0fa3dfea892125d363551db2ff7c19e34358786bf1fb"
+    },
+    "earlier": {
+      "source": {
+        "commit": "429ca7cf90383ccef5d05d8e33be0977c3796a4a",
+        "dirty": true
+      },
+      "changed_histories": 679,
+      "milestones": {
+        "stop": 330,
+        "lower-floor": 650,
+        "live-end": 680
+      },
+      "qualifying": 0,
+      "baseline_end": {
+        "episode": "baseline",
+        "frame": 6982,
+        "x": 916.625,
+        "y": 178,
+        "raw_speed": 40,
+        "camera": 786,
+        "integer_separation": 130,
+        "side_timer": 0,
+        "collision": 255
+      },
+      "largest_changed_separation": 129,
+      "largest_interrupted_separation": 113,
+      "milestone_sha256": "24b94a6d401e4d233ed6da3f271bbdc7cc779eb1049b1055f2aff196d7513ae4"
+    },
+    "held-late": {
+      "source": {
+        "commit": "66ba7e735c960d44f81801388cfdfe7274221558",
+        "dirty": false
+      },
+      "changed_histories": 200,
+      "milestones": {
+        "stop": 101,
+        "lower-floor": 201,
+        "live-end": 201
+      },
+      "qualifying": 0,
+      "baseline_end": {
+        "episode": "baseline",
+        "frame": 6982,
+        "x": 914.125,
+        "y": 177,
+        "raw_speed": 40,
+        "camera": 783,
+        "integer_separation": 131,
+        "side_timer": 0,
+        "collision": 255
+      },
+      "largest_changed_separation": 120,
+      "largest_interrupted_separation": 120,
+      "milestone_sha256": "8ae0a00fd016bf06619ebd9587285193172b12f310057c7a0f953b5cd9873f7b"
+    },
+    "earlier-late": {
+      "source": {
+        "commit": "66ba7e735c960d44f81801388cfdfe7274221558",
+        "dirty": false
+      },
+      "changed_histories": 200,
+      "milestones": {
+        "stop": 201,
+        "lower-floor": 201,
+        "live-end": 201
+      },
+      "qualifying": 0,
+      "baseline_end": {
+        "episode": "baseline",
+        "frame": 6982,
+        "x": 916.625,
+        "y": 178,
+        "raw_speed": 40,
+        "camera": 786,
+        "integer_separation": 130,
+        "side_timer": 0,
+        "collision": 255
+      },
+      "largest_changed_separation": 112,
+      "largest_interrupted_separation": 112,
+      "milestone_sha256": "ba32db471d842c25b839005d30f5ab5e3e40e62d90b57cea7284bf2a36fb1283"
+    }
+  },
+  "pinned_replays": [
+    {
+      "movie": "candidates/early-floor.fm2",
+      "episode": "r1-n1-a0-b0",
+      "movie_sha256": "f953c21ec3469a6ecc97c3eeeaaf68d3589bb61133550ebd37608ac30d14ceb1",
+      "trace_sha256": "dfb8d7070dc9dd2426d5ce875b6311fa0dff64ea8ffab77380e362a2ebee62b2",
+      "matching_ram_samples": 41,
+      "observations": [
+        {
+          "episode": null,
+          "frame": 6938,
+          "x": 853.0,
+          "y": 154,
+          "raw_speed": 40,
+          "camera": 741,
+          "integer_separation": 112,
+          "side_timer": 0,
+          "collision": 255
+        },
+        {
+          "episode": null,
+          "frame": 6944,
+          "x": 867.75,
+          "y": 176,
+          "raw_speed": 39,
+          "camera": 755,
+          "integer_separation": 112,
+          "side_timer": 0,
+          "collision": 255
+        },
+        {
+          "episode": null,
+          "frame": 6982,
+          "x": 937.9375,
+          "y": 235,
+          "raw_speed": 24,
+          "camera": 825,
+          "integer_separation": 112,
+          "side_timer": 0,
+          "collision": 255
+        }
+      ]
+    },
+    {
+      "movie": "candidates/late-release.fm2",
+      "episode": "r10-n2-a2-b3",
+      "movie_sha256": "3b47d4c1640d627423c7778894ec1ef38f5ad5a05d7be68ee4ee7d84cb78ea0e",
+      "trace_sha256": "7b988f4e7742c6e0e6bc8cca877436c94fd277e58b21994f979f67da28e79654",
+      "matching_ram_samples": 41,
+      "observations": [
+        {
+          "episode": null,
+          "frame": 6938,
+          "x": 850.375,
+          "y": 122,
+          "raw_speed": 0,
+          "camera": 739,
+          "integer_separation": 111,
+          "side_timer": 16,
+          "collision": 254
+        },
+        {
+          "episode": null,
+          "frame": 6947,
+          "x": 850.0,
+          "y": 132,
+          "raw_speed": 0,
+          "camera": 739,
+          "integer_separation": 111,
+          "side_timer": 16,
+          "collision": 254
+        },
+        {
+          "episode": null,
+          "frame": 6958,
+          "x": 854.75,
+          "y": 176,
+          "raw_speed": 15,
+          "camera": 739,
+          "integer_separation": 115,
+          "side_timer": 5,
+          "collision": 255
+        },
+        {
+          "episode": null,
+          "frame": 6982,
+          "x": 896.9375,
+          "y": 176,
+          "raw_speed": 39,
+          "camera": 776,
+          "integer_separation": 120,
+          "side_timer": 0,
+          "collision": 255
+        }
+      ]
+    }
+  ]
+}

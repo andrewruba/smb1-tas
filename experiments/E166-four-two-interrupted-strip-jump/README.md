@@ -80,3 +80,28 @@ python3 experiments/E166-four-two-interrupted-strip-jump/scout.py --late --check
 python3 experiments/E166-four-two-interrupted-strip-jump/scout.py held --late
 python3 experiments/E166-four-two-interrupted-strip-jump/scout.py earlier --late
 ```
+
+## Verified result
+
+All four native batches complete with one restoration comparison apiece.
+The two late-release batches add 400 changed histories, bringing the total
+to 1,758. The highest separation among interrupted holds on 6982 is 120
+pixels. The early-release batches reach at most 113. No changed input
+preserves enough separation for the earlier source-pipe continuation.
+
+The [early-release movie](candidates/early-floor.fm2) clears the brick face
+below the old stop and reaches X867.75/Y176 at raw speed 39 on 6944. It
+lands 15 updates earlier than its E154 comparison, carrying only 112
+pixels of separation, and falls into the later gap on the inherited
+inputs. The [late-release movie](candidates/late-release.fm2) brings the
+first stopped side contact to 6938 at X850.375/Y122. The later contact
+refreshes the timer on 6947, and the route reaches X896.9375 at camera 776
+on 6982. It still needs 12 more integer pixels of separation. Pinned
+FCEUX matches all 82 overlapping game RAM observations for the two
+movies from power-on.
+
+No new pipe arrival or 8-1 transition was measured. The comparison covers
+the two stock prefixes, one- and two-update interruptions, and the named
+horizontal and recovery inputs. Run [`catalog.py`](catalog.py) to reproduce
+the [compact evidence](evidence.json) from the local-only native and
+FCEUX archives.
