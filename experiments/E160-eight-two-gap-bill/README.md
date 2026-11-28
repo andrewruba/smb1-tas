@@ -56,3 +56,30 @@ before trying additional input families.
 python3 experiments/E160-eight-two-gap-bill/screen.py --check
 python3 experiments/E160-eight-two-gap-bill/screen.py
 ```
+
+## Observed bounces and contact calculation
+
+The first batch completed 840 changed histories and its
+restoration check. A live lower Bill changes to defeated
+state on 385 histories. The deepest is X3277.9375/Y183
+with raw speed 23 on 12365. The closest post-bounce ground
+is X3283.4375/Y192 on 12379. The latter is a contact flag
+after ejection, 9/16 pixel short of retained foot support.
+
+Check whether the observed bounces supply a useful slower
+descent even with a faster horizontal approach. Read the
+exact bounce Y, vertical fraction, positional fraction and
+saved gravity for all 385 contacts. Verify the stock byte
+recurrence on the next six updates of each saved history.
+Then ignore horizontal travel and count every consecutive
+descending sample at Y181–191 before Y192. Grant ideal
+timing into the wall and raw 40. First contact can then
+leave at most X3284.4375 after its westward response.
+For every subsequent invalid-foot sample grant a full
+eastward pixel without movement cost. The head probe
+requires X3288 before the next fresh jump. This
+calculation adds no emulator invocation.
+
+```sh
+python3 experiments/E160-eight-two-gap-bill/bounce_math.py
+```
