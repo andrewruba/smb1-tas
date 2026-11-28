@@ -80,8 +80,8 @@ X3206.5/Y101 while the Paratroopa is at X3216/Y101.
 The Koopa is at X3225/Y133 on 12312, 1.5 pixels farther
 west than E144's Koopa on that update. Mario's right side
 hits the island first, leaving X3234.8125/Y114 at raw zero.
-The two Y112 ground witnesses in this batch also finish
-their correction west of X3236. None reaches inside Y128.
+The four Y112 ground histories finish their corrections
+at two positions west of X3236. None reaches inside Y128.
 
 Pinned FCEUX 2.8.0 from the original start matches all 21
 full game RAM observations for the [eastward foot movie](candidates/east-foot.fm2)
@@ -116,4 +116,37 @@ east lower ledge earns follow-up only if it survives.
 
 ```sh
 python3 experiments/E149-eight-two-inner-island-support/lower.py
+```
+
+The lower approach completes all 436 histories and finds 20
+inside supports on 12315. In the [surviving replay](candidates/inside-row.fm2),
+the 12297 stomp leaves the Koopa west of the island check.
+Mario passes X3234.9375/Y113 on 12311, then reaches
+X3237.3125/Y128 with a live grounded state on 12315.
+Left+B+A on 12316 launches before the Koopa catches up.
+The jump reaches live upper ground on 12334 and
+X3248.5625/Y96 at raw 25 on 12338. Pinned original-start
+FCEUX matches all 29 shared full game RAM samples and
+confirms the upper recovery.
+
+## Carry the surviving jump across the last gap
+
+Use the surviving movie through 12338. The next target is
+the west foot of the last stair at integer X3284/Y192.
+E135's earlier route already starts lower on the east lip.
+This branch instead approaches that stair from an upper
+running departure. A controlled fall can test the foot at
+Y192 directly as the first overlap from the west.
+
+On 12339 use Right+B, Left+B or Left+Right+B. Otherwise
+use Right+B until a Left+B brake on 12340–12353. Hold
+Left+B throughout the brake or switch to B alone after
+the first update. Resume Right+B on 12355–12374. Also test
+uninterrupted Right+B. The 1,681 changed schedules and a
+control end on 12390. Score live Y192 support and any
+progress to the stair head probe at X3288. A viable result
+still needs the actual earlier 8-3 transition and finish.
+
+```sh
+python3 experiments/E149-eight-two-inner-island-support/gap.py
 ```
