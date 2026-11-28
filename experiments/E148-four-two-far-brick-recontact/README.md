@@ -75,3 +75,23 @@ QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
   --movie local/experiments/E148/near.fm2 \
   --out local/experiments/E148/fceux-near-repeat --start 7116 --end 7139
 ```
+
+## Limit of one return from this approach
+
+On the first sample at X1309 or farther, all 1,098 changed
+histories already have camera at least 1197. The camera never
+moves west here. The left side probe at X+2 can touch the last
+brick through X1309.9375. Even granting the one-pixel kick,
+the last correction starts recovery at most at X1310.9375
+with zero speed.
+
+The timer gives 15 subsequent movement updates before normal
+scrolling resumes. Granting two raw units of acceleration on
+every update gives 15 pixels, for a maximum hold position of
+X1325.9375. That is at most 128 integer camera pixels of
+separation. Normal scroll takes every rightward integer step
+at separation 112 or more. With camera at most 1216, this
+puts integer X at most 1344, four short of the source mouth.
+The bound applies after a stop at this face from the measured
+approach. An earlier camera hold or another position change
+farther east would be a separate setup.
