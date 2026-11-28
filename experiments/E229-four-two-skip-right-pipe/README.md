@@ -43,3 +43,26 @@ position's lower bound. Keep bulk observations under local/experiments/E229.
 ```sh
 python3 -B experiments/E229-four-two-skip-right-pipe/descent.py
 ```
+
+## Result
+
+The comparison evaluates 2,370,980 ordinary movement advances at
+fraction 248 and 3,477,308 at fraction zero. Both arms start from 912
+run-offs. No branch leaves the modeled neighborhood or finds an
+earlier support before reaching the lower roof clearance band.
+The first Y128–132 check is no earlier than 7657 or 7658, respectively.
+The bound accepts the earlier E025 east miss from its separately
+observed 7628 departure and reproduces its 18-update fall from Y56.
+
+The closest relaxed west positions at the pipe-top check are
+X933.5625 and X933.25. Skipping the pipe on that side requires
+X915.9375 or less, at least 17.3125 pixels farther west. From an
+east miss at X957, even an immediate running cap gives X824.5
+or X827 on 7710. The mouth needs X812.9375 or less. Neither side
+qualifies for a new replay. These bounds cover the uninterrupted
+fall from the two measured run-off phases. [Compact evidence](evidence.json)
+
+```sh
+python3 -B experiments/E229-four-two-skip-right-pipe/descent.py \
+  | diff -u experiments/E229-four-two-skip-right-pipe/evidence.json -
+```

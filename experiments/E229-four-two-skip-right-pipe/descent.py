@@ -44,8 +44,9 @@ def west_bound(state, age):
 def validate_east_miss():
     path = CONTROL / "trace.csv"
     record = json.loads((CONTROL / "validation.json").read_text())
-    assert record["status"] == "complete"
-    assert record["trace_sha256"] == roof.digest(path)
+    assert record["status"] == "complete" and record["original_start"]
+    trace_hash = record["output_sha256"][path.name]
+    assert trace_hash == roof.digest(path) == "645c92cc251b6fdfc4dc348fefc97efbd9fc092aeeb5ced836fe15c654fcf97b"
     with path.open(newline="") as stream:
         states = {int(row["frame"]): corner.pose(bytes.fromhex(row["ram_hex"]))
                   for row in csv.DictReader(stream) if 7638 <= int(row["frame"]) <= 7656}
@@ -54,7 +55,7 @@ def validate_east_miss():
     assert (start[2], start[3], age) == (2, 56, 18)
     assert (end[0], end[2], end[3]) == (963 * 16 + 2, 2, 128)
     assert west_bound(start, age) <= end[0] and end[0] >= EAST_MISS
-    return record["trace_sha256"]
+    return trace_hash
 
 
 def clearance_states(starts, tiles):
