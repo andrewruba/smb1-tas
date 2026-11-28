@@ -607,11 +607,90 @@
         "pointer": 47,
         "entrance": 0
       }
+    },
+    "late-transfer": {
+      "manifest_sha256": "eae3223090bf45445570af9bb4817f32de722b1bb9f8810e8522f34c995a0142",
+      "config_sha256": "45088268696b996dfe4a498b7058a4659a9453a4c0014c5268999ccf9506d93b",
+      "outputs_sha256": {
+        "complete.txt": "29b10cb991f4ed337fc90c02038af83f1260d1f5aed53d5b36d67510dfb87fb4",
+        "episodes.csv": "0420a37ba87f3b41501283d68849c6668920bc7fc18ff4d19733bf3b2a7629f5",
+        "milestones.csv": "672b3c783b565b41abcbcb89e39862bcb7a7948b77011d36d0f6761977020a90",
+        "trace.csv": "091fcf579efb6d0b5e5658dfd9bc21cc2ee84eab72ffd7f0942b883bda2ac091"
+      },
+      "counters": {
+        "episodes": 361,
+        "control_replays": 1,
+        "emulated_frames": 45779,
+        "comparison_frames": 107
+      },
+      "milestone_counts": {
+        "source-floor": 24
+      }
+    },
+    "late-vine-transfer": {
+      "manifest_sha256": "edcb8184e48b5f1d4b8170de1800f6284b08a91847247a4de4e98ad56f8a3638",
+      "config_sha256": "45088268696b996dfe4a498b7058a4659a9453a4c0014c5268999ccf9506d93b",
+      "outputs_sha256": {
+        "complete.txt": "29b10cb991f4ed337fc90c02038af83f1260d1f5aed53d5b36d67510dfb87fb4",
+        "episodes.csv": "419f4ad0f19da03126a0c5fd0324b8812145f57e5875e458b3de840bd306a32b",
+        "milestones.csv": "92a1fd6078c09fc8b3f3323376d76ef3f636ea6fbf35725db846c5510b7c55a6",
+        "trace.csv": "1275f13e6c69c2757247438adf4d7f7a87900207a5910af6c7281dc7a8b29943"
+      },
+      "counters": {
+        "episodes": 361,
+        "control_replays": 1,
+        "emulated_frames": 45779,
+        "comparison_frames": 107
+      },
+      "milestone_counts": {
+        "source-floor": 24
+      }
+    },
+    "cam1217": {
+      "manifest_sha256": "b2610c927cee6207a4dc53bc690002d755a7daae33300a2899abc86584b8ab4b",
+      "config_sha256": "6cc4cd92dfbfe4bb6b3d850746aa1a730fa8041bf874d043ba35d1f3f4d6c5e5",
+      "outputs_sha256": {
+        "complete.txt": "77cef8a176135c94ea0e5f92083e70b36611086c4514e0707c52034e7612c59e",
+        "episodes.csv": "0cc6d5bb722ce583ece4d1389233b7249295645d9affcace8e1ba108ba960694",
+        "milestones.csv": "9d53e4310c47e47df830084bad11d19ed0d9775544ca388545dc2f208acae681",
+        "trace.csv": "a7fbd6b609b75d5305aaec4458f9fd8c6583c8ac95c2bbc0d43599f9bed7a7a6"
+      },
+      "counters": {
+        "episodes": 17,
+        "control_replays": 1,
+        "emulated_frames": 8718,
+        "comparison_frames": 87
+      },
+      "milestone_counts": {}
+    },
+    "cam1217-vine": {
+      "manifest_sha256": "2a569c5c10201f572006f71da0ef85a8f9900e9bffe1b6137b213c16ba89f35a",
+      "config_sha256": "6cc4cd92dfbfe4bb6b3d850746aa1a730fa8041bf874d043ba35d1f3f4d6c5e5",
+      "outputs_sha256": {
+        "complete.txt": "77cef8a176135c94ea0e5f92083e70b36611086c4514e0707c52034e7612c59e",
+        "episodes.csv": "59c2aef06c8a3a5c389b043de79c01671283a8be6054cfc8fb8e5afa4bffbb90",
+        "milestones.csv": "f28a1939d0ed8ffde3dd19326759553f18e893f7808597aa96b377de7096ba89",
+        "trace.csv": "f39bbd7677c8cc7cccc820315420dc03eae7d0c8710a80cd99f93ce87c308b0b"
+      },
+      "counters": {
+        "episodes": 17,
+        "control_replays": 1,
+        "emulated_frames": 8718,
+        "comparison_frames": 87
+      },
+      "milestone_counts": {
+        "any-latch": 16,
+        "bad-pointer": 16
+      },
+      "wrong_destination_delay_from_latch": {
+        "0": 7,
+        "1": 9
+      }
     }
   },
   "independent_replays": {
     "upper-shelf": {
-      "movie": "upper-shelf-run.fm2",
+      "movie": "experiments/E128-four-two-clip-steering/candidates/upper-shelf-run.fm2",
       "hashes": {
         "movie": "fa025e7518acd7217528d5b89d848c92e4a011c96124c54e623fd37b6cd3913d",
         "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
@@ -710,7 +789,7 @@
       ]
     },
     "lower-launch": {
-      "movie": "lower-launch.fm2",
+      "movie": "experiments/E128-four-two-clip-steering/candidates/lower-launch.fm2",
       "hashes": {
         "movie": "fe800c589e96fca8a297bfdfacbc36fa9c338351d6a3da5a177739aee74b9b07",
         "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
@@ -826,7 +905,7 @@
       ]
     },
     "thin-strip": {
-      "movie": "thin-strip-contact.fm2",
+      "movie": "experiments/E128-four-two-clip-steering/candidates/thin-strip-contact.fm2",
       "hashes": {
         "movie": "61f28c7a0a506f58a5e20d22398a3811940fdb89de6262577d290c4c5953ae60",
         "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
@@ -925,7 +1004,7 @@
       ]
     },
     "thin-recovery": {
-      "movie": "thin-strip-recovery.fm2",
+      "movie": "experiments/E128-four-two-clip-steering/candidates/thin-strip-recovery.fm2",
       "hashes": {
         "movie": "1d08ce485461843f647257eae93759eaf244746eaf88ec25d250991eef82d200",
         "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
@@ -1007,7 +1086,7 @@
       ]
     },
     "early-lift-crossing": {
-      "movie": "early-lift-crossing.fm2",
+      "movie": "experiments/E128-four-two-clip-steering/candidates/early-lift-crossing.fm2",
       "hashes": {
         "movie": "5efac827637090e883ade4ed1fce7bd53628594160eb42ad5d0ba632108256e8",
         "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
@@ -1106,7 +1185,7 @@
       ]
     },
     "earliest-lower-launch": {
-      "movie": "earliest-lower-launch.fm2",
+      "movie": "experiments/E128-four-two-clip-steering/candidates/earliest-lower-launch.fm2",
       "hashes": {
         "movie": "807920f34f087d5f67971a04ed63a68d97855d583314b8765f16cbc62814bbe3",
         "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
@@ -1201,6 +1280,316 @@
           "side_timer": 0,
           "pointer": 47,
           "entrance": 0
+        }
+      ]
+    },
+    "plant-free-approach": {
+      "movie": "experiments/E128-four-two-clip-steering/candidates/plant-free-approach.fm2",
+      "hashes": {
+        "movie": "f80bee18caf39e434334713b8d117baa9ebc184c913bf4809daa8c1428b515ae",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+        "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+      },
+      "trace_sha256": "e694898d47fc8fbe6f17e845b3bcd17450a4bd3e9f6b77a5756037ee6aab83bf",
+      "native_ram_matches": 6,
+      "checkpoints": [
+        {
+          "frame": 7025,
+          "x": 1022.25,
+          "y": 77,
+          "camera": 891,
+          "integer_separation": 131,
+          "raw_speed": 40,
+          "cached_speed": 40,
+          "force": 192,
+          "facing": 1,
+          "moving": 1,
+          "state": 1,
+          "collision": 255,
+          "side_timer": 0,
+          "pointer": 47,
+          "entrance": 0
+        },
+        {
+          "frame": 7045,
+          "x": 1072.25,
+          "y": 147,
+          "camera": 941,
+          "integer_separation": 131,
+          "raw_speed": 40,
+          "cached_speed": 40,
+          "force": 144,
+          "facing": 1,
+          "moving": 1,
+          "state": 1,
+          "collision": 255,
+          "side_timer": 0,
+          "pointer": 47,
+          "entrance": 0
+        },
+        {
+          "frame": 7147,
+          "x": 1327.1875,
+          "y": 116,
+          "camera": 1196,
+          "integer_separation": 131,
+          "raw_speed": 40,
+          "cached_speed": 40,
+          "force": 144,
+          "facing": 2,
+          "moving": 1,
+          "state": 1,
+          "collision": 255,
+          "side_timer": 0,
+          "pointer": 47,
+          "entrance": 0
+        },
+        {
+          "frame": 7152,
+          "x": 1339.6875,
+          "y": 128,
+          "camera": 1208,
+          "integer_separation": 131,
+          "raw_speed": 40,
+          "cached_speed": 40,
+          "force": 148,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "collision": 255,
+          "side_timer": 0,
+          "pointer": 47,
+          "entrance": 0
+        }
+      ]
+    },
+    "early-latch-wrong-destination": {
+      "movie": "experiments/E128-four-two-clip-steering/candidates/early-latch-wrong-destination.fm2",
+      "hashes": {
+        "movie": "e4c492692714f7e2420e5b6ac12fd3f59e78188474cc48df568db7a9ec856e70",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+        "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+      },
+      "trace_sha256": "8e95fcfdc6eb8bf4826a8ea6f438766a78ffa93a6064bcb7e518d001eacc90b3",
+      "native_ram_matches": 29,
+      "checkpoints": [
+        {
+          "frame": 7158,
+          "x": 1347.125,
+          "y": 128,
+          "camera": 1216,
+          "integer_separation": 131,
+          "raw_speed": 16,
+          "cached_speed": 16,
+          "force": 68,
+          "facing": 3,
+          "moving": 1,
+          "state": 0,
+          "collision": 255,
+          "side_timer": 0,
+          "pointer": 47,
+          "entrance": 0,
+          "engine": 8,
+          "saved_scroll": 1,
+          "change_timer": 0
+        },
+        {
+          "frame": 7159,
+          "x": 1348.0,
+          "y": 128,
+          "camera": 1217,
+          "integer_separation": 131,
+          "raw_speed": 14,
+          "cached_speed": 14,
+          "force": 164,
+          "facing": 3,
+          "moving": 1,
+          "state": 0,
+          "collision": 255,
+          "side_timer": 0,
+          "pointer": 47,
+          "entrance": 0,
+          "engine": 3,
+          "saved_scroll": 1,
+          "change_timer": 48
+        },
+        {
+          "frame": 7160,
+          "x": 1348.0,
+          "y": 129,
+          "camera": 1218,
+          "integer_separation": 130,
+          "raw_speed": 14,
+          "cached_speed": 14,
+          "force": 164,
+          "facing": 3,
+          "moving": 1,
+          "state": 0,
+          "collision": 255,
+          "side_timer": 0,
+          "pointer": 66,
+          "entrance": 8,
+          "engine": 3,
+          "saved_scroll": 1,
+          "change_timer": 47
+        },
+        {
+          "frame": 7207,
+          "x": 1348.0,
+          "y": 176,
+          "camera": 1265,
+          "integer_separation": 83,
+          "raw_speed": 14,
+          "cached_speed": 14,
+          "force": 164,
+          "facing": 3,
+          "moving": 1,
+          "state": 0,
+          "collision": 255,
+          "side_timer": 0,
+          "pointer": 66,
+          "entrance": 8,
+          "engine": 3,
+          "saved_scroll": 1,
+          "change_timer": 0
+        },
+        {
+          "frame": 7239,
+          "x": 2072.0,
+          "y": 33,
+          "camera": 2048,
+          "integer_separation": 24,
+          "raw_speed": 0,
+          "cached_speed": 0,
+          "force": 0,
+          "facing": 1,
+          "moving": 0,
+          "state": 2,
+          "collision": 255,
+          "side_timer": 0,
+          "pointer": 65,
+          "entrance": 8,
+          "engine": 7,
+          "saved_scroll": 0,
+          "change_timer": 0
+        }
+      ]
+    },
+    "zero-scroll-wrong-destination": {
+      "movie": "local/experiments/E128/agent-opening/cam1217-vine-001/candidates/d7160-from1348-x21581-n15.fm2",
+      "hashes": {
+        "movie": "8cad43461a49310ca6c84e8dc45949ff82c1250b041844565d68907847f3dc61",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+        "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+      },
+      "trace_sha256": "ae747e76bea928bf849e2dcbecfc376dfcf7504ca1e2eb1e4c7984c04adecc21",
+      "native_ram_matches": 29,
+      "checkpoints": [
+        {
+          "frame": 7159,
+          "x": 1348.0,
+          "y": 128,
+          "camera": 1217,
+          "integer_separation": 131,
+          "raw_speed": 14,
+          "cached_speed": 14,
+          "force": 164,
+          "facing": 3,
+          "moving": 1,
+          "state": 0,
+          "collision": 255,
+          "side_timer": 0,
+          "pointer": 47,
+          "entrance": 0,
+          "engine": 8,
+          "saved_scroll": 1,
+          "change_timer": 0
+        },
+        {
+          "frame": 7160,
+          "x": 1348.8125,
+          "y": 128,
+          "camera": 1217,
+          "integer_separation": 131,
+          "raw_speed": 13,
+          "cached_speed": 13,
+          "force": 4,
+          "facing": 3,
+          "moving": 1,
+          "state": 0,
+          "collision": 255,
+          "side_timer": 0,
+          "pointer": 66,
+          "entrance": 8,
+          "engine": 3,
+          "saved_scroll": 0,
+          "change_timer": 48
+        },
+        {
+          "frame": 7161,
+          "x": 1348.8125,
+          "y": 129,
+          "camera": 1217,
+          "integer_separation": 131,
+          "raw_speed": 13,
+          "cached_speed": 13,
+          "force": 4,
+          "facing": 3,
+          "moving": 1,
+          "state": 0,
+          "collision": 255,
+          "side_timer": 0,
+          "pointer": 66,
+          "entrance": 8,
+          "engine": 3,
+          "saved_scroll": 0,
+          "change_timer": 47
+        },
+        {
+          "frame": 7207,
+          "x": 1348.8125,
+          "y": 175,
+          "camera": 1217,
+          "integer_separation": 131,
+          "raw_speed": 13,
+          "cached_speed": 13,
+          "force": 4,
+          "facing": 3,
+          "moving": 1,
+          "state": 0,
+          "collision": 255,
+          "side_timer": 0,
+          "pointer": 66,
+          "entrance": 8,
+          "engine": 3,
+          "saved_scroll": 0,
+          "change_timer": 1
+        },
+        {
+          "frame": 7239,
+          "x": 2072.0,
+          "y": 32,
+          "camera": 2048,
+          "integer_separation": 24,
+          "raw_speed": 0,
+          "cached_speed": 0,
+          "force": 0,
+          "facing": 1,
+          "moving": 0,
+          "state": 2,
+          "collision": 255,
+          "side_timer": 0,
+          "pointer": 65,
+          "entrance": 8,
+          "engine": 7,
+          "saved_scroll": 0,
+          "change_timer": 0
         }
       ]
     }

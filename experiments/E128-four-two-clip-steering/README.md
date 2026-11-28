@@ -260,3 +260,44 @@ reaches X927/Y123 on 6982 at raw 40 with 121 integer pixels of
 camera separation. The largest second-strip offset at that
 checkpoint is 131 at X885.8125 and raw 34. The tested upper
 paths supplied no state with both adequate position and separation.
+
+## Source pipe and destination check
+
+Two 360-history transfers from the lift test a first jump on
+7061–7064 with a 23, 25, 26, 27 or 29 update hold, followed by
+a second jump on 7098–7103 with a 17, 18 or 20 update hold.
+Use Right+B between jumps and Left+B one update before the
+second jump. The two starting movies differ at the gap exit.
+The faster grounded lift exit leaves a Piranha at the source pipe.
+The vine-bearing exit uses Right+B+A on 6978–6985 and
+7003–7022. It hits the X1024 block from below on 7025. In that
+movie, the vine and enemy-slot timing leave the source pipe
+without the X1352 Piranha.
+
+The [plant-free approach](candidates/plant-free-approach.fm2)
+jumps on 7063 and 7101 for 27 and 20 updates. Pinned FCEUX
+places it at X1339.6875/Y128 on 7152, raw 40 and camera 1208.
+It is 4.25 pixels ahead of E122's wider approach at that update
+and has 131 pixels of integer separation.
+
+The ground-motion model supplied 16 representative Down pulses
+that reach the mouth with camera 1217, keeping different latch
+frames, entry fractions and previous mouth positions. Both late
+approaches replayed those pulses. The Piranha prevents the first
+approach from reaching the mouth on the tested schedules. With
+the plant absent, all 16 pulses latch, and all 16 load 66/8.
+Seven switch on the latch update. Nine switch on the next update.
+`HandlePipeEntry` runs before `EnemiesAndLoopsCore` on the latch
+update. Enemy data parsing continues while `VerticalPipeEntry`
+counts down, so an initial 47/0 latch can still change.
+
+Pinned FCEUX confirms [the 7159 latch](candidates/early-latch-wrong-destination.fm2)
+at X1348/Y128 and camera 1217 with 47/0, followed by 66/8 on 7160.
+The separately replayed 7160 zero-scroll latch keeps camera 1217
+through the descent and also loads 66/8. Both enter underground
+at entrance 8. The tested route establishes a faster mouth
+arrival, with no correct earlier warp-room or 8-1 transition.
+The full-run record remains R000 at 17,868 displayed frames.
+The bounded native configurations, unselected movies and traces
+are under ignored `local/experiments/E128/`. The [shelf evidence](shelf-evidence.json)
+pins all selected observations and the local-only zero-scroll witness.
