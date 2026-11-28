@@ -60,3 +60,37 @@ python3 -B experiments/E246-eight-four-independent-pipe-return/return_model.py r
 ```
 
 Bulk outputs stay under `local/experiments/E246/`.
+
+## Verified result
+
+The movement and pipe handling match all 27 checked updates in
+the original-start E241 and E245 observations. The screen completes
+534,340 modeled advances from 723 distinct states, including 19
+within the relaxed travel cut. None predicts a latch by 16548.
+
+The closest modeled effective Down is X3406.5/Y80 at raw −39,
+1.5625 pixels east of the mouth. Both selected histories match
+that position in the native game. They enter on 16549 and start
+playable water on 16719. The [retained return](candidates/independent-return.fm2)
+matches the native game at all four tracked updates and both
+transitions in pinned FCEUX from power-on. Its complete calibrated
+replay ties the displayed axe at 17,868, reaches the ending on
+18,757 and matches the three E001 finish images byte for byte.
+
+The coverage applies to the measured loaded states and ordinary
+floor, jump and pipe collisions. The comparison leaves earlier
+outbound state changes and enemy-assisted motion outside its scope.
+
+[Compact evidence](evidence.json)
+
+```sh
+export QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy
+python3 -B experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E246-eight-four-independent-pipe-return/candidates/independent-return.fm2 \
+  --out local/experiments/E246/fceux-leading-001 --start 16530 --end 16725
+python3 -B scripts/measure_timing.py \
+  --movie experiments/E246-eight-four-independent-pipe-return/candidates/independent-return.fm2 \
+  --out local/experiments/E246/finish-001 --limit 19000
+python3 -B experiments/E246-eight-four-independent-pipe-return/return_model.py report \
+  | diff -u experiments/E246-eight-four-independent-pipe-return/evidence.json -
+```

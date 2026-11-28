@@ -60,3 +60,35 @@ python3 -B experiments/E247-eight-four-earlier-opposed-jump/prepare.py replay
 ```
 
 Detailed intermediate data stay under `local/experiments/E247/`.
+
+## Verified result
+
+Both launch groups complete all 294,634 modeled advances and
+evaluate 617 distinct loaded ground states across the two
+groups. None reaches X3447 or farther west on 16530.
+
+The [leading early floor](candidates/earlier-fast-floor.fm2)
+loads water on 16509 and lands on 16529 at X3451.625/Y128
+with raw speed −20 and facing 3. It reaches X3450.25 at
+raw speed −22 on 16530. This is 5/8 pixel west and one raw
+speed unit faster than E245's fastest observed floor on that
+update. It still lacks the running cache and position for the
+earlier main jump.
+
+All seven selected histories match their modeled floor and
+deadline coordinates in the native game. The retained path
+reaches X3423.5625/Y89 on 16548 under the shifted R000 inputs.
+Pinned FCEUX verifies the selected path from power-on and
+matches all 12 native observations. No changed history enters
+the water pipe or starts playable water by the measured horizon.
+
+[Compact evidence](evidence.json)
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 -B experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E247-eight-four-earlier-opposed-jump/candidates/earlier-fast-floor.fm2 \
+  --out local/experiments/E247/fceux-leading-001 --start 16501 --end 16550
+python3 -B experiments/E247-eight-four-earlier-opposed-jump/prepare.py report \
+  | diff -u experiments/E247-eight-four-earlier-opposed-jump/evidence.json -
+```

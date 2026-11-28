@@ -232,9 +232,67 @@ def candidates(result):
     return trials
 
 
+def replay_rows(output, name):
+    native = output / "native-001"
+    report = json.loads((native / "run.json").read_text())
+    assert report["status"] == "complete" and report["counters"]["control_replays"] == 1
+    path = native / name
+    assert report["outputs_sha256"][name] == scout.digest(path)
+    return scout.read_rows(path)
+
+
+def verified_witness(output, movie, trial):
+    native = json.loads((output / "native-001/run.json").read_text())
+    movie_hash = scout.digest(movie)
+    assert native["candidate_sha256"][f"{trial}.fm2"] == movie_hash
+    pinned = output / "fceux-leading-001"
+    manifest = json.loads((pinned / "validation.json").read_text())
+    path = pinned / "trace.csv"
+    runtime = json.loads((ROOT / "toolchain.json").read_text())
+    assert manifest["status"] == "complete" and manifest["trace_sha256"] == scout.digest(path)
+    assert manifest["hashes"]["movie"] == movie_hash
+    assert manifest["hashes"]["rom"] == runtime["baseline"]["rom_file_sha256"]
+    assert manifest["hashes"]["emulator"] == runtime["fceux"]["binary_sha256"]
+    observed = {int(row["frame"]): row["ram_hex"] for row in scout.read_rows(path)}
+    overlap = {}
+    for name in ("trace.csv", "milestones.csv"):
+        rows = [row for row in replay_rows(output, name) if row["episode_id"] == trial]
+        assert rows and all(observed[int(row["frame"])] == row["ram_hex"] for row in rows)
+        overlap[name] = [int(row["frame"]) for row in rows]
+    return dict(movie_sha256=movie_hash, trace_sha256=scout.digest(path), matched=overlap)
+
+
+def final_timing(movie_hash):
+    folder = OUT / "finish-001"
+    manifest = json.loads((folder / "measurement.json").read_text())
+    trace = folder / "trace.csv"
+    runtime = json.loads((ROOT / "toolchain.json").read_text())
+    assert manifest["status"] == "complete" and manifest["trace_sha256"] == scout.digest(trace)
+    assert manifest["hashes"]["movie"] == movie_hash
+    assert manifest["hashes"]["rom"] == runtime["baseline"]["rom_file_sha256"]
+    assert manifest["hashes"]["emulator"] == runtime["fceux"]["binary_sha256"]
+    baseline = ROOT / "local/experiments/E001/calibration-001/baseline-a"
+    same = all(scout.digest(folder / f"frame-{f}.png") == scout.digest(baseline / f"frame-{f}.png")
+               for f in (17867, 17868, 17869))
+    return dict(displayed=manifest["published_convention_frame"], water=manifest["underwater_ready_frame"],
+                events=manifest["events"], full_completion=manifest["full_completion"],
+                finish_images_match=same, trace_sha256=scout.digest(trace))
+
+
+def report(result):
+    movie = Path(__file__).with_name("candidates") / "independent-return.fm2"
+    witnesses = verified_witness(OUT, movie, "candidate-1")
+    entries = [(row["episode_id"], row["milestone_id"], int(row["frame"]))
+               for row in replay_rows(OUT, "milestones.csv")]
+    deadline = [scout.point(row) for row in replay_rows(OUT, "trace.csv")
+                if int(row["frame"]) == DEADLINE]
+    return dict(**result, actual=dict(entries=entries, deadline=deadline, verified=witnesses,
+                                       full=final_timing(witnesses["movie_sha256"])))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", choices=("check", "screen", "replay"))
+    parser.add_argument("action", choices=("check", "screen", "replay", "report"))
     args = parser.parse_args()
     capture = scout.control()
     checked = validate(capture, independent_capture())
@@ -254,7 +312,12 @@ def main():
             json.dump(dict(checked_updates=checked, groups=results), target, indent=2)
             target.write("\n")
         return
-    trials = candidates(json.loads(path.read_text()))
+    result = json.loads(path.read_text())
+    assert result["checked_updates"] == checked
+    if args.action == "report":
+        print(json.dumps(report(result), indent=2))
+        return
+    trials = candidates(result)
     if trials:
         scout.OUT = OUT
         scout.run("native", scout.config(trials, False))

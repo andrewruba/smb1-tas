@@ -158,9 +158,33 @@ def native_config(result, shifted):
     return job, mapping
 
 
+def report(result, shifted):
+    _, mapping = native_config(result, shifted)
+    actual = []
+    for row in water.replay_rows(OUT, "trace.csv"):
+        name = row["episode_id"]
+        if name not in mapping or int(row["frame"]) not in (READY, water.DEADLINE):
+            continue
+        point = water.scout.point(row)
+        expected = mapping[name]
+        if point["frame"] == READY:
+            assert (point["state"], point["y"], point["destination"]) == (0, 128, [2, 0])
+            assert (point["x"], point["speed"], point["force"], point["facing"]) == (
+                expected["x"], expected["raw"], expected["force"], expected["facing"])
+        else:
+            assert (point["x"], point["y"]) == (expected["projected"]["x"], expected["projected"]["y"])
+        actual.append(point)
+    assert len(actual) == len(mapping) * 2
+    milestones = [(row["episode_id"], row["milestone_id"], int(row["frame"]))
+                  for row in water.replay_rows(OUT, "milestones.csv")]
+    witness = Path(__file__).with_name("candidates") / "earlier-fast-floor.fm2"
+    verified = water.verified_witness(OUT, witness, "j16509-r1")
+    return dict(**result, actual=actual, milestones=milestones, verified=verified)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", choices=("check", "screen", "replay"))
+    parser.add_argument("action", choices=("check", "screen", "replay", "report"))
     args = parser.parse_args()
     start, camera = checks()
     shifted = shifted_inputs()
@@ -180,7 +204,11 @@ def main():
             json.dump(dict(groups=arms, checked_updates=30, original_movie=water.scout.MOVIE_SHA), path, indent=2)
             path.write("\n")
         return
-    job, _ = native_config(json.loads(model.read_text()), shifted)
+    result = json.loads(model.read_text())
+    if args.action == "report":
+        print(json.dumps(report(result, shifted), indent=2))
+        return
+    job, _ = native_config(result, shifted)
     if job["trials"]:
         water.scout.OUT = OUT
         water.scout.run("native", job)
