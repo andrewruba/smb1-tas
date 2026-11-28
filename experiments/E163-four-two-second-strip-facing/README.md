@@ -36,8 +36,8 @@ once on 6922–6933. Take a fresh Right+B+A one to three
 updates later, using B alone on any intervening updates.
 Hold A for 10–29 updates and use Right+B otherwise. Preserve
 the original commands and controller 2. The 720 changed
-histories and restored comparison end at 6962, with at
-most 36,523 native frame advances. Record actual facing,
+histories and restored comparison end at 6964, with at
+most 37,967 native frame advances. Record actual facing,
 first brick stop, upper floor and the closest visible
 approach. An eligible stop has facing 3, retained 47/0,
 speed zero and side timer 16 at X851–865/Y112–136.

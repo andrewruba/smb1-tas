@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "local/experiments/E163"
 PARENT = ROOT / "experiments/E130-four-two-shelf-descent/candidates/fast-descent.fm2"
 PARENT_SHA256 = "fd9ade2042b3dfac28a0e0df5a33a52f935c3291e4c2d1887a8e5ec1e414df16"
-BRANCH, SCOUT_END, RECOVER_END = 6921, 6962, 6982
+BRANCH, SCOUT_END, RECOVER_END = 6921, 6964, 6982
 RB, LB, LRB, B = "R.....B.", ".L....B.", "RL....B.", "......B."
 ROOM = {"0x075f": 3, "0x075c": 1, "0x0770": 1, "0x0772": 3, "0x074e": 2, "0x000e": 8,
         "0x00b5": 1, "0x0750": 47, "0x0751": 0}
@@ -135,8 +135,12 @@ def main():
     args = parser.parse_args()
     assert digest(PARENT) == PARENT_SHA256
     if args.check:
-        print(scout()["limits"])
-        print(recover(SCOUT_END)["limits"])
+        sys.path.insert(0, str(ROOT / "scripts"))
+        from try_inputs_v2 import h, validate_config
+
+        _, _, _, inputs = h.read_movie(PARENT)
+        print(validate_config(scout(), inputs)["bounds"])
+        print(validate_config(recover(SCOUT_END), inputs)["bounds"])
         return
 
     OUT.mkdir(parents=True, exist_ok=True)

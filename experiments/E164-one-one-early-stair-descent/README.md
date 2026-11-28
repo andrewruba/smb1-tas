@@ -38,7 +38,7 @@ movie. Use Right+B through 1239. Start A on 1202–1205 and hold
 for 6–17 updates. Choose no second A or a one- or three-update
 hold starting on 1221, 1224, 1227, 1230, 1232 or 1234. Inherit
 the rest of each movie, including controller 2 and all commands.
-This is 624 changed histories per parent through 1293, plus
+This is 621 distinct changed histories per parent through 1293, plus
 the automatic direct and restored comparison. Watch early
 Y48 support, X and vertical phase before the flag base on 1278,
 near-base floor support, and direct engine-5 grabs.
@@ -52,7 +52,7 @@ input on 1280, the single update before a fresh A on 1283–1286,
 and the direction on the A update. Use one A update and test
 Right on the second or third update after launch. This gives
 up to 384 changed contact histories per selected movie through
-1293. The complete setup and continuation ceiling is 152,142
+1293. The complete setup and continuation ceiling is 159,442
 native advances including restoration and prefix playback.
 
 Replay up to twelve direct-contact representatives from the
@@ -60,7 +60,7 @@ scout or contact batches. A grab through 1287, a distinct direct
 height through 1289, or a Y164 rightward grab at 1288 with at
 least 11/16 pixel of X fraction qualifies. Measure castle task
 2, six-interval timer write and actual playable 1-2 through
-2520. The timer/section batch has a separate 16,980-advance
+2520. The timer/section batch has a separate 23,128-advance
 ceiling. Retain meaningful intermediate gains and selected
 movies. Any native 1-2 split improvement needs a pinned FCEUX
 original-start replay and calibrated full-run measurement.
