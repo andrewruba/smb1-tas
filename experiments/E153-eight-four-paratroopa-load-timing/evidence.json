@@ -99,5 +99,124 @@
         "force": 96
       }
     }
+  },
+  "wall": {
+    "changed": 768,
+    "controls": 1,
+    "manifest_sha256": "0921a417a2e7bc510953705aebf4c2e86f0aae94f74080268412a6609ae90c14",
+    "footing_frame": 16163,
+    "footings": [
+      {
+        "x": 2419.375,
+        "facing": "left",
+        "count": 128
+      },
+      {
+        "x": 2419.4375,
+        "facing": "right",
+        "count": 256
+      }
+    ],
+    "cached_speed": 40,
+    "distinct_movement_profiles": 125
+  },
+  "drop": {
+    "east_seed_0": {
+      "changed": 960,
+      "controls": 1,
+      "manifest_sha256": "3ada18f705e4c40f03c2e6def6954c57e04f5383fc9e87ff7aa0b0c10e4049cb",
+      "first_events_by_frame": {
+        "clear-side": {
+          "16169": 704,
+          "16170": 256
+        },
+        "effective-down": {
+          "16183": 775
+        },
+        "pipe-entry": {
+          "16184": 35,
+          "16185": 64
+        },
+        "pipe-top": {
+          "16173": 84,
+          "16174": 242,
+          "16175": 120,
+          "16176": 9,
+          "16178": 256,
+          "16182": 64
+        }
+      }
+    },
+    "east_seed_1": {
+      "changed": 915,
+      "controls": 1,
+      "manifest_sha256": "aa3686d2178531da919a26ac3eb105e032072f8b4daf1562cc7572a3eaadb7f6",
+      "first_events_by_frame": {
+        "clear-side": {
+          "16169": 671,
+          "16170": 244
+        },
+        "effective-down": {
+          "16183": 734
+        },
+        "pipe-entry": {
+          "16184": 35,
+          "16185": 64
+        },
+        "pipe-top": {
+          "16173": 76,
+          "16174": 224,
+          "16175": 120,
+          "16176": 9,
+          "16178": 244,
+          "16182": 61
+        }
+      }
+    },
+    "flat_ground_model": {
+      "matching_observed_transitions": 13493,
+      "distinct_observed_starts": 3796,
+      "starts_passing_optimistic_position_cut": 42,
+      "modeled_transitions": 1392,
+      "starts_matching_old_near_miss": 0,
+      "earlier_entries": 0
+    },
+    "verification": {
+      "episode": "s0-left-a30-b5-near-a3-d",
+      "movie": "candidates/raised-pipe.fm2",
+      "movie_sha256": "8792eac350738f925adf1f6542af1cd3caa5fcc16f9b8339b1b78758dabac41a",
+      "matching_full_ram_samples": 22,
+      "original_start_trace_frames": [
+        16160,
+        16355
+      ],
+      "trace_sha256": "db71d29d556f29fef99d4c350271e06155783ccbaae9d5f421d869be9972dfc8",
+      "validation_sha256": "dfd5f58d519a5b651b5239ad6e252a523b79e8896c4f0851801ca77fc78e26a9",
+      "raised_footing": {
+        "frame": 16163,
+        "x": 2419.375,
+        "y": 96,
+        "force": 40,
+        "cached_speed": 40
+      },
+      "effective_down": {
+        "frame": 16183,
+        "x": 2435.1875,
+        "y": 64,
+        "raw_speed": 26
+      },
+      "pipe_entry": 16184,
+      "fish_room_ready": 16354
+    },
+    "full_timing": {
+      "original_start": true,
+      "fceux": "2.8.0",
+      "underwater_ready": 16719,
+      "internal_axe": 17867,
+      "displayed_axe": 17868,
+      "late_ending": 18757,
+      "measurement_sha256": "18a96ba168324505085d828b2a415bcbf3f2b26fe16aa2f85e26a39e6fdd8693",
+      "trace_sha256": "0236fcb96f8840aa92c1d994d459eec007e43c3b6ae12a634e5f7da6f3437d10"
+    }
   }
 }

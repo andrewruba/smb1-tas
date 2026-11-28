@@ -211,3 +211,19 @@ for seed in 0 1; do
   python3 experiments/E153-eight-four-paratroopa-load-timing/drop.py "$seed"
 done
 ```
+
+Across both batches, 70 changed histories first enter the
+raised pipe on 16184 and 128 on 16185. None enters on 16183.
+The best effective Down at Y64 reaches X2435.1875 on 16183,
+13/16 pixel short of the mouth and 3/4 pixel behind E129.
+The furthest airborne Down reaches X2434.875 at Y62.
+The grounded movement model matches 13,493 observed updates.
+Its 1,392 further ordinary ground updates from 42 qualifying
+starts find no faster entry.
+
+Pinned FCEUX 2.8.0 verifies the [raised-pipe route](candidates/raised-pipe.fm2)
+from power-on, matching all 22 shared samples. It first
+enters the pipe on 16184, reaches playable fish-room control
+on 16354 and reaches underwater control on 16719. A separate
+original-start timing replay measures the displayed axe on
+17,868 and the ending on 18,757, tying R000. [Evidence](evidence.json)
