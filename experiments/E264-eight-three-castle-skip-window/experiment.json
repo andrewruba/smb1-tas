@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "E264",
   "title": "Measure the 8-3 timing budget for skipping the castle walk",
-  "status": "planned",
+  "status": "completed",
   "baseline_record": "R000",
   "created_at": "2026-11-28",
-  "summary": "Compare the verified no-Bill castle shortcut with 8-3’s measured three-firework ending and locate the missing contact geometry.",
+  "summary": "Archived FCEUX traces show a full 8-3 castle-walk skip could absorb the 65-update three-firework overhead at clock 243 through the 14514 grab window. The saved low-cache jump samples Y168 then Y164, missing the required Y165–167 overlap. Zero new trials or verified time gain.",
   "record_ids": []
 }

@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "branch_frame": 15749,
+  "end_frame": 15782,
+  "trials": [
+    {
+      "id": "running-departure",
+      "edits": [{"frame": 15750, "length": 33, "buttons": "R.....B."}]
+    }
+  ],
+  "milestones": [
+    {
+      "id": "eastward-carry",
+      "kind": "diagnostic",
+      "start_frame": 15750,
+      "end_frame": 15782,
+      "when": {"0x0013": 1, "0x001a": 40, "0x03a1": 1, "0x03a6": 4},
+      "previous": {"0x03a1": 0}
+    }
+  ],
+  "references": {},
+  "continuations": [],
+  "trace_windows": [{"start_frame": 15749, "end_frame": 15782}],
+  "limits": {"max_episodes": 2, "max_emulated_frames": 15848}
+}

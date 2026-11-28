@@ -1,0 +1,137 @@
+{
+  "definition_commit": "db4f30293bfaeb0300f59d286d89dc72cdbe06d7",
+  "parent_sha256": "a807c0fcbae3f392d49af968494f54281d9828295e6e4afd2d6e3ed0bf6d97dc",
+  "candidate_sha256": "35fdde2b53f26ac0447240dce1a9680d814e7d1701e311f6b9db2549bcb5e404",
+  "root_ram_sha256": "8e1587d2458f39c216d90671c47d0cc90db5e874aae236e5c76efa756888c775",
+  "controller_rows_changed": 33,
+  "native_counters": {
+    "episodes": 2,
+    "control_replays": 1,
+    "emulated_frames": 15848,
+    "comparison_frames": 33
+  },
+  "control_ram_frames": 34,
+  "pinned_ram_frames": 34,
+  "traces_sha256": {
+    "archive": "de45c370f6ba9cc716ac88c1984dfa83056e1d9f9f78cecb2853a14d29934302",
+    "native": "2d2d0a98aaaac95cfb3e52254c6d19e4af2439f30e0295a79a3ece1118332c7d",
+    "fceux": "0da1b37806f44700d042643b4ea81121cd66820d5eea73a8030fd65bbbb6615b"
+  },
+  "native_hashes": {
+    "movie": "a807c0fcbae3f392d49af968494f54281d9828295e6e4afd2d6e3ed0bf6d97dc",
+    "config": "2878f778283f2ba6b3b95ccd794f81e809b87e1c9febb571db8599e47d4e06b4",
+    "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+    "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+    "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+    "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+  },
+  "fceux_hashes": {
+    "movie": "35fdde2b53f26ac0447240dce1a9680d814e7d1701e311f6b9db2549bcb5e404",
+    "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+    "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+    "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+  },
+  "root": {
+    "frame": 15749,
+    "x": 1071.1875,
+    "delta_x": null,
+    "raw_speed": 0,
+    "carry": 1,
+    "platform_slot": 4,
+    "platform_x": 1074.0625,
+    "camera": 975,
+    "y": 176
+  },
+  "preceding": {
+    "frame": 15777,
+    "x": 1110.625,
+    "delta_x": 1.5,
+    "raw_speed": 24,
+    "carry": 0,
+    "platform_slot": 4,
+    "platform_x": 1092.875,
+    "camera": 1001,
+    "y": 176
+  },
+  "faster_than_running_cap": [
+    {
+      "frame": 15778,
+      "x": 1113.1875,
+      "delta_x": 2.5625,
+      "raw_speed": 25,
+      "carry": 1,
+      "platform_slot": 4,
+      "platform_x": 1093.75,
+      "camera": 1002,
+      "y": 176
+    },
+    {
+      "frame": 15779,
+      "x": 1115.8125,
+      "delta_x": 2.625,
+      "raw_speed": 26,
+      "carry": 1,
+      "platform_slot": 4,
+      "platform_x": 1094.625,
+      "camera": 1003,
+      "y": 176
+    },
+    {
+      "frame": 15780,
+      "x": 1118.5,
+      "delta_x": 2.6875,
+      "raw_speed": 27,
+      "carry": 1,
+      "platform_slot": 4,
+      "platform_x": 1095.5,
+      "camera": 1006,
+      "y": 176
+    },
+    {
+      "frame": 15781,
+      "x": 1121.25,
+      "delta_x": 2.75,
+      "raw_speed": 28,
+      "carry": 1,
+      "platform_slot": 4,
+      "platform_x": 1096.375,
+      "camera": 1009,
+      "y": 176
+    },
+    {
+      "frame": 15782,
+      "x": 1124.0625,
+      "delta_x": 2.8125,
+      "raw_speed": 29,
+      "carry": 1,
+      "platform_slot": 4,
+      "platform_x": 1097.25,
+      "camera": 1012,
+      "y": 176
+    }
+  ],
+  "control_endpoint": {
+    "frame": 15782,
+    "x": 1094.1875,
+    "delta_x": 1.0,
+    "raw_speed": 0,
+    "carry": 1,
+    "platform_slot": 4,
+    "platform_x": 1097.25,
+    "camera": 998,
+    "y": 176
+  },
+  "changed_endpoint": {
+    "frame": 15782,
+    "x": 1124.0625,
+    "delta_x": 2.8125,
+    "raw_speed": 29,
+    "carry": 1,
+    "platform_slot": 4,
+    "platform_x": 1097.25,
+    "camera": 1012,
+    "y": 176
+  }
+}

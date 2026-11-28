@@ -1,0 +1,196 @@
+{
+  "sha256": {
+    "local/experiments/E028/verify-clip243-001/trace.csv": "cfe78f66fedde396ead114d72bbf70c196f52a7d0a9a95f61c0b7d4577419466",
+    "local/experiments/E028/verify-clip243-001/hooks.csv": "9053da2c1212753b377bc184c4e87538731adae147e1d0ca3949c7e8d5c80e9b",
+    "local/experiments/E060/control197-001/trace.csv": "3fd68e27d7b8251b2b485c72f5fb906f627933b4437cb503acf77f73774032df",
+    "local/experiments/E060/control197-001/hooks.csv": "a5ad1c469c229aa3be161c96119bffc4bcc2a0ac7b4e4507bdc4283eef7a59b4",
+    "experiments/E054-route-prerequisite-audit/ending-clock/ending-gates.csv": "ef10030c0209d82b6fc0c151cc1874ba9a422613cbad24a2554c266b5a367133",
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164"
+  },
+  "observed": {
+    "e028_8_3": {
+      "first_engine_5": 14495,
+      "star2": 14643,
+      "star3": 14887,
+      "star4": 14984,
+      "star5": 15098,
+      "clock": 243,
+      "fireworks": 3,
+      "firework_frames": [
+        14919,
+        14951,
+        14983
+      ],
+      "ending_music_start": 14563,
+      "ending_music_clear": 14887,
+      "next_playable": 15265
+    },
+    "e060_1_1": {
+      "first_engine_5": 4401,
+      "star2": 4402,
+      "star3": 4628,
+      "star4": 4660,
+      "star5": 4776,
+      "clock": 225,
+      "fireworks": 255,
+      "firework_frames": [],
+      "ending_music_start": 4411,
+      "ending_music_clear": 4735,
+      "next_playable": 5319
+    },
+    "e060_flag_hook": {
+      "x": 3159.3125,
+      "y": 166,
+      "raw_x_speed": 24,
+      "cached_x_speed": 24,
+      "x_force": 60,
+      "raw_y_speed": -1,
+      "state": 1,
+      "moving_direction": 1,
+      "facing": 3,
+      "collision_bits": 255,
+      "engine": 8
+    },
+    "e028_player": {
+      "14492": {
+        "x": 3414.25,
+        "y": 176,
+        "raw_x_speed": 0,
+        "cached_x_speed": 1,
+        "x_force": 196,
+        "raw_y_speed": 0,
+        "state": 0,
+        "moving_direction": 1,
+        "facing": 1,
+        "collision_bits": 254,
+        "engine": 8
+      },
+      "14493": {
+        "x": 3414.1875,
+        "y": 172,
+        "raw_x_speed": -1,
+        "cached_x_speed": 1,
+        "x_force": 244,
+        "raw_y_speed": -4,
+        "state": 1,
+        "moving_direction": 2,
+        "facing": 1,
+        "collision_bits": 254,
+        "engine": 8
+      },
+      "14494": {
+        "x": 3414.125,
+        "y": 168,
+        "raw_x_speed": -1,
+        "cached_x_speed": 1,
+        "x_force": 244,
+        "raw_y_speed": -4,
+        "state": 1,
+        "moving_direction": 2,
+        "facing": 1,
+        "collision_bits": 254,
+        "engine": 8
+      },
+      "14495": {
+        "x": 3417.0625,
+        "y": 164,
+        "raw_x_speed": 0,
+        "cached_x_speed": 1,
+        "x_force": 0,
+        "raw_y_speed": -3,
+        "state": 3,
+        "moving_direction": 2,
+        "facing": 1,
+        "collision_bits": 255,
+        "engine": 5
+      },
+      "14496": {
+        "x": 3417.0625,
+        "y": 160,
+        "raw_x_speed": 0,
+        "cached_x_speed": 1,
+        "x_force": 0,
+        "raw_y_speed": 0,
+        "state": 3,
+        "moving_direction": 2,
+        "facing": 1,
+        "collision_bits": 255,
+        "engine": 5
+      }
+    },
+    "e028_tile_probes": [
+      {
+        "frame": 14494,
+        "hook": "side_check",
+        "x": 3414.125,
+        "y": 168,
+        "probe_x": 3427,
+        "probe_y": 192,
+        "metatile": "$61"
+      },
+      {
+        "frame": 14495,
+        "hook": "flag_contact",
+        "x": 3414.0625,
+        "y": 164,
+        "probe_x": 3427,
+        "probe_y": 188,
+        "metatile": "$25"
+      },
+      {
+        "frame": 14496,
+        "hook": "ground_land",
+        "x": 3417.0625,
+        "y": 164,
+        "probe_x": 3429,
+        "probe_y": 196,
+        "metatile": "$61"
+      }
+    ]
+  },
+  "source_requirements": {
+    "low_grab_heights": [
+      165,
+      166,
+      167
+    ],
+    "left_shaft_integer_x": [
+      3414,
+      3417
+    ],
+    "rightward_moving_direction_for_foot_impedance": 1,
+    "minimum_jump_cache_for_second_update_y166": 25
+  },
+  "timing_projection": {
+    "scope": "Conditional on next-update task 2, measured E028 task lengths, R000 interval phase and load duration, and music clear by expiry",
+    "earlier_star4_deadline": 14929,
+    "baseline_next_playable": 15223,
+    "observed_fireworks_overhead": 65,
+    "observed_clock_243_star2_to_star4": 341,
+    "at_e028_grab": {
+      "grab": 14495,
+      "star2": 14496,
+      "star4": 14837,
+      "star5": 14951,
+      "next_playable": 15118,
+      "frames_earlier_than_r000": 105
+    },
+    "last_clock_243_grab": {
+      "grab": 14514,
+      "star2": 14515,
+      "star4": 14856,
+      "star5": 14972,
+      "next_playable": 15139,
+      "frames_earlier_than_r000": 84
+    },
+    "fixed_clock_243_timing_only_cutoff": {
+      "grab": 14587,
+      "star2": 14588,
+      "star4": 14929,
+      "star5": 15035,
+      "next_playable": 15202,
+      "frames_earlier_than_r000": 21
+    }
+  }
+}
