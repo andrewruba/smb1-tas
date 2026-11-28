@@ -1,0 +1,48 @@
+# E194 · Reach the next 8-1 pipe after the delayed enemy bounces
+
+R000 begins 8-1 on 7933 and 8-2 on 10979, then finishes at 17,868
+displayed frames. E190's repaired earlier-warp route preserves the
+same playable 8-1 start and gets past the recovered Koopa stomp.
+Its [longer route](../E190-eight-one-late-koopa/candidates/longer-route.fm2)
+misses the fresh A on 8894 while bouncing off the later Goomba. It
+grounds at X2430/Y176 on 8909 and hits the pipe side on 8912.
+R000 reaches running Y112 support on 8911 at X2442.9375.
+
+## Starting state and hypothesis
+
+Use the exact E190 movie through 8829 at X2235/Y123, raw horizontal
+speed 39, facing left and moving right, with force 20. In the verified
+game, `JumpSwimSub` skips horizontal friction on neutral dry airtime.
+`X_Physics` doubles it with this opposite facing. A Right update in
+the air should restore speed 40 without changing the initial jump.
+The existing route stays at 39 through the two Goomba landings. It
+bounces on 8876 and 8892 and falls after the second bounce into the
+pipe approach. Changing the A release and restoring speed can move
+those contacts or let Mario land farther west and launch a fresh
+jump. Grounded takeoff and pipe support are measured in gameplay.
+
+## Bounded controller comparison
+
+Compare no acceleration input with one Right+B on 8830–8836 or
+8877. Keep a single A hold from the original 8829 edge and first
+release on 8837–8846. Omit the inherited 8894–8905 jump so the
+landing can be measured after the bounces. All other controls through
+8915 and the rest of the movie remain inherited. This is 90 distinct
+changed histories before playback, with the automatic parent and its
+restored control, at most 16,741 emulator updates.
+
+Observe actual running speed, Goomba contacts and the first live
+ground support after 8882, while west of the pipe face. A viable
+grounded state earns a separately defined jump or other crossing
+comparison. Replay selected new results from power-on in pinned
+FCEUX. An earlier playable 8-2 requires calibrated full finish and
+ending verification before any run-time claim.
+
+```sh
+python3 experiments/E194-eight-one-pipe-after-bounces/scout.py
+python3 scripts/try_inputs_v2.py \
+  --movie experiments/E190-eight-one-late-koopa/candidates/longer-route.fm2 \
+  --config local/experiments/E194/scout.json --out local/experiments/E194/scout-001
+```
+
+Keep raw runs and generated configs under ignored `local/experiments/E194/`.
