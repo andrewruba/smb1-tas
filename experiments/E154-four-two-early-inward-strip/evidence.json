@@ -1,0 +1,127 @@
+{
+  "entry": {
+    "changed": 864,
+    "restore_controls": 1,
+    "manifest_sha256": "7b3de2ced822a1a0d2c397fb10941dd87a55d7714fe81df90c72dd4248466961",
+    "milestones_by_frame": {
+      "first-inward": {
+        "6941": 24
+      },
+      "first-stop": {
+        "6938": 864
+      },
+      "last-hold": {
+        "6964": 228,
+        "6965": 108
+      },
+      "live-end": {
+        "6982": 864
+      },
+      "lower-ground": {
+        "6958": 288,
+        "6960": 288,
+        "6961": 288
+      }
+    },
+    "verification": {
+      "movie": "candidates/early-response.fm2",
+      "movie_sha256": "63cf7545f3f7c883341f72af71c2bf79614f0993b0f583013956e47aeef330e3",
+      "episode": "p0-h11-c6936-l6941-r6950",
+      "original_start_observations": [
+        6936,
+        6982
+      ],
+      "matching_full_ram_samples": 32,
+      "trace_sha256": "fedfbddd25ce4811b290fcc4e5268eedd57e5ecb669cfe60be38612f6e1b4e22",
+      "validation_sha256": "c1cf7b7bb2e52c76c4f16118e514a89d4448e326a37f3d86ea2e4303e708a04b",
+      "first_inward": {
+        "frame": 6941,
+        "x": 853,
+        "y": 118,
+        "camera": 741
+      },
+      "last_hold": {
+        "frame": 6964,
+        "x": 860.5625,
+        "camera": 741
+      }
+    }
+  },
+  "early": {
+    "changed": 648,
+    "restore_controls": 1,
+    "manifest_sha256": "c2b36f1157fdfd0ba8b7f007d252e74872168302d58e2d2db69fbd8f1ebe321e",
+    "milestones_by_frame": {
+      "first-inward": {
+        "6941": 108,
+        "6942": 108
+      },
+      "first-stop": {
+        "6938": 216,
+        "6940": 216
+      },
+      "last-hold": {
+        "6962": 25,
+        "6963": 191
+      },
+      "live-end": {
+        "6982": 648
+      },
+      "lower-ground": {
+        "6957": 216,
+        "6959": 216
+      }
+    },
+    "verification": {
+      "movie": "candidates/earlier-launch.fm2",
+      "movie_sha256": "45e5f016fcf73728ba3afa89a09d9ad23e22e489180fe3bfd7c76e37235b5493",
+      "episode": "p6923-h11-c6935-l6941-r6948",
+      "original_start_observations": [
+        6936,
+        6982
+      ],
+      "matching_full_ram_samples": 32,
+      "trace_sha256": "90b2d8acdeb5c88883cebafdac0aaaa0f6e50ed7ccc1407019cf6e5ba5923890",
+      "validation_sha256": "c46fa6e4a922dafbd22941f9623a5904841dcdef3ecfc768b4f1ba60c2fc7bda",
+      "last_inward": {
+        "frame": 6948,
+        "x": 864.9375,
+        "y": 134,
+        "camera": 746
+      },
+      "last_hold": {
+        "frame": 6963,
+        "x": 876.6875,
+        "camera": 746
+      },
+      "end": {
+        "frame": 6982,
+        "x": 916.625,
+        "y": 178,
+        "camera": 786,
+        "raw_speed": 40
+      }
+    }
+  },
+  "flat_floor": {
+    "matching_pinned_updates": 10,
+    "distinct_floor_starts": 60,
+    "transitions": 352384,
+    "last_hold_states": 17970,
+    "qualifying": 0,
+    "best": {
+      "batch": "early",
+      "episode": "p6923-h11-c6925-l6941-r6948",
+      "frame": 6963,
+      "x": 876.6875,
+      "camera": 746,
+      "speed": 24,
+      "pads": [
+        "RL......",
+        "RL......",
+        "RL......",
+        "R......."
+      ]
+    }
+  }
+}

@@ -92,3 +92,33 @@ continuation gates from the first batch.
 ```sh
 python3 experiments/E154-four-two-early-inward-strip/entry.py --launch 6924
 ```
+
+The 648 earlier-launch histories complete with 216 inward
+responses. The [selected launch](candidates/earlier-launch.fm2)
+stops on 6940 and makes six eastward foot corrections followed
+by two side corrections. It reaches X864.9375/Y134 on 6948.
+That is one update earlier and 1/8 pixel farther east than
+E151's last correction, with the camera one pixel farther
+east as well. At the last held update, 6963, its position is
+X876.6875 with camera 746. The required X is 878 at this
+camera. It reaches X916.625 at raw speed 40 on 6982 with
+130 integer pixels of separation. No continuation qualifies.
+
+The flat-floor model matches ten original-start FCEUX
+updates and checks all directional and B combinations,
+including the grounded Up and Down filter choices, until the
+camera resumes. It explores 352,384 transitions from 60
+distinct measured lower-floor starts. The best modeled
+hold ties X876.6875 with camera 746. This screen covers
+ordinary grounded movement without a new contact or jump.
+
+Pinned FCEUX 2.8.0 matches all 32 shared full game RAM
+observations for each selected movie. Across the two
+batches and the model no route earns a source-pipe trial.
+The experiment establishes a different approach and earlier
+side response. No earlier 8-1 split or displayed finish was
+measured. [Compact evidence](evidence.json) · [Results](results.csv)
+
+```sh
+python3 experiments/E154-four-two-early-inward-strip/floor.py
+```
