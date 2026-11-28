@@ -57,7 +57,7 @@ native advances including restoration and prefix playback.
 
 Replay up to twelve direct-contact representatives from the
 scout or contact batches. A grab through 1287, a distinct direct
-height through 1289, or a Y164 rightward grab at 1288 with at
+height through 1289, or a Y164 rightward grab through 1289 with at
 least 11/16 pixel of X fraction qualifies. Measure castle task
 2, six-interval timer write and actual playable 1-2 through
 2520. The timer/section batch has a separate 23,128-advance
@@ -75,3 +75,38 @@ python3 experiments/E164-one-one-early-stair-descent/scout.py timing
 
 Bulk traces, generated configurations and unselected FM2s stay
 under ignored `local/experiments/E164/`.
+
+## Verified outcome
+
+The two scout batches completed 1,242 changed histories. The
+[earlier stair route](candidates/early-stair-floor.fm2) skips the
+Y64 landing and reaches Y48 support at X2996.5625 on 1217, 14
+updates before R000. It is still running at raw 40 when it lands
+on the final floor at X3151.5625 on 1279. This is five updates
+before E116's near-base floor, but the old contact inputs stop
+it at X3154.4375 on 1284. It does not reach the direct flag grab.
+Pinned FCEUX matches the full game RAM at all three scout
+milestones from the original start.
+
+The six contact batches completed 2,301 changed histories and
+three explicit comparisons. There were 159,442 native advances
+and eight automatic restoration checks across both passes.
+All 64 direct grabs from changed histories occur at Y164 on
+1288. Eight retain rightward moving direction and 7/16 pixel
+of X fraction. The [selected forward grab](candidates/forward-grab-tie.fm2)
+matches E047's X3266.75 on 1413, still a quarter pixel short
+of the earlier castle collision. Pinned FCEUX reproduces its
+full native grab state, castle task 2 on 1414, and timer write
+on 1817. The inherited ending reaches playable 1-2 on 2486
+and the displayed axe on 17,868. A separate changed scout
+movie also ties both times in pinned FCEUX. The endpoint
+images for both match the calibrated baseline.
+
+No changed grab qualified for the dedicated timing batch.
+The earlier stair support is controller-reachable, but the
+tested descent and contact inputs still miss the earlier
+1-1 boundary. [Compact evidence](evidence.json)
+
+```sh
+python3 experiments/E164-one-one-early-stair-descent/catalog.py
+```

@@ -79,3 +79,66 @@ python3 experiments/E165-eight-four-raised-pipe-approach/scout.py reverse
 The bounded harness runs only controller playback and read-only
 observations. Generated configs, exhaustive traces, and unselected
 movies stay under ignored `local/experiments/E165/`.
+
+## Verified results
+
+All 1,280 changed histories accept the 16164 jump. Both original
+movie restoration controls pass. There are 470 changed histories
+with recorded Y64 support by 16183, including 136 first supports
+on 16177. None of the histories latches the pipe through 16185 or
+reaches playable fish-room control through 16420.
+
+The [reverse footing](candidates/reverse-footing.fm2) gives the
+strongest Down state. It accepts the jump at X2419/Y107. Airborne
+Left on 16165–16166 moves it west to X2418.6875 and avoids another
+right side stop. On 16172 it has recovered to X2418.9375/Y72 at
+raw speed 4. It first lands on 16183 with Right+Down still effective
+at X2428.375/Y64 and raw speed 22, **7.625 pixels short** of the
+entrance. The [forward footing](candidates/forward-footing.fm2)
+takes an extra westward correction, lands on top on 16177 and
+reaches X2425.125 with effective Down on 16183.
+
+Pinned FCEUX 2.8.0 verifies both Y112 starting states, both
+jumps and the closest Down states from the original start. All
+44 overlapping full game RAM observations agree with native
+playback. The two Left inputs change the way Mario clears the
+side, but the lower launch remains behind the 16183 mouth gate
+in these tested schedules. No full-run timing is claimed.
+[Compact evidence](evidence.json) includes the replay hashes and
+checkpoints for both footholds.
+
+```sh
+for seed in forward reverse; do
+  QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+    python3 experiments/E105-eight-four-nearer-fish/verify.py \
+    --movie "experiments/E165-eight-four-raised-pipe-approach/candidates/$seed-footing.fm2" \
+    --out "local/experiments/E165/fceux-$seed-001" --start 16163 --end 16185
+done
+python3 experiments/E165-eight-four-raised-pipe-approach/catalog.py
+```
+
+## Delayed Y96 support check
+
+The [E102 delayed wall landing](../E102-eight-four-delayed-wall-landing/README.md#results)
+first grounds on 16164 and reaches X2433.8125 on 16183 in pinned
+FCEUX. To assess a different continuation without replaying more
+histories, `late_bound.py` reads the exact E081, E102 and E109 Y96
+supports from 16164–16169. It runs the E155 movement arithmetic from
+those states, plus one ordinary grounded wait where it retains
+16164 support. The model tries fresh A holds of one through six
+updates, independent air directions, grounded direction and B
+choices, and the same Down alternatives as E155. It matches 1,016
+archived support updates in addition to E155's 80 pinned checks.
+
+Across 337 distinct roots and 289,999 source-model transitions,
+the strongest modeled Down reaches X2434.0625 on 16183, **1.9375
+pixels short**. No selected launch from 16165 or later reaches even
+X2433 at the deadline. No controller continuation was added for
+these modeled poses. Other contact geometry or an earlier room
+arrival lies outside this delayed-support calculation. The
+[arithmetic evidence](late-evidence.json) is separate from the
+two pinned controller replays above.
+
+```sh
+python3 experiments/E165-eight-four-raised-pipe-approach/late_bound.py
+```

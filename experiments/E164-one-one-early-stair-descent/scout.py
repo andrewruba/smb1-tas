@@ -163,7 +163,7 @@ def timing_seeds(batches):
             if label != "direct-flag" or movie.stem == "baseline" or frame > 1289:
                 continue
             y, moving, fraction = ram[0xce], ram[0x45], ram[0x400]
-            if frame <= 1287 or y != 164 or (frame == 1288 and moving == 1 and fraction >= 176):
+            if frame <= 1287 or y != 164 or (moving == 1 and fraction >= 176):
                 key = (frame, y, bytes(ram[address] for address in addresses))
                 distinct.setdefault(key, (frame, -fraction, movie, checksum))
     return sorted(distinct.values())[:12]

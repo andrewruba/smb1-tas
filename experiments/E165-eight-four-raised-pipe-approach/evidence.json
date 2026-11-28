@@ -1,0 +1,263 @@
+{
+  "forward": {
+    "changed": 640,
+    "native_counters": {
+      "episodes": 641,
+      "control_replays": 1,
+      "emulated_frames": 181157,
+      "comparison_frames": 257
+    },
+    "config_sha256": "3e66b0a684d137743ea0e24fdb28349ec46a822459f6e6c11e994bc3de9e887b",
+    "trace_sha256": "b95374c85a9444238fa72c89f1f2002e5ceeb599a8455faea7d9416414d044fa",
+    "baseline": {},
+    "milestones": {
+      "pipe-top": {
+        "16181": 74,
+        "16183": 64,
+        "16177": 72,
+        "16179": 12,
+        "16178": 8,
+        "16180": 2
+      },
+      "pipe-entry": {},
+      "fish-room": {}
+    },
+    "earliest_qualifiers": [],
+    "accepted_jumps": 640,
+    "closest_episode": "right-coast-r-h7-d",
+    "closest_movie_sha256": "9662936792b23f8bb5bbbd9aafd5530d021a4c48e5b9015af4f6419f1309304d",
+    "closest_on_deadline": {
+      "frame": 16183,
+      "x": 2425.125,
+      "y": 64,
+      "speed": 12,
+      "vertical_speed": 0,
+      "cache": 12,
+      "force": 148,
+      "facing": 1,
+      "state": 0,
+      "collision": 255,
+      "side_timer": 0,
+      "engine": 8,
+      "effective_down": true
+    },
+    "fceux": {
+      "trace_sha256": "f62e3091fe8d3934e2b39237d81af1c927a8f0b0868d72a96a52138e2197e9c0",
+      "settings": {
+        "movie": "9662936792b23f8bb5bbbd9aafd5530d021a4c48e5b9015af4f6419f1309304d",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+        "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+      },
+      "matching_ram_updates": 22,
+      "observations": [
+        {
+          "frame": 16163,
+          "x": 2420.0625,
+          "y": 112,
+          "speed": 0,
+          "vertical_speed": 0,
+          "cache": 40,
+          "force": 152,
+          "facing": 1,
+          "state": 0,
+          "collision": 254,
+          "side_timer": 16,
+          "engine": 8,
+          "effective_down": false
+        },
+        {
+          "frame": 16164,
+          "x": 2419.0625,
+          "y": 107,
+          "speed": 0,
+          "vertical_speed": -5,
+          "cache": 0,
+          "force": 152,
+          "facing": 1,
+          "state": 1,
+          "collision": 254,
+          "side_timer": 16,
+          "engine": 8,
+          "effective_down": false
+        },
+        {
+          "frame": 16182,
+          "x": 2424.375,
+          "y": 64,
+          "speed": 13,
+          "vertical_speed": 0,
+          "cache": 13,
+          "force": 44,
+          "facing": 1,
+          "state": 0,
+          "collision": 255,
+          "side_timer": 0,
+          "engine": 8,
+          "effective_down": false
+        },
+        {
+          "frame": 16183,
+          "x": 2425.125,
+          "y": 64,
+          "speed": 12,
+          "vertical_speed": 0,
+          "cache": 12,
+          "force": 148,
+          "facing": 1,
+          "state": 0,
+          "collision": 255,
+          "side_timer": 0,
+          "engine": 8,
+          "effective_down": true
+        },
+        {
+          "frame": 16184,
+          "x": 2425.8125,
+          "y": 64,
+          "speed": 11,
+          "vertical_speed": 0,
+          "cache": 11,
+          "force": 252,
+          "facing": 1,
+          "state": 0,
+          "collision": 255,
+          "side_timer": 0,
+          "engine": 8,
+          "effective_down": true
+        }
+      ]
+    }
+  },
+  "reverse": {
+    "changed": 640,
+    "native_counters": {
+      "episodes": 641,
+      "control_replays": 1,
+      "emulated_frames": 181157,
+      "comparison_frames": 257
+    },
+    "config_sha256": "3e66b0a684d137743ea0e24fdb28349ec46a822459f6e6c11e994bc3de9e887b",
+    "trace_sha256": "cbec2bf8f4f243aad94d1be1149e1e95380e0226d9fb8470d06dc0ae26d61e58",
+    "baseline": {},
+    "milestones": {
+      "pipe-top": {
+        "16177": 64,
+        "16181": 64,
+        "16183": 64,
+        "16179": 18,
+        "16178": 28
+      },
+      "pipe-entry": {},
+      "fish-room": {}
+    },
+    "earliest_qualifiers": [],
+    "accepted_jumps": 640,
+    "closest_episode": "donor-n-h9-rbd",
+    "closest_movie_sha256": "871c593ed397f0b8f6ee53b0419ed5980edf3070305b9aa00872c90f1334b77b",
+    "closest_on_deadline": {
+      "frame": 16183,
+      "x": 2428.375,
+      "y": 64,
+      "speed": 22,
+      "vertical_speed": 0,
+      "cache": 22,
+      "force": 80,
+      "facing": 2,
+      "state": 0,
+      "collision": 255,
+      "side_timer": 0,
+      "engine": 8,
+      "effective_down": true
+    },
+    "fceux": {
+      "trace_sha256": "34691850c1ce0d2c86df724b05457f7960c4fed3c07b912ba23692602017145d",
+      "settings": {
+        "movie": "871c593ed397f0b8f6ee53b0419ed5980edf3070305b9aa00872c90f1334b77b",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+        "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+      },
+      "matching_ram_updates": 22,
+      "observations": [
+        {
+          "frame": 16163,
+          "x": 2420.0,
+          "y": 112,
+          "speed": 0,
+          "vertical_speed": 0,
+          "cache": 40,
+          "force": 136,
+          "facing": 2,
+          "state": 0,
+          "collision": 254,
+          "side_timer": 16,
+          "engine": 8,
+          "effective_down": false
+        },
+        {
+          "frame": 16164,
+          "x": 2419.0,
+          "y": 107,
+          "speed": 0,
+          "vertical_speed": -5,
+          "cache": 40,
+          "force": 136,
+          "facing": 2,
+          "state": 1,
+          "collision": 254,
+          "side_timer": 16,
+          "engine": 8,
+          "effective_down": false
+        },
+        {
+          "frame": 16182,
+          "x": 2427.0,
+          "y": 62,
+          "speed": 20,
+          "vertical_speed": 2,
+          "cache": 20,
+          "force": 176,
+          "facing": 2,
+          "state": 1,
+          "collision": 255,
+          "side_timer": 0,
+          "engine": 8,
+          "effective_down": false
+        },
+        {
+          "frame": 16183,
+          "x": 2428.375,
+          "y": 64,
+          "speed": 22,
+          "vertical_speed": 0,
+          "cache": 22,
+          "force": 80,
+          "facing": 2,
+          "state": 0,
+          "collision": 255,
+          "side_timer": 0,
+          "engine": 8,
+          "effective_down": true
+        },
+        {
+          "frame": 16184,
+          "x": 2429.625,
+          "y": 64,
+          "speed": 20,
+          "vertical_speed": 0,
+          "cache": 20,
+          "force": 176,
+          "facing": 2,
+          "state": 0,
+          "collision": 255,
+          "side_timer": 0,
+          "engine": 8,
+          "effective_down": true
+        }
+      ]
+    }
+  }
+}

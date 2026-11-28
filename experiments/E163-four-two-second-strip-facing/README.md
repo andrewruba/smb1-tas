@@ -89,3 +89,43 @@ Score the last held update and the live 6982 position.
 ```sh
 python3 experiments/E163-four-two-second-strip-facing/scout.py --recover-deep
 ```
+
+## Verified result
+
+All 720 scouts and 600 recoveries completed with one
+restoration check per batch. Two recoveries reached 132
+integer pixels of separation. In the [stronger held-camera
+movie](candidates/both-facing-hold.fm2), Left+B on 6951
+starts nine consecutive eastward corrections through 6959,
+with camera 744 throughout. Mario reaches X876.375 at
+raw 22 on 6974 while the hold still has one update left.
+He retains separation 132 at X889.4375 on 6982.
+
+The [earlier restart](candidates/earlier-restart.fm2)
+begins from the 6949 stop and reaches the strongest X on
+6982, X894.5625 at raw 34 with separation 130. Even a
+generous acceleration allowance from all 600 measured
+lower-floor states reaches at most X899.0625 at 6982,
+12.5625 pixels short of the ordinary X911.625 continuation
+cutoff. The late short-cache arc can build the required
+offset. Its measured restart timing leaves too little
+forward position for the earlier source-pipe route.
+
+Pinned FCEUX 2.8.0 confirms both movies from power-on
+through 6982 with 67 matching full game RAM snapshots.
+No candidate qualified for the gap and source-pipe
+continuation. No earlier playable 8-1 or displayed finish
+was measured. An earlier deep stop could test the same
+offset with time to carry it forward. [Compact evidence](evidence.json)
+
+```sh
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E163-four-two-second-strip-facing/candidates/both-facing-hold.fm2 \
+  --out local/experiments/E163/fceux-hold-001 --start 6950 --end 6982
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E163-four-two-second-strip-facing/candidates/earlier-restart.fm2 \
+  --out local/experiments/E163/fceux-restart-001 --start 6949 --end 6982
+python3 experiments/E163-four-two-second-strip-facing/catalog.py
+```
