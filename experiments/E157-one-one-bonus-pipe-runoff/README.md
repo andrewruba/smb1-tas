@@ -56,7 +56,7 @@ python3 experiments/E157-one-one-bonus-pipe-runoff/runoff.py
 ## Grounded departure
 
 The first batch completes 741 distinct changed movies and
-the restoration comparison. The best new hop reaches
+the restoration comparison. The best new [hop](candidates/short-hop.fm2) reaches
 X2668.5625 on 1086, 1/16 pixel ahead of R000. The E090
 comparison reaches X2669.0625 on the same frame. Its 9/16
 pixel surface lead precedes the later stair preparation.
@@ -82,7 +82,7 @@ python3 experiments/E157-one-one-bonus-pipe-runoff/runoff.py --ground
 ```
 
 The grounded batch completes 780 distinct changed histories.
-Its fastest route reaches X2664.3125/Y154 on 1086 with raw
+Its [fastest route](candidates/grounded-runoff.fm2) reaches X2664.3125/Y154 on 1086 with raw
 40. It is 4.1875 pixels behind R000 and remains airborne.
 It supplies a different drop but can no longer gain position
 through ordinary capped motion from that point.
@@ -106,4 +106,30 @@ would earn a native replay before the flag experiment.
 
 ```sh
 python3 experiments/E157-one-one-bonus-pipe-runoff/lip.py
+```
+
+The model matches 68 saved updates and completes 2,024
+transitions. The best full-speed floor pose ties E090's
+X2669.0625. Its lead supplies only 9/16 pixel at frame
+1086, compared with the projected 17/16-pixel requirement.
+The first-hop comparison therefore earns no new flag-base
+continuation. The model starts on 1069 and does not bound
+other first jumps before that frame.
+
+Pinned FCEUX 2.8.0 confirms both selected movies from
+power-on, with all 41 overlapping full game RAM samples
+matching in each. No earlier flag or 1-2 transition was
+measured. [Evidence](evidence.json) · [Results](results.csv)
+
+```sh
+cp experiments/E157-one-one-bonus-pipe-runoff/candidates/short-hop.fm2 local/experiments/E157/hop.fm2
+cp experiments/E157-one-one-bonus-pipe-runoff/candidates/grounded-runoff.fm2 local/experiments/E157/ground.fm2
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie local/experiments/E157/hop.fm2 --out local/experiments/E157/verify-hop-repeat \
+  --start 1048 --end 1088
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie local/experiments/E157/ground.fm2 --out local/experiments/E157/verify-ground-repeat \
+  --start 1048 --end 1100
 ```
