@@ -190,7 +190,7 @@ at raw 36 on 6979, 2.5625 pixels ahead of the original contact
 with the same 131 pixels of camera separation. Even immediate
 cap through 7152 projects X1335.0625, 1.5625 below the position
 required by the ordinary pipe approach. The [shelf evidence](shelf-evidence.json)
-checks all four selected original-start FCEUX replays and their
+checks the selected original-start FCEUX replays and their
 overlap with the corresponding native outputs. In these movies,
 the observation horizon ends before the inherited inputs matter.
 
@@ -205,7 +205,9 @@ reaches X1072.25/Y176 on 7045 at raw 40, camera 941 and
 integer separation 131. That is 3.125 pixels ahead of the
 ordinary cap projection needed from this checkpoint. The
 lift screen had 567 changed histories, 531 of which met the
-position threshold. None also reached 132 pixels of separation.
+position threshold, including 469 grounded on the far floor.
+None also reached 132 pixels of separation. Pinned original-start
+FCEUX matches the selected native lift path through 7045.
 
 The upper shelf itself permits a left-facing setup before
 the drop. Left+B on 6903–6905, B alone on 6906, then Right+B
@@ -237,3 +239,24 @@ for launch in 6924 6925; do
   python3 experiments/E128-four-two-clip-steering/early_edge.py "$launch"
 done
 ```
+
+The earlier contact tests completed all 680 changed histories
+and both restored controls. The 6924 launch reached X900.125
+on 6978 at raw speed 38 with 126 pixels of separation. The
+closest 6940 stop permits six inward foot moves. Mario is
+still X861.875 when the lowest foot contact ends. The subsequent
+left side probe is one pixel west of the strip, so it cannot
+continue the inward correction. The tested 6925 setups reached
+at most 122 pixels of separation. The earlier facing setup
+therefore has a different contact, but trails the lift movie's
+camera separation. The stock 6925 contact approaches that kept
+the side probe alive still fell at least a quarter pixel short
+of an additional camera pixel before the timer ended.
+
+The separated upper path was tested independently. There were
+1,440 approaches to the first floating brick pair and 1,144
+continuations to the second strip. The strongest upper path
+reaches X927/Y123 on 6982 at raw 40 with 121 integer pixels of
+camera separation. The largest second-strip offset at that
+checkpoint is 131 at X885.8125 and raw 34. The tested upper
+paths supplied no state with both adequate position and separation.
