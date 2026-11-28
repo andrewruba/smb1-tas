@@ -50,13 +50,13 @@ def config(trials, events, first_trace, end):
                             max_emulated_frames=BRANCH + (len(trials) + 2) * (end - BRANCH)))
 
 
-def run_batch(name, job):
-    path = OUT / f"{name}.json"
+def run_batch(name, job, output=OUT):
+    path = output / f"{name}.json"
     with path.open("x") as stream:
         json.dump(job, stream, indent=2)
         stream.write("\n")
     subprocess.run([sys.executable, "scripts/try_inputs_v2.py", "--movie", str(PARENT),
-                    "--config", str(path), "--out", str(OUT / f"{name}-001"), "--timeout", "240"],
+                    "--config", str(path), "--out", str(output / f"{name}-001"), "--timeout", "240"],
                    cwd=ROOT, check=True)
 
 
@@ -73,7 +73,7 @@ def anchors(prefixes):
                 yield row["episode_id"], bytes.fromhex(row["ram_hex"])
 
 
-def prepare(name, ram, prep):
+def prepare(name, ram, prep, floor_offsets=(22, 24, 22)):
     x, movement, camera = x_ticks(ram), ram_state(ram), camera_x(ram)
     assert ram[0x785] == ram[0x723] == 0 and ram[0x00D] < 128
     for raw in prep:
@@ -82,11 +82,12 @@ def prepare(name, ram, prep):
         camera = scroll(camera, x, after)
         x = after
     jump = START + len(prep) + 1
-    floor = jump + (24 if 16 <= movement[2] < 25 else 22)
+    speed_band = int(movement[2] >= 16) + int(movement[2] >= 25)
+    floor = jump + floor_offsets[speed_band]
     return (jump, floor), (x, movement), (min(CAMERA, camera), name, bytes(prep))
 
 
-def screen_group(jump, floor, active):
+def screen_group(jump, floor, active, hold=2):
     transitions, counts = 0, []
     for frame in range(jump, END + 1):
         options = AIR if frame <= floor else GROUND
@@ -104,7 +105,7 @@ def screen_group(jump, floor, active):
                 key = pos, after
                 stored = next_states.get(key)
                 if stored is None or stored[0] < new_camera:
-                    button = raw | (128 if frame < jump + 2 else 0)
+                    button = raw | (128 if frame < jump + hold else 0)
                     next_states[key] = new_camera, root, pads + bytes((button,))
         assert len(next_states) <= 1_000_000 and transitions <= 30_000_000, (jump, floor, frame)
         counts.append(len(next_states))
@@ -123,21 +124,21 @@ def screen_group(jump, floor, active):
                 qualifying=sum(bound <= MOUTH for bound, *_ in loaded), leaders=list(leaders.values()))
 
 
-def screen(prefixes):
+def screen(prefixes, output=OUT, hold=2, floor_offsets=(22, 24, 22)):
     _, control_hash = control()
     rows = list(anchors(prefixes))
     groups = {}
     for (name, ram), prep in product(rows, PREPARATIONS):
-        stages, key, state = prepare(name, ram, prep)
+        stages, key, state = prepare(name, ram, prep, floor_offsets)
         group = groups.setdefault(stages, {})
         if key not in group or group[key][0] < state[0]:
             group[key] = state
     arms = []
     for (jump, floor), group in sorted(groups.items()):
-        arm = screen_group(jump, floor, group)
+        arm = screen_group(jump, floor, group, hold)
         arms.append(arm)
         print({key: val for key, val in arm.items() if key != "leaders"}, flush=True)
-    with (OUT / "turn-model.json").open("x") as stream:
+    with (output / "turn-model.json").open("x") as stream:
         json.dump(dict(control_trace_sha256=control_hash, anchor_count=len(rows), arms=arms), stream, indent=2)
         stream.write("\n")
 
