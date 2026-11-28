@@ -34,7 +34,8 @@ walking jump instead samples Y168. The pole still needs
 integer X3590–3593 at the side sample. If the direct grab
 occurs at Y165–167 with rightward moving direction, the
 next automatic foot check can take the impedance path and
-set the castle-task collision bit early. E043 bounds the
+clear the right-collision bit, starting the castle task early.
+E043 bounds the
 distinct high-grab screen-edge route and has no measured
 controller attempt at this low contact.
 
@@ -65,4 +66,42 @@ earlier, a calibrated full-run replay.
 ```sh
 python3 experiments/E199-four-one-late-brick-flag/scout.py --check
 python3 experiments/E199-four-one-late-brick-flag/scout.py
+```
+
+## Follow the measured brick landings
+
+The first native batch completes all 312 changed histories and
+the direct and restored comparisons. Twenty-three changes land
+at Y112 on the brick with raw and cached speed 40. The earliest
+support occurs on 5386 at X3510.5. A later landing at X3532.9375
+on 5395 reaches the flag base at X3586.9375/Y176 on 5417 with
+raw speed zero and cached speed 40. The preserved cache makes
+the running-height jump available despite the stop. Its position
+is 3.0625 pixels short of the first valid shaft sample before
+the new jump. No changed scout reaches engine 5.
+
+Take one observed full-speed support per frame, preferring the
+furthest X. Use the earliest four and latest four distinct
+support frames. Starting after each measured support, compare
+a run-off and fresh A from one to eight updates later held for
+one, two, four or seven updates. Use Right+B through 5426, with
+the option to replace the first update after support with Left
+or B alone if that does not replace the jump. Finish on 5440.
+Keep the first near-base floor and its running cache, and the
+first flag grab from either engine. This is at most 99 policies
+per root before deduplication and 79,952 advances across
+eight roots, including the direct and restored controls.
+
+From the measured X3586.9375 stop on 5417, also try A on 5418
+with every pair of horizontal masks on 5418–5419, holding A one,
+two or three updates. Put Right+B on the remaining updates
+through 5426. These 48 policies directly test the running-height
+launch from the cached stop. Record Y and X over the first two
+updates, and any genuine grab through 5440. This batch is limited
+to 6,567 advances including controls. Independently verify the
+early brick, cached stop, and any new competitive flag contact.
+
+```sh
+python3 experiments/E199-four-one-late-brick-flag/follow.py --check
+python3 experiments/E199-four-one-late-brick-flag/follow.py
 ```
