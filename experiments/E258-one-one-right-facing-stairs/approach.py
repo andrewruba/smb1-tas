@@ -16,14 +16,16 @@ MIN_X16 = 50376
 UPDATES = air.END - air.START
 
 
-def running_right(pose):
+def running_right(pose, min_speed=40):
     motion = pose.movement
-    return (motion.speed, motion.cache, motion.facing, motion.moving, motion.collision) == (40, 40, 1, 1, 255)
+    return (min_speed <= motion.speed == motion.cache <= 40
+            and (motion.facing, motion.moving, motion.collision) == (1, 1, 255))
 
 
-def enumerate_approaches(first, last):
-    """Verify the measured poses, then return unique cap-restored approaches."""
+def enumerate_approaches(first, last, *, height=HEIGHT, min_x16=MIN_X16, min_speed=40):
+    """Verify straight terminal-flight controls and retain unique rightward approaches."""
     assert len(first) == PHASES and first.keys() == last.keys()
+    assert 0 <= min_x16 <= air.END_X16 and 0 <= min_speed <= 40
     columns = air.loaded_columns()
     sampled, start_phases = set(), set()
     frontier, inherited = {}, {}
@@ -35,8 +37,8 @@ def enumerate_approaches(first, last):
         assert start_ram[0x0E] == finish_ram[0x0E] == 8
         start, finish = air.physics.pose(start_ram), air.physics.pose(finish_ram)
         assert running_right(start) and running_right(finish)
-        assert (start.movement.x16, start.y) == (air.FIRST_X16, HEIGHT - 4 * UPDATES)
-        assert (finish.movement.x16, finish.y) == (air.END_X16, HEIGHT)
+        assert (start.movement.x16, start.y) == (air.FIRST_X16, height - 4 * UPDATES)
+        assert (finish.movement.x16, finish.y) == (air.END_X16, height)
 
         start_phases.add(start.movement.force)
         frontier[start] = episode, ()
@@ -67,16 +69,16 @@ def enumerate_approaches(first, last):
     leaders, by_loss = [], Counter()
     for pose, candidate in frontier.items():
         x16 = pose.movement.x16
-        if not (MIN_X16 <= x16 <= air.END_X16 and running_right(pose)):
+        if not (min_x16 <= x16 <= air.END_X16 and running_right(pose, min_speed)):
             continue
         episode, directions = inherited.get(pose, candidate)
-        assert pose.y == HEIGHT and len(directions) == UPDATES
+        assert pose.y == height and len(directions) == UPDATES
         leaders.append(dict(episode=episode, directions=list(directions), pose=pose))
         by_loss[air.END_X16 - x16] += 1
 
     leaders.sort(key=lambda row: (-row["pose"].movement.x16, row["pose"].movement.force,
                                   row["episode"], row["directions"]))
-    return {HEIGHT: leaders}, dict(
+    return {height: leaders}, dict(
         inherited_matches=len(inherited), initial_poses=len(first),
         eligible_poses=len(leaders), novel_poses=len(leaders) - len(inherited),
         checked_player_coordinates=len(sampled),
