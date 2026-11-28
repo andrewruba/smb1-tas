@@ -57,3 +57,20 @@ and camera separation. A candidate passing the position
 and separation gate earns a separate transfer attempt and
 a pinned original-start replay. Bulk output goes under
 ignored `local/experiments/E137/`.
+
+### One earlier standalone witness
+
+Add one fixed 6770 launch to the screen. Omit Right on
+6753–6754 and 6763–6766 in the phase-3 movie, retaining A
+and B. The source recurrence keeps raw 40 and predicts
+force 228 on 6768. Use Left+B on 6769, then Right+B+A
+on 6770–6780, Right+B on 6781–6784, B on 6785–6786,
+Left+B on 6787–6788, and B on 6789–6793. Use both
+directions with B on 6794 and A+B on 6795, then copy
+the wider route three updates earlier. The projected
+critical side sample is at integer X478 on 6793.
+It needs the preceding subpixel setup to attach.
+
+The common branch moves to 6752. With this single extra
+history and the same two controls, the total ceiling is
+65,993 native advances through 6843.
