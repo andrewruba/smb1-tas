@@ -67,3 +67,41 @@ Read the actual latch, destination and playable-water event through
 power-on in pinned FCEUX. For an earlier water arrival, retime the
 suffix and check the displayed axe and later ending against E001.
 Keep full trial artifacts in ignored `local/experiments/E250/`.
+
+```sh
+export QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy
+python3 -B experiments/E250-eight-four-archived-turn-roots/archived_turn.py anchors
+python3 -B experiments/E250-eight-four-archived-turn-roots/archived_turn.py screen
+python3 -B experiments/E250-eight-four-archived-turn-roots/archived_turn.py replay
+python3 -B experiments/E250-eight-four-archived-turn-roots/archived_turn.py pin
+python3 -B experiments/E250-eight-four-archived-turn-roots/archived_turn.py report \
+  | diff -u experiments/E250-eight-four-archived-turn-roots/evidence.json -
+```
+
+## Verified results
+
+Pinned FCEUX reproduced both archived ground states from power-on. The
+initial six groups stop at 19,140 modeled advances with no loaded floor
+at or west of X3452 on 16530. The ten expanded groups complete 1,394,774
+advances and compare 41,821 loaded-floor states across the groups. None
+qualifies for the shifted return, and none of the 22 selected distinct
+floor states passes the relaxed travel bound for independent return steering.
+
+All 31 changed native histories match the predicted position at the
+landing and return checkpoints. The earliest tested water selection is
+16509. None reaches the pipe-entry event by 16561 or starts playable
+water by 16725. Pinned FCEUX matches all 2,048 RAM bytes on all 24 sampled
+updates for each selected movie.
+
+| Archived root | Best floor on 16530 | Raw speed on 16530 | Position with Down on 16548 |
+| --- | ---: | ---: | --- |
+| [E066](candidates/e066-closest.fm2) | 3452.375 | −20 | X3425.875/Y89 |
+| [E185](candidates/e185-closest.fm2) | 3452.75 | −19 | X3426.3125/Y89 |
+
+E247 reached X3450.25 with raw speed −22 on the same frame and also
+selected water on 16509. The archived approaches select water six
+frames before R000, while their strongest returning floors are farther
+east and slower to the left than E247's.
+The result covers these two exact grounded starts and the listed jump
+classes. No earlier water arrival, full-run replay, or promotion followed.
+[Compact evidence](evidence.json) · [Result rows](results.csv)
