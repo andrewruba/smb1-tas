@@ -46,3 +46,15 @@ A measured support that can reach the pace gate earns an independent
 continuation using the actual movement and source entry. Preserve
 commands, controller 2 and simultaneous directions. Large traces
 and unselected inputs stay in ignored `local/experiments/E254/`.
+
+## Steering through the two foot contacts
+
+The first screen keeps the original steering after 6781. Extend the
+independent horizontal inputs through 6790, when the original path
+has already taken both deep-foot corrections. Keep the same measured
+A profile, per-frame integer X corridor, and side-mask checks. Compare
+the deepest states with the same 6796 force and position criteria.
+Use the same bounds and replay up to six new deep states, choosing by
+force and position. Record equivalent final states already covered
+in the first screen as such. Earlier or different vertical jump
+geometry remains outside both comparisons.
