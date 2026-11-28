@@ -106,3 +106,35 @@ for launch in 6922 6923 6924 6925; do
   python3 experiments/E130-four-two-shelf-descent/edge.py "$launch"
 done
 ```
+
+## Running recovery after the earlier contact
+
+All 2,744 changed second-strip histories completed, with four
+restoration checks. The 6924 launch supplies a low 6940 stop
+at Y118. Several left-facing poses reach X857 with camera 746.
+Five distinct forces are available at X856.9375/camera 745.
+These poses are east of E128's 6924 launch stop, so their left
+probe can reach the strip after six inward foot moves.
+
+Use the eleven pinned input prefixes in `recover.py` through the
+6940 stop. They cover the highest X on each camera column and two
+nearby positions. Use Left+B on 6941 to initiate the inward
+correction. Try zero or one intervening Right+B update between
+6942 and 6948, then restart continuous Right+B on 6946–6950.
+Other intervening inputs hold B alone. On the lower floor test
+the listed simultaneous-direction pulses around 6960. Observe
+the last camera hold and the running approach through 6982.
+The 1,705 changed histories and controls use at most 111,048
+native updates.
+Use measured position and separation to decide whether a candidate
+can carry the movement through the lift and later pipes.
+
+```sh
+python3 experiments/E130-four-two-shelf-descent/recover.py
+```
+
+A separate line lands on top of the strip on 6939 from the
+6922 launch. At X855.5625/Y112 it retains running speed and
+112 camera pixels. It reaches upper support 14 updates before
+E128's separated upper line. That leaves more position to
+spend on a later contact if the high line crosses the gap.
