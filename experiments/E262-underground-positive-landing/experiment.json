@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "E262",
   "title": "Preserve positive speed on two underground wall landings",
-  "status": "planned",
+  "status": "partial_gain",
   "baseline_record": "R000",
   "created_at": "2026-11-28",
-  "summary": "Compare the same one-frame Right+B landing input on verified 1-2 and 4-2 clip positions.",
+  "summary": "Pinned FCEUX verifies that Right+B retains raw +1 and avoids a wall-timer refresh on both underground landings. The leading 4-2 exit gains 7/16 pixel locally but has 127 camera pixels against 132 required. The 1-2 exit is 1.875 pixels behind its parent. No timing continuation qualifies.",
   "record_ids": []
 }

@@ -59,3 +59,59 @@ control uses the E182 neutral-controller adapter and the same author
 controller-1 input, ROM and timer. Retain that adaptation for its changed
 comparison. Three changed movies each earn one original-start replay and
 a full-RAM match at the last unchanged row before comparison.
+
+## Verified result
+
+All three changed movies match the original-start full-RAM branch in
+pinned FCEUX. The complete standing 6785M change uses the second attempt
+after a cold startup timeout. Both original and changed controller
+movies can be reconstructed from the pinned public downloads.
+
+**1-2.** At the original wall foothold, Mario has already lost all raw
+speed. In the matched pair the standing input moves Mario one pixel east
+on 3943, while the crouched input moves him one pixel west. Both have
+zero raw speed on that update and have identical horizontal requests.
+The standing path matches the author's escape at X2688.3125 on 3964
+and reaches running speed 40 on 3989. Both standing movies reach
+playable World 5 on 4334. The crouched comparison has no exit by 4350.
+The stance switch supplies the favorable correction and leaves the
+following acceleration necessary. Transfer to R000 would require a
+powered approach and the intended World 4 return.
+
+**4-2.** Both movies start the jump with raw speed −35 and reach
+X888.625/Y75 on 9403. The crouched movie is still rising at raw vertical
+speed −3, while the standing movie has vertical speed +1. The crouched
+path keeps horizontal speed −35 and clears the overhead ledge. On 9420
+the standing path is already at Y128 and begins to lose horizontal
+pace. The published crouched path enters the World 8 pipe on 9439
+and reaches playable 8-1 on 9651. The standing comparison is still in
+the warp room on 9670. Small Mario uses the same block-probe set as
+crouched Big Mario, so the comparison supplies no new collision clearance
+for R000's already-small route.
+
+The two tests show how a stance change can alter the first solid contact
+without requiring a different horizontal input. The replay scope measures
+the author passages and their immediate destinations.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+Save the download from each linked source as `6899S.download` and
+`6785M.download` in `local/experiments/E261/` before preparing the controls.
+
+```sh
+python3 -B experiments/E261-two-underground-crouch-contacts/stances.py prepare
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 -B experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie local/experiments/E261/no-left.original.fm2 \
+  --out local/experiments/E261/no-left-control-001 --start 2400 --end 5600
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 -B experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie local/experiments/E261/minimum-presses.fm2 \
+  --out local/experiments/E261/minimum-presses-control-002 --start 8800 --end 9900
+python3 -B experiments/E261-two-underground-crouch-contacts/stances.py check
+for variant in no-left-standing no-left-crouched minimum-presses-standing; do
+  python3 -B experiments/E261-two-underground-crouch-contacts/stances.py play --variant "$variant"
+done
+python3 -B experiments/E261-two-underground-crouch-contacts/stances.py report \
+  | diff -u experiments/E261-two-underground-crouch-contacts/evidence.json -
+```
