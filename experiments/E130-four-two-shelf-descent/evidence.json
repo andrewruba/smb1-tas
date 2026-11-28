@@ -1,0 +1,648 @@
+{
+  "batches": {
+    "descent": {
+      "manifest_sha256": "3229d8e74e81912f32310989ee0ca19d401d983874357bc49438ce755619829b",
+      "config_sha256": "01621ee7fa78aff11c40fe1ddd1e9b64c802297225ca50f6572fa2b67dde75e2",
+      "outputs_sha256": {
+        "complete.txt": "ab4ff25cf9c0e29c4b5f335c9eb9b11087682b3497cd9dadd416a557474182c3",
+        "episodes.csv": "18a57d97ee0177ae8b60460fc038cbc4e0e392fcc8d2393ce2a09577d8f95453",
+        "milestones.csv": "110f43b20e2d8fa9ddefde959693a195837028f631a9ba61ffc041ded0ded406",
+        "trace.csv": "a84757f08360d82509871df063f16a785f4e286d7f26f16d066573d06dd02a7c"
+      },
+      "counters": {
+        "episodes": 342,
+        "control_replays": 1,
+        "emulated_frames": 21294,
+        "comparison_frames": 42
+      },
+      "changed_trials": 341,
+      "milestones": {
+        "shelf-edge/6903": 341,
+        "side-stop/6912": 135,
+        "side-stop/6913": 2
+      }
+    },
+    "early-descent": {
+      "manifest_sha256": "788eeb718fdae82a0ded13705cfcf3afaa1b037a08dfde7bb85785ba865898c2",
+      "config_sha256": "b41de7b49a5f046a37b012af3c83a1808788230be1c6adacf615ddb7c5e51ea5",
+      "outputs_sha256": {
+        "complete.txt": "cd5119624a63c0f54c3824af179ce8f1ff8f5372ba63b780d3451bd4cbb55154",
+        "episodes.csv": "e1b4ff221e28e5072277db134207fd8f4c5208d7363a772ce2c6cc6f4d9bfbb1",
+        "milestones.csv": "aabd8c8deea4e0564bd3b6e86c797076c84903d94d14bba96c575d11f9eba1ff",
+        "trace.csv": "507640c562a9cd59deddf0f7b2e6b080769030ee58fa7d04a1634542f2b87496"
+      },
+      "counters": {
+        "episodes": 182,
+        "control_replays": 1,
+        "emulated_frames": 15120,
+        "comparison_frames": 45
+      },
+      "changed_trials": 181,
+      "milestones": {
+        "lower-running-ground/6921": 2,
+        "lower-running-ground/6922": 19,
+        "shelf-edge/6903": 181,
+        "side-stop/6912": 156
+      }
+    },
+    "agent-goomba/first-jump": {
+      "manifest_sha256": "9a014ef81cc2da198937ef29b3cc586267fdb469a82b15da5b247fe1aadd7c07",
+      "config_sha256": "2a1afbb1c32eaa63edd14a6050818c66abe67dde817efba2451bb14bebaa49a1",
+      "outputs_sha256": {
+        "complete.txt": "c67852c564bc11dcce9a93c58d9b824945ba3ad0ea6d2fae9d35215307219c37",
+        "episodes.csv": "c42a76e9449db27b6e3e697baf122d8d3fccf9713ae3db7bdc7635e382f3ddff",
+        "milestones.csv": "c90191369ed10f2626dd25934f86a0705ddab3ae4608e239a160ba50165dd5d3",
+        "trace.csv": "1e64fd8837e975184d97d04ae6763c56dd76410ab94e2371cfedd5ed110e1176"
+      },
+      "counters": {
+        "episodes": 555,
+        "control_replays": 1,
+        "emulated_frames": 40203,
+        "comparison_frames": 60
+      },
+      "changed_trials": 554,
+      "milestones": {
+        "shelf/6868": 5,
+        "shelf/6876": 1,
+        "shelf/6885": 32,
+        "shelf/6886": 33,
+        "shelf/6887": 30,
+        "shelf/6888": 29,
+        "shelf/6889": 26,
+        "shelf/6890": 25,
+        "shelf/6891": 24,
+        "shelf/6892": 5,
+        "shelf/6893": 26,
+        "shelf/6894": 57,
+        "shelf/6895": 28,
+        "shelf/6896": 29,
+        "shelf/6897": 28,
+        "shelf/6898": 29
+      }
+    },
+    "agent-top/jump": {
+      "manifest_sha256": "c4c05b32ce761d45bfa72347fa71c8669f81cae576a604eea6ad8519e965f4d7",
+      "config_sha256": "0712c79ba885aea4b81d02b29eb34e07ef19c14f04da7aeb44f8b46c89b8e584",
+      "outputs_sha256": {
+        "complete.txt": "ddeecbc94a626a3d451a7b674e825b38abb305827a60605bb8600c67dcc83f60",
+        "episodes.csv": "1fdb4e36b19b15e9c09f1cf98f958a72b2823c73b20dcdc605520d8bc4ddab50",
+        "milestones.csv": "dfcc13f2351d4678adce9e3257c98707eed7b884f8a7a60e59f211d859894bcd",
+        "trace.csv": "fa61a124e03d9e43ede048e01eac8c2fbb01714a398e9adf9b76bdd85044c1bf"
+      },
+      "counters": {
+        "episodes": 226,
+        "control_replays": 1,
+        "emulated_frames": 28288,
+        "comparison_frames": 94
+      },
+      "changed_trials": 225,
+      "milestones": {
+        "far-floor/7001": 4,
+        "far-floor/7002": 4,
+        "far-floor/7003": 4,
+        "far-floor/7004": 4,
+        "far-floor/7005": 58,
+        "far-floor/7006": 10,
+        "live-end/7044": 225
+      }
+    },
+    "edge-6922": {
+      "manifest_sha256": "efda32c31f503cca7025d3d095190cea0b7472a208e06eb3a7970bf0ced3f315",
+      "config_sha256": "e7f6074165c5969ef5357c03f8a389daf755f4ee949ee473688f138a41704a8a",
+      "outputs_sha256": {
+        "complete.txt": "1d2a3f03f914354b9020056b70e6fbae9ffd82cc8e52537fa1b3317ec8ac136c",
+        "episodes.csv": "471b9b84451dbccfd6b28b34da3fd62454906cfff4436dae8a0073de4532a3f5",
+        "milestones.csv": "c6dc49c303a0a4be5a6ddb0ccea66b392ed2d910e5419a6f57ad8b3da72701da",
+        "trace.csv": "a081ef674e108154f8b5cd077b14eec2f946b0f3c99d85bdae4cda4e475e53a9"
+      },
+      "counters": {
+        "episodes": 393,
+        "control_replays": 1,
+        "emulated_frames": 18741,
+        "comparison_frames": 30
+      },
+      "changed_trials": 392,
+      "milestones": {
+        "brick-stop/6938": 196,
+        "live-end/6951": 392,
+        "upper-support/6939": 98,
+        "upper-support/6940": 98
+      }
+    },
+    "edge-6923": {
+      "manifest_sha256": "1c0dc15f200bb83049d1a31ae98fd39fe53082cac7610daf1ac936626a30fb3b",
+      "config_sha256": "7d0da49c76d3b93540cc46ba6f8392055c64369510bb2a024ab5241118f380bb",
+      "outputs_sha256": {
+        "complete.txt": "a9a1cdefde6f65796db467db580056e924e76957454a073575e072a8edf8180d",
+        "episodes.csv": "7927bf412415e45d0422f328ee6c89dfc738869889292067ee35b2926673cc04",
+        "milestones.csv": "07c7fe07f51fb088007533c1bf7ede2263ee3fa38adfce6d76f5d59d32e42a73",
+        "trace.csv": "dbbc74a066c1d5f90b9a74716ac5ef431781afbafe0442430bf5f1271a8b04e1"
+      },
+      "counters": {
+        "episodes": 785,
+        "control_replays": 1,
+        "emulated_frames": 30501,
+        "comparison_frames": 30
+      },
+      "changed_trials": 784,
+      "milestones": {
+        "brick-stop/6938": 196,
+        "brick-stop/6939": 196,
+        "live-end/6951": 784,
+        "upper-support/6940": 196,
+        "upper-support/6941": 196
+      }
+    },
+    "edge-6924": {
+      "manifest_sha256": "7b24a371668ca559d4434aa797ac61ebf4b2c2d6d01e209b4d2eb591dfc020d0",
+      "config_sha256": "2d0be9a7c1e714cca27bf3c2f326a47449e6780b09b04f6d6d6193384cf4e4ff",
+      "outputs_sha256": {
+        "complete.txt": "a9a1cdefde6f65796db467db580056e924e76957454a073575e072a8edf8180d",
+        "episodes.csv": "8556c7b0edce0a6315575c7c0da1b87a15d9cedd86686abf872ad7b64a68fec6",
+        "milestones.csv": "958aa33563ed1360f2f1827e8c6582fa73fb0208c3e84ce0d4f4b17a75b07af8",
+        "trace.csv": "d17a7b36b2d13b2b1236672e9a24a093799b912efa13e9b96c326f09c582a2d9"
+      },
+      "counters": {
+        "episodes": 785,
+        "control_replays": 1,
+        "emulated_frames": 30501,
+        "comparison_frames": 30
+      },
+      "changed_trials": 784,
+      "milestones": {
+        "brick-stop/6938": 196,
+        "brick-stop/6940": 196,
+        "live-end/6951": 784,
+        "upper-support/6941": 196,
+        "upper-support/6942": 196
+      }
+    },
+    "edge-6925": {
+      "manifest_sha256": "71fc9df0827cf016a35c2051ca455090bed418687df9b55b9e7794a4a3b2b8ac",
+      "config_sha256": "c5ac750f89419abca7696c0f35ce2cbe88b3c6d7345cb95c485bb46c583219b1",
+      "outputs_sha256": {
+        "complete.txt": "a9a1cdefde6f65796db467db580056e924e76957454a073575e072a8edf8180d",
+        "episodes.csv": "03d0cab4eb88319da4ccd660a5c92d788fb757d9cbfb3a173d4b4c4a4be8974d",
+        "milestones.csv": "4464c3ad7c0ee1c5223233934624118ac201ce5b5f77c0193a4bcc370cb7c05b",
+        "trace.csv": "324870eb941663e6c665c166fceae79b8b04f1e3e941169f67dafb5d6e2dce41"
+      },
+      "counters": {
+        "episodes": 785,
+        "control_replays": 1,
+        "emulated_frames": 30501,
+        "comparison_frames": 30
+      },
+      "changed_trials": 784,
+      "milestones": {
+        "brick-stop/6938": 784,
+        "live-end/6951": 784,
+        "upper-support/6942": 142,
+        "upper-support/6943": 192,
+        "upper-support/6944": 13,
+        "upper-support/6945": 9,
+        "upper-support/6946": 6
+      }
+    },
+    "recovery-0": {
+      "manifest_sha256": "d3f9db22aeaa3cf3af7f54a52141fe57e2e99ef05aa9571a11ef9a3bc23c3bf7",
+      "config_sha256": "bdc829ae37ddc4b33979d50141c921a93349138c76661c0a71099b7fb1393470",
+      "outputs_sha256": {
+        "complete.txt": "a24973c84635d745cf8696a41d4efe1982fcb907bb1341b36c604c67d4028799",
+        "episodes.csv": "82addfabc98ae237304b9105cb8269035c1a495c16afc576dcc92e0f15f2693f",
+        "milestones.csv": "f1c7f99dead2121fa0ea16f0db52fee843045f9ee375ef3782c784ce3537baa6",
+        "trace.csv": "ebd81ba42e2ee2b72c826f6b45f36a2a3c895bf98830cb84b0189b9df9634924"
+      },
+      "counters": {
+        "episodes": 776,
+        "control_replays": 1,
+        "emulated_frames": 54318,
+        "comparison_frames": 61
+      },
+      "changed_trials": 775,
+      "milestones": {
+        "floor/6959": 775,
+        "live-end/6982": 775
+      }
+    },
+    "recovery-1": {
+      "manifest_sha256": "02f9b51e8363ed4aafb9cc1230302cb131308f69cd547e61a7ff36ee249fd16d",
+      "config_sha256": "53e031bf9381a68d33138f2deeba4bb18f782cb2b0f8aa4ff92cac4cb0339d40",
+      "outputs_sha256": {
+        "complete.txt": "f8491743a52dcc40ef42969b7c4acad3f7e1d266f39fc779353a32c75df76af9",
+        "episodes.csv": "daa125d0ffae11e5c16ffc4aa15a2a554d5ca14b8aa3e7ae3d9f29392112175b",
+        "milestones.csv": "e0833533520f03b5c440bc79750c51401dfaae5cc8cbad44d965fffb48b20c12",
+        "trace.csv": "7aadeae127d5c6ca6be700212be6dd670f0a4bebbde7bc39c05cf28eff69cb53"
+      },
+      "counters": {
+        "episodes": 931,
+        "control_replays": 1,
+        "emulated_frames": 63773,
+        "comparison_frames": 61
+      },
+      "changed_trials": 930,
+      "milestones": {
+        "floor/6959": 930,
+        "live-end/6982": 930
+      }
+    }
+  },
+  "replays": {
+    "early-shelf-ground": {
+      "hashes": {
+        "movie": "65669e2b491a168e0289148222e5e86699d0b5f7e17d3488f5490a672f17c5e6",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+        "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+      },
+      "trace_sha256": "400ee15306b9515f064b570879566ebdeec39da974708a06eb81704faf863833",
+      "matching_ram_frames": 25,
+      "checkpoints": [
+        {
+          "frame": 6850,
+          "x": 633.0625,
+          "y": 107,
+          "camera": 521,
+          "integer_separation": 112,
+          "raw_speed": 40,
+          "cached_speed": 40,
+          "force": 12,
+          "facing": 1,
+          "moving": 1,
+          "state": 1,
+          "collision": 255,
+          "side_timer": 0,
+          "pointer": 47,
+          "entrance": 0,
+          "engine": 8,
+          "vertical_speed": -5
+        },
+        {
+          "frame": 6869,
+          "x": 680.5625,
+          "y": 109,
+          "camera": 568,
+          "integer_separation": 112,
+          "raw_speed": 40,
+          "cached_speed": 40,
+          "force": 248,
+          "facing": 1,
+          "moving": 1,
+          "state": 1,
+          "collision": 255,
+          "side_timer": 0,
+          "pointer": 47,
+          "entrance": 0,
+          "engine": 8,
+          "vertical_speed": -4
+        },
+        {
+          "frame": 6885,
+          "x": 720.5625,
+          "y": 112,
+          "camera": 608,
+          "integer_separation": 112,
+          "raw_speed": 40,
+          "cached_speed": 40,
+          "force": 56,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "collision": 255,
+          "side_timer": 0,
+          "pointer": 47,
+          "entrance": 0,
+          "engine": 8,
+          "vertical_speed": 0
+        }
+      ]
+    },
+    "fast-descent": {
+      "hashes": {
+        "movie": "fd9ade2042b3dfac28a0e0df5a33a52f935c3291e4c2d1887a8e5ec1e414df16",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+        "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+      },
+      "trace_sha256": "1e00092895f93ca5ebcf482e10404e35dd59b833e454cfb2e135c32a7824b64f",
+      "matching_ram_frames": 25,
+      "checkpoints": [
+        {
+          "frame": 6903,
+          "x": 765.5625,
+          "y": 105,
+          "camera": 653,
+          "integer_separation": 112,
+          "raw_speed": 40,
+          "cached_speed": 40,
+          "force": 64,
+          "facing": 1,
+          "moving": 1,
+          "state": 1,
+          "collision": 255,
+          "side_timer": 0,
+          "pointer": 47,
+          "entrance": 0,
+          "engine": 8,
+          "vertical_speed": 4
+        },
+        {
+          "frame": 6912,
+          "x": 788.0625,
+          "y": 141,
+          "camera": 676,
+          "integer_separation": 112,
+          "raw_speed": 40,
+          "cached_speed": 40,
+          "force": 68,
+          "facing": 1,
+          "moving": 1,
+          "state": 1,
+          "collision": 255,
+          "side_timer": 0,
+          "pointer": 47,
+          "entrance": 0,
+          "engine": 8,
+          "vertical_speed": 4
+        },
+        {
+          "frame": 6921,
+          "x": 810.5625,
+          "y": 176,
+          "camera": 698,
+          "integer_separation": 112,
+          "raw_speed": 40,
+          "cached_speed": 40,
+          "force": 72,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "collision": 255,
+          "side_timer": 0,
+          "pointer": 47,
+          "entrance": 0,
+          "engine": 8,
+          "vertical_speed": 0
+        },
+        {
+          "frame": 6923,
+          "x": 815.5625,
+          "y": 176,
+          "camera": 703,
+          "integer_separation": 112,
+          "raw_speed": 40,
+          "cached_speed": 40,
+          "force": 16,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "collision": 255,
+          "side_timer": 0,
+          "pointer": 47,
+          "entrance": 0,
+          "engine": 8,
+          "vertical_speed": 0
+        }
+      ]
+    },
+    "earlier-thin-strip": {
+      "hashes": {
+        "movie": "8f7383ad1a6bfaf27d02fb0dfaa5644dec7c782ae02233d9712ee326f802aa60",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+        "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+      },
+      "trace_sha256": "81f2128aba76ab06d01dddcae79cdd486e2689d303c6bd8ae9560e3546b0b173",
+      "matching_ram_frames": 19,
+      "checkpoints": [
+        {
+          "frame": 6940,
+          "x": 856.9375,
+          "y": 118,
+          "camera": 745,
+          "integer_separation": 111,
+          "raw_speed": 0,
+          "cached_speed": 40,
+          "force": 244,
+          "facing": 2,
+          "moving": 1,
+          "state": 1,
+          "collision": 254,
+          "side_timer": 16,
+          "pointer": 47,
+          "entrance": 0,
+          "engine": 8,
+          "vertical_speed": 0
+        },
+        {
+          "frame": 6948,
+          "x": 864.875,
+          "y": 134,
+          "camera": 745,
+          "integer_separation": 119,
+          "raw_speed": 0,
+          "cached_speed": 0,
+          "force": 252,
+          "facing": 2,
+          "moving": 2,
+          "state": 1,
+          "collision": 253,
+          "side_timer": 16,
+          "pointer": 47,
+          "entrance": 0,
+          "engine": 8,
+          "vertical_speed": 4
+        },
+        {
+          "frame": 6963,
+          "x": 876.75,
+          "y": 176,
+          "camera": 745,
+          "integer_separation": 131,
+          "raw_speed": 24,
+          "cached_speed": 24,
+          "force": 140,
+          "facing": 3,
+          "moving": 1,
+          "state": 0,
+          "collision": 255,
+          "side_timer": 1,
+          "pointer": 47,
+          "entrance": 0,
+          "engine": 8,
+          "vertical_speed": 0
+        },
+        {
+          "frame": 6982,
+          "x": 916.8125,
+          "y": 178,
+          "camera": 785,
+          "integer_separation": 131,
+          "raw_speed": 40,
+          "cached_speed": 40,
+          "force": 92,
+          "facing": 1,
+          "moving": 1,
+          "state": 2,
+          "collision": 255,
+          "side_timer": 0,
+          "pointer": 47,
+          "entrance": 0,
+          "engine": 8,
+          "vertical_speed": 1
+        }
+      ]
+    },
+    "fast-far-floor": {
+      "hashes": {
+        "movie": "f3f6c1d6afbf1dcf2f3d26a758bab75f4c371ccfb1ae241f8bd479731f1f3552",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+        "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+        "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+      },
+      "trace_sha256": "8c23971f57d6e03dba30d17df48478927963a3b8090bf3f12cd4bff99d7a6f01",
+      "matching_ram_frames": 41,
+      "checkpoints": [
+        {
+          "frame": 6939,
+          "x": 855.5625,
+          "y": 112,
+          "camera": 743,
+          "integer_separation": 112,
+          "raw_speed": 40,
+          "cached_speed": 40,
+          "force": 80,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "collision": 255,
+          "side_timer": 0,
+          "pointer": 47,
+          "entrance": 0,
+          "engine": 8,
+          "vertical_speed": 0
+        },
+        {
+          "frame": 6960,
+          "x": 908.0625,
+          "y": 107,
+          "camera": 796,
+          "integer_separation": 112,
+          "raw_speed": 40,
+          "cached_speed": 40,
+          "force": 4,
+          "facing": 1,
+          "moving": 1,
+          "state": 1,
+          "collision": 255,
+          "side_timer": 0,
+          "pointer": 47,
+          "entrance": 0,
+          "engine": 8,
+          "vertical_speed": -5
+        },
+        {
+          "frame": 7001,
+          "x": 1010.5625,
+          "y": 176,
+          "camera": 898,
+          "integer_separation": 112,
+          "raw_speed": 40,
+          "cached_speed": 40,
+          "force": 136,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "collision": 255,
+          "side_timer": 0,
+          "pointer": 47,
+          "entrance": 0,
+          "engine": 8,
+          "vertical_speed": 0
+        },
+        {
+          "frame": 7040,
+          "x": 1108.0625,
+          "y": 176,
+          "camera": 996,
+          "integer_separation": 112,
+          "raw_speed": 40,
+          "cached_speed": 40,
+          "force": 68,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "collision": 255,
+          "side_timer": 0,
+          "pointer": 47,
+          "entrance": 0,
+          "engine": 8,
+          "vertical_speed": 0
+        },
+        {
+          "frame": 7044,
+          "x": 1118.0625,
+          "y": 176,
+          "camera": 1006,
+          "integer_separation": 112,
+          "raw_speed": 40,
+          "cached_speed": 40,
+          "force": 212,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "collision": 255,
+          "side_timer": 0,
+          "pointer": 47,
+          "entrance": 0,
+          "engine": 8,
+          "vertical_speed": 0
+        }
+      ]
+    }
+  },
+  "low_recovery": {
+    "best_endpoint": {
+      "trial": "prefix0-pulse0-restart6948-g6960h4",
+      "group": 0,
+      "frame": 6982,
+      "x": 916.8125,
+      "y": 178,
+      "camera": 785,
+      "integer_separation": 131,
+      "raw_speed": 40,
+      "cached_speed": 40,
+      "force": 92,
+      "facing": 1,
+      "moving": 1,
+      "state": 2,
+      "collision": 255,
+      "side_timer": 0,
+      "pointer": 47,
+      "entrance": 0
+    },
+    "best_last_hold": {
+      "trial": "prefix0-pulse0-restart6948-g6960h3",
+      "group": 0,
+      "frame": 6963,
+      "x": 876.75,
+      "y": 176,
+      "camera": 745,
+      "integer_separation": 131,
+      "raw_speed": 24,
+      "cached_speed": 24,
+      "force": 180,
+      "facing": 1,
+      "moving": 1,
+      "state": 0,
+      "collision": 255,
+      "side_timer": 1,
+      "pointer": 47,
+      "entrance": 0
+    },
+    "live_endpoints": 1705
+  }
+}

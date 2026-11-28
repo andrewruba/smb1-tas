@@ -65,7 +65,12 @@ height near the edge.
 In the separate Goomba scout, a one-update A on 6850 avoids
 the later landing delay and yields [ground on 6885](candidates/early-shelf-ground.fm2)
 at X720.5625/Y112 and raw speed 40. Right+B fills the remaining
-updates after 6843. From this exact 6885 floor, repeat the fixed
+updates after 6843. The scout completes 554 changed histories
+and one restoration check. Thirty-one histories tie the earliest
+clean landing. Six earlier landing observations are immediately
+followed by contact with a remaining Goomba under continuous
+Right+B. The measured collision boxes still overlap on a modeled
+fresh A update from those poses. From the clean 6885 floor, repeat the fixed
 screen with fresh A on 6886–6890. Use 1–20 updates of A and,
 when there is a preceding update in the window, optionally
 use Left+B to face left. The 180 hop histories, the explicit
@@ -142,3 +147,32 @@ A separate line lands on top of the strip on 6939 from the
 112 camera pixels. It reaches upper support 14 updates before
 E128's separated upper line. That leaves more position to
 spend on a later contact if the high line crosses the gap.
+
+The low recovery finishes all 1,705 changed histories and both
+restoration checks. The greatest X at the last held-camera update
+is 876.75 on 6963, camera 745. It remains a quarter pixel short
+of separation 132. The [selected low route](candidates/earlier-thin-strip.fm2)
+reaches X916.8125/Y178 on 6982 with raw 40, 2.0625 pixels ahead
+of E128's lift approach at the same update. Separation is still
+131. The last camera hold and remaining trail are independently
+replayed in FCEUX.
+
+The high line tests 225 strip departures. Holding Right+B+A on
+6960–6963 lands on the far side on 7001 at X1010.5625/Y176 and
+raw 40. The [selected high line](candidates/fast-far-floor.fm2)
+reaches X1118.0625/Y176 at running speed on 7044, 8.75 pixels
+ahead of the E042 body-contact starting position at that update.
+This has 51.4375 pixels of position margin against the later
+ordinary cap projection. Its camera separation is 112. The
+archived E042 body recovery alone spent more than the available
+margin, so a faster offset and exit still need an actual test.
+
+Pinned FCEUX verifies the two descents, the faster low recovery
+and the high far-floor route from the original start. None of
+these replays measures the correct earlier pipe or a run-time
+gain. The selected horizons and overlapping observations are in
+[compact evidence](evidence.json).
+
+```sh
+python3 experiments/E130-four-two-shelf-descent/catalog.py
+```
