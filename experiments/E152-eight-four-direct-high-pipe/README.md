@@ -33,3 +33,31 @@ ignored `local/experiments/E152/`.
 ```sh
 python3 experiments/E152-eight-four-direct-high-pipe/transfer.py
 ```
+
+## Last supported takeoff and shorter approach
+
+The original 288 schedules produce 18 pipe landings, all
+west of the plant. The 15987 A32 plan follows the expected
+arc until 16045. Mario is at X2126.0625/Y137 when the plant
+at X2120/Y152 ends the run. An earlier descent can land
+west of the plant, leaving a fresh jump available. A later
+takeoff can raise Mario at the 16045 collision check, but
+needs to stay at or west of X1980.9375 on the last pipe
+support without falling below running speed.
+
+Keep the same E088 prefix through 15971. For the later jump,
+use a one-, two-, or three-update B-only or Left+B brake
+beginning on 15975–15986, inclusive. Use Right+B otherwise.
+Take off on 15988 or 15989 with A held for 30, 32 or 34
+updates. Exclude brakes that overlap the takeoff. Compare
+the shorter direct jump on 15985–15988, holding A for
+16–25 updates. On its preceding update use Right+B,
+Left+B or B alone. Use Right+B on all other rows through
+16058. Score true high-pipe takeoff and the first plant-pipe
+support while the room remains playable. Allow up to 552
+changed schedules and one control, with the same input and
+verification rules.
+
+```sh
+python3 experiments/E152-eight-four-direct-high-pipe/late.py
+```
