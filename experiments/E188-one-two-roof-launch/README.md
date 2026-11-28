@@ -53,6 +53,62 @@ python3 scripts/try_inputs_v2.py \
 Generated files and bulk observations stay under ignored
 `local/experiments/E188/`.
 
-## Results
+## Launch result
 
-Gameplay pending.
+The 193 changed native movies yield 43 middle-pipe contacts, 24 contacts
+on the World 4 pipe before the mapping loads, and four activations.
+The earliest middle support is X2908.6875 at raw speed36 on 3695.
+The inherited forward continuation hits the middle Piranha on 3697.
+The last usable roof takeoff, on 3662 with a two-update A hold, gives a
+surviving contact at X2925.375 on 3700. Continuing Right+B reaches
+correct warp control on 3709 at camera X2817. This is 11 updates before
+R000 and two before E097's earlier activation. Pinned FCEUX reproduces
+the early activation and matches all 55 overlapping native RAM samples.
+
+## Follow-up: brake from the earlier middle-pipe support
+
+Use the following exact launch movies as parents. The late contacts carry
+different facing directions and accelerate differently when pressing Left.
+The earliest support has room for an immediate fresh A before the
+Piranha collision. On the middle pipe, grounded Left+Right can select
+the walking cap and reduce raw eastward speed before a separate jump or
+leftward step. Test whether the earlier camera position can be retained
+while setting up the leftward return to the World 4 pipe.
+
+| Seed | Movie ID | Branch | X/Y | Speed | Facing |
+| --- | --- | ---: | --- | ---: | --- |
+| `run` | `j3662-a2-run` | 3700 | 2925.375/128 | 40 | Right |
+| `face` | `j3662-a2-face` | 3700 | 2925.375/128 | 40 | Left |
+| `early` | `j3660-a5-trim` | 3695 | 2908.6875/128 | 36 | Left |
+
+For each 3700 seed, start the turn on 3703–3709. Use immediate Left+B,
+one Left+Right before Left+B, or one Left+Right and one neutral update
+before Left+B. The first Left+B starts an A hold of 0, 1, 3 or 5 updates.
+Hold Right+B before the turn for the `run` seed, and neutral for the
+`face` seed to retain the leftward facing. This produces 336 changed
+histories per seed.
+
+For the 3695 seed, press Right+A immediately and hold it for 1, 3 or 5
+updates, then coast until 3705–3712. Turn with Left+B, either immediately
+or after one Left+Right. This produces 192 changed histories. In all
+three batches, add either no return jump or a fresh Left+B+A on 3735,
+3738 or 3741 with respective holds of 4, 6 or 4 updates. Both controllers
+play the original prefix from power-on and only controller 1 changes
+after the branch.
+
+Every changed history gets a real Down-only input on 3758. Continue
+through 4010 to test the correct pipe entry and playable 4-1, with
+secondary measurements of warp activation and grounded leftward return.
+The 864 changed histories and automatic parent/restoration comparisons
+allow 281,765 native frame updates. A qualifying time change earns a
+powered-on pinned FCEUX measurement of the playable split and calibrated
+displayed finish.
+
+```sh
+python3 experiments/E188-one-two-roof-launch/return_to_warp.py
+```
+
+Run `scripts/try_inputs_v2.py` once per seed. Use the exact movie under
+`local/experiments/E188/launch-001/candidates/`, the corresponding
+`local/experiments/E188/return-<seed>.json`, and a new output path under
+`local/experiments/E188/`.
