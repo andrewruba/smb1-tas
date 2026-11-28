@@ -157,10 +157,25 @@ def screen(starting):
                 qualifying=eligible[:12])
 
 
+def witness(result):
+    best = result["screen"]["best"]
+    _, lines, indices, _ = hold.h.read_movie(ROOT / best["parent"])
+    changes = [
+        dict(frame=frame, length=1, buttons=hold.contact.fm2_pad(raw))
+        for frame, raw in enumerate(best["masks"], START + 1)
+    ]
+    assert len(changes) == best["frame"] - START
+    return hold.h.edited_movie(lines, indices, dict(edits=changes))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("stage", choices=("check", "screen"))
+    parser.add_argument("stage", choices=("check", "screen", "export"))
     args = parser.parse_args()
+    if args.stage == "export":
+        result = json.loads((OUT / "screen.json").read_text())
+        (OUT / "best-hold.fm2").write_bytes(witness(result))
+        return
     starting, counts = roots()
     result = dict(roots=len(starting), matches=counts)
     if args.stage == "screen":

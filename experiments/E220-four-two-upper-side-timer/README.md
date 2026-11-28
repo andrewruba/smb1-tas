@@ -58,3 +58,33 @@ python3 experiments/E220-four-two-upper-side-timer/side.py screen
 
 Unselected movies and full observations stay under
 ignored `local/experiments/E220/`.
+
+## Results
+
+The movement model matches 2,037 native updates across all 129
+archived histories, and 34 updates in the two pinned E218 replays.
+The 128 distinct starts give 222,448 modeled transitions and
+61,234 last-held states. The grounded and fresh-hop maxima
+both reach X812.6875 at camera 681, 5/16 pixel short of the
+next integer separation.
+
+The [refined hold](candidates/refined-first-strip-hold.fm2)
+omits horizontal input on 6922–6923 so both upper-side responses
+refresh the timer. It reaches X807.3125 at raw speed 18 on the
+lower strip, then advances to X812.6875 at raw speed 24 on 6938.
+Pinned FCEUX reproduces all 17 changed updates from power-on.
+The final hold is 1/16 pixel farther right than E218's at the
+same camera and speed. It reaches X914.3125 at raw speed 40
+on 6982 with separation 131. The measured bridge retains
+enough forward position, and the camera misses by one integer
+pixel. No source timing continuation qualifies.
+
+```sh
+python3 experiments/E220-four-two-upper-side-timer/side.py export
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E220-four-two-upper-side-timer/candidates/refined-first-strip-hold.fm2 \
+  --out local/experiments/E220/fceux-refined-hold-002 --start 6921 --end 6982
+python3 experiments/E220-four-two-upper-side-timer/catalog.py \
+  | diff -u experiments/E220-four-two-upper-side-timer/evidence.json -
+```
