@@ -76,3 +76,18 @@ python3 experiments/E183-four-two-early-upper-side/scout.py running
 python3 experiments/E183-four-two-early-upper-side/scout.py walking
 python3 experiments/E183-four-two-early-upper-side/scout.py recover
 ```
+
+## Deeper walking-class stop
+
+The western walking groups stop at camera 677 with X below 789 and fail
+to reach the next left side check. The same scout also records a deeper
+contact at X791.9375/Y53 on 6924 with camera 680. This uses Left+Right+B
+on 6900 and a 17-update A hold from 6902. Its X is 1/16 pixel farther
+east and Y is one pixel higher at the same camera than E179's running
+contact. Use this exact prefix and the same 180 recovery schedules to
+check whether the smaller fall force adds a foot response or keeps the
+next side contact. Use the same cutoffs and original-start replay rule.
+
+```sh
+python3 experiments/E183-four-two-early-upper-side/scout.py recover-deep
+```

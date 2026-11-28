@@ -50,3 +50,37 @@ python3 scripts/try_inputs_v2.py \
 ```
 
 Keep the raw run outputs in ignored `local/experiments/E186/`.
+
+## Native low-pipe result and independent second jump
+
+The native comparison completes all 810 changed movies. 270 reach low-pipe
+support. The earliest running support is X1205.4375/Y112 at raw 40 on
+8416, two updates before R000 at the same running pace. An input that
+jumps again on the stock frame encounters the extended Piranha in the
+changed enemy phase. Earlier second jumps can avoid it, but none of the
+fixed eight-update holds reaches the far running floor. The furthest
+live X on 8470 is 1298.625 and raw speed 3.
+
+Start from the two independently measured X1205.4375 supports on 8416,
+`p8335-j8398-a12-s19` and `p8395-j8398-a12-s19`, and the later support
+at X1206.1875 on 8418, `p0-j8400-a12-s19`. The first two have different
+acceleration force. The later support starts farther west than R000
+at 8418 and lets Mario rise farther ahead of the Piranha encounter.
+Test the next A from the first through fifth update after each support,
+each held for 1, 4, 8, 10, 12, 16, 22 or 28 updates. Use Right+B
+through 8460, or coast with B and A during the jump hold. Restore the
+original suffix from 8461. Keep other input rows and commands unchanged.
+
+This gives at most 80 changed movies per support and one direct and
+restored comparison through 8590. Score the earliest grounded full-speed
+far-floor position at X1310 or farther east and inspect whether the
+subsequent jumps remain usable. A continuing route earns an actual 8-2
+test from power-on. Replay the best selected route through its observed
+checkpoints in pinned FCEUX.
+
+```sh
+for seed in first alternate later; do
+  python3 experiments/E186-eight-one-pipe-continuation/second.py "$seed" --check
+  python3 experiments/E186-eight-one-pipe-continuation/second.py "$seed"
+done
+```

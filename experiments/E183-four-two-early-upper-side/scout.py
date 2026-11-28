@@ -122,7 +122,7 @@ def coords(row):
     return x, camera
 
 
-def selects(approach):
+def selects(approach, *, deeper=False):
     folder = OUT / f"{approach}-001"
     run = json.loads((folder / "run.json").read_text())
     path = folder / "milestones.csv"
@@ -139,6 +139,11 @@ def selects(approach):
         if saved is None or coords(saved)[0] < x:
             groups[key] = row
     ordered = sorted(groups.values(), key=lambda row: (coords(row)[1], coords(row)[1] - coords(row)[0], int(row["frame"])))
+    if deeper:
+        ordered = [row for row in ordered if int(row["y"]) == 53 and coords(row)[1] <= 680]
+        ordered = sorted(ordered, key=lambda row: coords(row)[0], reverse=True)[:1]
+        assert len(ordered) == 1 and coords(ordered[0]) == (791.9375, 680)
+        assert int(ordered[0]["frame"]) == 6924
     for row in ordered[:3]:
         filename = row["episode_id"] + ".fm2"
         movie = folder / "candidates" / filename
@@ -157,7 +162,7 @@ def execute(name, movie, config):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("stage", choices=("check", "running", "walking", "recover"))
+    parser.add_argument("stage", choices=("check", "running", "walking", "recover", "recover-deep"))
     args = parser.parse_args()
     for movie, expected, _ in PARENTS.values():
         assert digest(movie) == expected
@@ -172,12 +177,15 @@ def main():
         return
 
     OUT.mkdir(parents=True, exist_ok=True)
-    if args.stage == "recover":
-        for label in PARENTS:
-            for index, (row, movie) in enumerate(selects(label), start=1):
+    if args.stage in ("recover", "recover-deep"):
+        deeper = args.stage == "recover-deep"
+        labels = ("walking",) if deeper else PARENTS
+        for label in labels:
+            for index, (row, movie) in enumerate(selects(label, deeper=deeper), start=1):
                 branch = int(row["frame"])
                 print(f"Recovering {label} {movie.stem}: {branch}, camera {coords(row)[1]}, Y{row['y']}", flush=True)
-                execute(f"recovery-{label}-{index:02d}-{branch}", movie, recovery(branch, movie))
+                name = "recovery-deep" if deeper else f"recovery-{label}-{index:02d}-{branch}"
+                execute(name, movie, recovery(branch, movie))
     else:
         execute(args.stage, PARENTS[args.stage][0], scout(args.stage))
 
