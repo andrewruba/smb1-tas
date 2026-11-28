@@ -26,7 +26,9 @@ feet explicitly. No different wall, item, or enemy movement
 is modeled in this opening window.
 
 Check every parent update against the original-start FCEUX
-trace. Test independent horizontal and A choices until 7268.
+trace. Test independent horizontal and A choices until 7268,
+staying at X16 or farther east to leave the screen-edge clamp
+outside the model.
 For the same movement and vertical state at a frame, keep the
 furthest-right X. Prune only if at most two extra raw units per
 update up to the appropriate cap cannot match X62.0625.
@@ -93,3 +95,16 @@ QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
   python3 scripts/measure_timing.py --limit 19000 \
   --movie local/experiments/E146/short-run-matched.fm2 --out local/experiments/E146/timing-short-matched-001
 ```
+
+## Verified timing
+
+The [force-matched replay](candidates/short-gap-tie.fm2)
+lands on 7281 at full speed and continues at X142.0625/Y176
+on 7300 with force 68. The 7319 rightward update leaves force
+40, and by 7326 the route matches E122's X, Y, speed and force.
+Pinned FCEUX 2.8.0 measures the World 8 pipe on 7711 and
+playable 8-1 on 7933. The axe handler runs on 17867, the
+displayed endpoint is **17,868**, and the ending check passes
+on 18757. The three axe-neighborhood images match the pinned
+E122 comparison byte for byte. [Evidence](evidence.json)
+pins the diagnostic and both longer replays.
