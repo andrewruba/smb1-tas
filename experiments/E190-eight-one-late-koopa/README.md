@@ -56,3 +56,22 @@ python3 scripts/try_inputs_v2.py \
 
 The run logs, generated configs and unselected movies stay under
 ignored `local/experiments/E190/`.
+
+### Diagnostic correction
+
+The first run completed the entire input set. Its event filters used
+the original entrance pointer 48/0, but the local parser had already
+selected 66/2 as a possible pipe destination while Mario was still
+playing 8-1. The filters therefore missed real contacts. Score the
+same controller rows with the current World 8-1 and control state
+and without a filter on that prospective destination. The raw trace
+from the first run already shows a longer hold stomping the Koopa
+on 8718. The second run collects the corrected event counts.
+
+```sh
+python3 experiments/E190-eight-one-late-koopa/scout.py \
+  --config local/experiments/E190/scout-002.json
+python3 scripts/try_inputs_v2.py \
+  --movie experiments/E186-eight-one-pipe-continuation/candidates/far-floor.fm2 \
+  --config local/experiments/E190/scout-002.json --out local/experiments/E190/scout-002
+```

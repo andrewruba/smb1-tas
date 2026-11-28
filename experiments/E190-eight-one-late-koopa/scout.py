@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Generate stock NES controller inputs for the next 8-1 Koopa jump."""
 
+import argparse
 from hashlib import sha256
 from itertools import groupby, product
 import json
@@ -14,7 +15,7 @@ PARENT_SHA = "fdc88a6a85ece0cee84685dfee818c19b778764be9cc690e24c5a5611460f5c4"
 BRANCH, EDIT_END, END = 8689, 8710, 8900
 RUN = "R.....B."
 LEVEL = {"0x075f": 7, "0x075c": 0, "0x0770": 1, "0x0772": 3, "0x000e": 8,
-         "0x00b5": 1, "0x074e": 1, "0x0750": 48, "0x0751": 0}
+         "0x00b5": 1, "0x074e": 1}
 
 
 def window(first, last):
@@ -61,6 +62,9 @@ def config():
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--config", type=Path, default=OUT / "scout.json")
+    args = parser.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
-    with (OUT / "scout.json").open("x") as stream:
+    with args.config.open("x") as stream:
         stream.write(json.dumps(config(), indent=2) + "\n")
