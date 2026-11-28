@@ -45,3 +45,35 @@ earns a separate bounded continuation before any split claim.
 python3 experiments/E159-eight-two-inner-stair-hop/hop.py --check
 python3 experiments/E159-eight-two-inner-stair-hop/hop.py
 ```
+
+## Native contacts and exact steering follow-up
+
+The 910 variants produced 49 inward-foot milestones and
+no sample at the left-probe threshold X3294 in Y56–79.
+The best short hop reached X3292.8125/Y61 on 12377,
+then grounded at X3291.8125/Y64 on 12378. The earliest
+top was X3286.75/Y48 at raw 4 on 12372, 24 updates before
+R000's top. The lower Bill in this parent is at
+X3203.5625 on 12372. It is too far west to make the earlier
+ending on an ordinary bounce, regardless of the earlier
+top. Replays from power-on will check both exact selected
+contacts against the native observations.
+
+The first grid changed horizontal input in three blocks.
+An all-mask local movement check can determine whether
+different steering gets the shallow arcs to X3294 before
+landing. Use the same 12360 start, and try all horizontal
+masks at every update with A held on the first 1–4
+updates only. Stop each path at its first ground or after
+12379. The terrain is the observed solid stair from X3296
+through 3327 with its surface at Y80. Use the E127 byte
+recurrence and validate against the saved native states
+and original-start checks. Keep exact deduplicated
+movement states, with hard limits of 150,000 states per
+frame and 3,000,000 updates per hold length. This is
+a calculation from observed game data. Only a new
+threshold-reaching input would earn a native continuation.
+
+```sh
+python3 experiments/E159-eight-two-inner-stair-hop/steer.py
+```
