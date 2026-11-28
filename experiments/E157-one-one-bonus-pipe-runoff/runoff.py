@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Vary the landing and run-off at the stock NES 1-1 bonus pipe."""
 
+import argparse
 from hashlib import file_digest
 from itertools import groupby, product
 import json
@@ -31,7 +32,7 @@ def event(name, first, when):
     return dict(id=name, kind="diagnostic", start_frame=first, end_frame=END, when={**ROOM, **when})
 
 
-def config(stock):
+def hop_schedules(stock):
     schedules = {}
     for launch, (seed, prep), hold, facing in product(range(1049, 1056), enumerate((N, RB, L, LB, LR, LRB)),
                                                       range(4), range(1070, 1075)):
@@ -54,7 +55,26 @@ def config(stock):
     for frame, pad in {1066: R, 1070: N, 1078: R, 1082: R, 1083: R}.items():
         compare[frame - BRANCH - 1] = pad
     schedules[tuple(compare)] = "e090-comparison"
+    return schedules
+
+
+def ground_schedules():
+    schedules = {}
+    pulses = ((0, 0), *product(range(1058, 1065), range(1, 5)))
+    launches = (("run", RB), ("both", LR), ("both-b", LRB))
+    for (name, launch), (first, length), turn in product(launches, pulses, (0, *range(1070, 1078))):
+        pads = [launch] + [RB] * (END - BRANCH - 1)
+        for frame in range(first, first + 2 * length, 2):
+            pads[frame - BRANCH - 1] = LR
+        if turn:
+            pads[turn - BRANCH - 1] = L
+        schedules.setdefault(tuple(pads), f"{name}-p{first}n{length}-l{turn}")
+    return schedules
+
+
+def config(schedules):
     trials = [dict(id=label, edits=list(edits(pads))) for pads, label in schedules.items()]
+    assert len(trials) == len({trial["id"] for trial in trials})
     assert 0 < len(trials) <= 841
     events = [event("pipe-lip", 1050, {"0x00ce": 144, "0x001d": 0, "0x0086": {"min": 67, "max": 76}}),
               event("running", 1050, {"0x0057": 40}),
@@ -66,16 +86,21 @@ def config(stock):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--ground", action="store_true")
+    args = parser.parse_args()
     with MOVIE.open("rb") as stream:
         assert file_digest(stream, "sha256").hexdigest() == SHA
     pads = [line.split("|")[2] for line in MOVIE.read_text().splitlines() if line.startswith("|")]
+    schedules = ground_schedules() if args.ground else hop_schedules(pads[BRANCH:END])
+    label = "ground" if args.ground else "runoff"
     OUT.mkdir(parents=True, exist_ok=True)
-    path = OUT / "runoff.json"
+    path = OUT / f"{label}.json"
     with path.open("x") as stream:
-        json.dump(config(pads[BRANCH:END]), stream, indent=2)
+        json.dump(config(schedules), stream, indent=2)
         stream.write("\n")
     subprocess.run([sys.executable, "scripts/try_inputs_v2.py", "--movie", str(MOVIE),
-                    "--config", str(path), "--out", str(OUT / "runoff-001"), "--timeout", "180"],
+                    "--config", str(path), "--out", str(OUT / f"{label}-001"), "--timeout", "180"],
                    cwd=ROOT, check=True)
 
 

@@ -52,3 +52,31 @@ exhaustive results under ignored `local/experiments/E157/`.
 ```sh
 python3 experiments/E157-one-one-bonus-pipe-runoff/runoff.py
 ```
+
+## Grounded departure
+
+The first batch completes 741 distinct changed movies and
+the restoration comparison. The best new hop reaches
+X2668.5625 on 1086, 1/16 pixel ahead of R000. The E090
+comparison reaches X2669.0625 on the same frame. Its 9/16
+pixel surface lead precedes the later stair preparation.
+
+The initial no-hop policies use Right without B from their
+nominal launch. A fast grounded run can instead keep B and
+insert short Left+Right pulses once Mario approaches raw
+speed 11. At that threshold the speed reset on mismatched
+directions stops applying. The next Right+B input can use
+doubled running friction before changing facing back.
+
+Use Right+B, Left+Right, or Left+Right+B on 1049 and keep
+Right+B through 1088. Include no pulse or one to four
+Left+Right pulses starting on 1058–1064, with one Right+B
+update between pulses. Independently include no turn or
+one Left on 1070–1077. Apply the turn where it overlaps a
+pulse. Use no A during the departure. Deduplicate the 783
+configured histories and compare the regular-speed floor
+with the first batch before transferring a new approach.
+
+```sh
+python3 experiments/E157-one-one-bonus-pipe-runoff/runoff.py --ground
+```
