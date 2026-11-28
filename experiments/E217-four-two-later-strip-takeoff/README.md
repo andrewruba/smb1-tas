@@ -60,3 +60,45 @@ for launch in 6926 6927; do
   python3 experiments/E217-four-two-later-strip-takeoff/late.py "$launch"
 done
 ```
+
+## Verified scout and bounded recovery
+
+Both batches finish all 864 changed histories and their
+restoration checks. The leading [later side contact](candidates/later-side-contact.fm2)
+first contacts the brick on 6942, two updates after E130.
+The last inward correction on 6950 is X864.4375/Y134 with
+camera 745 and timer 16. The last held update is X876.1875
+on 6965, 13/16 pixel short of the integer camera threshold.
+On 6982 the replay reaches X911.125 at raw speed 40 and
+integer separation 131. That is a half pixel short of the
+forward-position cutoff. FCEUX matches all 26 shared full
+RAM snapshots from power-on. The 6927 leader reaches
+X907.1875 on 6982 with integer separation 130.
+
+A different restart may convert the later contact into useful
+position before the timer expires. Reuse E214's verified ordinary
+lower-air and floor recurrence from every competitive exact scout
+state whose last Y134 contact on 6950 or 6951 has the same vertical
+phase as E214. Verify the pinned leader's held updates before scoring.
+Select live, normal 4-2 samples with Y134, raw vertical speed 4,
+vertical remainder 216, vertical force zero, side timer 16 and
+collision mask 253. This uses the same surface and inherits the
+eleven-update fall from the selected pose to the floor. Exclude
+samples whose timer is renewed again before falling clear of the
+strip, and allow no further contact before floor or during a
+fresh hop. Compare every E214 air and ordinary floor direction
+plus one possible takeoff. Preserve exact movement state, retain
+the rightmost position at identical state, and use E214's ceilings
+of 120,000 states per layer and 12 million transitions. Test the
+last-held separation and the generous X911.625 projection to 6982.
+A passing bound earns an actual playback and source approach test.
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E217-four-two-later-strip-takeoff/candidates/later-side-contact.fm2 \
+  --out local/experiments/E217/fceux-later-contact-002 --start 6925 --end 6982
+python3 experiments/E217-four-two-later-strip-takeoff/catalog.py \
+  | diff -u experiments/E217-four-two-later-strip-takeoff/evidence.json -
+python3 experiments/E217-four-two-later-strip-takeoff/recovery.py
+```

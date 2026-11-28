@@ -27,3 +27,9 @@ python3 -B experiments/E216-one-one-bonus-first-hop/departure.py model > local/e
 ```
 
 A qualifying modeled path earns a separate bounded replay. Preserve the original movie commands and controller 2. Confirm the frame-1086 state from power-on, then test the inherited approach at 1281 before defining any altered flag inputs. Score any earlier six-interval timer write, playable 1-2, and calibrated displayed finish independently in pinned FCEUX. Keep exhaustive output and unselected movies under `local/experiments/E216/`.
+
+## Result
+
+The movement check matched all 114 saved FCEUX updates. The search completed 3,001,306 modeled input transitions, with a peak of 47,593 distinct poses after 1057. Neither resource limit was reached, and no retained path encountered the excluded brick terrain. Eighteen poses remained after 1073. After 1074 the position bound eliminated the last of them.
+
+From the saved 1048 starting state, ordinary pipe and floor movement cannot reach X2669.5625 on 1086 in this model. The result holds even when the final grounded state and speed requirement are removed. The test rules out the additional half pixel through this departure for the stated foot-overlap setup. It leaves approaches with different pole contacts and earlier surface-return timing open. There was no qualifying input to replay or earlier split to measure. [Compact evidence](evidence.json)

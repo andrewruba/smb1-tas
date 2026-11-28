@@ -2,6 +2,7 @@
 """Compare recorded Super Mario Bros. 4-2 coast and brick-contact inputs."""
 
 import argparse
+from collections import Counter
 import csv
 from hashlib import file_digest
 from itertools import product
@@ -165,7 +166,7 @@ def inspect(plans, line):
 
     unchanged_motion = set(plans)
     matching_force = set(plans)
-    last_contact, held, finish = {}, {}, {}
+    shelf, last_contact, held, finish = {}, {}, {}, {}
     forces = set()
     prior_camera = {}
     # Match position, height, speed, direction, state and camera separately from force.
@@ -179,7 +180,9 @@ def inspect(plans, line):
             count = sum(stamp <= frame and stamp <= PHASE_END for stamp in plans[label])
             if ram[0x705] != (reference[0x705] - count * FORCE_STEP) & 255:
                 matching_force.discard(label)
-            if frame == PHASE_END:
+        if frame == PHASE_END:
+            shelf[label] = pose(frame, ram)
+            if label in plans:
                 forces.add(ram[0x705])
         if frame < 6939:
             continue
@@ -194,26 +197,29 @@ def inspect(plans, line):
         if frame == END:
             finish[label] = pose(frame, ram)
 
-    qualified = sorted(label for label, state in finish.items()
-                       if label != "baseline" and state["x"] * 16 >= TARGET_X
-                       and state["separation"] >= SEPARATION)
-    leaders = sorted((label for label in finish if label != "baseline"),
-                     key=lambda label: (-finish[label]["separation"], -finish[label]["x"], label))[:8]
-    held_leaders = sorted((label for label in held if label != "baseline"),
-                          key=lambda label: (-held[label]["separation"], -held[label]["x"], label))[:8]
+    assert all(set(samples) == {*plans, "baseline"} for samples in (shelf, last_contact, held, finish))
+    qualified = sorted(label for label in plans if finish[label]["x"] * 16 >= TARGET_X
+                       and finish[label]["separation"] >= SEPARATION)
+    leaders = sorted(plans, key=lambda label: (-finish[label]["separation"], -finish[label]["x"], label))
+    best_hold = min(plans, key=lambda label: (-held[label]["separation"], -held[label]["x"], label))
+    farthest = max(plans, key=lambda label: finish[label]["x"])
 
     def result(label):
-        return dict(episode=label, last_contact=last_contact.get(label), held=held.get(label), end=finish.get(label),
+        return dict(episode=label, shelf=shelf[label], last_contact=last_contact[label], held=held[label],
+                    end=finish[label],
                     movie_sha256=report["candidate_sha256"][f"{label}.fm2"])
 
     return dict(
         counters=report["counters"], run_manifest_sha256=digest(manifest), trace_sha256=digest(trace),
         retained_capped_histories=len(unchanged_motion), matched_force_histories=len(matching_force),
         force_residues_count=len(forces), baseline=result("baseline"),
-        distinct_held_132=sum(label != "baseline" and state["separation"] >= SEPARATION
-                              for label, state in held.items()),
-        qualified=[result(label) for label in qualified], leaders=[result(label) for label in leaders],
-        held_leaders=[result(label) for label in held_leaders],
+        changed_held_separations=dict(sorted(Counter(held[label]["separation"] for label in plans).items())),
+        changed_end_separations=dict(sorted(Counter(finish[label]["separation"] for label in plans).items())),
+        changed_position_passes=sum(finish[label]["x"] * 16 >= TARGET_X for label in plans),
+        changed_held_132=sum(held[label]["separation"] >= SEPARATION for label in plans),
+        qualified=[result(label) for label in qualified], farthest_end=result(farthest),
+        best_end=result(leaders[0]), best_hold_episode=best_hold,
+        best_changed_coast=result(next(label for label in leaders if not label.startswith("coast-00-"))),
     )
 
 

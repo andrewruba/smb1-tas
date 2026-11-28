@@ -67,3 +67,43 @@ python3 experiments/E215-four-two-shelf-coast-force/coast.py check
 python3 experiments/E215-four-two-shelf-coast-force/coast.py play
 python3 experiments/E215-four-two-shelf-coast-force/coast.py inspect
 ```
+
+## Result
+
+The native run completed 192 histories and one restoration check in
+32,326 advances. All 191 changed histories retained the measured capped
+movement through 6922 and matched the predicted force. Together they
+produced all 64 remainders at 6922. Of those histories, 139 cleared the
+position threshold on 6982 and 35 kept 131 pixels of camera separation.
+Every history fell short of 132 both at the last held sample and on 6982.
+
+The [closest changed coast](candidates/closest-changed-coast.fm2) clears
+Right on 6913–6921 and moves the isolated Right+B press to 6946. Its
+force on 6922 is 40, four below the parent, while X813.0625, Y176,
+camera X701 and raw speed 40 match the parent. Its final side contact
+still occurs on 6948 at X864.875/Y134. The last held frame is 6963 at
+X876.75 and camera X745, tying the parent's hold and missing 132
+pixels by one quarter pixel. On 6982 it reaches X916.75 at raw 40,
+with camera X785 and separation 131.
+
+The two changed histories that only move the Right+B press tie the
+parent at X916.8125 and separation 131 on 6982. The farthest native
+route reaches X917.4375 with 130 pixels on 6982. It coasts for 24
+updates and moves the press to 6948. Its final side contact comes
+one frame earlier, on 6947, and the last hold comes on 6962.
+
+The original-start witness matches all 116 native full-RAM samples
+in pinned FCEUX. The first FCEUX process timed out before writing
+observations and the second completed through 6982. No controller
+history qualified for the ordinary gap-to-source carry. The movement
+and contact geometry outside the specified input windows remain open.
+See the [compact evidence](evidence.json) for hashes and exact scores.
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E215-four-two-shelf-coast-force/candidates/closest-changed-coast.fm2 \
+  --out local/experiments/E215/fceux-coast-09-6946-002 --start 6850 --end 6982
+python3 experiments/E215-four-two-shelf-coast-force/catalog.py \
+  | diff -u experiments/E215-four-two-shelf-coast-force/evidence.json -
+```
