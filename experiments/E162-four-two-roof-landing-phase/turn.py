@@ -31,27 +31,31 @@ def rows(folder, name):
         yield from corner.csv.DictReader(stream)
 
 
-def cap_paths():
+@cache
+def cap_paths(wide):
     row = next(r for r in rows(SCOUT, "milestones.csv")
                if r["episode_id"] == SEED and r["milestone_id"] == "first-roof")
     ram = bytes.fromhex(row["ram_hex"])
     assert int(row["frame"]) == LANDED and (ram[0x416], ram[0x70A], ram[0x490]) == (0, 144, 255)
     assert (roof.position(ram), ram[0xCE], ram[0x1D], ram[0x57]) == (787 * 16 + 1, 32, 0, 40)
-    frontier = {roof.ram_state(ram): b""}
+    h = roof.ram_state(ram)
+    # Coasting while airborne keeps raw 40 but omits the addition of 228.
+    coasts = range(16) if wide else (0,)
+    frontier = {(h[0], (h[1] + 28 * coast) & 255, *h[2:]): (coast, b"") for coast in coasts}
     for _ in range(LANDED + 1, SETUP + 1):
         following = {}
-        for h, path in frontier.items():
+        for h, (coast, path) in frontier.items():
             for raw in (64, 65):
                 nxt = roof.advance(h, roof.input_class(raw, True, True))
                 if nxt[0] == 40:
-                    following.setdefault(nxt, path + bytes((raw,)))
+                    following.setdefault(nxt, (coast, path + bytes((raw,))))
         frontier = following
     return frontier
 
 
 @cache
-def parents():
-    available = cap_paths()
+def parents(wide):
+    available = cap_paths(wide)
     result = {}
     for row in rows(ARCHIVE, "trace.csv"):
         if int(row["frame"]) != SETUP:
@@ -80,11 +84,11 @@ def assert_same_collision_bands(tiles):
             assert profile == reference
 
 
-def screen():
+def screen(wide):
     stock, tiles, trace_hash = roof.control()
     checks = corner.validate(tiles, stock)
     assert_same_collision_bands(tiles)
-    matched = parents()
+    matched = parents(wide)
     starts = [(label, f, (*state[:6], 0, state[-1])) for label, f, state in corner.observed()
               if label in matched]
     by_frame = {}
@@ -130,12 +134,12 @@ def screen():
                 break
         leaders.extend(selected.values())
     return dict(validation=checks, control_trace_sha256=trace_hash,
-                cap_states=len(cap_paths()), starts=len(starts), advances=transitions,
+                cap_states=len(cap_paths(wide)), starts=len(starts), advances=transitions,
                 peak=peak, supports=len(supports), roof_recontacts=recontacts,
                 qualifying=sum(bound <= roof.MOUTH for bound, *_ in ranked), leaders=leaders)
 
 
-def replay(report):
+def replay(report, wide):
     scout = json.loads((SCOUT / "run.json").read_text())
     seed = SCOUT / "candidates" / f"{SEED}.fm2"
     assert digest(seed) == scout["candidate_sha256"][seed.name]
@@ -146,7 +150,11 @@ def replay(report):
         label = lead["source"]
         path = ARCHIVE / "candidates" / f"{label}.fm2"
         assert digest(path) == source["candidate_sha256"][path.name]
-        pads = frozen + [roof.mask(pad) for pad in parents()[label][1]]
+        coast, recovery = parents(wide)[label][1]
+        pads = list(frozen)
+        for frame in range(7543, 7543 + coast):
+            pads[frame - BRANCH - 1] = "......B."
+        pads += [roof.mask(pad) for pad in recovery]
         pads += corner.pads_from_movie(path)[SETUP:lead["release"]]
         pads += [roof.mask(pad) for pad in lead["pads"]]
         pads += [".L......"] * (END - lead["frame"])
@@ -163,26 +171,28 @@ def replay(report):
                trace_windows=[dict(start_frame=SETUP, end_frame=END)],
                limits=dict(max_episodes=len(trials) + 1,
                            max_emulated_frames=BRANCH + (len(trials) + 2) * (END - BRANCH)))
-    cfg = OUT / "turn.json"
+    name = "wide" if wide else "turn"
+    cfg = OUT / f"{name}.json"
     with cfg.open("x") as stream:
         json.dump(job, stream, indent=2)
         stream.write("\n")
     assert digest(MOVIE) == MOVIE_SHA
     subprocess.run([sys.executable, "scripts/try_inputs_v2.py", "--movie", str(MOVIE),
-                    "--config", str(cfg), "--out", str(OUT / "turn-001"), "--timeout", "200"],
+                    "--config", str(cfg), "--out", str(OUT / f"{name}-001"), "--timeout", "200"],
                    cwd=ROOT, check=True)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("stage", choices=("screen", "replay"))
+    parser.add_argument("--wide", action="store_true")
     args = parser.parse_args()
-    path = OUT / "turn-model.json"
+    path = OUT / ("wide-model.json" if args.wide else "turn-model.json")
     if args.stage == "screen":
-        report = screen()
+        report = screen(args.wide)
         with path.open("x") as stream:
             json.dump(report, stream, indent=2)
             stream.write("\n")
         print({key: value for key, value in report.items() if key != "leaders"})
     else:
-        replay(json.loads(path.read_text()))
+        replay(json.loads(path.read_text()), args.wide)

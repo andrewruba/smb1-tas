@@ -84,3 +84,30 @@ return still needs a separately measured Down entry,
 python3 experiments/E162-four-two-roof-landing-phase/turn.py screen
 python3 experiments/E162-four-two-roof-landing-phase/turn.py replay
 ```
+
+## Expand the matched acceleration phases
+
+The first preparation reaches 27 of the prior horizontal
+setup states and matches 324 observed departures. It gives
+X936.25/Y128 at raw −24 on 7660. The relaxed return reaches
+X814.75 on 7710, 1.8125 pixels short. Broaden the horizontal
+phase coverage while holding the verified fraction zero
+and the same stair jump and vertical coordinates.
+
+The fresh A on 7542 is already released on 7543. From
+7543 through 7557 Mario is airborne at raw 40. Allow 0–15
+consecutive B-only inputs beginning on 7543. These inputs
+omit the usual capped addition of 228 to horizontal force
+without changing position. No A or direction is changed
+on the launch, and Right+B returns no later than the landing
+on 7558. For each starting force, reuse the ground
+preparation, matched E132 releases and the same movement
+screen. Keep the 12-million-advance and one-million-state
+limits and the same 20-replay selection. This separately
+defined comparison checks whether additional reachable
+horizontal phases can use the extra invalid-foot update.
+
+```sh
+python3 experiments/E162-four-two-roof-landing-phase/turn.py screen --wide
+python3 experiments/E162-four-two-roof-landing-phase/turn.py replay --wide
+```
