@@ -87,3 +87,27 @@ native advances. Score the actual low floor, frame,
 subpixel, cached speed and positive raw speed. Record full
 frames 12312–12326. A living low pose with retained speed
 earns a defined one-update hop and lower-step comparison.
+
+## Rightward landing screen result and earlier facing setup
+
+All 756 histories and the restoration comparison complete.
+Six reach lower Y192 on 12318. All have X3261.9375, cached
+speed 23 and actual speed zero, with stored force 160 or
+188. No landing carries positive raw speed.
+
+The earlier paratroopa setup has a capped grounded Left
+option. On 12246 R000 is at X3156.4375 with raw 40 and
+force 240. Left on 12247 applies a 208-unit subtraction
+while the old facing still matches movement. This retains
+raw 40, changes facing before the jump, and leaves force
+32. Keep the original A and neutral inputs from 12248
+through the rebound on 12274. The model predicts the
+same X/Y and paratroopa contact there. The new left facing
+can double the friction from 12275 and permit a slower
+departure from the upper ledge.
+
+Repeat the 756 turn/coast schedules from the preceding
+section with that single earlier edit. Branch at 12246 and
+preserve 12248–12274. Record 12247, the actual rebound,
+and the lower ledge. The ceiling including parent passes
+is 72,886 advances through 12326.
