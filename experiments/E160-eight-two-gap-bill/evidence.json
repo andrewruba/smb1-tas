@@ -1,0 +1,116 @@
+{
+  "native": {
+    "manifest_sha256": "d1b19847d2e1be23b407a73186000f3f2ee6a815579098bbd1324a267fc5ce32",
+    "source": {
+      "commit": "3b2bcd014daafcc3da190011f27acf9c0e961929",
+      "dirty": false
+    },
+    "counters": {
+      "episodes": 841,
+      "control_replays": 1,
+      "emulated_frames": 86413,
+      "comparison_frames": 88
+    },
+    "events": {
+      "gap-bill-bounce": 385
+    }
+  },
+  "pinned_replays": {
+    "deep": {
+      "episode": "a25-r12340n4-go12356",
+      "movie": "candidates/deep-bounce.fm2",
+      "movie_sha256": "0a5ca67e1aa249e06b698a3ee7b5165a13d4ae2364b4b8518ac73c7ad0ce9a5d",
+      "checkpoints": {
+        "12365": {
+          "x": 3277.9375,
+          "y": 183,
+          "raw_speed": 23,
+          "vertical_speed": -3,
+          "vertical_force": 0,
+          "y_fraction": 250,
+          "state": 1,
+          "collision": 255,
+          "bill_state": 32
+        },
+        "12366": {
+          "x": 3279.4375,
+          "y": 180,
+          "raw_speed": 24,
+          "vertical_speed": -3,
+          "vertical_force": 96,
+          "y_fraction": 250,
+          "state": 1,
+          "collision": 255,
+          "bill_state": 32
+        }
+      },
+      "matching_full_ram_samples": 45,
+      "validation_sha256": "0366e0c272be36892bb00a2da242b8a34830bf98a7c16521b43c896387a28a57",
+      "trace_sha256": "a8e5c2a97eb712de786d765c00729e7775cd13168c8da4c27895c0d17371f77b"
+    },
+    "foot": {
+      "episode": "a19-r12351n1-go12360",
+      "movie": "candidates/first-lower-foot.fm2",
+      "movie_sha256": "913a522abc08f69b729949ec471c544b385aaf068ac367872cf0619671daa609",
+      "checkpoints": {
+        "12357": {
+          "x": 3263.375,
+          "y": 173,
+          "raw_speed": 1,
+          "vertical_speed": -3,
+          "vertical_force": 0,
+          "y_fraction": 164,
+          "state": 1,
+          "collision": 255,
+          "bill_state": 32
+        },
+        "12378": {
+          "x": 3282.9375,
+          "y": 188,
+          "raw_speed": 24,
+          "vertical_speed": 4,
+          "vertical_force": 96,
+          "y_fraction": 228,
+          "state": 1,
+          "collision": 255,
+          "bill_state": 32
+        },
+        "12379": {
+          "x": 3283.4375,
+          "y": 192,
+          "raw_speed": 0,
+          "vertical_speed": 0,
+          "vertical_force": 0,
+          "y_fraction": 68,
+          "state": 0,
+          "collision": 254,
+          "bill_state": 32
+        },
+        "12380": {
+          "x": 3282.4375,
+          "y": 192,
+          "raw_speed": 0,
+          "vertical_speed": 0,
+          "vertical_force": 0,
+          "y_fraction": 68,
+          "state": 2,
+          "collision": 254,
+          "bill_state": 32
+        }
+      },
+      "matching_full_ram_samples": 45,
+      "validation_sha256": "a1cc22600231b47b8c27a10b1ee687bdb45777b1282404d5b82326a63e9c623c",
+      "trace_sha256": "d6597c8c250ed8cd25fd12010ab320ea861a92cc5e2feb76dc4fcf6264e9594c"
+    }
+  },
+  "bounce_bound_sha256": "228b2ff47588ed516d01623cf3550646b2c91273735507f51ba03271141ad7c3",
+  "bounce_bound": {
+    "checked_saved_updates": 2310,
+    "measured_contacts": 385,
+    "distinct_vertical_contacts": 18,
+    "max_invalid_foot_samples": 3,
+    "optimistic_x_before_ground": 3286.4375,
+    "head_probe_x": 3288,
+    "shortfall": 1.5625
+  }
+}

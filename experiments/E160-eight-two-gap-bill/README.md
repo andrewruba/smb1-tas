@@ -83,3 +83,37 @@ calculation adds no emulator invocation.
 ```sh
 python3 experiments/E160-eight-two-gap-bill/bounce_math.py
 ```
+
+## Verified outcome
+
+Pinned FCEUX 2.8.0 replays the [deep bounce](candidates/deep-bounce.fm2)
+and [closest landing](candidates/first-lower-foot.fm2) from the
+original start. Each matches 45 full RAM observations. The
+deep bounce reaches X3277.9375/Y183 on 12365 and changes the
+Bill's state from flying to defeated as Mario's vertical
+speed becomes −3. In the other replay, the bounce on 12357
+allows X3282.9375/Y188 at raw 24 on 12378. The next update
+grounds Mario at X3283.4375/Y192 after the side response.
+On 12380 he loses the ground flag and moves west one
+more pixel. No retained foot reaches X3284.
+
+All 2,310 saved vertical updates match the movement
+calculation. The 385 bounces contain 18 distinct observed
+vertical phases. Each gives at most three descending
+invalid-foot samples in Y181–191 before the legal Y192
+band. Even with a full-speed first contact and two full
+inward corrections, the observed arcs reach at most
+X3286.4375 before normal grounding. This is 1.5625
+pixels short of the X3288 head probe. That bound applies
+to the measured bounce phases. A slower bounce, a new
+running lower departure or another lower-floor entry
+would need separate evidence.
+
+Both observations end at the gap before the flag. No
+earlier 8-3 arrival or calibrated finish is verified. The
+[compact evidence](evidence.json) pins the original-start
+traces and the calculation.
+
+```sh
+python3 experiments/E160-eight-two-gap-bill/catalog.py
+```
