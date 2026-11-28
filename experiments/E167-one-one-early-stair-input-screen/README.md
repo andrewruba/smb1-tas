@@ -82,3 +82,37 @@ python3 experiments/E167-one-one-early-stair-input-screen/screen_contact.py chec
 python3 experiments/E167-one-one-early-stair-input-screen/screen_contact.py model --vertical-bound
 python3 experiments/E167-one-one-early-stair-input-screen/screen_contact.py replay --vertical-bound
 ```
+
+## Verified outcome
+
+The initial stock and faster-surface arms each reached the layer cap on
+1286 after 5,768,062 and 5,620,660 modeled updates, respectively. The
+reachability cut retained the verified E164 grab and all 13 saved E127
+direct-contact leaders when checked separately. Both revised arms
+completed through 1289. The stock arm evaluated 4,615,000 updates and
+found 13 distinct contact classes, all Y164 on 1288 or 1289. The
+faster-surface arm evaluated 4,054,052 updates from its 12 measured starts
+and found no direct contact. The delayed 1289 contacts all retain leftward
+movement and their best projected six-interval timer write ties 1817.
+
+The [closest contact](candidates/closest-contact.fm2) takes the E164 stock
+Y149 approach on 1278 and uses a different input sequence at the base.
+Native and pinned original-start FCEUX both observe its rightward grab
+at X3161.4375/Y164 on 1288. The castle probe reaches X3266.75 on 1413, a
+quarter pixel before the threshold. Both replays register castle task 2
+on 1414, the timer on 1817, and playable 1-2 on 2486. The four stored
+native milestones match the pinned replay across all 2,048 RAM bytes.
+The separate full playback ties the displayed axe on **17,868** and
+reaches the later ending on 18,757. The three finish images match E001.
+
+The complete revised screen covers the selected 24 observed poses and
+the stated local input domain. An earlier setup, other starting height
+or a different route remains outside this experiment.
+
+```sh
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 experiments/E105-eight-four-nearer-fish/verify.py --movie experiments/E167-one-one-early-stair-input-screen/candidates/closest-contact.fm2 --out local/experiments/E167/fceux-contact-001 --start 1278 --end 2490
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 scripts/measure_timing.py --movie experiments/E167-one-one-early-stair-input-screen/candidates/closest-contact.fm2 --out local/experiments/E167/fceux-finish-001 --limit 19000
+python3 experiments/E167-one-one-early-stair-input-screen/catalog.py
+```
+
+[Compact evidence](evidence.json) · [Results](results.csv)

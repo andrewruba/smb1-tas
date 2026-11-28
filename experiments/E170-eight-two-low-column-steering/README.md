@@ -66,3 +66,19 @@ QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
 python3 experiments/E170-eight-two-low-column-steering/screen.py --model
 python3 experiments/E170-eight-two-low-column-steering/screen.py --replay
 ```
+
+## Completed movement calculation
+
+The original-start FCEUX parent replay reaches 12304. The movement
+recurrence matches 18 consecutive parent updates in scope. The two
+branches complete 231,312 modeled updates within their declared bounds.
+Neither reaches a low ground pose. The strongest modeled position
+before the side response is X3235.5625 in the low band, 7/16 pixel
+short of the X3236 foot threshold. That modeled position is 1/16 pixel
+farther than E169's reconstructed replay position.
+
+The independent controller replays of the modeled leaders are pending.
+The result covers the two exact fall starts only. No new stable support,
+playable 8-3 split, or displayed finish was measured. [Compact model
+evidence](model-evidence.json) records the completed parent and model
+checks. The full model output stays under ignored `local/experiments/E170/`.
