@@ -51,6 +51,49 @@ python3 scripts/try_inputs_v2.py --config local/experiments/E177/screen.json \
 Generated configs, exhaustive observations and unselected movies are under
 ignored `local/experiments/E177/`.
 
-## Results
+## First screen
 
-Gameplay pending.
+The native screen completed 660 distinct changed controller histories, the
+R000 control and its restoration replay. The unchanged launch with A alone
+and a 17-update hold reaches X1207.6875/Y106 at speed40 on 2982. R000 is
+2.25 pixels behind at the same height. The new route touches the third
+Goomba on 2983 with vertical speed −1 and enters the small Mario death
+routine. R000 passes that frame and stomps the Goomba on 2985, producing
+the extra height for the jump from the next shelf.
+
+The low route with Right+B+A on 2960 keeps the 2.25-pixel lead through
+3036, but it passes below that Goomba and has fallen to Y160 on 3036,
+against Y70 in R000. It loses running speed before 3100. All 660 changed
+histories trail at the 3150 horizon. These are native observations.
+
+## Follow-up: keep the launch and retime the Goomba contact
+
+`PlayerEnemyCollision` evaluates alternating updates. Its ordinary Goomba
+stomp check needs positive vertical speed unless the stomp timer is already
+nonzero. Moving into the Goomba a collision update earlier while still
+rising gives the measured failure on 2983. Smaller X gains might preserve
+the 2985 stomp. Shortening the A hold could move the apex far enough back
+to stomp on the earlier collision update. Either case has to preserve the
+next shelf landings and the warp return to matter for section timing.
+
+Start from the exact R000 input history through the original Left+A launch
+on 2963. Independently release A on each frame from 2974 through 2982.
+Add either no Right pulse, one Right update on 2964–2980, or two consecutive
+Right updates beginning on 2964–2979. Retain all other controls, including
+the Right input on 2981, and inherit all original rows from 2983 onward.
+This gives 305 changed movies and the automatic R000 control. The native
+budget through 4010 is 324,392 updates including the shared prefix and
+restored control. Follow the Goomba's state and Mario's X/Y through the
+contact and subsequent block jumps, then record World 4 pipe entry and
+first playable 4-1. The section target uses the measured R000 world,
+level, playable mode and engine, area 194, and entrance page 6.
+
+```sh
+python3 experiments/E177-one-two-midcourse-jump/contact.py
+python3 scripts/try_inputs_v2.py --config local/experiments/E177/contact.json \
+  --out local/experiments/E177/contact-001
+```
+
+Verify selected lead and failure movies from the original start in pinned
+FCEUX. A tied or earlier playable section earns a comparison of the
+calibrated displayed finish if the inherited route completes.

@@ -1,0 +1,540 @@
+{
+  "inputs": {
+    "local/experiments/E085/r000-001/trace.csv": "75759d0e0d79149176729c11f512d7e0ccff705213e44e91c06074b28c444c60",
+    "local/experiments/E085/older-001/trace.csv": "b075b8c70f14dd64ed3ef3e6cb829df4df92f51d2a0b4f4bef519db6f77f56aa",
+    "local/experiments/E085/newer-001/trace.csv": "cff9cafba1c8f27c43b22bb8170f9a4dc5d0be7043e82fa00e45799f5ec3334c",
+    "local/experiments/E076/direct-shore-fceux-001/trace.csv": "95660b08f88fcdf75f784522dd59498ee288c5bcf4cafb598abc0e78749d346b",
+    "local/experiments/E025/fresh-r000-001/columns.csv": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "experiments/E076-eight-four-shore-jump/evidence.json": "0b165e8ef78b1e5575dc5c9da71eb2a871e11eebe6667e36f1bbba50a872f34f",
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137"
+  },
+  "routes": {
+    "r000": {
+      "first_control": 15223,
+      "platform_support_updates": 1,
+      "platform_support_start": {
+        "frame": 15666,
+        "elapsed": 443,
+        "x": 1097.5625,
+        "y": 176,
+        "camera": 985,
+        "raw_speed": 40,
+        "cached_speed": 40,
+        "ground_state": 0,
+        "side_timer": 0,
+        "destination": [
+          101,
+          1
+        ]
+      },
+      "platform_motion_residuals": [],
+      "low_stop": null,
+      "before_low_stop": null,
+      "after_low_stop": null,
+      "normal_shore": {
+        "frame": 15703,
+        "elapsed": 480,
+        "x": 1190.0625,
+        "y": 128,
+        "camera": 1078,
+        "raw_speed": 40,
+        "cached_speed": 40,
+        "ground_state": 0,
+        "side_timer": 0,
+        "destination": [
+          229,
+          7
+        ]
+      },
+      "before_normal_shore": {
+        "frame": 15702,
+        "elapsed": 479,
+        "x": 1187.5625,
+        "y": 127,
+        "camera": 1075,
+        "raw_speed": 40,
+        "cached_speed": 40,
+        "ground_state": 1,
+        "side_timer": 0,
+        "destination": [
+          229,
+          7
+        ]
+      },
+      "loop": {
+        "frame": 15741,
+        "elapsed": 518,
+        "x": 261.0625,
+        "y": 102,
+        "camera": 149,
+        "raw_speed": 40,
+        "cached_speed": 40,
+        "ground_state": 1,
+        "side_timer": 0,
+        "destination": [
+          229,
+          7
+        ]
+      },
+      "elapsed_820": null,
+      "before_pipe": {
+        "frame": 15746,
+        "elapsed": 523,
+        "x": 273.5625,
+        "y": 96,
+        "camera": 161,
+        "raw_speed": 40,
+        "cached_speed": 40,
+        "ground_state": 0,
+        "side_timer": 0,
+        "destination": [
+          229,
+          7
+        ]
+      },
+      "pipe": {
+        "frame": 15747,
+        "elapsed": 524,
+        "x": 276.0625,
+        "y": 96,
+        "camera": 164,
+        "raw_speed": 40,
+        "cached_speed": 40,
+        "ground_state": 0,
+        "side_timer": 0,
+        "destination": [
+          229,
+          7
+        ]
+      },
+      "second_control": 15917,
+      "pipe_to_control": 170
+    },
+    "older": {
+      "first_control": 21036,
+      "platform_support_updates": 1,
+      "platform_support_start": {
+        "frame": 21751,
+        "elapsed": 715,
+        "x": 1097.5,
+        "y": 176,
+        "camera": 985,
+        "raw_speed": 24,
+        "cached_speed": 24,
+        "ground_state": 0,
+        "side_timer": 0,
+        "destination": [
+          101,
+          1
+        ]
+      },
+      "platform_motion_residuals": [],
+      "low_stop": {
+        "frame": 21812,
+        "elapsed": 776,
+        "x": 1187.0,
+        "y": 192,
+        "camera": 1076,
+        "raw_speed": 0,
+        "cached_speed": 20,
+        "ground_state": 0,
+        "side_timer": 16,
+        "destination": [
+          229,
+          7
+        ]
+      },
+      "before_low_stop": {
+        "frame": 21811,
+        "elapsed": 775,
+        "x": 1186.75,
+        "y": 192,
+        "camera": 1074,
+        "raw_speed": 22,
+        "cached_speed": 22,
+        "ground_state": 1,
+        "side_timer": 0,
+        "destination": [
+          229,
+          7
+        ]
+      },
+      "after_low_stop": {
+        "frame": 21813,
+        "elapsed": 777,
+        "x": 1186.9375,
+        "y": 188,
+        "camera": 1076,
+        "raw_speed": -1,
+        "cached_speed": 1,
+        "ground_state": 1,
+        "side_timer": 15,
+        "destination": [
+          229,
+          7
+        ]
+      },
+      "normal_shore": {
+        "frame": 21836,
+        "elapsed": 800,
+        "x": 1190.4375,
+        "y": 128,
+        "camera": 1081,
+        "raw_speed": 14,
+        "cached_speed": 14,
+        "ground_state": 0,
+        "side_timer": 0,
+        "destination": [
+          229,
+          7
+        ]
+      },
+      "before_normal_shore": {
+        "frame": 21835,
+        "elapsed": 799,
+        "x": 1189.5625,
+        "y": 132,
+        "camera": 1080,
+        "raw_speed": 12,
+        "cached_speed": 12,
+        "ground_state": 1,
+        "side_timer": 0,
+        "destination": [
+          229,
+          7
+        ]
+      },
+      "loop": {
+        "frame": 21895,
+        "elapsed": 859,
+        "x": 252.375,
+        "y": 116,
+        "camera": 140,
+        "raw_speed": 24,
+        "cached_speed": 24,
+        "ground_state": 1,
+        "side_timer": 0,
+        "destination": [
+          229,
+          7
+        ]
+      },
+      "elapsed_820": {
+        "frame": 21856,
+        "elapsed": 820,
+        "x": 1217.875,
+        "y": 128,
+        "camera": 1105,
+        "raw_speed": 24,
+        "cached_speed": 24,
+        "ground_state": 0,
+        "side_timer": 0,
+        "destination": [
+          229,
+          7
+        ]
+      },
+      "before_pipe": {
+        "frame": 21910,
+        "elapsed": 874,
+        "x": 274.8125,
+        "y": 96,
+        "camera": 162,
+        "raw_speed": 23,
+        "cached_speed": 23,
+        "ground_state": 0,
+        "side_timer": 0,
+        "destination": [
+          229,
+          7
+        ]
+      },
+      "pipe": {
+        "frame": 21911,
+        "elapsed": 875,
+        "x": 276.1875,
+        "y": 96,
+        "camera": 164,
+        "raw_speed": 22,
+        "cached_speed": 22,
+        "ground_state": 0,
+        "side_timer": 0,
+        "destination": [
+          229,
+          7
+        ]
+      },
+      "second_control": 22081,
+      "pipe_to_control": 170
+    },
+    "newer": {
+      "first_control": 20994,
+      "platform_support_updates": 11,
+      "platform_support_start": {
+        "frame": 21699,
+        "elapsed": 705,
+        "x": 1082.5,
+        "y": 176,
+        "camera": 970,
+        "raw_speed": 24,
+        "cached_speed": 24,
+        "ground_state": 0,
+        "side_timer": 0,
+        "destination": [
+          101,
+          1
+        ]
+      },
+      "platform_motion_residuals": [
+        {
+          "frame": 21704,
+          "pixels": -1.0
+        }
+      ],
+      "low_stop": {
+        "frame": 21770,
+        "elapsed": 776,
+        "x": 1187.0,
+        "y": 192,
+        "camera": 1076,
+        "raw_speed": 0,
+        "cached_speed": 24,
+        "ground_state": 0,
+        "side_timer": 16,
+        "destination": [
+          229,
+          7
+        ]
+      },
+      "before_low_stop": {
+        "frame": 21769,
+        "elapsed": 775,
+        "x": 1186.5,
+        "y": 189,
+        "camera": 1074,
+        "raw_speed": 24,
+        "cached_speed": 24,
+        "ground_state": 1,
+        "side_timer": 0,
+        "destination": [
+          229,
+          7
+        ]
+      },
+      "after_low_stop": {
+        "frame": 21771,
+        "elapsed": 777,
+        "x": 1186.0,
+        "y": 188,
+        "camera": 1076,
+        "raw_speed": 0,
+        "cached_speed": 24,
+        "ground_state": 1,
+        "side_timer": 16,
+        "destination": [
+          229,
+          7
+        ]
+      },
+      "normal_shore": {
+        "frame": 21794,
+        "elapsed": 800,
+        "x": 1191.0625,
+        "y": 128,
+        "camera": 1082,
+        "raw_speed": 16,
+        "cached_speed": 16,
+        "ground_state": 0,
+        "side_timer": 0,
+        "destination": [
+          229,
+          7
+        ]
+      },
+      "before_normal_shore": {
+        "frame": 21793,
+        "elapsed": 799,
+        "x": 1190.0625,
+        "y": 132,
+        "camera": 1081,
+        "raw_speed": 14,
+        "cached_speed": 14,
+        "ground_state": 1,
+        "side_timer": 0,
+        "destination": [
+          229,
+          7
+        ]
+      },
+      "loop": {
+        "frame": 21852,
+        "elapsed": 858,
+        "x": 252.4375,
+        "y": 116,
+        "camera": 140,
+        "raw_speed": 24,
+        "cached_speed": 24,
+        "ground_state": 1,
+        "side_timer": 0,
+        "destination": [
+          229,
+          7
+        ]
+      },
+      "elapsed_820": {
+        "frame": 21814,
+        "elapsed": 820,
+        "x": 1219.4375,
+        "y": 95,
+        "camera": 1107,
+        "raw_speed": 24,
+        "cached_speed": 24,
+        "ground_state": 1,
+        "side_timer": 0,
+        "destination": [
+          229,
+          7
+        ]
+      },
+      "before_pipe": {
+        "frame": 21867,
+        "elapsed": 873,
+        "x": 274.625,
+        "y": 96,
+        "camera": 162,
+        "raw_speed": 23,
+        "cached_speed": 23,
+        "ground_state": 0,
+        "side_timer": 0,
+        "destination": [
+          229,
+          7
+        ]
+      },
+      "pipe": {
+        "frame": 21868,
+        "elapsed": 874,
+        "x": 276.0,
+        "y": 96,
+        "camera": 164,
+        "raw_speed": 22,
+        "cached_speed": 22,
+        "ground_state": 0,
+        "side_timer": 0,
+        "destination": [
+          229,
+          7
+        ]
+      },
+      "second_control": 22038,
+      "pipe_to_control": 170
+    },
+    "direct": {
+      "first_control": 15223,
+      "platform_support_updates": 0,
+      "platform_support_start": null,
+      "platform_motion_residuals": [],
+      "low_stop": null,
+      "before_low_stop": null,
+      "after_low_stop": null,
+      "normal_shore": {
+        "frame": 15703,
+        "elapsed": 480,
+        "x": 1190.0625,
+        "y": 128,
+        "camera": 1078,
+        "raw_speed": 40,
+        "cached_speed": null,
+        "ground_state": 0,
+        "side_timer": null,
+        "destination": [
+          229,
+          7
+        ]
+      },
+      "before_normal_shore": {
+        "frame": 15702,
+        "elapsed": 479,
+        "x": 1187.5625,
+        "y": 128,
+        "camera": 1075,
+        "raw_speed": 40,
+        "cached_speed": null,
+        "ground_state": null,
+        "side_timer": null,
+        "destination": [
+          229,
+          7
+        ]
+      },
+      "loop": {
+        "frame": 15741,
+        "elapsed": 518,
+        "x": 261.0625,
+        "y": 102,
+        "camera": 149,
+        "raw_speed": 40,
+        "cached_speed": null,
+        "ground_state": null,
+        "side_timer": null,
+        "destination": [
+          229,
+          7
+        ]
+      },
+      "elapsed_820": null,
+      "before_pipe": {
+        "frame": 15746,
+        "elapsed": 523,
+        "x": 273.5625,
+        "y": 96,
+        "camera": 161,
+        "raw_speed": 40,
+        "cached_speed": null,
+        "ground_state": null,
+        "side_timer": null,
+        "destination": [
+          229,
+          7
+        ]
+      },
+      "pipe": {
+        "frame": 15747,
+        "elapsed": 524,
+        "x": 276.0625,
+        "y": 96,
+        "camera": 164,
+        "raw_speed": 40,
+        "cached_speed": null,
+        "ground_state": null,
+        "side_timer": null,
+        "destination": [
+          229,
+          7
+        ]
+      },
+      "second_control": 15917,
+      "pipe_to_control": 170
+    }
+  },
+  "shore_tiles": {
+    "74": {
+      "160": 0,
+      "176": 0,
+      "192": 0,
+      "208": 0,
+      "224": 0
+    },
+    "75": {
+      "160": 98,
+      "176": 98,
+      "192": 98,
+      "208": 98,
+      "224": 98
+    }
+  },
+  "pipe_frame_gate": 15746,
+  "pipe_x_gate": 276,
+  "capped_projection_from_low_stop": 270.5,
+  "direct_displayed_finish": 17868
+}
