@@ -50,3 +50,36 @@ Keep raw batches in ignored `local/experiments/E143/`.
 ```sh
 python3 experiments/E143-eight-two-west-ledge-drop/drop.py
 ```
+
+## Observations and replay
+
+All 864 changed histories complete and the restored control
+matches. 228 reach the west gap at Y172–196. No changed
+history acquires the lower isolated ledge or the following
+stair support. The [closest early drop](candidates/west-drop.fm2)
+leaves the previous step with rightward raw 16 around 12280,
+touches the isolated column's side on 12286 at Y137, and is
+stopped there repeatedly while falling. On 12300 it reaches
+X3234.9375/Y192 with raw 6. On the next update it reaches
+X3235.4375 before the side response, 9/16 short of foot
+overlap. The response sets raw speed to zero and X3234.4375.
+
+From the last geometrically clear X3234.9375, a clean landing
+at X3236 needs at least 17 raw units. To retain X3236 after
+the one-pixel correction, that update needs at least 33 raw
+units. None of these profiles reaches that lower band while
+retaining the necessary incoming speed.
+
+Pinned FCEUX 2.8.0 matches all 52 full game RAM observations
+from the original start on 12277–12328. The selected replay
+ends at the low-column comparison. It does not reach the new
+foothold or earn a timing continuation. [Compact evidence](evidence.json)
+pins the movie and both observations.
+
+```sh
+cp experiments/E143-eight-two-west-ledge-drop/candidates/west-drop.fm2 local/experiments/E143/west.fm2
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie local/experiments/E143/west.fm2 \
+  --out local/experiments/E143/fceux-west-repeat --start 12277 --end 12328
+```
