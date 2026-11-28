@@ -41,3 +41,31 @@ python3 experiments/E147-four-two-held-camera-recovery/recover.py replay
 ```
 
 Keep bulk results under ignored `local/experiments/E147/`.
+
+## Observations and replay
+
+The source calculation matches nine pinned parent updates.
+The 900 archived landings give 55 distinct starting states.
+Across 127,776 transitions they produce 12,753 last-hold
+states. None reaches 132 pixels of separation. All 16 native
+replays match the predicted last-hold frame, position, speed,
+force and camera.
+
+The [closest replay](candidates/last-hold.fm2) reaches
+X812.625/camera 681 at raw 24 on 6938. The 3/8-pixel deficit
+matches the previous bound. On 6939 Mario advances to
+X814.1875, but the camera also advances to 683. The
+separation stays 131 while speed builds to raw 28 on 6943.
+No branch earns a bridge or entry continuation.
+
+Pinned FCEUX 2.8.0 matches all ten original-start full game
+RAM observations across the selected hold and recovery.
+[Compact evidence](evidence.json) pins the compared runs.
+
+```sh
+cp experiments/E147-four-two-held-camera-recovery/candidates/last-hold.fm2 local/experiments/E147/near.fm2
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie local/experiments/E147/near.fm2 \
+  --out local/experiments/E147/fceux-near-repeat --start 6934 --end 6943
+```
