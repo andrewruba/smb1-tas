@@ -1,0 +1,98 @@
+{
+  "parent_movie_sha256": "41bf30a1b11bb6892e444a303889fd22a217d30a1e67b323eb0171b30a50403f",
+  "model_sha256": "2743aabaf706730ac0fb1a2684c9e469089a3854c5b1d047d70450d1cd0ef018",
+  "parent_trace_sha256": "0a72b6b50287af8c6945ef873be373844f805bf9ffdbbc87b7d1ea2ebcdb246e",
+  "checked_updates": 31,
+  "arms": [
+    {
+      "jump": 16502,
+      "ground_on": 16525,
+      "transitions": 157640,
+      "pruned": 85406,
+      "loaded": 0,
+      "running_loaded": 0,
+      "qualifying": 0
+    },
+    {
+      "jump": 16503,
+      "ground_on": 16526,
+      "transitions": 461252,
+      "pruned": 191363,
+      "loaded": 657,
+      "running_loaded": 0,
+      "qualifying": 0
+    },
+    {
+      "jump": 16504,
+      "ground_on": 16527,
+      "transitions": 290820,
+      "pruned": 107071,
+      "loaded": 1100,
+      "running_loaded": 0,
+      "qualifying": 0
+    }
+  ],
+  "native": {
+    "manifest_sha256": "631bc046a82dbcfe506575a5cae7543e7b91ea6c40230b459cdf0d40a49e891f",
+    "counters": {
+      "episodes": 17,
+      "control_replays": 1,
+      "emulated_frames": 17059,
+      "comparison_frames": 31
+    },
+    "trace_sha256": "b79c0e40f5fcdfcdc34ba01e72b495fdb113f4609bdcfb2a640996dea0ca8a72"
+  },
+  "replay": {
+    "hashes": {
+      "movie": "068430b312bbe41995984c5475e57d0c31c1d361c5f42ec96e64019fece65f9f",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+      "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+    },
+    "trace_sha256": "fad91e6dfc09180d19145e560321bfbc342c2bd9881b157826fcdc31770eee1e",
+    "matched_full_ram_observations": 31,
+    "loaded_frame": 16517,
+    "grounded_frame": 16527,
+    "best_recovery": {
+      "bound_ticks": 54575,
+      "x_ticks": 55134,
+      "raw_speed": -21,
+      "force": 160,
+      "facing": 2,
+      "pads": [
+        2,
+        3,
+        130,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        66,
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  }
+}

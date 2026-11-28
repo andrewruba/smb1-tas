@@ -52,3 +52,44 @@ optimistic mouth bound with the correct destination earns a
 separately defined continuation through actual pipe entry.
 Preserve original commands and controller 2. Keep exhaustive
 files under ignored `local/experiments/E134/`.
+
+```sh
+python3 experiments/E134-eight-four-shorter-turn-recovery/recover.py
+python3 experiments/E134-eight-four-shorter-turn-recovery/recover.py --replay
+```
+
+## Verified result
+
+The source model matches all 31 parent movement and camera
+updates. Three takeoff screens evaluate 909,712 transitions.
+The 16502 takeoff supplies no loaded state within the
+eight-pixel position margin. The 16503 and 16504 takeoffs
+supply 657 and 1,100 loaded movement states within the
+margin. None reaches raw left speed 25 by 16532, and none
+passes the optimistic position bound.
+
+Native playback confirms the predicted floor frame, loaded
+destination, and final motion for all 16 selected changed
+movies. The earliest retained loaded landing is on 16526
+at X3452.8125/Y128 with raw −14. The
+[closest recovery](candidates/closest-recovery.fm2) loads
+water on 16517 and grounds at X3451.8125/Y128 with raw −16
+on 16527. It reaches X3445.875 with raw −21 on 16532. Its
+optimistic position is X3410.9375 on 16548, six pixels
+outside the mouth, so it earns no actual Down test.
+
+Pinned FCEUX 2.8.0 replays the closest recovery from
+power-on through 16532. All 31 overlapping full-RAM
+observations match native playback. This tests the
+specified one-update arcs and grounded inputs. No earlier
+pipe selection, transition, or displayed finish is claimed.
+See the [compact evidence](evidence.json).
+
+```sh
+cp experiments/E134-eight-four-shorter-turn-recovery/candidates/closest-recovery.fm2 local/experiments/E134/near.fm2
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie local/experiments/E134/near.fm2 \
+  --out local/experiments/E134/fceux-near-001 --start 16501 --end 16532
+python3 experiments/E134-eight-four-shorter-turn-recovery/catalog.py
+```
