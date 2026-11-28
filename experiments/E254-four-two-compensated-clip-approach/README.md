@@ -54,7 +54,13 @@ independent horizontal inputs through 6790, when the original path
 has already taken both deep-foot corrections. Keep the same measured
 A profile, per-frame integer X corridor, and side-mask checks. Compare
 the deepest states with the same 6796 force and position criteria.
-Use the same bounds and replay up to six new deep states, choosing by
-force and position. Record equivalent final states already covered
-in the first screen as such. Earlier or different vertical jump
-geometry remains outside both comparisons.
+Use the same search bounds. Outside the initial position cutoff,
+the widened comparison finds grounded candidates as far east as
+X479.4375 with force 196. A greater force can still repay a small
+position loss on exit. Replay the three highest forces at each of the
+two easternmost new X positions, provided the position is at least
+X479.3125 and force is at least 144. This spends at most six replays
+on the widened group. Record measured position and separation on
+6843 and the exact relaxed movement bound from each usable support.
+Earlier or different vertical jump geometry remains outside both
+comparisons.
