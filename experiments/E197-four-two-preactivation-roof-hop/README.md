@@ -55,3 +55,36 @@ python3 experiments/E197-four-two-preactivation-roof-hop/scout.py check
 python3 experiments/E197-four-two-preactivation-roof-hop/scout.py screen
 python3 experiments/E197-four-two-preactivation-roof-hop/scout.py replay
 ```
+
+## Verified results
+
+The arithmetic comparison ranks 332 distinct westward clearances and
+128 distinct right-pipe supports across the 7,524 controller histories.
+The native harness replays the 14 distinct leaders, checks the restored
+parent, and matches all 16 selected modeled landmarks. Every changed
+movie activates warp control 6 at camera 770 on 7596.
+
+The earliest westward clearance is X959/Y59 at raw −1 on 7640, one
+update earlier than E122. E122 clears at X958.4375/Y56 at raw −5;
+the new leap clears slightly farther east with less leftward speed.
+
+The [best right-pipe support](candidates/prelock-pipe-support.fm2)
+uses Left+B on 7589, a fresh A on 7590 held 17 updates, and Left+B
+from 7617. It reaches Y0 while the warp activates on 7596. It first
+supports on the right pipe at X951.5/Y128 with raw −14 on 7656,
+three updates before E122's X937.75/raw −24 support. Its optimistic
+return reaches X826.25 on 7710, 13.3125 pixels east of the latest
+pipe-mouth X. No support qualifies for a latch or playable split test.
+
+Pinned FCEUX 2.8.0 replays the selected movie from power-on and
+matches all 77 overlapping full-RAM snapshots. The [compact evidence](evidence.json)
+records the model, native comparison, and pinned replay hashes.
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E197-four-two-preactivation-roof-hop/candidates/prelock-pipe-support.fm2 \
+  --out local/experiments/E197/fceux-prelock-pipe-support-001 --start 7584 --end 7660
+python3 experiments/E197-four-two-preactivation-roof-hop/catalog.py \
+  | diff -u experiments/E197-four-two-preactivation-roof-hop/evidence.json -
+```

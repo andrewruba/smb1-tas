@@ -1,0 +1,232 @@
+{
+  "pins": {
+    "experiments/E066-pipe-top-turn/candidates/far-lip.fm2": "2681c7f64fc5f38b425de8a59441f43a36456cb1224d0abb86055584c7fa066e",
+    "local/experiments/E066/far-turn-001/trace.csv": "708f9736e48cd193bc888964b49125c2940ec084389ce6aa5fc4119df9d6159b",
+    "scripts/try_inputs_v2.py": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+    "experiments/E134-eight-four-shorter-turn-recovery/recover.py": "85d997df00713071881e97925a205ad58367c3d6f536d875bef0ed866a637dc8"
+  },
+  "historical_controls": {
+    "j16489-h0-l16489-r0": {
+      "frame": 16512,
+      "x": 3447.9375,
+      "y": 128,
+      "state": 0,
+      "speed": -6,
+      "facing": 2,
+      "camera": 3337,
+      "pointer": 101,
+      "entrance": 1
+    },
+    "j16489-h0-l16492-r0": {
+      "frame": 16512,
+      "x": 3467.0,
+      "y": 128,
+      "state": 0,
+      "speed": 17,
+      "facing": 2,
+      "camera": 3355,
+      "pointer": 2,
+      "entrance": 0
+    }
+  },
+  "counters": {
+    "episodes": 489,
+    "control_replays": 1,
+    "emulated_frames": 38048,
+    "comparison_frames": 44
+  },
+  "native_run_manifest_sha256": "a4dd046b62e9d95e9fe3c9ff0ee890c31c1ab3ba65fdd3dbad9293903a6f5da2",
+  "native_trace_sha256": "48ef7fd6c647015d8c00fc753392abbb3a34b74ab8d03b161bb5609abce426a1",
+  "departures": 488,
+  "lower_floor_landings": 488,
+  "water_selections": 194,
+  "loaded_floor_histories": 194,
+  "earliest_loaded_floor": {
+    "episode": "left-c16490x6-p16501",
+    "frame": 16505,
+    "x": 3457.9375,
+    "y": 128,
+    "state": 0,
+    "speed": 25,
+    "facing": 2,
+    "camera": 3345,
+    "pointer": 2,
+    "entrance": 0
+  },
+  "relaxed_qualifying_histories": 186,
+  "best_projection": {
+    "episode": "left-c16491x4-p0",
+    "departure": {
+      "frame": 16489,
+      "x": 3423.25,
+      "y": 80,
+      "state": 2,
+      "speed": 40,
+      "facing": 2,
+      "camera": 3311,
+      "pointer": 101,
+      "entrance": 1
+    },
+    "first_floor": {
+      "frame": 16505,
+      "x": 3453.8125,
+      "y": 128,
+      "state": 0,
+      "speed": 19,
+      "facing": 2,
+      "camera": 3341,
+      "pointer": 101,
+      "entrance": 1
+    },
+    "first_water_selection": {
+      "frame": 16509,
+      "x": 3457.4375,
+      "y": 128,
+      "state": 0,
+      "speed": 12,
+      "facing": 2,
+      "camera": 3345,
+      "pointer": 2,
+      "entrance": 0
+    },
+    "first_loaded_floor": {
+      "frame": 16509,
+      "x": 3457.4375,
+      "y": 128,
+      "state": 0,
+      "speed": 12,
+      "facing": 2,
+      "camera": 3345,
+      "pointer": 2,
+      "entrance": 0
+    },
+    "pose": {
+      "frame": 16509,
+      "x": 3457.4375,
+      "y": 128,
+      "state": 0,
+      "speed": 12,
+      "facing": 2,
+      "camera": 3345,
+      "pointer": 2,
+      "entrance": 0
+    },
+    "projected_deadline_x": 3386.8125,
+    "east_of_mouth": -18.125
+  },
+  "best_at_16532": {
+    "episode": "left-c16490x2-p16502",
+    "departure": {
+      "frame": 16489,
+      "x": 3423.25,
+      "y": 80,
+      "state": 2,
+      "speed": 40,
+      "facing": 2,
+      "camera": 3311,
+      "pointer": 101,
+      "entrance": 1
+    },
+    "first_floor": {
+      "frame": 16505,
+      "x": 3452.1875,
+      "y": 128,
+      "state": 0,
+      "speed": 19,
+      "facing": 2,
+      "camera": 3340,
+      "pointer": 101,
+      "entrance": 1
+    },
+    "first_water_selection": {
+      "frame": 16511,
+      "x": 3457.0625,
+      "y": 128,
+      "state": 0,
+      "speed": 9,
+      "facing": 2,
+      "camera": 3345,
+      "pointer": 2,
+      "entrance": 0
+    },
+    "first_loaded_floor": {
+      "frame": 16511,
+      "x": 3457.0625,
+      "y": 128,
+      "state": 0,
+      "speed": 9,
+      "facing": 2,
+      "camera": 3345,
+      "pointer": 2,
+      "entrance": 0
+    },
+    "pose": {
+      "frame": 16532,
+      "x": 3442.625,
+      "y": 128,
+      "state": 0,
+      "speed": -20,
+      "facing": 2,
+      "camera": 3345,
+      "pointer": 2,
+      "entrance": 0
+    },
+    "projected_deadline_x": 3408.25,
+    "east_of_mouth": 3.3125
+  },
+  "fceux_replays": {
+    "earliest-floor": {
+      "episode": "left-c16490x6-p16501",
+      "movie_sha256": "d22336e4fd1ee9b48b1791af6e2626721eedf3ef53e927d3d6bb42fc7080e5a5",
+      "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "fceux_sha256": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "trace_sha256": "3f576c9d9894daf7c1e3b8fe76755ca8421ef149c4fbe1aa02d89487313914eb",
+      "matching_full_ram_samples": 44
+    },
+    "projected-lead": {
+      "episode": "left-c16491x4-p0",
+      "movie_sha256": "3066aaf6540120187864ef9297480fc81e978aa3f6e3e7e8586931a7af670707",
+      "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "fceux_sha256": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "trace_sha256": "fadc641f6bbc660810171133aca8eb54c356fae4d069fec235874527c94af1f1",
+      "matching_full_ram_samples": 44
+    }
+  },
+  "return_test": {
+    "model_updates": 785024,
+    "peak_states": 3620,
+    "checked_ground_updates": 71,
+    "launch_profiles": {
+      "16528": 0,
+      "16529": 0,
+      "16530": 0,
+      "16531": 0,
+      "16532": 1,
+      "16533": 2
+    },
+    "native_counters": {
+      "episodes": 61,
+      "control_replays": 1,
+      "emulated_frames": 31058,
+      "comparison_frames": 235
+    },
+    "screen_sha256": "2d99da3dab2f474a0f7d9a4b0a850ff49420d1a04fb379bf02deda9d47c7ac88",
+    "manifest_sha256": "aa2b77d734c8e94f7c6d28dcd25be3c19d00eb39b11786c41a7a16bb34f253ef",
+    "trace_sha256": "4b48f069f823467eb82c341744576988bb426a986be59ca621b57f3e178456c3",
+    "actual_pipe_entries": 0,
+    "playable_water_arrivals": 0,
+    "deadline_ground_supports": 0,
+    "closest_deadline_pose": {
+      "episode": "j16533-n0-h8-c0-d0",
+      "frame": 16548,
+      "x": 3419.375,
+      "y": 85,
+      "state": 1,
+      "speed": -24,
+      "facing": 2,
+      "camera": 3345,
+      "pointer": 2,
+      "entrance": 0
+    }
+  }
+}

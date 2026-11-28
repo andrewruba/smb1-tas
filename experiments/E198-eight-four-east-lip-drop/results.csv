@@ -1,1 +1,4 @@
 attempt_id,recorded_at,baseline_record,candidate_path,search_commit,parameters,local_frames_saved,next_section_frames_saved,full_run_frames_saved,finish_event,verification,notes
+east-lip-floor,2026-11-28,R000,candidates/earliest-floor.fm2,2355ecf,488 drop schedules,,,,,FCEUX full RAM,Loaded ground 16505 advances the E185 loaded-floor observation by one update
+east-lip-projection,2026-11-28,R000,candidates/projected-lead.fm2,2355ecf,Observed floor and camera selection,,,,,FCEUX full RAM,Projection from loaded floor is loose and needs an actual return
+east-lip-return,2026-11-28,R000,,ba42d0c,785024 ground updates and 60 return jumps,,,,,native read-only trace,No pipe latch or playable water by 16723

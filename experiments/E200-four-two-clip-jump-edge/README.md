@@ -66,3 +66,37 @@ done
 
 Native traces and unselected exports stay under ignored
 `local/experiments/E200/`.
+
+## Upper support and ordinary acceleration comparison
+
+All 2,016 changed native controller histories completed.
+The most promising new support comes from Left+Right+B on
+6797–6799 and A on 6798 only. It reaches X496/Y112 on 6814,
+0.5 pixel ahead of the wider parent. The raw speed is 24,
+force 112, with separation 132 at camera 364.
+
+Use the measured first Y112 supports from the six batches.
+Before enumerating movement, require 132 integer camera
+pixels or enough remaining held updates to reach that
+separation at two raw speed units per update. The same
+relaxation through 6843 must permit X564.125. Use one
+representative per identical frame, X, camera, horizontal
+movement state and side timer among the at most 24 passing
+controller histories.
+
+Check E108's horizontal arithmetic against the 29 verified
+wider-parent updates and then give each measured support
+every ordinary horizontal input class. Ground and air
+dispatch can be selected independently of actual jump
+geometry in this comparison. Keep the highest X for an
+identical movement state and update. Each layer is limited
+to 100,000 states and all starts together to 1,000,000
+evaluated transitions. Compare their exact modeled maximum
+X on 6843. New terrain displacement is outside the model.
+A passing state earns a real pace test and earlier Down
+continuation. A distinct support is worth verifying in
+FCEUX even if this return bound falls short.
+
+```sh
+python3 experiments/E200-four-two-clip-jump-edge/bound.py
+```

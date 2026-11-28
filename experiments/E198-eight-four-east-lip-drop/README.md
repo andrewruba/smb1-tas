@@ -74,6 +74,12 @@ than any controller history yet measured. Straight Left+B through 16532
 gives a best deadline projection of X3408.25, 3.3125 pixels east of the
 mouth. There is no earlier pipe entry in this observation window.
 
+Pinned FCEUX 2.8.0 confirms the [earliest floor](candidates/earliest-floor.fm2)
+and [projection leader](candidates/projected-lead.fm2) from power-on.
+Each matches all 44 overlapping full game RAM observations. The first
+launch of the projection leader timed out before observations. A repeat
+of the same movie using the offscreen Qt backend completed. [Compact evidence](evidence.json)
+
 For the return check, use the first measured loaded floor state of each
 of the 194 controller histories. Verify the ordinary grounded update
 against the recorded follow-through in the earliest loaded, leading
@@ -101,4 +107,22 @@ earlier calibrated displayed axe and the completed ending.
 ```sh
 python3 experiments/E198-eight-four-east-lip-drop/follow.py screen
 python3 experiments/E198-eight-four-east-lip-drop/follow.py play
+```
+
+## Return outcome
+
+The grounded calculation matches all 71 observed control updates and
+completes 785,024 modeled updates. Three launch profiles qualify, one
+on 16532 and two on 16533. All 60 prescribed return schedules complete.
+None reaches Y80 ground support at the 16548 deadline. The westernmost
+loaded pose is X3419.375/Y85, moving left at raw speed 24. It is 14.4375
+pixels east of the mouth and receives a side correction on the next
+update. No history latches the water pipe or reaches playable water
+through 16723.
+
+```sh
+python3 experiments/E198-eight-four-east-lip-drop/drop.py inspect \
+  > local/experiments/E198/findings.json
+python3 experiments/E198-eight-four-east-lip-drop/catalog.py \
+  | diff -u experiments/E198-eight-four-east-lip-drop/evidence.json -
 ```
