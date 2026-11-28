@@ -36,17 +36,17 @@ def save(path, value):
         target.write("\n")
 
 
-def run(name, parent, job):
+def run(name, parent, job, *, out=OUT):
     phases.stair.validate_config(job, h.read_movie(parent)[3])
-    OUT.mkdir(parents=True, exist_ok=True)
-    config = OUT / f"{name}.json"
+    out.mkdir(parents=True, exist_ok=True)
+    config = out / f"{name}.json"
     save(config, job)
     subprocess.run([sys.executable, "-B", "scripts/try_inputs_v2.py", "--movie", str(parent), "--config", str(config),
-                    "--out", str(OUT / f"{name}-001"), "--timeout", "240"], cwd=ROOT, check=True)
+                    "--out", str(out / f"{name}-001"), "--timeout", "240"], cwd=ROOT, check=True)
 
 
-def native(name):
-    folder = OUT / f"{name}-001"
+def native(name, *, out=OUT):
+    folder = out / f"{name}-001"
     report = json.loads((folder / "run.json").read_text())
     assert report["status"] == "complete" and report["counters"]["control_replays"] == 1
     for file in ("trace.csv", "milestones.csv"):
@@ -198,13 +198,13 @@ def contact_model(pinned, plan):
                 advances=sum(arm["layers"][-1]["advances"] for arm in arms.values()))
 
 
-def timing_job(candidates):
+def timing_job(candidates, *, out=OUT):
     rows = scout.movie_rows(STOCK)
     branch = scout.TIMING_BRANCH
     trials = []
     for index, lead in enumerate(candidates, 1):
         seed = lead["root"]
-        movie = OUT / f"{seed['batch']}-001/candidates/{seed['episode']}.fm2"
+        movie = out / f"{seed['batch']}-001/candidates/{seed['episode']}.fm2"
         assert scout.digest(movie) == seed["sha256"]
         before = scout.movie_rows(movie)
         assert before[:branch] == rows[:branch] and before[END:scout.TIMING_END] == rows[END:scout.TIMING_END]
@@ -219,10 +219,10 @@ def timing_job(candidates):
     return job
 
 
-def timed(model):
+def timed(model, *, out=OUT):
     candidates = phases.choose(model)
-    report, trace, events = native("timing")
-    assert report["config"] == timing_job(candidates)
+    report, trace, events = native("timing", out=out)
+    assert report["config"] == timing_job(candidates, out=out)
     by_episode, castle = defaultdict(dict), {}
     for row in events:
         by_episode[row["episode_id"]][row["milestone_id"]] = row
@@ -244,26 +244,28 @@ def timed(model):
     outcomes.sort(key=lambda row: (row["timing"].get("one-two", 3000),
                                    row["timing"].get("timer-write", 3000), -row["castle_x_1413"], row["id"]))
     name = outcomes[0]["id"]
-    witness = OUT / f"timing-001/candidates/{name}.fm2"
+    witness = out / f"timing-001/candidates/{name}.fm2"
     assert scout.digest(witness) == report["candidate_sha256"][witness.name]
     return outcomes, witness, [row for row in trace + events if row["episode_id"] == name]
 
 
-def verify(model, *, replay):
-    outcomes, witness, references = timed(model)
-    attempts = sorted(OUT.glob("fceux-leading-*"))
+def verify(model, *, replay, out=OUT, retained=HERE / "candidates/leading-contact.fm2", setup=()):
+    outcomes, witness, references = timed(model, out=out)
+    references.extend(setup)
+    first_frame = min(int(row["frame"]) for row in references)
+    attempts = sorted(out.glob("fceux-leading-*"))
     completed = [folder for folder in attempts if (folder / "validation.json").exists()
                  and phases.load_json(folder / "validation.json")["status"] == "complete"]
     if completed:
         folder = completed[-1]
     elif replay:
         next_attempt = int(attempts[-1].name.rsplit("-", 1)[1]) + 1 if attempts else 1
-        folder = OUT / f"fceux-leading-{next_attempt:03d}"
+        folder = out / f"fceux-leading-{next_attempt:03d}"
         env = dict(os.environ)
         env.setdefault("QT_QPA_PLATFORM", "minimal")
         env.setdefault("SDL_VIDEODRIVER", "dummy")
         subprocess.run([sys.executable, "-B", str(VERIFY), "--movie", str(witness), "--out", str(folder),
-                        "--start", str(CONTACT), "--end", str(scout.TIMING_END)], cwd=ROOT, env=env, check=True)
+                        "--start", str(first_frame), "--end", str(scout.TIMING_END)], cwd=ROOT, env=env, check=True)
     else:
         raise FileNotFoundError("Run verify to record a complete pinned FCEUX replay")
     report = json.loads((folder / "validation.json").read_text())
@@ -273,11 +275,10 @@ def verify(model, *, replay):
     assert report["hashes"]["emulator"] == runtime["fceux"]["binary_sha256"]
     assert report["hashes"]["rom"] == runtime["baseline"]["rom_file_sha256"]
     assert report["hashes"]["movie"] == scout.digest(witness)
-    retained = HERE / "candidates/leading-contact.fm2"
     if retained.exists():
         assert scout.digest(retained) == report["hashes"]["movie"]
     observed = {int(row["frame"]): row["ram_hex"] for row in physics.rows(path)}
-    assert list(observed) == list(range(CONTACT, scout.TIMING_END + 1))
+    assert list(observed) == list(range(first_frame, scout.TIMING_END + 1))
     assert all(observed[int(row["frame"])] == row["ram_hex"] for row in references)
     return outcomes, dict(movie_sha256=scout.digest(witness), trace_sha256=scout.digest(path),
                           matched_full_ram_samples=len(references))
