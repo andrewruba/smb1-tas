@@ -119,6 +119,34 @@ def describe(row):
                 relaxed_deadline_x=roof.optimistic_x(frame, x, raw) / 16)
 
 
+def verify_witness(label, trial, suffix):
+    movie = Path(__file__).with_name("candidates") / f"{label}.fm2"
+    brake = trial.split("-")[1][1:]
+    native = OUT / f"brake-{brake}-001"
+    native_report = json.loads((native / "run.json").read_text())
+    assert roof.digest(movie) == native_report["candidate_sha256"][f"{trial}.fm2"]
+    folder = OUT / f"fceux-{label}-{suffix}"
+    recorded = json.loads((folder / "validation.json").read_text())
+    trace = folder / "trace.csv"
+    runtime = json.loads((ROOT / "toolchain.json").read_text())
+    assert recorded["status"] == "complete" and recorded["trace_sha256"] == roof.digest(trace)
+    assert recorded["hashes"]["movie"] == roof.digest(movie)
+    assert recorded["hashes"]["emulator"] == runtime["fceux"]["binary_sha256"]
+    assert recorded["hashes"]["rom"] == runtime["baseline"]["rom_file_sha256"]
+    replayed = {int(row["frame"]): row["ram_hex"] for row in read_rows(trace)}
+    assert list(replayed) == list(range(BRANCH, END + 1))
+    matched = {}
+    for filename in ("trace.csv", "milestones.csv"):
+        for row in read_rows(native / filename):
+            if row["episode_id"] != trial:
+                continue
+            assert replayed[int(row["frame"])] == row["ram_hex"]
+            matched[row.get("milestone_id", "root")] = int(row["frame"])
+    assert "root" in matched and "support" in matched
+    return dict(trial=trial, movie_sha256=roof.digest(movie), trace_sha256=roof.digest(trace),
+                matched_full_ram=matched)
+
+
 def report(saved, trace_hash):
     batches, records = [], {}
     for brake in BRAKES:
@@ -152,7 +180,9 @@ def report(saved, trace_hash):
                 milestones=summary, best_contacted_support=min(
                     contacted, key=lambda item: item["relaxed_deadline_x"], default=None),
                 eligible_supports=sum(state["relaxed_deadline_x"] * 16 <= roof.MOUTH
-                                      for state in records.get("support", {}).values()))
+                                      for state in records.get("support", {}).values()),
+                pinned=dict(roof_reland=verify_witness("roof-reland", "a17-b7616-s302", "001"),
+                            corner_contact=verify_witness("corner-contact", "a20-b7616-s222", "002")))
 
 
 def main():

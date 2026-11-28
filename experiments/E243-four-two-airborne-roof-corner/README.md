@@ -50,3 +50,33 @@ python3 -B experiments/E243-four-two-airborne-roof-corner/compare.py check
 python3 -B experiments/E243-four-two-airborne-roof-corner/compare.py run
 python3 -B experiments/E243-four-two-airborne-roof-corner/compare.py report
 ```
+
+## Verified result
+
+All 960 changed schedules and three restored controls completed. Of the
+changed paths, 512 land back on the roof, 88 record a changed collision
+mask at the corner and 400 obtain right-pipe support by 7662. No support
+passes the relaxed World 8 mouth check.
+
+The [best return](candidates/roof-reland.fm2) lands back on the roof on
+7632, walks off again and matches E122's first westward clearance position
+and speed three frames later. It reaches the right pipe on 7662 at
+X937.75/Y128 and raw speed −24. Its relaxed deadline position is X821.25.
+That improves E197's best projection by five pixels and remains 8.3125
+pixels east of the mouth. E122's ordinary run-off still starts its pipe
+return three frames earlier from the same position and speed.
+
+The [best corner-contact return](candidates/corner-contact.fm2) reaches
+X957.5/Y40 with the left side bit clear on 7637. It reaches the right
+pipe on 7659 at X947.6875/raw −16. The relaxed deadline position is
+X828.4375, 15.5 pixels short. Pinned FCEUX verifies both selected
+original-start movies and matches all nine checked native RAM snapshots.
+The first cold attempt for the corner-contact movie timed out before
+producing a trace. The offscreen retry completed from power-on.
+
+[Compact evidence](evidence.json)
+
+```sh
+python3 -B experiments/E243-four-two-airborne-roof-corner/compare.py report \
+  | diff -u experiments/E243-four-two-airborne-roof-corner/evidence.json -
+```

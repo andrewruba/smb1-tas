@@ -20,7 +20,7 @@ from remainder import (CHECKPOINT, DEEP, MOVIE, MOVIE_SHA, TARGET, camera, cours
 OUT = ROOT / "local/experiments/E242"
 VERIFY = ROOT / "experiments/E105-eight-four-nearer-fish/verify.py"
 WORKER = Path(__file__).with_name("replay.lua")
-BATCH = OUT / "single-emulator-001"
+BATCH = OUT / "single-emulator-002"
 ROOT_SHA = "158aa17176ed1a61c2bd1b8834a7de5055d28e5254f612233c32f2f1e6f4ebda"
 MODEL_LIMIT = 2_000_000
 
@@ -69,7 +69,9 @@ def batch_job(archived, jobs):
         for row in indexes[DEEP:CHECKPOINT]:
             _, command, first, second, _, _ = lines[row].decode("ascii").split("|")
             assert command == "0"
-            parts.append(f"{{{h.button_mask(first, True)},{h.button_mask(second, True)}}},")
+            h.button_mask(first, True)
+            h.button_mask(second, True)
+            parts.append(f"{{{json.dumps(first)},{json.dumps(second)}}},")
         parts.append("}},")
     return "\n".join((*parts, "}}", ""))
 

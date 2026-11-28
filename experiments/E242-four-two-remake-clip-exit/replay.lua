@@ -13,8 +13,8 @@ end
 local function buttons(mask)
     local result = {}
     for index, key in ipairs(keys) do
-        result[key] = mask % 2 == 1
-        mask = math.floor(mask / 2)
+        local button = mask:sub(index, index)
+        result[key] = button ~= "." and button ~= " "
     end
     return result
 end

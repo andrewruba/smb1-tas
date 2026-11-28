@@ -44,7 +44,7 @@ entry comparison. Local traces and trial movies stay under
 
 ```sh
 python3 -B experiments/E242-four-two-remake-clip-exit/compare.py check
-QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
   python3 -B experiments/E242-four-two-remake-clip-exit/compare.py run
 python3 -B experiments/E242-four-two-remake-clip-exit/compare.py report
 ```
@@ -63,3 +63,36 @@ with the corresponding branched history, including simultaneous inputs.
 A leading changed result also earns an independent cold movie replay.
 This fallback uses the same input rows and takes at most 14,410 gameplay
 updates in one process, including the original-start prefix.
+
+## Verified result
+
+All 160 changed schedules completed in the single-emulator replay. The
+unchanged controls match the complete archived game RAM from 6796 through
+6843. All 16 completed cold replays from the first batch and one additional
+original-start replay of the leading changed schedule match the branched
+observations over the entire window. The first single-emulator attempt
+failed the unchanged control because it decoded FM2 masks in reverse bit
+order. The accepted run passes the literal eight characters for each
+controller and retains the first attempt in local evidence.
+
+The changed leader uses Left+Right+B on 6797, Right+B+A on 6798 and
+Right+B from 6799. It reaches the same X496/Y112 support and camera X364
+as the remake on 6814, with force 112 instead of 208. The inherited
+continuation reaches X560.9375 on 6843 with the required 132 pixels of
+camera separation. Even allowing independent ground and air movement
+after the changed support only projects X563.25.
+
+There are 286 distinct open support states and nine passed the generous
+position and camera checks for the full ordinary movement calculation.
+Across 206,135 modeled updates, none reaches X564.125. The exact remake
+remains the best observed and modeled result at X563.5. No history
+qualified for a new source-entry or 8-1 timing test.
+
+[Compact evidence](evidence.json)
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 -B experiments/E242-four-two-remake-clip-exit/compare.py cold j6798-input-322-a1
+python3 -B experiments/E242-four-two-remake-clip-exit/compare.py report \
+  | diff -u experiments/E242-four-two-remake-clip-exit/evidence.json -
+```
