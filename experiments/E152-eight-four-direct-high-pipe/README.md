@@ -92,3 +92,25 @@ pipe earns a separate continuation and timing measurement.
 ```sh
 python3 experiments/E152-eight-four-direct-high-pipe/follow.py
 ```
+
+## Tune the Paratroopa contact
+
+The 264 first follow-ups produce no decorative-pipe support.
+The 25-update A hold from the left-facing force-252 start
+demotes a Paratroopa and carries raw 40 to the decorative
+pipe. It is still at Y135 on 16098, then the right side
+stops it at X2260.0625/Y137 on 16099. Y128–132 is the
+ordinary landing band there.
+
+Test all missing holds near that interaction. Use the same
+three starting movies and Right+B+A on 16036–16039, held
+23–31 updates, then Right+B. Also compare a one-update
+Left+B pulse on 16049, 16054, 16059, 16064, 16069, 16073
+or 16077, preserving A when held. A small X change can
+change which enemy overlap supplies the bounce. The 864
+histories and one control run through 16132, with the
+same replay and scoring prerequisites.
+
+```sh
+python3 experiments/E152-eight-four-direct-high-pipe/bounce.py
+```
