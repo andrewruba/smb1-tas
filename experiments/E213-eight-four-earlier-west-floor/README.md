@@ -86,3 +86,56 @@ ignored `local/experiments/E213/`.
 ## Results
 
 Gameplay pending.
+
+## Follow-up: leave the observed loaded east floor
+
+The native approach scout's earliest grounded water selection is on
+16503 at X3457.0 moving east at raw 33. A different route selects water
+on 16508 at X3457.1875/Y128, camera X3345, raw eastward speed 14 and
+horizontal force 108. It reverses on 16512 and reaches the common
+16518 comparison at X3457.0625 and raw −7. The same relaxed E134
+projection from 16518 places this history at X3398.0625 on 16548.
+The pinned E198 and E185 poses project X3397.5625 and X3394.375 from
+the same update, respectively. The distinct opportunity is the earlier
+loaded floor, which permits a different braking and launch sequence.
+
+Pin the E213 east archive digest. Include the observed 16508 seed and
+earliest loaded floor. On the common 16518 horizon retain one leader
+per raw speed and facing, ordered by relaxed deadline position and X.
+Use up to six such histories, taking both their observed 16518 state
+and first loaded floor. Restrict all model seeds to actual loaded Y128
+ground between X3422 and X3506.9375 with open collision and zero
+scroll lock and side timer. Verify the ground recurrence against the
+two pinned witness histories' matching native floor observation
+intervals before expanding any input choices.
+
+Use E198's ordinary grounded controller arithmetic with Left, Right,
+B, Up and Down combinations. Keep the furthest-west X for an equal
+frame and exact movement state. Apply the same ground extent and
+optimistic deadline cut, retaining states that could reach within eight
+pixels east of X3404.9375. Limit the screen to 15 million updates and
+150,000 retained states in a layer. Mark the comparison incomplete if a
+limit is reached. At each takeoff from 16525 through 16534, choose up
+to four distinct in-air preparations: one leader each for cached speed
+19–24 or at least 25, and for facing left or right. Require actual model
+movement west at raw magnitude at least 19 before the jump. These
+classes retain a potential running jump or faster initial airborne
+acceleration. Ground preparation still needs real playback.
+
+Reconstruct each selected exact controller prefix and its modeled
+ground sequence. Try Left+B+A for five through ten updates and then
+Left+B or B-only through 16547. Use Down alone or Left+B+Down on 16548
+and Down alone on 16549–16550. The upper limit is 960 changed schedules,
+one direct and one restored R000 comparison through 16723, at most
+347,307 native advances. All edits end on 16550 and the original movie
+supplies subsequent inputs. Observe actual jump support and cache, the
+correct water pipe on 16548 or later, and playable water. Pinned FCEUX
+from power-on must reproduce a qualifying latch and arrival. An
+earlier playable water route earns a verified continuation to the
+calibrated displayed axe and ending.
+
+```sh
+python3 experiments/E213-eight-four-earlier-west-floor/return_scout.py check
+python3 experiments/E213-eight-four-earlier-west-floor/return_scout.py screen
+python3 experiments/E213-eight-four-earlier-west-floor/return_scout.py play
+```

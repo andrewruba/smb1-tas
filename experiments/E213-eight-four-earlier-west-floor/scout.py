@@ -53,7 +53,7 @@ def event(name, first, end, when):
 def configuration(plans, end, milestones, windows):
     trials = []
     for label, history in plans.items():
-        assert len(history) == end - BRANCH
+        assert 0 < len(history) <= end - BRANCH
         frame = BRANCH + 1
         edits = []
         for buttons, group in groupby(history):
