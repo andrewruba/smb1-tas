@@ -109,3 +109,29 @@ An untested longer route and its timing stay conditional.
 ```sh
 python3 experiments/E153-eight-four-paratroopa-load-timing/retime.py
 ```
+
+## Cross above the extra plant
+
+The small-deficit branch supplies a separate route. The
+missing first Paratroopa leaves the lower-floor landing open.
+A short jump off the west lip can land there early, then a
+full running jump can clear the extra X2280 plant from
+above and land near the decorative pipe's east edge. The
+source projection for A on 16036 and A on 16071–16101
+reaches that east support on 16114. It preserves enough
+horizontal progress for the later raised-pipe right foot.
+Measure the plant clearance and actual support first.
+
+Use the three archived one-update shifts on 16035 at
+X2100.375–2100.4375. Jump on 16036 for one or two A
+updates, or on 16037 for one. For the next jump, test
+16068–16074 with A held 25–32 updates. Use Right+B on all
+rows and retain the independent A windows. The 504 fixed
+histories and one control end at 16118. Compare the east
+support, running cache and usable next takeoff to prior
+raised-pipe approaches. Keep frame 16183 as the actual
+pipe-entry gate.
+
+```sh
+python3 experiments/E153-eight-four-paratroopa-load-timing/overplant.py
+```
