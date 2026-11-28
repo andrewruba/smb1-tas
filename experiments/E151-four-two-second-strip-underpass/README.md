@@ -40,3 +40,43 @@ source approach. Bulk observations stay under ignored
 ```sh
 python3 experiments/E151-four-two-second-strip-underpass/underpass.py
 ```
+
+## Verified later clearance
+
+The 936 changed input schedules produce 223 unchecked
+rising entries, 558 stops and 156 running upper supports.
+No unchanged recovery in this batch creates an inward
+response. The [furthest low stop](candidates/rising-pass.fm2)
+passes X850.9375/Y121 at raw 40 on 6938 and reaches
+X853.4375/Y119 on the next update with no side contact.
+The first nonnegative foot check stops Mario at
+X857.4375/Y118 and camera 746 on 6941. The stop is half a
+pixel east of E130's best camera-745 start but has one
+more integer pixel of camera advance. Pinned original-start
+FCEUX matches all 16 full game RAM observations.
+
+## Recover from the later stops
+
+For cameras 744, 745 and 746, keep the two most advanced
+distinct position and force pairs for each observed facing
+on the 6941 Y118 stop. Keep exact movie prefixes. Use
+Left+B on 6942, then B alone until sustained Right+B on
+6948–6951. Compare no early Right pulse, one Right+B
+update on 6944–6949, and paired pulses on 6944/6947 or
+6945/6948. Only include pulses before the sustained run.
+On the lower ground use continuous Right+B or try a
+three-, four-, or five-update simultaneous-direction
+pulse beginning on 6961, or four updates on 6962.
+
+Run the right- and left-facing batches separately, up to
+960 changed schedules and one identical comparison per
+batch. Score the last camera hold and live progress on
+6982. A result needs at least 132 integer separation and
+enough horizontal position to continue across the gap.
+Measure actual arrival and finish separately.
+
+```sh
+for face in left right; do
+  python3 experiments/E151-four-two-second-strip-underpass/recover.py "$face"
+done
+```
