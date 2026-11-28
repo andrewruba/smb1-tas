@@ -93,3 +93,22 @@ QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 -B scripts/measure_timing.
   --movie experiments/E241-eight-four-published-turn-transfer/candidates/published-turn.fm2 \
   --out local/experiments/E241/finish-001 --limit 19000
 ```
+
+## Verified result
+
+All 20 changed histories and both controls completed. The ten
+MrWint policies load water on 16514. Only the exact transfer and
+its early-Down check reach playable water, both on 16719. Pinned
+FCEUX matches all 2,048 RAM bytes at 197 native observations for
+the selected exact transfer, including the first playable water.
+
+The full replay reaches the internal axe on 17867, the displayed
+axe on **17,868**, and the ending on 18757. The three PNGs around
+the displayed axe match the E001 calibration byte for byte.
+This verifies a reusable earlier-selection route in small Mario at
+the same full-run time. There is no verified earlier water or finish.
+
+```sh
+python3 -B experiments/E241-eight-four-published-turn-transfer/results.py \
+  | diff -u experiments/E241-eight-four-published-turn-transfer/evidence.json -
+```
