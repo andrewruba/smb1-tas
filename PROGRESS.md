@@ -184,6 +184,7 @@ R000 is the published reference. Later entries are locally verified project best
 | [E165: Rebound from the lower raised-pipe foothold in 8-4](experiments/E165-eight-four-raised-pipe-approach/README.md) | no_gain | R000 | Pinned FCEUX verifies both Y112 footholds and the running rebound. Across 1,280 changed histories the best effective Down reaches X2428.375 on 16183, 7.625 pixels short of the raised pipe. No earlier fish-room control. |
 | [E166: Change the rising phase of the second 4-2 brick contact](experiments/E166-four-two-interrupted-strip-jump/README.md) | planned | R000 | Interrupt and resume the running jump under the second brick strip to reach the same camera hold at an earlier or more advanced position. |
 | [E167: Search all final contact inputs from measured 1-1 stair approaches](experiments/E167-one-one-early-stair-input-screen/README.md) | planned | R000 | Apply the verified local movement model to new 1-1 stair approaches, then measure selected flag and castle transitions in stock NES replay. |
+| [E169: Rebuild eastward speed before the low 8-2 column contact](experiments/E169-eight-two-west-gap-recovery/README.md) | planned | R000 | Split the west-gap brake and recovery to put the first eastward wall contact in the isolated column's low landing band. |
 
 See [the workflow](docs/WORKFLOW.md) for experiment setup, promotion, and commit conventions.
 Regenerate with `python3 scripts/update_progress.py`; verify with `python3 scripts/update_progress.py --check`.
