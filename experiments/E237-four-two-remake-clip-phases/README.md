@@ -92,3 +92,54 @@ python3 experiments/E237-four-two-remake-clip-phases/remainder.py bound
 
 Keep full observations and unselected movies under ignored
 `local/experiments/E237/`.
+
+## Pinned control and limited FCEUX fallback
+
+The pinned original-start replay matches all 212 E236
+observed updates and confirms the starting states of all
+four coast spans. The normal movement calculation matches
+all 29 remake updates after 6814. From the exact X496/Y112
+support with force 208 it evaluates 26,256 updates and
+ties the remake's measured X563.5 on 6843. That remains
+5/8 pixel short of the ordinary source-approach target.
+
+The native phase batch is excluded. Its unedited remake
+control is still on the title screen on 6632 while the
+pinned remake is playing 4-2. The remake's single Start
+press is on input row 34, eight rows before R000's.
+This shows a playback incompatibility for the downloaded
+prefix rather than an in-level comparison. The following
+amendment uses the exact original-start adapted remake in
+pinned FCEUX.
+
+Use only the twelve phase schedules adding 16 through
+60 modulo 256 to the saved 6771 force 192, in
+steps of four. Their target forces are 208–252.
+On 6772 the saved grounded Left step subtracts 208
+from the force. At these phases it can keep raw speed
+40 through the first brake. Each changed movie omits
+only the authorized Right input rows selected by the
+existing force calculation. Verify the remaining bytes
+of every row and header before replay. Keep the other
+controller and same original power-on start.
+
+For each target, use the existing `verify.py` for a
+serial pinned replay through 6843. Compare all RAM on
+6632 against the unchanged original-start FCEUX
+control. Through 6771 check real cap speed, position,
+camera and physical state, and compare the force with
+the predicted cumulative change. Record the first
+mismatch and exclude it from qualifying continuation.
+Measure the actual brake, 6796 deep pose, 6814 upper
+support and 6843 X and camera. X564.125 with the required
+separation earns a separately defined pace and source
+continuation. No alternative exit is part of this fallback.
+
+```sh
+python3 experiments/E237-four-two-remake-clip-phases/fallback.py check
+for force in 208 212 216 220 224 228 232 236 240 244 248 252; do
+  QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+    python3 experiments/E237-four-two-remake-clip-phases/fallback.py run "$force"
+done
+python3 experiments/E237-four-two-remake-clip-phases/fallback.py report
+```
