@@ -245,3 +245,47 @@ shorter release from the pipe body.
 ```sh
 python3 experiments/E130-four-two-shelf-descent/pipe_depth.py
 ```
+
+The retimed test completes 846 changed histories and a restored
+control. It observes 620 low stops and 42 interior supports.
+The [selected route](candidates/near-pipe-interior.fm2) reaches
+X1151.375/Y144 at raw speed zero on 7062, camera 1034, with
+collision mask 253 and side timer 16. This is three updates
+earlier and 0.125 pixel farther east than E042's body support.
+The near-pipe Piranha at X1160 is still present. The stock route
+allocates it on 6962, before the X1024 vine can be reached.
+
+## Exit from the near pipe
+
+Use the exact 7062 interior movie. One family jumps on
+7063–7071 from the west side of the Piranha's horizontal span.
+Use B alone before jumping, with an optional preceding Right+B
+or Left+Right+B. Hold A for 1, 4, 8, 12, 16, 20 or 26 updates.
+Delay Right for zero, one, three or five updates after takeoff.
+The question is whether Mario can rise above the plant before
+his horizontal box reaches it, then land above the body with
+enough position and camera separation.
+
+The other family takes the first inward steps below the plant.
+Start continuous Right+B on each odd update from 7063 through
+7077, optionally replace the first running update with
+Left+Right+B, or use four Left+Right+B inputs starting eleven
+updates after the run starts. Test no jump and jumps delayed
+6, 10, 14, 18, 22 or 26 updates, with 6, 12, 18, 24 or 30 A
+updates truncated at the horizon. Starting the run earlier may
+trade some separation for retained speed, while a later jump
+could use that speed to clear the plant and reach the raised
+blocks at X1216.
+
+The two batches have at most 1,500 explicit schedules in total,
+before removing duplicates, with one restored comparison each.
+Observe plant clearance, actual support and separation on 7110.
+The optimistic position threshold is X1231.625 at this point,
+even granting cap through 7152. A competitive pose also needs a
+usable height, speed and camera separation for the next pipes.
+
+```sh
+for kind in above running; do
+  python3 experiments/E130-four-two-shelf-descent/pipe_exit.py "$kind"
+done
+```
