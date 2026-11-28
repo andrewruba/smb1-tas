@@ -157,3 +157,27 @@ still at 17,868 displayed frames.
 The nine batches add 3,520 changed controller histories. Run
 `python3 experiments/E089-eight-four-first-floor-jumps/catalog.py` to
 rebuild [compact evidence](evidence.json) from the ignored local runs.
+
+## Direct overflight bound
+
+The pinned last-edge jump starts at X2300.9375/Y128 after 16115.
+The dry running-jump recurrence reproduces the next 47 observed
+vertical positions, speeds, forces, and fractions with the saved A
+input. Holding A throughout is the highest unobstructed trajectory.
+Granting raw speed 40 from the first update gives the following
+collision limits under the verified small-player probes.
+
+| Jump age | Highest trajectory Y | Farthest X | Relevant contact |
+| --- | ---: | ---: | --- |
+| 41 | 65.25 | 2403.4375 | Last descending Y64–68 foot band needs X2420 |
+| 42 | 69.25 | 2405.9375 | Last update above the side-check surface needs X2419 |
+| 48 | 93.25 | 2420.9375 | Earliest horizontal overlap with either probe |
+
+A direct foothold on the raised pipe would need a Y128 takeoff
+at X2317.5 or farther east, or a takeoff from Y103 or higher at
+the recorded decorative-pipe edge. These are necessary geometric
+conditions for this one unobstructed jump. The retained E089 movie
+and [E129](../E129-eight-four-raised-side-clearance/README.md) use
+the lower foothold and a second jump. The source-only check used
+the existing E089 trace with SHA-256
+`4177516394ac6398260e164dff1d219a869bef945992944e0c2493940fe0da11`.
