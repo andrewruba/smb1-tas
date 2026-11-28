@@ -62,3 +62,24 @@ python3 experiments/E206-four-two-intermediate-roof-phase/falls.py check
 python3 experiments/E206-four-two-intermediate-roof-phase/falls.py screen
 python3 experiments/E206-four-two-intermediate-roof-phase/falls.py replay
 ```
+
+## Result from the recorded departures
+
+The nine exact archived fractions match 12 recorded horizontal
+departures. Every matched run-off starts airborne at Y32 with
+zero vertical speed and force. The independent E145 controls
+pass again, including 28 clean movement updates and six
+updates around actual side and foot corrections.
+
+The seven intermediate fractions all share fraction 248's
+collision profile through pipe height. They change some
+displayed Y coordinates, while the foot and side rows,
+foot-snap decisions, and first below-Y56 steering update
+remain identical. The first valid snap also uses the same
+Y128 boundary. Since E145's 248 comparison covers the matched
+horizontal departures, no separate steering expansion or
+emulator replay is triggered. Other takeoff heights and
+nonzero starting vertical speeds remain outside this check.
+
+The [compact evidence](evidence.json) records the profile
+groups, the archived input roots, and validated comparison traces.

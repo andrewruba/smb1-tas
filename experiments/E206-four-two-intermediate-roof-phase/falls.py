@@ -42,6 +42,7 @@ def roots():
             matched.add(row["episode_id"])
     departures = [(episode, frame, state) for episode, frame, state in corner.observed() if episode in matched]
     assert departures and len(departures) <= 24, len(departures)
+    assert all(state[2:] == (2, 32, 0, 0, 248, 255) for _, _, state in departures)
     return found, departures
 
 
