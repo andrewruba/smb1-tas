@@ -110,6 +110,15 @@ An untested longer route and its timing stay conditional.
 python3 experiments/E153-eight-four-paratroopa-load-timing/retime.py
 ```
 
+All 720 histories find the west support on 16036. The second
+Paratroopa loads on 16034 in 156 histories. There are 249
+stomps and 13 live decorative-pipe supports on 16100. Pinned
+FCEUX from power-on matches all 25 overlapping observations in
+the [selected jump](candidates/decorative-bounce.fm2). It stomps
+on 16089 and grounds at X2261.4375/Y128 with raw speed 40 on
+16100. This position still gives up too much distance for the
+first possible running foot check at the raised pipe.
+
 ## Cross above the extra plant
 
 The small-deficit branch supplies a separate route. The
@@ -134,4 +143,37 @@ pipe-entry gate.
 
 ```sh
 python3 experiments/E153-eight-four-paratroopa-load-timing/overplant.py
+```
+
+All 504 histories land on the lower floor. The jump over the
+plant reaches the east support on 16114 in 27 histories and
+on 16115 in 45. The [selected route](candidates/east-pipe.fm2)
+from power-on matches all 26 overlapping FCEUX observations
+and reaches X2297.9375/Y128 at raw speed 40 on 16114. This is
+five eighths of a pixel behind the uninterrupted reference
+line. Two archived histories reach that position with different
+acceleration remainders, 96 and 140.
+
+## Jump from the east support to the raised pipe
+
+Start with those two measured histories through 16114. Try
+a fresh running jump on 16115, or one Right+B or Left+B on
+16115 followed by the jump on 16116. Hold A for 29–32
+updates. Following the initial takeoff, keep B alone for
+zero through 31 airborne updates, preserving the scheduled
+A hold, then resume Right+B. The stock game uses the running
+vertical profile at takeoff. Coasting during the arc varies the
+acceleration remainder without slowing a capped runner. A
+Left+B step before launch can change the approach phase. The
+projected right foot reaches the raised face on 16163 at a
+height where the tested arc lengths can snap to Y96.
+
+The 768 changed histories and one control end on 16168.
+Observe X, cached speed, force and side mask on each live
+Y96 footing from 16162 through 16167. Compare the result
+to E129's near entry. Any distinct useful footing earns a
+separate controller test for the real 16183 pipe latch.
+
+```sh
+python3 experiments/E153-eight-four-paratroopa-load-timing/wall.py
 ```

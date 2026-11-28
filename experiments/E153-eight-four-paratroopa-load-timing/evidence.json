@@ -29,5 +29,75 @@
     "decorative_supports": 0,
     "manifest_sha256": "702ce2558e061ee256113f9d570d83be11b6c2e1ef9608952ddce17067c649c3",
     "closest_contact": {"episode": "one-early-j16036-a26-p0", "frame": 16099, "x": 2259.4375, "y": 133}
+  },
+  "retime": {
+    "changed": 720,
+    "controls": 1,
+    "second_loads_by_frame": {
+      "16033": 564,
+      "16034": 156
+    },
+    "stomps_by_frame": {
+      "16085": 13,
+      "16087": 47,
+      "16089": 133,
+      "16091": 56
+    },
+    "decorative_supports_by_frame": {
+      "16100": 13
+    },
+    "manifest_sha256": "b77c4dd813ed432fee31d4e978f0da8cd1883fe7cbc7471088c9b0e0d0ca1f57",
+    "verification": {
+      "episode": "c11-l16003-r16011-j16037-a27",
+      "movie": "candidates/decorative-bounce.fm2",
+      "movie_sha256": "bbd32f844b7d0b2a435f04c071fd421198eccb49717d31504d46ec17136b7c96",
+      "matching_full_ram_samples": 25,
+      "original_start_trace_frames": [
+        16031,
+        16103
+      ],
+      "trace_sha256": "c50491c53a638725fa967e405937a6a1e0b36688e5fdcac4a1e654fb463122b5",
+      "validation_sha256": "dde00579788002220505ba11c8c4609925f5661971c1e2b3678e198e9e2d29c7",
+      "second_stomp": 16089,
+      "decorative_support": {
+        "frame": 16100,
+        "x": 2261.4375,
+        "y": 128,
+        "raw_speed": 40
+      }
+    }
+  },
+  "overplant": {
+    "changed": 504,
+    "controls": 1,
+    "lower_floor_by_frame": {
+      "16064": 168,
+      "16065": 168,
+      "16066": 168
+    },
+    "east_supports_by_frame": {
+      "16114": 27,
+      "16115": 45
+    },
+    "manifest_sha256": "92a1e2cde76e84a1708051638c0027025595fc00627e97195e7b1f85d8aa886a",
+    "verification": {
+      "episode": "s0-j16036a1-k16071a31",
+      "movie": "candidates/east-pipe.fm2",
+      "movie_sha256": "528b371f7a80f7d4b4d08b42a6a5ce9da0b4d01f9a2bf8b270c2d9c6e0a3b39a",
+      "matching_full_ram_samples": 26,
+      "original_start_trace_frames": [
+        16062,
+        16118
+      ],
+      "trace_sha256": "7d836bd64fed7c2951caf5af09111c8f90f1623c2f70424e5b7f078abf5237d2",
+      "validation_sha256": "e46a83237b96fb7b6f61ee5b7245c6082fea9200d490a8156b419cc369687f0c",
+      "east_support": {
+        "frame": 16114,
+        "x": 2297.9375,
+        "y": 128,
+        "raw_speed": 40,
+        "force": 96
+      }
+    }
   }
 }
