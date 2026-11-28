@@ -1,0 +1,68 @@
+# E163 · Prepare both-direction facing at the second 4-2 brick strip
+
+R000 finishes at 17,868 displayed frames. E122 reaches the
+correct 4-2 source pipe on 7161 and the World 8 pipe on
+7711. Test whether a new camera hold can carry enough
+position for an actual 47/0 source latch by 7160. A World 8
+pipe latch by 7710 could advance playable 8-1 from 7933
+to 7912 under the measured loading phase. Score actual
+arrival and the calibrated full finish for a qualifying route.
+
+## Hypothesis
+
+E151 reaches X876.6875 at camera 745 on the last held
+update with the western low contact. E130's earlier variant
+reaches X876.75 at that camera. Both need X877 for 132
+integer pixels of separation. A prior local arithmetic
+comparison of the earlier western contact found X877.4375
+when it granted both-direction facing at the same stop.
+That opening state was hypothetical. The rightward restart
+after the last inward correction can gain more acceleration
+when facing remains different from the moving direction.
+
+`OnGroundStateSub` can set facing to 3 with Left+Right.
+`X_Physics` selects the walking cap on that preparation,
+and `CheckForJumping` gives the lower jump class at a cache
+of 24. The airborne `JumpSwimSub` preserves facing.
+Move the launch and hold to account for that different arc
+instead of assuming the running-class A11 contact transfers.
+Use actual controller inputs on the pinned, unmodified game.
+
+## Bounded scout and recovery
+
+Replay the exact E130 `fast-descent.fm2` through 6921, at
+X810.5625/Y176, grounded at raw speed 40. Set Left+Right+B
+once on 6922–6933. Take a fresh Right+B+A one to three
+updates later, using B alone on any intervening updates.
+Hold A for 10–29 updates and use Right+B otherwise. Preserve
+the original commands and controller 2. The 720 changed
+histories and restored comparison end at 6962, with at
+most 36,523 native frame advances. Record actual facing,
+first brick stop, upper floor and the closest visible
+approach. An eligible stop has facing 3, retained 47/0,
+speed zero and side timer 16 at X851–865/Y112–136.
+
+Rank distinct post-contact states on useful camera offset,
+X and early contact. Retain up to six distinct stop states,
+one per contact frame, camera and Y group. For each, press
+Left+B once on the first, second or third update after the
+stop. Compare B alone and one Right+B pulse on update 3, 5
+or 7 before running again on updates 6–11. Use B alone on
+the other setup updates and inherit the original movie
+through the selected stop. After the restart use Right+B.
+Score the last held-camera sample and live X at 6982 in
+bounded batches of at most 72 variants per selected stop.
+If a usable state remains within reach of separation 132,
+compare the exact E147 ground movement from its measured
+lower-floor landing before trying the gap and source brake.
+The optimistic ordinary position cutoff on 6982 is X911.625.
+
+```sh
+python3 experiments/E163-four-two-second-strip-facing/scout.py --check
+python3 experiments/E163-four-two-second-strip-facing/scout.py
+python3 experiments/E163-four-two-second-strip-facing/scout.py --recover
+```
+
+Keep bulk observations in ignored `local/experiments/E163/`.
+Verify representative new movement histories from power-on
+with pinned FCEUX before drawing timing conclusions.
