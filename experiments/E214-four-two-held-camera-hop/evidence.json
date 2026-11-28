@@ -1,0 +1,145 @@
+{
+  "roots": 9,
+  "validated_observed_updates": {
+    "hold": 15,
+    "release": 13,
+    "later": 15,
+    "east": 15,
+    "crest": 15
+  },
+  "archived_pose_rows": {
+    "side-0": 353,
+    "side-1": 112
+  },
+  "modeled_updates": 13724,
+  "terminal_branches": 7113,
+  "passing": 0,
+  "best_ground": {
+    "frame": 6963,
+    "x": 876.75,
+    "camera": 745,
+    "offset": 131.75,
+    "speed": 24,
+    "projected": 920.75,
+    "jumped": false,
+    "branch": 6948,
+    "parent": "experiments/E195-four-two-last-held-pixel/candidates/longer-hold.fm2",
+    "masks": [
+      65,
+      65,
+      65,
+      65,
+      65,
+      65,
+      65,
+      65,
+      65,
+      65,
+      65,
+      3,
+      3,
+      3,
+      1
+    ]
+  },
+  "best_jump": {
+    "frame": 6963,
+    "x": 876.75,
+    "camera": 745,
+    "offset": 131.75,
+    "speed": 24,
+    "projected": 920.75,
+    "jumped": true,
+    "branch": 6948,
+    "parent": "experiments/E195-four-two-last-held-pixel/candidates/longer-hold.fm2",
+    "masks": [
+      65,
+      65,
+      65,
+      65,
+      65,
+      65,
+      65,
+      65,
+      65,
+      65,
+      65,
+      3,
+      3,
+      3,
+      193
+    ]
+  },
+  "replay_trace_sha256": "0f397b0b7dd25cb2aa16b5dc515b575a9b0e80e64eaf0c3d05e3f36476638634",
+  "replay_hashes": {
+    "movie": "72211067554a5f646898fdaff838c3022bd11ae20bf6593ab5a4168c7b77df68",
+    "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+    "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+    "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+  },
+  "replay_matched_updates": 15,
+  "replay_points": [
+    {
+      "frame": 6948,
+      "x": 864.875,
+      "y": 134,
+      "raw_speed": 0,
+      "player_state": 1,
+      "camera": 745,
+      "side_timer": 16,
+      "integer_separation": 119
+    },
+    {
+      "frame": 6959,
+      "x": 871.375,
+      "y": 176,
+      "raw_speed": 18,
+      "player_state": 0,
+      "camera": 745,
+      "side_timer": 5,
+      "integer_separation": 126
+    },
+    {
+      "frame": 6962,
+      "x": 875.25,
+      "y": 176,
+      "raw_speed": 22,
+      "player_state": 0,
+      "camera": 745,
+      "side_timer": 2,
+      "integer_separation": 130
+    },
+    {
+      "frame": 6963,
+      "x": 876.75,
+      "y": 172,
+      "raw_speed": 24,
+      "player_state": 1,
+      "camera": 745,
+      "side_timer": 1,
+      "integer_separation": 131
+    },
+    {
+      "frame": 6964,
+      "x": 878.25,
+      "y": 168,
+      "raw_speed": 24,
+      "player_state": 1,
+      "camera": 747,
+      "side_timer": 0,
+      "integer_separation": 131
+    },
+    {
+      "frame": 6982,
+      "x": 905.25,
+      "y": 162,
+      "raw_speed": 24,
+      "player_state": 1,
+      "camera": 774,
+      "side_timer": 0,
+      "integer_separation": 131
+    }
+  ],
+  "x_deficit_on_6982": 6.375
+}

@@ -63,3 +63,38 @@ python3 experiments/E214-four-two-held-camera-hop/hold.py export
 
 Keep complete arithmetic logs and unselected movies under
 ignored `local/experiments/E214/`.
+
+## Verified result
+
+The model matches 73 saved updates from five pinned FCEUX
+replays. The two E195 batches supply 465 competitive archive
+rows. The screen evaluates 13,724 updates from nine distinct
+starting poses and checks 7,113 terminal branches. No branch
+reaches integer camera separation 132. The best grounded and
+jumping cases both reach X876.75 at camera 745 on 6963, a
+quarter pixel from retaining the required offset.
+
+The [fresh floor hop](candidates/fresh-floor-hop.fm2) takes
+off with Right+B+A on 6963 after three Left+Right updates.
+Pinned FCEUX from power-on matches all 15 modeled updates
+through takeoff. Mario reaches Y172 at raw speed 24 on the
+last held update. The camera advances on the next update
+and retains integer separation 131. At 6982 the hop is still
+airborne at raw speed 24 and reaches X905.25, 6.375 pixels
+short of the forward-position screen. The model granted the
+hop the faster ordinary running limit after the hold, which
+this replay does not attain.
+
+No branch qualifies for the source-pipe continuation. The
+comparison starts after the measured last brick contact.
+An earlier approach that changes the final contact or its
+inherited movement state remains outside this screen.
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E214-four-two-held-camera-hop/candidates/fresh-floor-hop.fm2 \
+  --out local/experiments/E214/fceux-jump-002 --start 6948 --end 6982
+python3 experiments/E214-four-two-held-camera-hop/catalog.py \
+  | diff -u experiments/E214-four-two-held-camera-hop/evidence.json -
+```
