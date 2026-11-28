@@ -1,0 +1,213 @@
+{
+  "parent_movie_sha256": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+  "scout": {
+    "manifest_sha256": "da14df36087af0dda300c5dcbcd6fa57c2e9fa3e565c12da68ddece6bfc9dbc4",
+    "counters": {
+      "episodes": 793,
+      "control_replays": 1,
+      "emulated_frames": 41685,
+      "comparison_frames": 37
+    },
+    "trace_sha256": "f9e172e5bfc3038d5db0b3a108d67844c85d38c05371c616ced3b528828c95d9",
+    "changed_first_supports": 12,
+    "foot_past_old_ledge": {
+      "x": 3262.0,
+      "y": 192,
+      "y_page": 1,
+      "state": 2,
+      "raw_speed": 0,
+      "cache": 20,
+      "force": 224,
+      "facing": 3,
+      "moving": 2,
+      "collision": 253
+    }
+  },
+  "braking": {
+    "manifest_sha256": "5cdf9d6ed53946fd72e5af5592e48190990a6c870c784bb82d6fb8a5b1aa3b36",
+    "counters": {
+      "episodes": 757,
+      "control_replays": 1,
+      "emulated_frames": 51690,
+      "comparison_frames": 52
+    },
+    "trace_sha256": "04234b985a05a9913a68d72fbb40242ab9fcad8bd9f814f3c4a766cd1b2ae5d2",
+    "landings": [
+      {
+        "episode": "brake01-coast2-r12320",
+        "name": "low",
+        "frame": 12318,
+        "x": 3261.9375,
+        "y": 192,
+        "y_page": 1,
+        "state": 0,
+        "raw_speed": 0,
+        "cache": 23,
+        "force": 160,
+        "facing": 3,
+        "moving": 2,
+        "collision": 253
+      },
+      {
+        "episode": "brake01-coast2-r12322",
+        "name": "low",
+        "frame": 12318,
+        "x": 3261.9375,
+        "y": 192,
+        "y_page": 1,
+        "state": 0,
+        "raw_speed": 0,
+        "cache": 23,
+        "force": 160,
+        "facing": 3,
+        "moving": 2,
+        "collision": 253
+      },
+      {
+        "episode": "brake01-coast2-r12324",
+        "name": "low",
+        "frame": 12318,
+        "x": 3261.9375,
+        "y": 192,
+        "y_page": 1,
+        "state": 0,
+        "raw_speed": 0,
+        "cache": 23,
+        "force": 160,
+        "facing": 3,
+        "moving": 2,
+        "collision": 253
+      },
+      {
+        "episode": "brake02-coast2-r12320",
+        "name": "low",
+        "frame": 12318,
+        "x": 3261.9375,
+        "y": 192,
+        "y_page": 1,
+        "state": 0,
+        "raw_speed": 0,
+        "cache": 23,
+        "force": 188,
+        "facing": 3,
+        "moving": 2,
+        "collision": 253
+      },
+      {
+        "episode": "brake02-coast2-r12322",
+        "name": "low",
+        "frame": 12318,
+        "x": 3261.9375,
+        "y": 192,
+        "y_page": 1,
+        "state": 0,
+        "raw_speed": 0,
+        "cache": 23,
+        "force": 188,
+        "facing": 3,
+        "moving": 2,
+        "collision": 253
+      },
+      {
+        "episode": "brake02-coast2-r12324",
+        "name": "low",
+        "frame": 12318,
+        "x": 3261.9375,
+        "y": 192,
+        "y_page": 1,
+        "state": 0,
+        "raw_speed": 0,
+        "cache": 23,
+        "force": 188,
+        "facing": 3,
+        "moving": 2,
+        "collision": 253
+      }
+    ]
+  },
+  "earlier_facing": {
+    "manifest_sha256": "ed107635b250be064ed1bad94127f0e5d3f2176b11e8b391eb9b788828e802c7",
+    "counters": {
+      "episodes": 757,
+      "control_replays": 1,
+      "emulated_frames": 72886,
+      "comparison_frames": 80
+    },
+    "trace_sha256": "c51e1533178a9c1521aa4978c9cff25e8a50938603d39735f7542f3251e32736",
+    "landings": [],
+    "confirmed_rebound_histories": 756
+  },
+  "replay": {
+    "hashes": {
+      "movie": "052b7cd418738305caa110dc4ea4c24bbd517157136f1e027ec85eacb24f971c",
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+      "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+    },
+    "trace_sha256": "8e5b77df9ee210742e3ac58e4f1ebfc6786733bb9008bac0d97cba434452b455",
+    "matched_full_ram_observations": 11,
+    "checkpoints": {
+      "12317": {
+        "x": 3261.9375,
+        "y": 192,
+        "y_page": 1,
+        "state": 0,
+        "raw_speed": 0,
+        "cache": 21,
+        "force": 64,
+        "facing": 3,
+        "moving": 2,
+        "collision": 253
+      },
+      "12318": {
+        "x": 3262.0,
+        "y": 188,
+        "y_page": 1,
+        "state": 1,
+        "raw_speed": 1,
+        "cache": 1,
+        "force": 224,
+        "facing": 3,
+        "moving": 1,
+        "collision": 255
+      },
+      "12339": {
+        "x": 3283.4375,
+        "y": 185,
+        "y_page": 1,
+        "state": 1,
+        "raw_speed": 0,
+        "cache": 24,
+        "force": 0,
+        "facing": 3,
+        "moving": 1,
+        "collision": 254
+      },
+      "12341": {
+        "x": 3283.1875,
+        "y": 193,
+        "y_page": 1,
+        "state": 1,
+        "raw_speed": -2,
+        "cache": 2,
+        "force": 96,
+        "facing": 3,
+        "moving": 2,
+        "collision": 254
+      },
+      "12344": {
+        "x": 3282.8125,
+        "y": 205,
+        "y_page": 1,
+        "state": 1,
+        "raw_speed": -2,
+        "cache": 2,
+        "force": 96,
+        "facing": 3,
+        "moving": 2,
+        "collision": 255
+      }
+    }
+  }
+}

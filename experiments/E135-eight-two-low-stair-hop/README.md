@@ -111,3 +111,38 @@ section with that single earlier edit. Branch at 12246 and
 preserve 12248–12274. Record 12247, the actual rebound,
 and the lower ledge. The ceiling including parent passes
 is 72,886 advances through 12326.
+
+## Verified result
+
+The last 756 histories preserve the predicted raw 40,
+left facing, and force 32 at the paratroopa rebound.
+They produce no Y192 grounded arrival on the old ledge.
+The first attempt to start this batch still used the
+later branch frame and was rejected by the harness before
+emulation. The completed run uses the declared 12246
+branch with the same controller schedules.
+
+Across the three batches, 2,304 changed histories and
+three restoration checks complete. The deepest real
+[shallow hop](candidates/shallow-first-hop.fm2) reaches
+X3283.1875/Y193 on 12341 from the original ledge. It
+is 13/16 pixel short of the lower foot threshold and
+continues falling. Pinned FCEUX 2.8.0 verifies the movie
+from power-on through 12344 and matches all eleven
+overlapping full-RAM observations.
+
+The measured approaches supply neither a moving old-ledge
+start nor the new stair support. The farther-east X3262
+setup needs actual ground for its first A press. A different
+contact would also need to reach the X3288 head threshold
+to begin the donor-style underside continuation. No trial
+reaches the flag or measures a new next-section start.
+See the [compact evidence](evidence.json).
+
+```sh
+python3 experiments/E135-eight-two-low-stair-hop/return_ledge.py
+python3 experiments/E135-eight-two-low-stair-hop/return_ledge.py --facing
+cp experiments/E135-eight-two-low-stair-hop/candidates/shallow-first-hop.fm2 local/experiments/E135/hop.fm2
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy python3 experiments/E105-eight-four-nearer-fish/verify.py --movie local/experiments/E135/hop.fm2 --out local/experiments/E135/fceux-hop-001 --start 12316 --end 12344
+python3 experiments/E135-eight-two-low-stair-hop/catalog.py
+```
