@@ -89,3 +89,21 @@ python3 -B experiments/E253-four-two-earlier-roof-reland/reland.py select
 python3 -B experiments/E253-four-two-earlier-roof-reland/reland.py report \
   | diff -u experiments/E253-four-two-earlier-roof-reland/evidence.json -
 ```
+
+## Lower-speed run-off comparison
+
+The original selection favors the earliest exit and keeps only the
+rightward +31 to +34 roof landings. Rank all distinct observed near-lip
+ground states from the scouts using the E131 ground physics for the
+three planned steering updates and the E145 fall and terrain checks
+after they leave the roof. Check this arithmetic against the six
+completed native run-off batches before relying on its rankings.
+
+Exclude the already tested roots. Choose up to six slower roots with
+distinct right-pipe outcomes or vertical fractions, favoring the best
+relaxed return at 7710. For each selected root, replay all four
+horizontal masks with B on each of the next three updates. Continue
+Left+B through 7665. Cap the supplement at 384 changed histories
+plus direct and restored controls. Confirm the best actual support
+from power-on in pinned FCEUX. If an actual support meets the bound,
+test its World 8 pipe entry and the calibrated finish in gameplay.
