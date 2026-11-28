@@ -17,5 +17,35 @@
       "clearance": {"frame": 6939, "x": 853.4375, "y": 119, "raw_speed": 40},
       "stop": {"frame": 6941, "x": 857.4375, "y": 118, "raw_speed": 0, "camera": 746}
     }
+  },
+  "recovery": {
+    "left": {
+      "seeds": 6,
+      "changed": 960,
+      "controls": 1,
+      "maximum_integer_separation": 131,
+      "maximum_x_at_6982": 916.25,
+      "maximum_x_with_separation_131_at_6982": 914.625,
+      "manifest_sha256": "6e6de7a0d1de093f007ada51bc9655b713fd10cb566a20e42b954f91ac90580d"
+    },
+    "right": {
+      "seeds": 4,
+      "changed": 640,
+      "controls": 1,
+      "maximum_integer_separation": 127,
+      "maximum_x_at_6982": 903.375,
+      "manifest_sha256": "2d29d99e0eecb41831e8b77cdca7e94d0827fe1d1edfaf3b5c9bf6b961ec7f31"
+    },
+    "verification": {
+      "episode": "c745-0-p0-r6950-g6961n4",
+      "movie": "candidates/held-camera.fm2",
+      "movie_sha256": "bd97b596d38140a9a183eb19c728cce6768bc6146a22d88ca0856266ea8595ea",
+      "original_start_trace_frames": [6941, 6982],
+      "matching_full_ram_samples": 21,
+      "trace_sha256": "cbc03218b9403dcff2f9c09ab4625a03c78f57a80619a894b19662b33af89dfa",
+      "validation_sha256": "40ff3f28711357c4408178a199d42c8e10b67f6d7a41d92241218be90a7ddaa6",
+      "last_hold": {"frame": 6964, "x": 876.6875, "camera": 745, "raw_speed": 24},
+      "shortfall_pixels": 0.3125
+    }
   }
 }

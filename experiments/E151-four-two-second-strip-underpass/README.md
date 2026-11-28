@@ -80,3 +80,28 @@ for face in left right; do
   python3 experiments/E151-four-two-second-strip-underpass/recover.py "$face"
 done
 ```
+
+## Camera recovery result
+
+The left-facing batch completes 960 histories from six
+stops. The right-facing batch completes 640 from four.
+The greatest integer separation is 131 for left-facing
+and 127 for right-facing. The [closest hold](candidates/held-camera.fm2)
+reaches X876.6875 at camera 745 and raw 24 on 6964. It
+is 5/16 pixel short of the next separation. On 6965 the
+camera resumes at 747 and separation stays 131. The
+later approaches therefore supply no qualified gap or
+source-pipe continuation.
+
+Pinned FCEUX 2.8.0 matches all 21 overlapping full game
+RAM samples from the original start. See the [compact
+evidence](evidence.json) for the three batch manifests and
+both selected replay observations.
+
+```sh
+cp experiments/E151-four-two-second-strip-underpass/candidates/held-camera.fm2 local/experiments/E151/held-camera.fm2
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie local/experiments/E151/held-camera.fm2 \
+  --out local/experiments/E151/fceux-held-camera-repeat --start 6941 --end 6982
+```
