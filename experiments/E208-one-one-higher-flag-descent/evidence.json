@@ -1,0 +1,225 @@
+{
+  "definition_commit": "4351fc8",
+  "conditional_timer_gate": 1816,
+  "playable_one_two_target": 2465,
+  "model": {
+    "report": "local/experiments/E208/model.json",
+    "report_sha256": "c93e778d8d51d20d7ced931758d5364164bc7ec970d83e1d05d5b3eb76fdf772",
+    "checked_archived_fceux_updates": {
+      "early-floor": 11,
+      "best-contact": 10
+    },
+    "arms": {
+      "stock": {
+        "source_milestones": "local/experiments/E164/scout-stock-001/milestones.csv",
+        "source_milestones_sha256": "6a64be2d97bc894d1ee99710e5f2b9b39b859d8dfd8d60eff5f52b05b48d3dc8",
+        "distinct_roots": 11,
+        "completed": true,
+        "modeled_advances": 5048,
+        "first_empty_completed_layer": 1283,
+        "direct_flag_contacts": 0
+      },
+      "lead": {
+        "source_milestones": "local/experiments/E164/scout-lead-001/milestones.csv",
+        "source_milestones_sha256": "3e436214aad604053c34e5b51cddc8ede7938cf2cb32065a8ea1deaee0c18784",
+        "distinct_roots": 11,
+        "completed": true,
+        "modeled_advances": 4168,
+        "first_empty_completed_layer": 1282,
+        "direct_flag_contacts": 0
+      }
+    }
+  },
+  "native": {
+    "run": "local/experiments/E208/replay-001/run.json",
+    "run_sha256": "4c9879041966101cfb278dc57b3c374e84cd4519bc24ea483b9ef38185f3e996",
+    "episodes": 4,
+    "control_replays": 1,
+    "emulated_frames": 8408,
+    "comparison_frames": 1472
+  },
+  "fceux": {
+    "observed_frames": [
+      1278,
+      2520
+    ],
+    "replays": {
+      "stock": {
+        "archived_episode": {
+          "parent": "stock",
+          "episode": "j1202h10-j1232h3",
+          "sha256": "1b2d446368818ba045de8469d9968551b32ff9f5b06932baebfb00c6832eebe8",
+          "ram_sha256": "30485c5aa7bbb7b801bcbaa293cc955d14283b90bb85b2378233ee9010de2dee",
+          "height": 141,
+          "y_speed": 4,
+          "y_fraction": 248,
+          "x": 3148.4375,
+          "speed": 40,
+          "force": 220
+        },
+        "movie": "candidates/higher-stock.fm2",
+        "movie_sha256": "c2853c06cabb5539b245f039ec3d333564e525a85c0220083ae15543a16de730",
+        "trace": "local/experiments/E208/archive-stock-fceux-001/trace.csv",
+        "trace_sha256": "44ffd27417f4d4c6abb326d61f91098182e6bcfd7693949ce297b05f28ad44f9",
+        "native_full_ram_matches": 20,
+        "flag": 1282,
+        "castle": 1443,
+        "six_interval_timer": 1846,
+        "playable_one_two": 2507,
+        "samples": [
+          {
+            "frame": 1278,
+            "x": 3148.4375,
+            "y": 141,
+            "speed": 40,
+            "cached_speed": 40,
+            "y_speed": 4,
+            "y_fraction": 248,
+            "force": 220,
+            "engine": 8,
+            "movement_state": 1
+          },
+          {
+            "frame": 1281,
+            "x": 3155.9375,
+            "y": 153,
+            "speed": 40,
+            "cached_speed": 40,
+            "y_speed": 4,
+            "y_fraction": 248,
+            "force": 220,
+            "engine": 8,
+            "movement_state": 1
+          },
+          {
+            "frame": 1282,
+            "x": 3161.4375,
+            "y": 157,
+            "speed": 0,
+            "cached_speed": 40,
+            "y_speed": 4,
+            "y_fraction": 248,
+            "force": 0,
+            "engine": 4,
+            "movement_state": 3
+          },
+          {
+            "frame": 1287,
+            "x": 3161.4375,
+            "y": 159,
+            "speed": 0,
+            "cached_speed": 40,
+            "y_speed": 0,
+            "y_fraction": 247,
+            "force": 0,
+            "engine": 4,
+            "movement_state": 3
+          },
+          {
+            "frame": 1289,
+            "x": 3161.4375,
+            "y": 159,
+            "speed": 0,
+            "cached_speed": 40,
+            "y_speed": 0,
+            "y_fraction": 247,
+            "force": 0,
+            "engine": 4,
+            "movement_state": 3
+          }
+        ]
+      },
+      "lead": {
+        "archived_episode": {
+          "parent": "lead",
+          "episode": "j1202h10-j1232h3",
+          "sha256": "c4a077b9e81775f5aa60c9de852e6dfc8d0360ff4ea09a78f8f393d71a84bbc4",
+          "ram_sha256": "56500bc781c4f44d851013585c774c41fc7dd63524e022ad9dbc8f3a544ebe2d",
+          "height": 141,
+          "y_speed": 4,
+          "y_fraction": 248,
+          "x": 3149.0625,
+          "speed": 40,
+          "force": 52
+        },
+        "movie": "candidates/higher-lead.fm2",
+        "movie_sha256": "23dd620e191fbc4cb6d8f2671874bd584cd5226a4d69ceac12195226cff11ad4",
+        "trace": "local/experiments/E208/archive-lead-fceux-001/trace.csv",
+        "trace_sha256": "3984564542ce6dfe3d30994fd0d949951941146caa5cfda3b26f253f237d2e6b",
+        "native_full_ram_matches": 20,
+        "flag": 1282,
+        "castle": 1444,
+        "six_interval_timer": 1847,
+        "playable_one_two": 2507,
+        "samples": [
+          {
+            "frame": 1278,
+            "x": 3149.0625,
+            "y": 141,
+            "speed": 40,
+            "cached_speed": 40,
+            "y_speed": 4,
+            "y_fraction": 248,
+            "force": 52,
+            "engine": 8,
+            "movement_state": 1
+          },
+          {
+            "frame": 1281,
+            "x": 3156.5625,
+            "y": 153,
+            "speed": 40,
+            "cached_speed": 40,
+            "y_speed": 4,
+            "y_fraction": 248,
+            "force": 52,
+            "engine": 8,
+            "movement_state": 1
+          },
+          {
+            "frame": 1282,
+            "x": 3161.0625,
+            "y": 157,
+            "speed": 0,
+            "cached_speed": 40,
+            "y_speed": 4,
+            "y_fraction": 248,
+            "force": 0,
+            "engine": 4,
+            "movement_state": 3
+          },
+          {
+            "frame": 1287,
+            "x": 3161.0625,
+            "y": 159,
+            "speed": 0,
+            "cached_speed": 40,
+            "y_speed": 0,
+            "y_fraction": 247,
+            "force": 0,
+            "engine": 4,
+            "movement_state": 3
+          },
+          {
+            "frame": 1289,
+            "x": 3161.0625,
+            "y": 159,
+            "speed": 0,
+            "cached_speed": 40,
+            "y_speed": 0,
+            "y_fraction": 247,
+            "force": 0,
+            "engine": 4,
+            "movement_state": 3
+          }
+        ]
+      }
+    },
+    "toolchain_sha256": {
+      "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+      "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+      "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+    }
+  }
+}

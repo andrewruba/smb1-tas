@@ -69,4 +69,35 @@ ignored `local/experiments/E208/`.
 
 ## Results
 
-Gameplay pending.
+Both arms completed with no direct flag contact. The stock group used
+5,048 modeled updates and the faster-surface group used 4,168. The
+permissive reachability checks found no remaining viable modeled pose
+after 1283 in the stock group or after 1282 in the faster-surface group.
+The calculation covered all 22 archived starts.
+
+The two unchanged archive witnesses attach at Y157 on 1282 and enter
+ordinary flag lowering. This happens five updates before the proposed
+Y176 support. Both witnesses are still attached at Y159 on 1287 and
+1289. They start playable 1-2 on 2507, one interval after R000.
+
+| Route | Flag contact | Castle task 2 | Six-interval timer | Playable 1-2 |
+| --- | ---: | ---: | ---: | ---: |
+| R000 | 1288 / Y164 | 1414 | 1817 | 2486 |
+| [Higher stock](candidates/higher-stock.fm2) | 1282 / Y157 | 1443 | 1846 | 2507 |
+| [Higher faster-surface](candidates/higher-lead.fm2) | 1282 / Y157 | 1444 | 1847 | 2507 |
+
+The native comparison completed 8,408 frame advances and matched the
+restored R000 control over 1,472 updates. Both power-on FCEUX replays
+reached the measured split and matched 20 full-RAM native samples each.
+The earlier pole contact yielded no timing improvement in these
+approaches. The selected replays ended on frame 2520.
+[Compact evidence](evidence.json)
+
+```sh
+for parent in stock lead; do
+  QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+    python3 experiments/E105-eight-four-nearer-fish/verify.py \
+    --movie "experiments/E208-one-one-higher-flag-descent/candidates/higher-$parent.fm2" \
+    --out "local/experiments/E208/replay-$parent" --start 1278 --end 2520
+done
+```
