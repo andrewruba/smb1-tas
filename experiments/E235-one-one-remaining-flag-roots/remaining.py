@@ -102,6 +102,9 @@ def replay():
         report = json.loads((OUT / f"{parent}.json").read_text())
         assert report["parent"] == parent
         arms.update({f"{parent}-{name}": arm for name, arm in report["arms"].items()})
+    ground = OUT / "ground-stock.json"
+    if ground.exists():
+        arms["stock-ground-equivalent"] = json.loads(ground.read_text())["arm"]
     selected = earlier.selected(dict(arms=arms))
     if not selected:
         print("No direct contact to replay.")

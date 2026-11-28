@@ -57,3 +57,33 @@ python3 -B experiments/E235-one-one-remaining-flag-roots/remaining.py model stoc
 python3 -B experiments/E235-one-one-remaining-flag-roots/remaining.py model lead
 python3 -B experiments/E235-one-one-remaining-flag-roots/remaining.py replay
 ```
+
+## Complete the capped stock floor group
+
+Both combined arms reached the 24-million-update cap. The per-height
+fallback completed all 69 faster-surface roots and 45 of 69 stock
+roots. The stock Y176 group reached 24 million advances on 1287.
+All 24 starts in that group are already grounded on the continuous
+main floor. From Y176, a non-jump update changes horizontal movement
+while the Y208 floor keeps the vertical state grounded. A fresh A
+press resets the vertical fraction, force, origin, gravity, and
+speed from the retained horizontal cache. Retain the full horizontal
+state and previous A. Use one input history per equivalent grounded
+Y176 state, leaving all other heights and airborne states intact.
+
+Recheck the existing model controls, the floor and side tiles in the
+reachable region, and every one-update outcome from each raw archived
+root against its equivalent state. The 24 stock starts reduce to
+17 states under that equivalence. From this floor at least two
+rising updates are needed after the A edge, plus a release if A was
+already pressed. Use this lower bound for pruning grounded Y176 and
+the previous permissive cut elsewhere. The additional arm is bounded
+to 36 million advances and one million live states, keeping both
+parent totals below the original 96-million-update caps. A completed
+arm covers all 24 starts. Retain any leading controller history for
+the same actual flag, timing, and playable comparison as above.
+
+```sh
+python3 -B experiments/E235-one-one-remaining-flag-roots/ground.py check
+python3 -B experiments/E235-one-one-remaining-flag-roots/ground.py model
+```
