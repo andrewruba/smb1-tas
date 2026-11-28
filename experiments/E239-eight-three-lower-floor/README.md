@@ -93,3 +93,38 @@ for seed in fast slow; do
   python3 -B experiments/E239-eight-three-lower-floor/recovery.py play "$seed"
 done
 ```
+
+## Bound the falling return from a Y192 catch
+
+Both fresh-jump batches completed. All 384 changed histories return
+to the Y176 floor. None reaches another Y192 support after the jump.
+Check whether simply retiming the crossing can reach the left-side
+probe at integer X3326. This is a source calculation from the observed
+Y192 catches and the loaded open gap and floor. It uses no new movie.
+
+For each of the three dry jump profiles, calculate the vertical
+updates for initial A holds of one through 44 updates. The first
+release latches fall gravity until the next jump, and a longer hold
+has the same ascent as a hold through the apex. Check the predicted
+vertical motion against every pre-landing update in both recovery
+batches. The probes have no head tile in this region during the rise
+from Y192. The square floor starts at Y208, while the head can sample
+at most Y206 on its first rising update and less on later rising
+updates. The earlier overhead blocks are above the whole arc.
+
+Any descending route avoiding an ordinary landing must stay below
+integer X3316 on its last Y176–180 update. After reaching X3316,
+each foot check at Y181–191 either subtracts a pixel from rightward
+motion or adds a pixel to nonpositive motion. Grant up to 1.5 pixels
+of eastward progress on every update of that band, even when the
+check clears raw speed. Grant the whole 2.5 running pixels again on
+the first Y192–196 update. Compare the resulting X to the left-side
+probe at X3326. If it falls short, the right-side check clears any
+forward speed and moves Mario back to the west edge. On that fixed
+row, the masked rightward update cannot advance until another jump.
+This calculation concerns the ordinary floor and jump from Y192.
+Different supports and other position-changing actors are separate.
+
+```sh
+python3 -B experiments/E239-eight-three-lower-floor/return_bound.py
+```
