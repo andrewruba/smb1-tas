@@ -181,6 +181,7 @@ R000 is the published reference. Later entries are locally verified project best
 | [E162: Change the fractional landing phase on the 4-2 warp roof](experiments/E162-four-two-roof-landing-phase/README.md) | no_gain | R000 | Sixty roof approaches preserve warp activation and give ten vertical fractions. The widened zero-fraction screen covers 912 departures and 10,013,284 modeled updates. Pinned FCEUX verifies the setup and two drops. The best relaxed return stays 1.8125 pixels short of the earlier World 8 pipe gate. |
 | [E163: Prepare both-direction facing at the second 4-2 brick strip](experiments/E163-four-two-second-strip-facing/README.md) | planned | R000 | Try a walking-class jump with both-direction facing under the X864 strip, then measure the inward corrections and camera hold for the earlier 4-2 source pipe. |
 | [E164: Skip a 1-1 staircase landing before the flag approach](experiments/E164-one-one-early-stair-descent/README.md) | planned | R000 | Test longer jumps from the Y96 stair to reach Y48 directly and enable a different descent into the 1-1 flag base. |
+| [E165: Rebound from the lower raised-pipe foothold in 8-4](experiments/E165-eight-four-raised-pipe-approach/README.md) | planned | R000 | Test a running walljump from the archived Y112 footing at 16163, with a short westward preparation and varied recovery to the raised pipe. |
 
 See [the workflow](docs/WORKFLOW.md) for experiment setup, promotion, and commit conventions.
 Regenerate with `python3 scripts/update_progress.py`; verify with `python3 scripts/update_progress.py --check`.
