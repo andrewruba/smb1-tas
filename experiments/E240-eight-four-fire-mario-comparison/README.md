@@ -108,3 +108,37 @@ done
 QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 -B \
   experiments/E240-eight-four-fire-mario-comparison/top_floor.py play fire
 ```
+
+## Verified result
+
+Both original movies preserve Fire Mario through the axe. Pinned
+FCEUX verifies the five room durations as **694, 437, 365, 870 and
+278** frames to the internal axe event, matching R000 at every
+comparable room boundary. The 3728M retry completes the whole window.
+Of 267 compared room-two inputs, the two originals differ on 214.
+
+| Movie | Wall support | First upper support | Earlier deadline | Actual latch |
+| --- | --- | --- | --- | --- |
+| 3665M | +246, X2419.1875/Y96, cache 36 | +257, X2423.125/Y64, raw 15 | +266, X2436.0625/Y64 with Right+B | +267 |
+| 3728M | +246, X2419.1875/Y96, cache 40, crouched | +267, X2436.9375/Y64 | +266, X2435.4375/Y61, airborne | +267 |
+
+Elapsed frames are relative to playable room two. After 226,580
+grounded Fire Mario model advances and 5,448 small-Mario advances,
+the best effective Down in both cases is X2435.9375. The Fire
+leader changes only update 266 from Right+B to Up+Down+B. Pinned
+FCEUX confirms the **1/16-pixel miss** on that update and the
+original fish-room control frame 65645. The simultaneous Up and Down
+inputs were preserved in the movie and effective Down was observed.
+
+Both original warpless routes select water at fish-room update 160,
+one earlier than R000, at X3456/Y113 with raw +1 and camera X3345.
+MrWint's return reaches X3406.4375/Y80 on update 194, 15/16 pixel
+farther west than R000 on that deadline. The mouth still needs
+X3404.9375 or farther west. All three latch on update 195.
+
+```sh
+python3 -B experiments/E240-eight-four-fire-mario-comparison/catalog.py \
+  | diff -u experiments/E240-eight-four-fire-mario-comparison/evidence.json -
+python3 -B experiments/E240-eight-four-fire-mario-comparison/top_floor.py report \
+  | diff -u experiments/E240-eight-four-fire-mario-comparison/grounded-evidence.json -
+```

@@ -3,11 +3,12 @@
 
 import argparse
 import json
+from pathlib import Path
 import sys
 
-from catalog import NEAR_MISS, capture, signed, world_x
+from catalog import NEAR_MISS, capture, room, sample, signed, world_x
 from observe import OUT, ROOT, SOURCES, checked, digest, load
-from observe_long import run
+import observe_long
 
 
 sys.path.insert(0, str(ROOT / "experiments/E108-eight-four-final-acceleration-bound"))
@@ -81,22 +82,44 @@ def scan(name, source):
                 masks=list(selected), qualifying=x >= 2436 * 16)
 
 
-def movie_with_masks(source, selected, branch, out):
+def edited_bytes(source, selected, branch):
     movie = source["movie"].read_bytes().splitlines(keepends=True)
     frames = [index for index, row in enumerate(movie) if row.startswith(b"|")]
     for index, raw in zip(frames[branch:branch + len(selected)], selected, strict=True):
         fields = movie[index].split(b"|")
         fields[2] = "".join(button if raw & (1 << bit) else "." for bit, button in enumerate(BUTTONS)).encode()
         movie[index] = b"|".join(fields)
-    with out.open("xb") as stream:
-        stream.write(b"".join(movie))
+    return b"".join(movie)
+
+
+def observed():
+    results = {case: load(OUT / f"top-{case}.json") for case in CASES}
+    for case, result in results.items():
+        assert result == scan(case, root(case))
+    start, deadline, finish = CASES["fire"]
+    movie = OUT / "source/top-fire.fm2"
+    assert movie.read_bytes() == edited_bytes(root("fire"), results["fire"]["masks"], start)
+    receipt, trace = capture(OUT / "top-fire-001", digest(movie), load(ROOT / "toolchain.json"),
+                              observe_long.WORKER, Path(observe_long.__file__))
+    attempt = sample(deadline, trace[deadline])
+    assert attempt["engine"] == 8 and attempt["effective_down"] and attempt["x"] == results["fire"]["x"]
+    assert trace[deadline + 1][0x0E] == 3
+    assert next(frame for frame, ram in trace.items() if room(ram, 3, 3128)) == finish
+    evidence = dict(attempt=attempt, later_latch=sample(deadline + 1, trace[deadline + 1]),
+                    fish_room=finish, movie_sha256=digest(movie), trace_sha256=receipt["trace_sha256"])
+    print(json.dumps(dict(model=results, pinned=evidence), indent=2))
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", choices=("check", "model", "play"))
-    parser.add_argument("case", choices=tuple(CASES))
+    parser.add_argument("action", choices=("check", "model", "play", "report"))
+    parser.add_argument("case", nargs="?", choices=tuple(CASES))
     args = parser.parse_args()
+    if (args.case is None) != (args.action == "report"):
+        parser.error("Use report without a case, or specify fire or small")
+    if args.action == "report":
+        observed()
+        return
     source = root(args.case)
     if args.action == "check":
         print(dict(case=args.case, grounded_start=source["start"], verified_updates=source["controls"]))
@@ -113,8 +136,9 @@ def main():
     assert args.case == "fire" or result["qualifying"], "A small-Mario probe requires a projected lead"
     movie = OUT / "source" / f"top-{args.case}.fm2"
     start, _, room_end = CASES[args.case]
-    movie_with_masks(source, result["masks"], start, movie)
-    run(movie, OUT / f"top-{args.case}-001", start, room_end + 16)
+    with movie.open("xb") as stream:
+        stream.write(edited_bytes(source, result["masks"], start))
+    observe_long.run(movie, OUT / f"top-{args.case}-001", start, room_end + 16)
 
 
 if __name__ == "__main__":

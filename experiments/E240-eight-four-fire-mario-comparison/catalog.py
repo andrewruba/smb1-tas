@@ -2,6 +2,7 @@
 """Compare the 8-4 room and raised-pipe timing of the original movies."""
 
 import json
+from pathlib import Path
 
 from observe import DRIVER, OUT, ROOT, SOURCES, WORKER, checked, digest, load, rows, window
 import observe_long
@@ -10,7 +11,8 @@ import observe_long
 BASELINE = ROOT / "local/experiments/E017/physics-baseline-001"
 NEAR_MISS = ROOT / "local/experiments/E129/fceux-three-update-arc-001"
 REFERENCE = {"castle": 15223, "room_two": 15917, "raised_latch": 16184, "fish": 16354,
-             "water": 16719, "final_room": 17589, "internal_axe": 17867}
+             "fish_load": 16515, "fish_latch": 16549, "water": 16719, "final_room": 17589,
+             "internal_axe": 17867}
 
 
 def world_x(ram):
@@ -60,7 +62,8 @@ def controls(runtime):
         row = points[REFERENCE[label]]
         assert (row["engine"], row["task"], row["mode"]) == ("8", "3", "1")
         assert 256 * int(row["x_page"]) + int(row["x"]) == x
-    assert points[16184]["engine"] == "3" and points[17867]["mode"] == "2"
+    assert points[16184]["engine"] == points[16549]["engine"] == "3" and points[17867]["mode"] == "2"
+    assert (points[16515]["area_pointer"], points[16515]["entrance_page"]) == ("2", "0")
     receipt, near = capture(NEAR_MISS, digest(ROOT / "experiments/E129-eight-four-raised-side-clearance/candidates/three-update-arc.fm2"), runtime)
     attempt = sample(16183, near[16183])
     assert attempt["x"] == 2435.9375 and attempt["y"] == 64 and attempt["effective_down"]
@@ -76,7 +79,7 @@ def one_movie(case, runtime):
         receipt, frames = capture(OUT / "3665M-001", digest(movie), runtime)
     else:
         receipt, frames = capture(OUT / "3728M-002", digest(movie), runtime,
-                                  observe_long.WORKER, ROOT / observe_long.__file__)
+                                  observe_long.WORKER, Path(observe_long.__file__))
     assert (receipt["start_frame"], receipt["end_frame"]) == window(case)
     splits = {}
     for label, area, x in (("castle", 3, 40), ("room_two", 3, 1848), ("fish", 3, 3128),
@@ -88,6 +91,8 @@ def one_movie(case, runtime):
                                   if frames[f][0x0E] == 3 and frames[f - 1][0x0E] == 8)
     splits["fish_latch"] = next(f for f in range(fish + 1, water)
                                 if frames[f][0x0E] == 3 and frames[f - 1][0x0E] == 8 and frames[f][0x750] == 2)
+    splits["fish_load"] = next(f for f in range(fish + 1, splits["fish_latch"] + 1)
+                               if (frames[f][0x750], frames[f][0x751]) == (2, 0))
     for label, destination in (("raised_latch", [101, 12]), ("fish_latch", [2, 0])):
         row = sample(splits[label], frames[splits[label]])
         assert row["effective_down"] and row["destination"] == destination
@@ -109,7 +114,10 @@ def one_movie(case, runtime):
     result = dict(trace_sha256=receipt["trace_sha256"], movie_sha256=digest(movie), splits=splits,
                   elapsed_rooms=[b - a for a, b in zip(rooms[:-1], rooms[1:])], power=power,
                   wall=sample(wall, frames[wall]), top=sample(top, frames[top]),
-                  earlier_deadline=sample(second + 266, frames[second + 266]), raised=detail)
+                  earlier_deadline=sample(second + 266, frames[second + 266]), raised=detail,
+                  fish_turn={name: sample(fish + offset, frames[fish + offset])
+                             for name, offset in (("load", splits["fish_load"] - fish), ("landing", 177),
+                                                  ("launch-prep", 178), ("earlier-deadline", 194))})
     return result, pads[second:latch]
 
 
@@ -122,9 +130,13 @@ def main():
         results[case] = result
         inputs.append(moves)
     differences = [i for i, (one, two) in enumerate(zip(*inputs), 1) if one[2] != two[2]]
+    failed = OUT / "3728M-001"
+    assert load(failed / "validation.json")["status"] == "failed"
+    assert (failed / "trace.csv").stat().st_size == 0
     print(json.dumps(dict(reference=reference, movies=results,
                           room_two_pad_rows_compared=min(map(len, inputs)),
-                          differing_room_two_pad_updates=differences), indent=2))
+                          differing_room_two_pad_updates=differences,
+                          incomplete_first_3728M_sha256=digest(failed / "validation.json")), indent=2))
 
 
 if __name__ == "__main__":
