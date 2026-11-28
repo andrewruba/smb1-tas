@@ -42,3 +42,9 @@ done
 
 Bulk observations and unselected movies stay in ignored
 `local/experiments/E142/`.
+
+The initial anchor run decoded the older E039 movie masks
+using the horizontal physics model's bit order. It restored
+only the E106 branches and stopped before running the model.
+The corrected anchor batch uses the E039 archive's original
+high-bit-first movie order.

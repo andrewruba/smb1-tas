@@ -22,11 +22,17 @@ spec.loader.exec_module(hop)
 MASKS = (*range(8), *range(64, 72))
 GROUND = tuple((raw, hop.input_class(raw, True, True)) for raw in MASKS)
 LOADED = {**hop.FLOOR, "0x0750": 2, "0x0751": 0, "0x0785": 0, "0x0723": 0}
+ANCHOR_BATCH = "anchors-decoded"
 
 
 def rows(path):
     with path.open(newline="") as stream:
         yield from csv.DictReader(stream)
+
+
+def archived_pad(raw):
+    return "".join(button if raw & (0x80 >> index) else "."
+                   for index, button in enumerate("RLDUTSBA"))
 
 
 def beam_prefixes():
@@ -45,7 +51,7 @@ def beam_prefixes():
         for index, row in enumerate(ranked[:12], 1):
             masks = bytes.fromhex(row["masks_hex"])
             assert len(masks) == frame - SOURCE_PIVOT
-            pads = {f: hop.mask(raw) for f, raw in enumerate(masks, SOURCE_PIVOT + 1)}
+            pads = {f: archived_pad(raw) for f, raw in enumerate(masks, SOURCE_PIVOT + 1)}
             yield f"beam-f{frame}-{index:02d}", frame, pads
 
 
@@ -87,7 +93,7 @@ def batch(trials, end):
 
 
 def anchors(records):
-    folder = OUT / "anchors-001"
+    folder = OUT / f"{ANCHOR_BATCH}-001"
     run = json.loads((folder / "run.json").read_text())
     path = folder / "trace.csv"
     assert run["status"] == "complete" and hop.digest(path) == run["outputs_sha256"][path.name]
@@ -167,7 +173,7 @@ def main():
     path = OUT / "ground-model.json"
     if args.stage == "anchors":
         trials = [dict(id=name, edits=hop.spans(pads)) for name, (_, pads) in records.items()]
-        hop.run_batch("anchors", batch(trials, LAST), output=OUT)
+        hop.run_batch(ANCHOR_BATCH, batch(trials, LAST), output=OUT)
     elif args.stage == "screen":
         report = search(records)
         with path.open("x") as stream:
