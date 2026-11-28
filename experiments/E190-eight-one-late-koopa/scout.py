@@ -22,8 +22,8 @@ def window(first, last):
     return dict(start_frame=first, end_frame=last)
 
 
-def edits(buttons):
-    frame = BRANCH + 1
+def edits(buttons, branch=BRANCH):
+    frame = branch + 1
     for pad, group in groupby(buttons):
         length = sum(1 for _ in group)
         yield dict(frame=frame, length=length, buttons=pad)

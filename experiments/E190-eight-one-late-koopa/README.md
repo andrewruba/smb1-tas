@@ -75,3 +75,36 @@ python3 scripts/try_inputs_v2.py \
   --movie experiments/E186-eight-one-pipe-continuation/candidates/far-floor.fm2 \
   --config local/experiments/E190/scout-002.json --out local/experiments/E190/scout-002
 ```
+
+## Next jump from the delayed stomp or higher bypass
+
+With the corrected filters, the first screen observes 82 changed
+bounce candidates and 76 grounded running passages beyond the Koopa.
+Holding A for four updates on the original launch gives X1960.4375
+and Y170 on 8718, with the Koopa in state 4 and Mario's vertical
+speed −4. It lands one update later than R000, so the inherited
+8735 A arrives before Mario can make a fresh grounded jump.
+
+The running 8696 launch with A held three updates instead gives the
+delayed stomp on 8718 and the same X2000.4375/Y176/raw 40 as R000 on
+8734. Its inherited tail dies near X2240. A higher launch on the
+same frame with A held eleven updates bypasses the first Koopa
+entirely. It is the live positional leader of the original screen,
+X2404.875 and raw 39 on 8900, 10.5625 pixels behind R000.
+
+Use those three exact original-start exported movies through 8734.
+Set the following A edge on 8735–8741, held for 1, 3, 5, 8, 12, 16,
+22 or 30 updates. Compare unchanged horizontal inputs, which are
+neutral through this window, with Right+B through 8778. Resume all
+inherited inputs from 8779 and evaluate on 8900 and 9050. This is at
+most 112 new controller histories per starting movie, one unchanged
+parent and one restored comparison. Rank successful live running
+states by progress at 9050. Replay a leading candidate that survives
+at useful pace through the actual 8-2 split from power-on.
+
+```sh
+for seed in stomp late-landing bypass; do
+  python3 experiments/E190-eight-one-late-koopa/second.py "$seed" --check
+  python3 experiments/E190-eight-one-late-koopa/second.py "$seed"
+done
+```
