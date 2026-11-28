@@ -25,5 +25,25 @@
     "head_depths": 0,
     "additional_invalid_band_updates_by_stop": {"0": 13, "1": 20, "2": 23, "3": 18},
     "manifest_sha256": "774c1b87b7ddefb0308b5e20e6aac7d6ab7aa2384f458fc393c465d037800bf9"
+  },
+  "inward": {
+    "changed": 512,
+    "controls": 1,
+    "inward_corrections_by_history": {"0": 256, "1": 96, "2": 96, "3": 64},
+    "inner_supports": 160,
+    "head_depths": 0,
+    "left_probe_depths": 0,
+    "manifest_sha256": "46dc4494a1048efa3395e94e49683867e0ca88940a3d0d011e8251046cd09d36",
+    "verification": {
+      "episode": "y69-lb-b-b-rb",
+      "movie": "candidates/inward-foot.fm2",
+      "movie_sha256": "8a085b72ee00a6537d837c7c16173204e0f739c47784f01ed609895ef1dc620a",
+      "matching_full_ram_frames": [12350, 12370],
+      "trace_sha256": "58c580bf1668ae51e9bf3d1d63c6be51d3ea9cc5f030765f05ca96d341bc1193",
+      "validation_sha256": "82009cc0565ad8a7bffd46b44a308101730da5cf8626531934e53edba3e0c591",
+      "furthest_inward": {"frame": 12359, "x": 3287.25, "y": 78},
+      "corrected_floor": {"frame": 12360, "x": 3286.3125, "y": 80},
+      "head_probe_shortfall_pixels": 0.75
+    }
   }
 }

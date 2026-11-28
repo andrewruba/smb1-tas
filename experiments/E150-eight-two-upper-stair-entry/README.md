@@ -105,3 +105,27 @@ any difference in the collision sequence.
 ```sh
 python3 experiments/E150-eight-two-upper-stair-entry/inward.py
 ```
+
+## Verified inward contacts
+
+All 512 continuations complete. 256 produce an inward
+contact and 64 make three. 160 reach the Y80 floor inside
+the face. In the [deepest replay](candidates/inward-foot.fm2),
+the three eastward corrections advance Mario to X3287.25
+on 12359, 3/4 pixel short of the head probe. The next foot
+contact grounds him at Y80. The westward side response
+leaves X3286.3125 on 12360. No branch reaches X3288 or
+X3294 in the lower band.
+
+Pinned FCEUX matches all 21 full game RAM observations
+from 12350 through 12370. The three batches total 2,422
+changed histories and three controls. The new higher
+landing and inward sequence produce no earlier 8-3 split.
+
+```sh
+cp experiments/E150-eight-two-upper-stair-entry/candidates/inward-foot.fm2 local/experiments/E150/inward.fm2
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie local/experiments/E150/inward.fm2 \
+  --out local/experiments/E150/fceux-inward-repeat --start 12350 --end 12370
+```
