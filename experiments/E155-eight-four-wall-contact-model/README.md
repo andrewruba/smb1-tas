@@ -1,8 +1,8 @@
 # E155 · Combine measured 8-4 wall footholds with different steering
 
 R000 enters the raised pipe on 16184, starts the fish room
-on 16354 and finishes in 17,868 displayed frames. The old
-Power-on near miss reaches X2435.9375/Y64 with effective
+on 16354 and finishes in 17,868 displayed frames. The pinned
+original-start near miss reaches X2435.9375/Y64 with effective
 Down on 16183. An earlier pipe needs X2436–2444 with both
 mouth tiles under the feet, then playable fish-room control
 on 16353. Any successful route needs a pinned original-start
@@ -101,3 +101,16 @@ are hypothetical and never loaded into an emulator.
 ```sh
 python3 experiments/E155-eight-four-wall-contact-model/screen.py --phase-bound
 ```
+
+The eight partitions complete 11,506,542 modeled updates.
+The best hypothetical phase matches the known contact at
+X2419.1875, force 252, facing left and moving right. Down
+still reaches X2435.9375/Y64 on 16183, exactly 1/16 pixel
+short. No pose qualifies for a new original-start replay.
+
+A different force or earlier steering at the same ordinary
+16163 collision is insufficient within these bounds. An
+earlier room arrival, different support geometry or new
+position change is needed to reopen that route. The work
+used archived FCEUX observations and local arithmetic,
+with zero new gameplay trials. [Compact evidence](evidence.json)
