@@ -1,0 +1,130 @@
+{
+  "running-gap": {
+    "changed_histories": 71,
+    "native_updates": 221188,
+    "diagnostic": "gap-crossed",
+    "diagnostic_frames": {
+      "8235": 60,
+      "8239": 6,
+      "8240": 3
+    },
+    "playable_eight_two": {},
+    "survivors": 0,
+    "original_start_through": 8330,
+    "matching_full_ram_samples": 28,
+    "checkpoints": [
+      {
+        "frame": 8101,
+        "x": 418.0625,
+        "world": 7,
+        "level": 0,
+        "engine": 8,
+        "state": 0,
+        "y": 176,
+        "speed": 40
+      },
+      {
+        "frame": 8102,
+        "x": 420.5625,
+        "world": 7,
+        "level": 0,
+        "engine": 8,
+        "state": 0,
+        "y": 176,
+        "speed": 40
+      },
+      {
+        "frame": 8235,
+        "x": 752.9375,
+        "world": 7,
+        "level": 0,
+        "engine": 8,
+        "state": 0,
+        "y": 176,
+        "speed": 40
+      },
+      {
+        "frame": 8318,
+        "x": 931.875,
+        "world": 7,
+        "level": 0,
+        "engine": 11,
+        "state": 1,
+        "y": 176,
+        "speed": 0
+      }
+    ],
+    "sha256": {
+      "experiments/E175-eight-one-gap-continuation/candidates/running-gap.fm2": "057f65d8daf43472815f04762708cd54a8f3099895f37e249bda2bab683e31ae",
+      "local/experiments/E175/screen-001/run.json": "e54a17b371355e04e725e732d1e27eb86b31c54533aa6f7bb1a26e0349acd7bd",
+      "local/experiments/E175/screen-001/episodes.csv": "9dc835ccfd775ffe47b7b5fe7af31d660670b5c2254f2fabf22e7c62327779dd",
+      "local/experiments/E175/screen-001/milestones.csv": "ac5059ecc34ce925d4d4c378d9c030146d304136c48164d3e3bf4f92f3960fc5",
+      "local/experiments/E175/screen-001/trace.csv": "f6c41f816d0d8ad26bec61dcdf83cd2ed864bf01a1d036db8ef8430554420479",
+      "local/experiments/E175/fceux-running-gap-001/trace.csv": "93704d060751a72d5c5f1f232a93b644179072270a9c5cf984ad371bdd3b3ea8",
+      "local/experiments/E175/fceux-running-gap-001/validation.json": "9581d83a90576e2f33a0ee192ab078317e6b1cdc95170e142bd711a7917216d7"
+    }
+  },
+  "next-koopa": {
+    "changed_histories": 66,
+    "native_updates": 196811,
+    "diagnostic": "koopa-cleared",
+    "diagnostic_frames": {
+      "8321": 39
+    },
+    "playable_eight_two": {},
+    "survivors": 4,
+    "original_start_through": 11020,
+    "matching_full_ram_samples": 38,
+    "checkpoints": [
+      {
+        "frame": 8294,
+        "x": 900.4375,
+        "world": 7,
+        "level": 0,
+        "engine": 8,
+        "state": 0,
+        "y": 176,
+        "speed": 40
+      },
+      {
+        "frame": 8321,
+        "x": 967.9375,
+        "world": 7,
+        "level": 0,
+        "engine": 8,
+        "state": 1,
+        "y": 149,
+        "speed": 40
+      },
+      {
+        "frame": 8430,
+        "x": 1202.875,
+        "world": 7,
+        "level": 0,
+        "engine": 8,
+        "state": 1,
+        "y": 149,
+        "speed": 0
+      },
+      {
+        "frame": 11020,
+        "x": 1202.375,
+        "world": 7,
+        "level": 0,
+        "engine": 8,
+        "state": 1,
+        "y": 162,
+        "speed": 0
+      }
+    ],
+    "sha256": {
+      "experiments/E175-eight-one-gap-continuation/candidates/next-koopa.fm2": "23029a63079a1f1a2a1f672be74b838afefa44c8a96193401e4264efdd69ef5b",
+      "local/experiments/E175/tail-001/run.json": "34312d27b0e5d9f34231d3a1f1c5f158ce115c7f27c8f316d957184beb1edc78",
+      "local/experiments/E175/tail-001/episodes.csv": "e26185fc4b7b71f02ceb0568288cf1dbd14d9cdce3982fbba181f2e355c9c3d3",
+      "local/experiments/E175/tail-001/milestones.csv": "ed98338dad88b79e5c8f486a85905370e0f2ae83ffd5fe40068a94d2046c3d8a",
+      "local/experiments/E175/tail-001/trace.csv": "db39c09ca6f64157b1cb3e632e124acb77b19fd3cbd9986527d43e33413512d0",
+      "local/experiments/E175/fceux-next-koopa-001/trace.csv": "ec3319029376803d3ca7f4ffb2bb9ce57610011f4fef8c441dca2418e01fd637",
+      "local/experiments/E175/fceux-next-koopa-001/validation.json": "9f587a2195a99e1eea20d70ee92302129619641a1dd168210e0488c465911f92"
+    }
+  }
+}

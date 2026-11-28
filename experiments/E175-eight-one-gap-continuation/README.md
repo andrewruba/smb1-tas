@@ -100,3 +100,27 @@ python3 scripts/try_inputs_v2.py \
   --movie experiments/E175-eight-one-gap-continuation/candidates/running-gap.fm2 \
   --config local/experiments/E175/tail.json --out local/experiments/E175/tail-001
 ```
+
+## Verified continuation
+
+All 66 changed histories and the restored comparison complete. Thirty-nine
+reach the next running checkpoint beyond the Koopa at 8321. Four survive
+through 11020. No history reaches playable 8-2 by that horizon.
+
+The [one-update jump](candidates/next-koopa.fm2) holds Right+B from 8248
+and jumps on 8295. Pinned FCEUX confirms X967.9375/Y149 at raw 40 on
+8321 and a stationary stall near the next pipe at X1202.875 on 8430.
+It remains in 8-1 at 11020, or 41 frames after R000's playable 8-2.
+The two replay witnesses match all 66 overlapping full native RAM
+samples. The repaired gaps are available for a later continuation if
+required by a faster 4-2 split. Neither repair measures a section or
+full-run saving. [Compact evidence](evidence.json)
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E175-eight-one-gap-continuation/candidates/next-koopa.fm2 \
+  --out local/experiments/E175/fceux-next-koopa-001 --start 8277 --end 11020
+python3 experiments/E175-eight-one-gap-continuation/catalog.py \
+  | diff -u experiments/E175-eight-one-gap-continuation/evidence.json -
+```

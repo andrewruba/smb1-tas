@@ -54,17 +54,17 @@ ignored `local/experiments/E177/`.
 ## First screen
 
 The native screen completed 660 distinct changed controller histories, the
-R000 control and its restoration replay. The unchanged launch with A alone
-and a 17-update hold reaches X1207.6875/Y106 at speed40 on 2982. R000 is
-2.25 pixels behind at the same height. The new route touches the third
-Goomba on 2983 with vertical speed −1 and enters the small Mario death
-routine. R000 passes that frame and stomps the Goomba on 2985, producing
-the extra height for the jump from the next shelf.
+R000 control and its restoration replay. The [A-only takeoff](candidates/full-speed-goomba.fm2)
+on the original launch frame with a 17-update hold reaches X1207.6875/Y106
+at speed40 on 2982. R000 is 2.25 pixels behind at the same height. The new
+route touches the third Goomba on 2983 with vertical speed −1 and enters the
+small Mario death routine. R000 passes that frame and stomps the Goomba on
+2985, producing the extra height for the jump from the next shelf.
 
-The low route with Right+B+A on 2960 keeps the 2.25-pixel lead through
-3036, but it passes below that Goomba and has fallen to Y160 on 3036,
-against Y70 in R000. It loses running speed before 3100. All 660 changed
-histories trail at the 3150 horizon. These are native observations.
+The [low running jump](candidates/low-running-arc.fm2) presses Right+B+A on
+2960 and keeps the 2.25-pixel lead through 3036. It passes beneath the upper
+Goomba and has fallen to Y160 on 3036 against Y70 in R000. It loses running
+speed before 3100. All 660 changed histories trail at the 3150 horizon.
 
 ## Follow-up: keep the launch and retime the Goomba contact
 
@@ -97,3 +97,46 @@ python3 scripts/try_inputs_v2.py --config local/experiments/E177/contact.json \
 Verify selected lead and failure movies from the original start in pinned
 FCEUX. A tied or earlier playable section earns a comparison of the
 calibrated displayed finish if the inherited route completes.
+
+## Follow-up result and verification
+
+The 305 changed histories and both controls completed. A-only releases on
+2978 and 2979 reach the 2985 stomp at the baseline X with Mario 5 and 3 pixels
+lower, respectively. Each hits the next shelf at lower horizontal speed and
+trails the stock route by more than 299 pixels on 3150. No changed history
+enters the World 4 pipe or reaches playable 4-1 by the 4010 horizon.
+
+The [late Right pulse](candidates/late-right-pulse.fm2) changes only frame
+2980 and keeps the stock A release. At the collision check on 2983, Mario
+reaches X1208.0625/Y106 and dies. R000 is at X1207.9375/Y106 and survives.
+Among the shorter holds, the smallest positive native lead on that update
+is 1/16 pixel at X1208/Y112. That history also dies. All observed stomp
+variants kept the original X on the decisive collision updates.
+
+Three original-start FCEUX 2.8.0 replays verify the selected cases. The two
+first-screen movies match 18 shared gameplay fields at eleven checkpoints.
+The late Right pulse matches all 2 KiB of native RAM at ten checkpoints
+from 2979 to 2988. The [evidence bundle](evidence.json) records the measured
+movement, emulator and movie hashes, input inventories and checks. The
+commands below reproduce the original-start playback with the selected
+movies. Output paths must be new.
+
+```sh
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 scripts/measure_timing.py --limit 3150 \
+  --movie experiments/E177-one-two-midcourse-jump/candidates/full-speed-goomba.fm2 \
+  --out local/experiments/E177/verify-high
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 scripts/measure_timing.py --limit 3150 \
+  --movie experiments/E177-one-two-midcourse-jump/candidates/low-running-arc.fm2 \
+  --out local/experiments/E177/verify-low
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py --start 2979 --end 2988 \
+  --movie experiments/E177-one-two-midcourse-jump/candidates/late-right-pulse.fm2 \
+  --out local/experiments/E177/verify-pulse
+```
+
+Across both screens, 965 distinct controller histories recover up to 2.25
+pixels before the Goomba or bypass it beneath the shelves. Neither route
+delivers a faster warp approach within the measured bounds. A different
+earlier Goomba or a route from the floor would require a separate search.

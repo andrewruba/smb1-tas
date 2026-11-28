@@ -1,3 +1,6 @@
 attempt_id,recorded_at,baseline_record,candidate_path,search_commit,parameters,local_frames_saved,next_section_frames_saved,full_run_frames_saved,finish_event,verification,notes
-screen-high,2026-11-28,R000,,30f1002,2963 A alone and 17-update hold,,,,,native,2.25-pixel lead through 2982 and misses the Goomba stomp on 2983
-screen-low,2026-11-28,R000,,30f1002,2960 running jump and 1-update hold,,,,,native,2.25-pixel lead through 3036 below the shelf route and loses running speed before 3100
+screen-high,2026-11-28,R000,candidates/full-speed-goomba.fm2,30f1002,2963 A alone and 17-update hold,,,,,original-start pinned FCEUX,2.25-pixel lead through 2982 and misses the Goomba stomp on 2983
+screen-low,2026-11-28,R000,candidates/low-running-arc.fm2,30f1002,2960 running jump and 1-update hold,,,,,original-start pinned FCEUX,2.25-pixel lead through 3036 below the shelf route and loses running speed before 3100
+contact-late-pulse,2026-11-28,R000,candidates/late-right-pulse.fm2,4911e8e,Add Right on 2980 and keep the stock A release,,,,,original-start pinned FCEUX,1/8-pixel lead at stock Y106 on 2983 and dies on contact
+contact-minimum,2026-11-28,R000,,4911e8e,Release A on 2976 and add Right on 2980,,,,,native,1/16-pixel lead at Y112 on 2983 and dies on contact
+contact-stomps,2026-11-28,R000,,4911e8e,Release A on 2978 or 2979 with no Right pulse,,,,,native,Two 2985 stomps at the original X and a slower shelf approach

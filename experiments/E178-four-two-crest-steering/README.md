@@ -70,3 +70,46 @@ python3 experiments/E178-four-two-crest-steering/scout.py check
 python3 experiments/E178-four-two-crest-steering/scout.py scout
 python3 experiments/E178-four-two-crest-steering/scout.py recover
 ```
+
+## Results
+
+The four scouts complete 1,020 changed histories with four restoration
+checks. They produce 333 distinct changed contact states in the defined
+window. Every one retains the same Y118 foot-contact phase and rightward
+moving direction. The best western state reaches X856.9375 at camera 745
+on 6940, matching E130's position with a different force. The early root
+contacts one update earlier at X853.9375 and camera 742, matching its
+previous route position. The high A12 family produces no eligible
+descending-contact state. Five states qualify for recovery.
+
+All 1,920 changed recovery histories complete. The [strongest camera
+hold](candidates/best-camera-hold.fm2) reaches X876.625 and camera 745 on
+6963, with timer 1 and raw speed 24. That is 3/8 pixel short of integer
+separation 132 and 1/8 pixel behind the strongest E130 hold.
+
+Eighty-eight recoveries clear the X911.625 position cutoff on 6982. The
+[best separation of those](candidates/close-running-recovery.fm2) is
+131 integer pixels at X912.9375 and camera 781, with raw speed 39. Its
+last held sample is X876.375 and camera 745 on 6963. On 6964 the timer
+expires and the camera advances to 746 as Mario reaches X877.8125.
+The near-integer relative X on 6982 thus occurs after scrolling has
+resumed. The fastest recovery reaches X917.8125 at raw 40 on 6982,
+with 129 integer pixels of separation. No recovery meets both cutoffs.
+
+Pinned FCEUX 2.8.0 confirms both selected movies from power-on through
+6982 with 94 matching game RAM snapshots. No source-pipe comparison
+qualified and no section or full-run timing was measured. An upstream
+contact that changes the western stop's depth or vertical phase remains
+a separate setup. [Compact evidence](evidence.json)
+
+```sh
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E178-four-two-crest-steering/candidates/close-running-recovery.fm2 \
+  --out local/experiments/E178/fceux-close-001 --start 6936 --end 6982
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E178-four-two-crest-steering/candidates/best-camera-hold.fm2 \
+  --out local/experiments/E178/fceux-hold-001 --start 6936 --end 6982
+python3 experiments/E178-four-two-crest-steering/catalog.py
+```

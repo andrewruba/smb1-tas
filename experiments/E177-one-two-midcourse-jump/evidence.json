@@ -1,0 +1,496 @@
+{
+  "schema_version": 1,
+  "baseline": "R000",
+  "distinct_changed_movies": 965,
+  "native_runs": {
+    "screen": {
+      "source": {
+        "commit": "30f1002e0a696581d2f37bc859cac01ba4738d50",
+        "dirty": false
+      },
+      "changed_movies": 660,
+      "counters": {
+        "episodes": 661,
+        "control_replays": 1,
+        "emulated_frames": 132706,
+        "comparison_frames": 196
+      },
+      "hashes_sha256": {
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "659193630470b4aaccb16383f2d166307b48e5c6b9fadca227ee7e11ad27b313",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+        "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+        "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+      },
+      "trace_sha256": "0727d5ae694939b46e6bf139be842631f43886d1d8487d24379d4864fcb1d4fd",
+      "first_failure_frames": {
+        "2981": 229,
+        "none": 160,
+        "3015": 13,
+        "2983": 120,
+        "2985": 34,
+        "2975": 104
+      },
+      "changed_events": {
+        "running-blocks-3023": 76,
+        "running-blocks-3034": 1
+      }
+    },
+    "contact": {
+      "source": {
+        "commit": "4911e8e2004b97081543afeb46f37608015589dd",
+        "dirty": false
+      },
+      "changed_movies": 305,
+      "counters": {
+        "episodes": 306,
+        "control_replays": 1,
+        "emulated_frames": 324392,
+        "comparison_frames": 1047
+      },
+      "hashes_sha256": {
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "3e1536e0e0b5eadefc216e19b2abb86dc084729e909334330bf1276019e5166e",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+        "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+        "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+      },
+      "trace_sha256": "b9aac5b1af09a92d73b16782438ef1be67d5883464cdbad8dbd0e0dbc7fb8bbd",
+      "first_failure_frames": {
+        "3015": 50,
+        "2983": 249,
+        "2985": 4,
+        "none": 1,
+        "3551": 1
+      },
+      "changed_events": {
+        "goomba-stomp-2985": 2
+      }
+    }
+  },
+  "baseline_checkpoints": {
+    "2963": {
+      "x": 1160.0625,
+      "y": 171,
+      "speed": 38,
+      "vertical_speed": -5,
+      "state": 1,
+      "engine": 8,
+      "third_goomba_state": 0
+    },
+    "2982": {
+      "x": 1205.4375,
+      "y": 106,
+      "speed": 40,
+      "vertical_speed": -1,
+      "state": 1,
+      "engine": 8,
+      "third_goomba_state": 0
+    },
+    "2983": {
+      "x": 1207.9375,
+      "y": 106,
+      "speed": 40,
+      "vertical_speed": -1,
+      "state": 1,
+      "engine": 8,
+      "third_goomba_state": 0
+    },
+    "2985": {
+      "x": 1212.9375,
+      "y": 106,
+      "speed": 40,
+      "vertical_speed": -4,
+      "state": 1,
+      "engine": 8,
+      "third_goomba_state": 4
+    },
+    "3002": {
+      "x": 1255.4375,
+      "y": 112,
+      "speed": 40,
+      "vertical_speed": 0,
+      "state": 0,
+      "engine": 8,
+      "third_goomba_state": 4
+    },
+    "3036": {
+      "x": 1340.4375,
+      "y": 70,
+      "speed": 40,
+      "vertical_speed": -5,
+      "state": 1,
+      "engine": 8,
+      "third_goomba_state": 0
+    },
+    "3100": {
+      "x": 1500.4375,
+      "y": 134,
+      "speed": 40,
+      "vertical_speed": 4,
+      "state": 1,
+      "engine": 8,
+      "third_goomba_state": 0
+    }
+  },
+  "minimum_positive_displacement": 0.0625,
+  "minimum_positive_checkpoint": {
+    "2983": {
+      "x": 1208.0,
+      "y": 112,
+      "speed": 0,
+      "vertical_speed": -4,
+      "state": 1,
+      "engine": 11,
+      "third_goomba_state": 0
+    }
+  },
+  "replays": {
+    "high": {
+      "movie": "candidates/full-speed-goomba.fm2",
+      "movie_sha256": "629be342a1f3d6940699ceaaa397de9673cd0c61cab146f079c27265fc5d45db",
+      "native_id": "j2963-a17-coast",
+      "fceux": {
+        "out": "local/experiments/E177/screen-high-fceux-002",
+        "hashes_sha256": {
+          "movie": "629be342a1f3d6940699ceaaa397de9673cd0c61cab146f079c27265fc5d45db",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "6d9871aaf122bff46c11a7533e473ab40eb470b2d04f9c08ab6a596bbf0adfc0",
+          "driver": "51d8271b7f94a5de58e4eee326cdee414dafa9850e140dfb92ce66ca5da9bb8d"
+        },
+        "trace_sha256": "de07326c9d10483bce4e903194bddf579bce5ce9e924db221898fa9b9f208de4",
+        "matched_frames": [
+          2963,
+          2982,
+          2983,
+          2985,
+          3150
+        ],
+        "matched_values": 90,
+        "full_ram": false
+      },
+      "checkpoints": {
+        "2963": {
+          "x": 1160.1875,
+          "y": 171,
+          "speed": 40,
+          "vertical_speed": -5,
+          "state": 1,
+          "engine": 8,
+          "third_goomba_state": 0
+        },
+        "2982": {
+          "x": 1207.6875,
+          "y": 106,
+          "speed": 40,
+          "vertical_speed": -1,
+          "state": 1,
+          "engine": 8,
+          "third_goomba_state": 0
+        },
+        "2983": {
+          "x": 1210.1875,
+          "y": 106,
+          "speed": 0,
+          "vertical_speed": -4,
+          "state": 1,
+          "engine": 11,
+          "third_goomba_state": 0
+        },
+        "2985": {
+          "x": 1210.1875,
+          "y": 106,
+          "speed": 0,
+          "vertical_speed": -4,
+          "state": 1,
+          "engine": 11,
+          "third_goomba_state": 0
+        },
+        "3150": {
+          "x": 1210.1875,
+          "y": 62,
+          "speed": 0,
+          "vertical_speed": 4,
+          "state": 1,
+          "engine": 11,
+          "third_goomba_state": 0
+        }
+      }
+    },
+    "low": {
+      "movie": "candidates/low-running-arc.fm2",
+      "movie_sha256": "d830c8b07f2e0073be1e6618b8f050fcc4bade567c8a96e38652060a3d08986d",
+      "native_id": "j2960-a1-run",
+      "fceux": {
+        "out": "local/experiments/E177/screen-low-fceux-003",
+        "hashes_sha256": {
+          "movie": "d830c8b07f2e0073be1e6618b8f050fcc4bade567c8a96e38652060a3d08986d",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "6d9871aaf122bff46c11a7533e473ab40eb470b2d04f9c08ab6a596bbf0adfc0",
+          "driver": "51d8271b7f94a5de58e4eee326cdee414dafa9850e140dfb92ce66ca5da9bb8d"
+        },
+        "trace_sha256": "3ce97d04c5f5b968ae1afcb5f273eb7aaedea1876aa625ae842977cd7547631e",
+        "matched_frames": [
+          2982,
+          2983,
+          3002,
+          3036,
+          3100,
+          3150
+        ],
+        "matched_values": 108,
+        "full_ram": false
+      },
+      "checkpoints": {
+        "2982": {
+          "x": 1207.6875,
+          "y": 145,
+          "speed": 40,
+          "vertical_speed": 0,
+          "state": 1,
+          "engine": 8,
+          "third_goomba_state": 0
+        },
+        "2983": {
+          "x": 1210.1875,
+          "y": 145,
+          "speed": 40,
+          "vertical_speed": 1,
+          "state": 1,
+          "engine": 8,
+          "third_goomba_state": 0
+        },
+        "3002": {
+          "x": 1257.6875,
+          "y": 176,
+          "speed": 40,
+          "vertical_speed": 0,
+          "state": 0,
+          "engine": 8,
+          "third_goomba_state": 0
+        },
+        "3036": {
+          "x": 1342.6875,
+          "y": 160,
+          "speed": 40,
+          "vertical_speed": 4,
+          "state": 1,
+          "engine": 8,
+          "third_goomba_state": 0
+        },
+        "3100": {
+          "x": 1450.0,
+          "y": 176,
+          "speed": 15,
+          "vertical_speed": 0,
+          "state": 0,
+          "engine": 8,
+          "third_goomba_state": 0
+        },
+        "3150": {
+          "x": 1454.3125,
+          "y": 118,
+          "speed": -1,
+          "vertical_speed": 2,
+          "state": 1,
+          "engine": 8,
+          "third_goomba_state": 0
+        }
+      }
+    },
+    "late_pulse": {
+      "movie": "candidates/late-right-pulse.fm2",
+      "movie_sha256": "9c7334a05d636dc68f55fb47faacb9a53fece1d112abc0f4c85a2333eb44f61e",
+      "native_id": "a2980-r2980-1",
+      "fceux": {
+        "out": "local/experiments/E177/contact-minimum-fceux-001",
+        "hashes_sha256": {
+          "movie": "9c7334a05d636dc68f55fb47faacb9a53fece1d112abc0f4c85a2333eb44f61e",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+          "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+        },
+        "trace_sha256": "40bfc36b54256b157a82289a678e18306ccffb8c704399a90abe93bb2b2d3ae4",
+        "matched_frames": [
+          2979,
+          2980,
+          2981,
+          2982,
+          2983,
+          2984,
+          2985,
+          2986,
+          2987,
+          2988
+        ],
+        "matched_values": 20480,
+        "full_ram": true
+      },
+      "checkpoints": {
+        "2979": {
+          "x": 1198.0625,
+          "y": 112,
+          "speed": 38,
+          "vertical_speed": -3,
+          "state": 1,
+          "engine": 8,
+          "third_goomba_state": 0
+        },
+        "2980": {
+          "x": 1200.5625,
+          "y": 109,
+          "speed": 40,
+          "vertical_speed": -2,
+          "state": 1,
+          "engine": 8,
+          "third_goomba_state": 0
+        },
+        "2981": {
+          "x": 1203.0625,
+          "y": 108,
+          "speed": 40,
+          "vertical_speed": -2,
+          "state": 1,
+          "engine": 8,
+          "third_goomba_state": 0
+        },
+        "2982": {
+          "x": 1205.5625,
+          "y": 106,
+          "speed": 40,
+          "vertical_speed": -1,
+          "state": 1,
+          "engine": 8,
+          "third_goomba_state": 0
+        },
+        "2983": {
+          "x": 1208.0625,
+          "y": 106,
+          "speed": 0,
+          "vertical_speed": -4,
+          "state": 1,
+          "engine": 11,
+          "third_goomba_state": 0
+        },
+        "2984": {
+          "x": 1208.0625,
+          "y": 106,
+          "speed": 0,
+          "vertical_speed": -4,
+          "state": 1,
+          "engine": 11,
+          "third_goomba_state": 0
+        },
+        "2985": {
+          "x": 1208.0625,
+          "y": 106,
+          "speed": 0,
+          "vertical_speed": -4,
+          "state": 1,
+          "engine": 11,
+          "third_goomba_state": 0
+        },
+        "2986": {
+          "x": 1208.0625,
+          "y": 106,
+          "speed": 0,
+          "vertical_speed": -4,
+          "state": 1,
+          "engine": 11,
+          "third_goomba_state": 0
+        },
+        "2987": {
+          "x": 1208.0625,
+          "y": 106,
+          "speed": 0,
+          "vertical_speed": -4,
+          "state": 1,
+          "engine": 11,
+          "third_goomba_state": 0
+        },
+        "2988": {
+          "x": 1208.0625,
+          "y": 106,
+          "speed": 0,
+          "vertical_speed": -4,
+          "state": 1,
+          "engine": 11,
+          "third_goomba_state": 0
+        }
+      }
+    }
+  },
+  "same_stomp_native": {
+    "a2978-r0-0": {
+      "2985": {
+        "x": 1212.9375,
+        "y": 111,
+        "speed": 40,
+        "vertical_speed": -4,
+        "state": 1,
+        "engine": 8,
+        "third_goomba_state": 4
+      },
+      "3002": {
+        "x": 1254.3125,
+        "y": 112,
+        "speed": 33,
+        "vertical_speed": 0,
+        "state": 0,
+        "engine": 8,
+        "third_goomba_state": 4
+      },
+      "3150": {
+        "x": 1325.5,
+        "y": 118,
+        "speed": -2,
+        "vertical_speed": 2,
+        "state": 1,
+        "engine": 8,
+        "third_goomba_state": 0
+      }
+    },
+    "a2979-r0-0": {
+      "2985": {
+        "x": 1212.9375,
+        "y": 109,
+        "speed": 40,
+        "vertical_speed": -4,
+        "state": 1,
+        "engine": 8,
+        "third_goomba_state": 4
+      },
+      "3002": {
+        "x": 1255.0625,
+        "y": 112,
+        "speed": 36,
+        "vertical_speed": 0,
+        "state": 0,
+        "engine": 8,
+        "third_goomba_state": 4
+      },
+      "3150": {
+        "x": 1326.0625,
+        "y": 118,
+        "speed": -2,
+        "vertical_speed": 2,
+        "state": 1,
+        "engine": 8,
+        "third_goomba_state": 0
+      }
+    }
+  },
+  "section": {
+    "baseline_pipe_frame": 3766,
+    "conditional_earlier_pipe_frame": 3758,
+    "baseline_playable_4_1": 3981,
+    "changed_playable_4_1_count": 0
+  }
+}
