@@ -110,7 +110,7 @@ vertical motion against every pre-landing update in both recovery
 batches. The probes have no head tile in this region during the rise
 from Y192. The square floor starts at Y208, while the head can sample
 at most Y206 on its first rising update and less on later rising
-updates. The earlier overhead blocks are above the whole arc.
+updates. The overhead blocks at X3264–3295 are above that arc.
 
 Any descending route avoiding an ordinary landing must stay below
 integer X3316 on its last Y176–180 update. After reaching X3316,
@@ -127,4 +127,36 @@ Different supports and other position-changing actors are separate.
 
 ```sh
 python3 -B experiments/E239-eight-three-lower-floor/return_bound.py
+```
+
+## Verified result
+
+Pinned FCEUX confirms the X3316.4375/Y192 catch on 14453. The
+next Right+B update stops Mario again at X3315.4375. On 14455 he
+loses lower support and starts falling outside the floor. The
+[strongest fresh-jump return](candidates/upper-floor-return.fm2)
+instead lands at X3323.25/Y176 on 14470. The two pinned movies
+agree with all 2,048 RAM bytes on 77 overlapping native frames.
+
+The vertical calculation agrees with 7,680 native pre-landing
+updates. Each dry jump profile allows at most three Y181–191
+updates on the descending return from Y192. With the granted
+eastward motion, the farthest X on the first lower support is
+3322.9375. The X3326 probe remains **3.0625 pixels away** even
+under those assumptions. This eliminates the tested approach's
+ordinary jump from the observed shelf as a way to traverse the
+lower floor. None of the 852 changed inputs reaches the lower
+interior or qualifies for a flag continuation.
+
+```sh
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 -B experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E239-eight-three-lower-floor/candidates/lower-catch.fm2 \
+  --out local/experiments/E239/fceux-lower-catch-001 --start 14423 --end 14468
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 -B experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E239-eight-three-lower-floor/candidates/upper-floor-return.fm2 \
+  --out local/experiments/E239/fceux-upper-return-001 --start 14453 --end 14506
+python3 -B experiments/E239-eight-three-lower-floor/catalog.py \
+  | diff -u experiments/E239-eight-three-lower-floor/evidence.json -
 ```
