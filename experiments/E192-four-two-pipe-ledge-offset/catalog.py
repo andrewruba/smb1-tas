@@ -27,7 +27,7 @@ def snapshot(row):
                 separation=int(x) - camera, side_timer=ram[0x785])
 
 
-def replay(name, episode, frames, run, native):
+def replay(name, episode, frames, run, native, first=FIRST):
     folder = OUT / f"fceux-{name}-001"
     movie = HERE / "candidates" / f"{name}.fm2"
     trail = folder / "trace.csv"
@@ -39,7 +39,7 @@ def replay(name, episode, frames, run, native):
     assert report["hashes"]["rom"] == toolchain["baseline"]["rom_file_sha256"]
     assert report["hashes"]["emulator"] == toolchain["fceux"]["binary_sha256"]
     recorded = {int(row["frame"]): row for row in rows(trail)}
-    assert list(native) == list(recorded) == list(range(FIRST, SCOUT_END + 1))
+    assert list(native) == list(recorded) == list(range(first, SCOUT_END + 1))
     assert all(row["ram_hex"] == recorded[frame]["ram_hex"] for frame, row in native.items())
     return dict(movie=str(movie.relative_to(HERE)), sha256=digest(movie), episode=episode,
                 validation_sha256=digest(validation), trace_sha256=digest(trail),

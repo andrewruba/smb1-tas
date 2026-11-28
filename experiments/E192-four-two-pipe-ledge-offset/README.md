@@ -133,3 +133,61 @@ python3 experiments/E192-four-two-pipe-ledge-offset/west.py scout --seed left
 python3 experiments/E192-four-two-pipe-ledge-offset/west.py scout --seed right
 python3 experiments/E192-four-two-pipe-ledge-offset/west.py recover
 ```
+
+### Verified western first-pipe result
+
+The two batches complete 240 changed histories and two restoration
+checks. Of these, 220 keep first-pipe support on 7069. Neither batch
+finds a descending Y117–127 pose at integer X1204–1224, so the
+conditional recovery groups stay unused.
+
+The [westernmost first-pipe landing](candidates/western-first-pipe.fm2)
+reaches X1174.5/Y128 at raw speed 24 on 7069, six pixels west of its
+original first-pipe landing. Its short jump reaches X1203/Y111 on 7088,
+then X1204.5/Y112 with ordinary ledge support on 7089. It holds 112
+integer pixels of separation through 7100. Pinned FCEUX 2.8.0 matches
+all 32 overlapping full-RAM snapshots from power-on. See the
+[compact follow-up evidence](west-evidence.json).
+
+```sh
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E192-four-two-pipe-ledge-offset/candidates/western-first-pipe.fm2 \
+  --out local/experiments/E192/fceux-western-first-pipe-001 --start 7069 --end 7100
+python3 experiments/E192-four-two-pipe-ledge-offset/west_catalog.py \
+  | diff -u experiments/E192-four-two-pipe-ledge-offset/west-evidence.json -
+```
+
+## Delay the first ledge foot sample by one update
+
+The westernmost witness reaches the right-foot threshold at X1204.5
+on 7089. Moving 9/16 pixel less that update would keep integer X below
+1204. Applied to the recorded 7088 state, `ImposeGravity` without a
+ledge snap projects Y114 on 7089 and Y117 on 7090. The right-side
+probe first sees the ledge at Y120. Reaching integer X1204 on 7090
+would therefore put the foot check at depth 5 before that side probe.
+The code can move a rightward player one pixel west and set timer 16
+on such a foot contact. That response and any usable camera change
+require playback.
+
+Use the pinned westernmost first-pipe movie through 7079 at
+X1189.5, raw speed 24, and fractional force 92, facing left while
+moving right. Keep the first pipe landing, jump edge, and A release.
+Apply Left+B from 7080–7087 for one or two updates. Coast with B alone
+for zero, two, four or seven updates, then resume Right+B. This
+defines 64 changed histories and one restoration comparison through
+7100, up to 8,465 emulated updates. The airborne motion arithmetic
+puts 29 of those histories west of integer X1204 on 7089 and at or
+east of X1204 on 7090 before any collision.
+
+Observe Y117–119 contacts at integer X1203–1208 after a possible
+one-pixel west correction, with zero speed and timer 16. Track Y120–127
+contacts separately because the side probe can also occur there. Pin
+a representative newly observed foot contact from power-on, then
+check camera, position and support on 7100. Any later recovery or source
+latch needs a separate definition.
+
+```sh
+python3 experiments/E192-four-two-pipe-ledge-offset/edge.py --check
+python3 experiments/E192-four-two-pipe-ledge-offset/edge.py
+```

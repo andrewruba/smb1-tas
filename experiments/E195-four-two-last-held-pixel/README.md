@@ -64,3 +64,42 @@ for name in side-0 side-1 floor-0 floor-1; do
     --out "local/experiments/E195/$name-001"
 done
 ```
+
+## Steering results
+
+All 2,046 changed histories complete with four restored controls.
+Of these, 632 reach the position cutoff on 6982. None also keeps
+132 camera pixels. The [longer hold](candidates/longer-hold.fm2)
+ties the E130 hold at X876.75 and camera 745 on 6963, still one
+quarter pixel from setting the extra integer pixel before scroll
+resumes. A different [earlier release](candidates/earlier-release.fm2)
+reaches X918.0625 at running speed on 6982, 1.25 pixels ahead of
+E130 on that update. It keeps 129 integer camera pixels.
+
+To check whether these two steering windows could help in combination,
+use the recorded side-arm states after 6958. Until their timers expire,
+grant them the maximum two additional raw speed units per update, up
+to 40, on the observed open floor. At most 159 changed side inputs
+can even reach the necessary position under their remaining camera
+hold. All 159 share the exact 2,048-byte RAM of the original E130
+state after 6958. The floor screen already tested the specified input
+choices from that state. An earlier first correction, later final
+side correction, or a different obstacle remains outside this bound.
+
+Pinned FCEUX in Qt offscreen mode replays both witnesses from
+power-on. The first Qt minimal-mode attempt timed out before
+collecting observations. See the [compact evidence](evidence.json)
+for the movie hashes and matched native observations. No
+gap-to-source continuation qualifies, so no new World 8 transition
+or displayed finish is measured.
+
+```sh
+for name in earlier-release longer-hold; do
+  QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+    python3 experiments/E105-eight-four-nearer-fish/verify.py \
+    --movie "experiments/E195-four-two-last-held-pixel/candidates/$name.fm2" \
+    --out "local/experiments/E195/fceux-$name-002" --start 6943 --end 6982
+done
+python3 experiments/E195-four-two-last-held-pixel/catalog.py \
+  | diff -u experiments/E195-four-two-last-held-pixel/evidence.json -
+```

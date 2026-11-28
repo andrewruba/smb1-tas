@@ -1,0 +1,1111 @@
+{
+  "schema_version": 1,
+  "baseline": "R000",
+  "changed_movies": 1003,
+  "distinct_changed_movies": 1002,
+  "native_frame_updates": 296412,
+  "native_runs": {
+    "approach-001": {
+      "changed_movies": 169,
+      "source": {
+        "commit": "1a11bcc4fdde7b85177f87d48ff00fa15d077f70",
+        "dirty": false
+      },
+      "counters": {
+        "episodes": 170,
+        "control_replays": 1,
+        "emulated_frames": 20514,
+        "comparison_frames": 99
+      },
+      "hashes_sha256": {
+        "movie": "347032bce74d9c59820aa8d1332983a485fe0f0317a82f7df27f1fc30f6c863c",
+        "config": "45205bfab306a27c87da07d9b721c0426cbc35c99979f4bab36efe50c1b96d0a",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+        "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+        "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+      },
+      "trace_sha256": "b0d7359919bdaea4bb2de2dd203ec9c15b4faca3b7aec79153d219040a0c622a",
+      "roof_separations": {
+        "131": 9,
+        "139": 7,
+        "140": 11,
+        "141": 3,
+        "138": 6,
+        "142": 1,
+        "137": 9,
+        "135": 15,
+        "134": 10,
+        "136": 6,
+        "133": 18,
+        "130": 9,
+        "132": 22,
+        "128": 19,
+        "129": 24
+      },
+      "changed_events": {
+        "roof-3660": 17,
+        "roof-3668": 9,
+        "roof-3669": 2,
+        "roof-3666": 19,
+        "roof-3667": 13,
+        "roof-3665": 20,
+        "roof-3664": 22,
+        "roof-3663": 25,
+        "roof-3662": 16,
+        "roof-3661": 26
+      }
+    },
+    "clearance-001": {
+      "changed_movies": 75,
+      "source": {
+        "commit": "64020c12d20b8ec8d8aa0717a980e7e4c19fdb6a",
+        "dirty": false
+      },
+      "counters": {
+        "episodes": 76,
+        "control_replays": 1,
+        "emulated_frames": 11208,
+        "comparison_frames": 99
+      },
+      "hashes_sha256": {
+        "movie": "347032bce74d9c59820aa8d1332983a485fe0f0317a82f7df27f1fc30f6c863c",
+        "config": "b7c30ab054ec85f76e911444787ca037b915f2545df7c4838c382fc98dfb1213",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+        "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+        "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+      },
+      "trace_sha256": "30d5c016919af6cdf6c7706fb66f24daaa0826ef9e9e2c49daad93deb1c118b9",
+      "roof_separations": {
+        "131": 1,
+        "124": 26,
+        "125": 24,
+        "126": 24
+      },
+      "changed_events": {
+        "roof-3660": 1,
+        "roof-3671": 9,
+        "roof-3672": 6,
+        "roof-3673": 1,
+        "roof-3669": 11,
+        "roof-3670": 7,
+        "roof-3667": 16,
+        "roof-3668": 4,
+        "roof-3666": 4,
+        "roof-3664": 6,
+        "roof-3665": 10
+      }
+    },
+    "return-001": {
+      "changed_movies": 759,
+      "source": {
+        "commit": "b4eb667d9d6570f2a7b1a83b30659dd9255b1eb6",
+        "dirty": true
+      },
+      "counters": {
+        "episodes": 760,
+        "control_replays": 1,
+        "emulated_frames": 264690,
+        "comparison_frames": 343
+      },
+      "hashes_sha256": {
+        "movie": "e7508f42845682ea2e0dafeb5c8f17abd4927e4f82b36c102a63c77fe8af52a4",
+        "config": "b84fdb1e98729239a81d860b1e60d3ba9ab73c26e710bd4bac12033fd95d9705",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+        "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+        "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+      },
+      "trace_sha256": "2713388f7a8a76c53c530b83a75a552afb960416738c2378a69a6ba9e4928b85",
+      "roof_separations": {},
+      "changed_events": {
+        "middle-support-3705": 127,
+        "warp-four-3720": 51,
+        "grounded-warp-3720": 51,
+        "warp-four-3721": 44,
+        "grounded-warp-3721": 44,
+        "warp-four-3719": 124,
+        "grounded-warp-3719": 118,
+        "warp-four-3717": 114,
+        "grounded-warp-3717": 108,
+        "warp-four-3716": 66,
+        "grounded-warp-3716": 66,
+        "warp-four-3715": 108,
+        "grounded-warp-3715": 54,
+        "warp-four-3718": 73,
+        "grounded-warp-3718": 61,
+        "middle-support-3707": 252,
+        "warp-four-3722": 16,
+        "grounded-warp-3722": 16,
+        "grounded-west-3723": 21,
+        "grounded-west-3722": 11,
+        "middle-support-3706": 210,
+        "grounded-west-3724": 1,
+        "middle-support-3708": 126,
+        "middle-support-3709": 42
+      }
+    }
+  },
+  "models": {
+    "ranking.json": {
+      "schedules": 184320,
+      "ranking_sha256": "3000479b17fd84d098816112d4a0170a99b8420262b951d0b0f6411707a67d9b",
+      "ranking": {
+        "123": {
+          "states": 872,
+          "profiles": {
+            "0": [
+              3672,
+              3672,
+              3672,
+              3672,
+              3672,
+              3672,
+              3672,
+              3673
+            ],
+            "1": [
+              3670,
+              3670,
+              3670,
+              3670,
+              3670,
+              3671,
+              3671,
+              3671
+            ],
+            "2": [
+              3670,
+              3670,
+              3671,
+              3671,
+              3671,
+              3671,
+              3671,
+              3671
+            ]
+          }
+        },
+        "124": {
+          "states": 3262,
+          "profiles": {
+            "0": [
+              3669,
+              3669,
+              3669,
+              3669,
+              3670,
+              3670,
+              3670,
+              3670
+            ],
+            "1": [
+              3667,
+              3667,
+              3668,
+              3668,
+              3668,
+              3668,
+              3668,
+              3668
+            ],
+            "2": [
+              3668,
+              3668,
+              3668,
+              3668,
+              3668,
+              3668,
+              3668,
+              3668
+            ]
+          }
+        },
+        "125": {
+          "states": 3875,
+          "profiles": {
+            "0": [
+              3667,
+              3667,
+              3667,
+              3667,
+              3667,
+              3668,
+              3668,
+              3668
+            ],
+            "1": [
+              3665,
+              3665,
+              3665,
+              3666,
+              3666,
+              3666,
+              3666,
+              3666
+            ],
+            "2": [
+              3666,
+              3666,
+              3666,
+              3666,
+              3666,
+              3666,
+              3666,
+              3666
+            ]
+          }
+        },
+        "126": {
+          "states": 3268,
+          "profiles": {
+            "0": [
+              3665,
+              3666,
+              3666,
+              3666,
+              3666,
+              3666,
+              3666,
+              3666
+            ],
+            "1": [
+              3663,
+              3664,
+              3664,
+              3664,
+              3664,
+              3664,
+              3664,
+              3664
+            ],
+            "2": [
+              3664,
+              3664,
+              3664,
+              3664,
+              3664,
+              3664,
+              3664,
+              3664
+            ]
+          }
+        },
+        "127": {
+          "states": 1816,
+          "profiles": {
+            "0": [
+              3664,
+              3664,
+              3664,
+              3664,
+              3664,
+              3664,
+              3664,
+              3664
+            ],
+            "1": [
+              3662,
+              3662,
+              3662,
+              3662,
+              3662,
+              3662,
+              3663,
+              3663
+            ],
+            "2": [
+              3662,
+              3663,
+              3663,
+              3663,
+              3663,
+              3663,
+              3663,
+              3663
+            ]
+          }
+        },
+        "128": {
+          "states": 680,
+          "profiles": {
+            "0": [
+              3662,
+              3663,
+              3663,
+              3663,
+              3663,
+              3663,
+              3663,
+              3663
+            ],
+            "1": [
+              3661,
+              3661,
+              3661,
+              3661,
+              3661,
+              3661,
+              3661,
+              3661
+            ],
+            "2": [
+              3661,
+              3661,
+              3661,
+              3661,
+              3661,
+              3661,
+              3661,
+              3661
+            ]
+          }
+        },
+        "129": {
+          "states": 253,
+          "profiles": {
+            "0": [
+              3661,
+              3661,
+              3661,
+              3661,
+              3661,
+              3661,
+              3661,
+              3661
+            ],
+            "1": [
+              3660,
+              3660,
+              3660,
+              3660,
+              3660,
+              3660,
+              3660,
+              3660
+            ],
+            "2": [
+              3660,
+              3660,
+              3660,
+              3660,
+              3660,
+              3660,
+              3660,
+              3660
+            ]
+          }
+        }
+      }
+    },
+    "clearance-ranking.json": {
+      "schedules": 184320,
+      "ranking_sha256": "a0781612903abbbc6532742549b84e0ad98184b7b212abca21a764249ff89113",
+      "ranking": {
+        "124": {
+          "states": 90,
+          "profiles": {
+            "0": [
+              3671,
+              3672,
+              3672,
+              3672,
+              3672,
+              3672,
+              3672,
+              3673
+            ],
+            "1": [
+              3669,
+              3670,
+              3670,
+              3670,
+              3671,
+              3671,
+              3671,
+              3671
+            ],
+            "2": [
+              3670,
+              3670,
+              3670,
+              3670,
+              3671,
+              3671,
+              3671,
+              3671
+            ]
+          }
+        },
+        "125": {
+          "states": 521,
+          "profiles": {
+            "0": [
+              3669,
+              3669,
+              3669,
+              3669,
+              3669,
+              3669,
+              3669,
+              3669
+            ],
+            "1": [
+              3667,
+              3667,
+              3667,
+              3667,
+              3667,
+              3667,
+              3667,
+              3667
+            ],
+            "2": [
+              3667,
+              3667,
+              3667,
+              3667,
+              3668,
+              3668,
+              3668,
+              3668
+            ]
+          }
+        },
+        "126": {
+          "states": 682,
+          "profiles": {
+            "0": [
+              3666,
+              3666,
+              3666,
+              3666,
+              3667,
+              3667,
+              3667,
+              3667
+            ],
+            "1": [
+              3664,
+              3664,
+              3664,
+              3664,
+              3664,
+              3664,
+              3665,
+              3665
+            ],
+            "2": [
+              3665,
+              3665,
+              3665,
+              3665,
+              3665,
+              3665,
+              3665,
+              3665
+            ]
+          }
+        }
+      }
+    }
+  },
+  "ground_model_inherited_checks": 23,
+  "replays": {
+    "stall": {
+      "movie": "candidates/wall-timer-refresh.fm2",
+      "movie_sha256": "dfcb2b30a3c50ad50532025bb99186f2366ce48a6e0c66fff54f3f3916f7367a",
+      "native_id": "sep124-p1-r1",
+      "checkpoints": {
+        "3585": {
+          "x": 2686.25,
+          "y": 64,
+          "speed": 1,
+          "force": 204,
+          "facing": 2,
+          "state": 0,
+          "camera": 2563,
+          "separation": 123,
+          "wall_timer": 15,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8,
+          "pad": 129
+        },
+        "3586": {
+          "x": 2687.25,
+          "y": 64,
+          "speed": 0,
+          "force": 44,
+          "facing": 2,
+          "state": 0,
+          "camera": 2563,
+          "separation": 124,
+          "wall_timer": 16,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8,
+          "pad": 0
+        },
+        "3591": {
+          "x": 2692.25,
+          "y": 64,
+          "speed": 0,
+          "force": 44,
+          "facing": 2,
+          "state": 0,
+          "camera": 2563,
+          "separation": 129,
+          "wall_timer": 16,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8,
+          "pad": 0
+        },
+        "3599": {
+          "x": 2694.875,
+          "y": 64,
+          "speed": 6,
+          "force": 248,
+          "facing": 1,
+          "state": 0,
+          "camera": 2563,
+          "separation": 131,
+          "wall_timer": 9,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8,
+          "pad": 65
+        },
+        "3600": {
+          "x": 2695.3125,
+          "y": 64,
+          "speed": 7,
+          "force": 220,
+          "facing": 1,
+          "state": 0,
+          "camera": 2563,
+          "separation": 132,
+          "wall_timer": 8,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8,
+          "pad": 65
+        },
+        "3608": {
+          "x": 2701.125,
+          "y": 64,
+          "speed": 16,
+          "force": 44,
+          "facing": 1,
+          "state": 0,
+          "camera": 2564,
+          "separation": 137,
+          "wall_timer": 0,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8,
+          "pad": 65
+        },
+        "3661": {
+          "x": 2816.0625,
+          "y": 64,
+          "speed": 40,
+          "force": 40,
+          "facing": 1,
+          "state": 0,
+          "camera": 2679,
+          "separation": 137,
+          "wall_timer": 0,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8,
+          "pad": 65
+        },
+        "3684": {
+          "x": 2873.5625,
+          "y": 114,
+          "speed": 40,
+          "force": 164,
+          "facing": 1,
+          "state": 2,
+          "camera": 2736,
+          "separation": 137,
+          "wall_timer": 0,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8,
+          "pad": 65
+        }
+      },
+      "fceux": {
+        "out": "local/experiments/E191/stall-fceux-001",
+        "hashes_sha256": {
+          "movie": "dfcb2b30a3c50ad50532025bb99186f2366ce48a6e0c66fff54f3f3916f7367a",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+          "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+        },
+        "trace_sha256": "7d67927768eba8935276bf0a926a46d7d9436dbb1bbbfffe6fc9610c92c798f9",
+        "window": [
+          3585,
+          3684
+        ],
+        "full_ram_matches": 61
+      }
+    },
+    "roof": {
+      "movie": "candidates/camera-close-roof.fm2",
+      "movie_sha256": "e7508f42845682ea2e0dafeb5c8f17abd4927e4f82b36c102a63c77fe8af52a4",
+      "native_id": "transfer-e098-1",
+      "checkpoints": {
+        "3585": {
+          "x": 2686.25,
+          "y": 64,
+          "speed": 1,
+          "force": 204,
+          "facing": 2,
+          "state": 0,
+          "camera": 2563,
+          "separation": 123,
+          "wall_timer": 15,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8,
+          "pad": 129
+        },
+        "3599": {
+          "x": 2687.8125,
+          "y": 64,
+          "speed": 5,
+          "force": 160,
+          "facing": 1,
+          "state": 0,
+          "camera": 2563,
+          "separation": 124,
+          "wall_timer": 1,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8,
+          "pad": 65
+        },
+        "3600": {
+          "x": 2688.1875,
+          "y": 64,
+          "speed": 6,
+          "force": 132,
+          "facing": 1,
+          "state": 0,
+          "camera": 2564,
+          "separation": 124,
+          "wall_timer": 0,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8,
+          "pad": 65
+        },
+        "3667": {
+          "x": 2821.4375,
+          "y": 64,
+          "speed": 40,
+          "force": 192,
+          "facing": 1,
+          "state": 0,
+          "camera": 2697,
+          "separation": 124,
+          "wall_timer": 0,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8,
+          "pad": 65
+        },
+        "3669": {
+          "x": 2826.4375,
+          "y": 64,
+          "speed": 40,
+          "force": 136,
+          "facing": 1,
+          "state": 0,
+          "camera": 2702,
+          "separation": 124,
+          "wall_timer": 0,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8,
+          "pad": 65
+        },
+        "3670": {
+          "x": 2828.9375,
+          "y": 64,
+          "speed": 40,
+          "force": 108,
+          "facing": 1,
+          "state": 0,
+          "camera": 2704,
+          "separation": 124,
+          "wall_timer": 0,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8,
+          "pad": 65
+        },
+        "3671": {
+          "x": 2831.4375,
+          "y": 64,
+          "speed": 40,
+          "force": 80,
+          "facing": 1,
+          "state": 2,
+          "camera": 2707,
+          "separation": 124,
+          "wall_timer": 0,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8,
+          "pad": 65
+        }
+      },
+      "fceux": {
+        "out": "local/experiments/E191/close-roof-fceux-002",
+        "hashes_sha256": {
+          "movie": "e7508f42845682ea2e0dafeb5c8f17abd4927e4f82b36c102a63c77fe8af52a4",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+          "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+        },
+        "trace_sha256": "e54daec4095d2cd9ef1b1d7fddc4221e9070579c9bb4a245a0d15d832759f406",
+        "window": [
+          3585,
+          3684
+        ],
+        "full_ram_matches": 61
+      }
+    },
+    "grounded-warp": {
+      "movie": "candidates/early-supported-activation.fm2",
+      "movie_sha256": "b9917ee22356fcd25a4524ae7e0542c9391d5c92fad6c3885a0f3c1f78b2b5ba",
+      "native_id": "j3669-a1-run-t3715-s0",
+      "checkpoints": {
+        "3667": {
+          "x": 2821.4375,
+          "y": 64,
+          "speed": 40,
+          "force": 192,
+          "facing": 1,
+          "state": 0,
+          "camera": 2697,
+          "separation": 124,
+          "wall_timer": 0,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8,
+          "pad": 65
+        },
+        "3669": {
+          "x": 2826.4375,
+          "y": 59,
+          "speed": 40,
+          "force": 136,
+          "facing": 1,
+          "state": 1,
+          "camera": 2702,
+          "separation": 124,
+          "wall_timer": 0,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8,
+          "pad": 193
+        },
+        "3706": {
+          "x": 2918.9375,
+          "y": 128,
+          "speed": 40,
+          "force": 124,
+          "facing": 1,
+          "state": 0,
+          "camera": 2794,
+          "separation": 124,
+          "wall_timer": 0,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8,
+          "pad": 65
+        },
+        "3715": {
+          "x": 2940.4375,
+          "y": 128,
+          "speed": 24,
+          "force": 108,
+          "facing": 3,
+          "state": 0,
+          "camera": 2816,
+          "separation": 124,
+          "wall_timer": 0,
+          "warp_control": 4,
+          "world": 0,
+          "engine": 8,
+          "pad": 3
+        },
+        "3722": {
+          "x": 2948.0625,
+          "y": 136,
+          "speed": 13,
+          "force": 12,
+          "facing": 2,
+          "state": 2,
+          "camera": 2816,
+          "separation": 132,
+          "wall_timer": 0,
+          "warp_control": 4,
+          "world": 0,
+          "engine": 8,
+          "pad": 66
+        },
+        "3758": {
+          "x": 2942.5625,
+          "y": 151,
+          "speed": -2,
+          "force": 140,
+          "facing": 2,
+          "state": 1,
+          "camera": 2816,
+          "separation": 126,
+          "wall_timer": 11,
+          "warp_control": 4,
+          "world": 0,
+          "engine": 8,
+          "pad": 4
+        },
+        "4010": {
+          "x": 2962.0625,
+          "y": 152,
+          "speed": 0,
+          "force": 72,
+          "facing": 2,
+          "state": 1,
+          "camera": 2816,
+          "separation": 146,
+          "wall_timer": 16,
+          "warp_control": 4,
+          "world": 0,
+          "engine": 8,
+          "pad": 129
+        }
+      },
+      "fceux": {
+        "out": "local/experiments/E191/grounded-activation-fceux-001",
+        "hashes_sha256": {
+          "movie": "b9917ee22356fcd25a4524ae7e0542c9391d5c92fad6c3885a0f3c1f78b2b5ba",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+          "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+        },
+        "trace_sha256": "35ac8720f9fb863ace6a8e136987bd0ab6daa0fbee8d3cde60a4af98c549db67",
+        "window": [
+          3667,
+          4010
+        ],
+        "full_ram_matches": 50
+      }
+    },
+    "return": {
+      "movie": "candidates/closest-grounded-return.fm2",
+      "movie_sha256": "8561126263a4c15f83bf58270f8acac214217e77dcec305cf3471a74d1e3c41d",
+      "native_id": "j3670-a1-face-t3712-s0",
+      "checkpoints": {
+        "3667": {
+          "x": 2821.4375,
+          "y": 64,
+          "speed": 40,
+          "force": 192,
+          "facing": 1,
+          "state": 0,
+          "camera": 2697,
+          "separation": 124,
+          "wall_timer": 0,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8,
+          "pad": 65
+        },
+        "3670": {
+          "x": 2828.875,
+          "y": 59,
+          "speed": 40,
+          "force": 156,
+          "facing": 2,
+          "state": 1,
+          "camera": 2704,
+          "separation": 124,
+          "wall_timer": 0,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8,
+          "pad": 129
+        },
+        "3715": {
+          "x": 2935.1875,
+          "y": 128,
+          "speed": 19,
+          "force": 60,
+          "facing": 2,
+          "state": 0,
+          "camera": 2811,
+          "separation": 124,
+          "wall_timer": 0,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8,
+          "pad": 66
+        },
+        "3722": {
+          "x": 2939.9375,
+          "y": 128,
+          "speed": -2,
+          "force": 96,
+          "facing": 2,
+          "state": 0,
+          "camera": 2816,
+          "separation": 123,
+          "wall_timer": 0,
+          "warp_control": 4,
+          "world": 0,
+          "engine": 8,
+          "pad": 66
+        },
+        "3738": {
+          "x": 2930.25,
+          "y": 124,
+          "speed": -16,
+          "force": 108,
+          "facing": 2,
+          "state": 1,
+          "camera": 2816,
+          "separation": 114,
+          "wall_timer": 0,
+          "warp_control": 4,
+          "world": 0,
+          "engine": 8,
+          "pad": 194
+        },
+        "3757": {
+          "x": 2904.8125,
+          "y": 100,
+          "speed": -24,
+          "force": 36,
+          "facing": 2,
+          "state": 1,
+          "camera": 2816,
+          "separation": 88,
+          "wall_timer": 0,
+          "warp_control": 4,
+          "world": 0,
+          "engine": 8,
+          "pad": 66
+        },
+        "3758": {
+          "x": 2903.3125,
+          "y": 103,
+          "speed": -24,
+          "force": 36,
+          "facing": 2,
+          "state": 1,
+          "camera": 2816,
+          "separation": 87,
+          "wall_timer": 0,
+          "warp_control": 4,
+          "world": 0,
+          "engine": 8,
+          "pad": 4
+        },
+        "4010": {
+          "x": 2898.9375,
+          "y": 152,
+          "speed": 5,
+          "force": 72,
+          "facing": 2,
+          "state": 1,
+          "camera": 2816,
+          "separation": 82,
+          "wall_timer": 11,
+          "warp_control": 4,
+          "world": 0,
+          "engine": 8,
+          "pad": 129
+        }
+      },
+      "fceux": {
+        "out": "local/experiments/E191/best-return-fceux-001",
+        "hashes_sha256": {
+          "movie": "8561126263a4c15f83bf58270f8acac214217e77dcec305cf3471a74d1e3c41d",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+          "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+        },
+        "trace_sha256": "f22f9978bc491e82ea47e200d0f60dea78008aae8dfbbe9d69f82caf70edf58a",
+        "window": [
+          3667,
+          4010
+        ],
+        "full_ram_matches": 50
+      }
+    }
+  },
+  "return_scores": {
+    "earliest_grounded_warp": 3715,
+    "grounded_west_paths": 33,
+    "correct_warp_at_down": 596,
+    "deadline_pipe_height_count": 0,
+    "best_projection": {
+      "movie": "j3670-a1-face-t3712-s0",
+      "frame": 3722,
+      "pose": {
+        "x": 2939.9375,
+        "y": 128,
+        "speed": -2,
+        "force": 96,
+        "facing": 2,
+        "state": 0,
+        "camera": 2816,
+        "separation": 123,
+        "wall_timer": 0,
+        "warp_control": 4,
+        "world": 0,
+        "engine": 8,
+        "pad": 66
+      },
+      "projected_x": 2871.3125,
+      "projected_shortfall": 10.375
+    },
+    "best_actual_down": {
+      "movie": "j3670-a1-face-t3712-s0",
+      "pose": {
+        "x": 2903.3125,
+        "y": 103,
+        "speed": -24,
+        "force": 36,
+        "facing": 2,
+        "state": 1,
+        "camera": 2816,
+        "separation": 87,
+        "wall_timer": 0,
+        "warp_control": 4,
+        "world": 0,
+        "engine": 8,
+        "pad": 4
+      },
+      "shortfall": 42.375
+    }
+  },
+  "early_pipe_deadline": 3758,
+  "mouth_east_limit": 2860.9375,
+  "world_four_pipe_candidates": 0
+}

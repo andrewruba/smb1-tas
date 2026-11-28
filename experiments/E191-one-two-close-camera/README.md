@@ -71,7 +71,8 @@ from `sep128-p2-r7` reached X2824.1875/camera X2696 on 3661. That roof
 state is still four pixels wider than the supported activation target.
 
 The missing effect is wall contact while the player stalls. For example,
-`sep124-p1-r1` reaches raw speed zero on 3586. The real wall moves Mario
+the [recorded stall](candidates/wall-timer-refresh.fm2) reaches raw speed
+zero on 3586. The real wall moves Mario
 right from X2686.25 to X2687.25 and refreshes the scroll timer to 16.
 Several neighboring preparations keep triggering that correction. The
 flat movement model leaves X fixed when speed reaches zero. Its inherited
@@ -118,7 +119,8 @@ actual separation 124. The best strictly positive model leader reaches
 X2824.6875/camera X2700 on 3669. The one-update-earlier E098 input transfer
 reaches X2826.4375/camera X2702 at raw speed40 on that same update, giving
 2.375 pixels of position and two pixels of camera lead over E098's earlier
-separation-124 roof pose.
+separation-124 roof pose. Pinned FCEUX confirms the
+[camera-close roof arrival](candidates/camera-close-roof.fm2).
 
 ## Follow-up: test the camera-close return at the actual pipe
 
@@ -153,3 +155,44 @@ python3 scripts/try_inputs_v2.py \
   --config local/experiments/E191/return.json \
   --out local/experiments/E191/return-001
 ```
+
+## Timing result and verification
+
+Of the 759 changed returns, 596 load the correct warp, including 518
+supported activations. The [earliest supported activation](candidates/early-supported-activation.fm2)
+is on 3715 at X2940.4375/Y128, camera X2816 and raw eastward speed24.
+This is one update earlier than E098's fastest supported activation.
+Thirty-three movies reach a grounded leftward state with the correct
+mapping. None enters the World 4 pipe on its actual 3758 Down input or
+starts playable 4-1 by 4010.
+
+The [best return](candidates/closest-grounded-return.fm2) starts grounded
+westward motion on 3722 at X2939.9375/Y128 and raw speed −2, one update
+before E098's corresponding reversal. An unobstructed calculation that
+grants two raw speed units of leftward acceleration on every update,
+capped at raw −40, reaches X2871.3125 on 3758. This is 10.375 pixels east
+of the mouth limit and three pixels closer than E098 under the same
+assumptions. At a comparable starting position and speed, the projection
+would still need five more updates. The fixed hop on 3738 starts with
+cached speed15 and uses the airborne walking cap of 24. On the actual
+Down on 3758, Mario is at X2903.3125/Y103 and raw −24. This is 42.375
+pixels east of the limit and is the westmost actual Down anywhere in the
+screen with the right warp mapping. No correctly mapped deadline sample
+has Mario at Y128.
+
+The three native batches total 1,003 changed episodes, 1,002 distinct input
+movies and 296,412 frame updates including controls. Four original-start
+FCEUX 2.8.0 replays match all 222 compared 2 KiB RAM snapshots. Both warp
+return replays include the actual Down and continue through 4010. The
+[evidence bundle](evidence.json) lists the input, toolchain and trace
+hashes, the arithmetic ranks, the measured checkpoints and the exact
+projection. Reproduce each pinned replay with
+`experiments/E105-eight-four-nearer-fish/verify.py`, a fresh `--out`
+directory, `SDL_VIDEODRIVER=dummy`, and the settings below.
+
+| Movie under `candidates/` | `--start` | `--end` | `QT_QPA_PLATFORM` |
+| --- | ---: | ---: | --- |
+| `wall-timer-refresh.fm2` | 3585 | 3684 | `minimal` |
+| `camera-close-roof.fm2` | 3585 | 3684 | `offscreen` |
+| `early-supported-activation.fm2` | 3667 | 4010 | `offscreen` |
+| `closest-grounded-return.fm2` | 3667 | 4010 | `offscreen` |

@@ -1,0 +1,114 @@
+{
+  "batches": {
+    "side-0": {
+      "changed": 512,
+      "pace": 384,
+      "qualified": 0,
+      "held_x": 876.75,
+      "pace_separation": 131,
+      "farthest_x": 918.0625,
+      "report_sha256": "2bcfe3462b5027ac737fcd1b7c4cd6e44692cf48cf2cd5e54ed5054692a004d7",
+      "trace_sha256": "6162194fd40558801b3aa8f086fa71c02e13d49c17c051851ff5963b29dea53f",
+      "changed_side_inputs_passing_relaxed_cutoff": 128,
+      "distinct_passing_states": 1
+    },
+    "side-1": {
+      "changed": 511,
+      "pace": 127,
+      "qualified": 0,
+      "held_x": 876.75,
+      "pace_separation": 131,
+      "farthest_x": 918.0625,
+      "report_sha256": "ef2bd4049a304cf7fc21ba99d9127248f48d787ba8e5ec9600c5515287506c5d",
+      "trace_sha256": "a9fcc9fcb9a0b34e5d42b5aa6c348397399e21731fe6b76408eb0414a3cea0f0",
+      "changed_side_inputs_passing_relaxed_cutoff": 31,
+      "distinct_passing_states": 1
+    },
+    "floor-0": {
+      "changed": 512,
+      "pace": 14,
+      "qualified": 0,
+      "held_x": 876.3125,
+      "pace_separation": 131,
+      "farthest_x": 914.5,
+      "report_sha256": "12516aa418857329d67bd34de71246bbcb54962704aaa382eb3e9867a8a577c0",
+      "trace_sha256": "2aaa76f670b4632841c101a3ddc3f245d4d7f5c3528a4a4bd1d62412d88d08e8"
+    },
+    "floor-1": {
+      "changed": 511,
+      "pace": 107,
+      "qualified": 0,
+      "held_x": 876.75,
+      "pace_separation": 131,
+      "farthest_x": 916.8125,
+      "report_sha256": "8365dc835db02157e354a8d220dbaab4c136a914aac3c58e39d9701bd7cc1418",
+      "trace_sha256": "a4500de449cc9c5a1e0330536b1c5126e8d3b85ef903b58f27ea45aa1db5413b"
+    }
+  },
+  "replays": {
+    "earlier-release": {
+      "observations": {
+        "6958": {
+          "x": 870.5625,
+          "y": 174,
+          "camera": 745,
+          "separation": 125,
+          "speed": 19,
+          "timer": 4
+        },
+        "6963": {
+          "x": 877.75,
+          "y": 176,
+          "camera": 748,
+          "separation": 129,
+          "speed": 24,
+          "timer": 0
+        },
+        "6982": {
+          "x": 918.0625,
+          "y": 178,
+          "camera": 789,
+          "separation": 129,
+          "speed": 40,
+          "timer": 0
+        }
+      },
+      "full_ram_matches": 17,
+      "movie_sha256": "9a3bde78efb9099915c7f2739acab52f09e6063335e682d1fac4d18edc7bdd9a",
+      "trace_sha256": "e35f2e73816cda69f739792f88927eecced228c11ce4261ecfeeb57c776ec342",
+      "validation_sha256": "48d7f65a9a1ded14210a4a0cf6d87eaf1d1c6ee324ae7a540c0ead0c17b903ce"
+    },
+    "longer-hold": {
+      "observations": {
+        "6959": {
+          "x": 871.375,
+          "y": 176,
+          "camera": 745,
+          "separation": 126,
+          "speed": 18,
+          "timer": 5
+        },
+        "6963": {
+          "x": 876.75,
+          "y": 176,
+          "camera": 745,
+          "separation": 131,
+          "speed": 23,
+          "timer": 1
+        },
+        "6982": {
+          "x": 915.875,
+          "y": 177,
+          "camera": 784,
+          "separation": 131,
+          "speed": 40,
+          "timer": 0
+        }
+      },
+      "full_ram_matches": 9,
+      "movie_sha256": "2fd3dedc82a0439f0c29c92fe34571d706f350f66cd8c463d35eca031a3ed78d",
+      "trace_sha256": "e09c052cb7048b7c92c3a0eeb54a720cfae3722eb34fcdd37ea5105c35014ec1",
+      "validation_sha256": "328041bffbf359317e473290b7d192db65a10235430caefb35bc5737e64223aa"
+    }
+  }
+}
