@@ -68,3 +68,37 @@ unchanged/restored comparison. The total ceiling is
 26,486 advances through 7132. Check the first tall-pipe
 landings, raw speed, direction, next brick height and
 the ability to carry adequate position past X1280.
+
+```sh
+python3 experiments/E136-four-two-fast-pipe-crossing/tall.py right
+python3 experiments/E136-four-two-fast-pipe-crossing/tall.py left
+```
+
+## Target the far brick strip
+
+Both tall-pipe batches complete. Each gives fifteen
+running crossings of X1310 on 7121, about twenty updates
+ahead of the verified E122 approach there. The right-facing
+`hold28-coast00` state grounds on the tall pipe on 7107 at
+X1275.5625/Y64, raw 40. The left-facing `hold31-coast00`
+state remains airborne on 7108 and can steer toward a
+downward foot sample in the brick strip.
+
+Use those two original-start exports. On the airborne
+seed, start Left+B on 7109–7118, with Right+B or B alone
+until then. Resume Right+B on 7124–7129. In half the
+histories replace the preceding Left+B with B alone.
+This is 240 changed histories. On the tall-pipe support
+seed, leave on 7108 with Right, Right+B, Left+Right+B,
+or Left+B. Coast for 0–6 updates with B, then use Left+B
+until Right+B resumes on 7124–7133. This is at most
+280 changed histories before duplicate and parent removal.
+
+Record actual foot and side contacts on 7121–7138 and
+the usable source approach through 7152. The useful
+ordinary approach has camera separation at least 132
+and X at least 1336.625 on 7152. Keep a verified offset
+or surviving lead for a separate source-entry test. The
+two batch ceilings are 17,756 and 19,797 emulator
+advances respectively, including their direct and
+restoration comparisons.
