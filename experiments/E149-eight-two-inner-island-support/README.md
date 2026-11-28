@@ -72,3 +72,48 @@ continuation.
 ```sh
 python3 experiments/E149-eight-two-inner-island-support/actor.py
 ```
+
+The later-stomp batch completed all 344 histories. Forty
+demote the bird on 12295, two updates later than E144.
+The [selected movie](candidates/late-stomp.fm2) demotes at
+X3206.5/Y101 while the Paratroopa is at X3216/Y101.
+The Koopa is at X3225/Y133 on 12312, 1.5 pixels farther
+west than E144's Koopa on that update. Mario's right side
+hits the island first, leaving X3234.8125/Y114 at raw zero.
+The two Y112 ground witnesses in this batch also finish
+their correction west of X3236. None reaches inside Y128.
+
+Pinned FCEUX 2.8.0 from the original start matches all 21
+full game RAM observations for the [eastward foot movie](candidates/east-foot.fm2)
+and all 33 for the later-stomp movie. [Evidence](evidence.json)
+pins the inputs and compared traces.
+
+## Drop lower before crossing the west-side probe
+
+Move the first jump one update later. The projected first
+stomp occurs on 12297, farther west. The new descent can
+pass 12311 at X3234.9375/Y113, still west of the first
+right-side probe. Then a running update can reach beyond
+X3237 before the first too-deep foot contact. Use a fresh
+Left input to direct the next correction east, then sample
+the inside Y128 floor on descent. Check the actual stomp,
+preparation and foothold independently. The source model
+does not decide the live enemy overlap.
+
+Use E015's original start through 12257. Use Left on 12258,
+then A on 12259–12290. Test eight updates of Left+B starting
+on 12275, seven starting on 12271, or a one-update change
+to either start or duration. Use Right+B before the brake,
+B alone from its end until a running recovery on 12300,
+12301 or 12302, and retain the A window. Use Left+B on
+12313 or 12314, neutral for two updates, Left+B again,
+then another neutral update before Right+B resumes. Compare
+that base input against a fresh six-update A hold beginning
+on 12316, 12317 or 12318. For the two exact brake patterns
+also test A alone on 12316, held one or three updates. The
+436 changed histories and one control end at 12338. A distinct inside support at Y128 or
+east lower ledge earns follow-up only if it survives.
+
+```sh
+python3 experiments/E149-eight-two-inner-island-support/lower.py
+```
