@@ -100,3 +100,29 @@ FCEUX even if this return bound falls short.
 ```sh
 python3 experiments/E200-four-two-clip-jump-edge/bound.py
 ```
+
+### Verified support and modeled pace limit
+
+Twenty-four input histories meet the coarse screen and reduce
+to five distinct horizontal starts. The exact relaxed model
+agrees with all 29 checked parent updates and evaluates 189,352
+transitions. Its strongest result is X563.25 on 6843 from the
+new X496 support. This is a quarter pixel ahead of the previous
+wider route's measured position on that update, and **7/8 pixel
+short** of the earlier approach's necessary position.
+
+Pinned FCEUX confirms the [farther upper support](candidates/farther-upper-support.fm2)
+from power-on. All 25 overlapping full game RAM snapshots agree
+with the native replay. X563.25 is an arithmetic result, so the
+verified gain is the half-pixel difference at the earlier 6814
+support. No measured source-pipe, playable split, or full-run
+gain qualified. See the [compact evidence](evidence.json).
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E200-four-two-clip-jump-edge/candidates/farther-upper-support.fm2 \
+  --out local/experiments/E200/fceux-farther-upper-support-001 --start 6796 --end 6820
+python3 experiments/E200-four-two-clip-jump-edge/catalog.py \
+  | diff -u experiments/E200-four-two-clip-jump-edge/evidence.json -
+```
