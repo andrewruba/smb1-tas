@@ -61,3 +61,34 @@ verification rules.
 ```sh
 python3 experiments/E152-eight-four-direct-high-pipe/late.py
 ```
+
+The late batch completes 546 changed schedules. It produces
+126 late running takeoff markers and 42 west pipe supports.
+No tested long jump lands safely on the east half. The
+[long contact replay](candidates/long-contact.fm2) confirms
+the original 16045 plant hit in pinned FCEUX. All 27 shared
+full game RAM observations match.
+
+## Continue from the earlier west lip
+
+The shorter direct transfer reaches X2101.0625/Y144 at
+raw 40 on 16035, matching the earliest existing west lip.
+Three archived starts cover right-facing force 68 at that
+position, left-facing force 252 at the same position, and
+left-facing force 52 at X2101.0. Their approach has no
+intervening Y176 floor landing. The actual moving direction
+and force can carry through the next jump.
+
+From each exact history, use Right+B to the fresh jump
+on 16036–16039. Hold A for 1, 2, 4, 6, 8, 12, 16, 20, 25,
+29 or 32 updates. During that hold compare Right+B+A to
+A alone. Use Right+B after release. Preserve original
+commands and controller 2. The 264 schedules and one
+control run through 16132. Compare the first decorative
+pipe support to E089's 16099 and the later floor to 16131.
+A distinct movement state with a plausible earlier raised
+pipe earns a separate continuation and timing measurement.
+
+```sh
+python3 experiments/E152-eight-four-direct-high-pipe/follow.py
+```
