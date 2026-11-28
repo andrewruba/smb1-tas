@@ -22,6 +22,10 @@ COMPARATORS = {
     "E129": ("E129-eight-four-raised-side-clearance", "2a09d241b68997c78f114207010857a1bd9acd0214a70834de4faf71a40c4519"),
     "E165": ("E165-eight-four-raised-pipe-approach", "550c74ccad224babc437ad9b6978c3d9fe7e8fac9dcd2a4eaf7c1cd73b32592c"),
 }
+LATER_MOVIE = ROOT / "experiments/E043-screen-edge-ending/source/mars608-happylee-10180S.fm2"
+LATER_MOVIE_SHA = "5c0e6031e36509fc0638dfd0ff440162459a49a742441e3cdb9f02f602c3b59a"
+LATER_TRACE = ROOT / "local/experiments/E085/newer-001/trace.csv"
+LATER_TRACE_SHA = "cff9cafba1c8f27c43b22bb8170f9a4dc5d0be7043e82fa00e45799f5ec3334c"
 LOG_COUNT, TIMEOUT = 5000, 145
 
 
@@ -151,7 +155,8 @@ def measure(case, binary, rom):
                 frames_logged=len(observed), room_control=pose(observed[start], start),
                 first_wall_or_top_support=pose(observed[foothold], start),
                 support_to_top=[pose(observed[frame], start) for frame in range(foothold - 1, top + 1)],
-                top=pose(observed[top], start), latch=pose(observed[latch], start),
+                top=pose(observed[top], start), before_latch=pose(observed[latch - 1], start),
+                latch=pose(observed[latch], start),
                 fish_room_control=pose(observed[fish], start),
                 room_to_latch=latch - start, room_to_fish=fish - start, latch_to_fish=fish - latch)
 
@@ -163,6 +168,37 @@ def comparisons():
         assert digest(path) == expected
         data[name] = json.loads(path.read_text())
     return data
+
+
+def later_donor_comparison(movie, measured):
+    assert digest(LATER_MOVIE) == LATER_MOVIE_SHA
+    assert digest(LATER_TRACE) == LATER_TRACE_SHA
+
+    def masks(path):
+        return [line.split(b"|")[2] for line in path.read_bytes().splitlines() if line.startswith(b"|")]
+
+    old_start, later_start, shared = 88914, 22038, 420
+    authored = masks(movie)[old_start:old_start + shared]
+    assert authored == masks(LATER_MOVIE)[later_start:later_start + shared]
+    result = dict(walkathon_2676M_controller_1_frames=[old_start + 1, old_start + shared],
+                  walkathon_10180S_controller_1_frames=[later_start + 1, later_start + shared],
+                  exact_controller_1_masks=shared, mask_sequence_sha256=sha256(b"\n".join(authored)).hexdigest(),
+                  later_movie_sha256=LATER_MOVIE_SHA, later_trace_sha256=LATER_TRACE_SHA)
+
+    old_trace = rows(OUT / "2676M-001/trace.csv")
+    later_trace = rows(LATER_TRACE)
+    fields = ("x_page", "x", "x_sub", "y", "y_high", "state", "engine", "x_speed", "x_force", "x_absolute",
+              "facing", "moving", "side_timer", "collision", "y_speed", "y_fraction", "y_dummy",
+              "camera_page", "camera_x", "area_pointer", "entrance_page", "saved_pad")
+    actual_start = measured["room_control"]["frame"]
+    comparable = min(shared, measured["room_to_latch"])
+    differences = [offset for offset in range(1, comparable + 1)
+                   if any(old_trace[actual_start + offset][key] != later_trace[later_start + offset][key]
+                          for key in fields)]
+    result.update(actual_2676M_room_two_control=actual_start, compared_movement_fields=list(fields),
+                  compared_updates=comparable, matching_updates=comparable - len(differences),
+                  differences_at_elapsed_updates=differences)
+    return result
 
 
 def main():
@@ -189,6 +225,7 @@ def main():
     print(json.dumps(dict(
         sources=SOURCES, comparators_sha256={key: value[1] for key, value in COMPARATORS.items()},
         playbacks=measured, predecessor_delta={key: older[key] - newer[key] for key in ("room_to_latch", "room_to_fish")},
+        later_donor_identity=later_donor_comparison(movies["2676M"], newer),
         e085_room_two=reference, e085_rebound=existing["E085"]["walkathon_same_elapsed_checkpoints"]["second"],
         e129_original_start=existing["E129"]["original_start"],
         e165_closest=existing["E165"]["reverse"]["closest_on_deadline"], changed_input_histories=0,

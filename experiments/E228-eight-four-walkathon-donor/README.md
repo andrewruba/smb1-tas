@@ -67,3 +67,45 @@ for donor in 2676M 1895M; do
 done
 python3 experiments/E228-eight-four-walkathon-donor/donor.py inspect
 ```
+
+## Verified result
+
+Both unchanged movies completed their observed windows in pinned
+FCEUX. Frame offsets in the table start at playable room two.
+
+| Movie | Room-two control | First Y112 support | First Y64 support | Raised-pipe latch | Fish-room control |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 1895M | 89,563 | 89,955 (+392) | 89,973 (+410) | 89,984 (+421) | 90,154 (+591) |
+| 2676M | 88,914 | 89,306 (+392) | 89,334 (+420) | 89,334 (+420) | 89,504 (+590) |
+
+Both movies start a rebound on elapsed frame 393. The earlier movie
+holds Left+A on 393–395. The 2014 movie takes a one-pixel west
+correction on the jump, holds Left+A on 394–395, and resumes Right+A
+on 396. On 398 the 2014 movie is already moving right at raw speed 1
+while its predecessor is still moving left at raw speed −2. Its longer
+A hold delays the first top support until it reaches the mouth.
+
+On elapsed frame 420 the older movie is grounded at X2434.9375.
+The 2014 movie lands and accepts Down together at X2437.0625/Y64.
+The older latch follows on 421 at X2436.375/Y64. Both latches use
+destination 101/12 and take 170 further updates to introduce fish-room
+control. This measures the reported one-frame warpless-walkathon gain.
+
+All 420 controller-1 masks from 2676M frames 88,915–89,334 match
+the later 10180S donor's frames 22,039–22,458. All 420 corresponding
+live updates also match across 22 observed movement, camera, timer,
+destination, and controller fields. The earlier publication therefore
+confirms the exact rebound already measured in E085. E165's transfer
+of that rebound from two running-category Y112 footholds reached
+X2428.375 on the earlier Down update, 7.625 pixels short. E129's Y96
+route holds the closer X2435.9375 result. The author comparison adds
+historical timing evidence for the same movement.
+
+The [compact evidence](evidence.json) includes the two verified trace
+hashes and per-frame rebound order. Regenerate it from the saved
+traces without another emulator launch.
+
+```sh
+python3 experiments/E228-eight-four-walkathon-donor/donor.py inspect \
+  | diff -u experiments/E228-eight-four-walkathon-donor/evidence.json -
+```
