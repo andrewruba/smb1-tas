@@ -1,0 +1,187 @@
+{
+  "models": {
+    "stock": {
+      "sha256": "c954bf2905a9cac494065b696ae74ac57e8060421bb487ba4df359776b0e119a",
+      "total_advances": 71501210,
+      "arms": {
+        "combined": {
+          "roots": 69,
+          "complete": false,
+          "advances": 24000000,
+          "direct_contacts": 0,
+          "contact_classes": 0
+        },
+        "Y145": {
+          "roots": 7,
+          "complete": true,
+          "advances": 2824,
+          "direct_contacts": 0,
+          "contact_classes": 0
+        },
+        "Y149": {
+          "roots": 7,
+          "complete": true,
+          "advances": 681366,
+          "direct_contacts": 4608,
+          "contact_classes": 13
+        },
+        "Y153": {
+          "roots": 7,
+          "complete": true,
+          "advances": 787056,
+          "direct_contacts": 0,
+          "contact_classes": 0
+        },
+        "Y161": {
+          "roots": 14,
+          "complete": true,
+          "advances": 1626964,
+          "direct_contacts": 0,
+          "contact_classes": 0
+        },
+        "Y173": {
+          "roots": 10,
+          "complete": true,
+          "advances": 5778716,
+          "direct_contacts": 0,
+          "contact_classes": 0
+        },
+        "Y176": {
+          "roots": 24,
+          "complete": false,
+          "advances": 24000000,
+          "direct_contacts": 0,
+          "contact_classes": 0
+        },
+        "ground-equivalent": {
+          "roots": 24,
+          "equivalent_roots": 17,
+          "complete": true,
+          "advances": 14624284,
+          "direct_contacts": 0,
+          "contact_classes": 0
+        }
+      },
+      "ground_sha256": "5c08e521753915fea70ceff9b53b89f078d33b56d3d41ee930b42ab59b1b1cc3",
+      "ground_transitions_verified": 720,
+      "completed_roots": 69
+    },
+    "lead": {
+      "sha256": "4af18470e66eefe216250adaecc1d5512f2302cdd57b0164a943e3842ba1f2c0",
+      "total_advances": 54743330,
+      "arms": {
+        "combined": {
+          "roots": 69,
+          "complete": false,
+          "advances": 24000000,
+          "direct_contacts": 0,
+          "contact_classes": 0
+        },
+        "Y145": {
+          "roots": 7,
+          "complete": true,
+          "advances": 2968,
+          "direct_contacts": 0,
+          "contact_classes": 0
+        },
+        "Y149": {
+          "roots": 7,
+          "complete": true,
+          "advances": 23772,
+          "direct_contacts": 8,
+          "contact_classes": 1
+        },
+        "Y153": {
+          "roots": 7,
+          "complete": true,
+          "advances": 400596,
+          "direct_contacts": 0,
+          "contact_classes": 0
+        },
+        "Y161": {
+          "roots": 14,
+          "complete": true,
+          "advances": 1560956,
+          "direct_contacts": 0,
+          "contact_classes": 0
+        },
+        "Y173": {
+          "roots": 10,
+          "complete": true,
+          "advances": 5864464,
+          "direct_contacts": 0,
+          "contact_classes": 0
+        },
+        "Y176": {
+          "roots": 24,
+          "complete": true,
+          "advances": 22890574,
+          "direct_contacts": 0,
+          "contact_classes": 0
+        }
+      },
+      "completed_roots": 69
+    }
+  },
+  "selected": [
+    {
+      "frame": 1288,
+      "y": 164,
+      "x": 3161.4375,
+      "fraction_ticks": 7,
+      "moving": 1,
+      "running": 40,
+      "cached_speed": 1,
+      "projected_castle_x": 3266.75,
+      "root": {
+        "parent": "stock",
+        "episode": "j1202h8-j1230h3",
+        "sha256": "cb3b8fc8aa9f10b93c05694a5533d2b5989162cbd3657de3e97497d556c79120",
+        "height": 149,
+        "x": 3148.4375,
+        "y_speed": 4,
+        "speed": 40,
+        "force": 76
+      },
+      "pads": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        1,
+        130,
+        0,
+        1
+      ],
+      "projected_timer_start": 1817
+    }
+  ],
+  "replay": {
+    "manifest_sha256": "f8932e9c751f0c85643e4305e51bb30c0bb91fb4afcbaea67eb905d61f797de5",
+    "baseline": {
+      "direct-flag": 1288,
+      "castle": 1414,
+      "timer-write": 1817,
+      "one-two": 2486
+    },
+    "candidates": {
+      "model-01": {
+        "timing": {
+          "direct-flag": 1288,
+          "castle": 1414,
+          "timer-write": 1817,
+          "one-two": 2486
+        },
+        "projected_timer": 1817,
+        "pinned": {
+          "trace_sha256": "884091151e91febc9d0f0aeb0429895a5cd619dd639c053b34103a0e6ded912b",
+          "movie_sha256": "7b646dbef1752a9add85990290e7a9349c520943910bb33b4e52834b056891b3",
+          "matched_milestones": 4,
+          "castle_x_on_1413": 3266.75
+        }
+      }
+    }
+  }
+}
