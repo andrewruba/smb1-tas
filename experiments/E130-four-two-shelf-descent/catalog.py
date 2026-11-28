@@ -11,6 +11,7 @@ import pipe_depth
 import pipe_exit
 import recover
 import scout
+import upper_contact
 from scout import HERE, OUT, ROOT, digest
 
 
@@ -119,6 +120,25 @@ def pipe_frontier():
                 largest_separation=separated, optimistic_required_x=1231.625)
 
 
+def upper_frontier():
+    folder = OUT / "later-upper-001"
+    terminal, last_hold = [], []
+    for row in rows(folder / "trace.csv"):
+        if row["episode_id"] == "baseline":
+            continue
+        frame = int(row["frame"])
+        ram = bytes.fromhex(row["ram_hex"])
+        if frame == upper_contact.END:
+            terminal.append(dict(trial=row["episode_id"], **point(frame, ram)))
+        if 6933 <= frame <= 6940 and ram[0x785] == 1:
+            last_hold.append(dict(trial=row["episode_id"], **point(frame, ram)))
+    best = max(terminal, key=lambda row: (row["integer_separation"], row["x"]))
+    nearest = max(last_hold, key=lambda row: row["x"] - row["camera"])
+    assert (best["x"], best["integer_separation"], best["raw_speed"]) == (915.6875, 131, 40)
+    assert (nearest["frame"], nearest["x"], nearest["camera"]) == (6938, 812.625, 681)
+    return dict(best_endpoint=best, best_last_hold=nearest, terminal_observations=len(terminal))
+
+
 def main():
     runtime = read(ROOT / "toolchain.json")
     rom = runtime["baseline"]["rom_file_sha256"]
@@ -127,7 +147,8 @@ def main():
             ("agent-goomba/first-jump", UPPER_SHA, read(OUT / "agent-goomba/first-jump.json")),
             ("agent-top/jump", STRIP_SHA, read(OUT / "agent-top/jump.json")),
             ("agent-x800/x800-correction", scout.EARLY_SHA, read(OUT / "agent-x800/x800-correction.json")),
-            ("agent-x800/strip-transfer", CORRECTION_SHA, read(OUT / "agent-x800/strip-transfer.json"))]
+            ("agent-x800/strip-transfer", CORRECTION_SHA, read(OUT / "agent-x800/strip-transfer.json")),
+            ("later-upper", scout.EARLY_SHA, upper_contact.config())]
     jobs.extend((f"edge-{launch}", edge.MOVIE_SHA, edge.config(launch)) for launch in edge.LAUNCHES)
     jobs.extend((f"recovery-{group}", recover.MOVIE_SHA, recover.config(group)) for group in (0, 1))
     jobs.extend((("pipe-contact", pipe_contact.MOVIE_SHA, pipe_contact.config()),
@@ -140,7 +161,8 @@ def main():
                 ("agent-top/jump", "j6960-h04", "fast-far-floor", (6939, 6960, 7001, 7040, 7044)),
                 ("pipe-depth", "p1-l0h3-c7050-t7057", "near-pipe-interior", (7053, 7056, 7062, 7068)),
                 ("pipe-exit-running", "r7063-s0-d0-h0", "fast-pipe-run", (7062, 7089, 7103, 7110)),
-                ("agent-x800/strip-transfer", "j6944-h1", "upper-strip-transfer", (6914, 6922, 6933, 6937, 6964, 6982)))
+                ("agent-x800/strip-transfer", "j6944-h1", "upper-strip-transfer", (6914, 6922, 6933, 6937, 6964, 6982)),
+                ("later-upper", "d0-f0-r6923-g4-j6944", "later-upper-transfer", (6912, 6915, 6923, 6934, 6938, 6982)))
     replays = {name: replay(relative, trial, name, frames, runtime) for relative, trial, name, frames in selected}
     assert (replays["fast-descent"]["checkpoints"][2]["x"], replays["fast-far-floor"]["checkpoints"][-1]["x"]) == (
         810.5625, 1118.0625)
@@ -149,7 +171,9 @@ def main():
     upper = replays["upper-strip-transfer"]["checkpoints"]
     assert [(upper[i]["frame"], upper[i]["x"], upper[i]["integer_separation"]) for i in (3, 5)] == [
         (6937, 811.875, 130), (6982, 916.9375, 130)]
-    return dict(batches=batches, replays=replays, low_recovery=recovery_frontier(), pipe_exit=pipe_frontier())
+    assert replays["later-upper-transfer"]["checkpoints"][-1]["x"] == 915.6875
+    return dict(batches=batches, replays=replays, low_recovery=recovery_frontier(), pipe_exit=pipe_frontier(),
+                later_upper=upper_frontier())
 
 
 if __name__ == "__main__":

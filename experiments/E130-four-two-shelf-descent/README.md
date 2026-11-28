@@ -342,3 +342,20 @@ release without adding a new horizontal reset.
 ```sh
 python3 experiments/E130-four-two-shelf-descent/upper_contact.py
 ```
+
+All 900 changed histories and the restoration check complete.
+The later jump stops at X793.4375/Y54 on 6915 and obtains
+lower-strip support on 6934. The nearest final hold reaches
+X812.625 with camera 681 on 6938, three eighths of a pixel
+below the next integer camera separation. The [selected
+running transfer](candidates/later-upper-transfer.fm2) reaches
+X915.6875/Y112 with raw 40 and separation 131 on 6982. At
+that checkpoint it projects 4.0625 pixels beyond the forward
+threshold at immediate cap, with one camera pixel still missing.
+Pinned FCEUX confirms the selected movie from power-on.
+
+The measured new contacts improve local position or camera
+separation. They supply no correctly timed earlier source pipe,
+earlier 8-1 or faster displayed finish. The record remains
+R000 at 17,868 displayed frames. All selected replays and
+diagnostics are recorded in [compact evidence](evidence.json).
