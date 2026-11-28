@@ -84,3 +84,37 @@ for seed in first alternate later; do
   python3 experiments/E186-eight-one-pipe-continuation/second.py "$seed"
 done
 ```
+
+## Verified far floor and 8-2 check
+
+Each of the three second-jump groups completed 79 distinct changes and
+its direct/restored comparison. Forty-six histories reached the running
+far-floor checkpoint. Sixteen tied the R000 frame 8458, and the other
+qualifying histories were later. The selected [far-floor movie](candidates/far-floor.fm2)
+jumps on 8417 and coasts with A and B for ten updates. Pinned FCEUX
+confirms X1310.4375/Y128 at raw 40 on 8458 and X1640.4375/Y120 at raw 40
+on 8590. Both positions, heights and speeds match R000. The route later
+dies on 8718 at X1960.4375 and does not reach playable 8-2 by 11020.
+
+For the [early low-pipe movie](candidates/early-low-pipe.fm2), the
+original-start FCEUX trace matches all 27 overlapping native RAM
+snapshots. It confirms the low-pipe support at frame 8416. The later
+jump ends in death alongside the Piranha on 8421. The first
+far-floor timing launch timed out before recording any frame. The
+second launch used the minimal Qt backend and completed the 11020
+comparison. No section or full-run saving was measured. The route is
+a reusable 8-1 prefix past the two pipes for an earlier warp whose
+enemy phase needs repair. [Compact evidence](evidence.json)
+
+```sh
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E186-eight-one-pipe-continuation/candidates/early-low-pipe.fm2 \
+  --out local/experiments/E186/fceux-low-pipe-001 --start 8395 --end 8458
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 scripts/measure_timing.py --limit 11020 \
+  --movie experiments/E186-eight-one-pipe-continuation/candidates/far-floor.fm2 \
+  --out local/experiments/E186/timing-far-floor-002
+python3 experiments/E186-eight-one-pipe-continuation/catalog.py \
+  | diff -u experiments/E186-eight-one-pipe-continuation/evidence.json -
+```
