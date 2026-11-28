@@ -85,8 +85,14 @@ def timing():
     native = next(row for row in rows(OUT / "second-first-001/milestones.csv")
                   if row["episode_id"] == "j8417-a10-c1" and row["milestone_id"] == "far-floor")
     assert sample(native) == checkpoints["8458"]
+    matched_start = 8590
+    matched_end = failure["frame"] - 1
+    reference = [sample(row) for row in rows(BASELINE_TRACE) if matched_start <= int(row["frame"]) <= matched_end]
+    replay = [sample(row) for row in rows(trace) if matched_start <= int(row["frame"]) <= matched_end]
+    assert len(reference) == len(replay) == matched_end - matched_start + 1 and reference == replay
     return dict(movie_sha256=digest(movie), measurement_sha256=digest(measurement), trace_sha256=digest(trace),
                 pinned_playable_eight_two=first_eight_two(trace), checkpoints=list(checkpoints.values()),
+                matching_r000_movement=dict(first=matched_start, last=matched_end),
                 first_death_in_eight_one=failure, timing_events=proof["events"])
 
 

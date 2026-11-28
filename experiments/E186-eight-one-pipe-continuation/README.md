@@ -92,9 +92,10 @@ its direct/restored comparison. Forty-six histories reached the running
 far-floor checkpoint. Sixteen tied the R000 frame 8458, and the other
 qualifying histories were later. The selected [far-floor movie](candidates/far-floor.fm2)
 jumps on 8417 and coasts with A and B for ten updates. Pinned FCEUX
-confirms X1310.4375/Y128 at raw 40 on 8458 and X1640.4375/Y120 at raw 40
-on 8590. Both positions, heights and speeds match R000. The route later
-dies on 8718 at X1960.4375 and does not reach playable 8-2 by 11020.
+confirms X1310.4375/Y128 at raw 40 on 8458. Its position, height,
+horizontal speed and active engine match R000 on every update from
+8590 through 8717. The route dies on 8718 at the same X1960.4375 where
+R000 bounces, and it does not reach playable 8-2 by 11020.
 
 For the [early low-pipe movie](candidates/early-low-pipe.fm2), the
 original-start FCEUX trace matches all 27 overlapping native RAM

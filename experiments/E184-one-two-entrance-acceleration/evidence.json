@@ -1,0 +1,762 @@
+{
+  "schema_version": 1,
+  "baseline": "R000",
+  "baseline_trace_sha256": "246a944d4053bf040c174ee5ddcfb4c272f45ea528cc734aa757b742b1097201",
+  "baseline_checkpoints": {
+    "2520": {
+      "x": 62.3125,
+      "y": 176,
+      "speed": 20,
+      "force": 200,
+      "camera": 0
+    },
+    "2534": {
+      "x": 87.6875,
+      "y": 140,
+      "speed": 39,
+      "force": 200,
+      "camera": 4
+    },
+    "2535": {
+      "x": 90.1875,
+      "y": 137,
+      "speed": 40,
+      "force": 144,
+      "camera": 6
+    },
+    "2602": {
+      "x": 257.6875,
+      "y": 148,
+      "speed": 40,
+      "force": 232,
+      "camera": 145
+    },
+    "2659": {
+      "x": 400.1875,
+      "y": 86,
+      "speed": 40,
+      "force": 232,
+      "camera": 288
+    },
+    "2671": {
+      "x": 430.1875,
+      "y": 128,
+      "speed": 40,
+      "force": 232,
+      "camera": 318
+    },
+    "2672": {
+      "x": 432.6875,
+      "y": 128,
+      "speed": 40,
+      "force": 24,
+      "camera": 320
+    },
+    "2690": {
+      "x": 477.6875,
+      "y": 68,
+      "speed": 40,
+      "force": 24,
+      "camera": 365
+    },
+    "3319": {
+      "x": 2047.9375,
+      "y": 176,
+      "speed": 40,
+      "force": 124,
+      "camera": 1935
+    },
+    "3320": {
+      "x": 2050.4375,
+      "y": 176,
+      "speed": 40,
+      "force": 96,
+      "camera": 1938
+    },
+    "3546": {
+      "x": 2615.4375,
+      "y": 120,
+      "speed": 40,
+      "force": 196,
+      "camera": 2501
+    },
+    "3548": {
+      "x": 2620.4375,
+      "y": 128,
+      "speed": 40,
+      "force": 196,
+      "camera": 2506
+    },
+    "3591": {
+      "x": 2687.0,
+      "y": 64,
+      "speed": 4,
+      "force": 76,
+      "camera": 2563
+    },
+    "3594": {
+      "x": 2688.0625,
+      "y": 64,
+      "speed": 6,
+      "force": 248,
+      "camera": 2563
+    },
+    "3766": {
+      "x": 2860.75,
+      "y": 128,
+      "speed": 216,
+      "force": 204,
+      "camera": 2816
+    },
+    "3981": {
+      "x": 40.0,
+      "y": 176,
+      "speed": 0,
+      "force": 0,
+      "camera": 0
+    }
+  },
+  "changed_movies": 718,
+  "distinct_changed_movies": 718,
+  "native_frame_updates": 187474,
+  "native_runs": {
+    "startup-001": {
+      "changed_movies": 646,
+      "source": {
+        "commit": "35c0c76dc97991081fc2e46982720fbd6273b14c",
+        "dirty": false
+      },
+      "counters": {
+        "episodes": 647,
+        "control_replays": 1,
+        "emulated_frames": 112680,
+        "comparison_frames": 170
+      },
+      "hashes_sha256": {
+        "movie": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+        "config": "5b82971b35814ffe10e4b0483369668b175823f65a336364ffd173f3ee9ba51b",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+        "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+        "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+      },
+      "trace_sha256": "65d306d3260d041bf364fd1c2e2f3708bd5187fcc4d30cc034c5b8ee6ca23b4b",
+      "changed_events": {
+        "running-2535": 26,
+        "running-256-2602": 54,
+        "running-400-2660": 8,
+        "running-400-2659": 46,
+        "running-2534": 28
+      }
+    },
+    "carry-001": {
+      "changed_movies": 24,
+      "source": {
+        "commit": "0105f06c3f9d5c56472ef26bd3fe750c8eb3e76d",
+        "dirty": true
+      },
+      "counters": {
+        "episodes": 25,
+        "control_replays": 1,
+        "emulated_frames": 37660,
+        "comparison_frames": 1346
+      },
+      "hashes_sha256": {
+        "movie": "b9f89e45fdd1d4583f17a7c18214197fa1016402060dc52f81b045be80446b17",
+        "config": "10c3cfca741502e63452ef9998cc36d4908b959c12a025918921701cb99a0d6f",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+        "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+        "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+      },
+      "trace_sha256": "cc96302da3f66d7675e91ea9e6b434a7756b058c9bf7ff0d77da48da1e947961",
+      "changed_events": {
+        "shelf-speed-2672": 24,
+        "floor-2050-3319": 12,
+        "exit-support-3546": 6
+      }
+    },
+    "phase-001": {
+      "changed_movies": 48,
+      "source": {
+        "commit": "5242ab0a3ccddd66cc15b3e441ff3ba20c368f55",
+        "dirty": false
+      },
+      "counters": {
+        "episodes": 49,
+        "control_replays": 1,
+        "emulated_frames": 37134,
+        "comparison_frames": 676
+      },
+      "hashes_sha256": {
+        "movie": "e071f3b14a4227d4cc976be8ac63b5535e6a16528bdd79d3895ed7a950d39c22",
+        "config": "7c786f5abeb79f25dd5db902b44ea97a7ac9e735037859778602d50a441186b4",
+        "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+        "runner": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71",
+        "driver": "07ecd93be8ae9d95252d8dbef9f5d01f26a57892f14695f63b66189afa3de06a",
+        "worker": "0515a8829738b6dc0db29a067cbdeaac7ca5fb62f8ab42b0a83cfda6d25c530e",
+        "legacy_helpers": "75d9d4a74ad4610b428e642c2b551e910afe7cafaafb327d30c387209f45078d"
+      },
+      "trace_sha256": "1a2fc5be5eec9eab0733d34c3801d910e82c5ee50cf58dee787cf343cbb4eb9b",
+      "changed_events": {
+        "wall-2688-3594": 12,
+        "wall-2688-3591": 12
+      }
+    }
+  },
+  "replays": {
+    "startup": {
+      "movie": "candidates/early-running-start.fm2",
+      "movie_sha256": "b9f89e45fdd1d4583f17a7c18214197fa1016402060dc52f81b045be80446b17",
+      "native_id": "early-prep-424",
+      "checkpoints": {
+        "2520": {
+          "x": 62.3125,
+          "y": 176,
+          "speed": 20,
+          "force": 200,
+          "facing": 1,
+          "state": 0,
+          "camera": 0,
+          "wall_timer": 0,
+          "warp_control": 0,
+          "world": 0,
+          "engine": 8
+        },
+        "2534": {
+          "x": 88.0625,
+          "y": 140,
+          "speed": 40,
+          "force": 96,
+          "facing": 2,
+          "state": 1,
+          "camera": 5,
+          "wall_timer": 0,
+          "warp_control": 0,
+          "world": 0,
+          "engine": 8
+        },
+        "2602": {
+          "x": 258.0625,
+          "y": 148,
+          "speed": 40,
+          "force": 128,
+          "facing": 1,
+          "state": 1,
+          "camera": 146,
+          "wall_timer": 0,
+          "warp_control": 0,
+          "world": 0,
+          "engine": 8
+        },
+        "2659": {
+          "x": 400.5625,
+          "y": 86,
+          "speed": 40,
+          "force": 128,
+          "facing": 1,
+          "state": 1,
+          "camera": 288,
+          "wall_timer": 0,
+          "warp_control": 0,
+          "world": 0,
+          "engine": 8
+        },
+        "2671": {
+          "x": 430.5625,
+          "y": 128,
+          "speed": 40,
+          "force": 128,
+          "facing": 1,
+          "state": 0,
+          "camera": 318,
+          "wall_timer": 0,
+          "warp_control": 0,
+          "world": 0,
+          "engine": 8
+        },
+        "2672": {
+          "x": 433.0,
+          "y": 128,
+          "speed": 39,
+          "force": 176,
+          "facing": 2,
+          "state": 0,
+          "camera": 321,
+          "wall_timer": 0,
+          "warp_control": 0,
+          "world": 0,
+          "engine": 8
+        },
+        "2690": {
+          "x": 476.875,
+          "y": 68,
+          "speed": 39,
+          "force": 176,
+          "facing": 2,
+          "state": 1,
+          "camera": 364,
+          "wall_timer": 0,
+          "warp_control": 0,
+          "world": 0,
+          "engine": 8
+        }
+      },
+      "fceux": {
+        "out": "local/experiments/E184/startup-leader-fceux-001",
+        "hashes_sha256": {
+          "movie": "b9f89e45fdd1d4583f17a7c18214197fa1016402060dc52f81b045be80446b17",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+          "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+        },
+        "trace_sha256": "91940140e65a7556cdc3d231980a49c44c28e9b888668c1a7347b42910a6c71b",
+        "window": [
+          2520,
+          2690
+        ],
+        "full_ram_matches": 32
+      }
+    },
+    "carry": {
+      "movie": "candidates/startup-floor-composite.fm2",
+      "movie_sha256": "e071f3b14a4227d4cc976be8ac63b5535e6a16528bdd79d3895ed7a950d39c22",
+      "native_id": "exit-r6-d3766",
+      "checkpoints": {
+        "2671": {
+          "x": 430.5625,
+          "y": 128,
+          "speed": 40,
+          "force": 216,
+          "facing": 1,
+          "state": 0,
+          "camera": 318,
+          "wall_timer": 0,
+          "warp_control": 0,
+          "world": 0,
+          "engine": 8
+        },
+        "2672": {
+          "x": 433.0625,
+          "y": 128,
+          "speed": 40,
+          "force": 8,
+          "facing": 2,
+          "state": 0,
+          "camera": 321,
+          "wall_timer": 0,
+          "warp_control": 0,
+          "world": 0,
+          "engine": 8
+        },
+        "2690": {
+          "x": 478.0625,
+          "y": 68,
+          "speed": 40,
+          "force": 8,
+          "facing": 2,
+          "state": 1,
+          "camera": 366,
+          "wall_timer": 0,
+          "warp_control": 0,
+          "world": 0,
+          "engine": 8
+        },
+        "2983": {
+          "x": 1210.5625,
+          "y": 160,
+          "speed": 40,
+          "force": 124,
+          "facing": 1,
+          "state": 1,
+          "camera": 1098,
+          "wall_timer": 0,
+          "warp_control": 0,
+          "world": 0,
+          "engine": 8
+        },
+        "3319": {
+          "x": 2050.5625,
+          "y": 176,
+          "speed": 40,
+          "force": 200,
+          "facing": 1,
+          "state": 0,
+          "camera": 1938,
+          "wall_timer": 0,
+          "warp_control": 0,
+          "world": 0,
+          "engine": 8
+        },
+        "3335": {
+          "x": 2090.5625,
+          "y": 171,
+          "speed": 40,
+          "force": 8,
+          "facing": 1,
+          "state": 1,
+          "camera": 1978,
+          "wall_timer": 0,
+          "warp_control": 0,
+          "world": 0,
+          "engine": 8
+        },
+        "3336": {
+          "x": 2093.0625,
+          "y": 166,
+          "speed": 40,
+          "force": 236,
+          "facing": 1,
+          "state": 1,
+          "camera": 1981,
+          "wall_timer": 0,
+          "warp_control": 0,
+          "world": 0,
+          "engine": 8
+        },
+        "3489": {
+          "x": 2475.5625,
+          "y": 164,
+          "speed": 40,
+          "force": 236,
+          "facing": 1,
+          "state": 0,
+          "camera": 2363,
+          "wall_timer": 0,
+          "warp_control": 0,
+          "world": 0,
+          "engine": 8
+        },
+        "3490": {
+          "x": 2478.0625,
+          "y": 163,
+          "speed": 40,
+          "force": 28,
+          "facing": 1,
+          "state": 0,
+          "camera": 2366,
+          "wall_timer": 0,
+          "warp_control": 0,
+          "world": 0,
+          "engine": 8
+        },
+        "3491": {
+          "x": 2480.5,
+          "y": 163,
+          "speed": 39,
+          "force": 76,
+          "facing": 1,
+          "state": 0,
+          "camera": 2368,
+          "wall_timer": 0,
+          "warp_control": 0,
+          "world": 0,
+          "engine": 8
+        },
+        "3492": {
+          "x": 2483.0,
+          "y": 162,
+          "speed": 40,
+          "force": 48,
+          "facing": 1,
+          "state": 0,
+          "camera": 2371,
+          "wall_timer": 0,
+          "warp_control": 0,
+          "world": 0,
+          "engine": 8
+        },
+        "3507": {
+          "x": 2520.5,
+          "y": 143,
+          "speed": 40,
+          "force": 140,
+          "facing": 1,
+          "state": 1,
+          "camera": 2408,
+          "wall_timer": 0,
+          "warp_control": 0,
+          "world": 0,
+          "engine": 8
+        },
+        "3508": {
+          "x": 2523.0,
+          "y": 138,
+          "speed": 40,
+          "force": 112,
+          "facing": 1,
+          "state": 1,
+          "camera": 2411,
+          "wall_timer": 0,
+          "warp_control": 0,
+          "world": 0,
+          "engine": 8
+        },
+        "3546": {
+          "x": 2618.0,
+          "y": 128,
+          "speed": 40,
+          "force": 112,
+          "facing": 1,
+          "state": 0,
+          "camera": 2504,
+          "wall_timer": 0,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8
+        },
+        "3578": {
+          "x": 2674.3125,
+          "y": 64,
+          "speed": -1,
+          "force": 8,
+          "facing": 2,
+          "state": 1,
+          "camera": 2562,
+          "wall_timer": 9,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8
+        },
+        "4010": {
+          "x": 2624.5625,
+          "y": 104,
+          "speed": 34,
+          "force": 112,
+          "facing": 2,
+          "state": 1,
+          "camera": 2564,
+          "wall_timer": 0,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8
+        }
+      },
+      "fceux": {
+        "out": "local/experiments/E184/composite-fceux-001",
+        "hashes_sha256": {
+          "movie": "e071f3b14a4227d4cc976be8ac63b5535e6a16528bdd79d3895ed7a950d39c22",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+          "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+        },
+        "trace_sha256": "971a02e7c3dc0f9d35c5369d4e3a162474fa48a41565e9b123a25e3800a701f6",
+        "window": [
+          2664,
+          4010
+        ],
+        "full_ram_matches": 119
+      }
+    },
+    "phase": {
+      "movie": "candidates/shifted-wall-approach.fm2",
+      "movie_sha256": "347032bce74d9c59820aa8d1332983a485fe0f0317a82f7df27f1fc30f6c863c",
+      "native_id": "roof-both-to3766-d3765",
+      "checkpoints": {
+        "3335": {
+          "x": 2090.5625,
+          "y": 171,
+          "speed": 40,
+          "force": 36,
+          "facing": 1,
+          "state": 1,
+          "camera": 1978,
+          "wall_timer": 0,
+          "warp_control": 0,
+          "world": 0,
+          "engine": 8
+        },
+        "3336": {
+          "x": 2093.0625,
+          "y": 166,
+          "speed": 40,
+          "force": 36,
+          "facing": 1,
+          "state": 1,
+          "camera": 1981,
+          "wall_timer": 0,
+          "warp_control": 0,
+          "world": 0,
+          "engine": 8
+        },
+        "3489": {
+          "x": 2475.5625,
+          "y": 164,
+          "speed": 40,
+          "force": 36,
+          "facing": 1,
+          "state": 0,
+          "camera": 2363,
+          "wall_timer": 0,
+          "warp_control": 0,
+          "world": 0,
+          "engine": 8
+        },
+        "3490": {
+          "x": 2478.0,
+          "y": 163,
+          "speed": 39,
+          "force": 84,
+          "facing": 1,
+          "state": 0,
+          "camera": 2366,
+          "wall_timer": 0,
+          "warp_control": 0,
+          "world": 0,
+          "engine": 8
+        },
+        "3491": {
+          "x": 2480.375,
+          "y": 163,
+          "speed": 38,
+          "force": 132,
+          "facing": 1,
+          "state": 0,
+          "camera": 2368,
+          "wall_timer": 0,
+          "warp_control": 0,
+          "world": 0,
+          "engine": 8
+        },
+        "3492": {
+          "x": 2482.8125,
+          "y": 162,
+          "speed": 39,
+          "force": 104,
+          "facing": 1,
+          "state": 0,
+          "camera": 2370,
+          "wall_timer": 0,
+          "warp_control": 0,
+          "world": 0,
+          "engine": 8
+        },
+        "3507": {
+          "x": 2520.3125,
+          "y": 143,
+          "speed": 40,
+          "force": 224,
+          "facing": 1,
+          "state": 1,
+          "camera": 2408,
+          "wall_timer": 0,
+          "warp_control": 0,
+          "world": 0,
+          "engine": 8
+        },
+        "3508": {
+          "x": 2522.8125,
+          "y": 138,
+          "speed": 40,
+          "force": 224,
+          "facing": 1,
+          "state": 1,
+          "camera": 2410,
+          "wall_timer": 0,
+          "warp_control": 0,
+          "world": 0,
+          "engine": 8
+        },
+        "3546": {
+          "x": 2617.8125,
+          "y": 128,
+          "speed": 40,
+          "force": 224,
+          "facing": 1,
+          "state": 0,
+          "camera": 2503,
+          "wall_timer": 0,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8
+        },
+        "3547": {
+          "x": 2620.3125,
+          "y": 128,
+          "speed": 40,
+          "force": 196,
+          "facing": 1,
+          "state": 0,
+          "camera": 2506,
+          "wall_timer": 0,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8
+        },
+        "3591": {
+          "x": 2688.1875,
+          "y": 64,
+          "speed": 7,
+          "force": 224,
+          "facing": 1,
+          "state": 0,
+          "camera": 2563,
+          "wall_timer": 9,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8
+        },
+        "3594": {
+          "x": 2689.875,
+          "y": 64,
+          "speed": 10,
+          "force": 140,
+          "facing": 1,
+          "state": 0,
+          "camera": 2563,
+          "wall_timer": 6,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8
+        },
+        "3758": {
+          "x": 2878.875,
+          "y": 154,
+          "speed": 0,
+          "force": 24,
+          "facing": 1,
+          "state": 1,
+          "camera": 2770,
+          "wall_timer": 5,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8
+        },
+        "4010": {
+          "x": 2898.0,
+          "y": 152,
+          "speed": 0,
+          "force": 72,
+          "facing": 2,
+          "state": 1,
+          "camera": 2787,
+          "wall_timer": 16,
+          "warp_control": 1,
+          "world": 0,
+          "engine": 8
+        }
+      },
+      "fceux": {
+        "out": "local/experiments/E184/phase-wall-fceux-001",
+        "hashes_sha256": {
+          "movie": "347032bce74d9c59820aa8d1332983a485fe0f0317a82f7df27f1fc30f6c863c",
+          "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+          "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+          "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+          "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+        },
+        "trace_sha256": "05e1283e419e6d38dc42908050263a39a7e29ef8612e76640ea7067ce8ce5717",
+        "window": [
+          3334,
+          4010
+        ],
+        "full_ram_matches": 55
+      }
+    }
+  },
+  "world_four_pipe_candidates": 0
+}

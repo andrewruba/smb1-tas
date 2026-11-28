@@ -68,7 +68,8 @@ X88.0625/Y140 at raw speed40 on 2534 and remains 0.375 pixel ahead through
 the first X256 and X400 crossings, with the original Y. These crossings
 still occur on 2602 and 2659. No changed movie leads on 2690.
 
-Pinned FCEUX reproduces the measured lead and the exact loss through 2690.
+Pinned FCEUX reproduces the [earlier running start](candidates/early-running-start.fm2)
+and its subsequent loss through 2690.
 On 2671, immediately after landing at Y128, the lead is intact.
 The grounded Left on 2672 subtracts 208 acceleration units. R000 has
 force232 and stays at raw speed40. The new route has force128, drops to
@@ -111,7 +112,8 @@ python3 scripts/try_inputs_v2.py \
 All 24 repairs keep speed40 on the shelf and retain the 0.375-pixel lead
 through 2690. Twelve routes combining the startup repair with E180 reach
 grounded running X2050 on 3319, one update earlier than R000. The
-six-update repair on E180's earlier-exit route grounds on 3546 at
+six-update [startup and floor combination](candidates/startup-floor-composite.fm2)
+grounds on 3546 at
 X2618/Y128, raw speed40, force112 and camera X2504. R000 first grounds
 at this height on 3548. At frame 3546 the new route leads by 2.5625
 pixels and the camera leads by three. The unchanged wall variants remain
@@ -148,3 +150,34 @@ python3 scripts/try_inputs_v2.py \
   --config local/experiments/E184/phase.json \
   --out local/experiments/E184/phase-001
 ```
+
+## Wall phase result and verification
+
+The four removals reproduce Y128, raw speed40, force196 and camera X2506
+one update before R000, at X2620.3125 on 3547. The predicted X2620.5 is
+0.1875 pixel farther east. The first pair of removals wraps the force
+below the neutral braking threshold before the lift updates. Mario slows
+to raw39 and raw38 on 3490 and 3491, and has recovered only to raw39 on
+3492. Those three updates explain the loss relative to the prediction.
+
+Twelve [shifted E099 approaches](candidates/shifted-wall-approach.fm2)
+cross X2688 on 3591, three updates ahead of R000. Twelve shifted stock
+approaches cross on 3594. The best retained early crossing is at
+X2688.1875/Y64 with camera X2563. On 3758 its camera is X2770, 46 pixels
+short of the warp-activation threshold X2816. No changed history reaches
+warp control 4, the World 4 pipe, or playable 4-1 by 4010.
+
+The three batches cover 718 distinct changed histories and 187,474 frame
+updates with controls. Three original-start replays in pinned FCEUX 2.8.0
+match all 206 compared 2 KiB snapshots. The last two replays run through
+4010. The [evidence](evidence.json) records the trial counts, movement
+checkpoints, and input, toolchain and trace hashes. To reproduce the
+observations, use `experiments/E105-eight-four-nearer-fish/verify.py` with a
+fresh `--out` directory, the movie and frames below, and
+`QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy`.
+
+| Movie under `candidates/` | `--start` | `--end` |
+| --- | ---: | ---: |
+| `early-running-start.fm2` | 2520 | 2690 |
+| `startup-floor-composite.fm2` | 2664 | 4010 |
+| `shifted-wall-approach.fm2` | 3334 | 4010 |
