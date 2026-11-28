@@ -105,3 +105,51 @@ python3 scripts/try_inputs_v2.py \
   --config local/experiments/E191/clearance.json \
   --out local/experiments/E191/clearance-001
 ```
+
+### Clearance result
+
+The corrected rank yields 90 distinct predicted movement states at
+separation 124, 521 at 125 and 682 at 126. No strictly positive
+preparation reaches predicted separation 123. The 72 selected schedules
+at those three widths match the predicted integer separation at the roof.
+Together with the two E098 input transfers and the running control, the
+native batch completes 75 changes. Twenty-six reach the launch band at
+actual separation 124. The best strictly positive model leader reaches
+X2824.6875/camera X2700 on 3669. The one-update-earlier E098 input transfer
+reaches X2826.4375/camera X2702 at raw speed40 on that same update, giving
+2.375 pixels of position and two pixels of camera lead over E098's earlier
+separation-124 roof pose.
+
+## Follow-up: test the camera-close return at the actual pipe
+
+Use the earlier E098 transfer's exact original-start movie after 3667.
+Mario is grounded at X2821.4375/Y64, raw speed40 and camera X2697. This
+position still supports a fresh jump on 3669–3671. Try those three
+takeoffs and A holds of 1, 2, 3, 4, 6 or 8 updates. Use continuous Right+B
+for a running approach, or prepare with one Left before takeoff, use
+Right+A during the hold, and coast until braking. Then apply
+Left+Right on 3710–3716 and continue Left+B. A second Left+Right on
+the seventh or ninth following update can reset a slow grounded skid
+through the game's animation and facing check. Compare those two pulse
+times and the one-pulse control. The common return hop uses Left+B+A
+on 3738–3743.
+
+Include three E098 return inputs as controls on the new prefix: the
+original late schedule, one update earlier, and one update earlier with
+that same return jump. All 759 changed movies use Down alone on 3758
+and omit other Down inputs through 3767. Restore and replay the parent.
+The native horizon is 4010, with a ceiling of 264,690 frame updates.
+Measure grounded support and correct warp mapping, grounded westward
+movement, the correct floor-height pipe event on 3758, and actual
+playable 4-1. The mouth requires effective Down and both feet within the
+matching pipe tiles, including X at most 2860.9375 at this height. An
+earlier playable event must beat 3981. Verify and carry a qualifying
+movie from the original start to the calibrated displayed axe.
+
+```sh
+python3 experiments/E191-one-two-close-camera/return_to_warp.py
+python3 scripts/try_inputs_v2.py \
+  --movie local/experiments/E191/clearance-001/candidates/transfer-e098-1.fm2 \
+  --config local/experiments/E191/return.json \
+  --out local/experiments/E191/return-001
+```

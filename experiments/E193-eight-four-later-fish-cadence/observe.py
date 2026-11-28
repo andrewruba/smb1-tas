@@ -136,6 +136,7 @@ def collect(selected, predicted, movie):
     assert validation["hashes"]["emulator"] == toolchain["fceux"]["binary_sha256"]
     assert validation["hashes"]["rom"] == toolchain["baseline"]["rom_file_sha256"]
     assert validation["hashes"]["movie"] == sha256(movie).hexdigest()
+    assert (HERE / "candidates/cadence.fm2").read_bytes() == movie
     rows = {int(row["frame"]): bytes.fromhex(row["ram_hex"]) for row in saved_rows(trace)}
     assert list(rows) == list(range(BRANCH, END + 1)) and rows[BRANCH] == selected
     births, reloads = [], []
@@ -146,10 +147,21 @@ def collect(selected, predicted, movie):
         if after[0x78F] > before[0x78F]:
             reloads.append(dict(previous=state(frame - 1, before), after=state(frame, after),
                                 slot4_rng=after[0x07AC] & 3))
+    assert not births and len(reloads) == 1
+    reload = reloads[0]
+    assert (reload["after"]["frame"], reload["previous"]["timer"], reload["after"]["timer"]) == (
+        ATTEMPT, 1, predicted["rejected_slot_4_reload_if_attempted"])
+    for reading in (reload["previous"], reload["after"]):
+        assert [actor["active"] for actor in reading["slots"]] == [1, 1, 1, 1, 0, 0]
+    first_plant_absence = next(frame for frame, ram in rows.items() if not ram[0x10])
+    assert (first_plant_absence, camera(rows[first_plant_absence]), rows[first_plant_absence][0x78F]) == (
+        16509, 3329, 76)
     return dict(input_sha256={str(path.relative_to(ROOT)): sha for path, sha in PINS.items()},
                 prediction=predicted, confirmation=dict(movie_sha256=sha256(movie).hexdigest(),
                     fceux_trace_sha256=digest(trace), frames=len(rows), matches_native_branch=True,
-                    fresh_fish=births, timer_reloads=reloads, end=state(END, rows[END])))
+                    fresh_fish=births, timer_reloads=reloads,
+                    first_left_plant_absent=state(first_plant_absence, rows[first_plant_absence]),
+                    end=state(END, rows[END])))
 
 
 def main():

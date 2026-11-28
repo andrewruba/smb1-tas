@@ -1,0 +1,392 @@
+{
+  "input_sha256": {
+    "local/experiments/E105/scout-001/candidates/both-16427-h4-p4.fm2": "3e5f187c5edd6d9241c711b305a60c77ed7cfb9b07eda6cb7348693a6ce4f7cf",
+    "local/experiments/E105/scout-001/run.json": "f0858180808480f5ae811b9f2c6ad5063e88a13c07bcb92454bed9464b875c79",
+    "local/experiments/E105/scout-001/trace.csv": "a99db23fe899f58088f884a12f3cf2fbbdb8c131a8636d102c52b9759463e0cd",
+    "local/experiments/E025/fresh-r000-001/trace.csv": "558082d7de5a2e64159893bd3df96615c9a5f66593e85c964a45489f894a919c",
+    "local/experiments/E105/approach-001/trace.csv": "be5430d4fc01f27e376bc7a909ea84d4c280ab4852924ee811eef41e4efc7a6b",
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "experiments/E105-eight-four-nearer-fish/verify.py": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945",
+    "experiments/E028-transition-discovery/replay.lua": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d"
+  },
+  "prediction": {
+    "measured_short_cadence": 9,
+    "branch": {
+      "frame": 16473,
+      "engine": 8,
+      "x": 3351.4375,
+      "y": 128,
+      "speed": 40,
+      "camera": 3239,
+      "timer": 16,
+      "parser_task": 5,
+      "slots": [
+        {
+          "slot": 0,
+          "active": 1,
+          "actor": 20,
+          "state": 0,
+          "x": 3296.125,
+          "y": 113,
+          "speed": 34,
+          "y_speed": -4
+        },
+        {
+          "slot": 1,
+          "active": 1,
+          "actor": 13,
+          "state": 0,
+          "x": 3272.0,
+          "y": 128,
+          "speed": 1,
+          "y_speed": 0
+        },
+        {
+          "slot": 2,
+          "active": 1,
+          "actor": 13,
+          "state": 0,
+          "x": 3400.0,
+          "y": 88,
+          "speed": -1,
+          "y_speed": 0
+        },
+        {
+          "slot": 3,
+          "active": 1,
+          "actor": 20,
+          "state": 0,
+          "x": 3287.0,
+          "y": 248,
+          "speed": 34,
+          "y_speed": -5
+        },
+        {
+          "slot": 4,
+          "active": 0,
+          "actor": 20,
+          "state": 0,
+          "x": 3648.0,
+          "y": 0,
+          "speed": 0,
+          "y_speed": 0
+        },
+        {
+          "slot": 5,
+          "active": 0,
+          "actor": 20,
+          "state": 0,
+          "x": 3648.0,
+          "y": 0,
+          "speed": 0,
+          "y_speed": 0
+        }
+      ]
+    },
+    "first_timer_zero_update": 16489,
+    "generous_camera_by_attempt": 3312,
+    "earliest_camera_to_erase_left_plant": 3328,
+    "reference_plant_erasure_frame": 16497,
+    "rejected_slot_4_reload_if_attempted": 96
+  },
+  "confirmation": {
+    "movie_sha256": "f34e04a6e76908f6136f38f8bf5405007c9cd83728f41d5066f92911d3c60dbc",
+    "fceux_trace_sha256": "de0121adf76bed267801571ac13530d54bb9dd059d223026c159e7da92c5d52f",
+    "frames": 55,
+    "matches_native_branch": true,
+    "fresh_fish": [],
+    "timer_reloads": [
+      {
+        "previous": {
+          "frame": 16488,
+          "engine": 8,
+          "x": 3388.9375,
+          "y": 69,
+          "speed": 40,
+          "camera": 3276,
+          "timer": 1,
+          "parser_task": 2,
+          "slots": [
+            {
+              "slot": 0,
+              "active": 1,
+              "actor": 20,
+              "state": 0,
+              "x": 3328.0,
+              "y": 70,
+              "speed": 34,
+              "y_speed": -3
+            },
+            {
+              "slot": 1,
+              "active": 1,
+              "actor": 13,
+              "state": 0,
+              "x": 3272.0,
+              "y": 123,
+              "speed": -1,
+              "y_speed": 1
+            },
+            {
+              "slot": 2,
+              "active": 1,
+              "actor": 13,
+              "state": 0,
+              "x": 3400.0,
+              "y": 89,
+              "speed": 1,
+              "y_speed": 1
+            },
+            {
+              "slot": 3,
+              "active": 1,
+              "actor": 20,
+              "state": 0,
+              "x": 3318.875,
+              "y": 179,
+              "speed": 34,
+              "y_speed": -5
+            },
+            {
+              "slot": 4,
+              "active": 0,
+              "actor": 20,
+              "state": 0,
+              "x": 3648.0,
+              "y": 112,
+              "speed": 0,
+              "y_speed": 0
+            },
+            {
+              "slot": 5,
+              "active": 0,
+              "actor": 20,
+              "state": 0,
+              "x": 3648.0,
+              "y": 112,
+              "speed": 0,
+              "y_speed": 0
+            }
+          ]
+        },
+        "after": {
+          "frame": 16489,
+          "engine": 8,
+          "x": 3391.4375,
+          "y": 66,
+          "speed": 40,
+          "camera": 3279,
+          "timer": 96,
+          "parser_task": 1,
+          "slots": [
+            {
+              "slot": 0,
+              "active": 1,
+              "actor": 20,
+              "state": 0,
+              "x": 3330.125,
+              "y": 68,
+              "speed": 34,
+              "y_speed": -3
+            },
+            {
+              "slot": 1,
+              "active": 1,
+              "actor": 13,
+              "state": 0,
+              "x": 3272.0,
+              "y": 122,
+              "speed": -1,
+              "y_speed": 1
+            },
+            {
+              "slot": 2,
+              "active": 1,
+              "actor": 13,
+              "state": 0,
+              "x": 3400.0,
+              "y": 90,
+              "speed": 1,
+              "y_speed": 1
+            },
+            {
+              "slot": 3,
+              "active": 1,
+              "actor": 20,
+              "state": 0,
+              "x": 3321.0,
+              "y": 175,
+              "speed": 34,
+              "y_speed": -5
+            },
+            {
+              "slot": 4,
+              "active": 0,
+              "actor": 20,
+              "state": 0,
+              "x": 3648.0,
+              "y": 120,
+              "speed": 0,
+              "y_speed": 0
+            },
+            {
+              "slot": 5,
+              "active": 0,
+              "actor": 20,
+              "state": 0,
+              "x": 3648.0,
+              "y": 120,
+              "speed": 0,
+              "y_speed": 0
+            }
+          ]
+        },
+        "slot4_rng": 1
+      }
+    ],
+    "first_left_plant_absent": {
+      "frame": 16509,
+      "engine": 8,
+      "x": 3441.4375,
+      "y": 76,
+      "speed": 40,
+      "camera": 3329,
+      "timer": 76,
+      "parser_task": 7,
+      "slots": [
+        {
+          "slot": 0,
+          "active": 1,
+          "actor": 20,
+          "state": 0,
+          "x": 3372.625,
+          "y": 30,
+          "speed": 34,
+          "y_speed": -2
+        },
+        {
+          "slot": 1,
+          "active": 0,
+          "actor": 0,
+          "state": 0,
+          "x": 3272.0,
+          "y": 112,
+          "speed": -1,
+          "y_speed": 1
+        },
+        {
+          "slot": 2,
+          "active": 1,
+          "actor": 13,
+          "state": 0,
+          "x": 3400.0,
+          "y": 100,
+          "speed": 1,
+          "y_speed": 1
+        },
+        {
+          "slot": 3,
+          "active": 1,
+          "actor": 20,
+          "state": 0,
+          "x": 3363.5,
+          "y": 103,
+          "speed": 34,
+          "y_speed": -4
+        },
+        {
+          "slot": 4,
+          "active": 1,
+          "actor": 13,
+          "state": 0,
+          "x": 3656.0,
+          "y": 121,
+          "speed": -1,
+          "y_speed": 1
+        },
+        {
+          "slot": 5,
+          "active": 0,
+          "actor": 20,
+          "state": 0,
+          "x": 3648.0,
+          "y": 16,
+          "speed": 0,
+          "y_speed": 0
+        }
+      ]
+    },
+    "end": {
+      "frame": 16527,
+      "engine": 8,
+      "x": 3486.4375,
+      "y": 128,
+      "speed": 40,
+      "camera": 3374,
+      "timer": 58,
+      "parser_task": 2,
+      "slots": [
+        {
+          "slot": 0,
+          "active": 1,
+          "actor": 20,
+          "state": 0,
+          "x": 3410.875,
+          "y": 18,
+          "speed": 34,
+          "y_speed": -1
+        },
+        {
+          "slot": 1,
+          "active": 0,
+          "actor": 20,
+          "state": 0,
+          "x": 4336.0,
+          "y": 48,
+          "speed": -1,
+          "y_speed": 1
+        },
+        {
+          "slot": 2,
+          "active": 1,
+          "actor": 13,
+          "state": 0,
+          "x": 3400.0,
+          "y": 109,
+          "speed": 1,
+          "y_speed": 1
+        },
+        {
+          "slot": 3,
+          "active": 1,
+          "actor": 20,
+          "state": 0,
+          "x": 3401.75,
+          "y": 56,
+          "speed": 34,
+          "y_speed": -3
+        },
+        {
+          "slot": 4,
+          "active": 1,
+          "actor": 13,
+          "state": 0,
+          "x": 3656.0,
+          "y": 112,
+          "speed": -1,
+          "y_speed": 1
+        },
+        {
+          "slot": 5,
+          "active": 0,
+          "actor": 20,
+          "state": 0,
+          "x": 4336.0,
+          "y": 136,
+          "speed": 0,
+          "y_speed": 0
+        }
+      ]
+    }
+  }
+}

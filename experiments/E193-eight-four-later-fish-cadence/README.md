@@ -63,3 +63,24 @@ QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
   --out local/experiments/E193/fceux-cadence-001 --start 16473 --end 16527
 python3 experiments/E193-eight-four-later-fish-cadence/observe.py catalog
 ```
+
+## Verified result
+
+Pinned FCEUX 2.8.0 replays the [selected movie](candidates/cadence.fm2)
+from power-on. All 2 KiB of game RAM at 16473 match the archived native
+branch. On 16488 the timer is 1. On **16489** it reloads to **96** at
+camera X3279, with both flying fish and both plants still active and
+slots 4 and 5 empty. The timer reload with no fish birth matches the
+slot-4 rejection predicted by the source. These are frame-end
+observations of all six slots and the timer.
+
+The left plant disappears on 16509 at camera X3329, with 76 updates
+remaining on the timer. The replay stays in normal control through
+16527 and records no new fish after 16473. The proposed later bounce
+therefore has no actor in this tested route. No pipe or finish timing
+test follows this cadence. [Compact evidence](evidence.json)
+
+```sh
+python3 experiments/E193-eight-four-later-fish-cadence/observe.py catalog \
+  | diff -u experiments/E193-eight-four-later-fish-cadence/evidence.json -
+```
