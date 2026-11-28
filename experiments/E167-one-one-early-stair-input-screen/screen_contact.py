@@ -26,7 +26,7 @@ PINS = {
     "stock": "6a64be2d97bc894d1ee99710e5f2b9b39b859d8dfd8d60eff5f52b05b48d3dc8",
     "lead": "3e436214aad604053c34e5b51cddc8ede7938cf2cb32065a8ea1deaee0c18784",
 }
-MOVIE_FM2 = "RLDU TSB A".replace(" ", "")
+MOVIE_FM2 = "RLDUTSBA"
 ORIGINAL_MOTION = physics.motion
 
 
@@ -112,7 +112,58 @@ def projected_timer(frame, pose):
     return None
 
 
-def scan(initial):
+@lru_cache(maxsize=100_000)
+def vertical_can_grab(state, y, speed, force, fraction, gravity, fall, origin, previous_a, remaining):
+    """Grant every local terrain response independent of X."""
+    if remaining == 0:
+        return False
+    for pressing in (False, True):
+        if state == 0:
+            if not pressing or previous_a:
+                for stay in (0, 2):
+                    if vertical_can_grab(stay, y, speed, force, fraction, gravity, fall, origin,
+                                         pressing, remaining - 1):
+                        return True
+                continue
+            starts = tuple((launch_speed, 0, 0, rise, drop, y, 1)
+                           for launch_speed, rise, drop in (physics.jump_profile(cache) for cache in (0, 16, 25)))
+        else:
+            starts = ((speed, force, fraction, gravity, fall, origin, state),)
+        for v0, f0, s0, rise, drop, y0, airborne in starts:
+            use_fall = airborne == 2 or v0 >= 0 or (not (pressing and previous_a) and ((y0 - y) & 255) >= 1)
+            applied_gravity = drop if use_fall else rise
+            y1, v1, f1, s1 = physics.move_y(y, v0, f0, s0, applied_gravity)
+            if 162 <= y1 <= 167 and v1 < 0:
+                return True
+            for vertical_speed in (v1, 1) if v1 < 0 and y1 % 16 >= 4 else (v1,):
+                if vertical_can_grab(airborne, y1, vertical_speed, f1, s1, applied_gravity, drop, y0,
+                                     pressing, remaining - 1):
+                    return True
+                if vertical_speed >= 0 and (160 <= y1 <= 164 or 176 <= y1 <= 180):
+                    if vertical_can_grab(0, y1 & 240, 0, 0, s1, applied_gravity, drop, y0,
+                                         pressing, remaining - 1):
+                        return True
+    return False
+
+
+def viable(pose, remaining):
+    h = pose.movement
+    travel = sum(max(16, min(40, h.speed + 2 * step)) for step in range(1, remaining + 1))
+    return h.x16 + travel >= 3158 * 16 and vertical_can_grab(
+        h.state, pose.y, pose.y_speed, pose.y_force, pose.y_fraction, pose.gravity,
+        pose.fall_force, pose.origin_y, pose.previous_a, remaining,
+    )
+
+
+def check_cut():
+    folder = ARCHIVE / "fceux-best-contact-001"
+    for row in physics.rows(folder / "trace.csv"):
+        frame = int(row["frame"])
+        if BRANCH <= frame < 1288:
+            assert viable(physics.pose(bytes.fromhex(row["ram_hex"])), 1288 - frame), frame
+
+
+def scan(initial, vertical_bound):
     frontier = {pose: (witness, b"") for pose, witness in initial.items()}
     layers, leaders, advances = [], {}, 0
     complete = True
@@ -137,7 +188,9 @@ def scan(initial):
                         lead["projected_timer_start"] = projected_timer(frame, after)
                         leaders[key] = lead
                 elif engine == 8 and remaining and h.x16 + 40 * remaining >= 3158 * 16:
-                    if remaining <= 2 and not physics.can_rise(
+                    if vertical_bound and not viable(after, remaining):
+                        continue
+                    if not vertical_bound and remaining <= 2 and not physics.can_rise(
                         h.state, after.y, after.y_speed, after.y_force, after.y_fraction,
                         after.gravity, after.fall_force, after.origin_y, after.previous_a,
                         physics.jump_profile(h.cache), remaining,
@@ -198,31 +251,35 @@ def replay_config(stock_rows, selections):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("stage", choices=("check", "model", "replay"))
+    parser.add_argument("--vertical-bound", action="store_true")
     args = parser.parse_args()
     physics.motion = motion
     stock, checksum = scout.PARENTS["stock"]
     assert scout.digest(stock) == checksum
+    model_name = "model-vertical.json" if args.vertical_bound else "model.json"
     if args.stage == "check":
         sys.path.insert(0, str(ROOT / "scripts"))
         from try_inputs_v2 import h, validate_config
 
-        assert [fm2_pad(pad) for pad in (0, 131, 64, 4)] == ["........", "RL.....A", "......B.", "..D....."]
+        assert [fm2_pad(pad) for pad in (0, 131, 64, 12)] == ["........", "RL.....A", "......B.", "..DU...."]
         print(dict(roots={parent: len(roots(parent)) for parent in PINS}, validated=validate_model()))
+        if args.vertical_bound:
+            check_cut()
         validate_config(replay_config(scout.movie_rows(stock), []), h.read_movie(stock)[3])
     elif args.stage == "model":
         OUT.mkdir(parents=True, exist_ok=True)
         checked = validate_model()
         arms = {}
         for parent in PINS:
-            arm = scan(roots(parent))
+            arm = scan(roots(parent), args.vertical_bound)
             arms[parent] = arm
             print(parent, "layers", arm["layers"], "complete", arm["complete"], flush=True)
-        path = OUT / "model.json"
+        path = OUT / model_name
         with path.open("x") as stream:
             json.dump(dict(validated_updates=checked, arms=arms), stream, indent=2)
             stream.write("\n")
     elif args.stage == "replay":
-        model = json.loads((OUT / "model.json").read_text())
+        model = json.loads((OUT / model_name).read_text())
         selections = selected(model)
         if not selections:
             print("The model produced no direct contact for controller playback.")

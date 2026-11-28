@@ -57,3 +57,28 @@ python3 experiments/E167-one-one-early-stair-input-screen/screen_contact.py repl
 ```
 
 Keep exhaustive emulator results under ignored `local/experiments/E167/`.
+
+## Reachability cut after the layer limit
+
+The first model arm reached its one-million-pose cap on 1286. Keep that
+result incomplete and repeat both arms with a more permissive terrain
+model used solely for pruning. For each current pose, test the remaining
+vertical updates with either A value. Permit later launches at any of the
+three jump profiles, either valid floor snap at Y160 or Y176 whenever
+the next sample is eligible, and a head response at all eligible rising
+vertical samples. Also permit omitting each terrain response. A resulting
+rising sample in Y162–167 keeps the real joint pose in the search.
+
+The horizontal cut also allows two raw speed units of acceleration on
+each later update up to 40, or a full extra pixel of rightward ejection
+in an update with nonpositive speed. It grants the greater displacement
+on each remaining update without deducting speed for the correction.
+Neither bound changes the exact movement recurrence for retained poses.
+Validate the vertical cut against the original-start low grab, retain
+the same 24 starts and time horizon, and use the same per-arm caps.
+
+```sh
+python3 experiments/E167-one-one-early-stair-input-screen/screen_contact.py check --vertical-bound
+python3 experiments/E167-one-one-early-stair-input-screen/screen_contact.py model --vertical-bound
+python3 experiments/E167-one-one-early-stair-input-screen/screen_contact.py replay --vertical-bound
+```
