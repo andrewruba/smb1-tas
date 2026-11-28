@@ -61,3 +61,36 @@ unresolved coarse qualifiers explicitly. Replay the strongest
 changed support per root from power-on in pinned FCEUX; use actual
 source-pipe entry and the calibrated full replay for any passing
 route. Keep bulk traces in ignored `local/experiments/E255/`.
+
+## Verified result
+
+The two batches replay 1,379 changed inputs each after deduplication.
+All land on the upper floor. On each root, 533 histories reach an
+open support that could retain 132 pixels of separation under the
+coarse camera allowance. Each provides 71 distinct movement states.
+The exact relaxed comparison completes 2,055,266 updates and resolves
+every coarse qualifier. No changed input reaches the 6843 pace gate.
+
+| Starting force | Best changed support | Last held-camera pose | Measured X on 6843 | Relaxed X on 6843 |
+| ---: | --- | --- | ---: | ---: |
+| 196 | X495.375/Y112 on 6814 | X493.875/Y111 on 6813 | 560.6875 | 562.875 |
+| 252 | X493.1875/Y112 on 6813 | X493.1875/Y112 on 6813 | 560.75 | 563.0 |
+
+The force-196 exit changes the grounded preparation and lands one
+update after its E254 two-correction route. It reaches 132 pixels of
+separation before the camera hold releases but still projects short.
+The strongest force-252 route changes the masked steering row and
+ties E254's upper support and 6843 pace. The best projection remains
+**1.125 pixels short** of X564.125. Both selected movies replay from
+power-on in pinned FCEUX and match all 48 branch RAM samples each.
+No source-pipe or next-level timing followed from this search.
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+export QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy
+python3 -B experiments/E255-four-two-higher-force-clip-exits/clip_exits.py check
+python3 -B experiments/E255-four-two-higher-force-clip-exits/clip_exits.py run
+python3 -B experiments/E255-four-two-higher-force-clip-exits/clip_exits.py verify
+python3 -B experiments/E255-four-two-higher-force-clip-exits/clip_exits.py report \
+  | diff -u experiments/E255-four-two-higher-force-clip-exits/evidence.json -
+```
