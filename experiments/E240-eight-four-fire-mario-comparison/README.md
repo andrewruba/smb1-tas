@@ -72,3 +72,39 @@ because the reused E105 driver has a fixed short wall-clock limit.
 QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 -B \
   experiments/E240-eight-four-fire-mario-comparison/observe_long.py
 ```
+
+## Check the grounded pipe deadline
+
+Both author replays tie all five R000 room times. The raised pipe
+latches 267 updates after room-two control and starts the fish room
+437 updates after it. MrWint stands at X2436.0625/Y64 on update 266
+with Right+B and no effective Down. In 3728M, update 266 is airborne
+at X2435.4375/Y61. It lands and accepts Down together on update 267.
+
+MrWint's earlier upper support gives a concrete last nine-update
+movement check. Use the measured 65465 at X2423.125/Y64/raw15 and
+E129's grounded small-Mario reference 16178 at X2428/Y64/raw22.
+Both supports have open side probes. Verify the existing E108
+horizontal calculation on the next ten Fire Mario updates and six
+small-Mario updates, including their actual Down entries. While both
+feet or one foot remain over the pipe, compare every simultaneous
+direction and B choice before the deadline. On the deadline allow
+only effective Down with optional Up or B. A fresh A leaves this
+grounded route and is outside the calculation. The bound is 180,000
+live motion states and four million advances per case.
+
+Keep the farthest X for each identical horizontal state. Replay the
+best Fire Mario schedule in pinned FCEUX from power-on through fish
+room control, retaining both ports and the original movie commands.
+Replay a small-Mario change only if it projects an earlier entry.
+If either probe enters a frame early, measure actual fish-room
+readiness and then test how the lead can carry to the axe.
+
+```sh
+for case in fire small; do
+  python3 -B experiments/E240-eight-four-fire-mario-comparison/top_floor.py check "$case"
+  python3 -B experiments/E240-eight-four-fire-mario-comparison/top_floor.py model "$case"
+done
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 -B \
+  experiments/E240-eight-four-fire-mario-comparison/top_floor.py play fire
+```
