@@ -47,3 +47,33 @@ for target in first second; do
   python3 experiments/E153-eight-four-paratroopa-load-timing/loads.py "$target"
 done
 ```
+
+## Continue the measured actor delays
+
+The batches complete 252 and 486 changed histories. In the
+earlier-brake batch, the second Paratroopa loads on 16033
+in 153 histories and 16034 in 18. In the later-brake batch,
+177 delay it to 16033. The fastest one-update shift keeps
+X2100.4375/Y144 at raw 40 on 16035, a 5/8-pixel deficit.
+The first Paratroopa is absent in that history. The eastward
+pipe parser occupies the freed slot with another plant, and
+the older first Paratroopa record is passed before the second
+one loads. The strongest two-update shift grounds on 16037
+at X2103.9375/Y144 and raw 40, a 2.125-pixel deficit.
+
+Use six exact original-start histories spanning those two
+delays, the earlier and later west-foot supports, and the
+first actor's presence or absence. Take a fresh running jump
+one to four updates after each observed landing. Hold A
+22–33 updates. Use Right+B otherwise, with either no
+brake or one Left+B on 16070 or 16080, preserving any A
+hold. With a two-update actor delay, a 16089 contact can
+place Mario high enough for the 16100 pipe frame. The
+actual stomp, Y and support require playback. The 864
+changed inputs and one control end at 16135. Compare
+the decorative support, subsequent floor and horizontal
+deficit before choosing a raised-pipe continuation.
+
+```sh
+python3 experiments/E153-eight-four-paratroopa-load-timing/bounce.py
+```
