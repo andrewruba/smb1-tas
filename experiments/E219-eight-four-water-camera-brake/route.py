@@ -21,6 +21,7 @@ from recover import advance, input_class, mask, ram_state, scroll
 
 
 LANDING = 16501
+CAP_DIRECTORY = "cap-002"
 PATH = "r1-j16461-a15-f0-c0-b0"
 EAST_RUN = "d4c825219164971f6a5b76d4fc999f211f17a4c418cb29ac5a51bbc5f28d0a37"
 EAST_TRACE = "598f15506ca2b53a01c31fa53474720b0c2899c3f63515f4fa11560f92461411"
@@ -88,9 +89,14 @@ def archived():
         name = f"{label}.fm2"
         movie = folder / "candidates" / name
         assert digest(movie) == run["candidate_sha256"][name]
-        inputs = h.read_movie(movie)[3]
+        _, lines, movie_rows, inputs = h.read_movie(movie)
         assert inputs[:BRANCH] == parent[:BRANCH]
-        prefix = tuple(mask(raw) for _, raw, _ in inputs[BRANCH:LANDING])
+        assert all(command == parent[frame][0] and other == parent[frame][2]
+                   for frame, (command, _, other) in enumerate(inputs[BRANCH:LANDING], BRANCH))
+        prefix = tuple(lines[i].decode("ascii").split("|")[2].replace(" ", ".")
+                       for i in movie_rows[BRANCH:LANDING])
+        assert tuple(h.button_mask(buttons) for buttons in prefix) == tuple(
+            raw for _, raw, _ in inputs[BRANCH:LANDING])
         roots[f"s{index:02}"] = (label, ram, prefix)
     return roots, parent
 
@@ -98,6 +104,23 @@ def archived():
 def initial_histories(roots):
     return {f"{root}-{pulse}": prefix + tuple(map(mask, pads)) + (LEFT,) * (PROBE - 16504)
             for root, (_, _, prefix) in roots.items() for pulse, pads in PULSES.items()}
+
+
+def verify_original_prefixes(roots, job):
+    _, parent_lines, parent_rows, _ = h.read_movie(PARENT)
+    parent_rows = parent_rows[:LANDING]
+    expected = {}
+    folder = native_file("east", "trace.csv").parent / "candidates"
+    for root, (label, _, _) in roots.items():
+        _, lines, movie_rows, _ = h.read_movie(folder / f"{label}.fm2")
+        expected[root] = tuple(lines[index] for index in movie_rows[:LANDING])
+    for trial in job["trials"]:
+        rendered = h.edited_movie(parent_lines, parent_rows, {
+            "edits": [dict(edit, length=min(edit["length"], LANDING - edit["frame"] + 1))
+                      for edit in trial["edits"] if edit["frame"] <= LANDING],
+        }).splitlines(keepends=True)
+        root = trial["id"].split("-", 1)[0]
+        assert tuple(rendered[index] for index in parent_rows) == expected[root], trial["id"]
 
 
 def initial_job(histories):
@@ -116,12 +139,12 @@ def playback(name, job, parent):
         json.dump(job, stream, indent=2)
         stream.write("\n")
     subprocess.run([sys.executable, str(HARNESS), "--movie", str(PARENT),
-                    "--config", str(path), "--out", str(OUT / f"{name}-001"),
+                    "--config", str(path), "--out", str(OUT / name),
                     "--timeout", "180"], cwd=ROOT, check=True)
 
 
 def observed_floor(roots, histories):
-    folder = OUT / "cap-001"
+    folder = OUT / CAP_DIRECTORY
     run = json.loads((folder / "run.json").read_text())
     path = folder / "trace.csv"
     assert run["status"] == "complete" and run["counters"]["control_replays"] == 1
@@ -210,9 +233,10 @@ def main():
     if stage in ("check", "cap"):
         job = initial_job(histories)
         validate_config(job, parent)
-        print(f"{len(roots)} archived poses, {len(histories)} camera-brake histories.", flush=True)
+        verify_original_prefixes(roots, job)
+        print(f"{len(roots)} archived poses, {len(histories)} original prefixes checked.", flush=True)
         if stage == "cap":
-            playback(stage, job, parent)
+            playback(CAP_DIRECTORY, job, parent)
         return
     path = OUT / "screen.json"
     if stage == "screen":
@@ -230,7 +254,7 @@ def main():
     if result["status"] != "complete" or not any(result["leaders"].values()):
         print("No complete return preparation selected.")
         return
-    playback(stage, return_job(histories, result), parent)
+    playback("return-001", return_job(histories, result), parent)
 
 
 if __name__ == "__main__":
