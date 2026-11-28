@@ -50,3 +50,42 @@ Check the best earlier reland and strongest right-pipe support
 against pinned NTSC/original-PPU FCEUX. Use the actual playable
 transition and calibrated finish for any saving. Exhaustive data
 and unselected movies stay under ignored `local/experiments/E253/`.
+
+## Early reland and first continuation
+
+The 672 changed scouts all activate warp control 6. They produce
+287 roof contacts, 195 contacts in the near-lip band, and 103
+right-pipe supports. Pinned FCEUX confirms the
+[early reland](candidates/early-reland.fm2) is airborne at
+X953.375/Y30 on 7625, grounds at X955.5/Y32 with raw speed +34
+on 7626, and runs off at X957.5625 with raw +33 on 7627. Its
+roof contact is six updates before E243's. Its inherited turn
+passes east of the pipe at the landing height.
+
+The first six renewed run-offs start from the earliest 7626
+relands at raw +31 to +34. Their 378 changed histories and six
+restoration checks produce eight right-pipe supports. The best
+uses Left+Right+B, B, and Left+B on the first three updates
+from the X954.1875/raw +31 root. It lands on 7656 at X955.5625
+with raw −23. Even the relaxed return reaches X824.5625 on
+7710, 11.625 pixels east of the World 8 mouth cutoff.
+
+The first continuation launch stopped before any changed
+controller history because its redundant roof diagnostic was
+already true at the grounded branch. The rerun removes this
+diagnostic from continuation batches. The failed receipt stays
+under ignored local output.
+
+Pinned FCEUX confirms the [best renewed run-off](candidates/best-support.fm2).
+Both selected original-start replays match the native checkpoints in
+the [compact evidence](evidence.json). No measured support reaches
+the earlier mouth bound, and no changed pipe timing qualifies.
+
+```sh
+python3 -B experiments/E253-four-two-earlier-roof-reland/reland.py check
+python3 -B experiments/E253-four-two-earlier-roof-reland/reland.py scout
+python3 -B experiments/E253-four-two-earlier-roof-reland/reland.py continue
+python3 -B experiments/E253-four-two-earlier-roof-reland/reland.py select
+python3 -B experiments/E253-four-two-earlier-roof-reland/reland.py report \
+  | diff -u experiments/E253-four-two-earlier-roof-reland/evidence.json -
+```

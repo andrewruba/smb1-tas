@@ -1,0 +1,235 @@
+{
+  "parent_movie_sha256": "b99164e0af62427c6d02ec3a8b6f1145af6a8f111d83ff48f409f9d7e3229d75",
+  "parent_trace_sha256": "1e82c629d2edf8d0ea729db10881ef0a1ce522648eed08984cbca6e67df8a2ae",
+  "batches": {
+    "scout": {
+      "seed": null,
+      "distinct_movies": 673,
+      "restored_controls": 1,
+      "milestones_sha256": "fe902458e5f443e49bda77794bb7bcf6d4f43a145f51fc5314248fcc5bd44e5e",
+      "counts": {
+        "activation": 672,
+        "roof": 287,
+        "lip": 195,
+        "runoff": 143,
+        "clearance": 60,
+        "support": 103,
+        "west-miss": 0
+      }
+    },
+    "reland-01": {
+      "seed": "p1-j7586-d1-a15-b7620",
+      "distinct_movies": 64,
+      "restored_controls": 1,
+      "milestones_sha256": "0a5f270d39c7129fb610c3626b9c6dbc43b8ca20fb6e875f499d53bdd3001e36",
+      "counts": {
+        "activation": 0,
+        "roof": 0,
+        "lip": 0,
+        "runoff": 63,
+        "clearance": 0,
+        "support": 1,
+        "west-miss": 0
+      }
+    },
+    "reland-02": {
+      "seed": "p0-j7586-d1-a15-b7620",
+      "distinct_movies": 64,
+      "restored_controls": 1,
+      "milestones_sha256": "0e671e212a86f212a227f99128687d3688ca98b845a6e5cad511c8ce913ab2dd",
+      "counts": {
+        "activation": 0,
+        "roof": 0,
+        "lip": 0,
+        "runoff": 63,
+        "clearance": 0,
+        "support": 1,
+        "west-miss": 0
+      }
+    },
+    "reland-03": {
+      "seed": "p1-j7586-d1-a15-b7619",
+      "distinct_movies": 64,
+      "restored_controls": 1,
+      "milestones_sha256": "9e4ffbd20b4aca13f233237b767357674bc65171c62ff2ab84bdee34317648ef",
+      "counts": {
+        "activation": 0,
+        "roof": 0,
+        "lip": 0,
+        "runoff": 63,
+        "clearance": 0,
+        "support": 1,
+        "west-miss": 0
+      }
+    },
+    "reland-04": {
+      "seed": "p0-j7586-d1-a15-b7619",
+      "distinct_movies": 64,
+      "restored_controls": 1,
+      "milestones_sha256": "13c404155ad7906aae1eae54bc33f80d581743d328a3fc98854bb277186c5e29",
+      "counts": {
+        "activation": 0,
+        "roof": 0,
+        "lip": 0,
+        "runoff": 63,
+        "clearance": 0,
+        "support": 1,
+        "west-miss": 0
+      }
+    },
+    "reland-05": {
+      "seed": "p1-j7586-d1-a15-b7618",
+      "distinct_movies": 64,
+      "restored_controls": 1,
+      "milestones_sha256": "64d39fee03effa060df0cba1ddde983391320ba0c8d6b78c18a6e70a0eaf0a2d",
+      "counts": {
+        "activation": 0,
+        "roof": 0,
+        "lip": 0,
+        "runoff": 63,
+        "clearance": 0,
+        "support": 2,
+        "west-miss": 0
+      }
+    },
+    "reland-06": {
+      "seed": "p1-j7586-d1-a15-b7617",
+      "distinct_movies": 64,
+      "restored_controls": 1,
+      "milestones_sha256": "22f7b0d9a888dc1d6a247ecf16798825f8fcc53fec95320712b0ebe70be50be6",
+      "counts": {
+        "activation": 0,
+        "roof": 0,
+        "lip": 0,
+        "runoff": 63,
+        "clearance": 0,
+        "support": 2,
+        "west-miss": 0
+      }
+    }
+  },
+  "reland_roots": [
+    {
+      "trial": "p1-j7586-d1-a15-b7620",
+      "frame": 7626,
+      "x": 955.5,
+      "y": 32,
+      "raw_speed": 34,
+      "force": 80,
+      "facing": 1,
+      "moving": 1,
+      "y_fraction": 192,
+      "collision": 255,
+      "relaxed_deadline_x": 828.75
+    },
+    {
+      "trial": "p0-j7586-d1-a15-b7620",
+      "frame": 7626,
+      "x": 955.625,
+      "y": 32,
+      "raw_speed": 34,
+      "force": 136,
+      "facing": 1,
+      "moving": 1,
+      "y_fraction": 192,
+      "collision": 255,
+      "relaxed_deadline_x": 828.875
+    },
+    {
+      "trial": "p1-j7586-d1-a15-b7619",
+      "frame": 7626,
+      "x": 955.125,
+      "y": 32,
+      "raw_speed": 33,
+      "force": 136,
+      "facing": 1,
+      "moving": 1,
+      "y_fraction": 192,
+      "collision": 255,
+      "relaxed_deadline_x": 826.125
+    },
+    {
+      "trial": "p0-j7586-d1-a15-b7619",
+      "frame": 7626,
+      "x": 955.25,
+      "y": 32,
+      "raw_speed": 33,
+      "force": 192,
+      "facing": 1,
+      "moving": 1,
+      "y_fraction": 192,
+      "collision": 255,
+      "relaxed_deadline_x": 826.25
+    },
+    {
+      "trial": "p1-j7586-d1-a15-b7618",
+      "frame": 7626,
+      "x": 954.6875,
+      "y": 32,
+      "raw_speed": 32,
+      "force": 192,
+      "facing": 1,
+      "moving": 1,
+      "y_fraction": 192,
+      "collision": 255,
+      "relaxed_deadline_x": 823.4375
+    },
+    {
+      "trial": "p1-j7586-d1-a15-b7617",
+      "frame": 7626,
+      "x": 954.1875,
+      "y": 32,
+      "raw_speed": 31,
+      "force": 248,
+      "facing": 1,
+      "moving": 1,
+      "y_fraction": 192,
+      "collision": 255,
+      "relaxed_deadline_x": 820.75
+    }
+  ],
+  "best_support": {
+    "batch": "reland-06",
+    "trial": "turn-302",
+    "frame": 7656,
+    "x": 955.5625,
+    "y": 128,
+    "raw_speed": -23,
+    "force": 168,
+    "facing": 3,
+    "moving": 2,
+    "y_fraction": 128,
+    "collision": 255,
+    "relaxed_deadline_x": 824.5625
+  },
+  "eligible_supports": 0,
+  "west_misses": 0,
+  "selected": {
+    "early-reland": {
+      "batch": "scout",
+      "trial": "p1-j7586-d1-a15-b7620",
+      "movie_sha256": "64a1a4549ca4dc53a54823ff63322ddeee875939ea30f8c8c729306ac6ad4845",
+      "pinned_trace_sha256": "59d8fda4fd6ccf5c71bd15082ab30fc8ab46152b26b856f6964b57c739f40967",
+      "matched_full_ram": {
+        "root": 7541,
+        "activation": 7596,
+        "roof": 7626,
+        "lip": 7626,
+        "runoff": 7627,
+        "end": 7665
+      }
+    },
+    "best-support": {
+      "batch": "reland-06",
+      "trial": "turn-302",
+      "movie_sha256": "7dbc7a5953e2155739a000d5a9b58f5172bdec3774c7dfa3d50de8e8136e8132",
+      "pinned_trace_sha256": "4926ed29d13ec48bfd2017bbf3bcef2a7c7bf089bb8e30d8a4489b992c3c19b1",
+      "matched_full_ram": {
+        "root": 7626,
+        "runoff": 7628,
+        "support": 7656,
+        "end": 7665
+      }
+    }
+  }
+}
