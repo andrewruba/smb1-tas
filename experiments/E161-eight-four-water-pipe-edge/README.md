@@ -96,3 +96,40 @@ left-wall clamp and first pipe westward route have a
 separate bound. Check the relevant loaded columns,
 state envelope, and cap frame against the saved data.
 No new dry-room movie is introduced by this calculation.
+
+## Verified outcome
+
+All 855 inputs complete. There are 253 low east departures,
+and 124 histories receive the eastward side correction. All
+124 omit the first A stroke. The [selected corner route](candidates/east-corner.fm2)
+coasts west at X77.125/Y149 on 16761. The descending
+foot overlaps the pipe on 16762 and the invalid-foot
+response leaves X77.9375/Y151 at speed zero. On the next
+update the left side probe pushes Mario to X78.9375/Y152.
+That is two one-pixel corrections in successive updates.
+Pinned FCEUX matches all 48 full RAM samples from the
+original start and confirms both corrected positions.
+
+The water calculation puts a fastest hypothetical return
+from the west at X58.4375 on 16748. No east departure is
+yet in reach, leaving the previous X75.8125 ceiling on that
+update. At the early side-pipe deadline this still gives only
+X1074.8125, 3/16 pixel short. The verified corrections
+occur after the stock swim is already capped.
+
+In the final dry room the corresponding east correction
+gives at most X4181.9375 on 17621. A west-side route gives
+at most X4189.4375. R000 is at X4190.0625 on that update
+and advances 2.5 pixels on each subsequent update through
+the earlier axe check. Neither entrance-pipe correction
+supplies the missing lead from the recorded room entry.
+
+This closes the opening-pipe push for the two inspected
+starts under their normal movement rules. No earlier exit
+or complete finish is verified. [Compact evidence](evidence.json)
+
+```sh
+python3 experiments/E161-eight-four-water-pipe-edge/geometry.py
+python3 experiments/E161-eight-four-water-pipe-edge/final_edge.py
+python3 experiments/E161-eight-four-water-pipe-edge/catalog.py
+```

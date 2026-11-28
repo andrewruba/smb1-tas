@@ -1,0 +1,78 @@
+{
+  "native": {
+    "source": {
+      "commit": "e31d4602ebb5d179b236dcb2e409e771a7b7b77e",
+      "dirty": false
+    },
+    "manifest_sha256": "c47b83c2c4c003550ff88c6bb9fac6971f78d705873b299264a9a7f68ce46ab6",
+    "counters": {
+      "episodes": 856,
+      "control_replays": 1,
+      "emulated_frames": 69018,
+      "comparison_frames": 61
+    },
+    "events": {
+      "low-east-departure": 253,
+      "east-side-correction": 124
+    }
+  },
+  "replay": {
+    "episode": "a0-l16749n9-s0",
+    "movie": "candidates/east-corner.fm2",
+    "movie_sha256": "566793baa2a4c1854784eacf229f288cc8a9ba90f44d296e727cbfab1ebb8f8c",
+    "matching_full_ram_frames": 48,
+    "validation_sha256": "0ddbf64785b459b93431f17b83697ef3dc352c3232cb05ef7cfa3eb69f774499",
+    "trace_sha256": "28db15edae6c94bda0bdb21c5bb593be72a53aada85ec3404d1d9ecf294fcaa2",
+    "checkpoints": {
+      "16761": {
+        "x": 77.125,
+        "y": 149,
+        "raw_speed": -3,
+        "collision": 255,
+        "side_timer": 0
+      },
+      "16762": {
+        "x": 77.9375,
+        "y": 151,
+        "raw_speed": 0,
+        "collision": 253,
+        "side_timer": 16
+      },
+      "16763": {
+        "x": 78.9375,
+        "y": 152,
+        "raw_speed": 0,
+        "collision": 253,
+        "side_timer": 16
+      },
+      "16764": {
+        "x": 78.9375,
+        "y": 154,
+        "raw_speed": 0,
+        "collision": 255,
+        "side_timer": 15
+      }
+    }
+  },
+  "water_edge_bound": {
+    "early_bound_sha256": "c75a4e54c4ff6c5367dc7c33a8922d189733def3d891d626b27ce83aad14ebce",
+    "downstream_audit_sha256": "1c0227e53d400eb407356287c428b934bca7ee82331127a5e8bf9ef2e7adf5d8",
+    "columns_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "east_departure_x": 77,
+    "west_departure_x_max": 35.9375,
+    "west_departure_needs_updates": 14,
+    "most_advanced_west_return_at_16748": 58.4375,
+    "max_x_at_16748": 75.8125,
+    "best_x_at_17414": 1074.8125,
+    "pipe_threshold_x": 1075
+  },
+  "final_room_edge_bound": {
+    "movement_envelope_sha256": "3e549e5443e2b1c32dd59c56782bff08450f7b19a81b759439314b402468d246",
+    "columns_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "fastest_hypothetical_jump_minimum_y": 42,
+    "first_east_correction": 17614,
+    "east_most_advanced_at_cap_frame": 4181.9375,
+    "west_most_advanced_at_cap_frame": 4189.4375,
+    "r000_at_cap_frame": 4190.0625
+  }
+}
