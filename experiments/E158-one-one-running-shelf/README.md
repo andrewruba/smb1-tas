@@ -44,3 +44,48 @@ python3 experiments/E158-one-one-running-shelf/scout.py
 
 Candidate dumps and traces stay in ignored
 `local/experiments/E158/`.
+
+## First scout and pinned checks
+
+The 798 changed episodes completed. There were 361
+first-shelf hits and 90 later shelf samples at raw speed
+at least 25. The most favorable first-shelf states for a
+running finish are X58.0625/Y128 on 708 and X60.5625/Y128
+on 709. Granting either an instant running cap of 2.5 pixels
+per update still reaches only X170.5625 on 753. The ordinary
+descending exit arc needs Mario at X173 on 753 to put his
+left foot past the shelf and reach floor height by 765.
+
+Six trials share a first launch from cached speed 25 on
+694. The preceding contact has already cleared raw speed
+to zero, and the high jump itself reaches Y171 but loses
+another pixel horizontally against the shelf. The selected
+scout checks independently replay one such high jump and
+the X60.5625 low jump from power-on, over 689–724. Compare
+every observed RAM byte on shared frames in that range.
+
+## Alternate final jump replay
+
+The stock first shelf landing retains the fastest approach
+to the last ledge. In the ordinary walking-jump profiles
+from the bottom on 690, a nine-frame hold needs to keep X
+below 51 through 701, while a ten-frame hold needs to stay
+below 51 through 700. At raw cap 24, the upper bounds for
+landing are X58.4375 on 706 and X61.4375 on 707. Even
+granting acceleration of two raw units on every update
+from either landing and an eventual cap of 40 gives
+X172.4375 and X172.9375 on 753. The stronger bound is
+1/16 pixel short of the ordinary clearance threshold.
+
+A shorter middle hop could put Mario back on the shelf two
+updates earlier without changing X. Check whether that
+leaves a useful different state at the pipe. Keep exact R000
+except for row 711 Right, row 731 Right+B, rows 732–733 A
+alone, and row 734 neutral. This reduces the middle hop to
+one A update and expands the final hop to two. A measured
+shelf landing on 730 would enable the earlier takeoff. The
+prediction is X173/Y130 on 754 and simultaneous floor
+landing and pipe entry on 766. Replay the one variant from
+power-on twice in pinned FCEUX, once with a detailed trace
+on 706–770 and once to compare playable 1-2, displayed axe
+and the ending. No record claim follows from a local tie.
