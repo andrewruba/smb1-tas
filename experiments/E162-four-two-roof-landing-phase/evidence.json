@@ -1,0 +1,166 @@
+{
+  "scout": {
+    "histories": 60,
+    "landing_fractions": [
+      0,
+      48,
+      112,
+      136,
+      144,
+      192,
+      200,
+      216,
+      240,
+      248
+    ],
+    "activation_frame": 7596,
+    "setup_frame": 7620,
+    "native_run_sha256": "3716771e3cad8a8e11ce770a4129d32e32d68207fc0f2d545ba3dd177a96ab9e",
+    "source": {
+      "commit": "0f71cde962364449601a8711c7264c53fe1459c6",
+      "dirty": false
+    }
+  },
+  "initial_turn": {
+    "cap_states": 27,
+    "departures": 324,
+    "advances": 4291830,
+    "supports": 45502,
+    "qualifying": 0,
+    "best_clear_projected_x": 814.75,
+    "best_contact_projected_x": 820.125,
+    "matched_native_landings": 20,
+    "model_sha256": "2940fde62e179a3e2e0a8debe615396a3acea55c4b5dbc1791c8933f380d07cb",
+    "native_run_sha256": "8d40416cc97303a46f56b3627424d7d9ec7a414270654f7b2e7d6f428dd2bba3",
+    "source": {
+      "commit": "31b94ba6ccc603253aca075c1dd2c521611cfdc0",
+      "dirty": false
+    }
+  },
+  "wide_turn": {
+    "cap_states": 76,
+    "departures": 912,
+    "advances": 10013284,
+    "supports": 103634,
+    "qualifying": 0,
+    "best_clear_projected_x": 814.75,
+    "best_contact_projected_x": 820.125,
+    "matched_native_landings": 20,
+    "model_sha256": "5dad487d70333df96706b0f2cc9b340c5d4683b6a5a98e7842cac10cf58834fa",
+    "native_run_sha256": "f273ff923bf03955d4057301d8c826a2012942bc4f8e2fa9f7456c87a23c027d",
+    "source": {
+      "commit": "fc33a32087953780155fe294fc918de54c37e7c0",
+      "dirty": false
+    }
+  },
+  "mouth_deadline": {
+    "frame": 7710,
+    "maximum_x": 812.9375
+  },
+  "replays": {
+    "zero_fraction_roof": {
+      "movie": "candidates/zero-fraction-roof.fm2",
+      "movie_sha256": "5d0961a55d705c0bfc6c20cbd10f47245a4601baabe8198bb4f77aed7a59b465",
+      "trace_sha256": "dc956ae8c7183086d7e836e6673e5740cc5c2829333d650f0436659b19a4a2ee",
+      "matching_full_ram_frames": 38,
+      "checkpoints": {
+        "7558": {
+          "x": 787.0625,
+          "y": 32,
+          "raw_speed": 40,
+          "force": 92,
+          "vertical_fraction": 0,
+          "collision": 255,
+          "player_state": 0,
+          "warp_control": 0
+        },
+        "7596": {
+          "x": 882.0625,
+          "y": 32,
+          "raw_speed": 40,
+          "force": 52,
+          "vertical_fraction": 0,
+          "collision": 255,
+          "player_state": 0,
+          "warp_control": 6
+        },
+        "7620": {
+          "x": 942.0625,
+          "y": 32,
+          "raw_speed": 40,
+          "force": 148,
+          "vertical_fraction": 0,
+          "collision": 255,
+          "player_state": 0,
+          "warp_control": 6
+        }
+      }
+    },
+    "clear_drop": {
+      "movie": "candidates/clear-drop.fm2",
+      "movie_sha256": "5c61962b887492e0b536d98a6fc373f9de0a70d1f6e79ad457d5ff45d1454191",
+      "trace_sha256": "ab15805b9eb445f02cdb403ae664f4796919b4ed6bc262db8683e9f772a90395",
+      "matching_full_ram_frames": 43,
+      "checkpoints": {
+        "7620": {
+          "x": 942.0625,
+          "y": 32,
+          "raw_speed": 40,
+          "force": 8,
+          "vertical_fraction": 0,
+          "collision": 255,
+          "player_state": 0,
+          "warp_control": 6
+        },
+        "7660": {
+          "x": 936.25,
+          "y": 128,
+          "raw_speed": -24,
+          "force": 128,
+          "vertical_fraction": 192,
+          "collision": 255,
+          "player_state": 0,
+          "warp_control": 6
+        }
+      }
+    },
+    "corner_contact": {
+      "movie": "candidates/corner-contact.fm2",
+      "movie_sha256": "6932cf05db05efcd820065c1357cdf03546ca8323044ed91f73908237828abd6",
+      "trace_sha256": "ad1110a555021df6cbb15f1cf768fdb50fac03ab8e8fd14d610bce866f10730a",
+      "matching_full_ram_frames": 43,
+      "checkpoints": {
+        "7620": {
+          "x": 942.0625,
+          "y": 32,
+          "raw_speed": 40,
+          "force": 0,
+          "vertical_fraction": 0,
+          "collision": 255,
+          "player_state": 0,
+          "warp_control": 6
+        },
+        "7640": {
+          "x": 958.875,
+          "y": 47,
+          "raw_speed": 0,
+          "force": 96,
+          "vertical_fraction": 192,
+          "collision": 253,
+          "player_state": 2,
+          "warp_control": 6
+        },
+        "7661": {
+          "x": 939.125,
+          "y": 128,
+          "raw_speed": -24,
+          "force": 224,
+          "vertical_fraction": 192,
+          "collision": 255,
+          "player_state": 0,
+          "warp_control": 6
+        }
+      }
+    }
+  }
+}

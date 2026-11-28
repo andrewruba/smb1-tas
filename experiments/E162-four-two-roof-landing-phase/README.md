@@ -111,3 +111,28 @@ horizontal phases can use the extra invalid-foot update.
 python3 experiments/E162-four-two-roof-landing-phase/turn.py screen --wide
 python3 experiments/E162-four-two-roof-landing-phase/turn.py replay --wide
 ```
+
+## Verified results
+
+The widened screen reaches all 76 measured horizontal setup states and
+912 recorded run-offs. It completes 10,013,284 modeled updates with no
+qualifying World 8 pipe position. All 20 selected native replays in each
+screen match the modeled support frame, X, speed, and acceleration phase.
+
+Pinned FCEUX from power-on confirms the [zero-fraction roof setup](candidates/zero-fraction-roof.fm2),
+including the unchanged warp activation on 7596. The [clear drop](candidates/clear-drop.fm2)
+lands on 7660 at X936.25/Y128 with raw speed −24. Even the relaxed return
+reaches only X814.75 on 7710, **1.8125 pixels short**. The [corner contact](candidates/corner-contact.fm2)
+hits the roof side on 7640 at Y47 and loses its horizontal speed. It lands
+on 7661 at X939.125/Y128 with raw speed −24 and projects 7.1875 pixels
+short. The three FCEUX traces agree with all 124 overlapping native RAM
+samples.
+
+The tested low fraction preserves pace and warp activation but does not
+improve on E145's 13/16-pixel projected miss. The selected movies verify
+the setup and landing. No earlier pipe entry, playable 8-1 split, or
+displayed axe was measured. Other vertical phases and different roof
+departures remain outside the corner screen.
+
+[`catalog.py`](catalog.py) reproduces the [compact evidence](evidence.json)
+from the local-only input batches, model reports, and pinned replay traces.
