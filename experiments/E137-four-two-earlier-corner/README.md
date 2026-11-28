@@ -1,0 +1,59 @@
+# E137 · Reach the inner 4-2 wall corner on an earlier jump
+
+R000 is the 17,868-displayed-frame record. E122 enters the
+4-2 source pipe on 7161. A correct entry by 7160 could put
+the World 8 pipe on 7710 and playable 8-1 on the earlier
+interval. Measure both the real transition and full displayed
+finish before claiming a gain.
+
+## Earlier first foot contact
+
+E128 varied later directions from the existing 6773
+launch and tied the widest E122 setup. E121's 6772 family
+used an initial coast followed by a consecutive Left
+brake. Test two different launch dates and a separated
+brake across the low corner where X+13/Y+24 can stop Mario
+before his head clears the obstacle. A valid path needs
+to stay west of X467 while Y≥120 before continuing inward.
+
+From the pinned [E122 phase-3 approach](../E122-four-two-facing-clip-exit/candidates/phase3-approach.fm2)
+consume through 6769. B stays held. The source model
+supplies these exact two controller schedules. A hold is
+eleven updates from the listed fresh launch.
+
+| Launch | Horizontal controls before the first recovery |
+| --- | --- |
+| 6771 | Left 6770, Right 6771–6779, Left 6780–6782, Right 6783–6787 |
+| 6772 | Original 6770, Left 6771, neutral 6772–6775, Left 6776–6778, neutral 6779–6780, Left 6781, Right 6782–6786, neutral 6787–6788 |
+
+The ordinary horizontal and vertical arithmetic predicts
+X466.9375/Y121 one update before the side sample clears,
+then X474.4375/Y118 before the first descending foot check.
+For the earlier launch that check is on 6787, and for the
+later launch on 6788. The predicted inward correction
+sequence gives X480.375/Y128 on 6794 or 6795. The recovery
+estimate carries running pace to X568.8125 or X566.3125
+on 6843 with separation 132. These collision and camera
+values require replay. The optimistic ordinary source
+position gate is X564.125 with separation at least 132.
+
+## Bounded native screen
+
+For each launch use an A hold of 10, 11, or 12. Independently
+try Left, Right or neutral on 6779–6781. Independently
+coast or press Right on the final two updates through the
+modeled first foot contact. Include each exact witness above.
+After that contact use two Left+B updates, then B-only for
+five. Use Left+Right+B for a grounded preparation, then
+A+B. Continue with the wider E122 inputs retimed two or
+one updates earlier according to the launch. Preserve the
+original reset commands and controller 2.
+
+Run through 6843, at most 648 parameter combinations before
+identical controller schedules are removed, plus a direct
+and restored control. Maximum 54,869 native advances.
+Observe actual first stop, low and upper floor, raw speed,
+and camera separation. A candidate passing the position
+and separation gate earns a separate transfer attempt and
+a pinned original-start replay. Bulk output goes under
+ignored `local/experiments/E137/`.
