@@ -51,11 +51,14 @@ def event(name, first, last, observed):
     return dict(id=name, kind="diagnostic", start_frame=first, end_frame=last, when={**ROOM, **observed})
 
 
-def build(pads, launch, first_release):
-    gaps = [(0, 0), *product(range(1, 9), (1, 2))]
+def build(pads, launch, first_release, late=False):
+    gaps = (list(product((9, 10), (1, 2))) if late
+            else [(0, 0), *product(range(1, 9), (1, 2))])
     original = tuple(pads[BRANCH:END])
     unique = {}
-    for (start, length), extra, coast in product(gaps, range(4), range(10)):
+    for (start, length), extra, coast in product(gaps, range(6 if late else 4), range(10)):
+        if late and launch + start + length >= first_release + extra:
+            continue
         changed = list(original)
         for frame in range(launch + 1, first_release + extra):
             pressed = not (launch + start <= frame < launch + start + length)
@@ -71,7 +74,7 @@ def build(pads, launch, first_release):
               event("lower-floor", 6944, 6970, {"0x001d": 0, "0x00ce": 176}),
               event("live-end", END, END, {})]
     ceiling = BRANCH + (len(trials) + 2) * (END - BRANCH)
-    assert len(trials) <= 680 and ceiling <= 48_523
+    assert len(trials) <= (240 if late else 680) and ceiling <= 48_523
     return dict(schema_version=2, branch_frame=BRANCH, end_frame=END, trials=trials,
                 milestones=events, trace_windows=[dict(start_frame=6936, end_frame=6975),
                                                  dict(start_frame=END, end_frame=END)],
@@ -79,9 +82,9 @@ def build(pads, launch, first_release):
                                                              max_emulated_frames=ceiling))
 
 
-def execute(name, check):
+def execute(name, check, late):
     movie, pads, launch, release = read_seed(name)
-    payload = json.dumps(build(pads, launch, release), indent=2) + "\n"
+    payload = json.dumps(build(pads, launch, release, late), indent=2) + "\n"
     command = [sys.executable, "scripts/try_inputs_v2.py", "--movie", str(movie)]
     if check:
         with tempfile.TemporaryDirectory() as temp:
@@ -90,6 +93,8 @@ def execute(name, check):
             subprocess.run([*command, "--config", str(path), "--check"], cwd=ROOT, check=True)
         return
     OUT.mkdir(parents=True, exist_ok=True)
+    if late:
+        name = f"{name}-late"
     path = OUT / f"{name}.json"
     with path.open("x") as stream:
         stream.write(payload)
@@ -101,8 +106,9 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("seed", nargs="?", choices=SEEDS)
     parser.add_argument("--check", action="store_true")
+    parser.add_argument("--late", action="store_true")
     args = parser.parse_args()
     if not args.check and args.seed is None:
         parser.error("select a seed or use --check")
     for name in (args.seed,) if args.seed else SEEDS:
-        execute(name, args.check)
+        execute(name, args.check, args.late)

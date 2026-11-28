@@ -58,3 +58,25 @@ python3 experiments/E166-four-two-interrupted-strip-jump/scout.py --check
 python3 experiments/E166-four-two-interrupted-strip-jump/scout.py held
 python3 experiments/E166-four-two-interrupted-strip-jump/scout.py earlier
 ```
+
+## Last rising updates
+
+The initial two batches complete 1,358 changed inputs. Every interrupted
+hold loses the old 131-pixel separation. Some remain underneath the strip
+and cross it with about the normal 112-pixel separation. The last omission
+in that screen started eight updates after launch. A later release leaves
+more of the original rise intact before Mario reaches the face.
+
+On the same two roots, start a one- or two-update release on launch update
+9 or 10, then resume A. Extend the original endpoint by zero through five
+updates. Require at least one actual resumed A update. Keep the same ten
+horizontal options and exact recovery and compare against each parent.
+This adds at most 240 changed histories per seed and two controls through
+6982, with a combined ceiling of 43,366 native advances. Use the same
+continuation and timing criteria.
+
+```sh
+python3 experiments/E166-four-two-interrupted-strip-jump/scout.py --late --check
+python3 experiments/E166-four-two-interrupted-strip-jump/scout.py held --late
+python3 experiments/E166-four-two-interrupted-strip-jump/scout.py earlier --late
+```
