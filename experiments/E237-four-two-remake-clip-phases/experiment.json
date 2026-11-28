@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "E237",
   "title": "Carry new acceleration phases into the public 4-2 clip",
-  "status": "active",
+  "status": "no_gain",
   "baseline_record": "R000",
   "created_at": "2026-11-28",
-  "summary": "Pinned FCEUX verifies the exact remake clip control and the original 5/8-pixel pace shortfall. The native donor playback fails before 4-2, so twelve bounded force phases will use original-start FCEUX.",
+  "summary": "Pinned FCEUX verifies the original 5/8-pixel pace miss. Twelve original-start remainder variants hold raw speed 40 on 6772 but all hit the side on 6786 and lose the clip. Native donor playback was excluded at the title screen.",
   "record_ids": []
 }

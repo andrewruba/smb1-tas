@@ -143,3 +143,29 @@ for force in 208 212 216 220 224 228 232 236 240 244 248 252; do
 done
 python3 experiments/E237-four-two-remake-clip-phases/fallback.py report
 ```
+
+### Verified fallback
+
+All twelve FCEUX histories match the complete original 6632
+state and retain the predicted physical trajectory and force
+through 6771. Each retains raw speed 40 on 6772.
+The four extra sixteenths of a pixel through 6775 change what
+happens on 6786. The original remake is still west of the
+side probe at X466.9375/Y121, raw speed 32. The force-208
+history instead crosses X467 and takes a one-pixel west
+correction to X466.1875/Y121. Its right collision bit clears
+and raw speed becomes zero.
+
+Every changed force reaches the early side stop on 6786.
+No changed history reaches the supported Y128 clip on 6796.
+The best 6843 position is X466.625 with camera X355, giving
+111 integer pixels of separation. The original remake remains
+the strongest recorded pace at X563.5 with 132 pixels of
+separation. There is no qualifying source-pipe continuation.
+
+[Compact evidence](evidence.json)
+
+```sh
+python3 experiments/E237-four-two-remake-clip-phases/catalog.py \
+  | diff -u experiments/E237-four-two-remake-clip-phases/evidence.json -
+```
