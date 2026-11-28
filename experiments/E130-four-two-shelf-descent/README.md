@@ -176,3 +176,38 @@ gain. The selected horizons and overlapping observations are in
 ```sh
 python3 experiments/E130-four-two-shelf-descent/catalog.py
 ```
+
+## X1152 pipe body on the fast line
+
+Replay the fast far-floor movie through 7038. The frame-7040
+ground is X1108.0625/Y176 with raw and cached speed 40,
+force 68, camera 996 and destination 47/0. The loaded west
+pipe is X1152–1183. Its top is Y160 and body is Y176–207.
+`DoFootCheck` can stop a downward foot sample at Y133–135
+if Mario clears the near side while rising or high enough.
+Turning left on the first low contact can make the inward
+correction go right. These contacts may reach a grounded
+Y144 interior while `ScrollHandler` holds the camera.
+
+E042 measured a safe Y144 interior and twenty inward steps,
+but its exit cost 76.8125 pixels against its cap line by 7110.
+The E130 line can spend at most 51.4375 pixels if it is to
+reach the later positional threshold. The immediate question
+is whether an earlier interior starts farther right or with
+a more favorable camera and plant phase. The E042 contact-a
+transferred four updates earlier predicts a first low stop
+around 7055 and interior support around 7061. These are
+predictions until verified in the emulator.
+
+Try fresh A on 7042–7045 with one to three preceding Left+B
+updates, holding A for four to six updates. Keep Right+B in
+air or apply Left+B on the first or second A update. Give two
+Left+B updates starting on 7054–7058, then B alone through
+7068. Keep Right+B in the other frames. The 540 histories and
+two controls have a ceiling of 23,298 native updates. Observe
+the first foot stop and first Y144 body support before testing
+an exit. Preserve controller 2 and all reset commands.
+
+```sh
+python3 experiments/E130-four-two-shelf-descent/pipe_contact.py
+```
