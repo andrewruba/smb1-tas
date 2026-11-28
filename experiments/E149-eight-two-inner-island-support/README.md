@@ -154,3 +154,27 @@ for mode in brake coast; do
   python3 experiments/E149-eight-two-inner-island-support/gap.py "$mode"
 done
 ```
+
+The two batches complete 1,681 changed schedules. There
+are 1,237 west-stair contact diagnostics. None reaches
+grounded X3284/Y192 after the side correction. The [closest
+stair movie](candidates/stair-side.fm2) reaches X3282.9375
+while falling at Y192 and raw 24 on 12374. The next update
+uses 1.5 pixels of rightward displacement and lands briefly
+before the one-pixel westward correction. Mario is grounded
+at X3283.4375/Y192 with raw zero on 12375, 9/16 pixel short
+of retaining foot overlap. On 12376 he is falling again.
+
+Pinned FCEUX matches all 21 overlapping full game RAM samples
+from 12365 through 12385. The five batches total 2,589 changed
+histories. They establish the different island landing, a
+surviving jump and a brief next-stair contact. No tested
+history earns a flag continuation or a new 8-3 timing.
+
+```sh
+cp experiments/E149-eight-two-inner-island-support/candidates/stair-side.fm2 local/experiments/E149/stair-side.fm2
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie local/experiments/E149/stair-side.fm2 \
+  --out local/experiments/E149/fceux-stair-side-repeat --start 12365 --end 12385
+```

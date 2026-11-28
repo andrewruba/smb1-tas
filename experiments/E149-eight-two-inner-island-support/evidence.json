@@ -49,5 +49,32 @@
       "inside_foot": {"frame": 12315, "x": 3237.3125, "y": 128},
       "upper_recovery": {"frame": 12338, "x": 3248.5625, "y": 96, "raw_speed": 25}
     }
+  },
+  "gap": {
+    "brake": {
+      "changed": 841,
+      "controls": 1,
+      "west_stair_contacts": 397,
+      "retained_stair_supports": 0,
+      "manifest_sha256": "0b6246a9ecfcd725c563cef3aa6fd9dea20e4183808417058ff297cbbb806d53"
+    },
+    "coast": {
+      "changed": 840,
+      "controls": 1,
+      "west_stair_contacts": 840,
+      "retained_stair_supports": 0,
+      "manifest_sha256": "f58cc9fed686b9ed78287a1c6d137a48810c27c6e1744923fd7b8f5c186c0ec7"
+    },
+    "replay": {
+      "episode": "lb-b12343-r12360-c0",
+      "movie": "candidates/stair-side.fm2",
+      "movie_sha256": "d567c9c2e6fe958171865b0af4e6f557820f8d8c8ce0cc287cf56e12c13d2c86",
+      "matching_full_ram_frames": [12365, 12385],
+      "trace_sha256": "13cad5a815aa46cdb1dc8c0dab2d6cc8f6ca692461991ab7a6f4377ccca4c032",
+      "validation_sha256": "2b642244ee9e8e5916a85bc29e39c1b2b729fd526f3e452e16cbdefdfea36cd7",
+      "last_clear_update": {"frame": 12374, "x": 3282.9375, "y": 192, "raw_speed": 24},
+      "side_correction": {"frame": 12375, "x": 3283.4375, "y": 192, "raw_speed": 0},
+      "retained_support_shortfall_pixels": 0.5625
+    }
   }
 }
