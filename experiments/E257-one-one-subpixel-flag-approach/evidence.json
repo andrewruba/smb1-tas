@@ -1,0 +1,388 @@
+{
+  "captures": {
+    "scout": {
+      "roots": 64,
+      "trace_sha256": "f311bac2dd199eb0744076d5008a879c1474103923a40cafbc591ff777ceb41b",
+      "inherited_endpoints": 64
+    },
+    "scout-neighbor": {
+      "roots": 64,
+      "trace_sha256": "3b9a0134e845597bcf358181ea0fbcb9275ccb5711841747ea6bf2862191390e",
+      "inherited_endpoints": 64
+    }
+  },
+  "approach_model": {
+    "inherited_matches": 128,
+    "inherited_endpoints_reproduced": 128,
+    "initial_poses": 128,
+    "terrain_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "checked_player_coordinates": 64,
+    "checked_player_x": [
+      3134,
+      3149
+    ],
+    "checked_player_y": [
+      125,
+      152
+    ],
+    "moves": 45328,
+    "layers": [
+      {
+        "frame": 1273,
+        "poses": 256,
+        "moves": 512
+      },
+      {
+        "frame": 1274,
+        "poses": 640,
+        "moves": 1536
+      },
+      {
+        "frame": 1275,
+        "poses": 1436,
+        "moves": 4096
+      },
+      {
+        "frame": 1276,
+        "poses": 3040,
+        "moves": 9840
+      },
+      {
+        "frame": 1277,
+        "poses": 5832,
+        "moves": 22000
+      },
+      {
+        "frame": 1278,
+        "poses": 10420,
+        "moves": 45328
+      }
+    ],
+    "novel_poses": 1616,
+    "by_height": {
+      "149": 404,
+      "150": 404,
+      "151": 404,
+      "152": 404
+    },
+    "by_loss_ticks": {
+      "1": 128,
+      "2": 128,
+      "3": 84,
+      "4": 128,
+      "5": 84,
+      "6": 128,
+      "7": 112,
+      "8": 128,
+      "9": 84,
+      "10": 128,
+      "11": 56,
+      "12": 128,
+      "13": 56,
+      "14": 72,
+      "15": 28,
+      "16": 72,
+      "17": 28,
+      "18": 44
+    }
+  },
+  "measurements": {
+    "Y149": {
+      "modeled": 404,
+      "overlaps": 0,
+      "selected": 404,
+      "omitted": 0,
+      "matched": 404,
+      "trace_sha256": "4891a610fa56308d82cf1b511f938299da7567766bc3fa0f8da8c2bc779a0285"
+    },
+    "Y150": {
+      "modeled": 404,
+      "overlaps": 0,
+      "selected": 404,
+      "omitted": 0,
+      "matched": 404,
+      "trace_sha256": "b4b1ae47213825c3c7fb8d60a3d14e9e217c2703329dafef7a5a2285ad418cc2"
+    },
+    "Y151": {
+      "modeled": 404,
+      "overlaps": 0,
+      "selected": 404,
+      "omitted": 0,
+      "matched": 404,
+      "trace_sha256": "dcbb09148e647484638c4d84cca775fc554221caed014bc581b0c92982e6a392"
+    },
+    "Y152": {
+      "modeled": 404,
+      "overlaps": 0,
+      "selected": 404,
+      "omitted": 0,
+      "matched": 404,
+      "trace_sha256": "6810295aebbad0ab38b21763babb0c2f69f9f61c836d7651a1a4e3eedbb1770b"
+    }
+  },
+  "checks": {
+    "early-floor": 11,
+    "best-contact": 10
+  },
+  "advances": 9404676,
+  "contact_groups": {
+    "Y149": {
+      "starts": 404,
+      "advances": 2081716,
+      "complete": true,
+      "contacts": 11,
+      "rightward": 0,
+      "best": {
+        "frame": 1288,
+        "y": 164,
+        "x": 3161.3125,
+        "fraction_ticks": 5,
+        "moving": 2,
+        "running": 40,
+        "cached_speed": 0,
+        "projected_castle_x": 3265.625,
+        "root": {
+          "batch": "approach-y149",
+          "episode": "shift-006",
+          "sha256": "e3477cc7ac775dc8a47980f7f2e491c7fe49dfade63262e6fc331815692c1ea9",
+          "source": "d-15",
+          "steering": [
+            0,
+            0,
+            2,
+            0,
+            0,
+            1
+          ],
+          "x": 3148.6875,
+          "y": 149,
+          "raw_speed": 40,
+          "cache": 40,
+          "force": 4,
+          "facing": 2,
+          "moving": 1,
+          "y_fraction": 200,
+          "y_speed": 4,
+          "collision": 255
+        },
+        "pads": [
+          2,
+          0,
+          1,
+          1,
+          2,
+          1,
+          1,
+          130,
+          1,
+          1
+        ],
+        "projected_timer_start": 1817
+      }
+    },
+    "Y150": {
+      "starts": 404,
+      "advances": 2076326,
+      "complete": true,
+      "contacts": 11,
+      "rightward": 0,
+      "best": {
+        "frame": 1288,
+        "y": 164,
+        "x": 3161.3125,
+        "fraction_ticks": 5,
+        "moving": 2,
+        "running": 40,
+        "cached_speed": 0,
+        "projected_castle_x": 3265.625,
+        "root": {
+          "batch": "approach-y150",
+          "episode": "shift-006",
+          "sha256": "f4c5b4694e064b9851ea7794c96b410bac22c44a751d49cca3d587effcc201e0",
+          "source": "c-03",
+          "steering": [
+            0,
+            0,
+            2,
+            0,
+            0,
+            1
+          ],
+          "x": 3148.6875,
+          "y": 150,
+          "raw_speed": 40,
+          "cache": 40,
+          "force": 0,
+          "facing": 2,
+          "moving": 1,
+          "y_fraction": 216,
+          "y_speed": 4,
+          "collision": 255
+        },
+        "pads": [
+          2,
+          0,
+          1,
+          1,
+          2,
+          1,
+          1,
+          130,
+          1,
+          1
+        ],
+        "projected_timer_start": 1817
+      }
+    },
+    "Y151": {
+      "starts": 404,
+      "advances": 2076326,
+      "complete": true,
+      "contacts": 11,
+      "rightward": 0,
+      "best": {
+        "frame": 1288,
+        "y": 164,
+        "x": 3161.3125,
+        "fraction_ticks": 5,
+        "moving": 2,
+        "running": 40,
+        "cached_speed": 0,
+        "projected_castle_x": 3265.625,
+        "root": {
+          "batch": "approach-y151",
+          "episode": "shift-006",
+          "sha256": "9e40b70ef5aadc541eaeb935fc5db24e1c2b8ac908217c54bc07d185eba7add6",
+          "source": "a-23",
+          "steering": [
+            0,
+            0,
+            2,
+            0,
+            0,
+            1
+          ],
+          "x": 3148.6875,
+          "y": 151,
+          "raw_speed": 40,
+          "cache": 40,
+          "force": 0,
+          "facing": 2,
+          "moving": 1,
+          "y_fraction": 48,
+          "y_speed": 4,
+          "collision": 255
+        },
+        "pads": [
+          2,
+          0,
+          1,
+          1,
+          2,
+          1,
+          1,
+          130,
+          1,
+          1
+        ],
+        "projected_timer_start": 1817
+      }
+    },
+    "Y152": {
+      "starts": 404,
+      "advances": 3170308,
+      "complete": true,
+      "contacts": 0,
+      "rightward": 0,
+      "best": null
+    }
+  },
+  "timings": [
+    {
+      "id": "contact-01",
+      "root": {
+        "batch": "approach-y149",
+        "episode": "shift-006",
+        "sha256": "e3477cc7ac775dc8a47980f7f2e491c7fe49dfade63262e6fc331815692c1ea9",
+        "source": "d-15",
+        "steering": [
+          0,
+          0,
+          2,
+          0,
+          0,
+          1
+        ],
+        "x": 3148.6875,
+        "y": 149,
+        "raw_speed": 40,
+        "cache": 40,
+        "force": 4,
+        "facing": 2,
+        "moving": 1,
+        "y_fraction": 200,
+        "y_speed": 4,
+        "collision": 255
+      },
+      "timing": {
+        "flag": 1288,
+        "castle": 1414,
+        "timer-write": 1817,
+        "one-two": 2486
+      },
+      "castle_x_1413": 3265.625,
+      "contact_inputs": [
+        2,
+        0,
+        1,
+        1,
+        2,
+        1,
+        1,
+        130,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "contact-02",
+      "root": {
+        "batch": "approach-y152",
+        "episode": "shift-001",
+        "sha256": "da978907ac4cb299d09c1cc0ca9c6d61964f21b8eedc967c6a0cc6b5aeff5508",
+        "source": "b-22",
+        "steering": [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "x": 3149.0,
+        "y": 152,
+        "raw_speed": 40,
+        "cache": 40,
+        "force": 4,
+        "facing": 2,
+        "moving": 1,
+        "y_fraction": 192,
+        "y_speed": 4,
+        "collision": 255
+      },
+      "timing": {
+        "flag": 1344,
+        "castle": 1446,
+        "timer-write": 1849,
+        "one-two": 2507
+      },
+      "castle_x_1413": 3218.1875,
+      "contact_inputs": []
+    }
+  ],
+  "pinned": {
+    "movie_sha256": "c430c5907f2fbeb12c65f305bfa1701bc8b5a3ac56eac01f5e4fcff9e379c0f9",
+    "trace_sha256": "6ed07c86eb78d527838c8cdbd45f7920ba293f1d8eecf190b0c863a484e16c8a",
+    "matched_full_ram_samples": 17
+  }
+}

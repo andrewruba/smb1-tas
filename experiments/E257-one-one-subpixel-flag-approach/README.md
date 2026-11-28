@@ -46,3 +46,43 @@ power-on in pinned NTSC/original-PPU FCEUX. A verified earlier 1-2
 start earns a retimed full replay and comparison with the calibrated
 displayed finish. Keep bulk artifacts in ignored
 `local/experiments/E257/`.
+
+## Verified result
+
+The two capture batches reproduced all 128 archived endpoints byte for
+byte. The six-update movement comparison checked 64 positions against
+the loaded terrain and found 1,616 distinct approaches in 45,328 moves.
+Their positions were 1–18 sixteenths west of the E256 arrival at
+X3149.0625. All 1,616 poses matched native replay. Each height supplied
+404 new poses, with zero archived overlaps or omissions under the replay cap.
+
+| Arrival height | Modeled contact advances | Direct grab classes |
+| ---: | ---: | ---: |
+| 149 | 2,081,716 | 11 |
+| 150 | 2,076,326 | 11 |
+| 151 | 2,076,326 | 11 |
+| 152 | 3,170,308 | 0 |
+
+All four groups completed. The best grab in each of the first three
+groups was on 1288 at X3161.3125/Y164. All direct classes retained
+leftward movement direction.
+Two distinct histories went through the native timing comparison. The
+[direct-grab witness](candidates/leading-contact.fm2) started the castle
+task on 1414 and wrote the timer on 1817, one frame earlier than E256
+and tied with R000. Its X3265.625 on 1413 was 1.375 pixels short of the
+X3267 probe. E235's rightward grab remains a quarter pixel short.
+Playable 1-2 started on 2486. The Y152 comparison used an ordinary flag
+grab and started playable 1-2 on 2507. Pinned original-start FCEUX
+replayed the direct-grab witness through 2520 and matched all 17
+full-RAM native samples. Full-run timing was outside the replay
+horizon because the split tied.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+for stage in capture screen scout model timing verify; do
+  python3 -B experiments/E257-one-one-subpixel-flag-approach/subpixels.py "$stage"
+done
+python3 -B experiments/E257-one-one-subpixel-flag-approach/subpixels.py report \
+  | diff -u experiments/E257-one-one-subpixel-flag-approach/evidence.json -
+```
