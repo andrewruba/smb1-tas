@@ -162,6 +162,7 @@ R000 is the published reference. Later entries are locally verified project best
 | [E143: Drop west of the isolated 8-2 ledge](experiments/E143-eight-two-west-ledge-drop/README.md) | no_gain | R000 | 864 pre-Paratroopa histories produce 228 west-gap drops without a lower ledge landing. Pinned FCEUX verifies X3234.9375/Y192 at raw speed 6, followed by the west-side stop. |
 | [E144: Follow the last 8-2 Koopa into the west gap](experiments/E144-eight-two-falling-koopa-gap/README.md) | no_gain | R000 | 674 controller histories produce a pinned second Koopa stomp at Y111 and a deep fall whose contact bit remains set until separation. Neither route supplies a deep bounce, ledge support, or timing gain. |
 | [E145: Carry a corner correction into the 4-2 roof fall](experiments/E145-four-two-roof-corner-contact/README.md) | no_gain | R000 | 7.63 million modeled roof-corner advances and 24 matched native replays. The contact branches lose position. Pinned FCEUX confirms the clean landing that remains 13/16 pixel short under the relaxed return. |
+| [E146: Search the real jump and landing order at the 4-2 warp entrance](experiments/E146-four-two-warp-opening-jumps/README.md) | active | R000 | Search controller inputs with the actual short-jump landing order before the first warp-room gap to find a usable running lead on 7268. |
 
 See [the workflow](docs/WORKFLOW.md) for experiment setup, promotion, and commit conventions.
 Regenerate with `python3 scripts/update_progress.py`; verify with `python3 scripts/update_progress.py --check`.
