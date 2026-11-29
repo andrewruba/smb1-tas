@@ -51,26 +51,28 @@ def archived(folder, movie):
     return {int(row["frame"]): bytes.fromhex(row["ram_hex"]) for row in rows(trace)}
 
 
-def setup(name):
-    first, movie, folder, checksum = CASES[name]
+def setup_case(case):
+    first, movie, folder, checksum = case
     assert digest(movie) == checksum
     anchor = archived(folder, movie)
     anchor = {frame: anchor[frame] for frame in range(first, LAST + 1)}
     assert all(len(ram) == 2048 for ram in anchor.values())
     _, lines, indexes, inputs = read_movie(movie)
     assert all(row[0] == 0 for row in inputs[first:LAST])
-    assert [frame for frame in range(first + 1, LAST + 1) if inputs[frame - 1][1] not in ACTIONS] == [6835]
+    assert all(not (row[1] & (8 | 4)) for row in inputs[first:LAST])
     assert anchor[first][0x57] == 40 and anchor[first][0xCE] == 176
     return first, anchor, lines, indexes, inputs
 
 
-def search(name):
-    first, anchor, _, _, inputs = setup(name)
+def setup(name):
+    return setup_case(CASES[name])
+
+
+def run_case(folder, first, anchor, inputs):
     rom = ROOT / TOOLCHAIN["baseline"]["local_rom_path"]
     runner = ROOT / TOOLCHAIN["nesl"]["executable_path"]
     assert digest(rom) == TOOLCHAIN["baseline"]["rom_file_sha256"]
     assert digest(runner) == "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71"
-    folder = OUT / name
     folder.mkdir(parents=True)
     job = dict(rom=str(rom), out=str(folder), branch=first, last=LAST, width=WIDTH,
                expansion_limit=(LAST - first) * WIDTH * len(ACTIONS), actions=ACTIONS,
@@ -80,6 +82,11 @@ def search(name):
     with (folder / "runner.log").open("w") as log:
         subprocess.run([str(runner), str(WORKER)], cwd=ROOT, stdout=log, stderr=subprocess.STDOUT,
                        env=dict(os.environ, SMB1_CLIP_JOB=str(config)), check=True, timeout=420)
+
+
+def search(name):
+    first, anchor, _, _, inputs = setup(name)
+    run_case(OUT / name, first, anchor, inputs)
 
 
 def pose(row):
@@ -94,9 +101,7 @@ def qualifies(state):
     return state["x"] >= 564.125 and state["speed"] == 40 and state["separation"] >= 132
 
 
-def inspect(name):
-    first, anchor, _, _, _ = setup(name)
-    folder = OUT / name
+def inspect_case(folder, movie_hash, first, anchor):
     expanded, restored = map(int, (folder / "complete.txt").read_text().split())
     layers = rows(folder / "layers.csv")
     assert restored == LAST - first and expanded <= restored * WIDTH * len(ACTIONS)
@@ -120,7 +125,7 @@ def inspect(name):
     key = lambda item: (item[0]["x"], item[0]["speed"], item[0]["separation"], -item[0]["rank"])
     strongest = dict(overall=max(actual, key=key), hold=max(hold, key=key, default=None),
                      floor=max(ground, key=key, default=None), shelf=max(upper, key=key, default=None))
-    result = dict(movie_sha256=CASES[name][3], root_sha256=sha256(anchor[first]).hexdigest(),
+    result = dict(movie_sha256=movie_hash, root_sha256=sha256(anchor[first]).hexdigest(),
                   restored_updates=restored, pinned_control_frames=len(anchor), expansions=expanded,
                   finalists=len(actual), full_speed_with_separation=len(hold),
                   qualified=sum(qualifies(state) for state, _ in actual),
@@ -130,8 +135,12 @@ def inspect(name):
     return result, strongest
 
 
-def export(name, label, row):
-    first, _, lines, indexes, _ = setup(name)
+def inspect(name):
+    first, anchor, _, _, _ = setup(name)
+    return inspect_case(OUT / name, CASES[name][3], first, anchor)
+
+
+def candidate_bytes(first, lines, indexes, row):
     masks = bytes.fromhex(row["masks_hex"])
     assert len(masks) == int(row["frame"]) - first and all(mask in ACTIONS for mask in masks)
     edits = [dict(frame=frame, length=1, buttons="".join(button if mask & (128 >> index) else "."
@@ -144,6 +153,12 @@ def export(name, label, row):
     for prior, current in zip(lines[lo:hi], changed[lo:hi], strict=True):
         a, b = prior.split(b"|"), current.split(b"|")
         assert a[:2] == b[:2] and a[3:] == b[3:]
+    return data
+
+
+def export(name, label, row):
+    first, _, lines, indexes, _ = setup(name)
+    data = candidate_bytes(first, lines, indexes, row)
     path = OUT / f"{name}-{label}.fm2"
     if path.exists():
         assert path.read_bytes() == data
