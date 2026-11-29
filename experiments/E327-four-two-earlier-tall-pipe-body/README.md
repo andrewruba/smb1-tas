@@ -128,3 +128,29 @@ an X1336.625 projection on 7152 even after respecting current raw
 speed. Up to three such roots earn the 39-case planned continuation.
 Pin the strongest early body and, when distinct, the best new route
 past the plant from power-on in FCEUX.
+
+### Verified grounded result
+
+The grounded batch completes **396** histories in 28,173 native
+advances. Sixty-six pass the plant and remain in normal control
+through 7132. The fastest clears the plant on 7126 at
+X1267.9375/Y80, raw 25 and 125 camera pixels. It reaches X1278.25,
+raw 30 on 7132, with the same 125 pixels. Even instant running cap
+for the remaining 20 updates gives at most X1328.25 on 7152,
+8.375 pixels short of the ordinary pace gate. The widest live
+release reaches X1274.5 and 130 camera pixels on 7132. None
+qualifies for a source continuation.
+
+Original-start FCEUX confirms the [7100 body foothold](candidates/early-body.fm2)
+and the [fastest plant clearance](candidates/under-plant.fm2).
+All 78 overlapping full-RAM observations match native playback.
+The earlier body support and rightward ground clearance are verified
+local progress. The source and next playable timing remain unmeasured
+for these movies. [Compact evidence](evidence.json)
+
+```sh
+python3 -B experiments/E327-four-two-earlier-tall-pipe-body/tall.py scout
+python3 -B experiments/E327-four-two-earlier-tall-pipe-body/tall.py pin
+python3 -B experiments/E327-four-two-earlier-tall-pipe-body/tall.py report \
+  | diff -u experiments/E327-four-two-earlier-tall-pipe-body/evidence.json -
+```

@@ -21,7 +21,7 @@ carry.OUT = OUT
 MOVIE = ROOT / "experiments/E326-four-two-early-near-pipe-rebound/candidates/earlier-ledge.fm2"
 PARENT_SHA = "e091d95f3a1f901aa9aedf1c96b8346ee1977656f43cca385c4797822516ac0e"
 LEDGE, BODY, EXIT, PACE = 7079, 7102, 7130, 7152
-RB, LB, B = carry.RIGHT, carry.BRAKE, carry.NEUTRAL
+RB, LB, B, BOTH = carry.RIGHT, carry.BRAKE, carry.NEUTRAL, carry.BOTH
 
 
 def body_schedules():
@@ -134,9 +134,65 @@ def release(body, play):
         p = r[2]
         distinct.setdefault((p["frame"], p["x"], p["y"], p["speed"], p["force"], p["camera"]), r)
     leaders.sort(key=lambda r: (r[2]["separation"] < 132, -r[2]["x"], -r[2]["separation"], r[1]))
+    under_plant = "root-1-below-10-0"
+    failed = data.get(under_plant)
+    witness = None if failed is None else carry.keep_movie(
+        receipt, under_plant, {"plant_contact": carry.pose(7127, failed[7127]), "last_safe": carry.pose(7126, failed[7126])}
+    )
     return dict(histories=receipt["trials"], advances=receipt["advances"], trace_sha256=receipt["trace_sha256"],
                 live=len(leaders), qualified=[carry.keep_movie(*r) for r in list(distinct.values())[:3]],
-                distinct_qualified=len(distinct), best=next((carry.keep_movie(*r) for r in leaders), None))
+                distinct_qualified=len(distinct), best=next((carry.keep_movie(*r) for r in leaders), None),
+                early_under_plant=witness)
+
+
+def ground_schedules(root):
+    branch = root["frame"]
+    for wait, run, both in product(range(11), (8, 10, 11, 12, 13, 14), (2, 4, 6)):
+        phase = branch+wait+run+1
+        changes = [(branch+1, branch+wait, B), (phase, phase+both-1, BOTH)]
+        yield f"ground-{wait}-{run}-{both}", carry.route(branch, 7132, changes=changes)
+
+
+def grounds(body, play):
+    pool = [p for p in body["selected"] if p["x"] >= 1246]
+    if not pool:
+        return dict(histories=0, qualified=[], best=None)
+    job, origins = from_ledge(pool, ground_schedules, 7132)
+    data, receipt = carry.batch("ground-001", MOVIE, job, play)
+    assert receipt["trials"] <= 396 and receipt["advances"] <= 30_000
+    checked, leaders, exits, ready = [], [], [], {}
+    for name, rows in data.items():
+        if name == "baseline":
+            continue
+        root = origins[name]
+        assert all(root[k] == v for k, v in carry.pose(root["frame"], rows[root["frame"]]).items())
+        samples = [carry.pose(f, b) for f, b in rows.items() if f > root["frame"] and carry.live(b)]
+        first_clear = next((p for p in samples if p["x"] >= 1267), None)
+        if first_clear:
+            checked.append((name, first_clear))
+        if not samples:
+            continue
+        safe = samples[-1]
+        leaders.append((name, {"last_live": safe, "first_clear": first_clear}))
+        if safe["frame"] != 7132:
+            continue
+        exits.append((name, safe))
+        for p in samples:
+            if p["state"] != 0 or p["x"] < 1267 or p["separation"] < 132 or p["destination"] != [47, 0]:
+                continue
+            if projected(p) >= 1336.625:
+                ready.setdefault((p["frame"], p["x"], p["camera"], p["speed"], p["force"]), (name, p))
+    choices = sorted(ready.values(), key=lambda r: (-r[1]["speed"], -r[1]["timer"], -projected(r[1]), r[0]))
+    leaders.sort(key=lambda r: (r[1]["last_live"]["frame"] < 7132, r[1]["last_live"]["separation"] < 132,
+                                -r[1]["last_live"]["x"], -r[1]["last_live"]["frame"], r[0]))
+    first = min(checked, key=lambda r: (r[1]["frame"], -r[1]["x"], r[0]), default=None)
+    widest = max(exits, key=lambda r: (r[1]["separation"], r[1]["x"]), default=None)
+    return dict(histories=receipt["trials"], advances=receipt["advances"], trace_sha256=receipt["trace_sha256"],
+                live_at_7132=len(exits), clears_plant=len(checked), qualified_count=len(choices),
+                qualified=[carry.keep_movie(receipt, name, p) for name, p in choices[:3]],
+                first_clear=carry.keep_movie(receipt, *first) if first else None,
+                widest=carry.keep_movie(receipt, *widest) if widest else None,
+                best=carry.keep_movie(receipt, *leaders[0]) if leaders else None)
 
 
 def carry_schedules(root):
@@ -171,3 +227,51 @@ def continue_route(released, play):
     return dict(histories=receipt["trials"], advances=receipt["advances"], trace_sha256=receipt["trace_sha256"],
                 best=next((carry.keep_movie(*r) for r in leaders), None),
                 ready=sum(p["ready"] for _, _, p in leaders))
+
+
+def pin(witness, name, play):
+    if witness is None:
+        return None
+    source = ROOT / witness["path"]
+    assert carry.digest(source) == witness["sha256"]
+    source_rows = {f: b for label, f, b in carry.observed(source.parents[1]) if label == source.stem}
+    target = HERE / "candidates" / f"{name}.fm2"
+    folder = OUT / f"fceux-{name}-001"
+    if play:
+        target.parent.mkdir(exist_ok=True)
+        if not target.exists():
+            target.write_bytes(source.read_bytes())
+        if not folder.exists():
+            worker = ROOT / "experiments/E105-eight-four-nearer-fish/verify.py"
+            env = os.environ | {"QT_QPA_PLATFORM": "minimal", "SDL_VIDEODRIVER": "dummy"}
+            subprocess.run([sys.executable, "-B", str(worker), "--movie", str(target), "--out", str(folder),
+                            "--start", str(min(source_rows)), "--end", str(max(source_rows))], cwd=ROOT, env=env,
+                           check=True, stdout=sys.stderr)
+    assert carry.digest(target) == witness["sha256"]
+    rows, trace_sha256 = carry.pin_samples(target, folder)
+    assert rows == source_rows
+    return dict(movie=target.name, sha256=witness["sha256"], trace_sha256=trace_sha256, matched=len(rows))
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("stage", choices=("scout", "pin", "report"))
+    stage = parser.parse_args().stage
+    body = bodies(stage == "scout")
+    released = release(body, stage == "scout")
+    ground = grounds(body, stage == "scout")
+    candidates = {"qualified": (ground["qualified"] + released["qualified"])[:3]}
+    tail = continue_route(candidates, stage == "scout")
+    pinned = {}
+    if stage != "scout" and body["selected"]:
+        pinned["body"] = pin(body["selected"][0], "early-body", stage == "pin")
+        witness = ground.get("best") if ground.get("live_at_7132") else released["early_under_plant"]
+        if tail["ready"]:
+            witness = tail["best"]
+        pinned["release"] = pin(witness, "under-plant", stage == "pin")
+    print(json.dumps(dict(body=body, release=released, ground=ground, carry=tail, pinned=pinned),
+                     indent=2, sort_keys=True))
+
+
+if __name__ == "__main__":
+    main()
