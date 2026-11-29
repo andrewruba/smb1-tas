@@ -57,3 +57,50 @@ ordinary movement relaxation, screen it within two million modeled
 steps. Independently play the strongest changed history from power-on.
 A qualifying pace earns a separate earlier source and split trial.
 Bulk traces remain under ignored local/experiments/E286.
+
+## Verified results
+
+Pinned FCEUX ran **1,235 changed inputs per start**. All four unchanged
+controls match the pinned original-start observations across all 45
+comparison updates. Both selected changed movies replay from power-on
+and match all 17 sampled states across all 2,048 RAM bytes.
+
+Giving the wider route Right+B on the shelf landing at 6814 preserves
+raw speed 24 and changes its horizontal force from 48 to 208. It
+reaches **X563.0 on 6843 with 133 camera pixels of separation**, a
+**7/16-pixel** improvement over the wider parent with the same separation.
+The [selected wider clip](candidates/wider-shelf-force.fm2) preserves this
+pose. The best changed remake scenario reaches its parent's X563.5 and
+132 separation, still **5/8 pixel** short of the X564.125 pace gate.
+The wider route remains 1.125 pixels short.
+
+The arithmetic comparison tests 14 distinct open shelf states that
+pass the generous acceleration and camera screens and completes
+565,886 modeled advances. It ties the best measured X563.5. The
+comparison gives the sampled supports arbitrary ground and air
+movement, with terrain displacement outside its scope. No changed
+history qualifies for the earlier pipe or a split timing trial.
+
+## Where the saved scroll goes
+
+The pinned E260 early remake still has destination 47/0 at camera
+X1217 on 7161 because the preceding parser task is 7, which skips
+the enemy data dispatch for empty slots. The following update
+starts at task 6, advances the camera to X1218, and changes to 66/8.
+The observed saved scroll stays +1 from 7160 through 7208. The
+camera gains one pixel per update through the end of the descent.
+The side timer, scroll lock and pending platform scroll are zero
+throughout that comparison. VerticalPipeEntry calls ScrollHandler
+without processing ordinary controller movement. This confirms why
+the current route needs a camera hold before pipe travel starts.
+
+```sh
+for start in remake wide; do
+  python3 -B experiments/E286-four-two-airborne-clip-recovery/recover.py "$start" check
+  python3 -B experiments/E286-four-two-airborne-clip-recovery/recover.py "$start" run
+done
+python3 -B experiments/E286-four-two-airborne-clip-recovery/recover.py remake direct a01-rise-rrb
+python3 -B experiments/E286-four-two-airborne-clip-recovery/recover.py wide direct a01-6813-rr
+python3 -B experiments/E286-four-two-airborne-clip-recovery/recover.py all report \
+  | diff -u experiments/E286-four-two-airborne-clip-recovery/evidence.json -
+```
