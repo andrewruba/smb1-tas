@@ -1,0 +1,336 @@
+{
+  "pins": {
+    "external/smb1-disassembly/src/prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "external/smb1-disassembly/src/levels/enemies.asm": "6757f4541c62467555302e26135faad42ef2ecc4ae6a267b29ad20c52615efe2",
+    "local/experiments/E025/fresh-r000-001/trace.csv": "558082d7de5a2e64159893bd3df96615c9a5f66593e85c964a45489f894a919c",
+    "local/experiments/E025/fresh-r000-001/columns.csv": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "experiments/E268-eight-three-no-firework-return/evidence.json": "7451584fce4674086f07b2d987b19c7f9bc778bb5e4859217e97314212726fa6"
+  },
+  "start": 13122,
+  "last_conditional_grab": 14658,
+  "timer_deadline": 14929,
+  "inventory": [
+    {
+      "id": 14,
+      "x": 480,
+      "encoded_y": 176,
+      "offset": 0
+    },
+    {
+      "id": 5,
+      "x": 1008,
+      "encoded_y": 176,
+      "offset": 4
+    },
+    {
+      "id": 5,
+      "x": 1040,
+      "encoded_y": 112,
+      "offset": 6
+    },
+    {
+      "id": 14,
+      "x": 1488,
+      "encoded_y": 176,
+      "offset": 8
+    },
+    {
+      "id": 5,
+      "x": 1872,
+      "encoded_y": 112,
+      "offset": 12
+    },
+    {
+      "id": 5,
+      "x": 1904,
+      "encoded_y": 176,
+      "offset": 14
+    },
+    {
+      "id": 0,
+      "x": 2192,
+      "encoded_y": 176,
+      "offset": 16
+    },
+    {
+      "id": 5,
+      "x": 2336,
+      "encoded_y": 176,
+      "offset": 18
+    },
+    {
+      "id": 5,
+      "x": 2544,
+      "encoded_y": 176,
+      "offset": 20
+    },
+    {
+      "id": 5,
+      "x": 2832,
+      "encoded_y": 176,
+      "offset": 24
+    },
+    {
+      "id": 5,
+      "x": 2960,
+      "encoded_y": 176,
+      "offset": 26
+    }
+  ],
+  "archive": {
+    "13925": {
+      "player": {
+        "x": 2005.5625,
+        "y": 55,
+        "raw_x": 40,
+        "y_speed": 3,
+        "force": 96,
+        "facing": 1,
+        "state": 1,
+        "camera": 1893
+      },
+      "slot": 1,
+      "actor": {
+        "id": 0,
+        "active": 1,
+        "x": 2192,
+        "y": 184,
+        "state": 0
+      }
+    },
+    "13984": {
+      "player": {
+        "x": 2153.0625,
+        "y": 174,
+        "raw_x": 40,
+        "y_speed": -4,
+        "force": 96,
+        "facing": 1,
+        "state": 1,
+        "camera": 2041
+      },
+      "slot": 1,
+      "actor": {
+        "id": 0,
+        "active": 1,
+        "x": 2163,
+        "y": 184,
+        "state": 4
+      }
+    },
+    "14000": {
+      "player": {
+        "x": 2193.0625,
+        "y": 176,
+        "raw_x": 40,
+        "y_speed": 0,
+        "force": 96,
+        "facing": 1,
+        "state": 0,
+        "camera": 2081
+      },
+      "slot": 1,
+      "actor": {
+        "id": 0,
+        "active": 1,
+        "x": 2163,
+        "y": 184,
+        "state": 4
+      }
+    },
+    "14062": {
+      "player": {
+        "x": 2347.9375,
+        "y": 160,
+        "raw_x": 40,
+        "y_speed": -3,
+        "force": 92,
+        "facing": 2,
+        "state": 1,
+        "camera": 2235
+      },
+      "slot": 1,
+      "actor": {
+        "id": 0,
+        "active": 1,
+        "x": 2163,
+        "y": 184,
+        "state": 4
+      }
+    },
+    "14063": {
+      "player": {
+        "x": 2350.4375,
+        "y": 157,
+        "raw_x": 40,
+        "y_speed": -3,
+        "force": 92,
+        "facing": 2,
+        "state": 1,
+        "camera": 2238
+      },
+      "slot": 1,
+      "actor": {
+        "id": 0,
+        "active": 0,
+        "x": 2163,
+        "y": 184,
+        "state": 0
+      }
+    },
+    "14103": {
+      "player": {
+        "x": 2450.4375,
+        "y": 176,
+        "raw_x": 40,
+        "y_speed": 0,
+        "force": 132,
+        "facing": 1,
+        "state": 0,
+        "camera": 2338
+      },
+      "slot": 0,
+      "actor": {
+        "id": 13,
+        "active": 1,
+        "x": 2696,
+        "y": 160,
+        "state": 0
+      }
+    },
+    "14231": {
+      "player": {
+        "x": 2770.4375,
+        "y": 52,
+        "raw_x": 40,
+        "y_speed": 3,
+        "force": 8,
+        "facing": 2,
+        "state": 1,
+        "camera": 2658
+      },
+      "slot": 2,
+      "actor": {
+        "id": 5,
+        "active": 1,
+        "x": 2960,
+        "y": 184,
+        "state": 0
+      }
+    },
+    "14300": {
+      "player": {
+        "x": 2942.9375,
+        "y": 148,
+        "raw_x": 40,
+        "y_speed": -1,
+        "force": 244,
+        "facing": 1,
+        "state": 1,
+        "camera": 2830
+      },
+      "slot": 2,
+      "actor": {
+        "id": 5,
+        "active": 1,
+        "x": 2975,
+        "y": 184,
+        "state": 0
+      }
+    },
+    "14310": {
+      "player": {
+        "x": 2967.9375,
+        "y": 165,
+        "raw_x": 40,
+        "y_speed": -3,
+        "force": 244,
+        "facing": 1,
+        "state": 1,
+        "camera": 2855
+      },
+      "slot": 2,
+      "actor": {
+        "id": 5,
+        "active": 1,
+        "x": 2973,
+        "y": 182,
+        "state": 32
+      }
+    },
+    "14340": {
+      "player": {
+        "x": 3042.9375,
+        "y": 146,
+        "raw_x": 40,
+        "y_speed": 2,
+        "force": 36,
+        "facing": 2,
+        "state": 1,
+        "camera": 2930
+      },
+      "slot": 2,
+      "actor": {
+        "id": 0,
+        "active": 0,
+        "x": 2973,
+        "y": 0,
+        "state": 0
+      }
+    }
+  },
+  "geometry": {
+    "earlier_gap": [
+      2048,
+      2079
+    ],
+    "flat_floor": [
+      2080,
+      2687
+    ],
+    "pipe": [
+      2688,
+      2719
+    ],
+    "final_gap": [
+      3152,
+      3327
+    ],
+    "shaft": [
+      3414,
+      3417
+    ]
+  },
+  "relaxed_bounds": {
+    "theoretical_birth": {
+      "koopa": 13894,
+      "hammer_bro": 14201
+    },
+    "hammer_bro": {
+      "max_x_at_deadline": 3075.4375,
+      "max_mario_overlap_x": 3084.9375,
+      "max_ordinary_rise_updates": 26,
+      "max_x_at_end_of_rise": 3149.9375
+    },
+    "floor_shell": {
+      "greatest_integer_x_before_pipe_reversal": 2674,
+      "greatest_mario_overlap_x": 2685.9375,
+      "max_x_at_end_of_rise": 2773.4375
+    },
+    "west_walking": {
+      "first_gap": 14134,
+      "latest_possible_initial_mario_x": 2082.9375,
+      "relaxed_mario_x_at_deadline": 3393.0,
+      "earliest_shaft": 14667
+    },
+    "west_shell": {
+      "earliest_relaxed_kick": 13968,
+      "earliest_relaxed_gap": 13995,
+      "falling_updates_to_y194": 10,
+      "earliest_west_pipe_probe_age": 15,
+      "max_uninterrupted_east_overlap_updates": 23,
+      "hypothetical_east_shell_only_updates_to_x3395": 441
+    }
+  },
+  "new_emulator_runs": 0
+}

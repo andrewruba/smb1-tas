@@ -65,14 +65,15 @@ def schedules(name, base):
     first = HOPS[name][0]
     stock = tuple(base[first:LAST])
     schedules = {}
+    downs = {"d": D, "rbd": RBD}
     if name == "long":
-        for hold, down in product(range(7, 21), (D, RBD)):
-            schedules[f"h{hold}-{down[0]}"] = (first + 1, hold, False, down)
+        for hold, down in product(range(7, 21), downs):
+            schedules[f"h{hold}-{down}"] = (first + 1, hold, False, downs[down])
     else:
-        for launch, hold, brake, down in product(range(16174, 16178), (1, 3, 6), (False, True), (D, RBD)):
+        for launch, hold, brake, down in product(range(16174, 16178), (1, 3, 6), (False, True), downs):
             if brake and launch == first + 1:
                 continue
-            schedules[f"j{launch}-h{hold}-b{int(brake)}-{down[0]}"] = (launch, hold, brake, down)
+            schedules[f"j{launch}-h{hold}-b{int(brake)}-{down}"] = (launch, hold, brake, downs[down])
     histories = {}
     for label, (launch, hold, brake, down) in schedules.items():
         masks = []
@@ -174,45 +175,56 @@ def inspect(name, archive, archive_sha):
         assert prior["state"] == 0 and prior["y"] in (64, 96)
         cache = prior["cache"]
         profile = PROFILES[0 if cache >= 25 else 1 if cache >= 16 else 2]
-        heads = 0
+        first_head = None
         for frame, expected, head in vertical_arc(prior["y"], launch, hold, profile):
             p = positions[frame]
             assert (p["y"], p["vy"], p["force"], p["fraction"]) == expected, (name, trial, frame, p, expected)
             counts["validated_vertical"] += 1
-            heads += head
-        counts["ceiling_contacts"] += bool(heads)
+            if head and first_head is None:
+                first_head = p
+        counts["ceiling_contacts"] += first_head is not None
         entries = [p["frame"] for p in positions.values() if p["engine"] == 3]
         counts["early_latches"] += bool(entries and entries[0] <= DEADLINE)
         pose = positions[DEADLINE]
         leaders.append(dict(trial=trial, launch=prior, deadline=pose, first_latch=entries[0] if entries else None,
-                            ceiling_contact=bool(heads)))
+                            first_ceiling_contact=first_head))
     assert counts["changed"] == len(plans)
     leaders.sort(key=lambda item: (item["deadline"]["vy"] < 0, abs(64 - item["deadline"]["y"]),
                                    -item["deadline"]["x"], item["trial"]))
     selected = leaders[0]["trial"]
+    ceiling = min((p for p in leaders if p["first_ceiling_contact"]),
+                  key=lambda p: (p["first_ceiling_contact"]["frame"], p["trial"]), default=None)
     result = dict(counters=receipt["counters"], counts=dict(counts), native_trace_sha256=digest(trace),
                   archive_trace_sha256=archive_sha, leaders=leaders[:2], vertical_bound=screen(name),
+                  earliest_ceiling_witness=ceiling,
                   selected_sha256=digest(native / "candidates" / f"{selected}.fm2"))
     return result
 
 
 def report():
     results = {name: inspect(name, *references(name)) for name in HOPS}
-    saved = OUT / "fceux-selected-001"
-    if (saved / "validation.json").exists():
-        native = OUT / "long"
-        trial = results["long"]["leaders"][0]["trial"]
+    long = results["long"]
+    native = OUT / "long"
+    first = HOPS["long"][0]
+    pinned = {}
+    for label, trial in (("selected", long["leaders"][0]["trial"]),
+                         ("ceiling", long["earliest_ceiling_witness"]["trial"])):
+        saved = OUT / f"fceux-{label}-001"
+        if not (saved / "validation.json").exists():
+            continue
         validation = read_json(saved / "validation.json")
-        trace, first = saved / "trace.csv", HOPS["long"][0]
+        trace = saved / "trace.csv"
         runtime = read_json(ROOT / "toolchain.json")
         assert validation["status"] == "complete" and validation["trace_sha256"] == digest(trace)
-        assert validation["hashes"]["movie"] == results["long"]["selected_sha256"]
+        assert validation["hashes"]["movie"] == digest(native / "candidates" / f"{trial}.fm2")
         assert validation["hashes"]["emulator"] == runtime["fceux"]["binary_sha256"]
         assert validation["hashes"]["rom"] == runtime["baseline"]["rom_file_sha256"]
         compared = {int(row["frame"]): bytes.fromhex(row["ram_hex"]) for row in wall.rows(native / "trace.csv")
                     if row["episode_id"] == trial}
         assert compared == trace_samples(trace, first, LAST)
-        results["long"]["pinned"] = dict(trial=trial, matched_ram_frames=len(compared), trace_sha256=digest(trace))
+        pinned[label] = dict(trial=trial, matched_ram_frames=len(compared), trace_sha256=digest(trace),
+                             movie_sha256=validation["hashes"]["movie"])
+    long["pinned"] = pinned
     return dict(source_sha256=digest(ROOT / "external/smb1-disassembly/src/prg.asm"), arms=results)
 
 

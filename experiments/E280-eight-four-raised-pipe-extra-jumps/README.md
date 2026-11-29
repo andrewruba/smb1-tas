@@ -54,3 +54,49 @@ fraction and ceiling treatment against the native vertical traces
 before using it to rule on landing height. The calculation leaves new
 earlier supports and enemy or other vertical position changes open.
 Keep bulk evidence in `local/experiments/E280/`.
+
+## Verified result
+
+All 28 long first jumps and 42 second jumps completed with matching
+direct and restored controls. The vertical calculation matches 908
+native observations through 16183. No changed input reaches both the
+Y64–68 band and a nonnegative vertical speed by the deadline.
+
+Ten long-hold inputs contact the ceiling. The [first-head-contact
+movie](candidates/first-ceiling-contact.fm2) holds A for 17 updates.
+On 16181 the ceiling changes Mario's upward motion to downward speed
+1 at Y29. He is at X2435.4375/Y32 on 16183 with effective Down. The
+[closest descending movie](candidates/seven-update-hold.fm2) releases
+A sooner and reaches X2435.4375/Y57 with Down, seven pixels above
+the pipe band. It first latches on 16185. Both selected original-start
+replays match every RAM byte on 24 updates each. The earliest actual
+ceiling contact is too late to bring Mario back to pipe height.
+
+The closest second jump leaves the early pipe support on 16174 and
+reaches X2434.5/Y40 on 16183. Granting all three jump profiles and
+every hold at each later launch, 165 vertical trajectories still
+reach at most Y40 while descending by the deadline. The bound applies
+to fresh jumps from the measured timing and height. An earlier footing
+or a separate source of vertical displacement requires its own check.
+
+The two initial launch commands stopped at preflight because generated
+IDs for Down-only schedules contained a dot. Shortening those labels
+left the controller inputs and the evaluation horizon unchanged.
+[Compact evidence](evidence.json) records the checked trajectories,
+original-start replay hashes and outcome counts.
+
+```sh
+for arm in long second; do
+  python3 -B experiments/E280-eight-four-raised-pipe-extra-jumps/jumps.py run "$arm"
+done
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 -B experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E280-eight-four-raised-pipe-extra-jumps/candidates/seven-update-hold.fm2 \
+  --out local/experiments/E280/fceux-selected-001 --start 16163 --end 16186
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 -B experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E280-eight-four-raised-pipe-extra-jumps/candidates/first-ceiling-contact.fm2 \
+  --out local/experiments/E280/fceux-ceiling-001 --start 16163 --end 16186
+python3 -B experiments/E280-eight-four-raised-pipe-extra-jumps/jumps.py report \
+  | diff -u experiments/E280-eight-four-raised-pipe-extra-jumps/evidence.json -
+```
