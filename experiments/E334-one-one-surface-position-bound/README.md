@@ -99,6 +99,25 @@ pipe departure while retaining that source-checked motion and bound.
 
 ## Results
 
-The comparison is defined and awaiting execution. Keep bulk traces and
-generated movies under `local/experiments/E334/` and record measured
-attempts in [results.csv](results.csv).
+The model reproduced all 114 saved control updates. It completed
+3,678,284 input advances, with a peak of 55,907 distinct poses on frame
+1055. Four viable poses remained on 1077. Every continuation of those
+poses fell below the travel bound on 1078. The comparison finished
+within both resource caps and stayed inside the checked terrain.
+
+Within this movement model and the measured frame-1048 start, no
+controller input reaches X2669.125 on 1086. The measured E090 endpoint
+at X2669.0625 therefore remains the maximum at the game's 1/16-pixel
+resolution. This resolves the gap left by E216 for this departure.
+The surface-carry phase had no qualifying input. No new emulator
+playback, playable split or full-run timing was measured.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+python3 -B experiments/E334-one-one-surface-position-bound/departure.py check
+python3 -B experiments/E334-one-one-surface-position-bound/departure.py model \
+  | diff -u experiments/E334-one-one-surface-position-bound/evidence.json -
+```
+
+The original model output stays under `local/experiments/E334/`.

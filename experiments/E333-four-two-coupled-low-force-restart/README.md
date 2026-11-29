@@ -63,3 +63,52 @@ FCEUX. Preserve simultaneous directional masks. A pace-qualified
 state merits a separately defined source-pipe and split continuation.
 
 Keep bulk model and replay evidence in `local/experiments/E333/`.
+
+## Verified result
+
+The model matches 52 inherited movement, collision and camera
+updates through the first shelf landing in the three pinned
+controls. The coupled comparison completes 1,745,348 movement
+advances, with 49,301 states in the widest layer. It finds 126,250
+distinct shelf states. Ten pass the relaxed pace and camera cuts.
+The exact ordinary movement continuation for those ten gives at
+most X563.5 at 6843 with the required camera gap.
+
+The native experiment uses 21,798 advances, including the three
+original-start controls and their restoration checks. All 423
+compared movement updates in the 24 changed movies match the
+model through upper support. Pinned FCEUX matches all 48 native
+full-RAM samples for each of the two retained routes.
+
+| Route | First upper support | X on 6843 | Integer camera gap |
+| --- | --- | ---: | ---: |
+| E311 control | 6814, X496 | 563.5 | 132 |
+| [Best pace](candidates/best-pace.fm2) | 6813, X494.625 | **564.125** | 129 |
+| [Closer camera](candidates/closer-camera.fm2) | 6813, X493.8125 | **563.625** | 131 |
+| Best changed run with 132 pixels | 6814, X496 | 563.5 | 132 |
+
+Both pinned changes use Right+A without B on 6797 and Right alone
+on 6798–6800. The best pace comes from the moving E294 floor. Two
+capped coasts on 6812–6813 leave force 24 for the 6814 release.
+The full recovery improves E294 by 1/8 pixel on 6843. Its camera already
+moves on 6811. The closer-camera route starts at raw zero on the
+E318 floor, keeps the correction on 6797, and starts accelerating
+on 6798. Its hold expires just after X492.3125 on 6812. At camera
+X361 the route needs X493 by then to keep 132 pixels once scrolling
+resumes, putting the missing integer gap 11/16 pixel away at that
+point. The strongest joint timing and camera state still needs more
+pace or another hold before the source pipe. No trial qualifies for
+the 7160 source-pipe continuation.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+mkdir -p local/experiments/E333
+python3 -B experiments/E333-four-two-coupled-low-force-restart/restart.py model \
+  > local/experiments/E333/model.json
+python3 -B experiments/E333-four-two-coupled-low-force-restart/restart.py native
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 -B experiments/E333-four-two-coupled-low-force-restart/restart.py pin
+python3 -B experiments/E333-four-two-coupled-low-force-restart/restart.py report \
+  | diff -u experiments/E333-four-two-coupled-low-force-restart/evidence.json -
+```

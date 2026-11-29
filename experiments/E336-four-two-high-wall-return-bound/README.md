@@ -71,3 +71,30 @@ the camera, before any prior east-wall touch.
 The result applies to a first high approach to the east wall. The
 roof's west edge and reversals that stay in the shaft west of the
 wall-probe range are separate routes.
+
+## Result
+
+The loaded columns in the pinned warp room agree with the terrain
+archive. The room's 0x61 roof is at metatile Y64 across X768–959.
+The shaft east of it is clear through Y207. The X992 wall extends
+from the top collision rows to the floor, and the nearest pipe top
+is Y160. All E122 slots are inactive from warp lock through 7710.
+
+The earliest possible X979 is on **7635**. The preceding cap bound
+is X977.0625 on 7634. Grant X978 and raw speed zero on 7635, even
+though the high approach does not get the ordinary wall correction
+there. In the first eight subsequent updates the generous position
+floor is X958 and the Y ceiling is 47. All leftward probes are in
+open shaft columns there, apart from east-wall samples that cannot
+push Mario west of X978. Grant two raw speed units of acceleration
+each update to the cap, then keep every full westward step through
+7710. The 75 updates cover at most 163.75 pixels, reaching only
+**X814.25**, **1.3125 pixels east** of the mouth limit X812.9375.
+No new game replay qualifies from that high wall approach.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+python3 -B experiments/E336-four-two-high-wall-return-bound/return_bound.py \
+  | diff -u experiments/E336-four-two-high-wall-return-bound/evidence.json -
+```
