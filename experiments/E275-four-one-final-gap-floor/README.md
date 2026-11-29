@@ -76,3 +76,31 @@ Y192–196 landing opportunity separately, since delaying within that
 band cannot keep an unsupported pose east of X3060. This is a source
 bound on the two ordinary descents at the far lip. New jumps or a
 different vertical-speed source remain outside it.
+
+## Verified result
+
+The [terminal-drop near miss](candidates/terminal-near-miss.fm2) reaches
+X3058.9375/Y195 on 5213, 1.0625 pixels west of the right-foot check.
+Original-start pinned FCEUX agrees with all 2,048 RAM bytes on all 62
+recorded updates. The strongest native step-off return reaches
+X3057.8125/Y196 on 5278, 2.1875 pixels west of the same check. Across
+all 1,248 changed histories, none establishes Y192 ground or qualifies
+for a flag continuation.
+
+The [position bound](position-bound.json) matches 2,097 pairs of
+adjacent native samples and checks all 256 step-off fractions and four
+terminal fall phases. The maximum number of invalid-foot updates is
+four for the step off and three at terminal speed. With the stated
+eastward allowances, the inside-side check at X3070 remains at least
+1.5625 pixels away for the step off and 3.0625 pixels away at terminal
+speed. If the first lower landing window is missed, a later support
+can reach at most X3062.4375. The comparison leaves jumps and other
+sources of vertical movement open. [Compact replay evidence](evidence.json)
+retains the matched frames and hashes.
+
+```sh
+python3 -B experiments/E275-four-one-final-gap-floor/gap.py report \
+  | diff -u experiments/E275-four-one-final-gap-floor/evidence.json -
+python3 -B experiments/E275-four-one-final-gap-floor/bound.py \
+  | diff -u experiments/E275-four-one-final-gap-floor/position-bound.json -
+```

@@ -1,1 +1,4 @@
 attempt_id,recorded_at,baseline_record,candidate_path,search_commit,parameters,local_frames_saved,next_section_frames_saved,full_run_frames_saved,finish_event,verification,notes
+terminal-near-miss,2026-11-28,R000,candidates/terminal-near-miss.fm2,a194d39,Terminal drop with 15 Left+B updates and three coast updates,,,,,Pinned original-start FCEUX 2.8.0,Frame 5213 X3058.9375/Y195 misses the lower right-foot probe by 1.0625 pixels.
+step-off-return,2026-11-28,R000,,a194d39,West lip departure and retimed running return,,,,,Native replay,Frame 5278 X3057.8125/Y196 misses the lower right-foot probe by 2.1875 pixels.
+far-lip-position-bound,2026-11-28,R000,,8b438fa,Ordinary step-off and terminal fall phase comparison,,,,,Source bound checked against native traces,Relaxed first lower landing falls at least 1.5625 pixels short of the inside side probe on step off and 3.0625 pixels short at terminal speed.

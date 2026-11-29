@@ -1,0 +1,181 @@
+{
+  "anchors": {
+    "movie_sha256": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+    "columns_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "original_trace_sha256": "a57a4de9180de4685d006811b6ae574e342d5af58f3cc345f82fb26f5156107f",
+    "roots": [
+      {
+        "frame": 5184,
+        "x": 3005.5625,
+        "y": 93,
+        "high": 1,
+        "state": 1,
+        "vx": 40,
+        "cache": 40,
+        "force": 236,
+        "vy": 0,
+        "y_force": 64,
+        "y_fraction": 168,
+        "engine": 8,
+        "facing": 1,
+        "moving": 1,
+        "side": 255,
+        "camera": 2893
+      },
+      {
+        "frame": 5209,
+        "x": 3068.0625,
+        "y": 176,
+        "high": 1,
+        "state": 0,
+        "vx": 40,
+        "cache": 40,
+        "force": 236,
+        "vy": 0,
+        "y_force": 0,
+        "y_fraction": 104,
+        "engine": 8,
+        "facing": 1,
+        "moving": 1,
+        "side": 255,
+        "camera": 2956
+      }
+    ]
+  },
+  "departures": {
+    "left": {
+      "frame": 5263,
+      "x": 3059.9375,
+      "y": 176,
+      "high": 1,
+      "state": 2,
+      "vx": -32,
+      "cache": 32,
+      "force": 24,
+      "vy": 0,
+      "y_force": 0,
+      "y_fraction": 104,
+      "engine": 8,
+      "facing": 2,
+      "moving": 2,
+      "side": 255,
+      "camera": 2985
+    },
+    "both-run": {
+      "frame": 5244,
+      "x": 3058.625,
+      "y": 176,
+      "high": 1,
+      "state": 2,
+      "vx": -23,
+      "cache": 23,
+      "force": 0,
+      "vy": 0,
+      "y_force": 0,
+      "y_fraction": 104,
+      "engine": 8,
+      "facing": 2,
+      "moving": 2,
+      "side": 255,
+      "camera": 2966
+    },
+    "both": {
+      "frame": 5244,
+      "x": 3058.625,
+      "y": 176,
+      "high": 1,
+      "state": 2,
+      "vx": -23,
+      "cache": 23,
+      "force": 0,
+      "vy": 0,
+      "y_force": 0,
+      "y_fraction": 104,
+      "engine": 8,
+      "facing": 2,
+      "moving": 2,
+      "side": 255,
+      "camera": 2966
+    },
+    "coast": {
+      "frame": 5265,
+      "x": 3059.5,
+      "y": 176,
+      "high": 1,
+      "state": 2,
+      "vx": -33,
+      "cache": 33,
+      "force": 52,
+      "vy": 0,
+      "y_force": 0,
+      "y_fraction": 104,
+      "engine": 8,
+      "facing": 2,
+      "moving": 2,
+      "side": 255,
+      "camera": 2987
+    }
+  },
+  "results": {
+    "drop": {
+      "observations": {
+        "changed": 960
+      },
+      "best": null,
+      "closest_low_band": {
+        "id": "b5193-h15-n3",
+        "frame": 5213,
+        "x": 3058.9375,
+        "y": 195,
+        "high": 1,
+        "state": 1,
+        "vx": 1,
+        "cache": 1,
+        "force": 128,
+        "vy": 4,
+        "y_force": 0,
+        "y_fraction": 104,
+        "engine": 8,
+        "facing": 1,
+        "moving": 1,
+        "side": 255,
+        "camera": 2948
+      },
+      "trace_sha256": "592d0e1e60f7d87a466f93701a3f0af322fcb9ec49933d6e53081f61f5048c27"
+    },
+    "return": {
+      "observations": {
+        "changed": 288
+      },
+      "best": null,
+      "closest_low_band": {
+        "id": "left-r5259-n4",
+        "frame": 5278,
+        "x": 3057.8125,
+        "y": 196,
+        "high": 1,
+        "state": 2,
+        "vx": 1,
+        "cache": 1,
+        "force": 164,
+        "vy": 4,
+        "y_force": 0,
+        "y_fraction": 40,
+        "engine": 8,
+        "facing": 1,
+        "moving": 1,
+        "side": 255,
+        "camera": 2985
+      },
+      "trace_sha256": "3f82af17c8fa014c8f02e9e64687f64e1bd2e1a08a230bc484bfbe9295c80565"
+    }
+  },
+  "verification": {
+    "drop": {
+      "movie_sha256": "a99da87a5df31f42b2203aed58cccbda4d87a3ad87f24513ee1d08f4f0b9f804",
+      "trace_sha256": "46551b4c41a8781a9e483814e87179954f31e9ffe656b3a4a5c00d71fb697324",
+      "matched_frames": 62,
+      "trial": "b5193-h15-n3"
+    }
+  }
+}

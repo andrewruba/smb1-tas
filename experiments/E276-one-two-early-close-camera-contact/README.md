@@ -37,3 +37,58 @@ FCEUX if it produces a meaningfully different contact or camera state.
 Only the intended World 4 entry and playable split count as time
 progress. Keep commands, controller 2 and the complete original start.
 Keep bulk observations under ignored `local/experiments/E276/`.
+
+## Native result
+
+The beam completes 63,008 controller advances and 9,600 finalist-tail
+updates. The original prefix matches all 2,048 archived RAM bytes on
+3571. The unchanged native replay matches the pinned E227 observations
+for all 92 sampled frames, including the root. Restoring the native
+root and playing the original controller rows again reproduces all 91
+post-branch updates. The original path stays protected at every layer.
+
+The earliest changed positive ground state ties the inherited landing
+on 3585 at X2686.375/Y64, raw +2, camera X2563 and wall timer 15. There
+are 160 live finalists at 3662, of which 143 are grounded at Y64 and
+raw speed 40. Their narrowest integer separation is 125.
+
+| Frame-3662 route | Mario X | Camera X | Integer separation | Height |
+| --- | ---: | ---: | ---: | ---: |
+| Inherited E227 | 2834.1875 | 2704 | 130 | 65, falling |
+| Closest changed camera | 2801.75 | 2676 | 125 | 64, grounded |
+| Fastest changed separation 127 | 2817.8125 | 2690 | 127 | 64, grounded |
+| Pinned E191 comparison | 2808.9375 | 2684 | 124 | 64, grounded |
+
+The closest changed camera narrows the E227 gap by five integer
+pixels and remains 7.1875 pixels behind E191 with one more pixel of
+separation. A separate changed route reaches farther east at separation
+127, which places Mario beyond the middle-pipe support if the same
+separation holds at camera X2816. No row passes the roof gate for a
+World 4 pipe continuation.
+
+The [selected width-125 movie](candidates/closest-camera-roof.fm2)
+matches the archived 2 KiB root in original-start FCEUX. The replay
+confirms the positive landing on 3585, then camera resumption on 3600
+at X2689.25/Y64, camera X2564 and raw +5. It matches every native
+endpoint field recorded on 3662, including X2801.75, camera X2676,
+Y64 and raw speed 40. The camera stays narrower than E227's inherited
+route. The change does not reach the earlier E191 roof target, so no
+pipe or run timing continuation qualified. [Compact evidence](evidence.json)
+
+## Reproduce
+
+Run from the repository root with the archived E227 pinned trace and
+fresh ignored E276 output paths. The observer adds the archive checks
+and diagnostic rows to the unchanged E099 controller ranking.
+
+```sh
+python3 -B experiments/E276-one-two-early-close-camera-contact/beam.py check
+python3 -B experiments/E276-one-two-early-close-camera-contact/beam.py run
+python3 -B experiments/E276-one-two-early-close-camera-contact/beam.py export
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 -B experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie local/experiments/E276/selected.fm2 \
+  --out local/experiments/E276/fceux-selected-001 --start 3571 --end 3662
+python3 -B experiments/E276-one-two-early-close-camera-contact/beam.py report \
+  | diff -u experiments/E276-one-two-early-close-camera-contact/evidence.json -
+```

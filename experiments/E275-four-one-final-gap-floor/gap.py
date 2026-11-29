@@ -158,7 +158,7 @@ def departures(baseline):
 def summarize(name, baseline):
     counts = Counter()
     best = None
-    deepest = None
+    near = None
     for episode, samples in observed(name, baseline):
         counts["changed"] += 1
         grounded = []
@@ -168,8 +168,8 @@ def summarize(name, baseline):
             possible_bounce |= row["vy"] < 0 and frame > ARM[name][0]
             if row["engine"] != 8 or row["high"] != 1 or not 3055 <= row["x"] < 3150:
                 continue
-            if deepest is None or row["y"] > deepest["y"] or row["y"] == deepest["y"] and row["x"] > deepest["x"]:
-                deepest = dict(id=episode, **row)
+            if 192 <= row["y"] <= 196 and (near is None or (row["x"], -row["frame"]) > (near["x"], -near["frame"])):
+                near = dict(id=episode, **row)
             if row["state"] == 0 and row["y"] == 192:
                 grounded.append(row)
         if grounded:
@@ -182,7 +182,7 @@ def summarize(name, baseline):
             if best is None or (lead["x"], -lead["frame"], lead["cache"]) > (best["x"], -best["frame"], best["cache"]):
                 best = dict(id=episode, **lead, first_lower=grounded[0], lower_frames=len(grounded),
                             observed_descent=not possible_bounce)
-    return dict(observations=dict(counts), best=best, deepest=deepest, trace_sha256=digest(OUT / name / "trace.csv"))
+    return dict(observations=dict(counts), best=best, closest_low_band=near, trace_sha256=digest(OUT / name / "trace.csv"))
 
 
 def verification(name, trial, run_it):
@@ -219,8 +219,8 @@ def main():
     elif args.action == "report":
         guides = departures(baseline)
         results = {name: summarize(name, baseline) for name in ("drop", "return")}
-        matched = {name: verification(name, info["best"]["id"], False)
-                   for name, info in results.items() if info["best"]}
+        matched = {name: verification(name, (info["best"] or info["closest_low_band"])["id"], False)
+                   for name, info in results.items() if (OUT / f"pinned-{name}/validation.json").exists()}
         print(json.dumps(dict(anchors=anchors, departures=guides, results=results, verification=matched), indent=2))
     elif args.name is None:
         parser.error("Select the comparison arm.")
@@ -231,7 +231,8 @@ def main():
         print(json.dumps(departures(baseline) if args.name == "retreat" else summarize(args.name, baseline), indent=2))
     else:
         info = summarize(args.name, baseline)
-        print(json.dumps(verification(args.name, info["best"]["id"], True), indent=2))
+        witness = info["best"] or info["closest_low_band"]
+        print(json.dumps(verification(args.name, witness["id"], True), indent=2))
 
 
 if __name__ == "__main__":

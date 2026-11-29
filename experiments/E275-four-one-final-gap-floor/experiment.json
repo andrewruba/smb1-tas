@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "E275",
   "title": "Reach the lower 4-1 floor directly at the last gap",
-  "status": "active",
+  "status": "no_gain",
   "baseline_record": "R000",
   "created_at": "2026-11-28",
-  "summary": "Defined terminal-drop and slow step-off return tests at the last 4-1 gap. Target the Y192 floor and X3070 interior probe used by the verified underfloor flag ending.",
+  "summary": "Across 1,248 changed inputs, pinned FCEUX verifies the terminal drop 1.0625 pixels short of the lower foot probe. The checked ordinary step-off bound is at least 1.5625 pixels short of the interior side probe. No lower footing or flag continuation qualifies.",
   "record_ids": []
 }
