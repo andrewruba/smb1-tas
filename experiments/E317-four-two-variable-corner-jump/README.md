@@ -68,3 +68,51 @@ carry gate is X564.125 with at least 132 integer camera pixels and
 raw speed 40 on 6843. A qualifying carry earns real source-pipe
 and split timing. Keep generated trials and unselected evidence
 under ignored `local/experiments/E317/`.
+
+## Result
+
+The movement recurrence matches 128 saved ground updates. The dry
+gravity calculation matches all 34 vertical samples in E311 and E309.
+The 6773 eleven-A control reproduces all 62,212 E314 first-foot states
+and its X473.6875 limit. Of the 72 distinct vertical profiles, only
+five pass the relaxed comparison. The five exact searches complete
+**24,748,848** advances, with at most 311,381 states in one layer.
+
+All six native continuations reproduce the modeled first foot and
+post-correction position. Positions in the second column are before
+the one-pixel correction.
+
+| Takeoff and hold | First foot | Best carry on 6843 |
+| --- | --- | --- |
+| 6773, eight A updates | 6787, X469.0625/Y125, camera 357 | X466.5, 109 camera pixels |
+| 6774, eight A updates | 6788, X469.125/Y125, camera 357 | X466.8125, 109 camera pixels |
+| 6774, eleven A updates | 6790, X473.875/Y118, camera 361 | X561.1875, 132 camera pixels |
+
+The [early-foot movie](candidates/corner-1-fixed.fm2) reaches the
+shallow side two updates earlier. Its tested restart falls back
+to the lower floor. The [late-foot movie](candidates/corner-3-relative.fm2)
+gains 3/16 pixel before the correction and keeps the same camera,
+one update later. The shifted restart carries the full 3/16-pixel
+lead over the equivalently shifted E311 movie, leaving it **2.9375
+pixels short** of the earlier source-pipe threshold on the actual
+6843 checkpoint. The faster restart lands on the shelf on 6814
+instead of 6815 and reaches X561.8125 with 130 camera pixels.
+It first lands at X494.3125 with raw speed 24. Even gaining two
+raw speed units per update from that shelf, the ordinary running
+bound is X563.3125 on 6843, 13/16 pixel short before accounting
+for camera separation.
+
+Pinned FCEUX from power-on confirms the early and late witnesses.
+Each matches all 75 full-RAM samples from the native replay. The
+result covers the stated uninterrupted arcs and fixed restart
+policies. The first FCEUX launch timed out before collecting samples.
+The identical movie completed in a fresh runtime directory. The
+startup log is retained locally. [Compact evidence](evidence.json)
+
+```sh
+for stage in check screen replay pin; do
+  python3 -B experiments/E317-four-two-variable-corner-jump/jump.py "$stage"
+done
+python3 -B experiments/E317-four-two-variable-corner-jump/jump.py report \
+  | diff -u experiments/E317-four-two-variable-corner-jump/evidence.json -
+```
