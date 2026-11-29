@@ -177,6 +177,8 @@ def timing_result(job):
     path = folder / "milestones.csv"
     assert receipt["status"] == "complete" and receipt["config"] == job
     assert receipt["outputs_sha256"][path.name] == e290.sha(path)
+    trace = folder / "trace.csv"
+    assert receipt["outputs_sha256"][trace.name] == e290.sha(trace)
     events = {}
     for row in e290.rows(path):
         trial = row["episode_id"]
@@ -194,13 +196,26 @@ def timing_result(job):
     return retained, events, receipt
 
 
-def pinned_result(retained, comparator, events, receipt, *, replay):
-    source = OUT / "timing/candidates" / f"{retained}.fm2"
-    name = f"right-facing-{comparator.split('-')[-1]}" if retained == "approach-comparator" else retained
+def timing_probes():
+    sample_frames = (1278, 1281, 1282, 1283, 1284, 1285, 1288, 1413, 1414)
+    selected = {}
+    for row in e290.rows(OUT / "timing/trace.csv"):
+        trial, frame = row["episode_id"], int(row["frame"])
+        if trial not in ("baseline", "stock-repeat") and frame in sample_frames:
+            selected.setdefault(trial, []).append(e290.pose(frame, bytes.fromhex(row["ram_hex"])))
+    assert all([sample["frame"] for sample in group] == list(sample_frames) for group in selected.values())
+    return selected
+
+
+def pinned_result(trial, comparator, events, receipt, *, replay):
+    source = OUT / "timing/candidates" / f"{trial}.fm2"
+    fallback = trial == "approach-comparator"
+    name = (f"right-facing-{comparator.split('-')[-1]}" if fallback
+            else f"direct-grab-{trial.removeprefix('contact-')}")
     movie = HERE / "candidates" / f"{name}.fm2"
     assert e290.sha(source) == receipt["candidate_sha256"][source.name]
-    pinned = OUT / "pinned"
-    if replay:
+    pinned = OUT / ("pinned" if fallback else f"pinned-{trial}")
+    if replay and not (pinned / "validation.json").exists():
         movie.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(source, movie)
         subprocess.run([sys.executable, "-B", "experiments/E105-eight-four-nearer-fish/verify.py",
@@ -216,15 +231,22 @@ def pinned_result(retained, comparator, events, receipt, *, replay):
     assert validation["trace_sha256"] == e290.sha(path)
     frames = {int(row["frame"]): bytes.fromhex(row["ram_hex"]) for row in e290.rows(path)}
     assert list(frames) == list(range(START, scout.TIMING_END + 1))
-    samples = dict(events[retained].values())
+    samples = dict(events[trial].values())
     for row in e290.rows(OUT / "timing/trace.csv"):
-        if row["episode_id"] == retained:
+        if row["episode_id"] == trial:
             frame, ram = int(row["frame"]), bytes.fromhex(row["ram_hex"])
             assert frame not in samples or samples[frame] == ram
             samples[frame] = ram
     assert all(frames[frame] == ram for frame, ram in samples.items())
     return dict(movie=str(movie.relative_to(HERE)), sha256=e290.sha(movie), trace_sha256=e290.sha(path),
-                matched_ram_frames=len(samples), trial=retained, approach=e290.pose(CONTACT, frames[CONTACT]))
+                matched_ram_frames=len(samples), trial=trial, approach=e290.pose(CONTACT, frames[CONTACT]))
+
+
+def direct_timing_leader(events):
+    direct = {trial: milestones for trial, milestones in events.items() if trial.startswith("contact-")
+              and "direct-flag" in milestones and "one-two" in milestones}
+    return min(direct, key=lambda trial: (direct[trial]["one-two"][0], direct[trial]["castle"][0], trial),
+               default=None)
 
 
 def main():
@@ -276,11 +298,17 @@ def main():
                 print({trial: {label: data["frame"] for label, data in records.items()}
                        for trial, records in observed.items()})
             else:
-                pinned = pinned_result(retained, comparator, events, receipt, replay=stage == "verify")
+                primary = pinned_result(retained, comparator, events, receipt, replay=stage == "verify")
+                direct = direct_timing_leader(events)
+                secondary = None
+                if direct is not None and direct != retained:
+                    secondary = pinned_result(direct, comparator, events, receipt, replay=stage == "verify")
                 for arm in results["arms"].values():
                     arm["roots"] = len(arm.pop("starts"))
                 print(json.dumps(dict(pilot=observations, model=results, selected=selected, comparator=comparator,
-                                      timing=observed, pinned=pinned), indent=2))
+                                      timing=observed, timing_probes=timing_probes(),
+                                      timing_native_updates=receipt["counters"]["emulated_frames"],
+                                      pinned=primary, pinned_direct=secondary), indent=2))
 
 
 if __name__ == "__main__":

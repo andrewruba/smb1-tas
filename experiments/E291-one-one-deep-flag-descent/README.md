@@ -57,3 +57,41 @@ strongest changed route from power-on in pinned FCEUX. An earlier
 playable 1-2 earns a retimed complete replay and comparison with
 the calibrated displayed axe and ending. Keep bulk data under
 ignored local/experiments/E291.
+
+## Verified results
+
+The native preparation compares 128 histories. Each arm realizes all
+64 force phases while preserving the measured running arc through
+1276. The last two updates agree with the exact movement and contact
+model in every preparation. The original-start E290 replay matches
+six additional descent/contact updates, and the two older model
+controls match 21 updates.
+
+The 90 earlier archives and 128 preparations reduce to 172 distinct
+movement states across 22 height bands. The full contact comparison
+finishes at **10,695,624 modeled advances**, with no direct grab through
+1289. The Y152 preparations alone contribute 128 states and 2,214,920
+advances. This covers the measured roots and the ordinary movement
+and flag-base inputs in the model. It does not model the ordinary
+flag-lowering sequence beyond its first attachment.
+
+The [earlier brake](candidates/earlier-brake.fm2) reaches
+**X3155.9375/Y164 on 1281** at raw speed 36 with both sides clear.
+It clears the first right-foot overlap by 1/16 pixel. The next two
+updates produce foot corrections at Y168 and Y172. The Y176 landing
+on 1284 leaves X3157.125 and raw speed zero. The inherited continuation
+stalls short of the flag and reaches no playable 1-2 by 2520.
+
+The unchanged E290 comparison enters ordinary flag mode on 1282 at
+Y160, starts the castle task on 1447, and writes the timer on 1850.
+Playable 1-2 is **2507**, one 21-frame interval after R000. Both
+changed timing movies are verified independently from power-on in
+pinned FCEUX. No earlier split qualifies for calibrated axe timing.
+
+```sh
+for stage in check phase model timing verify; do
+  python3 -B experiments/E291-one-one-deep-flag-descent/contact.py "$stage"
+done
+python3 -B experiments/E291-one-one-deep-flag-descent/contact.py report \
+  | diff -u experiments/E291-one-one-deep-flag-descent/evidence.json -
+```

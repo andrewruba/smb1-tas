@@ -1,0 +1,259 @@
+{
+  "model": {
+    "control_checks": {
+      "older_controls": {
+        "early-floor": 11,
+        "best-contact": 10
+      },
+      "pinned_descent_updates": 6
+    },
+    "original_starts": 90,
+    "prepared_starts": 128,
+    "prepared_trace_sha256": "af7fe7e43f047f88269df738145638c075c425de40b975ec649a6ba26c6233ac",
+    "original_witness": "9154387e041a4bad54763e5ef1b32d897f8b63cac25a1656c08a4cfb262a4322",
+    "advances": 10695624,
+    "arms": {
+      "95": {
+        "complete": true,
+        "starts": 2,
+        "live": 0,
+        "advances": 0,
+        "results": []
+      },
+      "99": {
+        "complete": true,
+        "starts": 2,
+        "live": 0,
+        "advances": 0,
+        "results": []
+      },
+      "103": {
+        "complete": true,
+        "starts": 2,
+        "live": 0,
+        "advances": 0,
+        "results": []
+      },
+      "107": {
+        "complete": true,
+        "starts": 2,
+        "live": 0,
+        "advances": 0,
+        "results": []
+      },
+      "111": {
+        "complete": true,
+        "starts": 2,
+        "live": 0,
+        "advances": 0,
+        "results": []
+      },
+      "116": {
+        "complete": true,
+        "starts": 2,
+        "live": 0,
+        "advances": 0,
+        "results": []
+      },
+      "120": {
+        "complete": true,
+        "starts": 2,
+        "live": 0,
+        "advances": 0,
+        "results": []
+      },
+      "124": {
+        "complete": true,
+        "starts": 2,
+        "live": 0,
+        "advances": 0,
+        "results": []
+      },
+      "128": {
+        "complete": true,
+        "starts": 2,
+        "live": 0,
+        "advances": 0,
+        "results": []
+      },
+      "132": {
+        "complete": true,
+        "starts": 2,
+        "live": 0,
+        "advances": 0,
+        "results": []
+      },
+      "140": {
+        "complete": true,
+        "starts": 2,
+        "live": 2,
+        "advances": 976,
+        "results": []
+      },
+      "144": {
+        "complete": true,
+        "starts": 2,
+        "live": 2,
+        "advances": 976,
+        "results": []
+      },
+      "148": {
+        "complete": true,
+        "starts": 2,
+        "live": 2,
+        "advances": 368,
+        "results": []
+      },
+      "152": {
+        "complete": true,
+        "starts": 128,
+        "live": 128,
+        "advances": 2214920,
+        "results": []
+      },
+      "156": {
+        "complete": true,
+        "starts": 2,
+        "live": 2,
+        "advances": 258980,
+        "results": []
+      },
+      "159": {
+        "complete": true,
+        "starts": 2,
+        "live": 2,
+        "advances": 258980,
+        "results": []
+      },
+      "163": {
+        "complete": true,
+        "starts": 2,
+        "live": 2,
+        "advances": 351308,
+        "results": []
+      },
+      "167": {
+        "complete": true,
+        "starts": 2,
+        "live": 2,
+        "advances": 504848,
+        "results": []
+      },
+      "171": {
+        "complete": true,
+        "starts": 2,
+        "live": 2,
+        "advances": 940384,
+        "results": []
+      },
+      "174": {
+        "complete": true,
+        "starts": 2,
+        "live": 2,
+        "advances": 1877060,
+        "results": []
+      },
+      "175": {
+        "complete": true,
+        "starts": 2,
+        "live": 2,
+        "advances": 1877060,
+        "results": []
+      },
+      "176": {
+        "complete": true,
+        "starts": 4,
+        "live": 4,
+        "advances": 2409764,
+        "results": []
+      }
+    }
+  },
+  "replay": {
+    "timings": [
+      {
+        "trial": "earlier-brake",
+        "events": {
+          "floor": 1284
+        },
+        "approach_1281": {
+          "x": 3155.9375,
+          "y": 164,
+          "state": 1,
+          "speed": 36,
+          "cache": 36,
+          "facing": 1,
+          "moving": 1,
+          "force": 116,
+          "y_speed": 4,
+          "y_force": 0,
+          "y_fraction": 200,
+          "collision": 255
+        },
+        "engine_1281": 8,
+        "castle_x_1413": 3156.0
+      },
+      {
+        "trial": "inherited-y152",
+        "events": {
+          "ordinary-grab": 1282,
+          "castle": 1447,
+          "timer-write": 1850,
+          "one-two": 2507
+        },
+        "approach_1281": {
+          "x": 3156.5625,
+          "y": 160,
+          "state": 0,
+          "speed": 40,
+          "cache": 40,
+          "facing": 1,
+          "moving": 1,
+          "force": 176,
+          "y_speed": 0,
+          "y_force": 0,
+          "y_fraction": 200,
+          "collision": 255
+        },
+        "engine_1281": 8,
+        "castle_x_1413": 3217.3125
+      }
+    ],
+    "selected": "inherited-y152",
+    "pinned": {
+      "inherited-y152": {
+        "movie_sha256": "3ed7c7fbdb03509598607ec55c046d32ff7555ead3f596b0f4145a504169e784",
+        "trace_sha256": "059a014a03cf315874237c592f99f5664475105edbb645de653e766da79a18ba",
+        "matched_samples": 22
+      },
+      "earlier-brake": {
+        "movie_sha256": "c6cee4deff296954e14674087bb125790685c60378a6fb710e9fd95709e6c040",
+        "trace_sha256": "17fcb9053944e440368f26ae2811b218a69c636542aacca966579f2b825bcdcc",
+        "matched_samples": 19,
+        "foot_checks": [
+          [
+            1282,
+            "foot_check",
+            97
+          ],
+          [
+            1283,
+            "foot_check",
+            97
+          ],
+          [
+            1284,
+            "foot_check",
+            84
+          ],
+          [
+            1284,
+            "ground_land",
+            84
+          ]
+        ],
+        "hooks_sha256": "580ad6f6826dc2d84e735a257843082dda72eefa029c6e9bc03efb13df3ed9a7"
+      }
+    }
+  }
+}

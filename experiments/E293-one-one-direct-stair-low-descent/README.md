@@ -64,3 +64,46 @@ playable split earns a retimed full movie check through the E001
 calibrated displayed axe and ending. The ROM, native core and pinned
 FCEUX come from `toolchain.json`. Keep raw observations in ignored
 `local/experiments/E293/`.
+
+## Results
+
+All four takeoffs reach their expected running pose and skip the Y48
+landing. Both heights reach X3149.0625 at raw and cached speed 40 on
+1278. The f1215 jump has Y149/fraction168 and the f1216 jump has
+Y150/fraction32. The original staircase roots produce horizontal
+forces 176 and 164 respectively. All 256 steering schedules match the
+movement model across 1,536 updates. They cover X3147.75–3149.0625
+and raw speeds 34–40 at 1278, leaving 78 distinct poses per height and
+zero exact overlaps with E248's checked approaches.
+
+Both height groups finish the contact screen through 1289 after
+1,115,330 advances per height. Each has 13 direct contact classes,
+all at Y164. The best rightward grab for each is X3161.375 on 1288
+and projects the timer on 1817. The [Y149 direct grab](candidates/direct-grab-01.fm2)
+uses `coast-y149 / RRRLLL`. It reaches X3148.6875 on 1278 at raw and
+cached speed 37, still facing and moving right. Both native playback
+and pinned FCEUX from power-on reach X3266.6875 on 1413, 5/16 pixel
+short of the castle probe. The castle starts on 1414, the timer writes
+on 1817 and playable 1-2 starts on 2486. All 89 native full-RAM samples
+match the pinned replay through 2520.
+
+The unsteered [Y150 witness](candidates/right-facing-y150.fm2) uses
+`j1175-32-coast` and Right+B+A on 1216–1231. It reaches the predicted
+Y150 on 1278, lands on the flag base at Y160 on 1281 and enters
+ordinary flag lowering on 1282. The timer writes on 1850 and playable
+1-2 starts on 2507. Pinned FCEUX from power-on matches all 92 native
+full-RAM samples through 2520. The preparation supplies distinct approaches
+within the required three-check descent band. The tested continuations
+do not improve the playable split.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+for stage in check pilot approach model timing; do
+  python3 -B experiments/E293-one-one-direct-stair-low-descent/descents.py "$stage"
+done
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 -B experiments/E293-one-one-direct-stair-low-descent/descents.py verify
+python3 -B experiments/E293-one-one-direct-stair-low-descent/descents.py report \
+  | diff -u experiments/E293-one-one-direct-stair-low-descent/evidence.json -
+```
