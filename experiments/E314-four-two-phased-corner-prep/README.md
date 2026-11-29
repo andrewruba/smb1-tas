@@ -90,3 +90,42 @@ earns a separately bounded 7160 source-pipe continuation and actual
 World 8 and playable 8-1 timing. Record the furthest observed setup
 even if it misses that screen. Keep bulk data under
 `local/experiments/E314/`.
+
+## Verified result
+
+The 63 changed native histories complete in 15,602 advances. The
+restored control matches all 138 updates after the branch. The direct
+control matches the pinned E311 full RAM on all 97 sampled frames.
+Every changed history has the expected remainder and retains the
+running position, speed, camera, and terrain through its measured 6770
+start. All 64 remainders are represented. The parser replaces one old
+X448/Y192 tile between 6770 and 6772. All 64 archived E309 grounded
+comparisons have the same loaded terrain at 6772.
+
+The ground calculation matches all 128 archived preparation updates.
+The air calculation also matches all 17 updates on each of the pinned
+E311, E309 phase-three, and wider E122 controls. The remainder-4 entry
+independently reproduces E309's 174,424 advances and 4,749 contacts.
+
+Of the 4,096 combined preparations, 2,560 keep the running jump,
+leaving 838 distinct movement and camera states. The full comparison
+completes **3,336,188** advances and retains 62,212 first-foot states.
+All 55,044 next inputs from the remaining right-facing states after
+6785 stop at the side on 6786. The deepest first-foot contact still
+ties **X473.6875 at camera X361**, 1/16 pixel short of the continuation
+gate. No new corner replay or timing continuation qualifies.
+
+Fourteen modeled states reach the tied coordinate with remainders
+32–84 in steps of four. The E204 archive measures 56–84 at this same
+contact and E237 and E311 measure 40. The additional modeled variants
+are 32, 36, 44, 48 and 52. The remainder-32 example uses 18 earlier
+Right omissions for remainder 212 on 6770, then Right and Left on
+6771–6772. Its exact airborne inputs are in the [compact evidence](evidence.json).
+
+```sh
+for stage in check roots screen; do
+  python3 -B experiments/E314-four-two-phased-corner-prep/phases.py "$stage"
+done
+python3 -B experiments/E314-four-two-phased-corner-prep/phases.py report \
+  | diff -u experiments/E314-four-two-phased-corner-prep/evidence.json -
+```
