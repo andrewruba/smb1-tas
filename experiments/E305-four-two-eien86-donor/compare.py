@@ -35,6 +35,8 @@ MILESTONES = {
 }
 POSITION_KEYS = ("frame", "x_page", "x", "x_sub", "x_speed", "x_force", "y",
                  "camera_page", "camera_x", "interval")
+MOVEMENT_KEYS = ("world", "level", "mode", "task", "engine", "area_type", "area_pointer", "entrance_page",
+                 "x_page", "x", "x_sub", "x_speed", "x_force", "y", "camera_page", "camera_x", "saved_pad")
 
 
 def require(condition, message):
@@ -137,22 +139,33 @@ def summarize(directory, movie):
         "frames_observed_through": max(rows), "milestones": points,
         "source_approach": {frame: position(rows[frame]) for frame in (6843, 7100, 7152)},
         "elapsed_from_warp_control": aligned,
-    }
+    }, rows
 
 
 def report():
     prepare()
-    cases = {
+    replays = {
         "R000": summarize(ROOT / "local/experiments/E001/calibration-001/baseline-a", BASELINE),
         "E122": summarize(ROOT / "local/experiments/E122/timing-retimed-roof-001", FAST),
         "eien86": summarize(OUT / "observe-001", OUTPUT),
     }
+    cases = {label: result for label, (result, _) in replays.items()}
     for label, expected in {"R000": (6584, 7172, 7247, 7723, 7933),
                             "E122": (6584, 7161, 7236, 7711, 7933)}.items():
         actual = tuple(cases[label]["milestones"][key]["frame"] for key in MILESTONES)
         require(actual == expected, f"{label} control timing changed")
+    baseline_rows, donor_rows = replays["R000"][1], replays["eien86"][1]
+    same_prefix = sum(baseline_rows[frame] == donor_rows[frame] for frame in range(1, FIRST_CHANGE))
+    require(same_prefix == FIRST_CHANGE - 1, "Donor replay diverged in the shared R000 start")
+    baseline_warp = cases["R000"]["milestones"]["warp_room"]["frame"]
+    donor_warp = cases["eien86"]["milestones"]["warp_room"]["frame"]
+    donor_duration = cases["eien86"]["milestones"]["world_eight_pipe"]["frame"] - donor_warp
+    changed_fields = {key: sum(baseline_rows[baseline_warp + elapsed][key] != donor_rows[donor_warp + elapsed][key]
+                               for elapsed in range(donor_duration + 1)) for key in MOVEMENT_KEYS}
     print(json.dumps({"public_bk2_sha256": SOURCE_HASH, "first_changed_pad_row": FIRST_CHANGE,
-                      "movie_input_rows": INPUT_ROWS, "replays": cases}, indent=2))
+                      "movie_input_rows": INPUT_ROWS, "matching_prefix_samples": same_prefix,
+                      "aligned_warp_samples": donor_duration + 1, "warp_differences_by_field": changed_fields,
+                      "replays": cases}, indent=2))
 
 
 if __name__ == "__main__":

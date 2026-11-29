@@ -44,5 +44,28 @@ adapted inputs and traces stay under ignored `local/experiments/E305/`.
 python3 -B experiments/E305-four-two-eien86-donor/compare.py prepare
 QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy python3 -B scripts/measure_timing.py \
   --movie local/experiments/E305/eien86.fm2 --out local/experiments/E305/observe-001 --limit 7955
-python3 -B experiments/E305-four-two-eien86-donor/compare.py report
+python3 -B experiments/E305-four-two-eien86-donor/compare.py report \
+  | diff -u experiments/E305-four-two-eien86-donor/evidence.json -
 ```
+
+## Verified result
+
+Pinned FCEUX agrees with every recorded R000 field from power-on
+through the last shared pad row, 6619.
+
+| Route | Playable 4-2 | Correct source pipe | Warp room | World 8 pipe | Playable 8-1 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| R000 | 6584 | 7172 | 7247 | 7723 | 7933 |
+| eien86 | 6584 | 7169 | 7244 | 7720 | 7933 |
+| E122 | 6584 | 7161 | 7236 | 7711 | 7933 |
+
+The reported three-frame lead over R000 comes entirely from the
+underground approach to the source pipe. All 17 recorded movement
+and game-state fields match across 477 samples aligned to R000's
+warp-room start through the World 8 latch. E122 reaches the source
+pipe eight frames ahead of this route and uses one fewer update
+inside the warp room. On 7152 the donor is at X1315.5 with camera
+X1183, 20.0625 pixels behind E122. The comparison supplies no
+faster source approach or distinct roof route to transfer. The
+partial donor reaches playable 8-1 on 7933. Its scope ends on 7955.
+[Compact evidence](evidence.json) · [Result row](results.csv)
