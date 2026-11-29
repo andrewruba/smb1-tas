@@ -75,3 +75,53 @@ distinct preparation from the original start in pinned FCEUX. Allow
 one additional replay if it separates the best held-camera and
 forward-pace results. Keep bulk observations and unselected movies
 under ignored `local/experiments/E312/`.
+
+## Verified result
+
+The preparation checks match the prediction. Right+Down on 6797
+preserves force 24, clears the running-speed flag and retains rightward
+movement. The neutral comparator has the same pose but keeps flag 40.
+B and Left+B instead leave force zero and leftward movement. All five
+preparation inputs move Mario one pixel east with camera X361 and
+side timer 16. Right+Down with or without B gives the same measured
+movement. The 65 preparation schedules provide seven distinct filtered
+states, with one selected on each of 6797–6800.
+
+The two continuation batches complete 1,008 distinct schedules. The
+preparation and continuation runs total 68,220 native advances.
+Pinned FCEUX independently matches all 30 retained native full-RAM
+samples for each changed witness from power-on.
+
+| Route | X on 6843 | Integer camera separation |
+| --- | ---: | ---: |
+| E294 inherited control | 564.0 | 129 |
+| Best matched ordinary control | 559.375 | 130 |
+| [Fastest filtered route](candidates/fastest-filtered.fm2) | 551.25 | 126 |
+| [Best filtered route with 132 pixels](candidates/held-camera.fm2) | 541.75 | 132 |
+
+The fastest filtered route uses Right+Down on 6797 and holds
+Right+B+A on 6798–6800. Its held camera ends on 6812. The held-camera
+route waits with neutral through 6799, presses Right+Down on 6800,
+then uses neutral again on 6801. It jumps with B+A on 6802–6803 and
+Right+B+A on 6804. The camera remains X361 at X493.9375 on 6818,
+then advances to X363 on 6819. Its preserved separation costs
+22.375 pixels of pace at the 6843 checkpoint. No route qualifies for
+the 7160 source attempt or a timing claim.
+
+[Compact evidence](evidence.json) records the preparations, actual
+endpoints and original-start replay hashes.
+
+```sh
+python3 -B experiments/E312-four-two-filtered-ground-restart/restart.py prep
+python3 -B experiments/E312-four-two-filtered-ground-restart/restart.py launch
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy python3 -B \
+  experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E312-four-two-filtered-ground-restart/candidates/held-camera.fm2 \
+  --out local/experiments/E312/pin-1 --start 6796 --end 6843
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy python3 -B \
+  experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E312-four-two-filtered-ground-restart/candidates/fastest-filtered.fm2 \
+  --out local/experiments/E312/pin-2 --start 6796 --end 6843
+python3 -B experiments/E312-four-two-filtered-ground-restart/restart.py pins \
+  | diff -u experiments/E312-four-two-filtered-ground-restart/evidence.json -
+```
