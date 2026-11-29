@@ -67,3 +67,28 @@ bridge, correct 47/0 latch and downstream timing comparison.
 python3 -B experiments/E307-four-two-right-facing-strip/strip.py check
 python3 -B experiments/E307-four-two-right-facing-strip/strip.py screen
 ```
+
+## Result
+
+The recurrence matches all 528 native updates across the 48 eligible
+histories and 23 held updates in the pinned left-facing replay. All 44
+distinct RAM roots remain distinct in the movement model. The screen
+completes 427,761 modeled advances, including 961 updates from applying
+E224's best fixed recovery to these roots. From 6948 onward, when the
+last possible brick contact has passed, an optimistic running bound
+discards only branches that cannot tie the best held position or reach
+the camera target.
+
+The best right-facing hold is X872.25 at camera X745 on 6963 with raw
+speed 15. Its 127 integer pixels trail the required separation by five.
+Its optimistic bridge projection reaches X910.75 on 6982, 7/8 pixel
+short of the forward target. The left-facing E224 control reaches
+X876.75 on the same last held update, 4.5 pixels farther east. No
+right-facing branch qualifies for a new replay or source timing test.
+
+[Compact evidence](evidence.json) includes the best modeled input masks.
+
+```sh
+python3 -B experiments/E307-four-two-right-facing-strip/strip.py screen \
+  | diff -u experiments/E307-four-two-right-facing-strip/evidence.json -
+```
