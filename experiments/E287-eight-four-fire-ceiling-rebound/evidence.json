@@ -1,0 +1,351 @@
+{
+  "new_emulator_trials": 0,
+  "donors": {
+    "3665M": {
+      "trace_sha256": "570d39a3545a5ede6edc5d3b18bfdf99490b7c8e8ecc741871b292599db420ae",
+      "movie_sha256": "1b8b0a78dacddab461fcbb6f50441f69e0a68d716018124026d36992cc4ee380",
+      "calibrated_updates": 28,
+      "room_start": 65208,
+      "stock_wall": {
+        "frame": 65454,
+        "x": 2419.1875,
+        "y": 96,
+        "state": 0,
+        "vy": 0,
+        "y_force": 0,
+        "y_fraction": 128,
+        "raw": 0,
+        "x_force": 252,
+        "cache": 36,
+        "sides": 2
+      },
+      "stock_a_hold": 2,
+      "stock_ceiling": [],
+      "stock_pipe_support": 65465,
+      "stock_deadline": {
+        "frame": 65474,
+        "x": 2436.0625,
+        "y": 64,
+        "state": 0,
+        "vy": 0,
+        "y_force": 0,
+        "y_fraction": 56,
+        "raw": 28,
+        "x_force": 52,
+        "cache": 28,
+        "sides": 3
+      },
+      "stock_deadline_pad": 65,
+      "stock_latch": 65475,
+      "stock_fish": 65645,
+      "approach_starts": 121,
+      "approach_transitions": 2424,
+      "jump_transitions": 1251964,
+      "previous_update_cap_x": 2418.1875,
+      "exact_root_attempts": [
+        {
+          "hold": 11,
+          "transitions": 3552,
+          "airborne_down_states": 204,
+          "landed_states": 203,
+          "mouth_states": 0,
+          "best": {
+            "frame": 65474,
+            "x": 2435.4375,
+            "y": 64,
+            "state": 0,
+            "vy": 0,
+            "y_force": 0,
+            "y_fraction": 112,
+            "raw": 24,
+            "x_force": 100,
+            "cache": 24,
+            "sides": 3,
+            "pre_foot_y": 66
+          },
+          "approach_pads": "",
+          "jump_pads": "80 80 81 81 81 81 81 81 81 81 81 01 01 01 01 01 01 01 01 45"
+        },
+        {
+          "hold": 12,
+          "transitions": 3552,
+          "airborne_down_states": 204,
+          "landed_states": 203,
+          "mouth_states": 0,
+          "best": {
+            "frame": 65474,
+            "x": 2435.4375,
+            "y": 64,
+            "state": 0,
+            "vy": 0,
+            "y_force": 0,
+            "y_fraction": 64,
+            "raw": 24,
+            "x_force": 100,
+            "cache": 24,
+            "sides": 3,
+            "pre_foot_y": 64
+          },
+          "approach_pads": "",
+          "jump_pads": "80 80 81 81 81 81 81 81 81 81 81 81 01 01 01 01 01 01 01 45"
+        }
+      ],
+      "approach_scan": {
+        "7": {
+          "modeled_updates": 89426,
+          "airborne_down_states": 4280,
+          "landed_states": 0,
+          "best_x": 2435.4375,
+          "pre_foot_y": 57,
+          "mouth_states": 0
+        },
+        "8": {
+          "modeled_updates": 89426,
+          "airborne_down_states": 4280,
+          "landed_states": 0,
+          "best_x": 2435.4375,
+          "pre_foot_y": 52,
+          "mouth_states": 0
+        },
+        "9": {
+          "modeled_updates": 89426,
+          "airborne_down_states": 4280,
+          "landed_states": 0,
+          "best_x": 2435.4375,
+          "pre_foot_y": 58,
+          "mouth_states": 0
+        },
+        "10": {
+          "modeled_updates": 89426,
+          "airborne_down_states": 4280,
+          "landed_states": 0,
+          "best_x": 2435.4375,
+          "pre_foot_y": 61,
+          "mouth_states": 0
+        },
+        "11": {
+          "modeled_updates": 89426,
+          "airborne_down_states": 4280,
+          "landed_states": 4076,
+          "best_x": 2435.4375,
+          "pre_foot_y": 66,
+          "mouth_states": 0
+        },
+        "12": {
+          "modeled_updates": 89426,
+          "airborne_down_states": 4280,
+          "landed_states": 4076,
+          "best_x": 2435.4375,
+          "pre_foot_y": 64,
+          "mouth_states": 0
+        },
+        "13, 14, 15, 16, 17, 18, 19, 20": {
+          "modeled_updates": 89426,
+          "airborne_down_states": 4280,
+          "landed_states": 0,
+          "best_x": 2435.4375,
+          "pre_foot_y": 62,
+          "mouth_states": 0
+        }
+      },
+      "hypothetical_one_update_earlier": {
+        "pose": {
+          "frame": 65474,
+          "x": 2436.9375,
+          "y": 64,
+          "state": 0,
+          "vy": 0,
+          "y_force": 0,
+          "y_fraction": 56,
+          "raw": 24,
+          "x_force": 4,
+          "cache": 24,
+          "sides": 3,
+          "pre_foot_y": 66
+        },
+        "hold": 13,
+        "jump_pads": "80 80 81 81 81 81 81 81 81 81 81 81 81 01 01 01 01 01 01 01 45"
+      }
+    },
+    "3728M": {
+      "trace_sha256": "ca229c949f6303c1c46d9c69154af2082716e7d03adf7926a2208cf4dfef9ec0",
+      "movie_sha256": "a9a3403b639cd30bd06d721ebb44449555ac64f979d95b3ce1c77642bc4ba423",
+      "calibrated_updates": 28,
+      "room_start": 65166,
+      "stock_wall": {
+        "frame": 65412,
+        "x": 2419.1875,
+        "y": 96,
+        "state": 0,
+        "vy": 0,
+        "y_force": 0,
+        "y_fraction": 16,
+        "raw": 0,
+        "x_force": 248,
+        "cache": 40,
+        "sides": 2
+      },
+      "stock_a_hold": 10,
+      "stock_ceiling": [
+        {
+          "frame": 65426,
+          "x": 2426.625,
+          "y": 42,
+          "state": 1,
+          "vy": 1,
+          "y_force": 208,
+          "y_fraction": 168,
+          "raw": 20,
+          "x_force": 160,
+          "cache": 20,
+          "sides": 3
+        }
+      ],
+      "stock_pipe_support": 65433,
+      "stock_deadline": {
+        "frame": 65432,
+        "x": 2435.4375,
+        "y": 61,
+        "state": 1,
+        "vy": 4,
+        "y_force": 0,
+        "y_fraction": 88,
+        "raw": 24,
+        "x_force": 128,
+        "cache": 24,
+        "sides": 3
+      },
+      "stock_deadline_pad": 64,
+      "stock_latch": 65433,
+      "stock_fish": 65603,
+      "approach_starts": 134,
+      "approach_transitions": 2728,
+      "jump_transitions": 1291654,
+      "previous_update_cap_x": 2418.125,
+      "exact_root_attempts": [
+        {
+          "hold": 11,
+          "transitions": 3552,
+          "airborne_down_states": 204,
+          "landed_states": 203,
+          "mouth_states": 0,
+          "best": {
+            "frame": 65432,
+            "x": 2435.4375,
+            "y": 64,
+            "state": 0,
+            "vy": 0,
+            "y_force": 0,
+            "y_fraction": 112,
+            "raw": 24,
+            "x_force": 96,
+            "cache": 24,
+            "sides": 3,
+            "pre_foot_y": 66
+          },
+          "approach_pads": "",
+          "jump_pads": "80 80 81 81 81 81 81 81 81 81 81 01 01 01 01 01 01 01 01 45"
+        },
+        {
+          "hold": 12,
+          "transitions": 3552,
+          "airborne_down_states": 204,
+          "landed_states": 203,
+          "mouth_states": 0,
+          "best": {
+            "frame": 65432,
+            "x": 2435.4375,
+            "y": 64,
+            "state": 0,
+            "vy": 0,
+            "y_force": 0,
+            "y_fraction": 64,
+            "raw": 24,
+            "x_force": 96,
+            "cache": 24,
+            "sides": 3,
+            "pre_foot_y": 64
+          },
+          "approach_pads": "",
+          "jump_pads": "80 80 81 81 81 81 81 81 81 81 81 81 01 01 01 01 01 01 01 45"
+        }
+      ],
+      "approach_scan": {
+        "7": {
+          "modeled_updates": 92261,
+          "airborne_down_states": 4375,
+          "landed_states": 0,
+          "best_x": 2435.4375,
+          "pre_foot_y": 57,
+          "mouth_states": 0
+        },
+        "8": {
+          "modeled_updates": 92261,
+          "airborne_down_states": 4375,
+          "landed_states": 0,
+          "best_x": 2435.4375,
+          "pre_foot_y": 52,
+          "mouth_states": 0
+        },
+        "9": {
+          "modeled_updates": 92261,
+          "airborne_down_states": 4375,
+          "landed_states": 0,
+          "best_x": 2435.4375,
+          "pre_foot_y": 58,
+          "mouth_states": 0
+        },
+        "10": {
+          "modeled_updates": 92261,
+          "airborne_down_states": 4375,
+          "landed_states": 0,
+          "best_x": 2435.4375,
+          "pre_foot_y": 61,
+          "mouth_states": 0
+        },
+        "11": {
+          "modeled_updates": 92261,
+          "airborne_down_states": 4375,
+          "landed_states": 4151,
+          "best_x": 2435.4375,
+          "pre_foot_y": 66,
+          "mouth_states": 0
+        },
+        "12": {
+          "modeled_updates": 92261,
+          "airborne_down_states": 4375,
+          "landed_states": 4151,
+          "best_x": 2435.4375,
+          "pre_foot_y": 64,
+          "mouth_states": 0
+        },
+        "13, 14, 15, 16, 17, 18, 19, 20": {
+          "modeled_updates": 92261,
+          "airborne_down_states": 4375,
+          "landed_states": 0,
+          "best_x": 2435.4375,
+          "pre_foot_y": 62,
+          "mouth_states": 0
+        }
+      },
+      "hypothetical_one_update_earlier": {
+        "pose": {
+          "frame": 65432,
+          "x": 2436.9375,
+          "y": 64,
+          "state": 0,
+          "vy": 0,
+          "y_force": 0,
+          "y_fraction": 56,
+          "raw": 24,
+          "x_force": 0,
+          "cache": 24,
+          "sides": 3,
+          "pre_foot_y": 66
+        },
+        "hold": 13,
+        "jump_pads": "80 80 81 81 81 81 81 81 81 81 81 81 81 01 01 01 01 01 01 01 45"
+      }
+    }
+  }
+}

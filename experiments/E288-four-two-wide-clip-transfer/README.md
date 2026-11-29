@@ -36,3 +36,36 @@ satisfy the observed earlier source constraint earns a separately
 defined controller follow-up. Run the calibrated full timing check
 on the E286 movie if it reaches playable 8-1 with the inherited
 suffix. This experiment introduces no further edits to the movies.
+
+## Verified result
+
+All three power-on replays match their archived full RAM at 6843 and
+continue through 7940. The wider candidate keeps the full 7/16-pixel
+lead over its parent through 7150 and reaches X1335.4375 on 7152,
+half a pixel ahead of that parent. It is grounded at raw speed 39
+with 133 integer pixels of camera separation on 7152. The remake
+is half a pixel farther east on that update.
+
+| Movie | X on 7160 | Source latch | Camera and saved scroll at latch | Playable 8-1 |
+| --- | ---: | ---: | --- | ---: |
+| E236 remake | 1348.0625 | 7161 | 1216, 0 | 7933 |
+| E265 wide parent | 1346.6875 | — | — | — |
+| E286 wider shelf | 1347.5625 | 7161 | 1215, +1 | — |
+
+The wider candidate reaches X1348.4375 and takes the pipe on 7161,
+one camera pixel farther west than the remake. Its stored +1
+continues through the descent. Destination 47/0 changes to 66/8
+on 7164, at camera 1218, and the wrong underground room appears
+on 7235. The wider parent's inherited Down leaves Mario short of
+the mouth. The new input therefore carries a measurable position
+advantage to an actual pipe entry. The movie earns no earlier
+source or calibrated finish timing.
+
+```sh
+python3 -B experiments/E288-four-two-wide-clip-transfer/compare.py check
+for seed in remake parent wide; do
+  python3 -B experiments/E288-four-two-wide-clip-transfer/compare.py play --seed "$seed"
+done
+python3 -B experiments/E288-four-two-wide-clip-transfer/compare.py report \
+  | diff -u experiments/E288-four-two-wide-clip-transfer/evidence.json -
+```
