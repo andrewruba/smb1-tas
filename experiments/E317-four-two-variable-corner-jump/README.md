@@ -46,18 +46,23 @@ make up the lost update before the settled carry checkpoint.
 
 First allow any forward displacement from zero to 40 sixteenths
 on each air update, with the exact projected height and terrain
-probes. This generous position screen can discard a jump profile
-only if no branch reaches the target. Run the exact movement and
-camera recurrence on surviving profiles, preserving all distinct
-poses within each shared vertical profile. The 6773 eleven-A
+probes. Trace each allowed contact backward through the same
+displacement allowance to keep positions that can still reach
+it. Run the exact movement and camera recurrence on surviving
+profiles, preserving every distinct pose that can complete that
+relaxed contact. The unpruned 6773 eleven-A
 control must reproduce E314's pinned parent and contact result.
-Use at most 24 million exact advances and 500,000 retained states
-across all profiles in a layer. Report any incomplete coverage if
-a limit is hit.
+Evaluate the remaining profiles in sequence, keeping at most
+500,000 states in a single active layer and using at most 34 million
+exact advances overall. The original cumulative layer limit stopped
+before the early and late contacts could be compared in one pass.
+Report any incomplete coverage if a limit is hit.
 
 An earlier deep foot contact or one at X473.75 or farther with
-camera X361 earns up to six original-start native checks, including
-an inherited and a contact-relative clip restart. Independently
+camera up to X361 earns up to six original-start native checks.
+Compare a contact-relative restart against the inherited timing.
+For a one-update late foot, keep the shifted inward turn and omit
+the grounded facing preparation in the faster restart. Independently
 confirm up to two leading changed movies in pinned FCEUX. The
 carry gate is X564.125 with at least 132 integer camera pixels and
 raw speed 40 on 6843. A qualifying carry earns real source-pipe
