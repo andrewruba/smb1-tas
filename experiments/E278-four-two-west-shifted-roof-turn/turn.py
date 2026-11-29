@@ -109,8 +109,10 @@ def config():
         assert frame == LAST + 1
         trials.append(dict(id=f"{lead}-{turn}", edits=edits))
     assert len(trials) <= 558
+    support = dict(id="right-pipe-support", kind="diagnostic", start_frame=7654, end_frame=LAST,
+                   when={"0x000e": 8, "0x001d": 0, "0x00ce": 128, "0x06d6": 6})
     return dict(schema_version=2, branch_frame=FIRST, end_frame=LAST, trials=trials,
-                milestones=[], references={}, continuations=[],
+                milestones=[support], references={}, continuations=[],
                 trace_windows=[dict(start_frame=FIRST, end_frame=LAST)],
                 limits=dict(max_episodes=559, max_emulated_frames=44556))
 
@@ -123,7 +125,7 @@ def inspect(archive, archive_sha):
     assert receipt["hashes_sha256"]["config"] == digest(OUT / "search.json")
     assert receipt["hashes_sha256"]["movie"] == digest(PARENT)
     assert receipt["hashes_sha256"]["rom"] == read_json(ROOT / "toolchain.json")["baseline"]["rom_file_sha256"]
-    counts, offsets, openings = Counter(), Counter(), {}
+    counts, offsets, openings = Counter(mouth_qualified=0), Counter(), {}
     leaders = []
     traces = {}
     for trial, group in groupby(rows(trace), key=lambda row: row["episode_id"]):
@@ -162,7 +164,7 @@ def inspect(archive, archive_sha):
     assert relaxed_return(stock) == 13020
     report = dict(definition_commit=receipt["source"]["commit"], native_counters=receipt["counters"],
                   counts=dict(counts), offsets_x16=dict(sorted(offsets.items())),
-                  trial_preparations=len(openings) - 1, mouth_x16=MOUTH,
+                  changed_preparations=len(openings) - 2, mouth_x16=MOUTH,
                   stock_support=stock, stock_projected_x16=relaxed_return(stock),
                   leaders=leaders[:8], archive_trace_sha256=archive_sha, native_trace_sha256=digest(trace))
     if leaders:
