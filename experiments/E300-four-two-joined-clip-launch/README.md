@@ -43,10 +43,9 @@ off, both directions together, and no direction at those edges.
    plus beginning and ending restored controls.
 2. For each retained floor, choose fresh A on 6797 or 6798 and
    hold it for one, two or three updates. Independently vary the
-   four directions and B on both 6797 and 6798, then use Right+B
-   under the chosen A hold until the inherited continuation. Apply
-   Right+B beginning on 6799 through 6820, preserving A according
-   to that hold. This is at most 7,296 launch policies. Observe
+   four directions and B on both 6797 and 6798. Apply Right+B
+   on 6799–6820, preserving A according to the chosen hold. This
+   is at most 7,296 launch policies. Observe
    the floor and all potential open Y112 supports on 6811–6818.
 3. Use the ordinary upper-floor allowance of up to two raw speed
    units per update to prioritize supports that could reach the
@@ -56,7 +55,11 @@ off, both directions together, and no direction at those edges.
    that meet both relaxed targets, then rank the rest within
    groups that do or do not keep a possible 132-pixel separation.
    Preserve some fast controls even when their camera is worse.
-   Report if the 64-path ceiling truncates qualifying starts.
+   Report if the 64-path ceiling truncates qualifying starts. Also
+   evaluate each distinct support that passes both relaxed cuts
+   with E200's ordinary movement recurrence, within two million
+   movement advances. That calculation freely chooses ground or
+   air movement and does not change a game state.
 
 All three arms use the existing pinned FCEUX replay worker from
 E265 because the remake diverges in nesl at the title screen.
@@ -75,3 +78,49 @@ in pinned FCEUX. An observed pose meeting the necessary pace and
 camera conditions earns a separate source-pipe and timing trial.
 Keep trial dumps and unselected movies under ignored
 `local/experiments/E300/`.
+
+## Verified result
+
+The 2,304 falling schedules reproduce the assigned 6793 RAM state
+before applying the combined inputs. Only three grounded movement
+states meet the selection cut. The two alternatives are X479.5625
+with the absolute speed cache cleared and X478.625 with raw speed
+1, force 48 and one fewer update of camera hold. All three states
+are carried, including the stock floor.
+
+The 1,152 launch policies produce 401 distinct open shelf states.
+Six states from two sequences pass the crude relaxed cuts. The
+checked movement recurrence evaluates 157,583 advances from those
+six supports. The best reaches at most X563.25, **7/8 pixel short**
+of the earlier source target. This is the same bound E242 measured
+from X496 on the 6814 floor with force 112. The other sequence has
+133 camera pixels and a modeled maximum of X563.0. All 64 selected
+replays reach running speed on 6843, with 15 retaining at least
+132 camera pixels. Every optimistic qualifier was replayed.
+
+| Pinned playback | X on 6843 | Integer camera separation |
+| --- | ---: | ---: |
+| E236 control | 563.5 | 132 |
+| [Best changed hold](candidates/held-camera.fm2) | 560.9375 | 132 |
+| [Fastest changed recovery](candidates/fastest-recovery.fm2) | 562.1875 | 128 |
+
+The fastest changed recovery spends the 6796 correction for positive
+speed and jumps on 6797. The best changed hold waits until 6798,
+landing on the 6814 shelf without gaining position over E236.
+Both witnesses match 11 full-RAM observations in independent pinned
+FCEUX playback from power-on. No tested path qualifies for an
+earlier source-pipe trial. One launch-batch process stalled before
+opening its trace. The unchanged job completed with a new runtime
+directory and the offscreen Qt driver. The first startup log stays
+in ignored local evidence.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+python3 -B experiments/E300-four-two-joined-clip-launch/compare.py check
+for stage in floors launch carry verify; do
+  QT_QPA_PLATFORM=offscreen python3 -B experiments/E300-four-two-joined-clip-launch/compare.py "$stage"
+done
+python3 -B experiments/E300-four-two-joined-clip-launch/compare.py report \
+  | diff -u experiments/E300-four-two-joined-clip-launch/evidence.json -
+```
