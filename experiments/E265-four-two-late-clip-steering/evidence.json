@@ -1,0 +1,372 @@
+{
+  "worker_sha256": "ef2eaeea6d3328f3978f9c81ea440db443145ef7ea0aaf465671245e303c3d60",
+  "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+  "emulator_sha256": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+  "batches": [
+    {
+      "seed": "remake",
+      "archive_sha256": "41d62b53c1e107eeb2c3b1ebcddb8eeaca201455b34df1146ad4c38d222bbada",
+      "changed": 2047,
+      "trace_sha256": "a45b42d8779f9baf24aca3b59a06d456d31b8890df961cb327d876bea0ceae8e",
+      "distinct_end_poses": 80,
+      "distinct_upper_supports": 240,
+      "contact_counts": {
+        "other_landing": 1792,
+        "positive_landing": 256
+      },
+      "root": {
+        "frame": 6793,
+        "x": 476.5625,
+        "y": 122,
+        "speed": 0,
+        "force": 96,
+        "facing": 2,
+        "moving": 2,
+        "side_timer": 16,
+        "collision": 253,
+        "camera": 361,
+        "separation": 115,
+        "state": 1,
+        "engine": 8
+      },
+      "control": {
+        "frame": 6843,
+        "x": 563.5,
+        "y": 84,
+        "speed": 40,
+        "force": 24,
+        "facing": 2,
+        "moving": 1,
+        "side_timer": 0,
+        "collision": 255,
+        "camera": 431,
+        "separation": 132,
+        "state": 1,
+        "engine": 8
+      },
+      "best_any": [
+        {
+          "frame": 6843,
+          "x": 563.5,
+          "y": 84,
+          "speed": 40,
+          "force": 24,
+          "facing": 2,
+          "moving": 1,
+          "side_timer": 0,
+          "collision": 255,
+          "camera": 431,
+          "separation": 132,
+          "state": 1,
+          "engine": 8
+        },
+        "control"
+      ],
+      "best_held": [
+        {
+          "frame": 6843,
+          "x": 563.5,
+          "y": 84,
+          "speed": 40,
+          "force": 24,
+          "facing": 2,
+          "moving": 1,
+          "side_timer": 0,
+          "collision": 255,
+          "camera": 431,
+          "separation": 132,
+          "state": 1,
+          "engine": 8
+        },
+        "control"
+      ],
+      "best_changed_held": [
+        {
+          "frame": 6843,
+          "x": 562.5625,
+          "y": 84,
+          "speed": 40,
+          "force": 120,
+          "facing": 2,
+          "moving": 1,
+          "side_timer": 0,
+          "collision": 255,
+          "camera": 429,
+          "separation": 133,
+          "state": 1,
+          "engine": 8
+        },
+        "input-0012"
+      ],
+      "best_changed_inputs": [
+        "........",
+        "........",
+        "........",
+        "RL......",
+        "......BA"
+      ],
+      "optimistic_held_x": 565.0,
+      "relaxed_transitions": 104347,
+      "projected": [
+        {
+          "trial": "control",
+          "frame": 6814,
+          "x": 496.0,
+          "camera": 364,
+          "speed": 24,
+          "side_timer": 0,
+          "optimistic_x": 565.0,
+          "potential_offset": 132,
+          "relaxed_x": 563.5,
+          "qualifies": false
+        },
+        {
+          "trial": "control",
+          "frame": 6815,
+          "x": 497.625,
+          "camera": 365,
+          "speed": 26,
+          "side_timer": 0,
+          "optimistic_x": 565.0,
+          "potential_offset": 132,
+          "relaxed_x": 563.5,
+          "qualifies": false
+        },
+        {
+          "trial": "input-0012",
+          "frame": 6814,
+          "x": 495.5,
+          "camera": 362,
+          "speed": 24,
+          "side_timer": 0,
+          "optimistic_x": 564.5,
+          "potential_offset": 133,
+          "relaxed_x": 562.5625,
+          "qualifies": false
+        },
+        {
+          "trial": "control",
+          "frame": 6816,
+          "x": 499.25,
+          "camera": 367,
+          "speed": 26,
+          "side_timer": 0,
+          "optimistic_x": 564.125,
+          "potential_offset": 132,
+          "relaxed_x": 563.5,
+          "qualifies": false
+        }
+      ]
+    },
+    {
+      "seed": "force252",
+      "archive_sha256": "726bc40000b16df59ec1e591c228f17a38edabce2a89bc76b08a7517bd2215df",
+      "changed": 2047,
+      "trace_sha256": "57ed7f285cd5f89ccffc27b3272f9a815335dfd6f2e0492445e61f2412e7d9a8",
+      "distinct_end_poses": 42,
+      "distinct_upper_supports": 168,
+      "contact_counts": {
+        "other_landing": 1792,
+        "positive_landing": 256
+      },
+      "root": {
+        "frame": 6793,
+        "x": 476.3125,
+        "y": 122,
+        "speed": 0,
+        "force": 252,
+        "facing": 2,
+        "moving": 2,
+        "side_timer": 16,
+        "collision": 253,
+        "camera": 361,
+        "separation": 115,
+        "state": 1,
+        "engine": 8
+      },
+      "control": {
+        "frame": 6843,
+        "x": 560.75,
+        "y": 84,
+        "speed": 40,
+        "force": 40,
+        "facing": 1,
+        "moving": 1,
+        "side_timer": 0,
+        "collision": 255,
+        "camera": 428,
+        "separation": 132,
+        "state": 1,
+        "engine": 8
+      },
+      "best_any": [
+        {
+          "frame": 6843,
+          "x": 562.0625,
+          "y": 84,
+          "speed": 40,
+          "force": 8,
+          "facing": 1,
+          "moving": 1,
+          "side_timer": 0,
+          "collision": 255,
+          "camera": 433,
+          "separation": 129,
+          "state": 1,
+          "engine": 8
+        },
+        "input-0074"
+      ],
+      "best_held": [
+        {
+          "frame": 6843,
+          "x": 560.75,
+          "y": 84,
+          "speed": 40,
+          "force": 40,
+          "facing": 1,
+          "moving": 1,
+          "side_timer": 0,
+          "collision": 255,
+          "camera": 428,
+          "separation": 132,
+          "state": 1,
+          "engine": 8
+        },
+        "control"
+      ],
+      "best_changed_held": null,
+      "best_changed_inputs": null,
+      "optimistic_held_x": 564.6875,
+      "relaxed_transitions": 90051,
+      "projected": [
+        {
+          "trial": "control",
+          "frame": 6813,
+          "x": 493.1875,
+          "camera": 361,
+          "speed": 24,
+          "side_timer": 1,
+          "optimistic_x": 564.6875,
+          "potential_offset": 132,
+          "relaxed_x": 563.0,
+          "qualifies": false
+        },
+        {
+          "trial": "control",
+          "frame": 6814,
+          "x": 494.8125,
+          "camera": 362,
+          "speed": 26,
+          "side_timer": 0,
+          "optimistic_x": 564.6875,
+          "potential_offset": 132,
+          "relaxed_x": 563.0,
+          "qualifies": false
+        },
+        {
+          "trial": "control",
+          "frame": 6815,
+          "x": 496.5,
+          "camera": 364,
+          "speed": 27,
+          "side_timer": 0,
+          "optimistic_x": 564.25,
+          "potential_offset": 132,
+          "relaxed_x": 562.6875,
+          "qualifies": false
+        }
+      ]
+    }
+  ],
+  "direct": [
+    {
+      "seed": "remake",
+      "trial": "input-0012",
+      "controller_1": [
+        "........",
+        "........",
+        "........",
+        "RL......",
+        "......BA"
+      ],
+      "movie_sha256": "d9ccb91f0e42b7aeccf2ab96b0958b7d8f18eabd893bfbb2934535f254b3dc41",
+      "trace_sha256": "f4c3cb631fa10de3480c5defd6bb50c407d892c583c406a411c3c9571c1056ff",
+      "matched_frames": 13,
+      "landing": {
+        "frame": 6796,
+        "x": 479.5625,
+        "y": 128,
+        "speed": 0,
+        "force": 96,
+        "facing": 2,
+        "moving": 2,
+        "side_timer": 16,
+        "collision": 253,
+        "camera": 361,
+        "separation": 118,
+        "state": 0,
+        "engine": 8
+      },
+      "end": {
+        "frame": 6843,
+        "x": 562.5625,
+        "y": 84,
+        "speed": 40,
+        "force": 120,
+        "facing": 2,
+        "moving": 1,
+        "side_timer": 0,
+        "collision": 255,
+        "camera": 429,
+        "separation": 133,
+        "state": 1,
+        "engine": 8
+      }
+    },
+    {
+      "seed": "force252",
+      "trial": "input-0074",
+      "controller_1": [
+        "........",
+        "........",
+        "R.......",
+        "R.....BA",
+        "R.....B."
+      ],
+      "movie_sha256": "67b67a1fa6e87975d23e38c6c448a96d96c7e5174689f489379e4594aebc2b33",
+      "trace_sha256": "96c3df48ac816ff5763989fb58fdb467be5e8a6fd9ca900118ce34dacf76a0ea",
+      "matched_frames": 13,
+      "landing": {
+        "frame": 6796,
+        "x": 478.375,
+        "y": 128,
+        "speed": 1,
+        "force": 204,
+        "facing": 2,
+        "moving": 1,
+        "side_timer": 15,
+        "collision": 253,
+        "camera": 361,
+        "separation": 117,
+        "state": 0,
+        "engine": 8
+      },
+      "end": {
+        "frame": 6843,
+        "x": 562.0625,
+        "y": 84,
+        "speed": 40,
+        "force": 8,
+        "facing": 1,
+        "moving": 1,
+        "side_timer": 0,
+        "collision": 255,
+        "camera": 433,
+        "separation": 129,
+        "state": 1,
+        "engine": 8
+      }
+    }
+  ]
+}
