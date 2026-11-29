@@ -73,3 +73,43 @@ existing original-start evidence and no gameplay edits. A feasible
 modeled case from the real separation earns a separately defined
 controller attempt. Only an actual correct playable split, followed
 by a calibrated full-run check from power-on, measures a time gain.
+
+## Result
+
+The saved original-start FCEUX trace confirms the two pipe tops,
+the empty space between them above Y208, and the positive whole-pixel
+scroll on all updates before mapping. All 18 observed horizontal
+updates fit both movement arms. The models complete **796,772** free
+support and **659,630** support-range advances. Their maximum layer
+widths are 22,512 and 20,690 states, respectively.
+
+| Integer camera separation | Best deadline X with support range | Clearance to the pipe |
+| ---: | ---: | ---: |
+| 130, measured | 2862.8750 | 1.9375 px short |
+| 129 | 2861.8750 | 0.9375 px short |
+| 128 | 2860.8750 | 0.0625 px available |
+| 127 | 2859.8750 | 1.0625 px available |
+| 126 | 2858.8750 | 2.0625 px available |
+| 125 | 2852.9375 | 8.0000 px available |
+| 124 | 2846.2500 | 14.6875 px available |
+
+Free support would let the exact separation-130 start reach
+X2859.0 by the deadline. It uses a grounded reset on 3715 at
+X2946 in the physical gap. Even the support-range result at 128
+uses the granted early floor reset on 3717. Thus the exact E302
+start needs **at least two camera pixels of help** if Mario keeps
+the same X and speed on 3700 and the setup uses only ordinary
+movement. The two-pixel case gives one sixteenth of a pixel of
+margin in an optimistic model. Separation 124 keeps the trigger
+within actual middle-pipe support and is a stronger target for a
+controller prefix. A different landing or camera displacement
+needs its own game evidence.
+
+No controller trials or timing claims follow from these bounds.
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+python3 -B experiments/E303-one-two-turn-camera-margin/margin.py check
+python3 -B experiments/E303-one-two-turn-camera-margin/margin.py report \
+  | diff -u experiments/E303-one-two-turn-camera-margin/evidence.json -
+```
