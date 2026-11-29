@@ -1,0 +1,67 @@
+# E309 · Check the exact approach to the first 4-2 brick corner
+
+E122 enters the correct 4-2 source pipe on 7161 and the World 8 pipe
+on 7711. The earlier interval needs a correct World 8 entry by 7710.
+The ordinary 4-2 source approach needs X564.125 with running pace and
+132 integer camera pixels on 6843. Before the first inward correction,
+the pinned wider E122 route reaches X473.6875 and camera X361 on 6789.
+A deeper contact at the same camera could improve its lower floor and
+upper-shelf approach.
+
+## Starting states
+
+Use the original-start E122 [phase-three movie](../E122-four-two-facing-clip-exit/candidates/phase3-approach.fm2)
+after 6770. Pinned FCEUX measures X433.0625/Y176, raw and cached speed
+40, horizontal force 4, camera X321, rightward facing and motion, and
+running timer 10. Independently choose all eight combinations of
+Left, Right and B on each of 6771 and 6772. Keep both Left and Right
+when held together. The comparison has 64 exact two-update histories
+plus a direct and restored control. Use the existing native replay
+worker and require full-RAM agreement with the pinned parent at the
+root and on the two unaltered updates. Budget 7,000 native advances
+including the original start and controls.
+
+Keep each distinct observed 6772 movement and camera state with Y176
+ground, positive movement, cached speed at least 25, open side bits,
+and ordinary 4-2 state. Confirm that a fresh jump from each retained
+state uses the measured running profile. B alone on both preparation
+updates predicts a right-facing pose at X437.875 with raw and cached
+speed 38 and force 100. The two-Right+B control should give X438.0625,
+raw 40 and rightward facing. Both predictions require replay.
+
+## Bounded movement comparison
+
+Start a fresh A on 6773 and hold it eleven updates, through 6783.
+Compare all four direction combinations independently through 6789.
+Keep B held in the air. Require positive horizontal movement, the
+measured vertical arc, and no head, foot or side contact before the
+first descending foot check on 6789. Use the measured metatiles and
+ordinary small Mario probe order, and model the camera scroll before
+the foot correction. Check motion and camera against the saved
+original-start phase-three and wider E122 traces. Confirm that the
+collision tiles the model reads are loaded in the common room.
+
+Deduplicate exact modeled movement and camera states at the same
+update, saving one real controller history per state. Limit the
+comparison to 500,000 retained states per layer and 15 million
+movement advances. If the comparison reaches a limit, report which
+states and updates completed. E137 fixed raw 40 and leftward facing
+at X438.0625 and E254 kept the compensated approach corridor. E309
+varies the two grounded preparations and covers every positive,
+uninterrupted approach in the fixed A11 vertical phase from those
+actual roots. Different launch dates and heights are outside its
+scope. E308 compares those more broadly with a capped native beam.
+
+Record the deepest pre-correction X at camera X361 or farther west.
+An approach at X473.75 or farther on 6789 with camera at or west of
+X361 earns verification. Carry at most two distinct qualifying paths,
+ranked by deeper X, westward camera and different motion states, with
+the inherited wider E122 controller rows from 6790 through 6796. Pin
+the exact selected controller movie from power-on in FCEUX. Observe
+the true correction, camera hold and lower Y128 floor. Coordinate a
+separate continuation if a qualifying approach survives. Projected
+position, a deeper floor, and a verified earlier source latch each
+precede any actual 8-1 split or displayed finish claim.
+
+Keep bulk observations and unselected movies in ignored
+`local/experiments/E309/`.
