@@ -60,3 +60,34 @@ a separate bounded experiment to reach that distinct start.
 Keep bulk calculations and emulator evidence under
 `local/experiments/E332/`. Store compact bounds and selected
 candidate movies here.
+
+## Result
+
+The E311 replay checks 299 uninterrupted running-cap updates and
+all 63 eligible coast positions. The source model also matches its
+18 inherited movement updates through 7160 and reproduces the
+5,206,507-check E306 control and its complete report.
+
+All 64 east-facing phases complete **6,376,990** movement or latch
+checks. The wider envelope with both facings completes **6,392,657**.
+Both give the same position limits:
+
+| Intended source-pipe frame | Maximum X for the entrance-column check | Gap to X1348 |
+| ---: | ---: | ---: |
+| 7158 | 1342.375 | 5.625 pixels |
+| 7159 | 1344.875 | 3.125 pixels |
+| 7160 | 1347.375 | 5/8 pixel |
+
+The best bound ties E306's force-216 result. Force zero with the
+stock eastward facing also reaches it, but no phase or facing buys
+any of the missing 5/8 pixel. A correct source entry from this route
+needs more position or a different movement state before the brake,
+or a terrain interaction that was outside the calculation. No
+starting phase qualified for a new gameplay trial.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+python3 -B experiments/E332-four-two-capped-source-phases/phases.py \
+  | diff -u experiments/E332-four-two-capped-source-phases/evidence.json -
+```
