@@ -4,10 +4,11 @@ R000 enters the correct World 4 pipe on 3766 and starts playable 4-1 on
 3981. The earlier boundary needs the intended entry by 3758 and playable
 4-1 by 3960 under the measured loading phase. E302 verifies a full-speed
 middle-pipe landing on 3700 at X2923.0625/Y128 and camera X2793, 130
-integer pixels behind Mario. E303 gives an otherwise identical landing
-with separation 128 only 1/16 pixel of return margin under favorable
-floor and acceleration assumptions. Test whether a stock input approach
-can create that landing. [E302 crossing](../E302-one-two-delayed-plant-crossing/README.md) · [E303 return bound](../E303-one-two-turn-camera-margin/README.md)
+integer pixels behind Mario. E303's initial support relaxation gives
+the same landing at separation 128 only 1/16 pixel of return margin.
+Its tighter follow-up places that case 2.5 pixels short. Test whether a
+stock input approach can create the camera lead and how the actual turn
+responds. [E302 crossing](../E302-one-two-delayed-plant-crossing/README.md) · [E303 return bound](../E303-one-two-turn-camera-margin/README.md)
 
 ## Archived starting movie
 
@@ -87,3 +88,59 @@ and playable 4-1. An earlier playable split earns calibrated full-run
 verification. Pin the strongest useful local movie from power-on in
 FCEUX and compare the overlapping full RAM trace. Keep bulk outputs in
 `local/experiments/E304/`.
+
+## Verified result
+
+The 11 changed scouts complete in 4,950 native advances. The restored
+control matches all 104 post-branch updates and the unchanged replay
+matches all 48 overlapping E191 RAM samples. Seven changed movies are
+still supported on 3702. Four meet the continuation gate. The two
+changed ground prefixes are selected at camera X2800, one pixel farther
+east than the other qualifying scouts.
+
+The [retained movie](candidates/camera-close-plant-crossing.fm2) uses all
+three Left+Right inputs. On 3700 it matches E302's body pose at
+X2923.0625/Y128 and raw/cache 40 while the camera reaches X2795, **two
+pixels farther east**. The two-input variant lands at X2923.125 with the
+same camera. Both produce the expected plant phase and the following
+collision checks.
+
+| Update | Mario X/Y, retained | Camera X | Player box bottom / plant box top |
+| ---: | --- | ---: | --- |
+| 3699 | 2920.5625 / 126 | 2792 | 158 / 160 |
+| 3700 | 2923.0625 / 128 | 2795 | 162 / 160, odd counter skips the check |
+| 3701 | 2925.5625 / 128 | 2797 | 160 / 161 |
+
+The original-prefix three-update A hold from 3663 also lands safely on
+3700 at X2922.3125 and camera X2794. Its two-update hold hits the plant on
+3701. The 3664 clamp preparation reaches the predicted X2827.9375/Y64
+and cache 26, and all three jumps survive through 3702 at camera X2790.
+Their slower approach misses the continuation camera gate.
+
+The 32 turns use 7,980 native advances. Twenty-four load the correct
+warp and stay live through 3718. The earliest mapping is on 3709 at
+X2944.375, camera X2816, beyond the middle pipe's support. It precedes
+E302's earliest mapping by one update. All 24 mapped states are still
+moving east on 3718. The retained 3705 clamp loads the correct mapping
+on 3715 at X2944/Y132 with raw speed +8. It reaches 3718 at
+X2944.875/Y140 and raw +3. Even a favorable instant stop and 79.75 pixels
+of westward travel leave X2865.125 at the deadline, **4.1875 pixels east
+of the mouth**. This improves E302's comparable bound by 2.1875 pixels.
+No turn qualifies for a 3758 Down trial.
+
+Pinned original-start FCEUX matches all 121 native full-RAM samples for
+the retained movie through 3718. E303's tighter support check places
+the modeled deficit for this landing and separation at 2.5 pixels even
+with idealized input choices. Separation 126 is the widest tested
+setting with any modeled deadline margin at this exact landing. No
+earlier playable 4-1 was observed. [Compact evidence](evidence.json)
+
+```sh
+for stage in check scout turn timing; do
+  python3 -B experiments/E304-one-two-camera-close-plant-crossing/close_crossing.py "$stage"
+done
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 -B \
+  experiments/E304-one-two-camera-close-plant-crossing/close_crossing.py verify
+python3 -B experiments/E304-one-two-camera-close-plant-crossing/close_crossing.py report \
+  | diff -u experiments/E304-one-two-camera-close-plant-crossing/evidence.json -
+```

@@ -78,8 +78,9 @@ SPEEDS = {(raw, supported): possible_speeds(raw, supported)
           for raw in range(-CAP, CAP + 1) for supported in (False, True)}
 
 
-def allows_ground(x, next_frame, free_support):
-    return free_support or x <= PIPE_EDGE or x >= FAR_PIPE_FOOT or next_frame >= GROUND_IN_GAP
+def allows_ground(x, next_frame, free_support, gap_floor=GROUND_IN_GAP):
+    return (free_support or x <= PIPE_EDGE or x >= FAR_PIPE_FOOT or
+            (gap_floor is not None and next_frame >= gap_floor))
 
 
 def match(frames):
@@ -130,13 +131,13 @@ def summarize(frontier, predecessors):
     return rows
 
 
-def search(root, free_support):
+def search(root, free_support, gap_floor=GROUND_IN_GAP):
     frontier = {root: root[0]}
     predecessors, count, max_width = [], 0, 1
     for frame in range(FIRST + 1, TURN + 1):
         following, source = {}, {}
         for (x, raw), peak in frontier.items():
-            steps = SPEEDS[raw, allows_ground(x, frame, free_support)]
+            steps = SPEEDS[raw, allows_ground(x, frame, free_support, gap_floor)]
             count += len(steps)
             for speed in steps:
                 moved = x + speed
@@ -155,6 +156,31 @@ def search(root, free_support):
                 thresholds=summarize(frontier, predecessors))
 
 
+def gap_fall(ram):
+    x, _, _ = pose(ram)
+    source = ROOT / "external/smb1-disassembly/src/prg.asm"
+    listing = source.read_text().split("PlayerYSpdData:\n", 1)[1].splitlines()[0].split(";", 1)[0]
+    dry_speeds = [int(value.strip().removeprefix("$"), 16) - 256
+                  for value in listing.split(".db", 1)[1].split(",")[:5]]
+    assert dry_speeds == [-4, -4, -4, -5, -5]
+    head_columns = sorted({((point // TICKS) + 8) // 16 * 16
+                           for point in range(x - 9 * CAP, x + 9 * CAP + 1)})
+    min_head_row = (128 + 9 * min(dry_speeds) + 18) // 16 * 16
+    assert min_head_row == 96
+    assert all(tile(ram, column, y) == 0 for column in head_columns for y in range(min_head_row, 145, 16))
+    jump = sum(max(dry_speeds) + update for update in range(9))
+    assert jump == 0
+    east = FIRST + (PIPE_EDGE + 1 - x + CAP - 1) // CAP
+    west = FIRST + (x - 2900 * TICKS + 1 + CAP - 1) // CAP
+    west_to_east = (PIPE_EDGE + 2 - 2900 * TICKS + CAP - 1) // CAP
+    greatest_y = 128 + 5 * (TURN - 1 - east)
+    assert east == 3708 and west + west_to_east > TURN and greatest_y == 173
+    return dict(first_east_departure=east, first_west_departure=west,
+                first_east_gap_after_west=west + west_to_east, jump_max_displacement_first_nine=jump,
+                tested_head_columns=head_columns, first_head_row=min_head_row, max_y_on_3717=greatest_y,
+                floor_ground_y=176, source_sha256=digest(source))
+
+
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("stage", choices=("check", "report"))
@@ -171,7 +197,8 @@ def main():
     result = dict(hashes=hashes, terrain=terrain, control=control,
                   late_mapping=dict(first_possible_frame=TURN + 1, max_pixels=late / TICKS,
                                     closest_x=(2940 * TICKS - late) / TICKS),
-                  free_support=search(root, True), support_range=search(root, False))
+                  free_support=search(root, True), support_range=search(root, False),
+                  gap_fall=gap_fall(frames[FIRST]), no_gap_floor=search(root, False, gap_floor=None))
     print(json.dumps(result, indent=2))
 
 

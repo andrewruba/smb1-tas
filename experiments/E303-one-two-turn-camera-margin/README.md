@@ -119,9 +119,9 @@ python3 -B experiments/E303-one-two-turn-camera-margin/margin.py report \
 The initial support-range result grants ground in the gap on 3717.
 Before choosing return inputs from a camera-closer landing, check
 whether that support can occur at all by 3718. Keep the same pinned
-starting body position, speed and floor at Y128. Assert the loaded
-columns in the first nine updates' horizontally reachable head
-range have no ceiling through Y144. A dry jump starts at vertical
+starting body position, speed and floor at Y128. Check the loaded
+columns and tile rows the head can reach in the first nine
+updates. A dry jump starts at vertical
 speed −4 or −5 and resets both fractional movement bytes. Grant
 the less upward jump and a full raw vertical unit of acceleration
 on each subsequent update. Its first nine displacement updates are
@@ -140,3 +140,18 @@ any support at the pipe edges, favorable movement after 3718, and
 instant warp mapping at the modeled threshold. Compare the camera
 target to the original favorable bound. This extension adds one
 arm within the original per-arm ceilings and zero emulator trials.
+
+The reachable head probes stay in the X2896–2959 tile columns
+and Y96–144 rows during the early window. All these tiles are empty
+in the pinned start. The upper ceiling at Y32 is outside this
+height range. The hypothetical west departure would first reach
+the east gap on 3727 even at uninterrupted cap in both directions.
+
+The tighter arm completes **604,994** advances. At the measured
+separation of 130 it misses by **5.3125 pixels**. At 128 it still
+misses by **2.5 pixels**. Separation 127 misses by **11/16 pixel**,
+and separation 126 is the widest tested case with modeled margin,
+**1.1875 pixels**, after granting the favorable return. A matching
+ordinary landing needs at least four camera pixels from E302 under
+this geometry. Reaching that target is a prerequisite for an
+actual turnaround and correct early pipe test.
