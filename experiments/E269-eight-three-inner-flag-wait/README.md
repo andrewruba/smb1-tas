@@ -48,3 +48,34 @@ playable section. A candidate that advances the section earns a pinned
 original-start displayed-axe and ending check. Keep the shared source
 unchanged and bulk model/replay output in ignored
 `local/experiments/E269/`.
+
+## First model pass
+
+The translation matches 17 adjacent FCEUX updates across the two
+movies. All 60 single-update tests agree with the floor normalization.
+Both model arms complete every layer through 14514 and hit the
+12-million-advance cap during 14515. Neither finds a direct attachment
+in the covered prefix. The incomplete terminal layers and their exact
+state counts stay in the compact first-pass evidence.
+
+## Complete the remaining window with a position bound
+
+Check the first two solid/air side probes at every reachable ground X.
+At Y176 both feet land on the continuous floor. Within the constrained
+inside band, a right-side obstruction is present and the left probe is
+in air. Starting at raw zero, the terminal raw speed stays nonpositive.
+A negative nominal step moves west without a correction. A nonnegative
+nominal step advances up to two sixteenths before the one-pixel west
+correction. Each retained wait therefore loses at least one sixteenth.
+
+With at most 53 sixteenths of west travel available from the farther
+branch, bound the cache attained from raw zero and two units of
+acceleration per update. Calculate the four-update A profiles for
+each remaining cache and all possible release patterns. Before the
+minimum X3414 shaft alignment, no head probe is solid at the first
+three rising heights. Even grant zero starting raw speed and ignore
+all westward collision corrections during the rise. Use the earliest
+allowed launch to bound its X before the last rising sample in the
+Y162–167 band. The arithmetic applies only to waits that remain on
+the specified floor corridor, without another horizontal or vertical
+movement source. Keep the first-pass evidence intact.
