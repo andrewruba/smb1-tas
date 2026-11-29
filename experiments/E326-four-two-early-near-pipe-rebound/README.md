@@ -110,3 +110,30 @@ changes keep enough pace to reach the ledge near the early side witness.
    both a 132-pixel separation and the favorable X1336.625 pace
    projection earns a continuation. Pin the earlier deep contact
    and clean running ledge witness from power-on, if both occur.
+
+## Verified outcome
+
+The extra 512 histories give 96 right-foot contact histories. Six A
+updates reach X1205.5625/Y118 before sampling the brick on 7079.
+The game corrects Mario west to X1204.5625 and starts the side timer.
+The held-camera comparison produces two consecutive east corrections
+on 7080 and 7081, reaching X1206.5/Y126 with the camera fixed at X1093.
+The FCEUX foot hooks on those three updates record right-foot tile `$52`,
+left-foot air and descending nibble 6, 10 and 14. The two replay movies
+match all 60 watched native RAM samples in pinned FCEUX from power-on.
+
+The best separation among the 84 foot recoveries is **121** on 7100,
+at X1218.25/Y176 with raw 23. It leaves 11 integer camera pixels to
+gain. The earlier clean ledge support still holds full running speed
+and provides a separate starting state for the tall pipe. No source
+entry or playable-split candidate qualifies from the tested recoveries.
+
+[Clean ledge](candidates/earlier-ledge.fm2) ·
+[Descending foot](candidates/ledge-foot.fm2) · [Compact evidence](evidence.json)
+
+```sh
+python3 -B experiments/E326-four-two-early-near-pipe-rebound/rebound.py scout
+python3 -B experiments/E326-four-two-early-near-pipe-rebound/rebound.py pin
+python3 -B experiments/E326-four-two-early-near-pipe-rebound/rebound.py report \
+  | diff -u experiments/E326-four-two-early-near-pipe-rebound/evidence.json -
+```

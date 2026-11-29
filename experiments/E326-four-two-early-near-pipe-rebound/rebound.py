@@ -2,6 +2,7 @@
 """Test an early jump off the first pipe in stock NES World 4-2."""
 
 import argparse
+import csv
 from itertools import product
 import json
 import os
@@ -155,8 +156,11 @@ def rebounds(landed, play):
         if out["qualifies"]:
             c = out["contact"]
             qualified.setdefault((c["frame"], c["x"], c["force"], c["camera"]), (receipt, name, out))
+    first_ledge = min((r for r in leaders if r[2]["ledge_floor"]),
+                      key=lambda r: (r[2]["ledge_floor"]["frame"], -r[2]["ledge_floor"]["speed"],
+                                     -r[2]["ledge_floor"]["x"], r[1]), default=None)
     return dict(batches=batches, best=best, qualified=[carry.keep_movie(*v) for v in list(qualified.values())[:2]],
-                distinct_qualified=len(qualified))
+                distinct_qualified=len(qualified), first_ledge=carry.keep_movie(*first_ledge) if first_ledge else None)
 
 
 def recovery_schedules(branch):
@@ -194,29 +198,127 @@ def recover(rebounds, play):
                 qualifies=sum(out["qualifies"] for _, _, out in leaders))
 
 
-def pin(witness, play):
+def precise_schedules(branch):
+    for index, (prep, held, first, second) in enumerate(product((None, LEFT, BOTH, RIGHT), range(5, 9),
+                                                                 (LEFT, BOTH, COAST, RIGHT), (LEFT, BOTH, COAST, RIGHT))):
+        changes = [(7078, 7078, first), (7079, 7079, second)]
+        if prep:
+            changes.append((7054, 7054, prep))
+        yield f"foot-{index:03d}", carry.route(branch, 7088, [(7055 if prep else 7054, held)], changes)
+
+
+def precise_contacts(landing, play):
+    summaries, choices = [], []
+    for index, root in enumerate(landing["selected"][:2], 1):
+        movie = ROOT / root["path"]
+        assert carry.digest(movie) == root["sha256"] and root["frame"] == 7053
+        job = carry.job_for(movie, 7053, 7088, precise_schedules(7053), ((7053, 7088),))
+        samples, receipt = carry.batch(f"precise-{index:02d}", movie, job, play)
+        matched = 0
+        for name, rows in samples.items():
+            if name == "baseline":
+                continue
+            for f in (7078, 7079, 7080):
+                ram = rows[f]
+                x = carry.x16(ram)
+                if not (carry.live(ram) and 117 <= ram[0xCE] <= 123 and ram[0x785] == 16 and ram[0x57] == 0
+                        and 1202*16 <= x and carry.camera(ram) <= 1093 and carry.signed(ram[0x9F]) > 0):
+                    continue
+                pose = carry.pose(f, ram)
+                # Motion was east before the one-pixel correction. A right-foot probe at X+12 crosses X1216.
+                pose["right_foot"] = x >= 1203*16 and ram[0x45] == 1
+                choices.append((receipt, name, dict(contact=pose, relaxed_7152=projection(pose))))
+                matched += 1
+                break
+        summaries.append(dict(root=root["path"], histories=receipt["trials"], advances=receipt["advances"],
+                              trace_sha256=receipt["trace_sha256"], contacts=matched))
+    assert sum(v["histories"] for v in summaries) <= 512 and sum(v["advances"] for v in summaries) <= 55_000
+    choices.sort(key=lambda r: (not r[2]["contact"]["right_foot"], -r[2]["relaxed_7152"],
+                                -r[2]["contact"]["x"], r[1]))
+    selected, used = [], set()
+    for predicate in (lambda p: p["right_foot"], lambda p: p["right_foot"] and p["facing"] != 1,
+                      lambda p: p["right_foot"]):
+        for receipt, name, witness in choices:
+            p = witness["contact"]
+            key = tuple(p[k] for k in ("frame", "x", "y", "force", "facing", "moving"))
+            if key not in used and predicate(p):
+                selected.append(carry.keep_movie(receipt, name, witness))
+                used.add(key)
+                break
+    return dict(batches=summaries, selected=selected,
+                best=carry.keep_movie(*choices[0]) if choices else None,
+                right_foot_histories=sum(r[2]["contact"]["right_foot"] for r in choices))
+
+
+def hold_schedules(branch):
+    for index, (first, restart) in enumerate(product((LEFT, BOTH, COAST, RIGHT), range(2, 9))):
+        changes = [(branch+1, branch+restart-1, COAST), (branch+1, branch+1, first)]
+        yield f"hold-{index:02d}", carry.route(branch, 7100, changes=changes)
+
+
+def hold_after_foot(precise, play):
+    batches, leaders = [], []
+    for index, root in enumerate(precise["selected"], 1):
+        movie = ROOT / root["path"]
+        assert carry.digest(movie) == root["sha256"]
+        branch = root["contact"]["frame"]
+        job = carry.job_for(movie, branch, 7100, hold_schedules(branch), ((branch, 7100),))
+        data, receipt = carry.batch(f"hold-{index:02d}", movie, job, play)
+        control = carry.pose(branch, data["baseline"][branch])
+        assert all(root["contact"][k] == v for k, v in control.items())
+        for name, rows in data.items():
+            if name == "baseline" or not carry.live(rows[7100]):
+                continue
+            nudges = [carry.pose(f, b) for f, b in rows.items() if f > branch and b[0x57] == 0
+                      and b[0x785] == 16 and b[0x45] == 2 and carry.x16(b) > carry.x16(rows[f-1])]
+            endpoint = carry.pose(7100, rows[7100])
+            relaxed = projection(endpoint)
+            ready = endpoint["separation"] >= 132 and relaxed >= 1336.625 and endpoint["destination"] == [47, 0]
+            leaders.append((receipt, name, dict(endpoint=endpoint, nudges=nudges, relaxed_7152=relaxed, qualifies=ready)))
+        batches.append(dict(root=root["path"], histories=receipt["trials"], advances=receipt["advances"],
+                            trace_sha256=receipt["trace_sha256"]))
+    assert sum(v["histories"] for v in batches) <= 84 and sum(v["advances"] for v in batches) <= 30_000
+    leaders.sort(key=lambda r: (not r[2]["qualifies"], -r[2]["endpoint"]["separation"],
+                                -r[2]["relaxed_7152"], -len(r[2]["nudges"]), r[1]))
+    witness = max(leaders, key=lambda r: len(r[2]["nudges"]), default=None)
+    return dict(batches=batches, best=next((carry.keep_movie(*r) for r in leaders), None),
+                max_nudges=carry.keep_movie(*witness) if witness else None,
+                qualifies=sum(out["qualifies"] for _, _, out in leaders))
+
+
+def pin(witness, label, play):
     if witness is None:
         return None
     source = ROOT / witness["path"]
     assert carry.digest(source) == witness["sha256"]
     native = {f: b for name, f, b in carry.observed(source.parents[1]) if name == source.stem}
     start, end = min(native), max(native)
-    movie = HERE / "candidates/early-rebound.fm2"
-    forest = OUT / "fceux-001"
+    movie = HERE / "candidates" / f"{label}.fm2"
+    folder = OUT / f"fceux-{label}-001"
     if play:
         movie.parent.mkdir(exist_ok=True)
         if not movie.exists():
             movie.write_bytes(source.read_bytes())
-        if not forest.exists():
+        if not folder.exists():
             worker = ROOT / "experiments/E105-eight-four-nearer-fish/verify.py"
             env = os.environ | {"QT_QPA_PLATFORM": "minimal", "SDL_VIDEODRIVER": "dummy"}
-            subprocess.run([sys.executable, "-B", str(worker), "--movie", str(movie), "--out", str(forest),
+            subprocess.run([sys.executable, "-B", str(worker), "--movie", str(movie), "--out", str(folder),
                             "--start", str(start), "--end", str(end)], cwd=ROOT, env=env, check=True,
                            stdout=sys.stderr)
     assert carry.digest(movie) == witness["sha256"]
-    pinned, hash_ = carry.pin_samples(movie, forest)
+    pinned, hash_ = carry.pin_samples(movie, folder)
     assert all(pinned[f] == ram for f, ram in native.items())
-    return dict(movie=movie.name, sha256=witness["sha256"], matched=len(native), trace_sha256=hash_)
+    result = dict(movie=movie.name, sha256=witness["sha256"], matched=len(native), trace_sha256=hash_)
+    if label == "ledge-foot":
+        hooks = folder / "hooks.csv"
+        with hooks.open(newline="") as stream:
+            sample = [row for row in csv.DictReader(stream) if row["site"] == "foot_check"
+                      and 7079 <= int(row["frame"]) <= 7081]
+        feet = [(int(row["frame"]), int(row["cpu_a"]), int(row["s0"]), int(row["s1"]), int(row["s4"]))
+                for row in sample]
+        assert feet == [(7079, 82, 82, 0, 6), (7080, 82, 82, 0, 10), (7081, 82, 82, 0, 14)]
+        result.update(foot_checks=feet, hooks_sha256=carry.digest(hooks))
+    return result
 
 
 def main():
@@ -227,10 +329,15 @@ def main():
     landing = land(archive, old, stage == "scout")
     jumped = rebounds(landing, stage == "scout")
     carried = recover(jumped, stage == "scout")
-    witness = carried["best"] if carried["qualifies"] else jumped["best"]
-    pinned = None if stage == "scout" else pin(witness, stage == "pin")
-    print(json.dumps(dict(control=base, landing=landing, rebound=jumped, recovery=carried, pinned=pinned),
-                     indent=2, sort_keys=True))
+    precise = precise_contacts(landing, stage == "scout")
+    held = hold_after_foot(precise, stage == "scout")
+    pins = {}
+    if stage != "scout":
+        pins["ledge"] = pin(jumped["first_ledge"], "earlier-ledge", stage == "pin")
+        witness = held["best"] if held["qualifies"] else held["max_nudges"] or precise["best"] or jumped["best"]
+        pins["foot"] = pin(witness, "ledge-foot", stage == "pin")
+    print(json.dumps(dict(control=base, landing=landing, rebound=jumped, recovery=carried, precise=precise,
+                          held=held, pinned=pins), indent=2, sort_keys=True))
 
 
 if __name__ == "__main__":
