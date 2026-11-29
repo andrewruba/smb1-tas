@@ -15,6 +15,9 @@ ROOT = Path(__file__).resolve().parents[2]
 OBSERVER = runpy.run_path(str(ROOT / "experiments/E282-eight-three-westbound-shell/scout.py"))
 MOVIE = OBSERVER["MOVIE"]
 OUT = ROOT / "local/experiments/E284"
+PINNED = OUT / "fceux-visible-deep-001"
+WITNESS = Path(__file__).resolve().parent / "candidates/visible-deep-shell.fm2"
+WITNESS_TRIAL = "cross-1-j13982-1"
 BRANCH = {"facing": 13898, "short": 13940}
 END = 14125
 CAMERA_LIMIT = 2062
@@ -170,12 +173,40 @@ def report(arm, definition, archive):
                 trace_sha256=OBSERVER["digest"](trace))
 
 
+def verified_witness():
+    receipt = json.loads((PINNED / "validation.json").read_text())
+    toolchain = json.loads((ROOT / "toolchain.json").read_text())
+    native = OUT / "short/native-001"
+    exported = native / "candidates" / (WITNESS_TRIAL + ".fm2")
+    trace = PINNED / "trace.csv"
+    digest = OBSERVER["digest"]
+    rows = OBSERVER["rows"]
+    assert receipt["status"] == "complete" and receipt["trace_sha256"] == digest(trace)
+    assert receipt["hashes"]["movie"] == digest(WITNESS) == digest(exported)
+    assert receipt["hashes"]["rom"] == toolchain["baseline"]["rom_file_sha256"]
+    assert receipt["hashes"]["emulator"] == toolchain["fceux"]["binary_sha256"]
+    expected = {int(r["frame"]): r["ram_hex"] for r in rows(native / "trace.csv") if r["episode_id"] == WITNESS_TRIAL}
+    pinned = {int(r["frame"]): r["ram_hex"] for r in rows(trace)}
+    assert list(pinned) == list(range(BRANCH["short"], END + 1)) and pinned == expected
+    assert all(len(bytes.fromhex(ram)) == 2048 for ram in pinned.values())
+    checkpoints = [pose(frame, bytes.fromhex(pinned[frame])) for frame in (13981, 13982, 14014, 14055, 14056, 14057, 14062)]
+    keys = ("frame", "x", "y", "vy", "speed", "camera", "shell_x", "shell_y", "shell_state", "shell_offscreen")
+    return dict(trial=WITNESS_TRIAL, movie_sha256=digest(WITNESS), trace_sha256=digest(trace),
+                matched_ram_frames=len(pinned), checkpoints=[{k: p[k] for k in keys} for p in checkpoints])
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("arm", choices=BRANCH)
+    parser.add_argument("arm", choices=(*BRANCH, "all"))
     parser.add_argument("action", choices=("check", "run", "report"))
     args = parser.parse_args()
     archive = reference()
+    if args.arm == "all":
+        if args.action != "report":
+            parser.error("Select an individual arm to check or run.")
+        print(json.dumps(dict(arms=[report(arm, config(arm), archive) for arm in BRANCH],
+                              witness=verified_witness()), indent=2))
+        return
     definition = config(args.arm)
     text = json.dumps(definition, indent=2) + "\n"
 

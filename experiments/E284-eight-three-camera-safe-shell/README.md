@@ -80,10 +80,53 @@ then 19 updates to interior footing and 535 at cap to the flag shaft.
 A competitive local witness earns original-start pinned FCEUX. A
 scored gain requires an earlier playable 8-4 and calibrated axe.
 
+## Results
+
+All 81 changed facing histories launch over the gap facing Left or
+Left+Right. Five preserve the stomp and four kick the shell west.
+The strongest facing route uses Left on 13899, Right+A on 13900 and
+Left+B from 13982. It kicks on 13996 with camera X2057. The camera
+settles at X2060, 15 pixels west of E282's earliest kick comparison.
+Two facing histories have a visible shell in the Y196–202 band. In the
+best of those, the shell is X2052.5/Y200 on 14038 with offscreen mask
+zero. Mario is X2128.1875/Y176 at raw −35, 75.6875 pixels east. No
+facing history keeps the shell accessible at Y203 or deeper.
+
+The 48 short-hop histories produce 11 accepted additional jumps and
+two west kicks. The strongest route holds A only on 13941, presses
+Left+B from 13981, and uses one fresh A on 13982. The [retained
+movie](candidates/visible-deep-shell.fm2) kicks on 14014 at Mario
+X2164.375/Y166, raw −10, with camera X2056. The shell subsequently
+holds a collision box at Y203 and Y206. At the last visible sample
+Mario is still grounded and 42.0625 pixels east of the shell.
+
+| Update | Mario X/Y | Raw X speed | Camera X | Shell X/Y | Offscreen mask |
+| --- | --- | ---: | ---: | --- | ---: |
+| 14014 west kick | 2164.375 / 166 | −10 | 2056 | 2153.5 / 184 | 0 |
+| 14055 | 2093.0625 / 176 | −40 | 2056 | 2050 / 203 | 0 |
+| 14056 last visible | 2090.5625 / 176 | −40 | 2056 | 2048.5 / 206 | 0 |
+| 14057 | 2088.0625 / 176 | −40 | 2056 | 2047 / 209 | 4 |
+| 14062 | 2075.5625 / 176 | −40 | 2056 | 2039.5 / 225 | 4 |
+
+The second short-hop kick, from fresh A on 13978, brings Mario within
+23.8125 pixels at shell Y203. Its camera stops at X2075 and the shell
+has offscreen mask 4 on that update. Neither arm produces a same-slot
+low bounce. Original-start pinned FCEUX matches all 186 native full-RAM
+observations for the retained movie. The camera and low-shell result
+qualifies as a local setup observation. No 8-4 split was attempted.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
 ```sh
 python3 -B experiments/E284-eight-three-camera-safe-shell/scout.py facing check
 python3 -B experiments/E284-eight-three-camera-safe-shell/scout.py facing run
-python3 -B experiments/E284-eight-three-camera-safe-shell/scout.py facing report
+python3 -B experiments/E284-eight-three-camera-safe-shell/scout.py short run
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 -B experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E284-eight-three-camera-safe-shell/candidates/visible-deep-shell.fm2 \
+  --out local/experiments/E284/fceux-visible-deep-001 --start 13940 --end 14125
+python3 -B experiments/E284-eight-three-camera-safe-shell/scout.py all report \
+  | diff -u experiments/E284-eight-three-camera-safe-shell/evidence.json -
 ```
 
 Use `short` in place of `facing` for the conditional comparison. Keep
