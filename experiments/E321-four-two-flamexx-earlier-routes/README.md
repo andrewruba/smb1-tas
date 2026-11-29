@@ -41,3 +41,34 @@ earlier playable split warrants calibrated full-run timing from
 power-on. A promising measured input segment warrants a separately
 defined transfer to the project prefix. This comparison itself
 tests only the three published input histories.
+
+## Verified results
+
+All three movies complete their planned observation windows from
+power-on. The first two source entries hold camera X1216 and zero
+saved scroll with destination 47/0. Both reach the correct warp.
+
+| Movie | Playable 4-2 | Source pipe | World 8 pipe | Playable 8-1 |
+| --- | ---: | ---: | ---: | ---: |
+| E311 remake | 6584 | 7161 | 7711 | 7933 |
+| flamexx first warps | 6605 | 7200 | 7765 | 7975 |
+| flamexx second warps | 6584 | 7176 | 7727 | 7933 |
+| flamexx 4-2 playaround | 6584 | — | — | — |
+
+After aligning the start, the two warps movies take 595 and 592
+updates to enter the source pipe, versus 577 for E311. Both follow
+the lower floor at the elapsed checkpoint equivalent to 6843.
+They keep 132 integer camera pixels at X532.5625 and X532.8125,
+trailing E311 by 30.9375 and 30.6875 pixels. Both still trail at
+the approach checkpoint corresponding to 7152. The playaround
+keeps 128 pixels at the running 6982 checkpoint and never enters
+the source pipe through 9500. None of these three recorded lines
+supplies a faster source or usable pace and camera pairing for a
+transfer. [Compact evidence](evidence.json)
+
+```sh
+python3 -B experiments/E321-four-two-flamexx-earlier-routes/compare.py prepare
+python3 -B experiments/E321-four-two-flamexx-earlier-routes/compare.py run
+python3 -B experiments/E321-four-two-flamexx-earlier-routes/compare.py report \
+  | diff -u experiments/E321-four-two-flamexx-earlier-routes/evidence.json -
+```
