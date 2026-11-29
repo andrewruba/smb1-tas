@@ -79,3 +79,53 @@ FCEUX from power-on after coordinating the playback slot. Define a
 controller continuation to the Down latch and playable split if a
 verified return state clears the necessary bound. Keep bulk evidence
 under `local/experiments/E330/`.
+
+## Result
+
+The movement calculation matches all 70 unchanged E122 updates.
+It evaluates 6,528 distinct base histories and 4,736 steering
+variants drawn from 74 base histories, for 788,480 advances after
+deduplication. All 560 movement updates in the eight native replays
+match the model and retain warp control 6. The native E122 control
+matches all 71 pinned full-RAM samples.
+
+| Observation | Frame | Position | Raw X speed | Optimistic X on 7710 |
+| --- | ---: | --- | ---: | ---: |
+| Earliest falling roof-lip crossing | 7626 | X957/Y29 | +39 | — |
+| Earliest right-pipe support | 7655 | X955.875/Y128 | −13 | 828.9375 |
+| Best right-pipe support by return pace | 7658 | X947.5/Y128 | −16 | 825.75 |
+| Best airborne pipe bypass by return pace | 7652 | X964.6875/Y133 | −24 | 823.1875 |
+
+The [best support](candidates/best-support.fm2) uses Left+B on 7610,
+Right+B with A on 7611–7613,
+then Left from 7616. It clears the falling corner at X957/Y33 on
+7634 at raw +8 without a roof reland. The roof side restricts
+leftward movement on 7636–7637. Mario starts moving west on 7640
+and reaches the right pipe at X947.5/Y128 on 7658. Its return
+projection misses the mouth by 12.8125 pixels. The support comes
+one update earlier than E122's at a position 9.75 pixels farther
+east and with eight fewer units of westward raw speed. Across the
+1,694 distinct supports and 2,555 bypasses, none reaches the
+optimistic bound by 7710.
+
+The [earliest lip crossing](candidates/early-lip.fm2) uses a single A
+update on 7607 and Left from 7626. Mario is three pixels higher on
+screen than in E315 and still moving east at raw +39. The east wall
+stops him on 7637 at X978.9375/Y73 and he passes below pipe height
+east of the right pipe. Pinned original-start FCEUX matches all 71
+2 KiB RAM samples from the native replay of each selected witness.
+[Compact evidence](evidence.json) records hashes and contact frames.
+
+```sh
+python3 -B experiments/E330-four-two-late-short-roof-hop/late_short.py check
+python3 -B experiments/E330-four-two-late-short-roof-hop/late_short.py screen
+python3 -B experiments/E330-four-two-late-short-roof-hop/late_short.py native
+for case in best-support early-lip; do
+  QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 -B \
+    experiments/E105-eight-four-nearer-fish/verify.py \
+    --movie "experiments/E330-four-two-late-short-roof-hop/candidates/$case.fm2" \
+    --out "local/experiments/E330/fceux-$case-001" --start 7596 --end 7666
+done
+python3 -B experiments/E330-four-two-late-short-roof-hop/late_short.py report \
+  | diff -u experiments/E330-four-two-late-short-roof-hop/evidence.json -
+```

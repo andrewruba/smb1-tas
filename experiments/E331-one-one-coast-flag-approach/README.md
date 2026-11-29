@@ -80,10 +80,34 @@ finish against **17,868** before reporting any full-run saving.
 [E054 ending clock](../E054-route-prerequisite-audit/ending-clock/README.md) ·
 [Timing convention](../../docs/TIMING.md)
 
-## Results
+## Verified result
 
-[Result rows](results.csv) will record modeled and measured attempts.
-Keep bulk native output and FCEUX traces under `local/experiments/E331/`.
+The native V2 witness uses 1,296 advances and matches all seven
+approach poses through frame 1278. Left+B followed by five B-only
+updates reaches X3148.6875/Y150 with raw/cache 39 and force 28.
+
+All 42,560 coast-containing histories produce 3,231 distinct approach
+poses. Comparing those with the E295 Right/Left endpoints and earlier
+archives leaves 1,272 new contact roots. The contact model completes
+all 4,784,674 advances through 1289, peaking at 56,916 live poses in
+one layer. It gives 13 direct contact classes, all at Y164. The sole
+rightward class has the strongest castle projection.
+
+For that class the [selected original-start movie](candidates/right-facing-y150-contact.fm2)
+uses the E295 force-zero setup, Left+B on 1273–1275, Right+B on
+1276–1277 and B alone on 1278. It reaches X3148.4375/Y150 with
+raw/cache 39, then grabs the pole at X3161.4375/Y164 on 1288 and
+retains rightward motion. Native timing uses 6,936 advances. The
+original-start FCEUX replay through 2520 matches all 26 native
+full-RAM samples. Mario reaches X3266.75 on 1413, a quarter pixel
+short of the castle probe. Castle task 2 starts on 1414, the timer
+writes on 1817, and playable 1-2 starts on **2486**, tying E295
+and R000. The defined coast arm supplies another verified approach
+to the same boundary with zero frames saved to playable 1-2.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+Bulk native output and FCEUX traces live under `local/experiments/E331/`.
 
 ```sh
 for stage in check witness model timing; do
@@ -91,5 +115,6 @@ for stage in check witness model timing; do
 done
 QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
   python3 -B experiments/E331-one-one-coast-flag-approach/coast.py pin
-python3 -B experiments/E331-one-one-coast-flag-approach/coast.py report
+python3 -B experiments/E331-one-one-coast-flag-approach/coast.py report \
+  | diff -u experiments/E331-one-one-coast-flag-approach/evidence.json -
 ```

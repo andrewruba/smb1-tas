@@ -1,0 +1,398 @@
+{
+  "parent_movie_sha256": "2410d4d8c12f2730db20185fd8515c009a3a54cf50688eaa1eb595ee221c5668",
+  "parent_trace_sha256": "def79bd2360e3f03c8af84ffdbe19600819af1035c67159ad5059e8915f312e1",
+  "terrain_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+  "base_schedules": 6720,
+  "variant_schedules": 4736,
+  "base_histories": 6528,
+  "variant_histories": 4736,
+  "selected_bases": 74,
+  "advances": 788480,
+  "groups": {
+    "support": {
+      "distinct": 1694,
+      "best": {
+        "id": "j7611-h3-p2-g1-b7616-2",
+        "history": {
+          "launch": 7611,
+          "hold": 3,
+          "prepare": 66,
+          "glide": 65,
+          "brake_at": 7616,
+          "brake": 2,
+          "steering": []
+        },
+        "frame": 7658,
+        "x": 947.5,
+        "y": 128,
+        "raw_speed": -16,
+        "state": 0,
+        "fraction": 248,
+        "vy": 0,
+        "horizontal_force": 76,
+        "sides": 3,
+        "optimistic_x_on_7710": 825.75,
+        "roof_reland": null,
+        "first_contact": {
+          "frame": 7636,
+          "x": 957.75,
+          "y": 41,
+          "raw_speed": 5,
+          "state": 1,
+          "fraction": 248,
+          "vy": 4,
+          "horizontal_force": 108,
+          "sides": 1,
+          "optimistic_x_on_7710": 803.0
+        }
+      }
+    },
+    "early_support": {
+      "distinct": 1694,
+      "best": {
+        "id": "j7611-h1-p2-g1-b7618-2",
+        "history": {
+          "launch": 7611,
+          "hold": 1,
+          "prepare": 66,
+          "glide": 65,
+          "brake_at": 7618,
+          "brake": 2,
+          "steering": []
+        },
+        "frame": 7655,
+        "x": 955.875,
+        "y": 128,
+        "raw_speed": -13,
+        "state": 0,
+        "fraction": 40,
+        "vy": 0,
+        "horizontal_force": 236,
+        "sides": 3,
+        "optimistic_x_on_7710": 828.9375,
+        "roof_reland": null,
+        "first_contact": null
+      }
+    },
+    "lip": {
+      "distinct": 1635,
+      "best": {
+        "id": "j7607-h1-p1-g1-b7626-2",
+        "history": {
+          "launch": 7607,
+          "hold": 1,
+          "prepare": 65,
+          "glide": 65,
+          "brake_at": 7626,
+          "brake": 2,
+          "steering": []
+        },
+        "frame": 7626,
+        "x": 957.0,
+        "y": 29,
+        "raw_speed": 39,
+        "state": 1,
+        "fraction": 40,
+        "vy": 4,
+        "horizontal_force": 56,
+        "sides": 3,
+        "optimistic_x_on_7710": 842.0625,
+        "roof_reland": null,
+        "first_contact": {
+          "frame": 7637,
+          "x": 978.9375,
+          "y": 73,
+          "raw_speed": 0,
+          "state": 1,
+          "fraction": 40,
+          "vy": 4,
+          "horizontal_force": 108,
+          "sides": 2,
+          "optimistic_x_on_7710": 820.1875
+        }
+      }
+    },
+    "bypass": {
+      "distinct": 2555,
+      "best": {
+        "id": "j7607-h1-p1-g0-b7628-2-s201",
+        "history": {
+          "launch": 7607,
+          "hold": 1,
+          "prepare": 65,
+          "glide": 64,
+          "brake_at": 7628,
+          "brake": 2,
+          "steering": [
+            2,
+            0,
+            1
+          ]
+        },
+        "frame": 7652,
+        "x": 964.6875,
+        "y": 133,
+        "raw_speed": -24,
+        "state": 1,
+        "fraction": 40,
+        "vy": 4,
+        "horizontal_force": 204,
+        "sides": 3,
+        "optimistic_x_on_7710": 823.1875,
+        "roof_reland": null,
+        "first_contact": {
+          "frame": 7636,
+          "x": 978.0625,
+          "y": 69,
+          "raw_speed": 0,
+          "state": 1,
+          "fraction": 40,
+          "vy": 4,
+          "horizontal_force": 16,
+          "sides": 2,
+          "optimistic_x_on_7710": 816.8125
+        }
+      }
+    },
+    "clearance": {
+      "distinct": 2909,
+      "best": {
+        "id": "j7610-h1-p2-g1-b7630-2",
+        "history": {
+          "launch": 7610,
+          "hold": 1,
+          "prepare": 66,
+          "glide": 65,
+          "brake_at": 7630,
+          "brake": 2,
+          "steering": []
+        },
+        "frame": 7637,
+        "x": 978.0,
+        "y": 61,
+        "raw_speed": -2,
+        "state": 1,
+        "fraction": 40,
+        "vy": 4,
+        "horizontal_force": 136,
+        "sides": 3,
+        "optimistic_x_on_7710": 816.875,
+        "roof_reland": null,
+        "first_contact": {
+          "frame": 7636,
+          "x": 978.125,
+          "y": 57,
+          "raw_speed": 0,
+          "state": 1,
+          "fraction": 40,
+          "vy": 4,
+          "horizontal_force": 80,
+          "sides": 2,
+          "optimistic_x_on_7710": 816.875
+        }
+      }
+    },
+    "corner": {
+      "distinct": 3481,
+      "best": {
+        "id": "j7611-h3-p2-g1-b7616-2",
+        "history": {
+          "launch": 7611,
+          "hold": 3,
+          "prepare": 66,
+          "glide": 65,
+          "brake_at": 7616,
+          "brake": 2,
+          "steering": []
+        },
+        "frame": 7634,
+        "x": 957.0,
+        "y": 33,
+        "raw_speed": 8,
+        "state": 1,
+        "fraction": 248,
+        "vy": 4,
+        "horizontal_force": 172,
+        "sides": 3,
+        "optimistic_x_on_7710": 801.5,
+        "roof_reland": null,
+        "first_contact": {
+          "frame": 7636,
+          "x": 957.75,
+          "y": 41,
+          "raw_speed": 5,
+          "state": 1,
+          "fraction": 248,
+          "vy": 4,
+          "horizontal_force": 108,
+          "sides": 1,
+          "optimistic_x_on_7710": 803.0
+        }
+      }
+    }
+  },
+  "qualifying_states": {
+    "support": 0,
+    "bypass": 0
+  },
+  "native": {
+    "checked_histories": 8,
+    "compared_movement_updates": 560,
+    "pinned_control_ram_samples": 71,
+    "counters": {
+      "episodes": 9,
+      "control_replays": 1,
+      "emulated_frames": 8296,
+      "comparison_frames": 70
+    },
+    "trace_sha256": "b80d94a7fe4f03ef7d979404d5a16e09ba283a187e5e994edf44b71c17a3c10f",
+    "selected": [
+      "j7611-h3-p2-g1-b7616-2",
+      "j7611-h1-p2-g1-b7618-2",
+      "j7607-h1-p1-g1-b7626-2",
+      "j7607-h1-p1-g0-b7628-2-s201",
+      "j7610-h1-p2-g1-b7630-2",
+      "j7609-h3-p2-g1-b7617-2",
+      "j7611-h1-p2-g0-b7618-2",
+      "j7607-h1-p1-g0-b7626-2"
+    ]
+  },
+  "pinned": {
+    "best-support": {
+      "id": "j7611-h3-p2-g1-b7616-2",
+      "movie_sha256": "ffa4e1bba9e0a61a09494255a59e8ea7b26db3eaeffd06d29b9333baf3f643ea",
+      "trace_sha256": "f9a1d83cdbf46b566fe852c3ab3826902f27fcfa796c4644b4d6b23973033f26",
+      "matched_ram_samples": 71,
+      "observations": {
+        "lip": {
+          "frame": 7634,
+          "x": 957.0,
+          "y": 33,
+          "raw_speed": 8,
+          "state": 1,
+          "fraction": 248,
+          "vy": 4,
+          "horizontal_force": 172,
+          "sides": 3,
+          "optimistic_x_on_7710": 801.5
+        },
+        "corner": {
+          "frame": 7634,
+          "x": 957.0,
+          "y": 33,
+          "raw_speed": 8,
+          "state": 1,
+          "fraction": 248,
+          "vy": 4,
+          "horizontal_force": 172,
+          "sides": 3,
+          "optimistic_x_on_7710": 801.5
+        },
+        "contact": {
+          "frame": 7636,
+          "x": 957.75,
+          "y": 41,
+          "raw_speed": 5,
+          "state": 1,
+          "fraction": 248,
+          "vy": 4,
+          "horizontal_force": 108,
+          "sides": 1,
+          "optimistic_x_on_7710": 803.0
+        },
+        "clearance": {
+          "frame": 7640,
+          "x": 957.9375,
+          "y": 57,
+          "raw_speed": -2,
+          "state": 1,
+          "fraction": 248,
+          "vy": 4,
+          "horizontal_force": 236,
+          "sides": 3,
+          "optimistic_x_on_7710": 804.3125
+        },
+        "support": {
+          "frame": 7658,
+          "x": 947.5,
+          "y": 128,
+          "raw_speed": -16,
+          "state": 0,
+          "fraction": 248,
+          "vy": 0,
+          "horizontal_force": 76,
+          "sides": 3,
+          "optimistic_x_on_7710": 825.75
+        },
+        "early_support": {
+          "frame": 7658,
+          "x": 947.5,
+          "y": 128,
+          "raw_speed": -16,
+          "state": 0,
+          "fraction": 248,
+          "vy": 0,
+          "horizontal_force": 76,
+          "sides": 3,
+          "optimistic_x_on_7710": 825.75
+        }
+      }
+    },
+    "early-lip": {
+      "id": "j7607-h1-p1-g1-b7626-2",
+      "movie_sha256": "a8c636aaee0b717c998670740008d5b5ce56176e08481dad9f9a6ff42d49b23e",
+      "trace_sha256": "a61a102c558f39d0cb30ac862298df90008d3c5bbbdffe88f2ab1ee965281d75",
+      "matched_ram_samples": 71,
+      "observations": {
+        "lip": {
+          "frame": 7626,
+          "x": 957.0,
+          "y": 29,
+          "raw_speed": 39,
+          "state": 1,
+          "fraction": 40,
+          "vy": 4,
+          "horizontal_force": 56,
+          "sides": 3,
+          "optimistic_x_on_7710": 842.0625
+        },
+        "corner": {
+          "frame": 7627,
+          "x": 959.375,
+          "y": 33,
+          "raw_speed": 38,
+          "state": 1,
+          "fraction": 40,
+          "vy": 4,
+          "horizontal_force": 84,
+          "sides": 3,
+          "optimistic_x_on_7710": 844.5
+        },
+        "contact": {
+          "frame": 7637,
+          "x": 978.9375,
+          "y": 73,
+          "raw_speed": 0,
+          "state": 1,
+          "fraction": 40,
+          "vy": 4,
+          "horizontal_force": 108,
+          "sides": 2,
+          "optimistic_x_on_7710": 820.1875
+        },
+        "bypass": {
+          "frame": 7652,
+          "x": 967.375,
+          "y": 133,
+          "raw_speed": -24,
+          "state": 1,
+          "fraction": 40,
+          "vy": 4,
+          "horizontal_force": 200,
+          "sides": 3,
+          "optimistic_x_on_7710": 825.875
+        }
+      }
+    }
+  }
+}

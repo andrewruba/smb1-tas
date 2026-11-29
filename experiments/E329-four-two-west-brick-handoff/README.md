@@ -31,8 +31,10 @@ grounding, and walking-class launches fall outside this screen.
 Before first contact, allow any nonnegative horizontal increment
 up to 40 sixteenths every update. Grant all possible grounded
 launch positions under the running-speed ceiling, with the real
-X768 edge and Y112 ground. Reject a solid head, side or ordinary
-foot sample before a first deep descending foot on the X800 row.
+X768 edge and Y112 ground. Reject a solid head, an ordinary foot,
+or a blocking right-side sample before the first deep descending
+foot on the X800 row. Allow a left-side sample to retain the forward
+step, as the game does with positive horizontal speed.
 Before the first collision, the observed cap line carries 112 integer
 camera pixels, and the 4-2 scroll routine cannot raise this offset
 when it starts there and moves freely. Grant the most favorable
@@ -61,3 +63,33 @@ or 6923 at the latest. Use at most 160 native histories and 15,000
 native advances. Pin any actual handoff from power-on in FCEUX.
 Any true X680 handoff earns a separately defined recovery and timing
 test. Keep raw observations under `local/experiments/E329/`.
+
+## Result
+
+The vertical calculation matches all 59 archived airborne samples
+before lower support across the pinned E179 and E218 controls. The
+loaded tiles agree in every compared sample. The measured six-foot
+handoffs match the horizontal calculation, including E179's westward
+ejection on 6921 and E218's inward side response on 6922.
+
+The full comparison covers 147 distinct running arcs, 146,365
+relaxed advances and 133,888 retained precontact geometry states.
+A running jump held for 11 updates, launched on 6898, 6899 or
+6900, gives the strongest possible approach. At the most favorable
+fraction on the X680 camera, the first deep foot checks X792.9375
+at Y54. Six later feet get to X797.875. The first side sample at
+Y66 still finds the right face, **1/8 pixel short** of the left
+probe at X798. E179's actual pose is X797.8125, 3/16 pixel short.
+
+These bounds cover the direct dry running arc with the camera set
+before first contact and the consecutive zero-speed correction
+pattern. They leave earlier geometry that changes the camera and
+other recovery patterns open. No profile earned a native trial or
+a continuation to the source-pipe timing check.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+python3 -B experiments/E329-four-two-west-brick-handoff/handoff.py \
+  | diff -u experiments/E329-four-two-west-brick-handoff/evidence.json -
+```
