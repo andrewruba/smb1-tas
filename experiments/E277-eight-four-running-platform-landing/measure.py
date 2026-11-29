@@ -67,6 +67,37 @@ def compare(trace):
     return dict(first_contact=support[0], last_contact=support[-1], full_running_plus_carry=fast)
 
 
+def stock_route(toolchain):
+    archive = LOCAL / "E025/fresh-r000-001"
+    trace = archive / "trace.csv"
+    validation = read_json(archive / "validation.json")
+    assert validation["status"] == "complete" and validation["input_interventions"] == 0
+    assert validation["hashes"]["movie"] == toolchain["baseline"]["movie_sha256"]
+    assert validation["hashes"]["rom"] == toolchain["baseline"]["rom_file_sha256"]
+    assert validation["hashes"]["emulator"] == toolchain["fceux"]["binary_sha256"]
+    assert digest(trace) == validation["output_sha256"][trace.name]
+
+    platforms = {}
+    room_two_selection = None
+    for row in rows(trace):
+        frame, visit = int(row["frame"]), int(row["visit"])
+        if visit == 14 and room_two_selection is None and (row["area_pointer"], row["entrance"]) == ("229", "7"):
+            room_two_selection = dict(frame=frame, camera=256 * int(row["camera_page"]) + int(row["camera_x"]))
+        for slot in range(6):
+            actor = int(row[f"enemy_id{slot}"])
+            if not int(row[f"enemy_flag{slot}"]) or not 0x24 <= actor <= 0x2C:
+                continue
+            x = 256 * int(row[f"enemy_page{slot}"]) + int(row[f"enemy_x{slot}"])
+            span = platforms.setdefault((visit, slot, actor), [frame, frame, x, x])
+            span[1:] = [frame, min(span[2], x), max(span[3], x)]
+    observed = [dict(visit=visit, slot=slot, actor_id=actor, first=first, last=last, min_x=low, max_x=high)
+                for (visit, slot, actor), (first, last, low, high) in sorted(platforms.items())]
+    assert room_two_selection == dict(frame=15682, camera=1025)
+    assert [(p["visit"], p["slot"], p["actor_id"]) for p in observed if p["actor_id"] in (0x28, 0x2A)] == [(14, 4, 0x28)]
+    return dict(trace_sha256=digest(trace), platforms=observed, first_room_two_selection=room_two_selection,
+                earliest_ordinary_positive_carry_camera_update=15566 + 120 + 1)
+
+
 def report():
     native = read_json(NATIVE / "run.json")
     pinned = read_json(PINNED / "validation.json")
@@ -110,7 +141,8 @@ def report():
                 original_root_sha256=sha256(original[FIRST]).hexdigest(), trials=scores,
                 selected_before=pose(first["frame"] - 1, replayed), selected_after=pose(first["frame"] + 1, replayed),
                 trace_sha256=dict(native=digest(native_trace), pinned=digest(pinned_trace), archive=digest(archive_trace)),
-                matched_ram_frames=dict(pinned=len(replayed), archived_baseline=len(archived)))
+                matched_ram_frames=dict(pinned=len(replayed), archived_baseline=len(archived)),
+                stock_route=stock_route(toolchain))
 
 
 if __name__ == "__main__":

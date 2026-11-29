@@ -78,6 +78,25 @@ updates. This measures a one-update platform contribution on the
 delayed route. The first-pipe timing bound above still applies.
 [Compact evidence](evidence.json) retains the positions and hashes.
 
+## Stock route and camera timing
+
+The original-start E025 trace shows that this is the only active
+horizontal carry platform on the baseline route. The two pairs of
+1-2 lifts stay at X2236 and X2476. The 4-2 lift stays at X940, and the
+warp room has an empty enemy stream. The stock source streams for the
+visited rooms also contain just one horizontal carry record. The two
+horizontal writer branches are `XMovingPlatform` and `RightPlatform`.
+
+In 8-4, R000 already selects the correct first-room destination `$e5`/7
+on 15682 at camera X1025. E027 grants an earliest ordinary platform
+load on 15566 and requires at least 120 updates before positive motion.
+Even before allowing for integer rounding, `ScrollHandler` could use
+positive carry on 15687 at the earliest, five updates after the measured
+selection. The verified E277 camera use is on 15729 at X985. The lift
+layouts therefore give no second baseline location for this horizontal
+carry, and the measured first-room setup arrives after its destination
+gate. The E025 trace and actor spans are included in the evidence.
+
 ```sh
 python3 -B scripts/try_inputs_v2.py \
   --config experiments/E277-eight-four-running-platform-landing/replay.json \
