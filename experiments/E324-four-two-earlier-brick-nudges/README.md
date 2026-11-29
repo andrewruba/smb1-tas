@@ -63,3 +63,40 @@ contact in pinned FCEUX. An actual X564.125/132 carry or a
 different qualified route earns the intended source-pipe and
 playable 8-1 check. Store unselected movies and raw traces under
 ignored `local/experiments/E324/`.
+
+## Result
+
+The 25 gap histories took 7,409 native advances and produced nine
+eligible grounded states. The six selected starts produced 1,872
+distinct wall histories in 83,399 advances. Of those, 86 had an eastward
+nudge. The six batches yielded 26 distinct first Y144 support states
+when counted separately by batch.
+
+The strongest contact jumps on 6733, holds A for four updates, and
+presses Left on 6734 and 6735. The camera stays on X231 through six
+eastward nudges from 6744 through 6749. The first nudge is three updates
+earlier than the public donor. On 6750 the first Y144 support leaves
+Mario at X346.4375 with zero speed, also three updates earlier than the
+donor. The collision on that update moves Mario one pixel west, leaving
+115 integer pixels of separation.
+
+For that support, even the pace screen's favorable +2 raw-speed increase
+per update and free one-pixel advances where faster than ordinary motion
+give at most X558.6875 on 6843, 5.4375 pixels short of X564.125. No measured
+support passes the screen, so the conditional recovery and timing trials
+were skipped. The early wall can produce the desired eastward corrections
+but the tested contact takes too long to recover running pace.
+
+Stock FCEUX from power-on matches all 2,048 RAM bytes on the 23 watched
+updates from 6731 through 6753. Three sandboxed launches timed out before
+producing samples. The same movie completed outside the sandbox. The
+startup logs and the completed receipt are retained with the local traces.
+
+[Selected movie](candidates/earlier-wall-contact.fm2) ·
+[Evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+python3 -B experiments/E324-four-two-earlier-brick-nudges/try_wall.py run
+python3 -B experiments/E324-four-two-earlier-brick-nudges/try_wall.py report \
+  | diff -u experiments/E324-four-two-earlier-brick-nudges/evidence.json -
+```
