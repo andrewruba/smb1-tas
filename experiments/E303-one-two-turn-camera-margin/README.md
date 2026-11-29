@@ -113,3 +113,30 @@ python3 -B experiments/E303-one-two-turn-camera-margin/margin.py check
 python3 -B experiments/E303-one-two-turn-camera-margin/margin.py report \
   | diff -u experiments/E303-one-two-turn-camera-margin/evidence.json -
 ```
+
+## Follow-up · Earliest fall to the floor between the pipes
+
+The initial support-range result grants ground in the gap on 3717.
+Before choosing return inputs from a camera-closer landing, check
+whether that support can occur at all by 3718. Keep the same pinned
+starting body position, speed and floor at Y128. Assert the loaded
+columns in the first nine updates' horizontally reachable head
+range have no ceiling through Y144. A dry jump starts at vertical
+speed −4 or −5 and resets both fractional movement bytes. Grant
+the less upward jump and a full raw vertical unit of acceleration
+on each subsequent update. Its first nine displacement updates are
+bounded by −4 through +4, so it cannot get below Y128 before 3710.
+The earliest ordinary east departure is 3708. An ordinary walk-off
+does not advance Y while the grounded horizontal dispatch runs.
+Both kinds of early east departure therefore leave Mario no lower
+than Y128 on their departure update. A west-side departure cannot
+cross from the west pipe-foot limit to the east gap in time.
+
+Reaching Y176 for grounded input by 3718 requires Y176 at the end
+of 3717. Even five pixels per update after the earliest departure
+only reach Y173. Repeat the existing support-range calculation
+with no floor grounding in the gap through 3718. Continue to grant
+any support at the pipe edges, favorable movement after 3718, and
+instant warp mapping at the modeled threshold. Compare the camera
+target to the original favorable bound. This extension adds one
+arm within the original per-arm ceilings and zero emulator trials.
