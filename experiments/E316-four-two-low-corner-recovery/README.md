@@ -94,3 +94,53 @@ or the most useful phase-preserving controller witness, with at most
 two original-start pinned FCEUX replays through 6843. A measured
 X564.125/132 state earns a separately bounded source-pipe trial.
 Keep bulk observations under `local/experiments/E316/`.
+
+## Verified result
+
+Recovery of the five inputs reproduces all 3,336,188 E314 movement
+advances and all per-update layer counts. The 11 changed floor replays
+match the expected first and second foot corrections. Each neutral fall
+reaches X479.5625/Y128 at camera X361 with raw speed zero and timer 16.
+Right on 6796 instead gives X478.625, raw speed +1 and timer 15 for
+each phase. All 12 distinct floor roots, including the E311 stock and
+Right-on-6796 comparisons, proceed to the launch screen.
+
+The 480 launches produce 294 distinct open shelf states. Four meet
+both favorable movement cuts. All four also arise from E311's starting
+phase. The checked E200 calculation uses 179,096 advances on these
+states. With Right+B on the 6814 landing, the strongest support at
+X496 carries remainder 112 and reaches a modeled X563.25. The second
+pass uses B alone on that landing and restores remainder 208 at the
+same X and camera, reproducing E311's X563.5/132 on 6843. This is the
+fastest of the seven carried movies that retains 132 pixels. No tested
+carry improves E311 or qualifies for the earlier source pipe. The
+three batches use 113,579 native advances including controls.
+
+The phase-preserving branch behaves as predicted. After Left+B on
+6797, floor remainders 88, 92 and 100 keep raw speed zero on the
+6798 jump and permit another one-pixel east correction and timer
+refresh. Remainders 104 and 108 instead reach raw +1 and leave the
+timer counting down. The two selected movies make the same change on
+6797–6799 and bracket this threshold.
+
+| Pinned movie | Remainder at 6796 | X / raw speed / remainder / timer at 6798 | X / separation at 6843 |
+| --- | ---: | --- | --- |
+| [Corner remainder 44](candidates/corner-force-44.fm2) | 100 | 481.5625 / 0 / 252 / 16 | 548.4375 / 130 |
+| [Corner remainder 48](candidates/corner-force-48.fm2) | 104 | 480.625 / +1 / 0 / 15 | 548.0625 / 126 |
+
+Pinned FCEUX agrees with all 22 sampled native RAM snapshots for each
+movie. The extra correction buys one update of camera hold on 6798,
+and the retained branch gets another correction on 6799. Both arrive
+on the 6814 shelf farther west and at raw 18, against E311's raw 24.
+The reduced speed leaves both short of the approach screen.
+[Compact evidence](evidence.json)
+
+```sh
+for stage in check paths floors launches carries; do
+  python3 -B experiments/E316-four-two-low-corner-recovery/recover.py "$stage"
+done
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy python3 -B \
+  experiments/E316-four-two-low-corner-recovery/recover.py verify
+python3 -B experiments/E316-four-two-low-corner-recovery/recover.py report \
+  | diff -u experiments/E316-four-two-low-corner-recovery/evidence.json -
+```
