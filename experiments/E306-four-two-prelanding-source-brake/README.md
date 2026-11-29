@@ -39,8 +39,12 @@ for negative velocity. A positive subpixel step with nonpositive
 whole-pixel scroll stays in the previous integer column. Maximal X
 after state merging is therefore a safe upper bound on the entrance
 column, even if the original subpixel phase would actually scroll.
-Require integer X at least 1348. Allow up to 500,000 retained states
-per layer and 30 million distinct modeled transitions per movie.
+Require integer X at least 1348. The screen starts scoring latches on
+7158 because the faster remake can reach at most X1346 on 7156,
+even at running cap throughout. A final move with no positive
+whole-pixel scroll cannot enter a farther-east column on 7157 or
+earlier. Allow up to 500,000 retained states per layer and 30 million
+distinct modeled transitions per movie.
 
 A qualifying bound earns an actual controller test through the
 correct destination, World 8 pipe and playable 8-1. Full-run savings
@@ -49,5 +53,29 @@ arithmetic pass uses saved evidence and no new emulator inputs.
 
 ```sh
 python3 -B experiments/E306-four-two-prelanding-source-brake/bound.py check
-python3 -B experiments/E306-four-two-prelanding-source-brake/bound.py report
+python3 -B experiments/E306-four-two-prelanding-source-brake/bound.py report \
+  | diff -u experiments/E306-four-two-prelanding-source-brake/evidence.json -
 ```
+
+## Result
+
+The source calculation matches all 36 saved FCEUX movement updates.
+Both 7142 roots have the same horizontal movement fields, so one
+relative screen compares both positions. It completes **5,206,507**
+distinct advances and tests 80,547 states just before the 7160 Down.
+All earlier Down cases leave more distance to the required column.
+
+| Starting movie | 7160 upper bound for entrance-column test | Rightmost integer column | Gap to X1348 |
+| --- | ---: | ---: | ---: |
+| Remake | 1347.375 | 1347 | 5/8 pixel |
+| Wider shelf | 1346.875 | 1346 | 1 1/8 pixels |
+
+These values bound the X used for the entrance-column test. A positive
+subpixel move on the final update can add to X but must remain in the
+same column to keep zero saved scroll. Earlier ordinary braking from
+these two roots still misses the mouth even after granting a legal
+landing, effective Down and the necessary camera position. Further
+tests on this route need more pace before 7142, an additional position
+change, or a way to preserve the destination with positive saved
+scroll. No changed controller movie or earlier split qualifies from
+this comparison. [Compact evidence](evidence.json) · [Result rows](results.csv)
