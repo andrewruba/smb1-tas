@@ -1,0 +1,106 @@
+{
+  "new_gameplay_trials": 0,
+  "source_sha256": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+  "baseline_sha256": {
+    "columns.csv": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "trace.csv": "558082d7de5a2e64159893bd3df96615c9a5f66593e85c964a45489f894a919c"
+  },
+  "entrance_evidence_sha256": "73f8fa499f1f7467beb7a6e16655c499f93109e4a7046ab9d25d02f8d0a57fe9",
+  "actor_apex_evidence_sha256": "021f50f2bfe359a0b934ce7fedfbe0fe0bae27ca164f3efd69cab290280d81a3",
+  "decorative_pipe": {
+    "measured_contact": {
+      "frame": 16099,
+      "x": 2261.0625,
+      "y": 128,
+      "raw_speed": 40,
+      "trace_sha256": "79bb477a4673fd7a50a6484a1fcd23ecbec42051ce7c7be18a462767d873e96a",
+      "movie_sha256": "72b82100a617ff47fbb88e7deace75d254373901acf82af101407704596a75b3"
+    },
+    "first_horizontal_foot_frame": 16099,
+    "previous_frame_x_bound": 2259.8125,
+    "required_foot_x": 2260,
+    "side_contact_x": 2259,
+    "side_contact_y": 136,
+    "last_supported_x": 2300.9375,
+    "minimum_updates_to_raised_foot": 48,
+    "running_jump_apex_y": 45.5,
+    "standing_head_min_integer_y": 49,
+    "ceiling_bottom_y": 47
+  },
+  "later_paratroopa": {
+    "measured_birth": {
+      "frame": 16112,
+      "x": 2480,
+      "y": 184,
+      "camera": 2181
+    },
+    "needed_camera_x": 2177,
+    "minimum_prior_x_near": 2255,
+    "minimum_prior_x_far": 2286,
+    "earliest_birth": 16098,
+    "first_box_overlap": 16168,
+    "one_update_earlier_edges": [
+      2446,
+      2447
+    ],
+    "counter_observations": {
+      "E129": {
+        "trace_sha256": "4303da787cdfe0d2716f2c1782069acca45f293d08728829a6eba9d7161756bb",
+        "movie_sha256": "364a2da5f5490b698d2437afd38ed20e9428cf9d8d169daf6c9936d16a6bdfac",
+        "room_start": 15917,
+        "first_frame": 16167,
+        "counters": [
+          114,
+          115,
+          116
+        ]
+      },
+      "3665M": {
+        "trace_sha256": "570d39a3545a5ede6edc5d3b18bfdf99490b7c8e8ecc741871b292599db420ae",
+        "movie_sha256": "1b8b0a78dacddab461fcbb6f50441f69e0a68d716018124026d36992cc4ee380",
+        "room_start": 65208,
+        "first_frame": 65458,
+        "counters": [
+          114,
+          115,
+          116
+        ]
+      },
+      "3728M": {
+        "trace_sha256": "ca229c949f6303c1c46d9c69154af2082716e7d03adf7926a2208cf4dfef9ec0",
+        "movie_sha256": "a9a3403b639cd30bd06d721ebb44449555ac64f979d95b3ce1c77642bc4ba423",
+        "room_start": 65166,
+        "first_frame": 65416,
+        "counters": [
+          114,
+          115,
+          116
+        ]
+      }
+    },
+    "first_collision_update": 16169,
+    "last_pipe_update": 16183,
+    "remaining_motion_updates": 14,
+    "gravity_schedule": [
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      64,
+      144,
+      144,
+      144,
+      144,
+      144
+    ],
+    "floor_enemy_apex_y": 141,
+    "floor_enemy_apex_foot_y": 165,
+    "highest_granted_stomp_player_y": 118,
+    "best_descending_y": 77.78125,
+    "largest_enemy_y_that_can_supply_height": 132
+  }
+}
