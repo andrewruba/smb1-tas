@@ -1,0 +1,524 @@
+{
+  "definition_commit": "8ada90c",
+  "public_id": "638765172873583884",
+  "author": "flamexx",
+  "input_rows": 13249,
+  "from_power_on": true,
+  "unchanged_inputs": true,
+  "source_sha256": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+  "launch_hashes": {
+    "movie": "ba82e889eb37f522a9c932a7a5dd91e13d4b21c8265d83a343f5f3b12c71990e",
+    "rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "emulator": "7f8c4de60471037d7122dc9ca8801987fcdf186736c7d081d576260ddd8b9a05",
+    "worker": "15994dbe8f71ec2d37d5b63555b983bf54e8e9759a4425f300b8a75b62fe385d",
+    "driver": "a1905eba4bbc852a62ca13b54aa6c2bf7ed57cbcad0d62a8af21867264066945"
+  },
+  "receipt_sha256": "60a8010291b81bd701d4fca0334a139b3ad8fc1a76d63005f7d4ef0942a2f664",
+  "trace_sha256": "95363542d19498b39219991ced835384eef7ad7c014ec356bdf2a94e205a51c1",
+  "hooks_sha256": "39a7c9858fca3c246ba3d443bbd25fb21dbda98d28f6c021b7cf1dbfd79b3ad1",
+  "observed_through": 8000,
+  "r000": {
+    "receipt_sha256": "e689b80bf7e021690864539841740525ea3c05b7ab5be531f42e46c73b90c57f",
+    "movie_sha256": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+    "trace_sha256": "a57a4de9180de4685d006811b6ae574e342d5af58f3cc345f82fb26f5156107f",
+    "timing": {
+      "playable_1_1": 196,
+      "flag": 1288,
+      "flag_y": 164,
+      "clock": 370,
+      "castle_task_2": 1414,
+      "grab_to_task_2": 126,
+      "fireworks": 255,
+      "six_tick_timer": 1817,
+      "playable_1_2": 2486,
+      "elapsed": 2290
+    }
+  },
+  "e060": {
+    "receipt_sha256": "4e5463003797b42abfeb34b036ad2d86c6442b068bf7481f6ee956d90053c076",
+    "movie_sha256": "923d6a5d9725d4c349cd8ecd624aac791e8bfab33c09a9a7810694ad904b38a9",
+    "trace_sha256": "3fd68e27d7b8251b2b485c72f5fb906f627933b4437cb503acf77f73774032df",
+    "timing": {
+      "playable_1_1": 196,
+      "flag": 4401,
+      "flag_y": 166,
+      "clock": 225,
+      "castle_task_2": 4402,
+      "grab_to_task_2": 1,
+      "fireworks": 255,
+      "six_tick_timer": 4660,
+      "playable_1_2": 5319,
+      "elapsed": 5123
+    }
+  },
+  "flamexx": {
+    "playable_1_1": 196,
+    "flag": 5735,
+    "flag_y": 166,
+    "clock": 175,
+    "castle_task_2": 5737,
+    "grab_to_task_2": 2,
+    "fireworks": 255,
+    "six_tick_timer": 5945,
+    "playable_1_2": 6617,
+    "elapsed": 6421
+  },
+  "geometry": {
+    "koopa_slot": 1,
+    "koopa_id": 0,
+    "revival_to_restomp": 3502,
+    "rightward_motion_updates": 3501,
+    "surface_only_through_flag": true,
+    "grounded_at_or_below_y192": 0,
+    "checkpoints": [
+      {
+        "player": {
+          "frame": 1300,
+          "x": 1494.0625,
+          "y": 176,
+          "raw_x": 4,
+          "raw_y": 0,
+          "state": 0,
+          "engine": 8,
+          "moving": 1,
+          "camera": 1409,
+          "collision": 255,
+          "size": 0,
+          "status": 2,
+          "crouch": 0,
+          "bbox": 0
+        },
+        "koopa": {
+          "x": 1712.5,
+          "y": 184,
+          "state": 0,
+          "direction": 2,
+          "raw_x": -8,
+          "raw_y": 0,
+          "contact": 0,
+          "timer": 0
+        }
+      },
+      {
+        "player": {
+          "frame": 1904,
+          "x": 1413.5625,
+          "y": 170,
+          "raw_x": 6,
+          "raw_y": 4,
+          "state": 1,
+          "engine": 8,
+          "moving": 1,
+          "camera": 1411,
+          "collision": 255,
+          "size": 0,
+          "status": 2,
+          "crouch": 0,
+          "bbox": 0
+        },
+        "koopa": {
+          "x": 1410.5,
+          "y": 194,
+          "state": 1,
+          "direction": 2,
+          "raw_x": -8,
+          "raw_y": 2,
+          "contact": 0,
+          "timer": 0
+        }
+      },
+      {
+        "player": {
+          "frame": 1905,
+          "x": 1414.0,
+          "y": 174,
+          "raw_x": 7,
+          "raw_y": -4,
+          "state": 1,
+          "engine": 8,
+          "moving": 1,
+          "camera": 1411,
+          "collision": 255,
+          "size": 0,
+          "status": 2,
+          "crouch": 0,
+          "bbox": 0
+        },
+        "koopa": {
+          "x": 1410.5,
+          "y": 194,
+          "state": 4,
+          "direction": 2,
+          "raw_x": -8,
+          "raw_y": 2,
+          "contact": 1,
+          "timer": 16
+        }
+      },
+      {
+        "player": {
+          "frame": 2230,
+          "x": 1411.6875,
+          "y": 120,
+          "raw_x": -13,
+          "raw_y": -2,
+          "state": 1,
+          "engine": 8,
+          "moving": 2,
+          "camera": 1411,
+          "collision": 255,
+          "size": 0,
+          "status": 2,
+          "crouch": 0,
+          "bbox": 0
+        },
+        "koopa": {
+          "x": 1410.5,
+          "y": 194,
+          "state": 4,
+          "direction": 2,
+          "raw_x": -8,
+          "raw_y": 2,
+          "contact": 0,
+          "timer": 1
+        }
+      },
+      {
+        "player": {
+          "frame": 2231,
+          "x": 1411.9375,
+          "y": 118,
+          "raw_x": -12,
+          "raw_y": -2,
+          "state": 1,
+          "engine": 8,
+          "moving": 2,
+          "camera": 1411,
+          "collision": 255,
+          "size": 0,
+          "status": 2,
+          "crouch": 0,
+          "bbox": 0
+        },
+        "koopa": {
+          "x": 1410.5,
+          "y": 194,
+          "state": 0,
+          "direction": 1,
+          "raw_x": 8,
+          "raw_y": 2,
+          "contact": 0,
+          "timer": 0
+        }
+      },
+      {
+        "player": {
+          "frame": 5732,
+          "x": 3158.0,
+          "y": 169,
+          "raw_x": 0,
+          "raw_y": 4,
+          "state": 1,
+          "engine": 8,
+          "moving": 2,
+          "camera": 3038,
+          "collision": 253,
+          "size": 0,
+          "status": 2,
+          "crouch": 0,
+          "bbox": 0
+        },
+        "koopa": {
+          "x": 3161.0,
+          "y": 194,
+          "state": 0,
+          "direction": 1,
+          "raw_x": 8,
+          "raw_y": 2,
+          "contact": 0,
+          "timer": 0
+        }
+      },
+      {
+        "player": {
+          "frame": 5733,
+          "x": 3159.0,
+          "y": 173,
+          "raw_x": 0,
+          "raw_y": -4,
+          "state": 1,
+          "engine": 8,
+          "moving": 2,
+          "camera": 3038,
+          "collision": 253,
+          "size": 0,
+          "status": 2,
+          "crouch": 0,
+          "bbox": 0
+        },
+        "koopa": {
+          "x": 3161.0,
+          "y": 194,
+          "state": 4,
+          "direction": 1,
+          "raw_x": 8,
+          "raw_y": 2,
+          "contact": 1,
+          "timer": 16
+        }
+      }
+    ],
+    "final_approach": [
+      {
+        "frame": 5730,
+        "x": 3155.8125,
+        "y": 161,
+        "raw_x": 36,
+        "raw_y": 4,
+        "state": 1,
+        "engine": 8,
+        "moving": 1,
+        "camera": 3035,
+        "collision": 255,
+        "size": 0,
+        "status": 2,
+        "crouch": 0,
+        "bbox": 0
+      },
+      {
+        "frame": 5731,
+        "x": 3157.0625,
+        "y": 165,
+        "raw_x": 0,
+        "raw_y": 4,
+        "state": 1,
+        "engine": 8,
+        "moving": 1,
+        "camera": 3038,
+        "collision": 254,
+        "size": 0,
+        "status": 2,
+        "crouch": 0,
+        "bbox": 0
+      },
+      {
+        "frame": 5732,
+        "x": 3158.0,
+        "y": 169,
+        "raw_x": 0,
+        "raw_y": 4,
+        "state": 1,
+        "engine": 8,
+        "moving": 2,
+        "camera": 3038,
+        "collision": 253,
+        "size": 0,
+        "status": 2,
+        "crouch": 0,
+        "bbox": 0
+      },
+      {
+        "frame": 5733,
+        "x": 3159.0,
+        "y": 173,
+        "raw_x": 0,
+        "raw_y": -4,
+        "state": 1,
+        "engine": 8,
+        "moving": 2,
+        "camera": 3038,
+        "collision": 253,
+        "size": 0,
+        "status": 2,
+        "crouch": 0,
+        "bbox": 0
+      },
+      {
+        "frame": 5734,
+        "x": 3158.125,
+        "y": 169,
+        "raw_x": 0,
+        "raw_y": -4,
+        "state": 1,
+        "engine": 8,
+        "moving": 1,
+        "camera": 3038,
+        "collision": 254,
+        "size": 0,
+        "status": 2,
+        "crouch": 0,
+        "bbox": 0
+      },
+      {
+        "frame": 5735,
+        "x": 3161.0625,
+        "y": 166,
+        "raw_x": 0,
+        "raw_y": -3,
+        "state": 3,
+        "engine": 5,
+        "moving": 2,
+        "camera": 3038,
+        "collision": 255,
+        "size": 0,
+        "status": 2,
+        "crouch": 0,
+        "bbox": 0
+      },
+      {
+        "frame": 5736,
+        "x": 3162.0625,
+        "y": 166,
+        "raw_x": 0,
+        "raw_y": 0,
+        "state": 2,
+        "engine": 5,
+        "moving": 2,
+        "camera": 3038,
+        "collision": 253,
+        "size": 0,
+        "status": 2,
+        "crouch": 0,
+        "bbox": 0
+      },
+      {
+        "frame": 5737,
+        "x": 3161.125,
+        "y": 166,
+        "raw_x": 0,
+        "raw_y": 0,
+        "state": 2,
+        "engine": 5,
+        "moving": 1,
+        "camera": 3038,
+        "collision": 254,
+        "size": 0,
+        "status": 2,
+        "crouch": 0,
+        "bbox": 0
+      }
+    ],
+    "instruction_hooks": [
+      {
+        "frame": 5731,
+        "site": "foot_check",
+        "a": 97,
+        "x": 3158.0625,
+        "y": 165,
+        "raw_y": 4,
+        "moving": 1,
+        "counter": 97
+      },
+      {
+        "frame": 5731,
+        "site": "impede",
+        "a": 1,
+        "x": 3158.0625,
+        "y": 165,
+        "raw_y": 4,
+        "moving": 1,
+        "counter": 1
+      },
+      {
+        "frame": 5732,
+        "site": "impede",
+        "a": 2,
+        "x": 3157.0,
+        "y": 169,
+        "raw_y": 4,
+        "moving": 2,
+        "counter": 2
+      },
+      {
+        "frame": 5733,
+        "site": "impede",
+        "a": 2,
+        "x": 3158.0,
+        "y": 173,
+        "raw_y": 4,
+        "moving": 2,
+        "counter": 2
+      },
+      {
+        "frame": 5733,
+        "site": "flag_slide",
+        "a": 1,
+        "x": 3159.0,
+        "y": 173,
+        "raw_y": -4,
+        "moving": 2,
+        "counter": 0
+      },
+      {
+        "frame": 5734,
+        "site": "side_check",
+        "a": 97,
+        "x": 3159.125,
+        "y": 169,
+        "raw_y": -4,
+        "moving": 1,
+        "counter": 1
+      },
+      {
+        "frame": 5734,
+        "site": "impede",
+        "a": 97,
+        "x": 3159.125,
+        "y": 169,
+        "raw_y": -4,
+        "moving": 1,
+        "counter": 1
+      },
+      {
+        "frame": 5735,
+        "site": "flag_contact",
+        "a": 37,
+        "x": 3158.0625,
+        "y": 166,
+        "raw_y": -3,
+        "moving": 2,
+        "counter": 1
+      },
+      {
+        "frame": 5735,
+        "site": "flag_finish",
+        "a": 166,
+        "x": 3161.0625,
+        "y": 166,
+        "raw_y": -3,
+        "moving": 2,
+        "counter": 0
+      },
+      {
+        "frame": 5736,
+        "site": "impede",
+        "a": 2,
+        "x": 3161.0625,
+        "y": 166,
+        "raw_y": 0,
+        "moving": 2,
+        "counter": 2
+      },
+      {
+        "frame": 5737,
+        "site": "impede",
+        "a": 1,
+        "x": 3162.125,
+        "y": 166,
+        "raw_y": 0,
+        "moving": 1,
+        "counter": 1
+      },
+      {
+        "frame": 5737,
+        "site": "timer_fireworks",
+        "a": 210,
+        "x": 3161.125,
+        "y": 166,
+        "raw_y": 0,
+        "moving": 1,
+        "counter": 255
+      }
+    ]
+  }
+}
