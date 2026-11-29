@@ -74,3 +74,49 @@ inputs. Read actual World 8 latch and playable 8-1 through 7940.
 An actual earlier arrival earns a separately retimed original-start
 replay through the displayed axe and ending. Keep unselected
 movies and bulk logs under `local/experiments/E310/`.
+
+## Verified result
+
+The [four-tap movie](candidates/early-main-roof.fm2) reaches all
+four projected supports at raw speed 40. Original-start FCEUX matches
+all 136 native RAM samples. The main roof is grounded on **7546**, 14
+updates earlier than E122. X remains identical to E122 throughout
+the window, and warp control 6 and camera X770 still occur on 7596.
+
+The 416 early-jump histories produce 20 roof fractions at 7620.
+Checking the exact fall signature for all 256 fraction bytes yields
+only the two profiles already covered by E162 and E206. The planned
+continuation for a new profile therefore does not earn a replay.
+
+The 11,016 earlier airborne turns produce 1,140 distinct right-pipe
+supports. The 12 selected native histories match all 1,428 modeled
+movement updates. The two selected pinned replays each match 120
+full-RAM samples from native. The [near-lip movie](candidates/near-lip.fm2)
+relands on the roof at X917.0625 on 7610 and runs through
+X954.5625/Y32 at raw 40 on 7625. The [best pipe support](candidates/support.fm2)
+reaches X951.5/Y128 at raw −14 on 7656. Even with two extra raw
+speed units of westward acceleration per update up to the cap,
+it projects X826.25 at the deadline, **13.3125 pixels short**.
+
+The strongest westward-clearance history reaches X959.1875/Y63
+on 7640. Its actual right-pipe landing is X950.5 on 7657 at
+raw −15, leaving an optimistic X827 on the deadline. No changed
+history qualifies for the World 8 timing return, and no earlier
+playable split or finish has been measured. [Compact evidence](evidence.json)
+
+```sh
+python3 -B experiments/E310-four-two-early-main-roof/stairs.py pilot
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 -B experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E310-four-two-early-main-roof/candidates/early-main-roof.fm2 \
+  --out local/experiments/E310/fceux-pilot-001 --start 7465 --end 7600
+python3 -B experiments/E310-four-two-early-main-roof/stairs.py follow
+for case in support near-lip; do
+  QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+    python3 -B experiments/E105-eight-four-nearer-fish/verify.py \
+    --movie "experiments/E310-four-two-early-main-roof/candidates/$case.fm2" \
+    --out "local/experiments/E310/fceux-$case-001" --start 7546 --end 7665
+done
+python3 -B experiments/E310-four-two-early-main-roof/stairs.py report \
+  | diff -u experiments/E310-four-two-early-main-roof/evidence.json -
+```

@@ -4,6 +4,7 @@
 import argparse
 import json
 from pathlib import Path
+import subprocess
 import sys
 
 
@@ -14,7 +15,9 @@ OUT = LOCAL / "E311"
 BASE = ROOT / "movies/reference/happylee-smb-warps-1715M.fm2"
 REMAKE = LOCAL / "E236/remake.fm2"
 TRANSFER = OUT / "transfer.fm2"
+RETAINED = HERE / "candidates/remake-from-r000.fm2"
 PIN = OUT / "fceux-transfer-001"
+NATIVE = OUT / "native-001"
 START, LAST, BRANCH, SHELF, END = 6584, 7933, 6770, 6843, 7940
 STATE = (0x75F, 0x75C, 0x770, 0x772, 0x0E, 0x74E, 0x750, 0x751)
 EVENTS = {
@@ -58,6 +61,8 @@ def prepare():
         assert TRANSFER.read_bytes() == movie
     else:
         TRANSFER.write_bytes(movie)
+    if RETAINED.exists():
+        assert RETAINED.read_bytes() == movie
     _, _, _, transferred = clip.read_movie(TRANSFER)
     assert transferred[:START] == base_inputs[:START] and transferred[LAST:] == base_inputs[LAST:]
     assert all(row[1] == donor[1] and (row[0], row[2]) == (prior[0], prior[2])
@@ -103,8 +108,42 @@ def run():
     clip.run_case(OUT / "beam", first, anchor, inputs)
 
 
+def native_control():
+    split = {f"0x{address:04x}": value for address, value in zip(STATE, EVENTS["playable_8_1"], strict=True)}
+    config = dict(schema_version=2, branch_frame=START, end_frame=END,
+                  trials=[dict(id="same-input", edits=[])], references={}, continuations=[],
+                  milestones=[dict(id="playable-eight-one", kind="diagnostic", start_frame=LAST - 21,
+                                   end_frame=END, when=split)],
+                  trace_windows=[dict(start_frame=START, end_frame=END)],
+                  limits=dict(max_episodes=2, max_emulated_frames=START + 3 * (END - START)))
+    path = OUT / "native.json"
+    with path.open("x") as stream:
+        json.dump(config, stream, indent=2)
+    subprocess.run([sys.executable, "-B", str(ROOT / "scripts/try_inputs_v2.py"), "--movie", str(TRANSFER),
+                    "--config", str(path), "--out", str(NATIVE)], cwd=ROOT, check=True)
+
+
+def native_report():
+    receipt = json.loads((NATIVE / "run.json").read_text())
+    path = NATIVE / "trace.csv"
+    assert receipt["status"] == "complete" and receipt["outputs_sha256"][path.name] == clip.digest(path)
+    assert receipt["hashes_sha256"]["movie"] == clip.digest(TRANSFER)
+    assert receipt["counters"]["control_replays"] == 1
+    pin = clip.archived(PIN, TRANSFER)
+    episodes = {}
+    for row in clip.rows(path):
+        episodes.setdefault(row["episode_id"], {})[int(row["frame"])] = bytes.fromhex(row["ram_hex"])
+    assert list(episodes) == ["baseline", "same-input"]
+    assert episodes["baseline"] == episodes["same-input"]
+    assert list(episodes["baseline"]) == list(range(START, END + 1))
+    matches = sum(episodes["baseline"][frame] == pin[frame] for frame in range(START, END + 1))
+    return dict(confirmed_samples=matches, sampled_frames=END-START+1, trace_sha256=clip.digest(path))
+
+
 def report():
     result = observation()
+    if (NATIVE / "run.json").is_file():
+        result["native_control"] = native_report()
     if (OUT / "beam/complete.txt").is_file():
         first, anchor, _, _, _ = search_setup()
         result["beam"], _ = clip.inspect_case(OUT / "beam", clip.digest(TRANSFER), first, anchor)
@@ -113,6 +152,6 @@ def report():
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("stage", choices=("prepare", "run", "report"))
+    parser.add_argument("stage", choices=("prepare", "native", "run", "report"))
     args = parser.parse_args()
-    {"prepare": prepare, "run": run, "report": report}[args.stage]()
+    {"prepare": prepare, "native": native_control, "run": run, "report": report}[args.stage]()

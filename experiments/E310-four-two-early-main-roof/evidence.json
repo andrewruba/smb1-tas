@@ -1,0 +1,419 @@
+{
+  "parent_movie_sha256": "2410d4d8c12f2730db20185fd8515c009a3a54cf50688eaa1eb595ee221c5668",
+  "parent_trace_sha256": "def79bd2360e3f03c8af84ffdbe19600819af1035c67159ad5059e8915f312e1",
+  "terrain_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+  "checked_parent_updates": 176,
+  "pilot_movie_sha256": "cd280dba13e0b5bed691d0ccfe343b17541176335d73831428b839831ae06ed4",
+  "pilot_trace_sha256": "a2aa5108840511bbe0c961871bc0f1bf8f959111a44501a74c197366d17967e7",
+  "pilot_full_ram_updates": 136,
+  "pilot_contacts": [
+    {
+      "frame": 7510,
+      "x": 667.0625,
+      "y": 128,
+      "raw_speed": 40,
+      "state": 0,
+      "fraction": 40
+    },
+    {
+      "frame": 7522,
+      "x": 697.0625,
+      "y": 96,
+      "raw_speed": 40,
+      "state": 0,
+      "fraction": 168
+    },
+    {
+      "frame": 7534,
+      "x": 727.0625,
+      "y": 64,
+      "raw_speed": 40,
+      "state": 0,
+      "fraction": 168
+    },
+    {
+      "frame": 7546,
+      "x": 757.0625,
+      "y": 32,
+      "raw_speed": 40,
+      "state": 0,
+      "fraction": 168
+    },
+    {
+      "frame": 7596,
+      "x": 882.0625,
+      "y": 32,
+      "raw_speed": 40,
+      "state": 0,
+      "fraction": 168
+    }
+  ],
+  "later": {
+    "early_relands": {
+      "histories": 416,
+      "grounded_fractions": [
+        0,
+        32,
+        40,
+        48,
+        64,
+        80,
+        88,
+        104,
+        112,
+        120,
+        128,
+        136,
+        144,
+        168,
+        184,
+        192,
+        200,
+        208,
+        216,
+        248
+      ],
+      "new_signatures": 0,
+      "total_signatures": 2,
+      "advances": 30784
+    },
+    "aerial_turns": {
+      "histories": 11016,
+      "advances": 1310904,
+      "distinct_right_pipe": 1140,
+      "distinct_near_lip_groundings": 6531,
+      "distinct_clearances": 2045,
+      "best_support": {
+        "frame": 7656,
+        "x": 951.5,
+        "y": 128,
+        "raw_speed": -14,
+        "state": 0,
+        "fraction": 80,
+        "optimistic_x_on_7710": 826.25,
+        "kind": "right-pipe",
+        "id": "j7583-h24-p2-b7617",
+        "controls": [
+          7583,
+          24,
+          66,
+          7617
+        ]
+      },
+      "earliest_near_lip": {
+        "frame": 7625,
+        "x": 954.5625,
+        "y": 32,
+        "raw_speed": 40,
+        "state": 0,
+        "fraction": 168,
+        "optimistic_x_on_7710": 839.5625,
+        "kind": "near-roof",
+        "id": "j7568-h17-p1-b7625",
+        "controls": [
+          7568,
+          17,
+          65,
+          7625
+        ]
+      },
+      "best_clearance": {
+        "frame": 7640,
+        "x": 959.1875,
+        "y": 63,
+        "raw_speed": -1,
+        "state": 1,
+        "fraction": 32,
+        "optimistic_x_on_7710": 806.75,
+        "kind": "clearance",
+        "id": "j7580-h28-p2-b7617",
+        "controls": [
+          7580,
+          28,
+          66,
+          7617
+        ]
+      }
+    },
+    "leaders": [
+      {
+        "frame": 7656,
+        "x": 951.5,
+        "y": 128,
+        "raw_speed": -14,
+        "state": 0,
+        "fraction": 80,
+        "optimistic_x_on_7710": 826.25,
+        "kind": "right-pipe",
+        "id": "j7583-h24-p2-b7617",
+        "controls": [
+          7583,
+          24,
+          66,
+          7617
+        ]
+      },
+      {
+        "frame": 7656,
+        "x": 951.625,
+        "y": 128,
+        "raw_speed": -14,
+        "state": 0,
+        "fraction": 216,
+        "optimistic_x_on_7710": 826.375,
+        "kind": "right-pipe",
+        "id": "j7584-h22-p2-b7617",
+        "controls": [
+          7584,
+          22,
+          66,
+          7617
+        ]
+      },
+      {
+        "frame": 7656,
+        "x": 951.625,
+        "y": 128,
+        "raw_speed": -14,
+        "state": 0,
+        "fraction": 0,
+        "optimistic_x_on_7710": 826.375,
+        "kind": "right-pipe",
+        "id": "j7584-h23-p2-b7617",
+        "controls": [
+          7584,
+          23,
+          66,
+          7617
+        ]
+      },
+      {
+        "frame": 7656,
+        "x": 951.9375,
+        "y": 128,
+        "raw_speed": -14,
+        "state": 0,
+        "fraction": 64,
+        "optimistic_x_on_7710": 826.6875,
+        "kind": "right-pipe",
+        "id": "j7576-h32-p2-b7617",
+        "controls": [
+          7576,
+          32,
+          66,
+          7617
+        ]
+      },
+      {
+        "frame": 7625,
+        "x": 954.5625,
+        "y": 32,
+        "raw_speed": 40,
+        "state": 0,
+        "fraction": 168,
+        "optimistic_x_on_7710": 839.5625,
+        "kind": "near-roof",
+        "id": "j7568-h17-p1-b7625",
+        "controls": [
+          7568,
+          17,
+          65,
+          7625
+        ]
+      },
+      {
+        "frame": 7625,
+        "x": 954.5625,
+        "y": 32,
+        "raw_speed": 40,
+        "state": 0,
+        "fraction": 168,
+        "optimistic_x_on_7710": 839.5625,
+        "kind": "near-roof",
+        "id": "j7568-h17-p1-b7626",
+        "controls": [
+          7568,
+          17,
+          65,
+          7626
+        ]
+      },
+      {
+        "frame": 7625,
+        "x": 954.5625,
+        "y": 32,
+        "raw_speed": 40,
+        "state": 0,
+        "fraction": 200,
+        "optimistic_x_on_7710": 839.5625,
+        "kind": "near-roof",
+        "id": "j7568-h18-p1-b7625",
+        "controls": [
+          7568,
+          18,
+          65,
+          7625
+        ]
+      },
+      {
+        "frame": 7625,
+        "x": 954.5625,
+        "y": 32,
+        "raw_speed": 40,
+        "state": 0,
+        "fraction": 200,
+        "optimistic_x_on_7710": 839.5625,
+        "kind": "near-roof",
+        "id": "j7568-h18-p1-b7626",
+        "controls": [
+          7568,
+          18,
+          65,
+          7626
+        ]
+      },
+      {
+        "frame": 7640,
+        "x": 959.1875,
+        "y": 63,
+        "raw_speed": -1,
+        "state": 1,
+        "fraction": 32,
+        "optimistic_x_on_7710": 806.75,
+        "kind": "clearance",
+        "id": "j7580-h28-p2-b7617",
+        "controls": [
+          7580,
+          28,
+          66,
+          7617
+        ]
+      },
+      {
+        "frame": 7640,
+        "x": 959.1875,
+        "y": 58,
+        "raw_speed": -1,
+        "state": 1,
+        "fraction": 120,
+        "optimistic_x_on_7710": 806.75,
+        "kind": "clearance",
+        "id": "j7580-h29-p2-b7617",
+        "controls": [
+          7580,
+          29,
+          66,
+          7617
+        ]
+      },
+      {
+        "frame": 7640,
+        "x": 959.375,
+        "y": 61,
+        "raw_speed": -1,
+        "state": 1,
+        "fraction": 88,
+        "optimistic_x_on_7710": 806.9375,
+        "kind": "clearance",
+        "id": "j7581-h27-p2-b7617",
+        "controls": [
+          7581,
+          27,
+          66,
+          7617
+        ]
+      },
+      {
+        "frame": 7640,
+        "x": 959.375,
+        "y": 59,
+        "raw_speed": -1,
+        "state": 1,
+        "fraction": 32,
+        "optimistic_x_on_7710": 806.9375,
+        "kind": "clearance",
+        "id": "j7581-h28-p2-b7617",
+        "controls": [
+          7581,
+          28,
+          66,
+          7617
+        ]
+      }
+    ],
+    "matched_native_updates": 1428
+  },
+  "verified_follow_ups": {
+    "support": {
+      "movie_sha256": "c634f67c95c34168046e78275d702af5f13cd8f92c50a87741ac6f367a0da6a9",
+      "trace_sha256": "8fed45a35edcf6f9c35734fae81a3f0068ecae335e62ab33c32c7de8794c702c",
+      "matched_full_ram_updates": 120,
+      "first_support": {
+        "frame": 7656,
+        "x": 951.5,
+        "y": 128,
+        "raw_speed": -14,
+        "state": 0,
+        "fraction": 80
+      },
+      "outcome": {
+        "frame": 7656,
+        "x": 951.5,
+        "y": 128,
+        "raw_speed": -14,
+        "state": 0,
+        "fraction": 80,
+        "optimistic_x_on_7710": 826.25,
+        "kind": "right-pipe",
+        "id": "j7583-h24-p2-b7617",
+        "controls": [
+          7583,
+          24,
+          66,
+          7617
+        ]
+      }
+    },
+    "near-lip": {
+      "movie_sha256": "4e89e963036a540247ff070fbb1cfe2e5823825395dcfb8d54bec972e8790b2e",
+      "trace_sha256": "ec0c1c6c74acb32a5e43eace594d87a37e70072ceea602a0a78f3357ef9003b5",
+      "matched_full_ram_updates": 120,
+      "first_support": {
+        "frame": 7610,
+        "x": 917.0625,
+        "y": 32,
+        "raw_speed": 40,
+        "state": 0,
+        "fraction": 168
+      },
+      "outcome": {
+        "frame": 7625,
+        "x": 954.5625,
+        "y": 32,
+        "raw_speed": 40,
+        "state": 0,
+        "fraction": 168,
+        "optimistic_x_on_7710": 839.5625,
+        "kind": "near-roof",
+        "id": "j7568-h17-p1-b7625",
+        "controls": [
+          7568,
+          17,
+          65,
+          7625
+        ]
+      }
+    }
+  },
+  "best_clearance_landing": {
+    "frame": 7657,
+    "x": 950.5,
+    "y": 128,
+    "raw_speed": -15,
+    "state": 0,
+    "fraction": 32,
+    "optimistic_x_on_7710": 827.0
+  },
+  "eligible_right_pipe_return": false,
+  "earlier_world_eight_x_limit": 812.9375
+}

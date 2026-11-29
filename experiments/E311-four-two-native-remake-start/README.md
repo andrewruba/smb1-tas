@@ -41,3 +41,37 @@ Keep the published movie unchanged. Store the transferred FM2, bulk
 native output and replay traces under ignored `local/experiments/E311/`.
 Retain a derived input movie in the experiment only if it supplies
 a useful distinct state or source-timing replay.
+
+## Verified result
+
+The [retained transfer](candidates/remake-from-r000.fm2) reproduces all
+1,309 aligned samples for the selected movement, camera, saved scroll
+and destination fields from the original remake. The original donor and
+the transfer have different full RAM histories. The transfer’s native
+and pinned FCEUX replays agree byte for byte across all **1,357** sampled
+frames from playable 4-2 through 7940. The native restoration passes.
+
+On 6843 Mario reaches **X563.5/Y84**, camera X431 and raw speed 40. The
+correct source pipe still latches on 7161, the warp room starts on 7236,
+the World 8 pipe latches on 7711, and playable 8-1 starts on 7933. This
+supplies a native-compatible input movie with the strongest measured
+first clip and correct warp.
+
+The beam completes **428,064** controller advances. Fifty-five of 384
+finalists reach running cap with at least 132 integer camera pixels.
+The farthest of those reaches X563.5, matching the transferred control.
+The fastest changed finalist reaches X604.9375 with only 112 camera
+pixels. No combination qualifies for an earlier source test, and no
+full-run timing was performed for this comparison. [Compact evidence](evidence.json)
+
+```sh
+python3 -B experiments/E311-four-two-native-remake-start/transfer.py prepare
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy python3 -B \
+  experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie local/experiments/E311/transfer.fm2 \
+  --out local/experiments/E311/fceux-transfer-001 --start 6584 --end 7940
+python3 -B experiments/E311-four-two-native-remake-start/transfer.py native
+python3 -B experiments/E311-four-two-native-remake-start/transfer.py run
+python3 -B experiments/E311-four-two-native-remake-start/transfer.py report \
+  | diff -u experiments/E311-four-two-native-remake-start/evidence.json -
+```
