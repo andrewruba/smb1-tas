@@ -62,3 +62,45 @@ two qualifying or meaningfully distinct contact results from power-on
 in FCEUX. An actual state with enough return pace warrants a separately
 defined route to the Down latch and playable split. Keep exhaustive
 observations under ignored `local/experiments/E315/`.
+
+## Verified result
+
+The model matches all 70 unchanged E122 updates and 1,808 saved
+short-hop milestone poses. Across 1,355 distinct window starts and
+86,720 changed window histories, it completes 3,468,044 movement
+advances. The 16 selected native replays match the arithmetic on all
+1,120 updates and retain warp control 6. Both selected power-on
+FCEUX replays match all 71 native full-RAM samples.
+
+The [best support](candidates/support.fm2) changes the three masks on
+7624–7626 to Left+B, Left+B, and Left+Right+B. It lands back on the
+roof on 7625 at X954.375 with raw +38, then leaves its edge on 7627
+at X957.25 with raw +22. It lands on the right pipe on **7655 at
+X954.375/Y128 with raw −24**. The optimistic return reaches X820.375
+on 7710, 5.875 pixels ahead of the fixed short-hop comparison and
+**7.4375 pixels east of the World 8 mouth**.
+
+The [falling-lip replay](candidates/falling-lip.fm2) uses Right+B on
+7625 and B alone on 7626–7627. It crosses at **X957/Y32 on 7626**
+with downward speed +4 and eastward raw speed +40. The east wall
+stops Mario on 7636 at X978.375/Y72. He passes pipe height on the
+east side. The best modeled bypass from a separate history is
+X963/Y134 on 7652 with raw −24 and projects X821.5 on 7710.
+No support or bypass qualifies for a World 8 latch attempt.
+
+[Compact evidence](evidence.json) retains the two replay hashes and
+their relevant contact frames.
+
+```sh
+python3 -B experiments/E315-four-two-short-hop-corner/short_hop.py check
+python3 -B experiments/E315-four-two-short-hop-corner/short_hop.py screen
+python3 -B experiments/E315-four-two-short-hop-corner/short_hop.py native
+for case in support falling-lip; do
+  QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy python3 -B \
+    experiments/E105-eight-four-nearer-fish/verify.py \
+    --movie "experiments/E315-four-two-short-hop-corner/candidates/$case.fm2" \
+    --out "local/experiments/E315/fceux-$case-001" --start 7596 --end 7666
+done
+python3 -B experiments/E315-four-two-short-hop-corner/short_hop.py report \
+  | diff -u experiments/E315-four-two-short-hop-corner/evidence.json -
+```
