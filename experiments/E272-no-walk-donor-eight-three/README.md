@@ -30,3 +30,44 @@ and original-start calibration to claim any gain. If the fixed movie
 does not reach 8-3, report its last comparable playable section and
 the first decisive failure after E060. Keep the full replay under
 ignored `local/experiments/E272/`.
+
+## Verified donor route
+
+Pinned FCEUX completes the fixed adapted playback through 29500.
+All **5,805** overlapping full-RAM samples agree with E060. Playable
+8-3 starts on 24057, and playable 8-4 starts on 26536. That is **2,479
+frames**, 378 slower than R000's 2,101-frame 8-3 segment.
+
+The 8-3 route follows a **rightward Bullet Bill**, then stomps it near
+the flag. The measured cannon table has X288, X544 and X1376. The last
+cannon at X1376/Y176 writes a Bill to slot 1 on 24641, and it accepts
+rightward movement at raw +24 on 24642. The object stays in slot 1
+at Y168 until the stomp. On 25987 Mario is X3406.8125/Y175 and the
+Bill is X3395. Its contact bit sets and its state becomes 32 while
+Mario receives vertical speed −3. The bounce grabs at **Y165** on
+25993. The next forced step sets right collision bit 0 to zero and
+starts task 2 on 25994 with clock 220. The last rise uses cache 22.
+No playable Y192 floor occurs in this level.
+
+The 1,346-update flight accounts for the transfer problem. R000 starts
+the level on 13122 at X40. In `ProcessCannons` and `BulletBillHandler`
+(`prg.asm:5662–5756`), the Bill uses a stationary cannon X and checks
+Mario on the east side for rightward travel. Even giving Mario 2.5
+pixels per update from the start and allowing the direction with only
+40 pixels of clearance, the earliest ordinary rightward shot from
+X1376 is 13673. Reaching the donor's stomp X3395 at the verified
+1.5-pixel Bill speed then takes until **15019**, 361 updates past the
+latest useful E268 no-firework grab, even before the bounce. This is
+an optimistic bound on transferring this particular Bill and contact.
+No stock warps transfer or new record was attempted.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 -B experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie local/experiments/E060/control197-001/movie.fm2 \
+  --out local/experiments/E272/donor-001 --start 196 --end 29500
+python3 -B experiments/E272-no-walk-donor-eight-three/survey.py \
+  | diff -u experiments/E272-no-walk-donor-eight-three/evidence.json -
+```
