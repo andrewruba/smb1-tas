@@ -73,3 +73,46 @@ A measured state that passes the necessary mouth bound earns a
 separately defined finite return and actual Down-latch test. Preserve
 controller 2 and all movie commands. Keep bulk arithmetic and native
 outputs under `local/experiments/E313/`.
+
+## Verified result
+
+The movement model matches all 70 unchanged E122 updates. The
+screen completes all 4,056 initial schedules and 187,968 variants
+from 2,937 eligible windows, for 5,058,448 total movement advances.
+It finds 10,483 distinct pipe supports and 27,655 distinct bypass
+poses. All 24 selected native histories match the model on all
+1,680 movement updates. The selected movies retain the warp lock.
+
+The [best pipe support](candidates/support.fm2) reaches the full-speed
+roof-edge X957.0625 at frame **7626**, already falling at Y6 with raw
+vertical speed +4. It is still traveling east at raw +40. The east
+wall stops it at X978/Y42 on 7635. It lands on the right pipe on
+7657 at X955.75/Y128 and raw −24. That support is two updates
+earlier than E122 and 18 pixels farther east. The relaxed return
+reaches X826.75 on 7710, **13.8125 pixels short** of the World 8 pipe.
+
+The [earlier turn](candidates/near-lip.fm2) passes X961.8125/Y26
+on 7630 with raw +28 and downward speed +4. The earliest selected
+westward clearance occurs on 7638 at X977.4375/Y58, raw −5, after
+the east wall stops that separate history. The best bypass falls
+below the right pipe on 7657 at X957.125/Y134 and still projects
+X828.125 on 7710. No measured approach earns a Down-latch test.
+
+Pinned FCEUX independently replays the two retained movies from
+power-on and matches 71 full-RAM samples each. No earlier World 8
+pipe entry, playable split, or displayed finish was measured.
+[Compact evidence](evidence.json)
+
+```sh
+python3 -B experiments/E313-four-two-postlock-falling-jump/descent.py check
+python3 -B experiments/E313-four-two-postlock-falling-jump/descent.py screen
+python3 -B experiments/E313-four-two-postlock-falling-jump/descent.py native
+for case in support near-lip; do
+  QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+    python3 -B experiments/E105-eight-four-nearer-fish/verify.py \
+    --movie "experiments/E313-four-two-postlock-falling-jump/candidates/$case.fm2" \
+    --out "local/experiments/E313/fceux-$case-001" --start 7596 --end 7666
+done
+python3 -B experiments/E313-four-two-postlock-falling-jump/descent.py report \
+  | diff -u experiments/E313-four-two-postlock-falling-jump/evidence.json -
+```
