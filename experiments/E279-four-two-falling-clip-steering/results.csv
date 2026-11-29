@@ -1,1 +1,4 @@
 attempt_id,recorded_at,baseline_record,candidate_path,search_commit,parameters,local_frames_saved,next_section_frames_saved,full_run_frames_saved,finish_event,verification,notes
+native-calibration,2026-11-28,R000,,8b65b1a,exact remake prefix,,,,,nesl calibration,"At 6790 the unchanged controller reaches X40/Y176 and camera X0, differing from the pinned root. Ignored for source results."
+pinned-steering,2026-11-28,R000,,8b65b1a,64 direction schedules on 6791–6793,0,,,,pinned FCEUX batch,"Seven Left-only schedules tie X563.5 on 6843. All 56 with Right lose ground. No pipe or split was replayed."
+selected-replay,2026-11-28,R000,candidates/left-on-6793.fm2,8b65b1a,Left on 6793,0,,,,pinned FCEUX original start,"Rejoins remake RAM on 6797. Independent replay matches all 54 full-RAM observations through 6843."

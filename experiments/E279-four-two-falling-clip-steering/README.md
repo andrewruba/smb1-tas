@@ -60,12 +60,42 @@ control on 7235, followed by the World 8 pipe on 7710 and playable 8-1 on
 7912 if E122's continuation keeps its relative timing. This would beat the
 7933 split by 21 updates. These later times are targets for replay.
 
+## Results
+
+The nesl control reproduced the E237 title-screen input divergence. At
+6790 it had Mario at X40/Y176 with camera X0. The exact pinned remake had
+X473.5625/Y118 with camera X361. The native output was retained for
+calibration, and its candidates supplied only controller movie files.
+
+The same 64 schedules ran in pinned FCEUX with the original title inputs
+intact. The first and restored controls match every one of the 54 archived
+RAM observations. Every altered schedule lands on the lower floor on 6796.
+The earliest positive speed remains 6798, and 55 changed schedules reach
+the open shelf in the observed 6812–6816 range.
+
+Seven Left-only schedules tie the remake at X563.5 and camera X431 on
+6843. Their change lowers the cached raw speed from 2 to 0 before the
+floor, and all seven rejoin the remake's full RAM by 6797. The separate
+[original-start replay](candidates/left-on-6793.fm2) with Left on 6793
+matches every RAM byte on 54
+observations. The 56 schedules containing Right lose at least 1.9375 pixels
+by 6793. Their best inherited continuation uses neutral, Right, then Left.
+It lands with force 144 at X475.5 and reaches X528.1875 and camera X405 on
+6843. The best changed history is therefore still 5/8 pixel short of the
+source screen. This closes the tested direction-only interval with the
+inherited launch. No schedule qualified for a pipe or split trial.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
 ```sh
 python3 -B experiments/E279-four-two-falling-clip-steering/steer.py check
 python3 -B experiments/E279-four-two-falling-clip-steering/steer.py run
-python3 -B experiments/E279-four-two-falling-clip-steering/steer.py report
+python3 -B experiments/E279-four-two-falling-clip-steering/steer.py pinned
+python3 -B experiments/E279-four-two-falling-clip-steering/steer.py verify steer-nnl
+python3 -B experiments/E279-four-two-falling-clip-steering/steer.py report \
+  | diff -u experiments/E279-four-two-falling-clip-steering/evidence.json -
 ```
 
 The pinned reference input and traces are local under `local/experiments/E236/`
-and `local/experiments/E237/`. The driver stores the native batch under
-`local/experiments/E279/`.
+and `local/experiments/E237/`. The driver stores generated movies and both
+replay observations under `local/experiments/E279/`.
