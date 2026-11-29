@@ -76,10 +76,58 @@ projection must reach 14658 to qualify for the proposed ending. Confirm a
 useful local witness with original-start pinned FCEUX. Any scored gain
 requires an earlier playable 8-4 and calibrated displayed axe timing.
 
+## Results
+
+All 36 post-stomp turns kick the same shell west and send it below the
+ordinary floor at the gap. The soonest kick and lowest camera use
+Left+B from 13986. Mario kicks on 14040 with camera X2086. He reaches
+the camera clamp before the shell arrives at X2055.5/Y195 on 14080.
+The shell remains active with offscreen mask 4 and no collision box.
+
+Of 46 earlier-brake schedules, nine preserve the Koopa stomp, kick west
+and produce a low fall. Thirty-three enter a death routine. The
+[leading movie](candidates/early-west-kick.fm2) holds Left+B from 13980.
+It keeps the stomp on 13984 at X2152.125/Y174 and kicks west while Mario
+is still descending and moving east on 13996. The camera advances from
+X2062 at the kick to X2075 after Mario turns. Four schedules keep the
+camera at X2079 or farther west through the first low sample. All four
+still fail the shell-relative camera or offscreen collision check.
+
+Starting Left+B one update later gives a different chase. Mario is
+already moving west at raw −21 at the 14030 kick, and camera X2077
+holds through the fall. On 14070 Mario is X2085.625/Y176 at raw −40,
+still 30.125 pixels east of the low shell, which has offscreen mask 4.
+A four-update Left pulse on 13981 closes to 29.4375 pixels on 14072,
+with camera X2078 and the same offscreen mask.
+
+| Leading replay update | Mario X/Y | Raw X speed | Camera X | Shell X/Y | Shell state |
+| --- | --- | ---: | ---: | --- | ---: |
+| 13984 stomp | 2152.125 / 174 | +35 | 2040 | 2163.5 / 184 | 4 |
+| 13996 west kick | 2174.4375 / 163 | +25 | 2062 | 2160.5 / 184 | 132 |
+| 14027 first falling move | — | — | 2075 | 2069 / 184 | 196 |
+| 14036 first low sample | 2162.8125 / 176 | −26 | 2075 | 2055.5 / 195 | 196 |
+
+The shell covers 13.5 pixels in the nine falling updates from 14027 to
+14036. At Y195 the camera would have to be at X2066 or farther west even
+under the relaxed X+11 contact bound. Mario is still 107.3125 pixels east
+of the shell and the shell's offscreen mask is 4. No tested schedule
+offers an accessible low shell or a same-slot low bounce. The pinned
+original-start replay matches all 2,048 RAM bytes on all 167 native
+observations from 13959 through 14125. Neither arm qualified for a
+later flag or 8-4 timing trial.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
 ```sh
 python3 -B experiments/E282-eight-three-westbound-shell/scout.py post check
 python3 -B experiments/E282-eight-three-westbound-shell/scout.py post run
-python3 -B experiments/E282-eight-three-westbound-shell/scout.py post report
+python3 -B experiments/E282-eight-three-westbound-shell/scout.py prior run
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 -B experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E282-eight-three-westbound-shell/candidates/early-west-kick.fm2 \
+  --out local/experiments/E282/fceux-early-west-kick-001 --start 13959 --end 14125
+python3 -B experiments/E282-eight-three-westbound-shell/scout.py all report \
+  | diff -u experiments/E282-eight-three-westbound-shell/evidence.json -
 ```
 
 Use `prior` in place of `post` for the conditional arm. Generated movies,

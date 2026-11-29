@@ -16,9 +16,11 @@ ROOT = Path(__file__).resolve().parents[2]
 LOCAL = ROOT / "local/experiments"
 ARCHIVE = LOCAL / "E025/fresh-r000-001"
 OUT = LOCAL / "E282"
+WITNESS = Path(__file__).resolve().parent / "candidates/early-west-kick.fm2"
+PINNED = OUT / "fceux-early-west-kick-001"
 MOVIE = ROOT / "movies/reference/happylee-smb-warps-1715M.fm2"
 MOVIE_SHA = "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b"
-TRACE_SHA = "558082d7de5a2e64159893bd3df96615c9a5f66593e85e964a45489f894a919c"
+TRACE_SHA = "558082d7de5a2e64159893bd3df96615c9a5f66593e85c964a45489f894a919c"
 BRANCH = {"post": 13985, "prior": 13959}
 END = 14125
 SLOT = 1
@@ -146,7 +148,7 @@ def within_camera(p):
 
 
 def events(data):
-    stomp = kick = first_low = accessible = closest = catch = failure = None
+    stomp = kick = first_fall = first_low = accessible = closest = catch = failure = None
     previous = data[0]
     for p in data:
         if stomp is None and is_koopa(p) and p["shell_state"] == 4:
@@ -156,7 +158,10 @@ def events(data):
         if stomp is not None and kick is None and is_koopa(p) and p["shell_state"] & 128 and (
                 previous["shell_state"], p["shell_dir"], p["shell_speed"]) == (4, 2, -48):
             kick = p
-        if kick is not None and is_koopa(p) and p["shell_state"] & 0xC0 == 0xC0 and p["shell_y"] >= 194:
+        falling = kick is not None and is_koopa(p) and p["shell_state"] & 0xC0 == 0xC0
+        if first_fall is None and falling:
+            first_fall = p
+        if falling and p["shell_y"] >= 194:
             if first_low is None:
                 first_low = p
             if within_camera(p) and not p["shell_offscreen"]:
@@ -171,7 +176,7 @@ def events(data):
                 p["shell_y"] >= 194 and within_camera(p)):
             catch = p
         previous = p
-    return dict(stomp=stomp, kick=kick, first_low=first_low, accessible=accessible,
+    return dict(stomp=stomp, kick=kick, first_fall=first_fall, first_low=first_low, accessible=accessible,
                 closest=closest, catch=catch, first_failure=failure)
 
 
@@ -200,21 +205,52 @@ def report(arm, definition, archive):
               for key in ("stomp", "kick", "first_low", "accessible", "catch", "first_failure")}
     kicks = sorted((row for row in changed if row["kick"]), key=lambda row: (row["kick"]["camera"], row["kick"]["frame"]))
     close = sorted((row for row in changed if row["closest"]), key=lambda row: row["closest"]["box_gap"])
+    low = [row for row in changed if row["first_low"]]
+    west_chases = [row for row in low if row["kick"]["speed"] < 0 and
+                   row["first_low"]["camera"] <= GAP.stop - 1]
     return dict(arm=arm, definition_commit=receipt["source"]["commit"], changed=len(changed),
                 counters=receipt["counters"], counts=counts, baseline=results[0],
                 minimum_camera_kick=kicks[0] if kicks else None,
-                earliest_low=min((row for row in changed if row["first_low"]),
-                                 key=lambda row: row["first_low"]["frame"], default=None),
+                earliest_low_trial=min(low, key=lambda row: row["first_low"]["frame"])["trial"] if low else None,
+                minimum_low_camera=min((row["first_low"]["camera"] for row in low), default=None),
+                timely_camera_at_low=sum(row["first_low"]["camera"] <= GAP.stop - 1 for row in low),
+                continuous_west_chase=next((row for row in west_chases if row["trial"] == "early-13981"), None),
+                west_chase_closest_at_low=min(west_chases, key=lambda row:
+                    row["first_low"]["x"] - row["first_low"]["shell_x"], default=None),
                 closest=close[0] if close else None, catches=[row for row in changed if row["catch"]],
                 trace_sha256=digest(trace))
 
 
+def verified_witness():
+    receipt = json.loads((PINNED / "validation.json").read_text())
+    toolchain = json.loads((ROOT / "toolchain.json").read_text())
+    trace = PINNED / "trace.csv"
+    native_dir = OUT / "prior/native-001"
+    trial = "early-13980"
+    assert receipt["status"] == "complete" and receipt["trace_sha256"] == digest(trace)
+    assert receipt["hashes"]["movie"] == digest(WITNESS) == digest(native_dir / "candidates" / (trial + ".fm2"))
+    assert receipt["hashes"]["rom"] == toolchain["baseline"]["rom_file_sha256"]
+    assert receipt["hashes"]["emulator"] == toolchain["fceux"]["binary_sha256"]
+    native = {int(r["frame"]): r["ram_hex"] for r in rows(native_dir / "trace.csv") if r["episode_id"] == trial}
+    pinned = {int(r["frame"]): r["ram_hex"] for r in rows(trace)}
+    assert list(native) == list(range(BRANCH["prior"], END + 1)) and native == pinned
+    assert all(len(bytes.fromhex(ram)) == 2048 for ram in pinned.values())
+    return dict(trial=trial, movie_sha256=digest(WITNESS), first=BRANCH["prior"], last=END,
+                matched_ram_frames=len(pinned), trace_sha256=digest(trace))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("arm", choices=BRANCH)
+    parser.add_argument("arm", choices=(*BRANCH, "all"))
     parser.add_argument("action", choices=("check", "run", "report"))
     args = parser.parse_args()
     archive = archive_rows()
+    if args.arm == "all":
+        if args.action != "report":
+            parser.error("Select an individual arm to check or run.")
+        print(json.dumps(dict(arms=[report(arm, config(arm), archive) for arm in BRANCH],
+                              witness=verified_witness()), indent=2))
+        return
     definition = config(args.arm)
     text = json.dumps(definition, indent=2) + "\n"
 
