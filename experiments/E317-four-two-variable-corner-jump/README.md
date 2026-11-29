@@ -28,7 +28,7 @@ original upward force. The source routines are `PlayerPhysicsSub`,
 
 Use the verified E314 native starts, E309 terrain and movement
 recurrence, and E146 dry vertical gravity. Compare fresh A on
-6771, 6772 or 6773 from each reachable running floor preparation
+6771–6774 from each reachable running floor preparation
 with cached and raw speeds both at least 25. Keep independent B
 and directions on preceding grounded updates. Hold A for 1–20
 updates. B stays held and Left, Right, both, or neither may vary
@@ -38,6 +38,11 @@ positive movement with camera at or west of X361. Stop a path at
 a blocking head or right-side contact, or any other foot contact.
 Treat X473.75 before the correction as the minimum contact to
 investigate. Record earlier contact dates independently.
+
+The 6774 launch specifically tests the first deep foot on 6790.
+The open space between the last blocking side sample and that
+foot can geometrically admit X473.75, but the later restart must
+make up the lost update before the settled carry checkpoint.
 
 First allow any forward displacement from zero to 40 sixteenths
 on each air update, with the exact projected height and terrain
