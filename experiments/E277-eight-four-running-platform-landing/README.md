@@ -47,3 +47,45 @@ contact near X1095 on 15728, Mario would still be near X1158 on the
 earlier pipe deadline 15746. The existing pipe mouth requires X1300
 before the loop, equivalent to X276 afterward. E027's earlier-load
 audit addresses the timing of this platform on the racing line.
+
+## Verified result
+
+All five trials land at raw speed 40. Two receive +1 pixel of carry on
+15728. The onset 15668 trial lands one update before the carry. The
+[selected onset 15669 movie](candidates/full-speed-first-contact.fm2)
+receives it on the first grounded platform update. Mario goes from
+X1091.25/Y172 to X1094.75/Y176, **3.5 pixels** in one update. The
+platform goes from X1067.875 to X1068, crossing one integer boundary.
+Mario's raw speed remains 40 and the game stores a separate +1 carry.
+
+| Right+B onset | First support | Last support | Full-speed +1 carry |
+| ---: | ---: | ---: | ---: |
+| 15667 | 15726 | 15727 | |
+| 15668 | 15727 | 15728 | 15728 |
+| 15669 | 15728 | 15729 | 15728 |
+| 15670 | 15729 | 15730 | |
+| 15671 | 15730 | 15731 | |
+
+The selected route moves the camera from X979 to X981 on contact,
+then to X985 on the following update. On that following update
+Mario moves 2.5 pixels and the platform records zero new carry,
+consistent with the one-update delay in applying carry to scrolling.
+
+The native restore agrees with all 112 post-branch updates. Its
+unchanged route matches all 91 overlapping E076 full-RAM samples.
+Pinned original-start FCEUX matches every byte on all 113 selected
+updates. This measures a one-update platform contribution on the
+delayed route. The first-pipe timing bound above still applies.
+[Compact evidence](evidence.json) retains the positions and hashes.
+
+```sh
+python3 -B scripts/try_inputs_v2.py \
+  --config experiments/E277-eight-four-running-platform-landing/replay.json \
+  --out local/experiments/E277/native-001
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 -B experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie local/experiments/E277/native-001/candidates/run-15669.fm2 \
+  --out local/experiments/E277/fceux-selected-001 --start 15623 --end 15735
+python3 -B experiments/E277-eight-four-running-platform-landing/measure.py \
+  | diff -u experiments/E277-eight-four-running-platform-landing/evidence.json -
+```
