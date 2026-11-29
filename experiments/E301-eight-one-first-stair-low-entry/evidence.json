@@ -1,0 +1,236 @@
+{
+  "parent_sha256": "66f28af696f95f642ae962829d51a4d7071ee3255cf39b277c84c6f3ff6e191b",
+  "columns_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+  "baseline_trace_sha256": "551204508b9b531f15a69e2222653daab85caa1a2b6a32d34d6af648e37aced1",
+  "stock_model_updates": 22,
+  "bounds": {
+    "step_off": {
+      "96": {
+        "first_invalid": {
+          "6": 256
+        },
+        "count": {
+          "4": 256
+        }
+      },
+      "112": {
+        "first_invalid": {
+          "5": 96,
+          "6": 160
+        },
+        "count": {
+          "3": 96,
+          "4": 160
+        }
+      },
+      "144": {
+        "first_invalid": {
+          "5": 256
+        },
+        "count": {
+          "3": 192,
+          "4": 64
+        }
+      }
+    },
+    "first_contact_raw_minimum": 33,
+    "minimum_distance_before_contact": 7.0,
+    "available_distance": 5.9375,
+    "terminal_invalid_updates": 3,
+    "terminal_upper_x_before_landing_side": 5750.5625,
+    "terminal_head_gap": 1.4375
+  },
+  "histories": {
+    "pipe-runoff": {
+      "movie_sha256": "c3645e96ba3dd9f580e96fdd363263854f783053aa3a3cfdf7e131f22490f5a9",
+      "trace_sha256": "5e59af0594519ab23ca238c6d8f19fe7d81ab4c36a150e84cefefaeee778f4bb",
+      "model_updates": 28,
+      "model_differences": {},
+      "first_side": {
+        "frame": 10235,
+        "x": 5746.375,
+        "y": 176,
+        "y_high": 1,
+        "state": 2,
+        "engine": 8,
+        "vx": 0,
+        "cache": 0,
+        "side": 254,
+        "vy": 0,
+        "y_force": 0,
+        "y_fraction": 248,
+        "fall": 144,
+        "facing": 1,
+        "moving": 1
+      },
+      "best_192_to_196": {
+        "frame": 10244,
+        "x": 5746.375,
+        "y": 196,
+        "y_high": 1,
+        "state": 2,
+        "engine": 8,
+        "vx": 2,
+        "cache": 2,
+        "side": 255,
+        "vy": 4,
+        "y_force": 0,
+        "y_fraction": 184,
+        "fall": 144,
+        "facing": 1,
+        "moving": 1
+      },
+      "lower_support": [],
+      "final": {
+        "frame": 10256,
+        "x": 5751.6875,
+        "y": 244,
+        "y_high": 1,
+        "state": 2,
+        "engine": 8,
+        "vx": 12,
+        "cache": 12,
+        "side": 255,
+        "vy": 4,
+        "y_force": 0,
+        "y_fraction": 184,
+        "fall": 144,
+        "facing": 1,
+        "moving": 1
+      }
+    },
+    "legal-height": {
+      "movie_sha256": "896c0b842f7fa19a0df45acf1e6b8750275acab766ef8bdc3de9372da020d7ca",
+      "trace_sha256": "52ec15bec87871984d7438a3d83df1819f87f620f41dee56b7913db58c07a4a0",
+      "model_updates": 25,
+      "model_differences": {},
+      "first_side": {
+        "frame": 10234,
+        "x": 5746.25,
+        "y": 176,
+        "y_high": 1,
+        "state": 2,
+        "engine": 8,
+        "vx": 0,
+        "cache": 40,
+        "side": 254,
+        "vy": 1,
+        "y_force": 32,
+        "y_fraction": 248,
+        "fall": 144,
+        "facing": 1,
+        "moving": 1
+      },
+      "best_192_to_196": {
+        "frame": 10240,
+        "x": 5746.9375,
+        "y": 192,
+        "y_high": 1,
+        "state": 2,
+        "engine": 8,
+        "vx": 4,
+        "cache": 4,
+        "side": 255,
+        "vy": 4,
+        "y_force": 0,
+        "y_fraction": 40,
+        "fall": 144,
+        "facing": 1,
+        "moving": 1
+      },
+      "lower_support": [],
+      "final": {
+        "frame": 10256,
+        "x": 5751.1875,
+        "y": 0,
+        "y_high": 2,
+        "state": 2,
+        "engine": 8,
+        "vx": 11,
+        "cache": 11,
+        "side": 255,
+        "vy": 4,
+        "y_force": 0,
+        "y_fraction": 40,
+        "fall": 144,
+        "facing": 1,
+        "moving": 1
+      }
+    },
+    "first-side": {
+      "movie_sha256": "703eea0dbff9c0922537eb4a5b7af0edc970d581fa1103703c4844aca1d21b3d",
+      "trace_sha256": "6e636108524c0610053cc8588c5c0153596c8842d803be9b1d133a21872f3309",
+      "model_updates": 27,
+      "model_differences": {},
+      "first_side": {
+        "frame": 10239,
+        "x": 5747.375,
+        "y": 182,
+        "y_high": 1,
+        "state": 2,
+        "engine": 8,
+        "vx": 0,
+        "cache": 23,
+        "side": 254,
+        "vy": 2,
+        "y_force": 208,
+        "y_fraction": 8,
+        "fall": 144,
+        "facing": 2,
+        "moving": 1
+      },
+      "best_192_to_196": {
+        "frame": 10243,
+        "x": 5746.6875,
+        "y": 196,
+        "y_high": 1,
+        "state": 2,
+        "engine": 8,
+        "vx": 3,
+        "cache": 3,
+        "side": 255,
+        "vy": 4,
+        "y_force": 0,
+        "y_fraction": 40,
+        "fall": 144,
+        "facing": 2,
+        "moving": 1
+      },
+      "lower_support": [],
+      "final": {
+        "frame": 10256,
+        "x": 5752.75,
+        "y": 248,
+        "y_high": 1,
+        "state": 2,
+        "engine": 8,
+        "vx": 18,
+        "cache": 18,
+        "side": 255,
+        "vy": 4,
+        "y_force": 0,
+        "y_fraction": 40,
+        "fall": 144,
+        "facing": 2,
+        "moving": 1
+      }
+    }
+  },
+  "verified_root": {
+    "frame": 10218,
+    "x": 5708.375,
+    "y": 144,
+    "y_high": 1,
+    "state": 0,
+    "engine": 8,
+    "vx": 39,
+    "cache": 39,
+    "side": 255,
+    "vy": 0,
+    "y_force": 0,
+    "y_fraction": 168,
+    "fall": 144,
+    "facing": 1,
+    "moving": 1
+  }
+}

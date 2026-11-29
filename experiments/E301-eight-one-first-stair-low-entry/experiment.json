@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "E301",
   "title": "Enter the first broken 8-1 step from below",
-  "status": "planned",
+  "status": "no_gain",
   "baseline_record": "R000",
   "created_at": "2026-11-28",
-  "summary": "Checks the actor-free first gap after the last 8-1 pipe using bounded stock movement arithmetic and at most three changed original-start controller histories. The immediate target is retained Y192 footing and head overlap at X5752.",
+  "summary": "Three original-start FCEUX replays confirm the first 8-1 gap approaches. The closest legal-height pose is X5746.9375/Y192, 1.0625 pixels short of the right foot. All 80 covered changed updates agree with the movement model. No lower footing or flag continuation qualifies.",
   "record_ids": []
 }

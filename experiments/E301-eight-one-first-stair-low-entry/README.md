@@ -90,5 +90,33 @@ earlier section requires an actual playable 8-2 frame before 10979.
 
 ## Results and conclusion
 
-The experiment is planned. [Results](results.csv) will record modeled
-positions, verified game contacts, and any earlier playable split.
+All three original-start FCEUX replays completed. None finds Y192
+ground. The straight pipe run-off is stopped near the first step at
+X5746.375/Y176 and drops past the step. The closest legal height is
+**X5746.9375/Y192 on 10240**, **1.0625 pixels west** of right-foot
+overlap. The deeper first side contact reaches X5747.375/Y182 on
+10239. That collision stops horizontal speed while the feet are
+still above the lower landing band. Its later X5752.75 on 10256
+comes at Y248, below the player background collision window.
+
+Pinned playback matches the committed pose predictions and the
+movement model agrees on all 80 compared active updates across the
+three changed histories, plus 22 movement updates in the archived
+stock arc. The three changed replays share identical full RAM at
+10217 and 10218. No new flag continuation qualified. Playable 8-2
+and the displayed axe were unmeasured for these changed movies.
+
+[Legal height movie](candidates/legal-height.fm2) ·
+[First side contact movie](candidates/first-side.fm2) ·
+[Compact evidence](evidence.json) · [Results](results.csv)
+
+```sh
+python3 -B experiments/E301-eight-one-first-stair-low-entry/compare.py model
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 -B experiments/E301-eight-one-first-stair-low-entry/compare.py replay
+python3 -B experiments/E301-eight-one-first-stair-low-entry/compare.py report \
+  | diff -u experiments/E301-eight-one-first-stair-low-entry/evidence.json -
+```
+
+The replay command expects unused `local/experiments/E301/fceux-*`
+output directories. `model` and `report` read existing data only.
