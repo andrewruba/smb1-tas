@@ -95,4 +95,36 @@ bulk native observations under ignored `local/experiments/E327/`.
 
 ## Results
 
-See [results.csv](results.csv) after the comparison.
+The native control matches 12 archived pinned FCEUX observations.
+All 16 contact histories reach Y80 support. The predicted force-20
+route reaches X1247.375 on 7100 with camera X1130, four updates before
+E086's archived support. The western comparison reaches X1243.375
+on the same update. Of 88 release histories, only 12 live to 7130.
+They all come from the western support and remain at or west of
+X1234.8125. None meets the carry gate.
+
+The eastern grounded release with ten B-only updates reaches
+X1265.3125/Y80 at raw 14 on 7126, with 135 camera pixels. On 7127
+it reaches X1266.1875 as the plant's Y80 box reaches Mario's top at
+Y100. The collision occurs before the player clears its horizontal
+extent. The tuned release needs earlier acceleration as well as
+survival. See [results.csv](results.csv) for selected movies.
+
+## Grounded acceleration follow-up
+
+From the two observed X1247.375/Y80 poses at 7100, let the body give
+zero through ten B-only nudges. Run Right+B for 8, 10, 11, 12, 13 or
+14 updates, then Left+Right+B for 2, 4 or 6 updates, then Right+B.
+At low cached speed, a grounded direction mismatch can reset speed.
+Once speed is sufficient, the two directions can keep a different
+facing while the solid left-side probe masks Left in horizontal
+physics. Check the resulting speed and phase in the actual game.
+
+Use one native batch of at most 396 changed histories and 30,000
+advances from the E326 ledge. Compare the moment Mario's box clears
+the plant, whether he remains alive on 7132, and the first camera
+release. Look for an actual pose with 132 integer camera pixels and
+an X1336.625 projection on 7152 even after respecting current raw
+speed. Up to three such roots earn the 39-case planned continuation.
+Pin the strongest early body and, when distinct, the best new route
+past the plant from power-on in FCEUX.
