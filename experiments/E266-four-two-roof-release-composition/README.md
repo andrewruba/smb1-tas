@@ -92,3 +92,32 @@ python3 -B experiments/E266-four-two-roof-release-composition/compose.py screen
 diff -u experiments/E266-four-two-roof-release-composition/evidence.json \
   local/experiments/E266/composition.json
 ```
+
+## Late release result
+
+The pinned room map confirms open columns at X960 and X976 and the
+right wall at X992. The ordinary fall reaches the pipe-height check
+after 28 updates. Every late release has positive raw speed equal to
+its cached speed and fits the X959.4375 bound. The tighter cut retains
+the E122 control release and reproduces the right-wall bounds X820.5
+and X823.
+
+The follow-up finishes both late cohorts in **5,452,130** advances.
+It admits 13,027 of 182,731 releases on 7631 and 7,639 of 116,115 on
+7632. Three clean 7631 branches reach right-pipe support. The strongest
+reaches X937.75/Y128 at raw −24 on 7659 and ties the archived relaxed
+return of X813.75 on 7710, **13/16 pixel short** of the mouth. No contact
+branch reaches a comparable support and no 7632 branch survives to
+right-pipe support after the cutoff.
+
+Together the passes cover all 797,681 E131 releases at this grounded
+starting phase. The newer clean path ties the position bound, so no
+emulator replay or timing check is warranted within the defined test.
+Other upstream force phases, fresh jumps and renewed roof departures
+after relanding are outside the result.
+
+```sh
+python3 -B experiments/E266-four-two-roof-release-composition/compose.py late
+diff -u experiments/E266-four-two-roof-release-composition/late-evidence.json \
+  local/experiments/E266/late-composition.json
+```
