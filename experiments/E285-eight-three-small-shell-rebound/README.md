@@ -41,3 +41,25 @@ raw speed. Stop any single rebound after 24 updates, and the full
 comparison at two million modeled updates. Use zero new controller
 movies in this arithmetic arm. An actual Mario-and-shell catch and
 later 8-4 timing are separate measurements.
+
+## Complete the comparison with exact state reuse
+
+The first uncached pass reaches two million modeled advances partway
+through raw speed 32. It finds conditional Y192 supports from Y197,
+Y198 and Y199. Repeat the same root and controller choices with a
+bounded cache keyed by the complete modeled pose and input. Count
+only newly evaluated movement steps against the two-million ceiling.
+Record the number of reused evaluations and any incomplete root.
+Compare a selected successful pose with the archived E284 actor and
+player positions when its pinned replay is available. This last check
+uses the same collision-box geometry and adds no gameplay.
+
+The cached pooled pass also reaches the ceiling during raw speed 32.
+It reuses 37,198 steps. Complete the existing root domain by giving
+each of the four initial raw speeds its own two-million-step limit.
+Retain the pooled comparison as bounded evidence. In the E284
+comparison use the saved enemy box from the actual update, requiring
+zero enemy offscreen mask and the collision routine's even frame
+counter. A box overlap under the conditional player placement only
+locates the available update. It leaves horizontal approach, vertical
+fall and the actual bounce to be measured.
