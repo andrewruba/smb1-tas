@@ -1,0 +1,382 @@
+{
+  "model_sha256": "ed9c52396c2e2cae8b8eb0e72903575518bc42e4b815e3ad8dd5ff03602bb878",
+  "geometry_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+  "calibration": {
+    "forward": {
+      "root": {
+        "x": 2420.0625,
+        "y": 112,
+        "raw_speed": 0,
+        "force": 152,
+        "cached_speed": 40,
+        "facing": 1,
+        "moving": 1,
+        "state": 0,
+        "side_bits": 2
+      },
+      "root_ram_sha256": "de8cc926f5f13c513e2220247988e28b4ab885d84c75476b457bbe570c32bda4",
+      "movie_sha256": "9662936792b23f8bb5bbbd9aafd5530d021a4c48e5b9015af4f6419f1309304d",
+      "trace_sha256": "f62e3091fe8d3934e2b39237d81af1c927a8f0b0868d72a96a52138e2197e9c0",
+      "matching_updates": 20,
+      "at_deadline": {
+        "x": 2425.125,
+        "y": 64,
+        "raw_speed": 12,
+        "force": 148,
+        "cached_speed": 12,
+        "facing": 1,
+        "moving": 1,
+        "state": 0,
+        "side_bits": 3
+      }
+    },
+    "reverse": {
+      "root": {
+        "x": 2420.0,
+        "y": 112,
+        "raw_speed": 0,
+        "force": 136,
+        "cached_speed": 40,
+        "facing": 2,
+        "moving": 1,
+        "state": 0,
+        "side_bits": 2
+      },
+      "root_ram_sha256": "85c434784ab9d7a0e8e3f42063bf00a26eb980164907b3ec2db512771b6e2b15",
+      "movie_sha256": "871c593ed397f0b8f6ee53b0419ed5980edf3070305b9aa00872c90f1334b77b",
+      "trace_sha256": "34691850c1ce0d2c86df724b05457f7960c4fed3c07b912ba23692602017145d",
+      "matching_updates": 20,
+      "at_deadline": {
+        "x": 2428.375,
+        "y": 64,
+        "raw_speed": 22,
+        "force": 80,
+        "cached_speed": 22,
+        "facing": 2,
+        "moving": 1,
+        "state": 0,
+        "side_bits": 3
+      }
+    }
+  },
+  "comparison_x": 2428.375,
+  "bound_per_root": {
+    "states": 350000,
+    "advances": 12000000
+  },
+  "searches": {
+    "forward": {
+      "advances": 370076,
+      "peak_states": 15120,
+      "layers": [
+        {
+          "frame": 16164,
+          "states": 3,
+          "advances": 4
+        },
+        {
+          "frame": 16165,
+          "states": 14,
+          "advances": 28
+        },
+        {
+          "frame": 16166,
+          "states": 72,
+          "advances": 140
+        },
+        {
+          "frame": 16167,
+          "states": 282,
+          "advances": 716
+        },
+        {
+          "frame": 16168,
+          "states": 952,
+          "advances": 2972
+        },
+        {
+          "frame": 16169,
+          "states": 2720,
+          "advances": 10588
+        },
+        {
+          "frame": 16170,
+          "states": 6468,
+          "advances": 32348
+        },
+        {
+          "frame": 16171,
+          "states": 12376,
+          "advances": 84092
+        },
+        {
+          "frame": 16172,
+          "states": 15120,
+          "advances": 183100
+        },
+        {
+          "frame": 16173,
+          "states": 7636,
+          "advances": 304060
+        },
+        {
+          "frame": 16174,
+          "states": 616,
+          "advances": 365148
+        },
+        {
+          "frame": 16175,
+          "states": 0,
+          "advances": 370076
+        },
+        {
+          "frame": 16176,
+          "states": 0,
+          "advances": 370076
+        },
+        {
+          "frame": 16177,
+          "states": 0,
+          "advances": 370076
+        },
+        {
+          "frame": 16178,
+          "states": 0,
+          "advances": 370076
+        },
+        {
+          "frame": 16179,
+          "states": 0,
+          "advances": 370076
+        },
+        {
+          "frame": 16180,
+          "states": 0,
+          "advances": 370076
+        },
+        {
+          "frame": 16181,
+          "states": 0,
+          "advances": 370076
+        },
+        {
+          "frame": 16182,
+          "states": 0,
+          "advances": 370076
+        },
+        {
+          "frame": 16183,
+          "states": 0,
+          "advances": 370076
+        }
+      ],
+      "best": null,
+      "earliest_mouth": null,
+      "earliest_body": null
+    },
+    "reverse": {
+      "advances": 450768,
+      "peak_states": 12272,
+      "layers": [
+        {
+          "frame": 16164,
+          "states": 3,
+          "advances": 4
+        },
+        {
+          "frame": 16165,
+          "states": 14,
+          "advances": 28
+        },
+        {
+          "frame": 16166,
+          "states": 76,
+          "advances": 140
+        },
+        {
+          "frame": 16167,
+          "states": 276,
+          "advances": 748
+        },
+        {
+          "frame": 16168,
+          "states": 832,
+          "advances": 2956
+        },
+        {
+          "frame": 16169,
+          "states": 2080,
+          "advances": 9612
+        },
+        {
+          "frame": 16170,
+          "states": 4608,
+          "advances": 26252
+        },
+        {
+          "frame": 16171,
+          "states": 8918,
+          "advances": 63116
+        },
+        {
+          "frame": 16172,
+          "states": 12272,
+          "advances": 134460
+        },
+        {
+          "frame": 16173,
+          "states": 5554,
+          "advances": 232636
+        },
+        {
+          "frame": 16174,
+          "states": 944,
+          "advances": 277068
+        },
+        {
+          "frame": 16175,
+          "states": 630,
+          "advances": 284620
+        },
+        {
+          "frame": 16176,
+          "states": 700,
+          "advances": 289660
+        },
+        {
+          "frame": 16177,
+          "states": 720,
+          "advances": 300860
+        },
+        {
+          "frame": 16178,
+          "states": 846,
+          "advances": 312560
+        },
+        {
+          "frame": 16179,
+          "states": 1226,
+          "advances": 326326
+        },
+        {
+          "frame": 16180,
+          "states": 1870,
+          "advances": 346432
+        },
+        {
+          "frame": 16181,
+          "states": 3358,
+          "advances": 377412
+        },
+        {
+          "frame": 16182,
+          "states": 6358,
+          "advances": 433490
+        },
+        {
+          "frame": 16183,
+          "states": 0,
+          "advances": 450768
+        }
+      ],
+      "best": {
+        "frame": 16183,
+        "x": 2429.25,
+        "y": 64,
+        "raw_speed": 24,
+        "force": 24,
+        "cached_speed": 24,
+        "facing": 2,
+        "moving": 1,
+        "state": 0,
+        "side_bits": 3,
+        "mouth_tiles": false,
+        "first_above_pipe_side": {
+          "frame": 16173,
+          "x": 2419.0625,
+          "y": 69,
+          "raw_speed": 7,
+          "force": 216,
+          "cached_speed": 7,
+          "facing": 2,
+          "moving": 1,
+          "state": 1,
+          "side_bits": 3
+        },
+        "first_west_of_side": {
+          "frame": 16165,
+          "x": 2418.0,
+          "y": 102,
+          "raw_speed": 0,
+          "force": 136,
+          "cached_speed": 0,
+          "facing": 2,
+          "moving": 1,
+          "state": 1,
+          "side_bits": 2
+        },
+        "right_side_contact_frames": [
+          16164,
+          16165
+        ],
+        "first_support": {
+          "frame": 16183,
+          "x": 2429.25,
+          "y": 64,
+          "raw_speed": 24,
+          "force": 24,
+          "cached_speed": 24,
+          "facing": 2,
+          "moving": 1,
+          "state": 0,
+          "side_bits": 3
+        },
+        "inputs": [
+          ".......A",
+          "R......A",
+          ".L.....A",
+          "R......A",
+          "R......A",
+          "R......A",
+          "R......A",
+          "R......A",
+          "R......A",
+          "R.......",
+          "R.......",
+          "R.......",
+          "R.......",
+          "R.......",
+          "R.......",
+          "R.......",
+          "R.......",
+          "R.......",
+          "R.......",
+          "R.D....."
+        ]
+      },
+      "earliest_mouth": null,
+      "earliest_body": null
+    }
+  },
+  "original_start_replays": {
+    "reverse": {
+      "movie_sha256": "2f439cdf2dbf7f8e26c5f800ff85de1bda085f804cbbb9803bdf3b21a22bd775",
+      "trace_sha256": "6bb27b37ec01a24fced0376f87cf422b79fae2f7af3426bbd6a21d4f23ba5cb2",
+      "matching_model_updates": 20,
+      "effective_down": true,
+      "actual_latch": null,
+      "replayed_through": 16185,
+      "endpoint": {
+        "x": 2429.25,
+        "y": 64,
+        "raw_speed": 24,
+        "force": 24,
+        "cached_speed": 24,
+        "facing": 2,
+        "moving": 1,
+        "state": 0,
+        "side_bits": 3
+      }
+    }
+  }
+}

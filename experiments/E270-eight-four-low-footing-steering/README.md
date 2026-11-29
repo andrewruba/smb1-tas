@@ -40,3 +40,54 @@ modeled Down attempt or actual earlier mouth pose earns original-start
 pinned FCEUX replay. An earlier latch by 16183 must load the correct
 playable fish room and later beat the calibrated finish to count as a
 run gain. Keep output under ignored `local/experiments/E270/`.
+
+## Movement result
+
+E155's movement and collision calculation matches all 40 adjacent
+updates in the two pinned E165 traces. It reproduces E165's effective
+Down at X2428.375/Y64 on 16183. E270 considers eight airborne masks
+per update, with independent steering and A. B does not affect the
+airborne movement classes. The ground mask set is unchanged from E155.
+
+| E165 root | Modeled updates | Peak live states | Best effective Down |
+| --- | ---: | ---: | --- |
+| Forward | 370,076 | 15,120 | Below X2428.375 |
+| Reverse | 450,768 | 12,272 | X2429.25/Y64 on 16183 |
+
+The reverse route adds **7/8 pixel** to E165's Down attempt. Fresh A
+alone on 16164 and Right+A on 16165 give two westward corrections. The
+second puts Mario at X2418/Y102. Left+A on 16166 keeps him west of the
+side probe, and Right+A on 16167–16172 builds speed while he is clear.
+He first rises above the pipe's side-probe row on 16173 at X2419.0625,
+Y69 and raw +7. Right continues through 16182. On 16183 an airborne
+Right+Down yields X2429.25/Y64 at raw +24, **6.75 pixels short** of the
+two-tile mouth threshold X2436. Neither model root reaches the mouth,
+with or without Down, by 16183. The forward result only excludes
+histories that can match the overall E165 comparator within the stated
+horizontal allowance.
+
+The [selected reverse movie](candidates/reverse-independent-steering.fm2)
+replays from power-on in pinned FCEUX. Its frame-16163 starting RAM
+matches all 2,048 archived bytes. Every modeled field agrees on all 20
+changed updates through 16183. FCEUX records effective Down at
+X2429.25 and no latch through 16185. This improves the lower-foothold
+approach locally. It still trails E129's verified X2435.9375 from the
+usual Y96 route, so no fish-room or full-run timing replay qualified.
+[Compact evidence](evidence.json) retains the inputs and hashes.
+
+## Reproduce
+
+Use the archived E165 observations and pinned FCEUX 2.8.0. The report
+reads any finished verification in the stated local output folder and
+checks its controller inputs and movement state against the model.
+
+```sh
+python3 -B experiments/E270-eight-four-low-footing-steering/search.py check
+python3 -B experiments/E270-eight-four-low-footing-steering/search.py export
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+  python3 -B experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie local/experiments/E270/reverse-witness.fm2 \
+  --out local/experiments/E270/fceux-reverse-001 --start 16163 --end 16185
+python3 -B experiments/E270-eight-four-low-footing-steering/search.py report \
+  | diff -u experiments/E270-eight-four-low-footing-steering/evidence.json -
+```
