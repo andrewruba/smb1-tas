@@ -58,3 +58,47 @@ the calibrated final timing on the strongest selected movie and
 check the ending. Use pinned replay because the archived public
 title inputs diverge before gameplay in the native harness. Keep
 bulk data and unselected movies in ignored local/experiments/E289/.
+
+## Verified result
+
+The calculation matches 20 archived movement and scroll updates.
+The exact searches evaluate 50,306 remake and 39,696 wider movements.
+Before keeping a prefix, the search allows an immediate reduction
+to walking speed 24 and a two-unit change per update. It keeps
+prefixes only when these allowances and the extra two pixels could
+reach the mouth while reducing the final speed below one pixel per
+update. The comparison covers ordinary nonreversing grounded motion.
+
+| Start after 7151 | Extra X needed for 7160 in the model | Qualified exact states on 7161 |
+| --- | ---: | ---: |
+| Remake at X1333.5 | 0.75 pixel | 18 |
+| Wider at X1333.0 | 1.25 pixels | 46 |
+
+Both selected wider brake histories replay from power-on and match
+the modeled latch on 7161 at **camera X1215 with zero saved scroll**.
+One reaches X1348.9375 and the other X1348.875. Both preserve 47/0
+throughout descent, gain playable warp-room control on 7236, enter
+the World 8 pipe on 7711, and reach playable 8-1 on 7933. Their
+full RAM matches the remake from the entry animation on 7235
+through the last measured frame, 7940.
+
+The retained [wider camera entry](candidates/wide-camera-entry.fm2)
+completes at **17,868 displayed frames**. The timing replay detects
+the internal axe on 17,867 and the ending on 18,757. The three
+captured frames show the playfield sprites, their disappearance at
+17,868, and their return. The revised brake makes the wider route
+playable through the intended warp and the ending. The one-pixel
+camera difference is gone by room entry, and there is no timing
+gain. The 7160 values are conditional position targets for the
+two exact late movement starts, excluding new contact geometry.
+
+```sh
+python3 -B experiments/E289-four-two-wide-source-brake/brake.py screen
+python3 -B experiments/E289-four-two-wide-source-brake/brake.py play --index 0
+python3 -B experiments/E289-four-two-wide-source-brake/brake.py play --index 1
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy python3 -B scripts/measure_timing.py \
+  --movie experiments/E289-four-two-wide-source-brake/candidates/wide-camera-entry.fm2 \
+  --out local/experiments/E289/finish-wide-0 --limit 19000
+python3 -B experiments/E289-four-two-wide-source-brake/brake.py report \
+  | diff -u experiments/E289-four-two-wide-source-brake/evidence.json -
+```
