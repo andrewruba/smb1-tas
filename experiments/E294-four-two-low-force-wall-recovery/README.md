@@ -63,3 +63,44 @@ from the original start in pinned FCEUX. A qualifying X and
 separation earns a separate bounded source-pipe and timing
 continuation. Retain compact evidence and selected movies.
 Keep full traces and unselected exports under local/experiments/E294/.
+
+## Verified results
+
+All 96 falling schedules and three 448-schedule launch batches
+completed. The native falling controls match every archived full-RAM
+sample. The launch controls match the corresponding saved falling
+histories, including their different floor states.
+
+The [single Right+B pulse](candidates/force-pulse.fm2) on 6791 gives
+force **232 instead of 24** while the one-pixel correction, raw zero
+speed, camera X361 and side timer 16 all match the original movement.
+It carries force 232 to X479.375/Y128 on 6796. A second pulse on 6796
+instead reaches X478.4375/Y128 at raw and cached speed +1, force
+184, and camera X361. It gives up 15/16 pixel at the floor to start
+moving on that update.
+
+The [fastest changed recovery](candidates/recovery.fm2) takes the
+second pulse and then starts a one-update Right+B+A jump on 6797.
+It reaches **X564.0** at full running speed on 6843, one eighth of
+a pixel short of the pace gate. Its camera is already X435, leaving
+**129 pixels** of separation against 132 required. The strongest
+held-camera run ends at X562.8125 with separation 132 and matches
+the phase-three parent at every RAM byte on 6843.
+
+The ordinary-motion comparison checks five measured shelf states
+and completes 145,029 modeled advances. The best projected result
+is X562.9375 from the Y112 support at X493.125 on 6813. The new
+force pulse occurs on 6791, six updates earlier than E200's.
+Both lines match in all 18 full-RAM samples from 6798 to 6815.
+Neither the measured paths nor this bounded projection reach both
+targets for the earlier source pipe. The two retained movies match
+54 and 31 full-RAM samples in independent pinned FCEUX playback
+from power-on.
+
+```sh
+for stage in check phase carry verify; do
+  python3 -B experiments/E294-four-two-low-force-wall-recovery/recover.py "$stage"
+done
+python3 -B experiments/E294-four-two-low-force-wall-recovery/recover.py report \
+  | diff -u experiments/E294-four-two-low-force-wall-recovery/evidence.json -
+```

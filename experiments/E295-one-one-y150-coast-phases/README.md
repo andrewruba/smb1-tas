@@ -52,3 +52,40 @@ changed result from power-on in pinned FCEUX and compare captured RAM.
 Any earlier playable split earns a retimed full run through the E001
 calibrated displayed axe and ending. Keep bulk files under
 `local/experiments/E295/` and use the ROM and emulators in `toolchain.json`.
+
+## Results
+
+Native playback reproduces all 64 acceleration phases at the same
+X3134.0625/Y126 and raw/cache 40 on 1272. The 27 coast-root layouts use
+at most 26 coasts, and the 37 run-root layouts use at most 36. Both
+restored controls and the unchanged layouts match their archived traces.
+
+The six-update model matches all 768 archived E293 steering samples.
+The 4,096 histories give 2,166 distinct approaches. Of those, 78 match
+E293's covered states and none exactly matches E248. The contact arm
+completes all 5,184,946 advances through 1289 from the 2,088 remaining
+poses, with at most 60,773 states in a layer. It yields 13 direct contact
+classes. The strongest improves the E293 castle position by 1/16 pixel.
+
+The [retained Y150 movie](candidates/right-facing-y150-contact.fm2)
+coasts on 1217–1222 from the E293 coast root, preserving B and A.
+Its f1272 remainder is zero. It uses Right+B on 1273–1275, then Left+B
+on 1276–1278 and reaches X3148.75/Y150, raw/cache 38, facing and moving
+right. The native replay matches the modeled approach and takes the
+direct rightward Y164 grab at X3161.4375 on 1288 with clock 370.
+X3266.75 on 1413 is a quarter pixel short of the castle probe, tying
+E235 and E258. The castle task starts on 1414, the timer writes on 1817
+and playable 1-2 starts on 2486. Pinned FCEUX from power-on matches all
+26 shared full-RAM samples through 2520. No earlier split qualifies.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+for stage in check phases model timing; do
+  python3 -B experiments/E295-one-one-y150-coast-phases/phases.py "$stage"
+done
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 -B experiments/E295-one-one-y150-coast-phases/phases.py verify
+python3 -B experiments/E295-one-one-y150-coast-phases/phases.py report \
+  | diff -u experiments/E295-one-one-y150-coast-phases/evidence.json -
+```

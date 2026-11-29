@@ -1,0 +1,429 @@
+{
+  "phase": {
+    "control_trace_sha256": "d7b58d06ce4f5b753724dd6da452ef8a26be917a27c0e9fa0d6b9e66eedadb10",
+    "sampled_schedules": 96,
+    "trace_sha256": "ce02c8f6ee73c8ba47643686b09b52bad0f96105e2752657c6650d10fde446cd",
+    "pulse": {
+      "frame": 6791,
+      "x": 474.375,
+      "y": 119,
+      "speed": 0,
+      "force": 232,
+      "facing": 2,
+      "moving": 2,
+      "side_timer": 16,
+      "collision": 253,
+      "camera": 361,
+      "separation": 113,
+      "state": 1,
+      "engine": 8,
+      "cache": 0,
+      "y_fraction": 24
+    },
+    "stock_step": {
+      "frame": 6791,
+      "x": 474.375,
+      "y": 119,
+      "speed": 0,
+      "force": 24,
+      "facing": 2,
+      "moving": 2,
+      "side_timer": 16,
+      "collision": 253,
+      "camera": 361,
+      "separation": 113,
+      "state": 1,
+      "engine": 8,
+      "cache": 0,
+      "y_fraction": 24
+    },
+    "distinct_changed_floors": 3,
+    "distinct_positive_floors": 1,
+    "selected": [
+      {
+        "trial": "wall-01-held",
+        "floor": {
+          "frame": 6796,
+          "x": 479.375,
+          "y": 128,
+          "speed": 0,
+          "force": 232,
+          "facing": 2,
+          "moving": 2,
+          "side_timer": 16,
+          "collision": 253,
+          "camera": 361,
+          "separation": 118,
+          "state": 0,
+          "engine": 8,
+          "cache": 0,
+          "y_fraction": 208
+        }
+      },
+      {
+        "trial": "wall-00-released",
+        "floor": {
+          "frame": 6796,
+          "x": 479.375,
+          "y": 128,
+          "speed": 0,
+          "force": 24,
+          "facing": 2,
+          "moving": 2,
+          "side_timer": 16,
+          "collision": 253,
+          "camera": 361,
+          "separation": 118,
+          "state": 0,
+          "engine": 8,
+          "cache": 1,
+          "y_fraction": 208
+        }
+      },
+      {
+        "trial": "wall-21-held",
+        "floor": {
+          "frame": 6796,
+          "x": 478.4375,
+          "y": 128,
+          "speed": 1,
+          "force": 184,
+          "facing": 2,
+          "moving": 1,
+          "side_timer": 15,
+          "collision": 253,
+          "camera": 361,
+          "separation": 117,
+          "state": 0,
+          "engine": 8,
+          "cache": 1,
+          "y_fraction": 208
+        }
+      }
+    ]
+  },
+  "carry": {
+    "batches": {
+      "carry-wall-01-held": {
+        "trials": 448,
+        "trace_sha256": "c50b5a8ce9ed8ad947798d4b0314c539fbbd4d86dca9fe2c3e8c32cc02968f09"
+      },
+      "carry-wall-00-released": {
+        "trials": 448,
+        "trace_sha256": "f0eb987b348bdbaf081e66adc837ca0a637af193662bbca7e6d9502ee79a50d2"
+      },
+      "carry-wall-21-held": {
+        "trials": 448,
+        "trace_sha256": "97640ad1542abf67ef2ea387cf917481b93d1906ecd2676b8ddae8cf8459460f"
+      }
+    },
+    "live": 1440,
+    "comparable_running": 287,
+    "best_changed": {
+      "trial": [
+        "carry-wall-00-released",
+        "j6798-1-p2-02"
+      ],
+      "end": {
+        "frame": 6843,
+        "x": 562.8125,
+        "y": 112,
+        "speed": 40,
+        "force": 136,
+        "facing": 1,
+        "moving": 1,
+        "side_timer": 0,
+        "collision": 255,
+        "camera": 430,
+        "separation": 132,
+        "state": 0,
+        "engine": 8,
+        "cache": 40,
+        "y_fraction": 240
+      }
+    },
+    "best_held_end_matches_stock": true,
+    "fastest": {
+      "trial": [
+        "carry-wall-21-held",
+        "j6797-1-p0-22"
+      ],
+      "end": {
+        "frame": 6843,
+        "x": 564.0,
+        "y": 112,
+        "speed": 40,
+        "force": 244,
+        "facing": 1,
+        "moving": 1,
+        "side_timer": 0,
+        "collision": 255,
+        "camera": 435,
+        "separation": 129,
+        "state": 0,
+        "engine": 8,
+        "cache": 40,
+        "y_fraction": 240
+      }
+    },
+    "leading_running": [
+      {
+        "trial": [
+          "carry-wall-00-released",
+          "j6798-1-p2-02"
+        ],
+        "end": {
+          "frame": 6843,
+          "x": 562.8125,
+          "y": 112,
+          "speed": 40,
+          "force": 136,
+          "facing": 1,
+          "moving": 1,
+          "side_timer": 0,
+          "collision": 255,
+          "camera": 430,
+          "separation": 132,
+          "state": 0,
+          "engine": 8,
+          "cache": 40,
+          "y_fraction": 240
+        }
+      },
+      {
+        "trial": [
+          "carry-wall-00-released",
+          "j6798-1-p2-03"
+        ],
+        "end": {
+          "frame": 6843,
+          "x": 562.8125,
+          "y": 112,
+          "speed": 40,
+          "force": 136,
+          "facing": 1,
+          "moving": 1,
+          "side_timer": 0,
+          "collision": 255,
+          "camera": 430,
+          "separation": 132,
+          "state": 0,
+          "engine": 8,
+          "cache": 40,
+          "y_fraction": 240
+        }
+      },
+      {
+        "trial": [
+          "carry-wall-00-released",
+          "j6798-1-p2-12"
+        ],
+        "end": {
+          "frame": 6843,
+          "x": 562.8125,
+          "y": 112,
+          "speed": 40,
+          "force": 136,
+          "facing": 1,
+          "moving": 1,
+          "side_timer": 0,
+          "collision": 255,
+          "camera": 430,
+          "separation": 132,
+          "state": 0,
+          "engine": 8,
+          "cache": 40,
+          "y_fraction": 240
+        }
+      },
+      {
+        "trial": [
+          "carry-wall-00-released",
+          "j6798-1-p2-13"
+        ],
+        "end": {
+          "frame": 6843,
+          "x": 562.8125,
+          "y": 112,
+          "speed": 40,
+          "force": 136,
+          "facing": 1,
+          "moving": 1,
+          "side_timer": 0,
+          "collision": 255,
+          "camera": 430,
+          "separation": 132,
+          "state": 0,
+          "engine": 8,
+          "cache": 40,
+          "y_fraction": 240
+        }
+      }
+    ],
+    "open_supports": 90,
+    "ordinary_model_advances": 145029,
+    "projection": [
+      {
+        "trial": [
+          "phase",
+          "wall-00-held"
+        ],
+        "frame": 6814,
+        "x": 495.3125,
+        "camera": 363,
+        "speed": 24,
+        "force": 208,
+        "timer": 0,
+        "possible_x": 562.8125
+      },
+      {
+        "trial": [
+          "phase",
+          "wall-00-held"
+        ],
+        "frame": 6815,
+        "x": 496.9375,
+        "camera": 364,
+        "speed": 26,
+        "force": 152,
+        "timer": 0,
+        "possible_x": 562.8125
+      },
+      {
+        "trial": [
+          "carry-wall-01-held",
+          "j6797-1-p0-00"
+        ],
+        "frame": 6813,
+        "x": 493.125,
+        "camera": 361,
+        "speed": 24,
+        "force": 120,
+        "timer": 1,
+        "possible_x": 562.9375
+      },
+      {
+        "trial": [
+          "carry-wall-01-held",
+          "j6797-1-p0-00"
+        ],
+        "frame": 6814,
+        "x": 494.75,
+        "camera": 362,
+        "speed": 26,
+        "force": 64,
+        "timer": 0,
+        "possible_x": 562.9375
+      },
+      {
+        "trial": [
+          "carry-wall-01-held",
+          "j6797-1-p0-00"
+        ],
+        "frame": 6815,
+        "x": 496.4375,
+        "camera": 364,
+        "speed": 27,
+        "force": 36,
+        "timer": 0,
+        "possible_x": 562.625
+      }
+    ]
+  },
+  "early_shelf_overlap": {
+    "previous_trial": "input-20-a1",
+    "previous_trace_sha256": "fac7659a1add3177ec697a271faef341fa58dee145699331575f95645a53671a",
+    "newer_trial": "j6797-1-p0-00",
+    "first_frame": 6798,
+    "last_frame": 6815,
+    "matching_full_ram_samples": 18
+  },
+  "witnesses": {
+    "force-pulse": {
+      "trial": [
+        "phase",
+        "wall-01-held"
+      ],
+      "matched_samples": 54,
+      "movie_sha256": "db34772f678b59a96f3b8e865bb1b5dd81667bd0a61b89f91ac0be8b74539c38",
+      "trace_sha256": "75584c93f783dcae8d9cf93b1f76f7d2044faefb1fa669f7dcb596a1d27db58e",
+      "floor": {
+        "frame": 6796,
+        "x": 479.375,
+        "y": 128,
+        "speed": 0,
+        "force": 232,
+        "facing": 2,
+        "moving": 2,
+        "side_timer": 16,
+        "collision": 253,
+        "camera": 361,
+        "separation": 118,
+        "state": 0,
+        "engine": 8,
+        "cache": 0,
+        "y_fraction": 208
+      },
+      "end": {
+        "frame": 6843,
+        "x": 562.8125,
+        "y": 112,
+        "speed": 40,
+        "force": 136,
+        "facing": 1,
+        "moving": 1,
+        "side_timer": 0,
+        "collision": 255,
+        "camera": 430,
+        "separation": 132,
+        "state": 0,
+        "engine": 8,
+        "cache": 40,
+        "y_fraction": 240
+      }
+    },
+    "recovery": {
+      "trial": [
+        "carry-wall-21-held",
+        "j6797-1-p0-22"
+      ],
+      "matched_samples": 31,
+      "movie_sha256": "2274bd42b248c6123acbb255386f6420be4c1ba78b4849fa54ea30ea0b4145fa",
+      "trace_sha256": "6509bf06dd9d3f513b3ee51e48c9ed808060a1c1a9aef928bae1315a81c98ff5",
+      "floor": {
+        "frame": 6796,
+        "x": 478.4375,
+        "y": 128,
+        "speed": 1,
+        "force": 184,
+        "facing": 2,
+        "moving": 1,
+        "side_timer": 15,
+        "collision": 253,
+        "camera": 361,
+        "separation": 117,
+        "state": 0,
+        "engine": 8,
+        "cache": 1,
+        "y_fraction": 208
+      },
+      "end": {
+        "frame": 6843,
+        "x": 564.0,
+        "y": 112,
+        "speed": 40,
+        "force": 244,
+        "facing": 1,
+        "moving": 1,
+        "side_timer": 0,
+        "collision": 255,
+        "camera": 435,
+        "separation": 129,
+        "state": 0,
+        "engine": 8,
+        "cache": 40,
+        "y_fraction": 240
+      }
+    }
+  }
+}
