@@ -20,8 +20,8 @@ With a fresh A on 7057, Mario rises five pixels. His small bounding box
 still extends to Y155, with the plant box starting at Y150. Stock player
 collision runs only on alternating updates. If an earlier brake makes
 Mario's integer X at most 1149 on 7057, the right edge is at most 1162,
-west of the plant box at 1163. A running jump then gets three updates
-to rise above the plant before its next collision check. Check actual
+west of the plant box at 1163. A running jump then reaches its third
+rising update by the next collision check. Check actual
 plant survival and the new position/height on the ledge at X1216. This
 would change the ledge setup tested in E192, where the first deep foot
 was on 7090 and its relaxed projection fell one pixel short of the
@@ -65,3 +65,48 @@ Always preserve both controller ports, commands, and simultaneous
 directions. Pin the strongest changed plant/ledge witness from power-on
 in FCEUX, along with native checkpoints. Keep bulk evidence and
 unselected movies in `local/experiments/E326/`.
+
+## First comparison
+
+The 615 landing schedules complete in 20,612 native advances. The
+original 7056 foothold and 7057 plant hit reproduce byte for byte.
+A seven-update A hold from 7039 finds an even earlier foothold on
+**7053**, X1140.5625/Y128 at raw 40. Start a fresh A on 7054 to go over
+the plant. All 768 rebound histories pass X1171 alive. Of those, 256
+reach Y112 support on the next ledge by the 7090 horizon. The earliest
+does so on **7079** at X1205.5625 and raw 40 with camera X1093, three
+updates earlier than the E086 starting support.
+
+A shorter rebound stops on the ledge side at X1202.0625/Y126 on
+7078. The free-movement screen grants this contact enough time to
+get to the source pipe. The 300 fixed recoveries stay under the tall
+pipe or lose position. The best live pose ranked for separation then X
+reaches X1234.9375/Y176 with 114 camera pixels on 7152. This side
+contact does not qualify for a pipe trial.
+
+## Follow-up on the descending foot
+
+In the 7054 rebound, five A updates leave Y120 on 7078, when the
+X+13 side already hits the ledge. Seven A updates reach and land
+normally at Y112 on 7079. Six A updates may keep the side above the
+ledge on 7078 and sample a deep foot one update later at Y117–119.
+An extra 7054 ground step with Left may also prepare opposite facing
+before the 7055 takeoff, while still rising clear of the plant. Both
+changes keep enough pace to reach the ledge near the early side witness.
+
+1. Use the first two 7053 prefixes from the landing comparison. Either
+   jump immediately on 7054 or use one grounded Left+B, Left+Right+B
+   or Right+B on 7054 before jumping on 7055. Independently hold A for
+   five to eight updates and test the four direction masks with B on
+   both 7078 and 7079. Use Right+B otherwise. Compare up to 512 native
+   histories through 7088, using at most 55,000 advances. Record a
+   Y117–123 descending contact at X1202 or beyond and camera X1093
+   or farther west, along with speed, side timer and facing.
+2. From up to three distinct confirmed contacts on 7078–7080 at
+   Y117–123, test a first Left+B, Left+Right+B, B-only or Right+B
+   update, coast until relative update 2–8, then run Right+B to 7100.
+   Use at most 84 histories and 30,000 advances. Observe exact inward
+   corrections and actual full scrolling recovery. A route meeting
+   both a 132-pixel separation and the favorable X1336.625 pace
+   projection earns a continuation. Pin the earlier deep contact
+   and clean running ledge witness from power-on, if both occur.
