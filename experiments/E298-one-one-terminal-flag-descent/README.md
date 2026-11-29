@@ -75,3 +75,53 @@ and a pinned replay of the strongest timing candidate. Measure the
 castle task, timer write and the correct next playable section. An
 earlier playable split earns an independently timed complete replay
 against the E001 finish. Keep raw traces in ignored `local/experiments/E298/`.
+
+## Results
+
+Both unbraked preparations reach X3149.0625 at raw/cache 40 on 1278.
+The Y154 route has position fraction 32 and horizontal force 176.
+The Y155 route has position fraction 48 and horizontal force 88. Both
+keep right facing, rightward movement and terminal vertical speed +4.
+
+All 108 fixed contact schedules complete. For each height, the 27
+straight approaches first take the deep foot correction on 1281 and
+the 27 braked approaches first take it on 1282. The stock movement
+model matches all 1,836 changed updates. None reaches engine 5 through
+1289 or qualifies for castle or split timing.
+
+The [Y154 two-correction witness](candidates/y154-two-corrections.fm2)
+is exact schedule `brake-rlr`. It clears the foot by 1/16 pixel on
+1281 and gains nearly one pixel from the 1283 eastward correction.
+The 1284 floor still gives back the pixel at the side of the base.
+
+| Frame | X | Y | Raw/cache X | Contact |
+| ---: | ---: | ---: | ---: | --- |
+| 1281 | 3155.9375 | 166 | 36 / 36 | First foot clear |
+| 1282 | 3157.25 | 170 | 0 / 37 | Westward correction |
+| 1283 | 3158.1875 | 174 | 0 / 1 | Eastward correction |
+| 1284 | 3157.3125 | 176 | 0 / 2 | Floor and westward side correction |
+| 1287 | 3157.1875 | 164 | 0 / 0 | Rising X is 13/16 pixel short of the shaft |
+
+The [straight Y155 witness](candidates/y155-first-foot.fm2) takes
+the early west correction on 1281 at X3155.5625/Y167. It reaches
+X3154.5625/Y171 on 1282 and stays there for the Y176 floor on 1284.
+This reproduces the first-foot barrier from the archived left-facing
+Y153 route with an independent right-facing terminal descent. The
+results support the source bound at ordinary running pace.
+
+Pinned FCEUX from power-on matches all 19 sampled RAM states for each
+movie. The first Y155 launch timed out before emitting a frame. The
+same movie finished in a fresh process, and the failed receipt remains
+under ignored `local/experiments/E298/pinned-y155-first-foot-initial-timeout/`.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+for stage in check prepare scout timing; do
+  python3 -B experiments/E298-one-one-terminal-flag-descent/descents.py "$stage"
+done
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 -B experiments/E298-one-one-terminal-flag-descent/descents.py verify
+python3 -B experiments/E298-one-one-terminal-flag-descent/descents.py report \
+  | diff -u experiments/E298-one-one-terminal-flag-descent/evidence.json -
+```
