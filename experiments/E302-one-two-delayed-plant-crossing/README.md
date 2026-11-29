@@ -82,3 +82,47 @@ qualifies, retain one original-start pinned FCEUX comparison of the
 survival. A timing candidate earns independent pinned comparison of the
 correct playable split; pin the calibrated finish if it advances.
 Keep bulk data in ignored `local/experiments/E302/`.
+
+## Verified result
+
+The 14 scouts complete with the direct and restored controls. All four
+3662 two-update A histories land on the middle pipe on 3700 and
+remain live at raw +40 through 3702. Both 3661 launch controls enter
+the injury engine on 3699. In the [retained later landing](candidates/delayed-middle-landing.fm2),
+the 3661 preparation stops at X2828.875/Y64 and raw/cache 25, and the
+next update jumps. The optional neutral 3658 reaches the predicted
+X2828.9375 and raw/cache 26, then lands 3/16 pixel farther east.
+
+| Frame | Retained Mario X/Y | Camera X | Player box bottom / plant box top | Result |
+| ---: | --- | ---: | --- | --- |
+| 3699 | 2920.5625 / 126 | 2790 | 158 / 160 | Two vertical pixels clear on the checked update |
+| 3700 | 2923.0625 / 128 | 2793 | 162 / 160 | Foot lands at Y128 and the odd counter skips the enemy check |
+| 3701 | 2925.5625 / 128 | 2795 | 160 / 161 | Plant is one pixel below the box on the next checked update |
+
+The 16 turn checks yield 10 correct mappings. The earliest loads on
+3710 with Mario falling beyond the middle support and still moving
+east. The retained route uses the 3706 Left+Right clamp. It loads the
+mapping on 3716 at X2946.4375/Y137 and raw +8. All 10 mapped Mario states
+still move east on 3718. The farthest west is the retained pose at
+X2947.0625/Y144 and raw +4.
+
+Even an immediate zero-speed reset on 3718, two raw units of acceleration
+west per update to the running cap and a free one-pixel west step whenever
+that is faster grant at most 79.75 pixels in the remaining 40 updates.
+The most favorable resulting X2867.3125 is **6.375 pixels east** of the
+X2860.9375 mouth. This is a favorable movement bound for the measured
+mapped states. No return qualified for Down-entry timing. The retained
+movie matches all 62 native full-RAM samples in pinned power-on FCEUX
+through 3718.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+for stage in check scout turn timing; do
+  python3 -B experiments/E302-one-two-delayed-plant-crossing/crossing.py "$stage"
+done
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 -B experiments/E302-one-two-delayed-plant-crossing/crossing.py verify
+python3 -B experiments/E302-one-two-delayed-plant-crossing/crossing.py report \
+  | diff -u experiments/E302-one-two-delayed-plant-crossing/evidence.json -
+```
