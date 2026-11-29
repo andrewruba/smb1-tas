@@ -1,0 +1,50 @@
+# E269 · Hold an inside 8-3 flag foothold to clock 242
+
+R000 starts playable 8-4 on 15223. E028's verified direct 8-3 clip
+grabs at Y164 on 14495 and reaches 8-4 at 15265 after three fireworks.
+Its four fixed wait policies lose the inside alignment before clock
+242. The later timing budget in E268 motivates a different finite
+comparison of the inside footing. It has a different start and contact
+geometry from E268's slower outer-lip return.
+
+## Measured roots and model scope
+
+Use the two exact E028 original-start FCEUX roots on 14492. The successful
+clip is X3414.25/Y176 with raw speed 0, cache 1, and horizontal force
+196. The failed deep approach is X3414.3125 with force 224. Both face
+and move right. In `ImpedePlayerMove`, the sign of raw speed chooses
+whether a side contact changes X and resets speed. Opposed directions
+and directional filtering can change this sign and acceleration
+remainder even when raw movement is small. An exact alternating input
+sequence could retain a useful inside base pose beyond the original
+fixed waits.
+
+Translate the verified small-player E127 contact arithmetic by +256
+world pixels. Verify the translation against the E025 loaded tile
+columns and both pinned E028 traces through their first changed game
+engine or 14498. Restart the exact A and vertical state when launching
+from Y176. Combine only grounded states whose vertical fields are
+irrelevant to future foot checks and are reset by a fresh jump, using
+the E235 continuous-ground treatment. Check each root's full effective
+one-update outcomes with and without this normalization.
+
+Enumerate consecutive no-A movement on the Y176 floor within world
+X3411 through X3418.9375. Use every effective grounded directional
+and B class. The corridor restriction bounds this specific inside
+retention, with departures left outside it. Starting on update 14511,
+also allow every effective fresh A launch and up to three subsequent
+airborne updates. Merge equivalent poses only on the same update
+with the same launch age. Score direct grabs through 14538, the
+last original-phase update at clock 242. Allow at most 350,000 live
+states and 12 million modeled advances per root. Record any capped
+coverage. An ordinary direct grab at Y162–164 still has to pay its
+castle-walk cost. A rising Y165–167 grab with rightward movement is a
+separate target for next-update castle task 2.
+
+Replay at most four distinct leading direct grabs from each parent
+through playable 8-4 or 15500. A leader may be a diagnostic later
+grab. Compare the observed clock, task 2, timer write and correct
+playable section. A candidate that advances the section earns a pinned
+original-start displayed-axe and ending check. Keep the shared source
+unchanged and bulk model/replay output in ignored
+`local/experiments/E269/`.
