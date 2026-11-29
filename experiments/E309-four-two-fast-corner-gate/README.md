@@ -34,8 +34,9 @@ raw 40 and rightward facing. Both predictions require replay.
 Start a fresh A on 6773 and hold it eleven updates, through 6783.
 Compare all four direction combinations independently through 6789.
 Keep B held in the air. Require positive horizontal movement, the
-measured vertical arc, and no head, foot or side contact before the
-first descending foot check on 6789. Use the measured metatiles and
+measured vertical arc, and no head or foot contact or side ejection
+before the first descending foot check on 6789. A left-side sample
+can mask Left without moving Mario. Use the measured metatiles and
 ordinary small Mario probe order, and model the camera scroll before
 the foot correction. Check motion and camera against the saved
 original-start phase-three and wider E122 traces. Confirm that the
@@ -65,3 +66,39 @@ precede any actual 8-1 split or displayed finish claim.
 
 Keep bulk observations and unselected movies in ignored
 `local/experiments/E309/`.
+
+## Result
+
+All 64 input combinations and the direct and restored controls complete.
+The unchanged native trace matches all four pinned root and launch
+samples. Forty-one logged histories retain the running jump, giving
+16 distinct movement and camera roots. The B-only
+pair reaches X437.875/camera X325 with raw speed 38, force 100, and
+rightward facing. Two Right+B updates reach X438.0625/camera X326 at
+raw 40, force 204, and rightward facing.
+
+The motion, collision mask and camera recurrence match all 17 airborne
+updates in each pinned control. The phase-three control samples the
+preceding brick's left side on 6782–6783. It masks Left while Mario
+continues right with no ejection or camera hold. The same collision
+tiles are loaded from 6772 in all retained preparations and controls.
+
+The exact screen completes 174,424 advances. After 6785, 503 right-facing
+states still have positive motion, the required camera and no stopping
+contact. All 2,012 next direction choices contact the right side on
+6786 at Y121, one update before it clears. The 4,749 modeled first-foot
+states all face left. One ties the pinned wider control's X473.6875 at
+camera X361 and force 80. None reaches X473.75. No changed floor replay
+or downstream timing attempt qualifies within the tested A11 phase.
+
+The [compact evidence](evidence.json) retains the observed starts,
+control checks, layer counts and best corner inputs.
+
+```sh
+python3 -B experiments/E309-four-two-fast-corner-gate/corner.py prepare
+python3 -B scripts/try_inputs_v2.py \
+  --movie experiments/E122-four-two-facing-clip-exit/candidates/phase3-approach.fm2 \
+  --config local/experiments/E309/roots.json --out local/experiments/E309/roots-001
+python3 -B experiments/E309-four-two-fast-corner-gate/corner.py screen \
+  | diff -u experiments/E309-four-two-fast-corner-gate/evidence.json -
+```

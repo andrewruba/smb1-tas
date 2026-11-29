@@ -45,3 +45,35 @@ FCEUX. Preserve selected FM2 input rows and keep bulk observations and
 unselected movies in ignored `local/experiments/E308/`. Any earlier
 correct source still needs the real World 8 pipe, playable 8-1 and
 calibrated displayed-axe checks.
+
+## Result
+
+Both native emulator searches completed and matched all 146 corresponding
+full-RAM samples from pinned FCEUX on the inherited paths. The two
+restored comparisons also reproduced all 144 post-branch updates.
+
+| Starting movie | Controller advances | Full-speed finalists with at least 132 pixels | Best qualifying-camera X on 6843 |
+| --- | ---: | ---: | ---: |
+| Phase-three approach | 428,528 | 28 | 562.8125 |
+| Wider approach | 417,984 | 179 | 563.0000 |
+
+No finalist combined the needed pace and camera position. Each branch
+tied its inherited movement at the qualifying-camera maximum. The
+widest-progress changed route reaches X607.6875/Y112 with raw speed 40
+but holds 112 integer camera pixels. E128 already measured a farther
+ordinary route at that separation. Neither changed approach improves
+the joint camera and pace result enough to qualify for an independent
+candidate replay or source timing trial.
+
+Both runs replay the original Up input on 6835 for the protected path.
+The changed input alphabet remains the 16 A/B/Left/Right combinations.
+The result applies to the retained beam states. [Compact evidence](evidence.json)
+
+```sh
+python3 -B experiments/E308-four-two-joint-first-clip/search.py check
+for seed in phase3 wider; do
+  python3 -B experiments/E308-four-two-joint-first-clip/search.py run "$seed"
+done
+python3 -B experiments/E308-four-two-joint-first-clip/search.py report \
+  | diff -u experiments/E308-four-two-joint-first-clip/evidence.json -
+```
