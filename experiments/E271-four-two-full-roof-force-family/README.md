@@ -41,3 +41,30 @@ inputs for stock original-start replay. Then try the actual left
 return and Down to the intended World 8 destination. Score playable
 8-1 and verify the calibrated displayed axe if the split advances.
 Keep bulk observations in ignored `local/experiments/E271/`.
+
+## Result
+
+The 912 measured rows at 7620 reproduce all 76 phase roots. The
+same arithmetic replays 39 adjacent original-start FCEUX updates
+from E132's leading route, in addition to the earlier 28 clean and
+six contact checks. The grounded comparison completes **19,930,952**
+advances and generates **1,795,308** distinct first-release states.
+
+All seven release cohorts, 7626 through 7632, complete their corner
+comparison in **39,217,580** modeled advances. The right-wall reset
+bound permits the tighter braking cut for 7628 onward. On 7628 the
+optimistic right-wall route reaches at best X813, one sixteenth east
+of the mouth cutoff. No branch survives to a right-pipe support with
+a deadline projection at or west of X812.9375. No new movie earns an
+emulator replay or downstream timing attempt. The comparison covers
+the 76 measured phases, no fresh roof jump, no relanding, and the
+stated below-corner steering.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+python3 -B experiments/E271-four-two-full-roof-force-family/phases.py check
+python3 -B experiments/E271-four-two-full-roof-force-family/phases.py screen
+diff -u experiments/E271-four-two-full-roof-force-family/evidence.json \
+  local/experiments/E271/cohorts.json
+```

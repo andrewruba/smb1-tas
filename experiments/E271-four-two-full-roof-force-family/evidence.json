@@ -1,0 +1,209 @@
+{
+  "checks": {
+    "control_trace_sha256": "def79bd2360e3f03c8af84ffdbe19600819af1035c67159ad5059e8915f312e1",
+    "corner_checks": {
+      "clean_updates": 28,
+      "correction_updates": 6,
+      "correction_trace_sha256": "8ffd090b430e522aa0e7732bb361eac5e5c0e74d555ac3166da887b1eca11c87"
+    },
+    "source": {
+      "native_trace_sha256": "5642d485b558a8d92dc847059d905c379d80695b2a20199437190e36ff194f75",
+      "archived_rows": 912,
+      "distinct_phases": 76,
+      "manifest_sha256": "0a600df964f2df23b434ccac33d5ae04e1352d33723e88338de903f9d4e25f79"
+    },
+    "pinned_e132": {
+      "trace_sha256": "1d16942bd885a6280065ba43d0dd165e7cc137dab8940ea8016f0e6642b081b1",
+      "compared_updates": 39
+    },
+    "wall_reset_ticks": {
+      "7631": 13128,
+      "7630": 13088,
+      "7632": 13168,
+      "7629": 13048,
+      "7628": 13008,
+      "7627": 12968,
+      "7626": 12928
+    },
+    "mouth_ticks": 13007
+  },
+  "ground": {
+    "complete": true,
+    "interrupted_on": null,
+    "advances": 19930952,
+    "layers": [
+      {
+        "frame": 7621,
+        "grounded": 356,
+        "releases": 0,
+        "advances": 608
+      },
+      {
+        "frame": 7622,
+        "grounded": 1397,
+        "releases": 0,
+        "advances": 3456
+      },
+      {
+        "frame": 7623,
+        "grounded": 5155,
+        "releases": 0,
+        "advances": 14632
+      },
+      {
+        "frame": 7624,
+        "grounded": 18123,
+        "releases": 0,
+        "advances": 55872
+      },
+      {
+        "frame": 7625,
+        "grounded": 58789,
+        "releases": 0,
+        "advances": 200856
+      },
+      {
+        "frame": 7626,
+        "grounded": 169044,
+        "releases": 1859,
+        "advances": 671168
+      },
+      {
+        "frame": 7627,
+        "grounded": 353022,
+        "releases": 75069,
+        "advances": 2023520
+      },
+      {
+        "frame": 7628,
+        "grounded": 590686,
+        "releases": 158409,
+        "advances": 4847696
+      },
+      {
+        "frame": 7629,
+        "grounded": 610382,
+        "releases": 431438,
+        "advances": 9573184
+      },
+      {
+        "frame": 7630,
+        "grounded": 409604,
+        "releases": 480767,
+        "advances": 14456240
+      },
+      {
+        "frame": 7631,
+        "grounded": 274735,
+        "releases": 352827,
+        "advances": 17733072
+      },
+      {
+        "frame": 7632,
+        "grounded": 0,
+        "releases": 294939,
+        "advances": 19930952
+      }
+    ],
+    "releases": 1795308
+  },
+  "corner": [
+    {
+      "release": 7631,
+      "roots": 352827,
+      "admitted": 30163,
+      "pruned": 1747935,
+      "advances": 4933924,
+      "peak": 300672,
+      "interruption": "",
+      "support_counts": {},
+      "best": {},
+      "tight_brake_bound": true
+    },
+    {
+      "release": 7630,
+      "roots": 480767,
+      "admitted": 42977,
+      "pruned": 1747126,
+      "advances": 6024328,
+      "peak": 275537,
+      "interruption": "",
+      "support_counts": {},
+      "best": {},
+      "tight_brake_bound": true
+    },
+    {
+      "release": 7632,
+      "roots": 294939,
+      "admitted": 19636,
+      "pruned": 1401759,
+      "advances": 3411348,
+      "peak": 237194,
+      "interruption": "",
+      "support_counts": {},
+      "best": {},
+      "tight_brake_bound": true
+    },
+    {
+      "release": 7629,
+      "roots": 431438,
+      "admitted": 40430,
+      "pruned": 1527668,
+      "advances": 6213140,
+      "peak": 248734,
+      "interruption": "",
+      "support_counts": {},
+      "best": {},
+      "tight_brake_bound": true
+    },
+    {
+      "release": 7628,
+      "roots": 158409,
+      "admitted": 32547,
+      "pruned": 865658,
+      "advances": 5717876,
+      "peak": 195384,
+      "interruption": "",
+      "support_counts": {},
+      "best": {},
+      "tight_brake_bound": true
+    },
+    {
+      "release": 7627,
+      "roots": 75069,
+      "admitted": 75069,
+      "pruned": 2112604,
+      "advances": 11892332,
+      "peak": 554179,
+      "interruption": "",
+      "support_counts": {},
+      "best": {},
+      "tight_brake_bound": false
+    },
+    {
+      "release": 7626,
+      "roots": 1859,
+      "admitted": 1859,
+      "pruned": 299478,
+      "advances": 1024632,
+      "peak": 71636,
+      "interruption": "",
+      "support_counts": {},
+      "best": {},
+      "tight_brake_bound": false
+    }
+  ],
+  "completed": [
+    7626,
+    7627,
+    7628,
+    7629,
+    7630,
+    7631,
+    7632
+  ],
+  "incomplete": [],
+  "complete": true,
+  "corner_advances": 39217580,
+  "qualifying_leaders": 0
+}
