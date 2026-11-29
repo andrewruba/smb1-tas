@@ -56,3 +56,38 @@ state from power-on in pinned FCEUX. If a state can meet the
 pace and camera screens, retain up to four such histories for a
 separately defined second-hop and source-pipe trial. Keep raw
 traces and unselected exports under local/experiments/E297/.
+
+## Verified result
+
+The native harness completed 600 changed movies and 35,090 advances
+including the controls. The E294 control agrees with all 30 archived
+full-RAM samples. A left-side correction renewed the timer in 516
+histories. All 600 reached open Y112 support, with 308 distinct shelf
+states by entry frame, X, camera, timer and horizontal motion.
+
+The [pinned reset replay](candidates/refreshed-camera.fm2) uses Left+B
+on 6797, a one-update Left+B+A jump on 6798, and Right+B afterward.
+The corrections on 6797–6799 move one pixel east per update with raw
+speed zero. Camera X361 still holds on 6814, one update longer than
+the slower E294 parent and four longer than the fast recovery. That
+support has X493.1875, raw speed 24 and 132 integer pixels of separation.
+The replay reaches X558.0 with separation 132 on 6843. Power-on FCEUX
+matches all 30 shared native samples across the full 2 KiB of RAM.
+
+The farthest actual changed outcome on 6843 is X558.3125 with 131
+camera pixels. The farthest retaining at least 132 reaches X558.1875,
+**5.9375 pixels short** of the X564.125 screen. E294's existing
+held-camera approach reaches X562.8125. None of the new shelf states
+passes both generous projectability checks, which grant an increase
+of two raw speed units per update to the running cap. No exact
+recovery model or source-pipe trial was needed within this setup.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+for stage in check run verify; do
+  python3 -B experiments/E297-four-two-grounded-camera-refresh/refresh.py "$stage"
+done
+python3 -B experiments/E297-four-two-grounded-camera-refresh/refresh.py report \
+  | diff -u experiments/E297-four-two-grounded-camera-refresh/evidence.json -
+```
