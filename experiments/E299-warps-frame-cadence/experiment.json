@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "E299",
   "title": "Check for a recoverable lag frame in the warps route",
-  "status": "planned",
+  "status": "completed",
   "baseline_record": "R000",
   "created_at": "2026-11-28",
-  "summary": "Defined original-start input-poll and timer instrumentation for R000 and two verified 4-2 routes to look for recoverable gameplay or loading updates.",
+  "summary": "Three pinned original-start replays verify 16 input-poll lag frames each, all in mandatory area initialization and none during active play. E122 and E289 both write the lives timer 56 frames after the warp latch, missing the earlier tick and tying playable 8-1 on 7933.",
   "record_ids": []
 }

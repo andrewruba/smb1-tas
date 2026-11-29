@@ -41,3 +41,43 @@ The three existing calibrated timing measurements determine the
 finish comparison. This experiment adds cadence evidence. It may
 locate an opportunity but only a changed verified run can save time.
 Keep raw traces under ignored `local/experiments/E299/`.
+
+## Verified result
+
+All three movies replay from power-on and match the existing six
+control and timing fields on 17,673 consecutive frames each. Each
+has exactly 16 frames flagged as lag after playable 1-1 starts.
+On all 48 flagged frames the observer saw no NMI, controller poll
+or interval decrement. They all immediately follow an observed
+`InitializeArea` call. Every other sampled frame polls and advances
+the interval. No sampled frame has the pause or master timer set.
+
+| Movie | World 8 pipe | Lives timer set | First decrement | Playable 8-1 |
+| --- | ---: | ---: | ---: | ---: |
+| R000 | 7723 | 7779 | 7788 | 7933 |
+| E122 | 7711 | 7767 | 7788 | 7933 |
+| E289 | 7711 | 7767 | 7788 | 7933 |
+
+The timer write follows the pipe latch by 56 updates in all three
+movies. For E122 and E289, the sole lapse between latch and timer
+write occurs on 7761 during the fixed area initialization. The
+interval renews on 7767 before the game sets the lives timer to
+seven. The fixed screen-task sequence on this path and the mandatory
+memory clear supply no spare frame to recover by changing enemy
+load or display work on these routes. An earlier pipe entry or a
+different game transition would still require its own test.
+
+The first R000 process timed out without a complete trace. Its
+isolated retry replayed the identical movie with the same settings.
+The initial startup log is retained in ignored local evidence.
+
+[Compact evidence](evidence.json) · [Result row](results.csv) ·
+[E006 memory-clear cycle calculation](../E006-baseline-profile/lag-audit.md#source-explanation-and-fixed-cycle-cost)
+
+```sh
+for case in r000 e122 e289; do
+  python3 -B experiments/E299-warps-frame-cadence/cadence.py run "$case"
+done
+python3 -B experiments/E299-warps-frame-cadence/cadence.py report all \
+  | diff -u experiments/E299-warps-frame-cadence/evidence.json -
+```
