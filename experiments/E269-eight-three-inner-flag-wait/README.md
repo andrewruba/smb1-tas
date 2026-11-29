@@ -79,3 +79,28 @@ allowed launch to bound its X before the last rising sample in the
 Y162–167 band. The arithmetic applies only to waits that remain on
 the specified floor corridor, without another horizontal or vertical
 movement source. Keep the first-pass evidence intact.
+
+## Result
+
+The grounded corridor allows at most cache **13**, even with ideal
+two-unit acceleration to the west. Every possible A sequence from
+these cache values samples Y172, 168 and 164 on its first three
+updates. The fourth is Y160 or Y161. At Y164 the early bound reaches
+at most **X3413.9375** from the farther branch, falling **1/16 pixel**
+short of the first allowed shaft alignment. The other branch is
+1/8 pixel short. Those positions already grant every rising update
+its maximum eastward acceleration and omit the actual side ejections.
+Any later launch spends at least one additional sixteenth before its
+rise. The proof covers the remainder of the 14511–14538 launch scope
+after the 24 million bounded model advances. No candidate earned a
+new emulator replay or timing measurement. Leaving the inner corridor
+and returning with a different support remains outside this result.
+
+[First-pass evidence](first-pass.json) · [Position bound](position-bound.json)
+
+```sh
+python3 -B experiments/E269-eight-three-inner-flag-wait/inside.py clip model
+python3 -B experiments/E269-eight-three-inner-flag-wait/inside.py deep model
+python3 -B experiments/E269-eight-three-inner-flag-wait/bound.py \
+  | diff -u experiments/E269-eight-three-inner-flag-wait/position-bound.json -
+```
