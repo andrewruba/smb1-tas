@@ -63,4 +63,44 @@ inputs. Keep the deterministic report alongside the script.
 
 ## Results
 
-See [results.csv](results.csv) after the source comparison.
+The pinned E318 trace matches all 46 saved native RAM samples.
+The left probe reads brick `$52` on both corrections and air on
+6799. The fixed air calculation matches X, raw and cached
+speed, force and camera on all 15 updates from 6799 through
+6813. On 6813 the pre-foot Y is 114 and both feet sample solid
+`$52`, so the stock foot check grounds Mario at Y112. E200’s
+movement recurrence matches all 30 post-shelf E318 updates and
+all 29 archived E122 control updates.
+
+The favorable starting X493.5 combines the best E314 first-foot
+position with the shorter second-foot step. E314’s tied contacts
+at that X have force 32–84, while the shorter step needs force at
+least 200. Granting both supplies an upper position for the fixed
+family. The actual pinned shelf is X493.3125.
+
+| Granted force on 6813 | Best projected X on 6843 | Short of X564.125 | Minimum modeled shelf X |
+| --- | ---: | ---: | ---: |
+| All 64 four-aligned forces | 563.5625 | 9/16 px | **494.0625** |
+| The 12 phases from immediate Right+B, 96–140 in fours | 563.3125 | 13/16 px | **494.3125** |
+
+The 64-phase comparison completes 2,541,077 transitions.
+Forces 232–252 in fours reach the smaller modeled minimum. As
+arithmetic checks, force 232 at X494.0625 and force 124 at
+X494.3125 each reach X564.125 at raw 40 using the same relaxed
+release. It uses Right+B, Left+B and Right+B+A on 6814–6816,
+then treats the later Right+B updates as airborne. The same
+force-124 calculation translated to E318’s measured X493.3125
+reproduces its verified X563.125 endpoint.
+
+The minimum is for a 6813 shelf with the stated motion and the
+model’s free ground and air choices. A replay would still need
+to realize that shelf pose and preserve the required camera
+separation at the source approach. The comparison read the
+already saved E318 native and FCEUX traces, the E122 control and
+the verified stock source. It executed zero new emulator inputs.
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+python3 -B experiments/E323-four-two-two-nudge-shelf-bound/compare.py \
+  | diff -u experiments/E323-four-two-two-nudge-shelf-bound/evidence.json -
+```
