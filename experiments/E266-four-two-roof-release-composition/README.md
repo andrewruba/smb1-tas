@@ -37,3 +37,58 @@ Replay a strongest new clean/contact state in pinned FCEUX if it improves
 the archived comparator or qualifies for an earlier pipe. Keep model
 output and full traces under ignored `local/experiments/E266/`. A model
 landing or projected return alone does not measure a playable gain.
+
+## Late release follow-up
+
+For the 7631–7632 cohorts, screen with a tighter source-derived release
+bound. Before Mario first reaches nonpositive horizontal speed, dry
+friction can remove at most two raw units per frame. The only possible
+right-wall reset in the first fall requires X979 from a release at most
+X959.4375. It cannot happen in fewer than eight updates and leaves
+X978 or farther east. Even granting instant raw −24 for the rest of
+the fall and instant running speed from the first pipe-height update,
+that reset reaches no farther west than X820.5 or X823 at the deadline,
+respectively. Confirm the release-state invariant, minimum fall duration,
+and open columns against the pinned geometry before using the cut.
+
+Charge compulsory eastward movement until the relaxed speed reaches
+zero. Then grant one immediate extra pixel west and the existing
+maximal dry-air and supported return speeds in the position bound.
+Keep the same individual controller masks and exact corner step for all
+surviving roots. Recheck that the earlier known E122 fall survives the
+cut. The additional budget is 30 million corner advances and one million
+states per frame. Report complete and partial frame cohorts separately.
+
+## First pass
+
+Both archived models reproduced their original-start FCEUX comparisons.
+The corner model matched 28 clean and six contact updates. The cutoff
+retained every E122 control pose from its first roof departure through
+the frame before right-pipe support.
+
+The cutoff compares each airborne state against the archived relaxed
+deadline position of X813.75. To give a westward lower bound, grant an
+immediate reset of any positive raw speed, up to two raw units of
+leftward acceleration per update, and at least one pixel of westward
+movement even when that speed is smaller. In ordinary dry air, the
+east-to-west reversal passes cached speed below 25 and then cannot
+accelerate past raw −24. Grant raw −40 if the current state is already
+faster than −24. Apply the two-unit return projection after the
+earliest Y128 check, even when the actual path would miss the support.
+This keeps paths that could tie the archive. A roof reland ends the arm.
+
+The grounded pass reproduces all **797,681** E131 releases in
+**5,964,018** advances. From those, all **498,835** releases on
+7626–7630 complete their corner comparison in **51,388,178** advances.
+None can match the archived X813.75 projection. The remaining
+8,611,822 advances examine part of the 182,731-root cohort on 7631
+before the total reaches 60 million during update 7637. The 116,115
+releases on 7632 are outside this completed pass. No candidate was
+exported or timed.
+
+```sh
+python3 -B experiments/E266-four-two-roof-release-composition/compose.py check
+python3 -B experiments/E266-four-two-roof-release-composition/compose.py screen
+diff -u experiments/E266-four-two-roof-release-composition/evidence.json \
+  local/experiments/E266/composition.json
+```
