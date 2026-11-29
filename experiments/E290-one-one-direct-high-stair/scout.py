@@ -17,6 +17,9 @@ LOCAL = ROOT / "local/experiments"
 OUT = LOCAL / "E290"
 PARENT = ROOT / "experiments/E090-one-one-surface-lead/candidates/faster-surface-start.fm2"
 PARENT_TRACE = LOCAL / "E090/fceux-surface-001/trace.csv"
+PINNED = OUT / "fceux-y152-001"
+WITNESS = Path(__file__).resolve().parent / "candidates/right-facing-y152.fm2"
+WITNESS_ROOT, WITNESS_TRIAL = "j1175-32-coast", "j1213-18"
 FIRST, STAIR, GOAL, END = 1174, 1211, 1278, 1293
 NEUTRAL, A_ONLY, RUN, RUN_JUMP = "........", ".......A", "R.....B.", "R.....BA"
 
@@ -48,9 +51,9 @@ def jump(frame, hold, last, running):
             dict(frame=frame + hold, length=last - frame - hold + 1, buttons=RUN if running else NEUTRAL)]
 
 
-def config(first, last, trials):
+def config(first, last, trials, height):
     support = dict(id="first-high-support", kind="diagnostic", start_frame=first + 1, end_frame=last,
-                   when={"0x000e": 8, "0x001d": 0, "0x00ce": {"min": 48, "max": 80}})
+                   when={"0x000e": 8, "0x001d": 0, "0x00ce": height})
     return dict(schema_version=2, branch_frame=first, end_frame=last, trials=trials, milestones=[support],
                 references={}, continuations=[], trace_windows=[dict(start_frame=first, end_frame=last)],
                 limits=dict(max_episodes=len(trials)+1, max_emulated_frames=first+(len(trials)+2)*(last-first)))
@@ -61,7 +64,7 @@ def pilot_config():
               for frame, hold, (label, running) in product((1175, 1176), (28, 30, 32, 34),
                                                            (("coast", False), ("run", True)))]
     assert len(trials) == 16
-    return config(FIRST, STAIR, trials)
+    return config(FIRST, STAIR, trials, {"min": 48, "max": 80})
 
 
 def carry_config():
@@ -72,7 +75,7 @@ def carry_config():
             edits.insert(0, dict(frame=STAIR+1, length=frame-STAIR-1, buttons=RUN))
         trials.append(dict(id=f"j{frame}-{hold}", edits=edits))
     assert len(trials) == 45
-    return config(STAIR, END, trials)
+    return config(STAIR, END, trials, 48)
 
 
 def pose(frame, b):
@@ -138,12 +141,40 @@ def carry_report(root):
         upper = next((p for p in poses if p["y"] == 48 and p["state"] == 0), None)
         flag = next((p for p in poses if p["engine"] == 5), None)
         report.append(dict(trial=name, launch=launch, upper=upper, approach=poses[GOAL-STAIR], flag=flag))
-    leaders = sorted((row for row in report if row["approach"]["x"] >= 3148.5),
-                     key=lambda row: (-row["approach"]["x"], row["approach"]["y"], row["trial"]))
+    leaders = [row for row in report if row["approach"]["x"] >= 3148.5]
+    retained_run = [row for row in leaders if (row["approach"]["speed"], row["approach"]["cache"]) == (40, 40)]
     return dict(root=trial, counters=receipt["counters"],
+                accepted_launches=sum(row["launch"] is not None for row in report),
                 earliest_upper=min((row for row in report if row["upper"]),
                                    key=lambda row: row["upper"]["frame"], default=None),
-                approaches=leaders, direct_flags=[row for row in report if row["flag"]])
+                running_approaches=len(retained_run),
+                running_x=sorted({row["approach"]["x"] for row in retained_run}),
+                running_heights=sorted({row["approach"]["y"] for row in retained_run}),
+                y152=next(row for row in report if row["trial"] == WITNESS_TRIAL),
+                direct_flags=[row for row in report if row["flag"]])
+
+
+def verified_witness():
+    receipt = json.loads((PINNED / "validation.json").read_text())
+    toolchain = json.loads((ROOT / "toolchain.json").read_text())
+    trace = PINNED / "trace.csv"
+    candidate = OUT / WITNESS_ROOT / "candidates" / (WITNESS_TRIAL + ".fm2")
+    assert receipt["status"] == "complete" and receipt["trace_sha256"] == sha(trace)
+    assert receipt["hashes"]["movie"] == sha(WITNESS) == sha(candidate)
+    assert receipt["hashes"]["rom"] == toolchain["baseline"]["rom_file_sha256"]
+    assert receipt["hashes"]["emulator"] == toolchain["fceux"]["binary_sha256"]
+    native = {int(r["frame"]): bytes.fromhex(r["ram_hex"]) for r in rows(OUT / "pilot/trace.csv")
+              if r["episode_id"] == WITNESS_ROOT}
+    later = {int(r["frame"]): bytes.fromhex(r["ram_hex"]) for r in rows(OUT / WITNESS_ROOT / "trace.csv")
+             if r["episode_id"] == WITNESS_TRIAL}
+    assert native[STAIR] == later[STAIR]
+    native.update(later)
+    pinned = {int(r["frame"]): bytes.fromhex(r["ram_hex"]) for r in rows(trace)}
+    assert list(pinned) == list(range(FIRST, END + 1)) and pinned == native
+    assert all(len(b) == 2048 for b in pinned.values())
+    return dict(root=WITNESS_ROOT, trial=WITNESS_TRIAL, movie_sha256=sha(WITNESS),
+                trace_sha256=sha(trace), matched_ram_frames=len(pinned),
+                high_stair=pose(STAIR, pinned[STAIR]), approach=pose(GOAL, pinned[GOAL]))
 
 
 def run_harness(definition, parent, path, *options):
@@ -173,7 +204,8 @@ def main():
                 run_harness(carry_config(), movie, OUT / (name + ".json"), "--out", str(OUT / name))
             if (OUT / name / "run.json").exists():
                 carries.append(carry_report(root))
-        print(json.dumps(dict(pilot=result, carry=carries), indent=2))
+        witness = verified_witness() if (PINNED / "validation.json").exists() else None
+        print(json.dumps(dict(pilot=result, carry=carries, witness=witness), indent=2))
 
 
 if __name__ == "__main__":

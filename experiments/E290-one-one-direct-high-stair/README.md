@@ -50,11 +50,48 @@ FCEUX and compare complete RAM at every shared update. A new flag
 approach can earn a separately defined timing continuation. Score actual
 playable 1-2 and displayed axe before claiming any saved time.
 
+## Results
+
+Ten of the 16 pilot histories first land at X2981.5625/Y64 on 1211
+with raw and cached speed 40. The selected coasting and running roots
+both take off on 1175 and hold A for 32 frames. Their horizontal force
+at the new foothold is 4 and 248, respectively. The carry initially
+stopped before changed inputs because its support watcher matched the
+Y64 branch. Restricting the watcher to Y48 kept the same schedules
+and enabled all 90 changed histories and the restoration controls.
+
+Each changed carry reaches X3149.0625 with raw and cached speed 40 on
+1278. The earliest Y48 follow-up support is on 1228. The longer jump
+families pass over the Y48 stair without landing there and produce
+right-facing descents at Y144, 148, 152, 156, 159, 163, 167, 171,
+174 and 175. No inherited flag suffix reaches engine 5 by 1293.
+
+The selected [Y152 witness](candidates/right-facing-y152.fm2) is
+`j1175-32-coast / j1213-18`. A fresh running jump on 1213 with A
+held for 18 updates yields this exact pinned state on 1278.
+
+| X | Y | Raw/cache X | Facing/movement | X force | Raw Y | Y force / fraction | Collision |
+| ---: | ---: | ---: | --- | ---: | ---: | ---: | ---: |
+| 3149.0625 | 152 | 40 / 40 | Right / Right | 176 | +4 | 0 / 200 | 255 |
+
+Mario is airborne with engine 8 and A released. The independently
+replayed movie matches every RAM byte across all 120 observations
+from 1174 through 1293. This verifies a separate flag approach from
+the new foothold. The flag and castle timing remain unmeasured for
+new continuations from that approach.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
 ```sh
 python3 -B experiments/E290-one-one-direct-high-stair/scout.py check
 python3 -B experiments/E290-one-one-direct-high-stair/scout.py pilot
 python3 -B experiments/E290-one-one-direct-high-stair/scout.py carry
-python3 -B experiments/E290-one-one-direct-high-stair/scout.py report
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 -B experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E290-one-one-direct-high-stair/candidates/right-facing-y152.fm2 \
+  --out local/experiments/E290/fceux-y152-001 --start 1174 --end 1293
+python3 -B experiments/E290-one-one-direct-high-stair/scout.py report \
+  | diff -u experiments/E290-one-one-direct-high-stair/evidence.json -
 ```
 
 Generated configs, candidate exports and full traces stay under
