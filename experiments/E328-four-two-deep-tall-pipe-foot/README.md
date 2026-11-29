@@ -71,3 +71,35 @@ Replay the strongest distinct contact from power-on in pinned FCEUX
 after coordinating the replay lane. Keep selected movies and compact
 evidence here, and native trial outputs under ignored
 `local/experiments/E328/`.
+
+## Verified result
+
+The 757 changed scouts use 18,464 native advances and find 20
+deep contact histories with 18 distinct states. The unchanged E326
+control matches all 12 overlapping FCEUX observations, and the shallow
+E327 controller history matches all 16 saved native observations.
+The predicted route reaches X1236.4375/Y86 at camera X1125 on 7092
+after the right foot corrects Mario west by one pixel.
+
+The 64 changed recoveries use 9,059 advances and produce 16 histories
+with Y96 support. On the [selected route](candidates/deep-foot.fm2),
+Left+B on 7093 followed by B yields three eastward foot corrections,
+reaching X1239.375/Y93 on 7095 without advancing the camera. The
+ordinary foot snaps to Y96 on 7096 and the right side pushes Mario
+back to X1238.375. That support is **7.625 pixels west of X1246**,
+where the left probe could sustain eastward corrections. Every tested
+Y96 support remains west of the gate, so no plant release qualifies.
+
+The pinned original-start FCEUX replay matches all 31 native full-RAM
+observations. The foot hooks on 7092–7096 read right tile `$14`,
+left air, and vertical nibbles 6, 7, 10, 13 and 1. The last sample
+confirms the change from deep correction to ordinary ground support.
+No earlier source or next playable event was measured.
+[Compact evidence](evidence.json)
+
+```sh
+python3 -B experiments/E328-four-two-deep-tall-pipe-foot/deep.py run
+python3 -B experiments/E328-four-two-deep-tall-pipe-foot/deep.py pin
+python3 -B experiments/E328-four-two-deep-tall-pipe-foot/deep.py report \
+  | diff -u experiments/E328-four-two-deep-tall-pipe-foot/evidence.json -
+```
