@@ -49,3 +49,30 @@ original-start pinned FCEUX replay for up to two new lower contacts.
 Only a surviving interior foothold by the timing budget earns a
 separate underfloor flag continuation. Keep exhaustive output under
 ignored `local/experiments/E275/`.
+
+## First playback and source-bound follow-up
+
+The terminal-drop and step-off batches complete all 960 and 288
+changed inputs. All four departure controls reach the gap. No tested
+route establishes Y192 ground. The closest terminal drop approaches
+the lower foot band at X3058.9375/Y195. The closest step-off return
+reaches X3057.8125/Y196. Save and independently replay the strongest
+terminal-drop near miss as the local comparison.
+
+For the broader ordinary descent, check the late vertical phase
+against the retained native traces. Consider every vertical fraction
+for a step off the Y176 ground with zero vertical speed and force and
+the verified retained dry-fall force. Compare all four terminal fall
+phases separately. Count the maximum number of updates in Y181–191
+before the first Y192–196 support opportunity. If a pose crosses
+X3060 before that band while its feet can reach the far floor, it
+lands on top. Thus grant X3059.9375 before the invalid-foot band.
+In that band every step at or beyond X3060 takes the foot response.
+Grant 1.5 pixels of eastward gain per update, combining full running
+speed and the one-pixel west correction, or the full one-pixel east
+correction from nonpositive motion. Grant 2.5 more pixels on the
+lower landing update. Compare with X3070. Handle a missed early
+Y192–196 landing opportunity separately, since delaying within that
+band cannot keep an unsupported pose east of X3060. This is a source
+bound on the two ordinary descents at the far lip. New jumps or a
+different vertical-speed source remain outside it.
