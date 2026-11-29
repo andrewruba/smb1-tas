@@ -63,3 +63,44 @@ zero enemy offscreen mask and the collision routine's even frame
 counter. A box overlap under the conditional player placement only
 locates the available update. It leaves horizontal approach, vertical
 fall and the actual bounce to be measured.
+
+## Results
+
+The model matches all 19 archived donor movement updates. The four
+speed partitions complete 349,696 hypothetical starts and 4,725,315
+new movement evaluations. The prescribed rebound reaches supported
+Y192 from modeled Y197, Y198 and Y199 catches. Raw +32 is the lowest of
+the four tested speeds to do so. The fixed inputs and phase choices
+yield no support from Y200 or Y204 under fall force 144. E283's actual
+Fire Mario Y204 rebound uses a different force of 96.
+
+The selected Y197 contact starts at **X2057.75**, eastward raw speed
+32, left facing, horizontal force 192, Y position fraction 64 and Y
+velocity fraction 0. Eight Right updates, one Left, four neutral,
+and Right on the landing reach **X2080.875/Y192 in 14 updates**. Two
+more Right updates stay supported and advance east. This is a modeled
+continuation from a possible bounce pose that no recorded stock input
+has yet reached here.
+
+In the pinned E284 witness, the shell box overlaps the proposed pose
+on **14054 and 14056**, the two applicable enemy-collision updates
+at camera X2056.
+On the last update, the actual shell box from the Y203 sample spans
+screen X0–8/Y212–224. The proposed Small Mario box is X4–14/Y217–229.
+Actual Mario is still at X2090.5625/Y176, **32.8125 pixels east** of
+the proposed X, while running west. Even granting full westward
+running speed immediately after the recorded kick on 14014 at
+X2164.375, he reaches no farther west than X2059.375 by 14056.
+That remains 7/16 pixel east of the entire examined X range, before
+accounting for the necessary descent and eastward turn. This bound
+keeps the current kick and shell window. An earlier or farther-west
+kick or a changed shell trajectory remains a separate game test.
+
+```sh
+python3 -B experiments/E285-eight-three-small-shell-rebound/bounce.py --uncached \
+  | diff -u experiments/E285-eight-three-small-shell-rebound/first-pass.json -
+python3 -B experiments/E285-eight-three-small-shell-rebound/bounce.py \
+  | diff -u experiments/E285-eight-three-small-shell-rebound/pooled-cached.json -
+python3 -B experiments/E285-eight-three-small-shell-rebound/bounce.py --partitions \
+  | diff -u experiments/E285-eight-three-small-shell-rebound/evidence.json -
+```

@@ -191,11 +191,17 @@ def evaluate(shells, use_cache, speeds=SPEEDS):
 
 def compare_visible_window(proof):
     recorded = json.loads((E284 / "validation.json").read_text())
+    toolchain = json.loads((ROOT / "toolchain.json").read_text())
     trace = E284 / "trace.csv"
     witness = ROOT / "experiments/E284-eight-three-camera-safe-shell/candidates/visible-deep-shell.fm2"
     assert recorded["status"] == "complete" and recorded["trace_sha256"] == motion.horizontal.digest(trace)
     assert recorded["hashes"]["movie"] == motion.horizontal.digest(witness)
-    data = observations(trace, 14050, 14058)
+    assert recorded["hashes"]["rom"] == toolchain["baseline"]["rom_file_sha256"]
+    assert recorded["hashes"]["emulator"] == toolchain["fceux"]["binary_sha256"]
+    data = observations(trace, 14014, 14058)
+    kick_frame = 14014
+    assert data[kick_frame][0x1F] == 132
+    kick = motion.observed(data[kick_frame])
     root = proof["root"]
     matches = []
     for f in range(14051, 14059):
@@ -214,12 +220,16 @@ def compare_visible_window(proof):
             continue
         seen = motion.observed(ram)
         distance = seen.x / 16 - root["x"]
+        minimum_ordinary_x = (kick.x - 40 * (f - kick_frame)) / 16
         matches.append(dict(frame=f, camera=camera, frame_counter=ram[9], shell_box=actor,
                             prior_shell_y=prev[0xD0], conditional_player_box=player,
                             observed_player=describe(0, seen), east_of_needed_x=distance,
-                            fullspeed_updates_to_cover_distance=ceil(distance / 2.5)))
+                            fullspeed_updates_to_cover_distance=ceil(distance / 2.5),
+                            minimum_x_from_recorded_kick_at_cap=minimum_ordinary_x,
+                            short_of_examined_root_domain=minimum_ordinary_x - (MAX_X - 1) / 16))
     return dict(trace_sha256=recorded["trace_sha256"], witness_sha256=recorded["hashes"]["movie"],
-                conditional_start=root, matching_visible_collision_updates=matches)
+                observed_kick=describe(kick_frame, kick), conditional_start=root,
+                matching_visible_collision_updates=matches)
 
 
 if __name__ == "__main__":

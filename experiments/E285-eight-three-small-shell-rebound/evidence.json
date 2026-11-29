@@ -1,0 +1,876 @@
+{
+  "donor_matched_updates": 19,
+  "shell_samples": [
+    {
+      "frame": 14036,
+      "x16": 32888,
+      "y": 195,
+      "observed_camera": 2075
+    },
+    {
+      "frame": 14037,
+      "x16": 32864,
+      "y": 197,
+      "observed_camera": 2075
+    },
+    {
+      "frame": 14038,
+      "x16": 32840,
+      "y": 200,
+      "observed_camera": 2075
+    },
+    {
+      "frame": 14039,
+      "x16": 32816,
+      "y": 203,
+      "observed_camera": 2075
+    },
+    {
+      "frame": 14040,
+      "x16": 32792,
+      "y": 206,
+      "observed_camera": 2075
+    },
+    {
+      "frame": 14041,
+      "x16": 32768,
+      "y": 209,
+      "observed_camera": 2075
+    }
+  ],
+  "partitions": {
+    "24": {
+      "complete": true,
+      "cache_enabled": true,
+      "counters": {
+        "compared": 87424,
+        "advance": 1161418
+      },
+      "first_incomplete_root": null,
+      "cache_hits": 33462,
+      "trajectory_counts": {
+        "197": 26,
+        "198": 25,
+        "199": 25,
+        "200": 23,
+        "204": 19
+      },
+      "selected": {}
+    },
+    "32": {
+      "complete": true,
+      "cache_enabled": true,
+      "counters": {
+        "compared": 87424,
+        "advance": 1188085,
+        "interior": 6160
+      },
+      "first_incomplete_root": null,
+      "cache_hits": 5115,
+      "trajectory_counts": {
+        "197": 26,
+        "198": 25,
+        "199": 25,
+        "200": 23,
+        "204": 19
+      },
+      "selected": {
+        "197": {
+          "root": {
+            "age": 0,
+            "x": 2057.75,
+            "y": 197,
+            "raw_speed": 32,
+            "x_force": 192,
+            "cache": 32,
+            "facing": 2,
+            "moving": 1,
+            "vy": -4,
+            "y_velocity_fraction": 0,
+            "y_fraction": 64,
+            "gravity": 144,
+            "side_bits": 3
+          },
+          "eligible_shell_frames": [
+            14037,
+            14038,
+            14039,
+            14040,
+            14041
+          ],
+          "pads": [
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "L",
+            "N",
+            "N",
+            "N",
+            "N",
+            "R",
+            "R",
+            "R"
+          ],
+          "support": {
+            "age": 14,
+            "x": 2080.875,
+            "y": 192,
+            "raw_speed": 1,
+            "x_force": 8,
+            "cache": 1,
+            "facing": 2,
+            "moving": 1,
+            "vy": 0,
+            "y_velocity_fraction": 0,
+            "y_fraction": 112,
+            "gravity": 144,
+            "side_bits": 1
+          },
+          "retained": {
+            "age": 16,
+            "x": 2081.1875,
+            "y": 192,
+            "raw_speed": 3,
+            "x_force": 64,
+            "cache": 3,
+            "facing": 1,
+            "moving": 1,
+            "vy": 0,
+            "y_velocity_fraction": 0,
+            "y_fraction": 112,
+            "gravity": 144,
+            "side_bits": 1
+          }
+        },
+        "198": {
+          "root": {
+            "age": 0,
+            "x": 2057.75,
+            "y": 198,
+            "raw_speed": 32,
+            "x_force": 192,
+            "cache": 32,
+            "facing": 2,
+            "moving": 1,
+            "vy": -4,
+            "y_velocity_fraction": 0,
+            "y_fraction": 0,
+            "gravity": 144,
+            "side_bits": 3
+          },
+          "eligible_shell_frames": [
+            14037,
+            14038,
+            14039,
+            14040,
+            14041
+          ],
+          "pads": [
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "L",
+            "N",
+            "N",
+            "N",
+            "N",
+            "R",
+            "R",
+            "R"
+          ],
+          "support": {
+            "age": 14,
+            "x": 2080.875,
+            "y": 192,
+            "raw_speed": 1,
+            "x_force": 8,
+            "cache": 1,
+            "facing": 2,
+            "moving": 1,
+            "vy": 0,
+            "y_velocity_fraction": 0,
+            "y_fraction": 48,
+            "gravity": 144,
+            "side_bits": 1
+          },
+          "retained": {
+            "age": 16,
+            "x": 2081.1875,
+            "y": 192,
+            "raw_speed": 3,
+            "x_force": 64,
+            "cache": 3,
+            "facing": 1,
+            "moving": 1,
+            "vy": 0,
+            "y_velocity_fraction": 0,
+            "y_fraction": 48,
+            "gravity": 144,
+            "side_bits": 1
+          }
+        },
+        "199": {
+          "root": {
+            "age": 0,
+            "x": 2055.25,
+            "y": 199,
+            "raw_speed": 32,
+            "x_force": 192,
+            "cache": 32,
+            "facing": 2,
+            "moving": 1,
+            "vy": -4,
+            "y_velocity_fraction": 0,
+            "y_fraction": 0,
+            "gravity": 144,
+            "side_bits": 3
+          },
+          "eligible_shell_frames": [
+            14038,
+            14039,
+            14040,
+            14041
+          ],
+          "pads": [
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "L",
+            "N",
+            "N",
+            "N",
+            "N",
+            "R",
+            "R",
+            "R"
+          ],
+          "support": {
+            "age": 14,
+            "x": 2078.375,
+            "y": 192,
+            "raw_speed": 1,
+            "x_force": 8,
+            "cache": 1,
+            "facing": 2,
+            "moving": 1,
+            "vy": 0,
+            "y_velocity_fraction": 0,
+            "y_fraction": 48,
+            "gravity": 144,
+            "side_bits": 1
+          },
+          "retained": {
+            "age": 16,
+            "x": 2078.6875,
+            "y": 192,
+            "raw_speed": 3,
+            "x_force": 64,
+            "cache": 3,
+            "facing": 1,
+            "moving": 1,
+            "vy": 0,
+            "y_velocity_fraction": 0,
+            "y_fraction": 48,
+            "gravity": 144,
+            "side_bits": 1
+          }
+        }
+      }
+    },
+    "36": {
+      "complete": true,
+      "cache_enabled": true,
+      "counters": {
+        "compared": 87424,
+        "advance": 1188393,
+        "interior": 7136
+      },
+      "first_incomplete_root": null,
+      "cache_hits": 8079,
+      "trajectory_counts": {
+        "197": 26,
+        "198": 25,
+        "199": 25,
+        "200": 23,
+        "204": 19
+      },
+      "selected": {
+        "197": {
+          "root": {
+            "age": 0,
+            "x": 2057.3125,
+            "y": 197,
+            "raw_speed": 36,
+            "x_force": 128,
+            "cache": 36,
+            "facing": 1,
+            "moving": 1,
+            "vy": -4,
+            "y_velocity_fraction": 0,
+            "y_fraction": 64,
+            "gravity": 144,
+            "side_bits": 3
+          },
+          "eligible_shell_frames": [
+            14037,
+            14038,
+            14039,
+            14040,
+            14041
+          ],
+          "pads": [
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "L",
+            "N",
+            "N",
+            "N",
+            "N",
+            "R",
+            "R",
+            "R"
+          ],
+          "support": {
+            "age": 14,
+            "x": 2081.0,
+            "y": 192,
+            "raw_speed": 2,
+            "x_force": 92,
+            "cache": 2,
+            "facing": 1,
+            "moving": 1,
+            "vy": 0,
+            "y_velocity_fraction": 0,
+            "y_fraction": 112,
+            "gravity": 144,
+            "side_bits": 1
+          },
+          "retained": {
+            "age": 16,
+            "x": 2081.375,
+            "y": 192,
+            "raw_speed": 3,
+            "x_force": 196,
+            "cache": 3,
+            "facing": 1,
+            "moving": 1,
+            "vy": 0,
+            "y_velocity_fraction": 0,
+            "y_fraction": 112,
+            "gravity": 144,
+            "side_bits": 1
+          }
+        },
+        "198": {
+          "root": {
+            "age": 0,
+            "x": 2057.3125,
+            "y": 198,
+            "raw_speed": 36,
+            "x_force": 128,
+            "cache": 36,
+            "facing": 1,
+            "moving": 1,
+            "vy": -4,
+            "y_velocity_fraction": 0,
+            "y_fraction": 0,
+            "gravity": 144,
+            "side_bits": 3
+          },
+          "eligible_shell_frames": [
+            14037,
+            14038,
+            14039,
+            14040,
+            14041
+          ],
+          "pads": [
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "L",
+            "N",
+            "N",
+            "N",
+            "N",
+            "R",
+            "R",
+            "R"
+          ],
+          "support": {
+            "age": 14,
+            "x": 2081.0,
+            "y": 192,
+            "raw_speed": 2,
+            "x_force": 92,
+            "cache": 2,
+            "facing": 1,
+            "moving": 1,
+            "vy": 0,
+            "y_velocity_fraction": 0,
+            "y_fraction": 48,
+            "gravity": 144,
+            "side_bits": 1
+          },
+          "retained": {
+            "age": 16,
+            "x": 2081.375,
+            "y": 192,
+            "raw_speed": 3,
+            "x_force": 196,
+            "cache": 3,
+            "facing": 1,
+            "moving": 1,
+            "vy": 0,
+            "y_velocity_fraction": 0,
+            "y_fraction": 48,
+            "gravity": 144,
+            "side_bits": 1
+          }
+        },
+        "199": {
+          "root": {
+            "age": 0,
+            "x": 2054.8125,
+            "y": 199,
+            "raw_speed": 36,
+            "x_force": 128,
+            "cache": 36,
+            "facing": 1,
+            "moving": 1,
+            "vy": -4,
+            "y_velocity_fraction": 0,
+            "y_fraction": 0,
+            "gravity": 144,
+            "side_bits": 3
+          },
+          "eligible_shell_frames": [
+            14038,
+            14039,
+            14040,
+            14041
+          ],
+          "pads": [
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "L",
+            "N",
+            "N",
+            "N",
+            "N",
+            "R",
+            "R",
+            "R"
+          ],
+          "support": {
+            "age": 14,
+            "x": 2078.5,
+            "y": 192,
+            "raw_speed": 2,
+            "x_force": 92,
+            "cache": 2,
+            "facing": 1,
+            "moving": 1,
+            "vy": 0,
+            "y_velocity_fraction": 0,
+            "y_fraction": 48,
+            "gravity": 144,
+            "side_bits": 1
+          },
+          "retained": {
+            "age": 16,
+            "x": 2078.875,
+            "y": 192,
+            "raw_speed": 3,
+            "x_force": 196,
+            "cache": 3,
+            "facing": 1,
+            "moving": 1,
+            "vy": 0,
+            "y_velocity_fraction": 0,
+            "y_fraction": 48,
+            "gravity": 144,
+            "side_bits": 1
+          }
+        }
+      }
+    },
+    "40": {
+      "complete": true,
+      "cache_enabled": true,
+      "counters": {
+        "compared": 87424,
+        "advance": 1187419,
+        "interior": 7136
+      },
+      "first_incomplete_root": null,
+      "cache_hits": 9361,
+      "trajectory_counts": {
+        "197": 26,
+        "198": 25,
+        "199": 25,
+        "200": 23,
+        "204": 19
+      },
+      "selected": {
+        "197": {
+          "root": {
+            "age": 0,
+            "x": 2056.9375,
+            "y": 197,
+            "raw_speed": 40,
+            "x_force": 64,
+            "cache": 40,
+            "facing": 1,
+            "moving": 1,
+            "vy": -4,
+            "y_velocity_fraction": 0,
+            "y_fraction": 64,
+            "gravity": 144,
+            "side_bits": 3
+          },
+          "eligible_shell_frames": [
+            14037,
+            14038,
+            14039,
+            14040,
+            14041
+          ],
+          "pads": [
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "L",
+            "N",
+            "N",
+            "N",
+            "N",
+            "R",
+            "R",
+            "R"
+          ],
+          "support": {
+            "age": 14,
+            "x": 2081.0,
+            "y": 192,
+            "raw_speed": 2,
+            "x_force": 28,
+            "cache": 2,
+            "facing": 1,
+            "moving": 1,
+            "vy": 0,
+            "y_velocity_fraction": 0,
+            "y_fraction": 112,
+            "gravity": 144,
+            "side_bits": 1
+          },
+          "retained": {
+            "age": 16,
+            "x": 2081.3125,
+            "y": 192,
+            "raw_speed": 3,
+            "x_force": 132,
+            "cache": 3,
+            "facing": 1,
+            "moving": 1,
+            "vy": 0,
+            "y_velocity_fraction": 0,
+            "y_fraction": 112,
+            "gravity": 144,
+            "side_bits": 1
+          }
+        },
+        "198": {
+          "root": {
+            "age": 0,
+            "x": 2056.9375,
+            "y": 198,
+            "raw_speed": 40,
+            "x_force": 64,
+            "cache": 40,
+            "facing": 1,
+            "moving": 1,
+            "vy": -4,
+            "y_velocity_fraction": 0,
+            "y_fraction": 0,
+            "gravity": 144,
+            "side_bits": 3
+          },
+          "eligible_shell_frames": [
+            14037,
+            14038,
+            14039,
+            14040,
+            14041
+          ],
+          "pads": [
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "L",
+            "N",
+            "N",
+            "N",
+            "N",
+            "R",
+            "R",
+            "R"
+          ],
+          "support": {
+            "age": 14,
+            "x": 2081.0,
+            "y": 192,
+            "raw_speed": 2,
+            "x_force": 28,
+            "cache": 2,
+            "facing": 1,
+            "moving": 1,
+            "vy": 0,
+            "y_velocity_fraction": 0,
+            "y_fraction": 48,
+            "gravity": 144,
+            "side_bits": 1
+          },
+          "retained": {
+            "age": 16,
+            "x": 2081.3125,
+            "y": 192,
+            "raw_speed": 3,
+            "x_force": 132,
+            "cache": 3,
+            "facing": 1,
+            "moving": 1,
+            "vy": 0,
+            "y_velocity_fraction": 0,
+            "y_fraction": 48,
+            "gravity": 144,
+            "side_bits": 1
+          }
+        },
+        "199": {
+          "root": {
+            "age": 0,
+            "x": 2054.4375,
+            "y": 199,
+            "raw_speed": 40,
+            "x_force": 64,
+            "cache": 40,
+            "facing": 1,
+            "moving": 1,
+            "vy": -4,
+            "y_velocity_fraction": 0,
+            "y_fraction": 0,
+            "gravity": 144,
+            "side_bits": 3
+          },
+          "eligible_shell_frames": [
+            14038,
+            14039,
+            14040,
+            14041
+          ],
+          "pads": [
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "L",
+            "N",
+            "N",
+            "N",
+            "N",
+            "R",
+            "R",
+            "R"
+          ],
+          "support": {
+            "age": 14,
+            "x": 2078.5,
+            "y": 192,
+            "raw_speed": 2,
+            "x_force": 28,
+            "cache": 2,
+            "facing": 1,
+            "moving": 1,
+            "vy": 0,
+            "y_velocity_fraction": 0,
+            "y_fraction": 48,
+            "gravity": 144,
+            "side_bits": 1
+          },
+          "retained": {
+            "age": 16,
+            "x": 2078.8125,
+            "y": 192,
+            "raw_speed": 3,
+            "x_force": 132,
+            "cache": 3,
+            "facing": 1,
+            "moving": 1,
+            "vy": 0,
+            "y_velocity_fraction": 0,
+            "y_fraction": 48,
+            "gravity": 144,
+            "side_bits": 1
+          }
+        }
+      }
+    }
+  },
+  "visible_comparison": {
+    "trace_sha256": "d6a8185364a47ae9b97c437727a6ca4d258ccaea184d404e809a9c266263564d",
+    "witness_sha256": "b84180b0b253a51bd4256c7e174f084392b8f1f0baa017b9156b19673bb5f60e",
+    "observed_kick": {
+      "age": 14014,
+      "x": 2164.375,
+      "y": 166,
+      "raw_speed": -10,
+      "x_force": 136,
+      "cache": 10,
+      "facing": 2,
+      "moving": 2,
+      "vy": 4,
+      "y_velocity_fraction": 0,
+      "y_fraction": 104,
+      "gravity": 144,
+      "side_bits": 3
+    },
+    "conditional_start": {
+      "age": 0,
+      "x": 2057.75,
+      "y": 197,
+      "raw_speed": 32,
+      "x_force": 192,
+      "cache": 32,
+      "facing": 2,
+      "moving": 1,
+      "vy": -4,
+      "y_velocity_fraction": 0,
+      "y_fraction": 64,
+      "gravity": 144,
+      "side_bits": 3
+    },
+    "matching_visible_collision_updates": [
+      {
+        "frame": 14054,
+        "camera": 2056,
+        "frame_counter": 72,
+        "shell_box": [
+          0,
+          206,
+          11,
+          218
+        ],
+        "prior_shell_y": 197,
+        "conditional_player_box": [
+          4,
+          217,
+          14,
+          229
+        ],
+        "observed_player": {
+          "age": 0,
+          "x": 2095.5625,
+          "y": 176,
+          "raw_speed": -40,
+          "x_force": 36,
+          "cache": 40,
+          "facing": 2,
+          "moving": 2,
+          "vy": 0,
+          "y_velocity_fraction": 0,
+          "y_fraction": 104,
+          "gravity": 144,
+          "side_bits": 3
+        },
+        "east_of_needed_x": 37.8125,
+        "fullspeed_updates_to_cover_distance": 16,
+        "minimum_x_from_recorded_kick_at_cap": 2064.375,
+        "short_of_examined_root_domain": 5.4375
+      },
+      {
+        "frame": 14056,
+        "camera": 2056,
+        "frame_counter": 74,
+        "shell_box": [
+          0,
+          212,
+          8,
+          224
+        ],
+        "prior_shell_y": 203,
+        "conditional_player_box": [
+          4,
+          217,
+          14,
+          229
+        ],
+        "observed_player": {
+          "age": 0,
+          "x": 2090.5625,
+          "y": 176,
+          "raw_speed": -40,
+          "x_force": 92,
+          "cache": 40,
+          "facing": 2,
+          "moving": 2,
+          "vy": 0,
+          "y_velocity_fraction": 0,
+          "y_fraction": 104,
+          "gravity": 144,
+          "side_bits": 3
+        },
+        "east_of_needed_x": 32.8125,
+        "fullspeed_updates_to_cover_distance": 14,
+        "minimum_x_from_recorded_kick_at_cap": 2059.375,
+        "short_of_examined_root_domain": 0.4375
+      }
+    ]
+  }
+}
