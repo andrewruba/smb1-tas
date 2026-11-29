@@ -61,3 +61,38 @@ FCEUX, through 7940 for a correct destination. Any new earlier
 playable 8-1 earns a calibrated original-start finish and ending
 check. Keep trial dumps and unselected movies in ignored
 `local/experiments/E320/`.
+
+## Verified result
+
+The 25 gap schedules produced three retained running states at
+X1110.5625 on 7059, **3.3125 pixels ahead** of the plant-free E128
+control. They all held 129 integer camera pixels. Nine inherited
+native samples match the original E195 replay byte for byte. Across
+576 tall-pipe schedules, three kinds of approach earned a final test.
+The running lead reaches **X1333.0625 at camera X1204 on 7148**.
+The low approach already has a wall stop at X1332.0625/Y142, too
+far west for the measured recoveries to reach the mouth.
+
+The final batches complete **1,530 changed histories** and produce
+361 pipe entries by 7160. The fastest enters on **7158**, one update
+before E128's early wrong entry and three before E311's intended one.
+At the earliest selected entry Mario has X1348.0625/Y128 and camera
+X1219. The camera already changed the destination on 7157. The
+[early-entry movie](candidates/earliest-distinct-entry.fm2) enters the
+underground room at entrance 8 on 7232. The best pose at camera
+X1216 still holding 47/0 is **X1345.9375/Y128 on 7159**, 2.0625 pixels
+short of the mouth. It switches to the later destination on 7160.
+No changed history reaches the intended warp room.
+
+The [best camera-aligned movie](candidates/closest-camera.fm2) and
+the earliest distinct entry both match all 33 native RAM samples in
+the original-start FCEUX comparisons. The results cover the staged
+fixed jump and brake schedules. [Compact evidence](evidence.json)
+
+```sh
+for stage in check gap pipes entry pin; do
+  python3 -B experiments/E320-four-two-fast-release-source/carry.py "$stage"
+done
+python3 -B experiments/E320-four-two-fast-release-source/carry.py report \
+  | diff -u experiments/E320-four-two-fast-release-source/evidence.json -
+```

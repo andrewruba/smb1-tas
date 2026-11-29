@@ -99,6 +99,50 @@ under `candidates/` with cross-emulator RAM comparisons.
 
 ## Results
 
-See [results.csv](results.csv) for measured outcomes after the
-comparison. A state meeting the 6843 pace and camera gate earns a
-separate source-pipe and playable 8-1 check.
+All 12 native launches reproduce the predicted foot corrections and
+floor force. At the earlier force-28 floor, Right+B+A on 6797 keeps
+raw speed zero while raising force to 236. Mario moves one pixel to
+X480.5625. B alone on 6798 gives a second full pixel and preserves
+force 236. The two corrections keep camera X361 through a grounded
+Y112 shelf arrival on 6813 at X493.3125, raw 24, force 124 and
+132 pixels of separation. B+A then Right+B earns the same shelf
+state by adding the force on the second correction. The earlier
+force-44 floor reproduces both responses and reaches the shelf at
+X493.25 with raw 24 and 132 pixels.
+
+The 6813 shelf arrives one update before E311's. Raw speed first
+reaches 24 on that grounding update. From 6809 through 6812 the
+pinned run holds Right+B at raw speeds 17, 19, 21 and 22, with
+forces 252, 156, 60 and 220. The single-nudge comparison reaches
+raw 24 in the air on 6812 at X492.3125 before the camera moves.
+Its 6813 shelf keeps 131 pixels.
+
+The late comparison isolates the launch threshold with identical
+floor geometry at X479.75. Right+B+A on 6798 gives raw zero, force
+252 and another nudge to X480.75 from the force-44 floor. From
+force 48 the same buttons give raw +1, force zero and X479.8125,
+with the timer counting down at 15.
+
+The pilot measures ten distinct shelf states. Two meet the
+relaxed screens. E200's checked ordinary-movement recurrence uses
+80,748 advances on those two states and bounds their pace at
+X563.125 and X563.0625 on 6843. The fastest of four carried
+variants meets the stronger bound at raw 40 and 132 camera pixels,
+**one pixel short of the earlier source-pipe screen** and 3/8 pixel
+behind E311's X563.5. The native batches use 17,134 advances,
+including controls. Pinned FCEUX from power-on matches all 46
+sampled native RAM snapshots for the
+[earlier two-nudge movie](candidates/early-wall-jump.fm2).
+The 6843 result leaves the earlier pipe and playable 8-1
+continuations outside the trial's qualifying scope.
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+for stage in paths pilot carry; do
+  python3 -B experiments/E318-four-two-early-charged-wall-jump/scout.py "$stage"
+done
+QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy python3 -B \
+  experiments/E318-four-two-early-charged-wall-jump/scout.py pin
+python3 -B experiments/E318-four-two-early-charged-wall-jump/scout.py report \
+  | diff -u experiments/E318-four-two-early-charged-wall-jump/evidence.json -
+```
