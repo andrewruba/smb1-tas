@@ -66,3 +66,57 @@ route gives E387 a stronger starting support.
    playable 8-1 and the calibrated displayed axe in pinned FCEUX
    from the original start before claiming a gain. Keep bulk
    output under ignored `local/experiments/E391/`.
+
+## First intermediate supports
+
+The E072 native archive supplies a separate stock Y80 foothold
+at X723.4375 on 7554. Raw speed is zero, the walking cache is
+24, and the collision bits are 254. The mathematical envelope
+admits the farther-east exposed E377 launch grants.
+
+| Origin | Profiles | Above-bound Y64 support | Above-bound Y48 support |
+| --- | ---: | ---: | ---: |
+| Y80 | 99 | X749.5625 | X761.3125 |
+| Y96 | 99 | X745.3125 | |
+| Y112 | 99 | X744.3125 | X761.3125 |
+
+The best Y64 grant comes from the Y80 walking profile with A
+held one update and apex Y53. Age 20 samples Y66 at X749.5625
+and raw −1. The foot snaps to Y64, then the right side leaves
+westward movement untouched. The best Y48 grant comes from a
+running hold of six updates on Y80 or 22 updates on Y112.
+This raises the prior Y64 envelope by 6.125 pixels and the
+Y48 envelope by one pixel.
+
+The first-ingress pass completed all 297 profiles, including
+24 in the two near-apex bands. It used 2,215,192 forward and
+1,529,118 backward operations in 9,145 forward profile updates.
+Peak width was 74,513 states. There was no direct X766 sample
+or solid head contact.
+
+## Renewed support check
+
+On each settled stair, positive raw motion is removed whenever
+the right side is blocked. A following ground step in that band
+can add at most two raw units. From the new Y64 grant this
+reaches at most X749.6875 before the side check, west of that
+stair's X750 inner side. On Y48 the corresponding check reaches
+at most X761.4375, west of X766. From the open side a full-cap
+step followed by the required correction also stays below the
+new grants. The loaded right-side masks verify both intervals.
+
+One closure pass completed all 99 fresh profiles at each of
+the stronger grants. It used 2,066,427 forward and 1,174,662
+backward operations over 7,934 forward profile updates. It found
+no farther support, solid head contact or live X766 probe. The
+bound is stationary at X749.5625 on Y64 and X761.3125 on Y48.
+Earlier relaunches from Y80 or deeper remain outside this scope.
+No changed controller movie qualified and the verified World 8
+latch remains 7711.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+python3 -B experiments/E391-four-two-lower-stair-ingress/ingress.py \
+  | diff -u experiments/E391-four-two-lower-stair-ingress/evidence.json -
+```
