@@ -28,7 +28,7 @@ outside this comparison.
 ## Envelope and conditional controller test
 
 1. Check the archived E122 individual movement updates, E118
-   corrective contacts, E312/E206 vertical data where applicable,
+   corrective contacts, the E206 vertical collision profiles,
    and the E146 room opening's running-cap position bound. Check
    the exact dry vertical updates against the E206 helper.
 2. At 7620 allow every nonnegative raw speed up to 40 at any X up
@@ -73,3 +73,59 @@ outside this comparison.
 
 An optimistic trajectory supplies a search gate. It does not
 establish a controller sequence or an earlier playable split.
+
+## Result
+
+The setup checks reproduce the E122 and E118 model comparisons,
+including all 28 clean drops and six corrective updates. Every byte
+of stored vertical fraction maps to one of two collision profiles.
+The direct envelope also accepts E122's actual clean descent.
+
+The complete comparison checks **6,113,892** relaxed movement
+updates with at most 25,345 states in a layer. No root on **7626**
+or **7633–7635** reaches the World 8 mouth under either dry profile.
+Of the roots released on 7627–7632, 386 date, profile, position and
+speed combinations reach the relaxed mouth cutoff. The best granted
+support from a 7630 release projects X807.625 with fraction 248 and X809
+with fraction zero. Those projections use independent integer speed
+changes which the real fractional acceleration need not produce.
+
+An east-wall branch uses a separate X814.25 floor on the deadline.
+The E146 running cap first permits the right-side probe at X979 on
+7635. Even granting X978 and raw zero there, the first seven
+westward updates cannot move west of X974.5 or reach a pipe or roof probe.
+The two local shaft columns are empty before pipe height. A repeated
+east-wall correction cannot reach below X978. Subsequent updates
+already grant at least the one-pixel collision displacement. This
+is the E336 wall projection applied to the descent's ordinary
+height band.
+
+Ten exact E278 preparations span eight westward offsets. Their
+grounded comparison reaches 3,486 exact releases that pass the
+relaxed gate in 355,576 exact updates. The planned limit of 128
+exact fall roots selects releases on 7632, ordered by release X
+and raw speed within that date. Their 281,028 movement updates
+produce no support within the target projection. Earlier
+shifted-X releases and exact fraction-zero preparations remain
+outside this fall comparison. No path earned an emulator timing
+check, and the earlier playable split remains unverified.
+
+The initial per-date implementation reached its 12-million-update
+limit during the 7631 cohort. The completed comparison shares the
+same relative-time graph across dates. Every scored return still
+has enough updates to reach raw −40, so adding one to the release
+date shifts its projection by exactly 40 sixteenths of a pixel.
+The complete receipt counts the replacement comparison separately
+from the interrupted pass.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+mkdir -p local/experiments/E342
+python3 -B experiments/E342-four-two-roof-release-envelope/envelope.py screen \
+  > local/experiments/E342/envelope.json
+python3 -B experiments/E342-four-two-roof-release-envelope/follow.py \
+  > local/experiments/E342/follow.json
+python3 -B experiments/E342-four-two-roof-release-envelope/report.py \
+  | diff -u experiments/E342-four-two-roof-release-envelope/evidence.json -
+```

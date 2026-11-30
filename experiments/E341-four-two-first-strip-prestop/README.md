@@ -96,3 +96,52 @@ advances and 120,000 states per layer. Replay at most eight leading
 histories through 6982, with bridge A on 6944, 6945, or 6946, and pin
 the strongest changed useful result from original start. Only an
 actual pace and separation pass earns a 7160 source continuation.
+
+## Results
+
+The completed comparison evaluates **639** distinct dry profiles in
+**5,003,765** modeled advances. The descending first-stop case
+never reaches an inward foot. Two eleven-update running jumps pass
+the relaxed screen from an ascending Y57 stop. Their best optimistic
+projection reaches X915.3125 on 6982 with 133.0625 camera pixels.
+
+The native harness tests 160 changed inputs in 20,828 advances
+including the prefix and restoration check. Two distinct states
+reproduce the projected starting geometry. The
+[rising side stop](candidates/rising-side-stop.fm2) reaches
+**X787.9375/Y57 at camera X676** on 6913. Pinned FCEUX matches all
+87 native full-RAM samples from the original start. No native
+history meets the 6982 pace and camera cutoffs.
+
+The exact restart matches all 30 in-scope native control updates.
+Across 181,392 advances from the two measured starts, it finds
+no inward deep-foot sample and no candidate for a source-pipe
+continuation. Its best-case later horizontal filter eliminates the
+remaining states before their camera holds expire.
+
+An independent complete E311 replay confirms source pipe **7161**,
+World 8 pipe **7711**, playable 8-1 **7933**, and the displayed axe
+at **17,868**. The earlier timing interval remains open.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+mkdir -p local/experiments/E341
+python3 -B experiments/E341-four-two-first-strip-prestop/prestop.py \
+  > local/experiments/E341/screen.json
+python3 -B experiments/E341-four-two-first-strip-prestop/prestop.py --descending \
+  > local/experiments/E341/descending.json
+python3 -B experiments/E341-four-two-first-strip-prestop/prestop.py --scout \
+  > local/experiments/E341/native.log
+python3 -B experiments/E341-four-two-first-strip-prestop/recovery.py screen \
+  > local/experiments/E341/exact.json
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 -B \
+  experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E341-four-two-first-strip-prestop/candidates/rising-side-stop.fm2 \
+  --out local/experiments/E341/fceux-stop-001 --start 6896 --end 6982
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 -B scripts/measure_timing.py \
+  --movie experiments/E311-four-two-native-remake-start/candidates/remake-from-r000.fm2 \
+  --out local/experiments/E341/timing-e311-001
+python3 -B experiments/E341-four-two-first-strip-prestop/report.py \
+  | diff -u experiments/E341-four-two-first-strip-prestop/evidence.json -
+```

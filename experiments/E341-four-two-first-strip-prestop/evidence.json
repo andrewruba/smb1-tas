@@ -1,0 +1,284 @@
+{
+  "relaxed": {
+    "controls": {
+      "E179": {
+        "camera": 680,
+        "first_contact": 6914,
+        "handoff": {
+          "feet_after_stop": 6,
+          "frame": 6921,
+          "margin_ticks": -3,
+          "side": "right",
+          "x_ticks": 12765,
+          "y": 66
+        },
+        "launch": 6898,
+        "lower_support": 6933,
+        "movie_sha256": "552d840fde29132df49c4693a22b5d430ba287213e08f0900a11a9c76d527612",
+        "pre_contact_x_ticks": 12686,
+        "trace_sha256": "7912b2c5ba2b39a5274170d327a7f930a69eb31a3034bbcf77dfc7a59cc6f342",
+        "vertical_updates": 24
+      },
+      "E218": {
+        "camera": 681,
+        "first_contact": 6915,
+        "handoff": {
+          "feet_after_stop": 6,
+          "frame": 6922,
+          "margin_ticks": 14,
+          "side": "left",
+          "x_ticks": 12782,
+          "y": 66
+        },
+        "launch": 6899,
+        "lower_support": 6934,
+        "movie_sha256": "34b561360c2b79f3d9f47b9b60d31508ed16b6c02d47787f82cf4f204fea8dc3",
+        "pre_contact_x_ticks": 12703,
+        "trace_sha256": "7e9a4a0ea957e43b8bb808fde2d7ed5995fcda60a67ab80398a2531dbc75a87d",
+        "vertical_updates": 35
+      }
+    },
+    "descending_only": false,
+    "screen": {
+      "advances": 5003765,
+      "best": {
+        "cache": 25,
+        "camera": 676,
+        "final_check": 6924,
+        "final_x": 794.0625,
+        "holds": [
+          11
+        ],
+        "last_contact": 6924,
+        "launch": 6900,
+        "relaxed_bridge_x": 915.3125,
+        "relaxed_gap": 133.0625,
+        "speed": 0,
+        "stop": 6913,
+        "stop_x_range": [
+          788.0,
+          788.9375
+        ],
+        "stop_y": 57
+      },
+      "interrupted": null,
+      "inward_terminal": 53395,
+      "passing": [
+        {
+          "cache": 25,
+          "camera": 676,
+          "final_check": 6924,
+          "final_x": 794.0625,
+          "holds": [
+            11
+          ],
+          "last_contact": 6924,
+          "launch": 6900,
+          "relaxed_bridge_x": 915.3125,
+          "relaxed_gap": 133.0625,
+          "speed": 0,
+          "stop": 6913,
+          "stop_x_range": [
+            788.0,
+            788.9375
+          ],
+          "stop_y": 57
+        },
+        {
+          "cache": 25,
+          "camera": 676,
+          "final_check": 6925,
+          "final_x": 794.0625,
+          "holds": [
+            11
+          ],
+          "last_contact": 6925,
+          "launch": 6901,
+          "relaxed_bridge_x": 912.8125,
+          "relaxed_gap": 133.0625,
+          "speed": 0,
+          "stop": 6914,
+          "stop_x_range": [
+            788.0,
+            788.9375
+          ],
+          "stop_y": 57
+        }
+      ],
+      "peak": 4236,
+      "profiles": 639,
+      "short_descending_rejections": 7804,
+      "side_stops": 3396
+    }
+  },
+  "descending": {
+    "advances": 691086,
+    "best": null,
+    "interrupted": null,
+    "passing": [],
+    "profiles": 639,
+    "short_descending_rejections": 7804,
+    "side_stops": 1898
+  },
+  "scout": {
+    "trials": 160,
+    "counters": {
+      "episodes": 161,
+      "control_replays": 1,
+      "emulated_frames": 20828,
+      "comparison_frames": 86
+    },
+    "trace_sha256": "0b051b2ee2b9111fea50ac6e0b6ab10a4e8d2286ec00c92a4740cefeb3534444",
+    "qualifying": [],
+    "strongest": [
+      {
+        "episode": "baseline",
+        "x": 914.125,
+        "camera": 783,
+        "gap": 131,
+        "speed": 40
+      },
+      {
+        "episode": "prestop-067",
+        "x": 854.9375,
+        "camera": 731,
+        "gap": 123,
+        "speed": 10
+      },
+      {
+        "episode": "prestop-078",
+        "x": 854.875,
+        "camera": 731,
+        "gap": 123,
+        "speed": 10
+      },
+      {
+        "episode": "prestop-071",
+        "x": 855.0,
+        "camera": 733,
+        "gap": 122,
+        "speed": 10
+      },
+      {
+        "episode": "prestop-066",
+        "x": 854.875,
+        "camera": 732,
+        "gap": 122,
+        "speed": 10
+      },
+      {
+        "episode": "prestop-070",
+        "x": 854.1875,
+        "camera": 732,
+        "gap": 122,
+        "speed": 8
+      },
+      {
+        "episode": "prestop-065",
+        "x": 854.125,
+        "camera": 732,
+        "gap": 122,
+        "speed": 8
+      },
+      {
+        "episode": "prestop-074",
+        "x": 854.125,
+        "camera": 732,
+        "gap": 122,
+        "speed": 8
+      }
+    ]
+  },
+  "exact": {
+    "roots": 2,
+    "controls": {
+      "matched": 30,
+      "altered_arcs": 0
+    },
+    "exact": {
+      "advances": 181392,
+      "peak": 9242,
+      "exclusions": 0,
+      "terminal": 0,
+      "distinct_leads": 0,
+      "inward_contacts": 0,
+      "best_inward": null,
+      "passing": [],
+      "ranked": []
+    }
+  },
+  "witness": {
+    "movie_sha256": "9ca40dc805136561b9d636314365b9ac413bf91f089e22a5ca48f1f7fdd34129",
+    "trace_sha256": "4bb69bcd13543b587cc748db8a7d65d31e0e9464b2ddc68b8fe3a78b765d9c11",
+    "matching_full_ram_updates": 87,
+    "observations": [
+      {
+        "frame": 6912,
+        "x": 786.8125,
+        "y": 59,
+        "camera": 674,
+        "gap": 112,
+        "speed": 32,
+        "side_timer": 0
+      },
+      {
+        "frame": 6913,
+        "x": 787.9375,
+        "y": 57,
+        "camera": 676,
+        "gap": 111,
+        "speed": 0,
+        "side_timer": 16
+      },
+      {
+        "frame": 6914,
+        "x": 787.8125,
+        "y": 55,
+        "camera": 676,
+        "gap": 111,
+        "speed": -2,
+        "side_timer": 15
+      },
+      {
+        "frame": 6921,
+        "x": 786.9375,
+        "y": 60,
+        "camera": 676,
+        "gap": 110,
+        "speed": -2,
+        "side_timer": 8
+      },
+      {
+        "frame": 6924,
+        "x": 786.5625,
+        "y": 70,
+        "camera": 676,
+        "gap": 110,
+        "speed": -2,
+        "side_timer": 5
+      },
+      {
+        "frame": 6982,
+        "x": 858.4375,
+        "y": 176,
+        "camera": 746,
+        "gap": 112,
+        "speed": 24,
+        "side_timer": 0
+      }
+    ]
+  },
+  "timing_control": {
+    "source_pipe": 7161,
+    "world_eight_pipe": 7711,
+    "playable_eight_one": 7933,
+    "displayed_axe": 17868,
+    "events": {
+      "lua_start": 0,
+      "axe_handler": 17867,
+      "victory_transition": 17867,
+      "late_ending": 18757
+    },
+    "trace_sha256": "0f1321cc9598f042bebc31edd017813a3e03d9f228f79052aeb7c6dd8f2e1048"
+  }
+}
