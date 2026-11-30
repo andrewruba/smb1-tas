@@ -78,3 +78,53 @@ E183. Native playback decides both predictions.
 
 The planned native budget is one changed history and at most four
 original-start observer runs through frame 7054, including controls.
+
+## Results
+
+Pinned FCEUX verified the [one-row movie](candidates/extra-walking-update.fm2)
+from power-on. The 39 control snapshots from 6944 through 6982
+match the archived E183 trace byte for byte. Both traces match
+before the edit. All E183 input and command bytes outside player
+one's 6946 field match the candidate.
+
+The prediction held on both scored frames. The changed row keeps
+X810.625/raw23 on 6946 but changes force 136 to 96 and retains
+facing 3. On 6947 the unchanged Right+B uses 456 friction units
+instead of 228. Mario gains **1/16 pixel** at X812.1875, camera
+X680 and timer 1. The gain reaches **13/16 pixel** on 6964 when
+Mario reaches raw 40, one update earlier than E183. The 6952
+jump and 6972 second-strip support dates tie. On 6982 Mario is
+at **X891.875/Y112**, raw 40 and camera X759, maintaining the
+132-pixel separation. The earlier source-route pace requires
+another 19.75 pixels at that checkpoint.
+
+| Unchanged suffix event | Pinned E183 | One changed row |
+| --- | --- | --- |
+| Run off the second strip | 6990 at X911.0625 | 6989 at X909.375 |
+| First support on the moving lift | 7005 at X948.5625/Y153 | 7003 at X944.375/Y152 |
+| First jump from the lift | 7012 at X966.0625 | 7012 at X966.875 |
+| 7054 live position | X1071.0625/Y122 | X1071.875/Y122 |
+
+Every sampled update from 6982 through 7054 retains a 13/16-pixel
+lead and 132 integer camera pixels. Both movies are airborne at
+7054 and neither has landed on the far-shore floor by then. The
+two-frame lift-contact improvement and position lead are local.
+Section and full-run timing were unmeasured.
+
+The four completed observer runs used the same planned windows.
+The first 7054 variant launch reached the observer's 60-second
+timeout and wrote no frames. One authorized recovery of the
+identical movie and horizon in a fresh output directory completed.
+Both 7054 traces match their completed bridge traces over the
+entire shared window. The [evidence](evidence.json) stores exact
+position in sixteenths, with [results](results.csv) in the
+experiment template format.
+
+```sh
+python3 -B experiments/E433-four-two-walking-hold-friction/compare.py \
+  --out local/experiments/E433/replay-002
+python3 -B experiments/E433-four-two-walking-hold-friction/compare.py \
+  --out local/experiments/E433/replay-001 --summarize
+diff -u experiments/E433-four-two-walking-hold-friction/evidence.json \
+  local/experiments/E433/replay-001/evidence.json
+```
