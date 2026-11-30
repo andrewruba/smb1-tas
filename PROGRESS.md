@@ -403,6 +403,7 @@ R000 is the published reference. Later entries are locally verified project best
 | [E396: Check the deepest 4-2 staircase supports](experiments/E396-four-two-deep-stair-supports/README.md) | no_gain | R000 | All 396 dry profiles from the three deep treads and local Y176 floor leave the stair closure stationary. A relaxed west-pipe head contact stays below the support bounds and never approaches X766. |
 | [E397: Carry alternate archived 4-2 roof supports into the turn](experiments/E397-four-two-archived-roof-roots/README.md) | no_gain | R000 | 425 distinct archived roof supports include an earlier fraction-zero reland and eight shifted X positions. Both fall signatures finish in 38,395,545 movement checks, with no exact match among the 1,000 earlier-mouth release targets. |
 | [E398: Close or carry the E071 late source-pipe contact in 4-2](experiments/E398-four-two-e071-late-source-stop/README.md) | planned | R000 | Compare the faster E071 cap line, measured shallow and lower supports, and late first source contacts for a correct scroll-safe frame-7160 pipe entry. |
+| [E399: Bump the underside of the second 4-2 brick strip](experiments/E399-four-two-second-strip-head/README.md) | active | R000 | Check a late underside head bump and the resulting extra camera-hold contacts from the early E130 lower-floor start. |
 
 See [the workflow](docs/WORKFLOW.md) for experiment setup, promotion, and commit conventions.
 Regenerate with `python3 scripts/update_progress.py`; verify with `python3 scripts/update_progress.py --check`.
