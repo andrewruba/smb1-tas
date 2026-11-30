@@ -85,3 +85,25 @@ the same input through 6788.
 
 Keep raw observations and unselected movies in
 `local/experiments/E379/`.
+
+## Complete the five equally ranked low-phase contacts
+
+The native scout verified the primary low-phase third east correction.
+The 40 eligible histories reduce to nine new contact states. Three
+direct rebound states first touch X480 on 6784 at X467.0625/Y122 at
+camera X356. The other six start from X468.25/Y117 at camera X357
+on 6787, following a verified low-phase Y112 west landing. The
+joint bound accepts all nine. The three direct starts and the
+first equally ranked 6787 start completed within the original
+four-root limit. Their exact layers expire by 6792 after 2,928
+total advances, with zero unsupported terrain or mutable contacts.
+
+Check exactly the five remaining, already observed 6787 starts,
+including the pinned primary. Their positions and vertical phases
+tie, while the loaded terrain or horizontal state distinguishes
+them. Use the same native observations and projection and the same
+exact movement, with at most one million advances per root,
+450,000 states per layer and 3,997,072 further advances across the
+five. Preserve the prior four results. Record model limits or
+terrain exclusions separately. Only an exact joint pass earns
+further native histories and original-start timing confirmation.
