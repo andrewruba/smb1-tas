@@ -32,3 +32,30 @@ cap support and did not use this measured earlier rehop.
    displayed axe. Preserve commands, opposing directions
    and controller 2. Keep bulk data under ignored
    `local/experiments/E514/`.
+
+## Results
+
+The archived trials give 26 real running tall-pipe supports
+across ten distinct first-foot phases. The earliest two
+stand on 7092 at X1238.0625 and X1238, both at Y64 and raw 40.
+The next retained phase first stands on 7093. The 63 new
+rehops use 13,538 native updates. Fifty-six pass the tall
+plant, with the earliest at X1268.0625 and cap on 7104.
+No tape gains a cap-speed camera lead at 7138 or grounds on
+the last brick in the paired X1280–1311 window.
+
+The [retained movie](candidates/early-tall-from-shallow.fm2)
+uses A8 on 7093, crosses X1310 at cap on 7121 and reaches
+X1310.5625, **1/16 ahead of E136**. Its camera gap still
+equals 112 at that checkpoint. The last approach reaches
+a deep source stop, with destination 66/8 by the tested end.
+Original-start FCEUX matches all 101 native samples. No
+earlier intended source entry was admitted.
+
+[Compact evidence](evidence.json)
+
+```sh
+set -o pipefail
+python3 -B experiments/E514-four-two-early-tall-pipe-rehop/rehop.py \
+  | diff -u experiments/E514-four-two-early-tall-pipe-rehop/evidence.json -
+```
