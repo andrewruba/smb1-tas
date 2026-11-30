@@ -55,3 +55,41 @@ Compare these measured position changes separately from force changes.
    continuation through the actual intended destination. Keep all
    original commands and controller 2 and keep bulk evidence in
    ignored `local/experiments/E451/`.
+
+### Complete the shifted lower-floor set
+
+The first controller batch gives eleven distinct eligible roots.
+Repeat the same exact comparison with all eleven, retaining the
+first eight in the same order and adding the other three. Use a
+7-million-check and 100-second ceiling with the same layer limit.
+Compare the new contact union and replay a stronger or equally
+separated leader under the same bridge limits. Record the two
+bounded runs separately.
+
+## Results
+
+All 56 changed histories execute in 8,916 native updates. The restored
+control matches all 36 original-start FCEUX observations. The changed
+movies produce seven distinct force states at X810.5 and four at
+X810.4375. Both positions retain stock Y176, raw 40, camera X698,
+and the same vertical state. The chosen edits produce exact 1/16 and
+2/16 horizontal losses before the jump. The 3/16 screen has no roots.
+
+The first eight seeds complete 1,591,824 model checks. The full eleven
+complete 2,079,487, adding 17,250 distinct first-contact states beyond
+the stock force-72 contact set. All three camera columns complete. The
+best terminal hold is **X876.75 at camera X745**, tying the 131.75-pixel
+control. The native replay of that hold matches X and side timer
+exactly, then reaches **X915.8125 at raw 40 and gap 131** on 6982.
+The actual stock movie is one pixel farther east at that frame. No
+new bridge lead or earlier source timing qualifies under these
+shifted-floor bounds.
+
+[Initial evidence](evidence.json) · [All eleven roots](expanded-evidence.json) · [Result rows](results.csv)
+
+```sh
+set -o pipefail
+experiment=experiments/E451-four-two-shifted-strip-launch
+python3 -B "$experiment/shift.py" | diff -u "$experiment/evidence.json" -
+python3 -B "$experiment/shift.py" --expanded | diff -u "$experiment/expanded-evidence.json" -
+```

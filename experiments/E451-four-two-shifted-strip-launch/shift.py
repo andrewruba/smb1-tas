@@ -65,8 +65,10 @@ def playback(label, end, choices, budget, parent):
     folder, config_path = OUT / label, OUT / f"{label}.json"
     trials = [dict(id=case, edits=[dict(frame=date, length=1, buttons=phases.mask_text(pad))
                                   for date, pad in sorted(edits.items())]) for case, edits in choices.items()]
+    checkpoint = dict(id="gameplay-at-horizon", kind="diagnostic", start_frame=end, end_frame=end,
+                      when={"0x000e": 8, "0x075f": 3, "0x075c": 1})
     config = dict(schema_version=2, branch_frame=FIRST, end_frame=end, trials=trials, references={}, continuations=[],
-                  milestones=[], trace_windows=[dict(start_frame=FIRST, end_frame=end)],
+                  milestones=[checkpoint], trace_windows=[dict(start_frame=FIRST, end_frame=end)],
                   limits=dict(max_episodes=len(trials) + 1, max_emulated_frames=budget))
     if not folder.exists():
         OUT.mkdir(parents=True, exist_ok=True)
@@ -87,7 +89,7 @@ def playback(label, end, choices, budget, parent):
     return observations, dict(counters=receipt["counters"], trace_sha256=coast.digest(trace))
 
 
-def root_selection(observations, stock):
+def root_selection(observations, stock, expanded):
     observed = {}
     grouped = defaultdict(list)
     distinct = set()
@@ -113,13 +115,17 @@ def root_selection(observations, stock):
             row = group[min(len(group) - 1, (len(group) * band) // 4)]
             if row not in selected:
                 selected.append(row)
-    return observed, selected[:8], {shift: len(group) for shift, group in grouped.items()}
+    if expanded:
+        selected.extend(row for group in grouped.values() for row in group if row not in selected)
+        assert len(selected) == 11
+    return observed, selected if expanded else selected[:8], {shift: len(group) for shift, group in grouped.items()}
 
 
-def model(selected, stock):
+def model(selected, stock, expanded):
     _, tiles = exact.deep.verified_controls()
     control = exact.exact_control(tiles)
-    cmp = phases.Comparison(tiles, 6_000_000, 90)
+    checks, seconds = (7_000_000, 100) if expanded else (6_000_000, 90)
+    cmp = phases.Comparison(tiles, checks, seconds)
     bound = cmp.backward_bound()
     pose, camera, _ = exact.STRIP.state(stock)
     stock_contacts = cmp.opening(LAUNCH, (pose, camera))
@@ -150,7 +156,7 @@ def model(selected, stock):
                 checked=checked, carries=carries, novel_count=len(union))
 
 
-def bridge_replay(result, prefix, sources, control, screen_only):
+def bridge_replay(result, prefix, sources, control, screen_only, batch):
     choices, leaders = {}, {}
     for camera, group in result["carries"].items():
         lead = group["qualifiers"].get(camera) or group["leaders"].get(camera)
@@ -162,7 +168,7 @@ def bridge_replay(result, prefix, sources, control, screen_only):
     if not choices:
         return None
     assert len(choices) <= 3
-    variants, receipt = playback("bridge", BRIDGE, choices, 9_000, control)
+    variants, receipt = playback(batch, BRIDGE, choices, 9_000, control)
     measured = []
     for label, rows in variants.items():
         lead, camera = leaders[label]
@@ -178,8 +184,8 @@ def bridge_replay(result, prefix, sources, control, screen_only):
     if banked and not screen_only:
         winner = max(banked, key=lambda v: (v["bridge"]["separation"], v["x_gain"]))
         label = winner["case"]
-        movie = OUT / "bridge/candidates" / f"{label}.fm2"
-        folder = OUT / f"fceux-{label}"
+        movie = OUT / batch / "candidates" / f"{label}.fm2"
+        folder = OUT / f"fceux-{batch}-{label}"
         if not folder.exists():
             subprocess.run([sys.executable, "-B", str(VERIFY), "--movie", str(movie), "--out", str(folder),
                             "--start", str(FIRST), "--end", str(BRIDGE)], cwd=ROOT, stdout=sys.stderr, check=True,
@@ -187,7 +193,7 @@ def bridge_replay(result, prefix, sources, control, screen_only):
         pinned = exact.pinned(f"E451/{folder.name}", movie)
         sha = coast.digest(folder / "trace.csv")
         assert variants[label] == pinned
-        retained = HERE / "candidates/shifted-strip.fm2"
+        retained = HERE / "candidates" / f"shifted-strip-{batch}.fm2"
         retained.parent.mkdir(exist_ok=True)
         shutil.copyfile(movie, retained)
         proof = dict(movie=retained.relative_to(HERE).as_posix(), movie_sha256=coast.digest(movie), trace_sha256=sha,
@@ -195,19 +201,22 @@ def bridge_replay(result, prefix, sources, control, screen_only):
     return dict(receipt=receipt, measured=measured, pinned_gain=proof)
 
 
-def run(screen_only):
+def run(screen_only, expanded):
     pads, control = controls()
     prefix = seeds(pads)
     observations, receipt = playback("roots", LOWER, prefix, 9_100, control)
-    lower, selected, widths = root_selection(observations, control[LOWER])
-    result = model(selected, control[LOWER])
+    lower, selected, widths = root_selection(observations, control[LOWER], expanded)
+    result = model(selected, control[LOWER], expanded)
+    batch = "bridge-expanded" if expanded else "bridge"
     report = dict(movie_sha256=coast.digest(coast.PARENT), roots=receipt, distinct_by_shift=widths,
                   selected={case: lower[case] for case, _, _ in selected}, exact=result,
-                  bridge=bridge_replay(result, prefix, observations, control, screen_only))
+                  bridge=bridge_replay(result, prefix, observations, control, screen_only, batch))
     return report
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--screen-only", action="store_true", help="skip any independent FCEUX replay")
-    print(json.dumps(run(parser.parse_args().screen_only), indent=2))
+    parser.add_argument("--expanded", action="store_true", help="compare all eleven measured lower-floor states")
+    options = parser.parse_args()
+    print(json.dumps(run(options.screen_only, options.expanded), indent=2))

@@ -1,0 +1,192 @@
+{
+  "counters": {
+    "comparison_frames": 132,
+    "control_replays": 1,
+    "emulated_frames": 20182,
+    "episodes": 100
+  },
+  "launches": {
+    "6925": {
+      "bridge_passes": 0,
+      "control": {
+        "camera": 782,
+        "collision": 255,
+        "force": 144,
+        "frame": 6982,
+        "separation": 131,
+        "side_timer": 0,
+        "speed": 40,
+        "state": 2,
+        "x": 913.3125,
+        "y": 176
+      },
+      "leaders": [
+        {
+          "bridge": {
+            "camera": 784,
+            "collision": 255,
+            "force": 112,
+            "frame": 6982,
+            "separation": 131,
+            "side_timer": 0,
+            "speed": 40,
+            "state": 1,
+            "x": 915.625,
+            "y": 154
+          },
+          "bridge_pass": false,
+          "label": "jump-6925-6968-1",
+          "live": true,
+          "x_gain_sixteenths": 37
+        },
+        {
+          "bridge": {
+            "camera": 784,
+            "collision": 255,
+            "force": 112,
+            "frame": 6982,
+            "separation": 131,
+            "side_timer": 0,
+            "speed": 40,
+            "state": 1,
+            "x": 915.625,
+            "y": 149
+          },
+          "bridge_pass": false,
+          "label": "jump-6925-6968-2",
+          "live": true,
+          "x_gain_sixteenths": 37
+        },
+        {
+          "bridge": {
+            "camera": 784,
+            "collision": 255,
+            "force": 112,
+            "frame": 6982,
+            "separation": 131,
+            "side_timer": 0,
+            "speed": 40,
+            "state": 1,
+            "x": 915.625,
+            "y": 151
+          },
+          "bridge_pass": false,
+          "label": "jump-6925-6968-4",
+          "live": true,
+          "x_gain_sixteenths": 37
+        }
+      ],
+      "live": 49,
+      "tested": 49
+    },
+    "6926": {
+      "bridge_passes": 0,
+      "control": {
+        "camera": 779,
+        "collision": 255,
+        "force": 176,
+        "frame": 6982,
+        "separation": 131,
+        "side_timer": 0,
+        "speed": 39,
+        "state": 2,
+        "x": 910.875,
+        "y": 176
+      },
+      "leaders": [
+        {
+          "bridge": {
+            "camera": 782,
+            "collision": 255,
+            "force": 172,
+            "frame": 6982,
+            "separation": 131,
+            "side_timer": 0,
+            "speed": 40,
+            "state": 1,
+            "x": 913.125,
+            "y": 151
+          },
+          "bridge_pass": false,
+          "label": "jump-6926-6969-1",
+          "live": true,
+          "x_gain_sixteenths": 36
+        },
+        {
+          "bridge": {
+            "camera": 782,
+            "collision": 255,
+            "force": 172,
+            "frame": 6982,
+            "separation": 131,
+            "side_timer": 0,
+            "speed": 40,
+            "state": 1,
+            "x": 913.125,
+            "y": 147
+          },
+          "bridge_pass": false,
+          "label": "jump-6926-6969-2",
+          "live": true,
+          "x_gain_sixteenths": 36
+        },
+        {
+          "bridge": {
+            "camera": 782,
+            "collision": 255,
+            "force": 172,
+            "frame": 6982,
+            "separation": 131,
+            "side_timer": 0,
+            "speed": 40,
+            "state": 1,
+            "x": 913.125,
+            "y": 148
+          },
+          "bridge_pass": false,
+          "label": "jump-6926-6969-4",
+          "live": true,
+          "x_gain_sixteenths": 36
+        }
+      ],
+      "live": 48,
+      "tested": 48
+    }
+  },
+  "matched_controls": 46,
+  "pinned": {
+    "changed": "jump-6925-6968-1",
+    "control": "control-6925",
+    "leader": {
+      "bridge": {
+        "camera": 784,
+        "collision": 255,
+        "force": 112,
+        "frame": 6982,
+        "separation": 131,
+        "side_timer": 0,
+        "speed": 40,
+        "state": 1,
+        "x": 915.625,
+        "y": 154
+      },
+      "bridge_pass": false,
+      "label": "jump-6925-6968-1",
+      "live": true,
+      "x_gain_sixteenths": 37
+    },
+    "recordings": {
+      "control-6925": {
+        "matched_native_updates": 46,
+        "movie_sha256": "1b29c4e7adcd9d1ba5e9d90b7f91dafeb1f27ddd97ba5a6bc874a9a79366fc49",
+        "trace_sha256": "b8bd915c47af3541a9db007d865ca9281d0b0942515f7b2f601d997c99ff53d5"
+      },
+      "jump-6925-6968-1": {
+        "matched_native_updates": 46,
+        "movie_sha256": "82e137a1d9e2f2763da6849239ff9816e8e9b49359160190beda7b8e85b0cc12",
+        "trace_sha256": "2c5aebe944314fa08e8c2b42c614f572c26f63d76adf4be28c6136c259e22c70"
+      }
+    }
+  },
+  "trace_sha256": "34bfb41d3dd6789172b561456aed6ad269d1be04eb1f8f5ee9c2a319da4fd98c"
+}
