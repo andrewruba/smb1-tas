@@ -90,3 +90,56 @@ separate two-row change from E400.
 The comparison fixes the dated X757.0 support and E400's zero
 fall signature. Other X shifts, renewed roof jumps and unrelated
 entrance paths remain outside the comparison.
+
+## Verified one-sixteenth shifts
+
+Both controller edits produce the predicted one-update speed loss.
+The east-facing brake gives raw 39 and force 112 at X284.5 on
+7357, then returns to raw 40 on 7358. The west-facing brake gives
+raw 39 and force 12 at X734.5 on 7537, then returns to raw 40 on
+7538. Each edited movie lands at X757.0/Y32 on 7546, with raw and
+cached speed 40, Y fraction 56, fall force 144 and camera X645.
+The east-facing root has horizontal force 196. The west-facing
+root has force 20.
+
+The original-start FCEUX runs agree with the native captures on
+all 191 RAM samples per movie. Every integer X, camera, vertical
+pose and side-collision sample matches the corresponding unshifted
+E400 or E402 path. The native run used 8,116 emulator advances,
+including its restored control. The original-start FCEUX runs end
+on 7546 for each movie. The [receipts](evidence.json) record both
+movie and trace hashes.
+
+## Exact release comparison
+
+The cap-preserving Right/coast model fills all 64 force residues
+for each shifted facing. The east-facing preparations use the
+148 retained E401 coast options after the brake and recovery. The
+west-facing preparations use 140 earlier coast options, preserve
+the force needed at the 7535 turn and 7537 brake, then get eight
+more coast options on 7539–7546. The west-facing turn admits the
+twelve grounded pre-turn forces from 208 through 252 in steps of
+four. All 128 minimum-edit preparations reproduce the pinned
+position and motion fields apart from horizontal force. Those
+prefix checks take 35,592 movement updates. Both arms use entirely
+controller-supported model roots.
+
+| Facing on 7546 | Admitted phases | Represented moves | Peak states | Matches on 7630 |
+| --- | ---: | ---: | ---: | ---: |
+| East | 64 | 5,907,142 | 17,972 | 0 |
+| West | 64 | 5,898,180 | 17,972 | 0 |
+
+Both forward comparisons complete through 7630 without a cap.
+Neither shifted support reaches any of the 56 exact zero-signature
+releases. There is no qualifying continuation for the 7710 World 8
+pipe. The verified playable 8-1 start remains 7933.
+
+Reproduce with the pinned parent traces available under
+`local/experiments`. The command saves the full preparation masks
+and replay receipts in `local/experiments/E404/compare.json`.
+
+```sh
+python3 -B experiments/E404-four-two-shifted-west-roof-support/shifted.py compare
+```
+
+[Pinned east-facing movie](candidates/east.fm2) · [Pinned west-facing movie](candidates/west.fm2) · [Evidence](evidence.json) · [Result rows](results.csv)
