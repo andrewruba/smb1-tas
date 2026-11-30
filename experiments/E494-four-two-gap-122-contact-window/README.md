@@ -43,3 +43,39 @@ single-reset allowance of two raw units each frame gives only
    7912 and calibrated displayed axe. Preserve commands,
    controller 2 and opposing directions. Keep bulk observations
    under ignored `local/experiments/E494/`.
+
+## Results
+
+All 54 measured updates from 7094 to 7148 advance 40
+sixteenths. In the isolated-stop comparison, continuous
+maximum doubled friction is 456 force units per update. Only
+the 7147 stop could reach X1348 with that favorable recurrence
+and immediate acceleration. `ImpedePlayerMove` also clears the
+right collision bit. `ImposeFriction` consumes that bit before
+the next `PlayerBGCollision` refreshes it. With the first
+update blocked, the best of 104 dates ends at **X1346.5** on
+7160, even with initial force 255 and full allowed acceleration
+after the block. This comparison covers a single dry west stop.
+
+The 204 omitted A holds and 56 tall-pipe rehops complete in
+32,404 native moves. Fifty-eight of the former and fourteen
+of the latter pass X1339 alive. None reaches a live safe mouth.
+The short-jump group finds capped Y64 footing on 7108–7110;
+its best safe shallow pose still ties X1338.4375 on 7147.
+
+Thirteen changed tall jumps first stop on 7145. Their 26
+stops on 7146–7147 are repeat corrections after the first
+reset. In the [pinned A17 movie](candidates/source-window-contact.fm2)
+the first deep-foot correction on 7145 leaves X1332.4375/Y137
+at camera X1211, raw zero. Two repeated one-pixel west
+corrections reach X1330.4375/Y145 on 7147. The right mask
+clears on 7148 and rightward acceleration returns on 7149.
+Original-start FCEUX matches all 51 sampled native frames.
+
+[Compact evidence](evidence.json)
+
+```sh
+set -o pipefail
+python3 -B experiments/E494-four-two-gap-122-contact-window/window.py \
+  | diff -u experiments/E494-four-two-gap-122-contact-window/evidence.json -
+```
