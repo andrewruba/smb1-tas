@@ -1,0 +1,480 @@
+{
+  "controls": {
+    "E350": {
+      "parent": {
+        "parent_movie_sha256": "2410d4d8c12f2730db20185fd8515c009a3a54cf50688eaa1eb595ee221c5668",
+        "parent_trace_sha256": "def79bd2360e3f03c8af84ffdbe19600819af1035c67159ad5059e8915f312e1",
+        "terrain_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477"
+      },
+      "fresh_controls": {
+        "falling-lip": {
+          "trace_sha256": "87b7aa6f47256480d3ceee5b773122d8427397e5193046621452fea1b3f8c2b9",
+          "matched_updates": 70,
+          "launch": 7597,
+          "hold": 7,
+          "gate_frame": 7626,
+          "gate_x": 957.0,
+          "gate_y": 32,
+          "gate_airborne": true
+        },
+        "support": {
+          "trace_sha256": "52fa5385d5d4e806f748d95d55cdcdc37182f5546196688ead9e40dff4f54a4e",
+          "matched_updates": 70,
+          "launch": 7599,
+          "hold": 5,
+          "gate_frame": 7625,
+          "gate_x": 954.375,
+          "gate_y": 32,
+          "gate_airborne": false
+        }
+      },
+      "wall_projection": 814.25,
+      "first_gate": 7626,
+      "last_gate": 7652,
+      "pre_gate_x_floor": 849.5625,
+      "additional_holds_after_deadline": {
+        "96/33": 7653,
+        "96/34": 7653,
+        "96/35": 7654
+      }
+    },
+    "unchanged_trace_sha256": "def79bd2360e3f03c8af84ffdbe19600819af1035c67159ad5059e8915f312e1",
+    "changed_trace_sha256": "9306649499d4797aca0ac8f062bfce1be88bd1ab3d4811b39ed40810fdcefe80",
+    "prelock_updates_matched": 152,
+    "E197_support_x": 951.5
+  },
+  "benchmark": {
+    "movie_sha256": "cd280dba13e0b5bed691d0ccfe343b17541176335d73831428b839831ae06ed4",
+    "trace_sha256": "a2aa5108840511bbe0c961871bc0f1bf8f959111a44501a74c197366d17967e7",
+    "frame": 7546,
+    "x": 757.0625,
+    "motion": [
+      40,
+      124,
+      40,
+      1,
+      1,
+      true,
+      0
+    ],
+    "fraction": 168,
+    "comparison_fraction": 248,
+    "pipe_height_updates": 28,
+    "pinned_prefix_updates": 51,
+    "support_left_x": 756.0
+  },
+  "archives": {
+    "archive_bytes": 49031041,
+    "archive_counts": {
+      "read": 11834,
+      "selected": 4578,
+      "other_pose": 1736,
+      "accepted": 1813,
+      "outside_playable_room": 1029
+    },
+    "observed_fractions": {
+      "248": 415,
+      "0": 205,
+      "240": 85,
+      "112": 75,
+      "144": 70,
+      "216": 91,
+      "192": 85,
+      "48": 45,
+      "200": 60,
+      "136": 36,
+      "168": 646
+    },
+    "archives": {
+      "E122/fceux-retimed-roof-001": {
+        "trace_sha256": "def79bd2360e3f03c8af84ffdbe19600819af1035c67159ad5059e8915f312e1",
+        "source_movie": "local/experiments/E122/retimed-roof.fm2",
+        "source_sha256": "2410d4d8c12f2730db20185fd8515c009a3a54cf50688eaa1eb595ee221c5668",
+        "pinned": true,
+        "counts": {
+          "read": 791,
+          "selected": 75,
+          "other_pose": 14,
+          "accepted": 61
+        }
+      },
+      "E123/fceux-earlier-high-floor-001": {
+        "trace_sha256": "1e82c629d2edf8d0ea729db10881ef0a1ce522648eed08984cbca6e67df8a2ae",
+        "source_movie": "local/experiments/E123/terrain-001/candidates/release7274-early2-through7326-neutral.fm2",
+        "source_sha256": "b99164e0af62427c6d02ec3a8b6f1145af6a8f111d83ff48f409f9d7e3229d75",
+        "pinned": true,
+        "counts": {
+          "read": 673,
+          "selected": 75,
+          "other_pose": 14,
+          "accepted": 61
+        }
+      },
+      "E123/terrain-001": {
+        "trace_sha256": "472df9e2869a2dee23b1f570d61f265596f889e4ab8feb9bb96aa69ae9eb2f84",
+        "source_movie": "experiments/E122-four-two-facing-clip-exit/candidates/world-eight-7711.fm2",
+        "source_sha256": "2410d4d8c12f2730db20185fd8515c009a3a54cf50688eaa1eb595ee221c5668",
+        "pinned": false,
+        "counts": {
+          "read": 2277,
+          "selected": 414,
+          "accepted": 12,
+          "other_pose": 402
+        }
+      },
+      "E146/fceux-short-001": {
+        "trace_sha256": "c7f5127e95ebee3519d54b81fdac097b502c82877d3b8fb6dcd473bd6841896f",
+        "source_movie": "local/experiments/E146/short.fm2",
+        "source_sha256": "1dad0d7fd5492d27e6abb5f124922bc34592cf2f4374fb8f5ad2caa2e064acf2",
+        "pinned": true,
+        "counts": {
+          "read": 65
+        }
+      },
+      "E146/opening-001": {
+        "trace_sha256": "d052499ed4362b6374bcf337c8853a88b2796ca008987849265e162138842420",
+        "source_movie": "experiments/E122-four-two-facing-clip-exit/candidates/world-eight-7711.fm2",
+        "source_sha256": "2410d4d8c12f2730db20185fd8515c009a3a54cf50688eaa1eb595ee221c5668",
+        "pinned": false,
+        "counts": {
+          "read": 297
+        }
+      },
+      "E162/fceux-contact-001": {
+        "trace_sha256": "ad1110a555021df6cbb15f1cf768fdb50fac03ab8e8fd14d610bce866f10730a",
+        "source_movie": "local/experiments/E162/contact.fm2",
+        "source_sha256": "6932cf05db05efcd820065c1357cdf03546ca8323044ed91f73908237828abd6",
+        "pinned": true,
+        "counts": {
+          "read": 43,
+          "selected": 1,
+          "accepted": 1
+        }
+      },
+      "E162/fceux-drop-001": {
+        "trace_sha256": "ab15805b9eb445f02cdb403ae664f4796919b4ed6bc262db8683e9f772a90395",
+        "source_movie": "local/experiments/E162/drop.fm2",
+        "source_sha256": "5c61962b887492e0b536d98a6fc373f9de0a70d1f6e79ad457d5ff45d1454191",
+        "pinned": true,
+        "counts": {
+          "read": 43,
+          "selected": 1,
+          "accepted": 1
+        }
+      },
+      "E162/fceux-phase-001": {
+        "trace_sha256": "dc956ae8c7183086d7e836e6673e5740cc5c2829333d650f0436659b19a4a2ee",
+        "source_movie": "local/experiments/E162/roof.fm2",
+        "source_sha256": "5d0961a55d705c0bfc6c20cbd10f47245a4601baabe8198bb4f77aed7a59b465",
+        "pinned": true,
+        "counts": {
+          "read": 81,
+          "selected": 75,
+          "other_pose": 12,
+          "accepted": 63
+        }
+      },
+      "E162/scout-001": {
+        "trace_sha256": "cf4f7082d64c2bdd5e90821cb24e65ac24a02eecbd75a668460659b9a050758c",
+        "source_movie": "experiments/E123-warp-room-ground-start/candidates/earlier-high-floor.fm2",
+        "source_sha256": "b99164e0af62427c6d02ec3a8b6f1145af6a8f111d83ff48f409f9d7e3229d75",
+        "pinned": false,
+        "counts": {
+          "read": 2318,
+          "selected": 2013,
+          "other_pose": 1037,
+          "accepted": 736,
+          "outside_playable_room": 240
+        }
+      },
+      "E162/turn-001": {
+        "trace_sha256": "e9e1091805603f7c7f87d67940423c3c6be3acdedce3c69646ac9829c699db27",
+        "source_movie": "experiments/E123-warp-room-ground-start/candidates/earlier-high-floor.fm2",
+        "source_sha256": "b99164e0af62427c6d02ec3a8b6f1145af6a8f111d83ff48f409f9d7e3229d75",
+        "pinned": false,
+        "counts": {
+          "read": 903,
+          "selected": 21,
+          "accepted": 21
+        }
+      },
+      "E162/wide-001": {
+        "trace_sha256": "4128cb3e63b6c4b5f548f769a201dfb04111802326597399490fba7d8747b015",
+        "source_movie": "experiments/E123-warp-room-ground-start/candidates/earlier-high-floor.fm2",
+        "source_sha256": "b99164e0af62427c6d02ec3a8b6f1145af6a8f111d83ff48f409f9d7e3229d75",
+        "pinned": false,
+        "counts": {
+          "read": 903,
+          "selected": 21,
+          "accepted": 21
+        }
+      },
+      "E197/fceux-prelock-pipe-support-001": {
+        "trace_sha256": "9306649499d4797aca0ac8f062bfce1be88bd1ab3d4811b39ed40810fdcefe80",
+        "source_movie": "experiments/E197-four-two-preactivation-roof-hop/candidates/prelock-pipe-support.fm2",
+        "source_sha256": "9f4e6fd3ca77e0413df4c0a4f4dcdc4aa6a7bb11ec2062a699df8a2c8a6916b1",
+        "pinned": true,
+        "counts": {
+          "read": 77,
+          "selected": 37,
+          "accepted": 6,
+          "other_pose": 7,
+          "outside_playable_room": 24
+        }
+      },
+      "E197/scout-001": {
+        "trace_sha256": "e0a1d04d66ffd373a36cf5a43d20999268ccb9dea4d3037b0dae361272dd64f5",
+        "source_movie": "experiments/E122-four-two-facing-clip-exit/candidates/world-eight-7711.fm2",
+        "source_sha256": "2410d4d8c12f2730db20185fd8515c009a3a54cf50688eaa1eb595ee221c5668",
+        "pinned": false,
+        "counts": {
+          "read": 1155,
+          "selected": 555,
+          "accepted": 123,
+          "other_pose": 98,
+          "outside_playable_room": 334
+        }
+      },
+      "E310/fceux-near-lip-001": {
+        "trace_sha256": "ec0c1c6c74acb32a5e43eace594d87a37e70072ceea602a0a78f3357ef9003b5",
+        "source_movie": "local/experiments/E310/follow-001/candidates/j7568-h17-p1-b7625.fm2",
+        "source_sha256": "4e89e963036a540247ff070fbb1cfe2e5823825395dcfb8d54bec972e8790b2e",
+        "pinned": true,
+        "counts": {
+          "read": 120,
+          "selected": 75,
+          "accepted": 33,
+          "other_pose": 15,
+          "outside_playable_room": 27
+        }
+      },
+      "E310/fceux-pilot-001": {
+        "trace_sha256": "a2aa5108840511bbe0c961871bc0f1bf8f959111a44501a74c197366d17967e7",
+        "source_movie": "local/experiments/E310/pilot-001/candidates/four-taps.fm2",
+        "source_sha256": "cd280dba13e0b5bed691d0ccfe343b17541176335d73831428b839831ae06ed4",
+        "pinned": true,
+        "counts": {
+          "read": 136,
+          "selected": 55,
+          "accepted": 55
+        }
+      },
+      "E310/fceux-support-001": {
+        "trace_sha256": "8fed45a35edcf6f9c35734fae81a3f0068ecae335e62ab33c32c7de8794c702c",
+        "source_movie": "local/experiments/E310/follow-001/candidates/j7583-h24-p2-b7617.fm2",
+        "source_sha256": "c634f67c95c34168046e78275d702af5f13cd8f92c50a87741ac6f367a0da6a9",
+        "pinned": true,
+        "counts": {
+          "read": 120,
+          "selected": 75,
+          "accepted": 37,
+          "other_pose": 7,
+          "outside_playable_room": 31
+        }
+      },
+      "E310/follow-001": {
+        "trace_sha256": "4bdc87c1ccc9b6df5b61e845285892773960df73f58506bbfc547939837c0fe1",
+        "source_movie": "local/experiments/E310/pilot-001/candidates/four-taps.fm2",
+        "source_sha256": "cd280dba13e0b5bed691d0ccfe343b17541176335d73831428b839831ae06ed4",
+        "pinned": false,
+        "counts": {
+          "read": 1560,
+          "selected": 975,
+          "accepted": 486,
+          "other_pose": 116,
+          "outside_playable_room": 373
+        }
+      },
+      "E310/pilot-001": {
+        "trace_sha256": "39cf9f57f8e8dffd49ccb7b668e082bf0ad9cf2acc1e4450c3d0fde588c15163",
+        "source_movie": "experiments/E122-four-two-facing-clip-exit/candidates/world-eight-7711.fm2",
+        "source_sha256": "2410d4d8c12f2730db20185fd8515c009a3a54cf50688eaa1eb595ee221c5668",
+        "pinned": false,
+        "counts": {
+          "read": 272,
+          "selected": 110,
+          "other_pose": 14,
+          "accepted": 96
+        }
+      }
+    }
+  },
+  "phases": {
+    "0": {
+      "phase": 0,
+      "fall_receipt": {
+        "gate_sha256": "2b7b25d8b01d2fcb053c6a8c2efbb7ae5dac0f8b3b59bb54762a87e03eafa0ad",
+        "envelope_evidence_sha256": "73eccc2c13212526456787bb2241322ed0369f4413c80f3a774fea8ba764ca5b",
+        "cohort": {
+          "granted": 19200,
+          "forward_advances": 1230768,
+          "backward_advances": 1232624,
+          "peak": 31088,
+          "reverse_counts": [
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            72,
+            96,
+            144,
+            224,
+            304,
+            368,
+            416,
+            464
+          ],
+          "qualifying": 56,
+          "release_position_speed_pairs": [
+            [
+              957.0,
+              12
+            ],
+            [
+              957.0625,
+              12
+            ],
+            [
+              957.125,
+              12
+            ],
+            [
+              957.1875,
+              12
+            ],
+            [
+              957.25,
+              12
+            ]
+          ],
+          "facing": [
+            3
+          ],
+          "running": [
+            true
+          ]
+        }
+      },
+      "result": {
+        "counts": {
+          "widest": 22093,
+          "distinct_origins": 119,
+          "admitted_origins": 119,
+          "added_origins": 9,
+          "phase_advances": 966561,
+          "advances": 5037290,
+          "matches": 0
+        },
+        "offsets_from_running_ceiling": [
+          0.0
+        ],
+        "earliest_archived_supports": [
+          {
+            "archive": "E162/scout-001",
+            "movie": "local/experiments/E162/scout-001/candidates/j7541-a1.fm2",
+            "movie_sha256": "6f46f1dec4a32a900b05d65b1c0de33479eec7e746abdf4d2964454bf702745c",
+            "episode": "j7541-a1",
+            "pinned": false,
+            "fraction": 0,
+            "camera": 672,
+            "locked": false,
+            "x": 784.5625,
+            "motion": [
+              40,
+              184,
+              40,
+              2,
+              1,
+              true,
+              0
+            ]
+          }
+        ],
+        "first_admitted": 7557,
+        "last_admitted": 7620,
+        "last_complete": 7630,
+        "interrupted": null,
+        "selected": []
+      },
+      "report_sha256": "c630abee877306c25655445ddb13c0034eb73e39786b7fc55aeeae4410adbdc6"
+    },
+    "248": {
+      "phase": 248,
+      "fall_receipt": {
+        "gate_sha256": "2b7b25d8b01d2fcb053c6a8c2efbb7ae5dac0f8b3b59bb54762a87e03eafa0ad",
+        "envelope_receipt_sha256": "73eccc2c13212526456787bb2241322ed0369f4413c80f3a774fea8ba764ca5b",
+        "counts": {
+          "7630": 416,
+          "7631": 528
+        }
+      },
+      "result": {
+        "counts": {
+          "distinct_origins": 306,
+          "admitted_origins": 306,
+          "added_origins": 21,
+          "widest": 146919,
+          "phase_advances": 2176883,
+          "advances": 33358255,
+          "matches": 0
+        },
+        "offsets_from_running_ceiling": [
+          -0.5,
+          -0.4375,
+          -0.375,
+          -0.3125,
+          -0.25,
+          -0.1875,
+          -0.125,
+          -0.0625,
+          0.0
+        ],
+        "earliest_archived_supports": [
+          {
+            "archive": "E310/fceux-near-lip-001",
+            "movie": "local/experiments/E310/follow-001/candidates/j7568-h17-p1-b7625.fm2",
+            "movie_sha256": "4e89e963036a540247ff070fbb1cfe2e5823825395dcfb8d54bec972e8790b2e",
+            "episode": "baseline",
+            "pinned": true,
+            "fraction": 168,
+            "camera": 645,
+            "locked": false,
+            "x": 757.0625,
+            "motion": [
+              40,
+              124,
+              40,
+              1,
+              1,
+              true,
+              0
+            ]
+          }
+        ],
+        "first_admitted": 7546,
+        "last_admitted": 7620,
+        "last_complete": 7631,
+        "interrupted": null,
+        "selected": []
+      },
+      "report_sha256": "88521f2ff00d3569a6982356cba57150572c10c910c082ca9bacb54939279a80"
+    }
+  }
+}

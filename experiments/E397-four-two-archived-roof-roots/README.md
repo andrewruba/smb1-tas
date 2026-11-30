@@ -55,3 +55,44 @@ This comparison begins from archived support poses and grants
 ordinary steering on the continuous roof through the first
 departure. Fresh jumps, nonstandard fall forces and new control
 histories before those starts remain separate.
+
+## Result
+
+The 18 authenticated archives contain 4,578 observations in the
+roof window. Of these, 1,813 are eligible dry support samples with
+11 distinct stored vertical fractions. The E146 archives end at
+the opening and contribute no roof samples. After deduplicating
+by date, horizontal position, complete movement state and fall
+signature, 425 distinct supports pass the backward position and
+speed screen. Thirty add a state the earlier supports have not
+already reached by the same update.
+
+The earliest fraction-zero support in this set is E162's native
+`j7541-a1` on 7557 at X784.5625, raw 40, facing left and force
+184. It is one update earlier than E364's pinned fraction-zero
+start. The other signature adds eight measured positions from
+1/16 to 1/2 pixel behind the running ceiling, as well as new
+movement combinations at the ceiling.
+
+| Fall signature | Distinct starts | New compared to earlier seeds | Exact movement checks | Matches |
+| --- | ---: | ---: | ---: | ---: |
+| Fraction 0 | 119 | 9 | 5,037,290 | 0 |
+| Fraction 248 | 306 | 21 | 33,358,255 | 0 |
+
+The backward check reproduces all 1,000 earlier-mouth release
+targets. Both steering passes finish, with the largest frontier
+holding 146,919 position and motion combinations. No archived
+support reaches a matching release and no changed movie qualifies
+for replay. The verified World 8 latch stays 7711.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+mkdir -p local/experiments/E397
+for phase in 0 248; do
+  python3 -B experiments/E397-four-two-archived-roof-roots/roots.py --phase "$phase" \
+    > "local/experiments/E397/phase-$phase.json"
+done
+python3 -B experiments/E397-four-two-archived-roof-roots/roots.py --report \
+  | diff -u experiments/E397-four-two-archived-roof-roots/evidence.json -
+```

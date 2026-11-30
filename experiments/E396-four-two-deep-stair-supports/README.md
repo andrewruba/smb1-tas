@@ -78,3 +78,68 @@ underpass around the warp-room wall.
    playable 8-1 and the calibrated displayed axe from the
    original start before claiming a gain. Keep bulk evidence
    in `local/experiments/E396/`.
+
+## Deep dry launches
+
+The pinned E310 trace confirms 13 movement updates through the
+first deep support and its next jump. Mario is grounded at
+X667.0625/Y128 on 7510, starts a one-update running jump on
+7513, and reaches X697.0625/Y96 on 7522. The E025 map confirms
+22 continuous floor columns east of X608 and the exposed treads
+on Y128, Y144 and Y160. The Y176 floor begins the local launch
+range at X608 with both feet sampling the ordinary floor row.
+
+All 396 dry profiles complete in 4,040,694 forward operations
+and 1,604,124 backward checks. They use 16,145 forward updates
+and a peak width of 124,212 states. No first support enters
+either of the two raw-position units just west of its next
+inner side. Each rechecked grounded stop stays one raw unit
+west of that side even on the maximum next eastward update.
+No direct X766 probe or farther upper foothold appears.
+
+| Support | Initial launch grant | Renewed support upper bound | Next inner side |
+| --- | ---: | ---: | ---: |
+| Y128 | X685.9375 | X685.8125 | X686 |
+| Y144 | X669.9375 | X669.8125 | X670 |
+| Y160 | X653.9375 | X653.8125 | X654 |
+| Y176 | X637.9375 | X637.8125 | X638 |
+
+## Upper transfers and grounded departures
+
+The 495 archived upper jump profiles first sample the Y112
+normal band while descending at raw vertical speed at least
+four. After a west miss on a normal-foot window, at most
+three deep checks remain before the next ordinary support.
+The 768 grounded departure phases reach speed at least three
+by the first lower support band. The translated no-jump bounds
+and the fresh-jump transfer bounds stay within X679.4375 on
+Y128, X663.4375 on Y144, X647.4375 on Y160 and X631.4375 on
+Y176. The transfer check uses 31,217 vertical updates. All
+returns feed the current grants.
+
+## Western pipe head contact
+
+Only the Y176 floor arm finds a possible solid head contact.
+The eastmost granted sample is X599.9375/Y155 on age five
+of a one-update running hold, with raw speed −35. The stock
+head response sets vertical speed to one. The continuation
+grants a favorable pixel on the contact update, full raw
+40 eastward movement on each following update and the
+slowest possible dry descent. Even with those grants, the
+largest X before the collision cutoff is X650.9375. A first
+ordinary support can reach at most X610.9375 on Y144,
+X623.4375 on Y160, or X633.4375 on the local Y176 floor. All
+remain within the corresponding bounds. This comparison
+includes 2,188 ascent updates and 236 descent checks.
+
+The local stair and floor closure is stationary. A separate
+launch west of X608 or from its earlier pipe remains outside
+the comparison. No changed movie qualifies, and the verified
+World 8 latch remains 7711.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+python3 -B experiments/E396-four-two-deep-stair-supports/deep.py \
+  | diff -u experiments/E396-four-two-deep-stair-supports/evidence.json -
+```
