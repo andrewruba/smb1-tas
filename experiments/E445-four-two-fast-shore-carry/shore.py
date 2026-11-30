@@ -93,6 +93,10 @@ def pin(leader, replay_rows):
     movie = floor.movie_for("far", leader["case"])
     assert replay.changed_rows(MOVIE, movie) == sorted(leader["edits"])
     folder = OUT / "fceux-source-lead"
+    validation = folder / "validation.json"
+    if validation.is_file() and floor.load(validation)["status"] == "failed":
+        assert (folder / "trace.csv").stat().st_size == 0, "The first replay has a partial trace"
+        folder = OUT / "fceux-source-lead-retry"
     if not folder.exists():
         subprocess.run([sys.executable, "-B", str(VERIFY), "--movie", str(movie), "--out", str(folder),
                         "--start", str(FIRST), "--end", str(END)], cwd=ROOT, check=True, stdout=sys.stderr,
@@ -133,11 +137,16 @@ def compare(screen_only):
         top = next((point(date, rows[date]) for date in range(7140, END + 1)
                     if rows[date][0x1D] == 0 and rows[date][0xCE] == 128 and stairs.pose(rows[date]).x >= 1332 * 16
                     and rows[date][0x0E] == 8), None)
-        outcomes.append(dict(case=case, edits=jobs[case], samples=samples, first_source_top=top))
+        first_loss = next((point(date, rows[date]) for date in range(7145, END + 1) if rows[date][0x0E] != 8), None)
+        outcomes.append(dict(case=case, edits=jobs[case], samples=samples, first_source_top=top, first_loss=first_loss))
     live_approach = [row for row in outcomes if row["samples"][7152]["live"] and row["samples"][7152]["destination"] == (47, 0)]
     eligible = [row for row in live_approach if row["samples"][7152]["gap"] >= 132 and row["samples"][7152]["x16"] >= 21386]
     leader = max(eligible or live_approach, key=lambda row: (row["samples"][7152]["x16"], row["samples"][7160]["live"],
                  row["samples"][7152]["gap"], row["samples"][7152]["raw"]), default=None)
+    if leader:
+        frames = far_rows[leader["case"]]
+        leader["cap_steps_to_7152"] = sum(stairs.pose(frames[f]).x - stairs.pose(frames[f - 1]).x == 40
+                                          and frames[f][0x57] == 40 for f in range(FIRST + 1, 7153))
     proof = pin(leader, far_rows) if leader and not screen_only else None
     floor.report(OUT / "all-results.json", outcomes)
     return dict(report, second_batch=second_receipt, live_approaches=len(live_approach), qualifying=len(eligible),

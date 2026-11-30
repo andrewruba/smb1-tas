@@ -46,3 +46,36 @@ through descent determine whether an earlier latch works.
    correct destination through the descent and World 8 pipe,
    then verify playable 8-1 and the calibrated displayed axe.
    Keep bulk comparisons under ignored `local/experiments/E445/`.
+
+## Results
+
+The near-pipe batch replayed 47 distinct jump histories in 9,298
+emulator updates. The 256 far-pipe continuations covered four of
+30 distinct live raw-40 states on 7090 in 37,746 updates. Both
+restored controls matched every sampled E441 FCEUX RAM byte. Of the
+256 continuations, 160 still had live 47/0 gameplay on 7152. None
+simultaneously met the pace and 132-pixel camera requirements.
+
+The selected [source approach](candidates/fast-shore-source-approach.fm2)
+uses fresh A on 7061 for 29 updates and on 7100 for 18 updates,
+with Right+B throughout between the jumps. It keeps the full
+2.5-pixel step on all 108 updates from the shore to frame 7152.
+Mario passes the earlier side stop at X1140.25/Y129 on 7071,
+lands on the source top at X1332.75/Y128 on 7148, then reaches
+**X1342.75/Y128 at raw 40 on 7152**. That is **3 1/16 pixels**
+ahead of the pinned E128 approach at the same checkpoint, with
+the same 131 integer camera pixels. The X1352 plant remains
+active and the movie enters the death routine at X1345.25 on
+7153. No Down replay or transition measurement qualified.
+
+Pinned FCEUX from power-on matches all 120 native samples. Its
+first startup wrote no samples and timed out. The same tape in
+a fresh runtime directory completed and provides the saved trace.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+set -o pipefail
+python3 -B experiments/E445-four-two-fast-shore-carry/shore.py \
+  | diff -u experiments/E445-four-two-fast-shore-carry/evidence.json -
+```

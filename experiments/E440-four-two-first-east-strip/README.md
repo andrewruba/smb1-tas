@@ -61,9 +61,8 @@ Bulk or generated output belongs under ignored `local/experiments/E440/`.
 
 The two position calculations complete all **2,277 distinct dry
 profiles**. They use 1,815,066 position-mask transitions, 257,360
-scalar transitions, and 102,511 terrain probes. The cap-free finish
-includes the 688 profiles with a viable scalar contact window and the
-ordered foreground check on each of those windows.
+scalar transitions, and 102,511 terrain probes. All 688 profiles with
+a viable scalar contact window received the ordered foreground check.
 
 Before a dry first correction, the favorable ordinary camera gap is
 112 15/16 pixels. One eastward correction and four further one-pixel
@@ -86,9 +85,7 @@ signed direction test, including either remembered direction at zero.
 
 No relaxed state qualifies for a changed controller replay. The scope
 ends at the first dry launch, with no head-induced vertical change,
-re-land, earlier correction or actor displacement. This leaves the
-E423 westward-first result and the E438 measured thin-strip hold as
-separate comparisons.
+re-land, earlier correction or actor displacement.
 
 [Evidence](evidence.json) · [Result row](results.csv)
 
