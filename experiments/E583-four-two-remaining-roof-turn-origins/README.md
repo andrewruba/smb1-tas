@@ -53,3 +53,70 @@ fraction, or improve the later measured support.
    needs the earlier playable 8-1 and calibrated displayed
    axe. Preserve both ports, opposing pads and commands.
    Keep bulk output under ignored local E583.
+
+### Replay the equal-X support with a new force class
+
+The restored E518 root ties E579 at X935.5625 on 7660 with
+a new horizontal force class. Recover its force-20 tape
+by giving the predecessor replay one extra sixteenth of
+eastward allowance and requiring the same best support.
+Pin that one physical tape. If its last seven airborne
+steps all stay at raw −24, compare the eight reachable
+force phases at the same X and Y, in the same E579 return
+horizon. Use up to 3.5 million ordered moves and 170,000
+states per phase. Retune and pin one return only if it
+beats E579 on latch date or X on 7710. Treat a matching
+right-pipe position and different force as a local setup.
+
+## Roof turn results
+
+The sixteen comparisons complete **346,768,290**
+represented ground moves and **16,022,504** ordered air
+moves. The largest layer contains 387,826 ground states
+or 82,681 air states. The E518 control matches on all
+44 updates through its 7659 support.
+
+| Root | 7658 support | 7659 support | 7660 support | 7661 support |
+| --- | ---: | ---: | ---: | ---: |
+| Restored E518 | — | 937.75 | **935.5625** | — |
+| West by 1/16 | — | — | — | — |
+| West by 2/16 | 941.3125 | — | — | — |
+| West by 3/16 | 941.3125 | — | — | — |
+
+The restored E518 release ties its usual date and X
+with 21 distinct motion states. Its one-update-later
+release ties E579's 7660 support at X935.5625 with
+forces 20, 52, 84, 116, 148, 180, 212 and 244. Those
+values differ from E579's eight forces at the same X.
+None of the 7633 run-offs reaches a comparable projected
+return pace. Every earlier qualified support ties its
+published position threshold.
+
+## Return results
+
+The [pinned force-20 tape](candidates/earlier-offset-support.fm2)
+leaves on 7632 at X957.375/Y32 and raw +9 with force 180.
+It lands on 7660 at X935.5625/Y128 and raw −24. This
+differs from E579's release and landing forces by 12,
+with the same measured position and speed. Original-start
+FCEUX matches all 45 ordered movement updates through
+support.
+
+All eight capped fall tapes match the same X and Y
+through support in 7,723 native advances. The ordered
+return checks **15,672,359** movements and completes
+all eight forces. Its best middle-pipe path ties E579
+at X815.5 on 7710 and reaches the correct modeled
+7712 mouth at X810.5. The new force class earns no
+faster physical return replay. E518 retains the fastest
+verified entry at 7711.
+
+[Roof evidence](evidence.json) · [Return evidence](phase-evidence.json) ·
+[Result rows](results.csv)
+
+```sh
+set -o pipefail
+experiment=experiments/E583-four-two-remaining-roof-turn-origins
+python3 -B "$experiment/remaining_turn.py" --play | diff -u "$experiment/evidence.json" -
+python3 -B "$experiment/phase_return.py" | diff -u "$experiment/phase-evidence.json" -
+```
