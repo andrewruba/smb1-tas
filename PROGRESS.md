@@ -374,6 +374,7 @@ R000 is the published reference. Later entries are locally verified project best
 | [E366: Steer independently into the upper 4-2 gap](experiments/E366-four-two-upper-gap-steering/README.md) | planned | R000 | Check whether exact steering from the pinned frame-6775 upper shelf makes a stronger timed camera hold before the X480 wall and an earlier source approach. |
 | [E367: Search independent steering from the early 4-2 tall-pipe support](experiments/E367-four-two-open-tall-pipe-release/README.md) | no_gain | R000 | The unrestricted jump screen stops at its layer limit on 7110. The completed grounded east release exhausts the source pace and camera conditions by 7116, even granting plant clearance. |
 | [E368: Verify the two 4-2 first-pipe recovery scores](experiments/E368-four-two-first-pipe-recovery-audit/README.md) | active | R000 | Verify both return bounds on retained first-pipe-height traces and check whether the stock east shaft allows an additional recovery by 7710, without changing controller movies. |
+| [E369: Check first jumps from the early 4-2 tall pipe against the live plant](experiments/E369-four-two-first-tall-pipe-jump/README.md) | planned | R000 | Compare every first jump allowed by the grounded Y80 tall-pipe prefix, using the live Piranha collision order and pinned early plant phase. |
 
 See [the workflow](docs/WORKFLOW.md) for experiment setup, promotion, and commit conventions.
 Regenerate with `python3 scripts/update_progress.py`; verify with `python3 scripts/update_progress.py --check`.
