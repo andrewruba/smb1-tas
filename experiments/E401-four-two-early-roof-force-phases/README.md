@@ -82,3 +82,31 @@ A changed root or a release projection alone earns no timing claim.
 The comparison fixes the dated E400 support and its zero fall
 signature, with preceding controller edits limited to the verified
 cap-preserving phase choices.
+
+## Result
+
+The pinned E311, E400 floor and E400 roof traces agree byte for byte
+at their joins on 7473 and 7520. The checked controller prefix runs
+at raw and cached speed 40 from 7268 through the 7546 roof arrival.
+There are 150 eligible Right removals on air updates from 7357 to
+7546. Each omits 228 units from the horizontal force byte modulo
+256 while preserving the cap step. The exact prefix comparison
+checks 17,792 updates across the 64 minimum-edit preparations.
+Every preparation preserves X and the other modeled motion fields.
+
+The backward comparison reproduces all 56 fraction-zero release
+states on 7630. The [forward comparison](evidence.json) admits
+all 64 prepared force phases at the pinned X757.0625 support. It
+completes **7,213,949** represented advances with a largest layer
+of **22,093** states. None matches a qualifying release. No changed
+controller movie qualifies for warp or timing playback. The
+comparison fixes the east-facing E400 arrival and continuous
+ground steering through the first ordinary fall. [Result row](results.csv)
+
+```sh
+python3 -B experiments/E401-four-two-early-roof-force-phases/phases.py \
+  | diff -u experiments/E401-four-two-early-roof-force-phases/evidence.json -
+```
+
+Use `--full` to include the selected prefix edits for every residue
+and the individual ground origin descriptions.
