@@ -1,0 +1,64 @@
+# E403 · Check the unobserved low head contacts at the second 4-2 strip
+
+R000 is the parent. The best verified World 8 pipe is on 7711.
+The target is an intended 47/0 source latch by 7160, World 8
+by 7710 and playable 8-1 by 7912. Verify the original-start
+displayed axe before claiming a run saving. The second-strip
+checkpoint is X911.625 at raw speed +40 with 132 integer
+camera pixels on 6982.
+
+E399's lowest observed underside contact is Y133. The stock
+head branch can also act at Y126, Y127 and Y132. A contact
+at Y126 or Y127 can send the same update to the deep foot
+branch and leave more time to renew a hold after the bump.
+The loose pace bound in E399 grants such an early sample
+without ordering the preceding side collision. Check the
+actual geometry before and after these unobserved contacts.
+
+## Bounded comparison
+
+1. Reuse the pinned E130 6921 start at X810.5625/Y176, raw
+   +40 and camera X698, the E399 changed original-start
+   controls and the loaded E382/E399 tiles. Check the
+   small-player `HeadChk`, `DoFootCheck`, `DoPlayerSideCheck`,
+   `BumpBlock`, `ImpedePlayerMove` and `ScrollHandler` order.
+   The temporary `$23` block keeps the same player foot and
+   side response in the scoped geometry. Check affected
+   strip columns X864–911. Keep independent facing and
+   moving direction whenever raw speed is zero.
+2. Screen all three dry classes and A held 1–35 from E399's
+   fresh launch dates 6922–6944. Keep first low head samples
+   on 6940–6960. At the first rising sample at or below
+   Y141, grant all X in the necessary backwards range up to
+   the root's full-speed cap, the least unimpeded camera,
+   and any stock raw speed. Check that no prior strip probe
+   could have established a hold on this straight
+   first-jump approach. Allow signed speed changes of at
+   most two units per update before the head, keep both
+   feet before sides after it, and apply only an admissible
+   correction. A preceding higher head ends this rising
+   path. Include runs with earlier side corrections. Merge
+   identical live states, and report any excluded terrain
+   or incomplete cohort. End before a second fresh jump.
+   Allow 12 million relaxed movement checks and 175,000
+   states per layer. If necessary, check the earliest and
+   lowest dates first, and report the rest as incomplete.
+3. Apply E399's favorable post-head continuation until
+   Y136 or the last useful reset date. For a low head, grant
+   both vertical response speeds zero and +1, retaining its
+   fraction and fall class. Include the foot or side reset
+   the same update. Retain one context for each joint
+   6982 projection. Use at most eight million subsequent
+   movement and 250,000 scalar checks, and 150,000 retained
+   continuation states. No output from a granted phase is
+   treated as a playable movie.
+4. A jointly qualifying low head earns up to four explicit
+   physical launch groups from the E130 movie. Compare
+   no more than 384 changed native controller timelines
+   and 36,000 advances through 6982, retaining both ports,
+   simultaneous directions and original commands outside
+   the controller 1 edits. Independently pin a representative
+   original-start witness and any live joint bridge pass.
+   A verified bridge earns a correctly loaded source-pipe
+   and World 8 timing test. Keep bulk outcomes under
+   ignored `local/experiments/E403/`.
