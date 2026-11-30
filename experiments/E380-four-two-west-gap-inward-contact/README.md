@@ -54,3 +54,34 @@ from the observed Y112 west bank through its first correction.
 
 Preserve the original two controller ports and movie commands in
 any later replay. Store bulk evidence in `local/experiments/E380/`.
+
+## Result
+
+The ordinary movement model matches all 19 pinned control updates,
+including the west departure on 6782 and the east support on 6784.
+The region used by the comparison stays in the verified tile buffer.
+All 256 granted vertical fractions group into eight dry profiles.
+Allowing their heights to mix keeps the contact screen favorable.
+
+The complete comparison represents **617,790** movement checks with
+18,664 positions and speeds in its largest layer. The earliest
+admitted inward foot and side are both on **6791**. Their farthest
+post-correction positions are X461.9375 and X462.9375 respectively.
+Granting the side its widest initial gap and arbitrary later resets
+reaches at most **X559.3125** with the required camera separation on
+6843. That is 4.8125 pixels short of X564.125. From a first correction
+on 6795 or later, the forward pace bound alone reaches no farther
+than X556.8125. The comparison had no state or arithmetic stop.
+
+No root qualifies for the exact or native continuation. The result
+covers a direct A-released departure with the first inward X448
+correction before lower support, including shallow returns west.
+Changed launch height, a prior hold or an intervening east-bank
+support belongs to a different route family.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+python3 -B experiments/E380-four-two-west-gap-inward-contact/west_bank.py \
+  | diff -u experiments/E380-four-two-west-gap-inward-contact/evidence.json -
+```

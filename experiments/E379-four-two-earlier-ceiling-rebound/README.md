@@ -107,3 +107,47 @@ exact movement, with at most one million advances per root,
 five. Preserve the prior four results. Record model limits or
 terrain exclusions separately. Only an exact joint pass earns
 further native histories and original-start timing confirmation.
+
+## Observed result
+
+The 96 changed histories and the restored control used 10,286 native
+updates. All 96 hit the intended ceiling. Twenty-four bumped the
+X416 block and 72 bumped X432. Forty histories reached eligible
+X480 contact, 40 lacked a live shallow-to-X480 correction, and 16
+reached contact after a west departure without the lower phase.
+
+The pinned primary matches all 37 full RAM observations from
+6758–6794 in a separate original-start FCEUX replay. The X432
+head bump leaves force/fraction 64/96 on 6768. The 6781 Y112
+landing clears speed and vertical force and preserves fraction 32.
+The E344 pinned input has fraction 80 at the same west footing.
+
+| Frame | X | Y | Camera X | Event |
+| ---: | ---: | ---: | ---: | --- |
+| 6781 | 460.5625 | 112 | 348 | West-bank landing |
+| 6782 | 462.0625 | 112 | 350 | Leaves the floor, fraction 32 |
+| 6787 | 468.25 | 117 | 357 | X480 corrects west |
+| 6788 | 469.125 | 120 | 357 | First east correction |
+| 6789 | 470.125 | 123 | 357 | Second east correction |
+| 6790 | 471.125 | 127 | 357 | Third east correction |
+| 6791 | 470.125 | 128 | 357 | Y128 support and west side correction |
+
+On 6790 the retained low fraction gives one more deep foot before
+support. The E378 primary reaches Y128 support earlier on 6788.
+E379's earliest direct rebound contact on 6784 has X467.0625/Y122
+at camera X356, one update before E378's primary first contact.
+
+All five remaining exact comparisons finish with an empty layer on
+6792 after 552 advances each. In total, all nine observed starts
+complete 5,688 exact advances. No branch is lost to an arithmetic
+limit, an unsupported tile, or a mutable head contact. The six
+low-phase states expire by 6792 and the three direct rebound states
+by 6789. The 6843 joint gate never passes, so the source pipe, World
+8 and full-run timing checks were unearned. The retained movie
+records the extra deep foot and its original-start evidence.
+
+Reproduce from the repository root with `rebound_phase.py scout`,
+then its `carry` and `remaining` stages, saving their outputs under
+`local/experiments/E379/carry.json` and `remaining.json` respectively.
+Use its `pin` stage for the pinned movie's matched trace, then
+`report` for [evidence.json](evidence.json).

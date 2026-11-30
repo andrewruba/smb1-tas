@@ -1,0 +1,208 @@
+{
+  "control": {
+    "movie": "experiments/E128-four-two-clip-steering/candidates/upper-shelf-run.fm2",
+    "movie_sha256": "fa025e7518acd7217528d5b89d848c92e4a011c96124c54e623fd37b6cd3913d",
+    "trace_sha256": "19ccd8a46980c76993658febd1041587df6f9c91d9b1f4d7fa68c900a5e74cde",
+    "control_moves": 19,
+    "control_stop": null,
+    "unsupported_tiles": 3,
+    "root": {
+      "frame": 6775,
+      "x": 445.5625,
+      "y": 112,
+      "camera": 333,
+      "separation": 112,
+      "speed": 40,
+      "y_speed": 0,
+      "force": 64,
+      "facing": 1,
+      "moving": 1,
+      "state": 0,
+      "engine": 8,
+      "timer": 0,
+      "collision": 255,
+      "scroll": 2,
+      "destination": [
+        47,
+        0
+      ],
+      "slots": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ids": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "comparison": {
+    "transitions": 617790,
+    "peak": 18664,
+    "checked_layers": 19,
+    "limit": null,
+    "profile_count": 8,
+    "archived_fall_heights": {
+      "1": [
+        112
+      ],
+      "2": [
+        112,
+        113
+      ],
+      "3": [
+        113,
+        114
+      ],
+      "4": [
+        115,
+        116
+      ],
+      "5": [
+        117,
+        118
+      ],
+      "6": [
+        120,
+        121
+      ],
+      "7": [
+        123,
+        124
+      ],
+      "8": [
+        127,
+        128
+      ],
+      "9": [
+        131,
+        132
+      ],
+      "10": [
+        135
+      ],
+      "11": [],
+      "12": [],
+      "13": [],
+      "14": [],
+      "15": [],
+      "16": [],
+      "17": [],
+      "18": [],
+      "19": []
+    }
+  },
+  "contacts": [
+    {
+      "frame": 6791,
+      "contact": "deep",
+      "max_post_x": 461.9375,
+      "example": {
+        "y": 117,
+        "raw": -8,
+        "departure": 6786
+      },
+      "best_joined_x": 558.3125,
+      "passes": false
+    },
+    {
+      "frame": 6791,
+      "contact": "left",
+      "max_post_x": 462.9375,
+      "example": {
+        "y": 120,
+        "raw": -8,
+        "departure": 6785
+      },
+      "best_joined_x": 559.3125,
+      "passes": false
+    },
+    {
+      "frame": 6792,
+      "contact": "deep",
+      "max_post_x": 461.9375,
+      "example": {
+        "y": 117,
+        "raw": -8,
+        "departure": 6787
+      },
+      "best_joined_x": 555.8125,
+      "passes": false
+    },
+    {
+      "frame": 6792,
+      "contact": "left",
+      "max_post_x": 462.9375,
+      "example": {
+        "y": 120,
+        "raw": -8,
+        "departure": 6786
+      },
+      "best_joined_x": 556.8125,
+      "passes": false
+    },
+    {
+      "frame": 6793,
+      "contact": "deep",
+      "max_post_x": 461.9375,
+      "example": {
+        "y": 117,
+        "raw": -8,
+        "departure": 6788
+      },
+      "best_joined_x": 553.3125,
+      "passes": false
+    },
+    {
+      "frame": 6793,
+      "contact": "left",
+      "max_post_x": 462.9375,
+      "example": {
+        "y": 120,
+        "raw": -8,
+        "departure": 6787
+      },
+      "best_joined_x": 554.3125,
+      "passes": false
+    },
+    {
+      "frame": 6794,
+      "contact": "deep",
+      "max_post_x": 461.9375,
+      "example": {
+        "y": 117,
+        "raw": -8,
+        "departure": 6789
+      },
+      "best_joined_x": 550.8125,
+      "passes": false
+    },
+    {
+      "frame": 6794,
+      "contact": "left",
+      "max_post_x": 462.9375,
+      "example": {
+        "y": 120,
+        "raw": -8,
+        "departure": 6788
+      },
+      "best_joined_x": 551.8125,
+      "passes": false
+    }
+  ],
+  "first_late_bound": 556.8125,
+  "relaxation": {
+    "initial_gap": 113.9375,
+    "states": 10607,
+    "reset_checks": 134388,
+    "limited": false
+  }
+}

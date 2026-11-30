@@ -59,3 +59,41 @@ Y48 or deeper without a prior ordinary transit around the east edge.
    World 8 entry by 7710, comparable 8-1 and full displayed axe for
    any useful candidate. Keep bulk evidence under
    `local/experiments/E381/`.
+
+## Result
+
+The original-start controls verify E310's Y32 support at X757.0625
+and E252's Y48 foothold at X759.375. The loaded stair rows verify
+X756 as the first west roof foot threshold and X766 as the inner
+side-probe threshold. In the absence of a prior landing, an airborne
+turn back east from the west lip cannot regain the running cap.
+
+| Return family | Profiles checked | Most deep-foot samples | Farthest granted Y48 foothold |
+| --- | ---: | ---: | ---: |
+| West hop, then turn east | 99 | 3 | X758.375 |
+| Ground west departure, then turn east | 768 | 4 | X758.625 |
+
+The ground departure gets an additional invalid-foot sample at
+force 96. It still has less eastward speed at the first contact
+because it starts falling with westward or zero raw speed. In both
+families the first foot contact resets speed and leaves the movement
+direction east. The first later inward correction must set it west
+with at least raw −1. Even with the favorable crawl allowance, the
+largest direct X is X758.75.
+
+A branch missing Y48 support on the west must be at X739.9375 or
+less on the first Y48 sample. Giving it the maximum air step up to
+the first possible deeper support reaches at most X750.4375. Each
+further missed stair leaves the branch farther west. The arithmetic
+checks 11,493 vertical updates and 11,553 geometry steps through
+these bands. It reaches neither X766 nor a Y48 support beyond
+the E376 origin. No continuation or controller movie qualifies.
+Renewed jumps after a different lower support remain outside this
+comparison.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+python3 -B experiments/E381-four-two-west-roof-lip-drop/west.py \
+  | diff -u experiments/E381-four-two-west-roof-lip-drop/evidence.json -
+```
