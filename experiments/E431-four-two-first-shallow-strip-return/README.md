@@ -101,3 +101,64 @@ actor displacement and size changes are separate cases.
    start in FCEUX. A real bridge pass earns the separate source
    pipe and World 8 timing comparison. Keep bulk experiments under
    ignored `local/experiments/E431/`.
+
+## Results
+
+The [compact receipt](evidence.json) completes 35,501 checks and
+authenticates both E130 controls. All 143 checked terrain cells
+agree at the four measured upper-route dates. In E130 the first
+fresh A occurs on 6922. The preceding 6921 update begins airborne,
+so its ordinary jump check occurs before Y176 support is installed.
+
+The favorable apex calculation gives integer Y117, Y130 and Y129
+as the smallest descending heights in the running, medium and slow
+classes through 17 fresh-jump moves. Those bounds exclude a
+shallow Y112–116 sample by 6938. The independent stock recurrence
+finds one candidate through 6939, a running 6922 jump with 12 A
+updates. Its 6939 foot probes at Y116 and snaps to the measured
+Y112 support. A normal first reset needs 22 further updates to
+regain raw +40. With no earlier camera hold, the 132-pixel gate
+requires at least seven updates between a first west reset and
+the last reset, or at least five after a first east reset. The
+latest first resets are 6953 west and 6955 east.
+
+| Exit after the first shallow landing | Best necessary bound |
+| --- | --- |
+| East run-off | X908.0625 on 6960, before the X909 support edge |
+| West run-off and return | First deep foot no earlier than 6945, X909.3125 at raw +40 on 6982 |
+| Fresh A | First Y117 probe on 6956 or later |
+| X800 neighbor head contact | First possible head on 6951, return at most X847.4375 on 6960 |
+| X800 neighbor horizontal reset | Earliest reset on 6948, X911.4375 on 6982 |
+
+A west ground departure can start on 6940, with the first fall
+update on 6941. Four falling updates gain at most four integer
+pixels, even with Y dummy 255. The fifth can reach the deep foot.
+While Y is still in the shallow band, entering the brick foot
+range restores Y112 support and restarts the departure timing.
+The first deep re-entry therefore begins from X851.9375 or west.
+One capped step reaches at most X854.4375, then the positive
+movement forces a west correction to at most X853.4375. The
+required seven intervening moves cost at least 10.5 pixels against
+cap running, and the last raw-zero restart costs another 26.125.
+The west return is **2.3125 pixels short** of the 6982 position
+gate. A side sample requires Y120 and opens even later.
+
+A fresh jump leaves its vertical fraction at zero and cannot reach
+Y117 in 16 moves even when combining the weakest stock rise with
+the strongest stock fall. A head at the neighboring strip needs
+X823.9375 or farther west. The first possible contact and the
+remaining cap cannot then reach even the western X851 side probe
+of the second strip by 6960. The neighboring strip's closer side
+still costs a raw-zero restart. Granting one-pixel moves on its
+first three updates and full cap after them leaves **3/16 pixel**
+to the 6982 position gate.
+
+No branch earns a changed controller comparison or emulator replay.
+The verified World 8 pipe stays on 7711. The result covers the
+ordinary dry shallow landing and return from the pinned E130
+floor. [Result rows](results.csv)
+
+```sh
+python3 -B experiments/E431-four-two-first-shallow-strip-return/bounds.py \
+  | diff -u experiments/E431-four-two-first-shallow-strip-return/evidence.json -
+```

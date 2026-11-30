@@ -1,0 +1,166 @@
+{
+  "checks": {
+    "apex": 374,
+    "exit_heights": 45,
+    "observations": 5,
+    "restart": 15616,
+    "scroll": 791,
+    "stock_profiles": 17955,
+    "terrain": 715
+  },
+  "controls": {
+    "checkpoints": {
+      "6920": {
+        "cache": 40,
+        "camera": 696,
+        "offset": 112,
+        "speed": 40,
+        "state": 1,
+        "timer": 0,
+        "x": 808.0625,
+        "y": 173,
+        "y_dummy": 24
+      },
+      "6921": {
+        "cache": 40,
+        "camera": 698,
+        "offset": 112,
+        "speed": 40,
+        "state": 0,
+        "timer": 0,
+        "x": 810.5625,
+        "y": 176,
+        "y_dummy": 24
+      },
+      "6939": {
+        "cache": 40,
+        "camera": 743,
+        "offset": 112,
+        "speed": 40,
+        "state": 0,
+        "timer": 0,
+        "x": 855.5625,
+        "y": 112,
+        "y_dummy": 0
+      },
+      "6960": {
+        "cache": 40,
+        "camera": 796,
+        "offset": 112,
+        "speed": 40,
+        "state": 1,
+        "timer": 0,
+        "x": 908.0625,
+        "y": 107,
+        "y_dummy": 0
+      },
+      "6982": {
+        "cache": 40,
+        "camera": 851,
+        "offset": 112,
+        "speed": 40,
+        "state": 1,
+        "timer": 0,
+        "x": 963.0625,
+        "y": 102,
+        "y_dummy": 112
+      }
+    },
+    "movies": {
+      "fast-descent": "fd9ade2042b3dfac28a0e0df5a33a52f935c3291e4c2d1887a8e5ec1e414df16",
+      "fast-far-floor": "f3f6c1d6afbf1dcf2f3d26a758bab75f4c371ccfb1ae241f8bd479731f1f3552"
+    },
+    "observed_first_a_updates": 12,
+    "observed_first_launch": 6922,
+    "source_sha256": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "stock_upper_bricks": [
+      864,
+      880,
+      896
+    ],
+    "terrain_cells": 143,
+    "traces": {
+      "E130/fceux-fast-descent-001": "1e00092895f93ca5ebcf482e10404e35dd59b833e454cfb2e135c32a7824b64f",
+      "E130/fceux-fast-far-floor-001": "8c23971f57d6e03dba30d17df48478927963a3b8090bf3f12cd4bff99d7a6f01"
+    }
+  },
+  "earliest_support": {
+    "optimistic_apex": {
+      "medium": {
+        "minimum_y": 130,
+        "updates": 17,
+        "vertical_displacement": -45.2265625
+      },
+      "running": {
+        "minimum_y": 117,
+        "updates": 17,
+        "vertical_displacement": -58.125
+      },
+      "slow": {
+        "minimum_y": 129,
+        "updates": 17,
+        "vertical_displacement": -46.3125
+      }
+    },
+    "stock_profiles": {
+      "cap_first_reaches_foot": 6938,
+      "earliest_shallow": 6939,
+      "hits": [
+        {
+          "a_updates": 12,
+          "class_name": "running",
+          "frame": 6939,
+          "launch": 6922,
+          "probe_y": 116
+        }
+      ]
+    }
+  },
+  "exits": {
+    "east_runoff": {
+      "absolute_x_on_6960": 908.0625,
+      "first_departure_x": 909.0
+    },
+    "fresh_a": {
+      "best_last_first_reset": 6955,
+      "earliest_launch": 6940,
+      "first_deep_frame": 6956,
+      "first_deep_moves": 17
+    },
+    "neighbor": {
+      "bridge_deficit": 0.1875,
+      "bridge_x_upper": 911.4375,
+      "earliest_head": 6951,
+      "earliest_reset": 6948,
+      "greatest_head_x": 823.9375,
+      "highest_return_x_on_6960": 847.4375,
+      "maximum_post_reset_x": 830.9375
+    },
+    "qualifying_projections": 0,
+    "west_runoff": {
+      "bridge_deficit": 2.3125,
+      "bridge_x_upper": 909.3125,
+      "first_deep_frame": 6945,
+      "first_side_height_frame": 6946,
+      "greatest_post_reset_x": 853.4375,
+      "greatest_pre_reset_x": 854.4375,
+      "latest_departure_x": 851.9375
+    }
+  },
+  "restart": {
+    "held_restart": 13.8125,
+    "last_first_reset": {
+      "east": 6955,
+      "west": 6953
+    },
+    "last_reset": 6960,
+    "minimum_gap": {
+      "east": 5,
+      "west": 7
+    },
+    "raw40_runway": 22,
+    "recovery_loss": 26.125,
+    "recovery_loss_ticks": 418
+  },
+  "total_checks": 35501
+}
