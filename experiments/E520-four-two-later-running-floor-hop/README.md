@@ -47,3 +47,40 @@ the fraction available at that critical probe.
 Keep both controller ports, simultaneous directions and original
 FM2 commands. Bulk observations belong under ignored
 `local/experiments/E520/`.
+
+## Results
+
+Both original-start floor prefixes match the restored controls.
+The opening compares 130 changed movies in 27,318 native
+advances. Twenty E512 variants and sixteen E516 variants reach
+the live dry shore at raw 40 and gap 123. The fastest E512
+variant ties X1109.0625 on 7055. Every tested E516 shore is at
+least 13/16 pixel farther west.
+
+The 6965 A4 jump after Left+B on 6964 clears the low brick
+with a 1/16-pixel lead and reaches X926.625/Y146 at cap on
+6982. It misses the lift. A5 first hits the X896 tile on
+6972 at X901.625/Y141. Six additional holds from that exact
+approach all hit the low brick and yield no capped dry shore.
+They use 7,759 further native advances.
+
+The [retained lift movie](candidates/late-hop.fm2) uses Left+B
+on 6965 and fresh A17 on 6966. It reaches X904.0625/Y140 on
+6973, one sixteenth east of the head threshold. It keeps raw
+40 and reaches a real lift support at **X974.0625/Y150 on
+7001**, with left facing, force 224, camera X851 and gap 123.
+It reaches the dry shore at the E512 cap position and camera
+gap. Original-start FCEUX matches all 101 native samples.
+The new lift phase establishes no earlier source entry or
+frame-rule gain.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+The comparison reads the ignored E512 `fceux-faster-shore`
+and E516 `fceux-held-sixteenth` archives.
+
+```sh
+set -o pipefail
+experiment=experiments/E520-four-two-later-running-floor-hop
+python3 -B "$experiment/later.py" | diff -u "$experiment/evidence.json" -
+```
