@@ -90,3 +90,43 @@ phase would be needed for a useful continuation.
    controller ports and original movie commands outside the
    defined controller 1 edits. Keep raw traces under
    `local/experiments/E409/`.
+
+## Result
+
+The 42 native Y144 rows reduce to 31 distinct full movement
+states. They share the same loaded terrain and plant phase.
+The pinned neutral and running controls and the native early
+skid match 56 movement and box updates. The skid loses Mario
+on 7089 at X1162.1875/Y144, still inside the plant's horizontal
+box.
+
+The delayed pulse keeps increasing raw speed. On 7076 the
+first Left+Right+B update reaches raw 12 with force 4, facing
+3 and moving right. On 7087 it reaches raw 24 at X1170.375.
+Switching back to Right+B gives these first east clearances.
+
+| Comparison | First clearance | X | Raw speed | Camera | Integer separation |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Pinned E130 uninterrupted Right+B | 7089 | 1172.3125 | 23 | 1047 | 125 |
+| Delayed pulse in the model | 7088 | 1171.9375 | 25 | 1046 | 125 |
+
+The modeled one-update clearance gain holds no extra camera
+separation. Its favorable forward-only bound reaches
+X1328.875 on 7152, **7.75 pixels short** of the pace target.
+
+The independent grounded comparison finishes **1,450,400**
+exact movement checks. The largest layer has 10,124 states.
+All 31 origins lose the joint position and camera projection
+by 7075. The run records 951,628 joint rejections, no
+unsupported terrain, actor exclusions or incomplete layers.
+The favorable arithmetic uses 48,098 cache states and
+1,459,286 reset checks with no limit or fallback. None of the
+checked below-plant starts earns a carry or a changed gameplay
+replay. The source and playable timing remain unchanged.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+python3 -B experiments/E409-four-two-near-pipe-ground-restart/restart_pipe.py search \
+  | diff -u experiments/E409-four-two-near-pipe-ground-restart/evidence.json -
+```
