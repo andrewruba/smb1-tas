@@ -67,3 +67,13 @@ own twelve-million-move allowance. Try the arcs whose apex is closest
 to Y37 first, then the other arcs. Keep the same position, depth,
 model layer and gameplay limits. Report any incomplete coverage
 separately by class.
+
+## Finish the remaining long arcs
+
+The per-class pass covers all 32 standing profiles, 21 of 32 running
+profiles and 24 of 32 walking profiles. It finds no inner side
+sample. Give each incomplete class one additional twelve-million-
+move tranche, starting at its first unfinished hold and keeping the
+other search and replay limits. No standing profile needs another
+comparison. This finishes the continuous lower-stair jump family if
+all remaining holds fit the two tranches.
