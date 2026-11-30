@@ -135,3 +135,25 @@ samples and 20,000 terrain-probe checks. If a continuous hold
 survives the scalar check, record that profile as incomplete before
 defining any further search. This continuation runs no controller
 movies and does not repeat the first screen.
+
+## Final result
+
+The [four-profile receipt](evidence-final-four.json) checks 209
+vertical samples and 1,335 terrain probes. All 91 cells also match
+the E130 root. The last ascending side probe can occur on 6946.
+The four earliest later refreshes are on 6963, 6964, 6965 and 6966.
+Even with independent horizontal positions at each probe, the
+17–20 update gaps outlast the 15 held updates. A new reset on the
+earliest of those frames would have 19 updates to recover and can
+reach at most raw 34 at the 6982 running gate.
+
+All 693 distinct profiles in the planned continuous-hold family
+are accounted for. The strongest projected hold remains 1/8 pixel
+short. No controller histories qualified for replay. Changed
+vertical arcs, earlier setups and later separate holds in the first
+689 profiles remain outside the result. [Result row](results.csv)
+
+```sh
+python3 -B experiments/E382-four-two-second-strip-restart/final_four.py \
+  | diff -u experiments/E382-four-two-second-strip-restart/evidence-final-four.json -
+```
