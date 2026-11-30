@@ -183,3 +183,31 @@ checks, 150,000 states per layer and 120 seconds for the remaining
 ground and descent comparison. Any direct qualifier requires a real
 controller path, actual warp activation and the same pinned timing
 checks as the earlier tranches. Keep the third output separate.
+
+## Remaining second-launch result
+
+The reconstruction matches the tightened receipt's completed first
+launches, per-date state counts and 18,414,171 movement checks. Its
+full reland table now has a retained digest. The 135 earlier completed
+second-jump cells match unique launch, hold and gate identifiers,
+leaving exactly 153 cells on second launch dates 7572–7592.
+
+All 153 finish in 13,716,518 movement checks, plus 8,168 for the
+earlier E356 ground controls. There are 28,047 new downward states
+with exact motion and a granted X. None returns to the mouth by
+7710. Together with the tightened result, all 288 relaxed direct
+second-jump cells are now covered. The earlier running hops also
+produce zero ordinary release matches in both retained fall profiles.
+
+No movie earns a timing replay. The comparison covers normal roof
+relands from first launches 7547–7584, followed by an ordinary run-off
+or a direct second jump. The best verified World 8 latch remains 7711.
+
+[Remaining second-launch evidence](remaining-evidence.json)
+
+```sh
+python3 -B experiments/E374-four-two-earlier-first-hop-relands/early.py remaining \
+  > local/experiments/E374/remaining.json
+python3 -B experiments/E374-four-two-earlier-first-hop-relands/early.py remaining-report \
+  | diff -u experiments/E374-four-two-earlier-first-hop-relands/remaining-evidence.json -
+```

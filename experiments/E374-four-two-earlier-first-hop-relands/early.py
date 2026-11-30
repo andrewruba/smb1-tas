@@ -3,6 +3,7 @@
 
 import argparse
 from collections import Counter, defaultdict
+from hashlib import sha256
 import importlib.util
 import json
 from pathlib import Path
@@ -112,6 +113,7 @@ def upper_first(early, last, allowed_loss, budget, maxima, dates_done, required=
         dates_done.append(launch)
         if launch % 5 == 0 or launch == END_LAUNCH:
             print(f"First launch {launch}: {budget.advances:,} checks", file=sys.stderr, flush=True)
+    return ground_by_launch
 
 
 def before_first(early, date, ground, budget, allowed_loss, required):
@@ -356,8 +358,9 @@ def bounded_gate_maxima(ground, ages, low, high, budget, needed):
     return at
 
 
-def direct(early, maxima, wider, baseline, covered, tiles, need=None, air_needed=None):
-    budget = Budget(15_000_000, 150_000, 90)
+def direct(early, maxima, wider, baseline, covered, tiles, need=None, air_needed=None, earlier_spent=None):
+    earlier_only = earlier_spent is not None
+    budget = Budget(30_000_000 - earlier_spent, 150_000, 120) if earlier_only else Budget(15_000_000, 150_000, 90)
     final = max(date for date, *_ in wider) - 1
     all_dates = {date: baseline.get(date, {}) for date in range(FIRST, final + 1)}
     seeds = defaultdict(dict)
@@ -371,6 +374,7 @@ def direct(early, maxima, wider, baseline, covered, tiles, need=None, air_needed
     failed = None
     launch = gate = None
     changes = {}
+    wholly_covered = 0
     broadened = []
     if need is not None:
         for key, groups in wider.items():
@@ -384,7 +388,7 @@ def direct(early, maxima, wider, baseline, covered, tiles, need=None, air_needed
         if need is None:
             changes = second.add_relands(seeds, all_dates, budget)
         else:
-            subtract = {date: {} for date in all_dates} if broadened else all_dates
+            subtract = {date: {} for date in all_dates} if broadened or earlier_only else all_dates
             changes = bounded_add_relands(seeds, subtract, need, budget)
         for (launch, low, high), groups in sorted(wider.items(), reverse=True):
             stage = changes[launch - 1]
@@ -393,6 +397,13 @@ def direct(early, maxima, wider, baseline, covered, tiles, need=None, air_needed
                 continue
             ages = {age for age, _ in groups}
             equivalent = covered.get((launch, low, high), {})
+            start_overlap = earlier_only and all(key in equivalent and set(row[3]) <= set(equivalent[key][3])
+                                                for key, row in groups.items())
+            if start_overlap:
+                original = all_dates[launch - 1]
+                stage = {motion: x for motion, x in stage.items() if x > original.get(motion, 0)}
+                if not stage:
+                    wholly_covered += len(groups)
             if need is None:
                 delta = jump.exact_gate_maxima(stage, ages, low, high, budget)
                 known = jump.exact_gate_maxima(all_dates[launch - 1], ages, low, high, budget) if equivalent else {}
@@ -422,10 +433,12 @@ def direct(early, maxima, wider, baseline, covered, tiles, need=None, air_needed
                    interrupted=failed, **budget.receipt())
     if need is not None:
         outcome["broadened_postlock_cells"] = broadened
+    if earlier_only:
+        outcome["covered_before_launch"] = wholly_covered
     return outcome
 
 
-def screen(tight=False):
+def model(tight=False):
     stock, tiles, controls = prelock.controls()
     early, source = first.support()
     absolute, window = second.absolute_window(stock)
@@ -443,12 +456,13 @@ def screen(tight=False):
     budget = Budget(30_000_000, 150_000, 120)
     baseline = covered = stock_history = None
     dates = []
+    before_launch = None
     needed = direct_needed = air_needed = checked = None
     try:
         baseline, covered, stock_history = covered_second(stock, tiles, latest - 1, budget)
         if tight:
             needed, direct_needed, air_needed, checked = requirements(targets, relaxed["advances"] + stock_history["relaxed_checks"])
-        upper_first(early, max(7630, latest - 1), allowed_loss, budget, maxima, dates, needed)
+        before_launch = upper_first(early, max(7630, latest - 1), allowed_loss, budget, maxima, dates, needed)
         stopped = None
     except prelock.direct.LimitReached as error:
         stopped = dict(stage=budget.stage, reason=str(error))
@@ -459,11 +473,80 @@ def screen(tight=False):
                   maximum_reland_states={phase: {f: len(rows) for f, rows in sorted(years.items())} for phase, years in maxima.items()})
     if tight:
         result["necessary_gates"] = checked
+    return result, (stock, early, tiles, maxima, targets, baseline, covered, direct_needed, air_needed, before_launch, needed)
+
+
+def screen(tight=False):
+    result, context = model(tight)
+    _, early, tiles, maxima, targets, baseline, covered, direct_needed, air_needed, _, _ = context
     if maxima[0] or maxima[248]:
         result["ordinary"] = ordinary(early, maxima, tiles)
         if baseline is not None:
             result["second"] = direct(early, maxima, targets, baseline, covered, tiles, direct_needed, air_needed)
     return result
+
+
+def earlier_controls(stock, early, tiles, needed, before_launch):
+    arch = ROOT / "experiments/E356-four-two-prelock-jump-composition/evidence.json"
+    direct_check = json.loads(arch.read_text())["direct"]
+    for report in direct_check.values():
+        assert report["relaxed"]["qualifying_cohorts"] == report["exact"]["complete"]
+        assert report["exact"]["interrupted"] is None and report["exact"]["qualifying_cohorts"] == 0
+    old_start = jump.FIRST_GATE - max(jump.arc(kind, 35)[0] for kind in jump.CLASSES) + 1
+    earlier, a = prelock.relaxed(early, FIRST, range(old_start, prelock.FIRST + 1), tiles)
+    later, b = prelock.relaxed(stock, prelock.FIRST, range(prelock.FIRST + 1, prelock.LOCK + 1), tiles)
+    assert a["qualifying_cohorts"] == direct_check["E310"]["exact"]["complete"]
+    assert b["qualifying_cohorts"] == direct_check["E197"]["exact"]["complete"]
+    baseline = {date - 1: row for date, row in before_launch.items()}
+    baseline[prelock.FIRST] = {stock.motion: stock.x}
+    budget = Budget(30_000_000, 150_000, 120)
+    for date in range(prelock.FIRST + 1, 7592):
+        baseline[date] = before_first(early, date, baseline[date - 1], budget, 0, needed)
+    return baseline, earlier | later, dict(relaxed_advances=a["advances"] + b["advances"],
+                                           ground_advances=budget.advances, E356_evidence_sha256=roof.digest(arch))
+
+
+def remaining():
+    result, context = model(True)
+    stock, early, tiles, maxima, targets, _, _, _, _, before_launch, needed = context
+    retained_path = OUT / "tight.json"
+    retained = json.loads(retained_path.read_text())
+    checked_fields = ("first_launches_completed", "first_interruption", "first_movement", "maximum_reland_states",
+                      "necessary_gates", "latest_second_launch", "last_downward")
+    for key in checked_fields:
+        assert json.loads(json.dumps(result[key])) == retained[key], key
+    assert result["first_interruption"] is None
+    digest = sha256()
+    for phase, rows in sorted(maxima.items()):
+        for date, maximum in sorted(rows.items()):
+            for motion, x in sorted(maximum.items()):
+                digest.update(repr((phase, date, motion, x)).encode())
+    completed = Counter((row["launch"], row["hold"], row["gate"]) for row in retained["second"]["reports"])
+    original = Counter((launch, hold, launch + age - 1)
+                       for (launch, _, _), groups in targets.items()
+                       for (age, _), (hold, _, _, _) in groups.items())
+    assert all(original[key] == count == 1 for key, count in completed.items())
+    pending = {}
+    for launch_key, groups in targets.items():
+        launch = launch_key[0]
+        if launch > 7592:
+            continue
+        outstanding = {key: row for key, row in groups.items() if (launch, row[0], launch + key[0] - 1) not in completed}
+        if outstanding:
+            pending[launch_key] = outstanding
+    count = sum(map(len, pending.values()))
+    assert count == result["earlier_relaxed"]["qualifying_cohorts"] - sum(completed.values()) == 153
+    relaxed_count = (result["necessary_gates"]["advances"] + result["earlier_relaxed"]["advances"]
+                     + result["compared_prior"]["relaxed_checks"])
+    _, direct_needed, air_needed, refined = requirements(pending, max(0, relaxed_count - 4_000_000))
+    baseline, covered, controls = earlier_controls(stock, early, tiles, needed, before_launch)
+    assert relaxed_count + refined["advances"] + controls["relaxed_advances"] <= 12_000_000
+    final = direct(early, maxima, pending, baseline, covered, tiles, direct_needed, air_needed,
+                   earlier_spent=controls["ground_advances"])
+    return dict(first_reland_sha256=digest.hexdigest(), retained_tight_sha256=roof.digest(retained_path),
+                reconstructed_fields=list(checked_fields), reconstructed_first_advances=result["first_movement"]["advances"],
+                extra_relaxed_and_backward=refined["advances"] + controls["relaxed_advances"],
+                earlier_controls=controls, necessary_pending_count=count, second=final)
 
 
 def report(path):
@@ -484,12 +567,28 @@ def report(path):
     return dict(screen_sha256=roof.digest(path), **compact)
 
 
+def remaining_report():
+    path = OUT / "remaining.json"
+    full = json.loads(path.read_text())
+    assert roof.digest(OUT / "tight.json") == full["retained_tight_sha256"]
+    descents = full.pop("second")
+    rows = descents.pop("reports")
+    successes = [row for row in rows if row.get("best") and row["best"][0] <= jump.MOUTH]
+    descents.update(completed_cohorts=len(rows), new_gates=sum(row["admitted"] for row in rows),
+                    distinct_launch_dates=sorted({row["launch"] for row in rows}), qualifying=successes)
+    return dict(screen_sha256=roof.digest(path), **full, second=descents)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("stage", choices=("screen", "report", "tight", "tight-report"))
+    parser.add_argument("stage", choices=("screen", "report", "tight", "tight-report", "remaining", "remaining-report"))
     stage = parser.parse_args().stage
     if stage in ("screen", "tight"):
         result = screen(stage == "tight")
+    elif stage == "remaining":
+        result = remaining()
+    elif stage == "remaining-report":
+        result = remaining_report()
     else:
         result = report(OUT / ("tight.json" if stage == "tight-report" else "screen.json"))
     print(json.dumps(result, indent=2))
