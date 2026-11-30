@@ -50,3 +50,22 @@ stop and B alone through the upper contacts, then Right+B with the
 E220 bridge. Cap this arm at 640 histories and 80,000 native advances.
 Pin any actual new leading hold in original-start FCEUX. Store full
 trial output under ignored `local/experiments/E341/`.
+
+## Complete the ascending-side pass
+
+The five-million-update screen stopped before completing the
+ascending roots. The descending-only pass is small because a
+first descending side probe is possible only at integer X787.
+It ejects Mario to X786 or less and resets raw speed. When at
+most eight deep-foot updates remain, a generous two raw units
+per update cannot skip the repeated X787 side stop to reach the
+first deep foot at X788.
+
+Retain that bound and compare the ascending roots with one
+additive budget of up to 60 million model advances. Share
+identical remaining vertical samples and first-stop positions
+across dates, measuring bridge pace on their original dates.
+At identical X, raw speed, moving direction and prior inward
+contact, keep the latest timer reset in this optimistic screen.
+End coverage explicitly at the advance cap if reached. Candidate
+admission and gameplay limits stay as defined above.
