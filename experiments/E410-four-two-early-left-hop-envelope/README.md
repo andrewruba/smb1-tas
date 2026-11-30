@@ -54,3 +54,32 @@ prepare a left-facing jump on the same cap line.
    any qualifying movie from the original start in pinned FCEUX
    through the calibrated displayed axe. Keep bulk evidence under
    ignored `local/experiments/E410/`.
+
+## Result
+
+The pinned E405 and E406 routes reproduce all 44 movement
+updates from the E402 support through their first Y32 relands.
+The E410 reland bounds include both measured position and motion
+states at full pace. The backward position and raw-speed screen
+uses 39,558 relaxed checks.
+
+All 38 first-launch dates finish in 5,853,607 movement checks.
+The reland comparison retains 38,593 motion and date combinations
+with the zero signature and 36,809 with the 248 signature. Each
+combination retains its greatest supported X. The continuation
+grants all allowed positions at or west of that X, and omits the
+exact overlaps with the completed east-facing E371 and earlier
+fraction-zero E364 controls.
+
+The exact ordinary comparison completes both release dates in
+3,753,579 phase operations. The zero signature matches none of
+the 56 targets on 7630. The 248 signature matches none of the
+416 targets on 7630 or the 528 on 7631. No projection qualified
+for a changed pipe replay. The verified World 8 entry stays 7711.
+
+[Evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+python3 -B experiments/E410-four-two-early-left-hop-envelope/left_hops.py \
+  | diff -u experiments/E410-four-two-early-left-hop-envelope/evidence.json -
+```

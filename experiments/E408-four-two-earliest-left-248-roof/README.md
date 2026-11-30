@@ -74,3 +74,37 @@ the earliest Y32 support without an intervening ground input.
 This comparison fixes the earliest full-pace left-facing Y32
 support in the 248 signature. Other coordinates, a fresh roof
 jump and any prior roof departure remain separate.
+
+## Pinned arrival
+
+The four air coasts give force 212 on 7520 at X692.0625/Y96
+and raw speed 40. Left+B on 7521 preserves that speed and
+sets force 4 and leftward facing. Both inherited jumps then
+keep Mario facing left and moving right. He reaches the
+roof at X757.0625/Y32 on 7546 with force 140, raw and cached
+speed 40, zero running timer and stored vertical fraction 136.
+Every X sample stays at the inherited full-speed pace. The
+63 original-start FCEUX samples match native byte for byte.
+
+## Force and release result
+
+The 129 checked pre-turn Right/coast rows can prepare all 64
+four-aligned forces on 7520. Twelve values from 208 through
+252 allow the full-speed 7521 turn. The 25 cap-preserving
+updates spanning both stair jumps then fill every roof force
+from 0 through 252 in steps of four. The model checks 17,856
+prefix updates and keeps a controller preparation for each
+residue, with the exact source movie and turn row recorded.
+
+The exact ground comparison completes 40,194,133 represented
+moves and reaches a peak of 146,919 states. None of the 64
+controller-backed roots reaches any of E345's 944 releases
+on 7630 and 7631. The earlier left-facing setup is confirmed,
+and the verified World 8 latch stays 7711.
+
+[Pinned movie](candidates/earliest-left-248.fm2) · [Evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+python3 -B experiments/E408-four-two-earliest-left-248-roof/early_248.py compare \
+  | diff -u experiments/E408-four-two-earliest-left-248-roof/evidence.json -
+```
