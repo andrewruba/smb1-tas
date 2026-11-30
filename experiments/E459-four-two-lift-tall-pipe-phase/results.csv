@@ -1,0 +1,4 @@
+attempt_id,recorded_at,baseline_record,candidate_path,search_commit,parameters,local_frames_saved,next_section_frames_saved,full_run_frames_saved,finish_event,verification,notes
+direct-lift-transfer,2026-11-30,R000,,c6ad4ce,Release A on 6975 in E455,,,,tall-pipe collision on 7109,pinned FCEUX from power-on,"Force +28 at unchanged 7099 X. The inherited brake crosses X1235 by 1/16 pixel and Mario stops."
+late-pair-top,2026-11-30,R000,candidates/lift-tall-pipe-phase.fm2,c6ad4ce,"Earlier lift, E455 clearance retuned, A13 and two late Left+Right+B rows",1,,,last camera-safe source-top position,pinned FCEUX from power-on,"Matches X1347.9375 at camera X1216 on 7155, one frame earlier than E450."
+immediate-down,2026-11-30,R000,,c6ad4ce,Down on 7156 from the late brake pair,,,,bonus room arrival,pinned FCEUX from power-on,"Saved scroll +2. The destination changes to 66/8 on 7157, the bonus room loads on 7230 and control begins on 7247."
