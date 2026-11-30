@@ -62,3 +62,14 @@ measurement from power-on before a record claim. Any exported
 movie keeps commands and controller 2 unchanged, including
 simultaneous directions. Store raw observations under
 `local/experiments/E376/`.
+
+## Complete the westward tails
+
+The 64-update pass reached the cap in 11 of 96 profiles. All
+remaining airborne poses were at Y77–94 and west of X727.1875
+with downward speed four. The best observed Y48 reland tied
+the pinned launch at X759.375. Continue only those incomplete
+profiles from update 65 to the first support, Y207, or update
+100, whichever comes first. No new launch positions or input
+relaxations are introduced. A tail that reaches the model's
+first inner side sample still qualifies for the native check.
