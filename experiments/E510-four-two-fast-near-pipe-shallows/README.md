@@ -42,3 +42,55 @@ a real camera hold.
    followed by the calibrated displayed axe. Preserve commands,
    controller 2 and opposing directions. Keep bulk data under
    ignored `local/experiments/E510/`.
+
+### Check the two measured early pipe shapes
+
+The first grid turns up actual Y128 support on 7053 at cap,
+and a different rising 7053 side stop whose held approach
+reaches X1149.9375/gap 121 on 7068. The unmodified short
+follow-ups either hit the plant or lose the tall-pipe
+crossing. Compare the two earliest shallow supports with
+long fresh jumps on 7054 or 7055, using each even A hold
+from 26 to 40. Require actual footing before takeoff.
+On the rising-side-stop approach keep its 7044 Left+B and
+7045 jump, with odd A lengths 17–29. Compare ordinary Right
+and B-only steering while A stays held on the blocked 7054
+update. Observe whether the neutral row preserves cached
+speed for the first unblocked update. Allow 53 histories and
+13,000 native moves through 7132. Pin one actual lead that
+survives the near pipe, or the strongest materially changed
+shallow or held pose if the pace and camera conditions split.
+
+## Results
+
+All 292 edited histories use 37,652 native moves. The E136
+control uses 82 cap steps and one 39/16-pixel step from 7038
+through 7121. The first grid finds 127 first stops, 52 shallow
+supports and 15 interior supports. A6 on 7039 first stands
+at X1140.5625/Y128 at cap on 7053, 16 updates before E136's
+retained near-pipe support. It needs a new input to clear the
+Piranha. Long fresh A on 7054 clears the first plant by 7066
+at cap. That arm supplies a new early tall top for E514.
+
+The separate rising side stop on 7053 holds camera X1028.
+B-only steering on 7054 while A remains held preserves
+cached speed 40 across the blocked update. In the pinned
+A29 continuation it gains **4/16 pixel** over the matched
+Right+B comparison at 7110. It leaves the first pipe's
+camera hold at gap 122 and reaches **X1229/Y176/raw 40** on
+7110. That is 13.3125 pixels ahead of E130's fast interior
+exit, with three fewer camera pixels. This particular tape
+then stops at the tall pipe. None of the new continuations
+combines cap and a useful camera gap through 7132.
+
+Original-start FCEUX matches all 95 samples for the
+[held-camera approach](candidates/short-near-pipe.fm2).
+No actual earlier 47/0 source entry was found.
+
+[Compact evidence](evidence.json)
+
+```sh
+set -o pipefail
+python3 -B experiments/E510-four-two-fast-near-pipe-shallows/shallows.py \
+  | diff -u experiments/E510-four-two-fast-near-pipe-shallows/evidence.json -
+```
