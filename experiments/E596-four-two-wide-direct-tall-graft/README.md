@@ -74,3 +74,101 @@ and scroll actually happen.
 Preserve both controller ports, movie commands and
 simultaneous directions. Bulk output stays under ignored
 `local/experiments/E596/`.
+
+### Match the archived brakes from the new physical floor
+
+The earliest direct tall floor gives a clean 7151 source
+contact at X1333.0. On the 7115 A8 rehop the ordinary
+forward version has force 192. Releasing Right on three
+airborne cap updates adds 84 modulo 256 and can match
+E289's measured force 20 without changing X or height.
+The existing final Left/Right variant has force 248. Two
+such earlier coasts may make the final Left spend one
+sixteenth and match E435's measured floor. Use the last
+two or three rows ending on 7140, preserving A and B.
+Allow exactly these two native tapes and 7,700 advances
+through 7156. Test the same archived brake allowance
+from any actual match. One additional full original-start
+replay may include the earlier footing and intended room
+if a matched brake carries the new route through 7236.
+
+### Combine the wide source with the direct catwalk
+
+If the original-start source replay reaches normal room
+control on 7236, copy only E598's verified controller 1
+rows on 7237–7714 into that source movie. Preserve the
+recipient's commands, controller 2 and every other row.
+Use one original-start FCEUX replay through 7940. Require
+an unchanged source and 7236 entry, then compare E598's
+direct catwalk landing, the 7596 warp lock, 7711 World 8
+latch and 7933 playable 8-1. Keep one combined movie and
+one compact receipt if the composition reproduces.
+
+## Earlier wide approach
+
+Thirty lift tapes produce six capped, vine-bearing
+shores. A10 on **7010** reaches the first dry Y176 support
+on **7053 at X1088**, one update earlier at the same X
+line and camera gap. The selected near A9 on 7054 and
+direct A28 on 7076 bypass the Y112 ledge. Five of the
+28 direct jumps reach the tall top on **7113**, the
+first possible wide footing. The two leading tall
+histories give 20 clear source feet, all on 7151.
+Launching on 7114 sends those arcs below the shallow
+source row. Waiting to rehop on 7115 retains its support.
+
+On the A8 rehop, Right releases on 7138–7140 match
+E289's X1333.0 and force 20 on 7151 at raw 40. The two
+earlier releases with the last Left and Right inputs
+instead produce X1332.9375 and force 48. Their raw 40
+differs from the E435 donor's raw 39, so only the E289
+and E557 archived brakes are exact matches.
+
+The [retained source movie](candidates/wide-direct-source.fm2)
+uses the E557 brake. Original-start FCEUX matches all
+237 native observations through 7240 and confirms dry
+shore on 7053 and tall support at **X1238/Y64 on 7113**.
+It enters the intended 47/0 source at X1348.9375 and
+camera X1215 on **7161**, with zero saved scroll, and
+the intended room starts on **7236**. The bounded
+native batches compare 128 changed tapes in 57,880
+advances with restored controls.
+
+## One-pixel descent check
+
+The archived E288 latch begins with camera X1215 and
+one saved scroll pixel. The camera reaches X1217 two
+descent updates later. The next update writes 66/8.
+Keeping the camera at X1216 or earlier through the 48
+descent calls permits one moving update and requires
+47 suppressed updates. The ordinary side timer is at
+most 16 before decrement, so it holds at most 15 of
+those calls. The measured controls have no master timer
+or scroll lock. The new physical approach supplies no
+longer hold, so it does not qualify for another positive-
+scroll 7160 attempt.
+
+## Combined catwalk replay
+
+The [combined movie](candidates/wide-direct-catwalk.fm2)
+matches E598 controller 1 on 7237–7714, with 340 rows
+changed. It preserves all 233 verified source samples
+through 7236 byte for byte. The donor and combined
+movement fields agree on all 705 observations from
+room control through 7940. The full RAM histories differ
+between the donor and combined movie. Original-start
+FCEUX verifies the direct catwalk on **7431**, warp lock
+on **7596**, World 8 latch on **7711**, and playable 8-1
+on **7933**. The two setup improvements coexist and the
+frame rule remains unsaved.
+
+[Source evidence](evidence.json) · [Native results](results.csv) ·
+[Combined replay receipt](integration.json)
+
+```sh
+set -o pipefail
+experiment=experiments/E596-four-two-wide-direct-tall-graft
+python3 -B "$experiment/wide_tall.py" | diff -u "$experiment/evidence.json" -
+python3 -B "$experiment/wide_tall.py" --csv | diff -u "$experiment/results.csv" -
+python3 -B "$experiment/combine.py" | diff -u "$experiment/integration.json" -
+```

@@ -1,0 +1,996 @@
+{
+  "controls": {
+    "terrain_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "e518_trace_sha256": "29bbc0439dbcb80b4608ca1351a88520835d00a570d9e3b60955827bcb7c77c5",
+    "e564_trace_sha256": "adb3e14be59b10bd005f92e0b8828f5db561ba72c5c68f8af8585105b2d7804b",
+    "second_pipe": {
+      "frame": 7380,
+      "x": 342.0625,
+      "y": 48,
+      "motion": [
+        40,
+        208,
+        40,
+        1,
+        1,
+        true,
+        0
+      ],
+      "state": 0,
+      "fraction": 192,
+      "previous_a": false
+    },
+    "cap_x_before_catwalk": 467.0625,
+    "missing_sixteenths_on_7430": 15,
+    "references": {
+      "E518": {
+        "warp_room_lock": 7596,
+        "world_eight": 7711,
+        "playable_8_1": 7933,
+        "checkpoint_7710": {
+          "frame": 7710,
+          "x": 815.1875,
+          "y": 125,
+          "camera": 770,
+          "separation": 45,
+          "speed": -40,
+          "y_speed": 4,
+          "force": 228,
+          "facing": 2,
+          "moving": 2,
+          "state": 1,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": -2,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ]
+        },
+        "right_pipe": {
+          "frame": 7659,
+          "x": 937.75,
+          "y": 128,
+          "camera": 770,
+          "separation": 167,
+          "speed": -24,
+          "y_speed": 0,
+          "force": 0,
+          "facing": 3,
+          "moving": 2,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": -2,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "E564": {
+        "warp_room_lock": 7596,
+        "world_eight": 7711,
+        "playable_8_1": 7933,
+        "checkpoint_7710": {
+          "frame": 7710,
+          "x": 815.1875,
+          "y": 125,
+          "camera": 770,
+          "separation": 45,
+          "speed": -40,
+          "y_speed": 4,
+          "force": 244,
+          "facing": 2,
+          "moving": 2,
+          "state": 1,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": -2,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ]
+        },
+        "right_pipe": {
+          "frame": 7659,
+          "x": 937.75,
+          "y": 128,
+          "camera": 770,
+          "separation": 167,
+          "speed": -24,
+          "y_speed": 0,
+          "force": 16,
+          "facing": 3,
+          "moving": 2,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": -2,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  },
+  "screen": {
+    "checks": 19125,
+    "schedules": 225,
+    "screen": {
+      "first_Y128": 9,
+      "first_Y176": 28,
+      "no_contact": 6,
+      "catwalk_cap": 182
+    },
+    "different_catwalk_phases": 165,
+    "cap_direct_support_dates": {
+      "7431": 8,
+      "7432": 7,
+      "7433": 8,
+      "7434": 8,
+      "7435": 8,
+      "7436": 8,
+      "7438": 9,
+      "7439": 9,
+      "7440": 9,
+      "7441": 9,
+      "7442": 9,
+      "7443": 9,
+      "7444": 9,
+      "7445": 10,
+      "7446": 11,
+      "7437": 8,
+      "7447": 9,
+      "7448": 8,
+      "7449": 7,
+      "7450": 6,
+      "7451": 5,
+      "7452": 4,
+      "7453": 3,
+      "7454": 1
+    },
+    "selected": {
+      "j7394-a16": {
+        "frame": 7431,
+        "x": 469.5625,
+        "y": 32,
+        "motion": [
+          40,
+          60,
+          40,
+          1,
+          1,
+          true,
+          0
+        ],
+        "state": 0,
+        "fraction": 32,
+        "previous_a": false
+      },
+      "j7396-a14": {
+        "frame": 7431,
+        "x": 469.5625,
+        "y": 32,
+        "motion": [
+          40,
+          60,
+          40,
+          1,
+          1,
+          true,
+          0
+        ],
+        "state": 0,
+        "fraction": 136,
+        "previous_a": false
+      }
+    }
+  },
+  "friction_matching": {
+    "checks": 17932,
+    "target": {
+      "frame": 7465,
+      "x": 554.5625,
+      "y": 32,
+      "motion": [
+        40,
+        104,
+        40,
+        1,
+        1,
+        true,
+        10
+      ],
+      "state": 0,
+      "fraction": 160,
+      "previous_a": false
+    },
+    "results": {
+      "j7394-a16": {
+        "states": 76,
+        "edits": [
+          7381,
+          7383,
+          7385
+        ],
+        "matched": true,
+        "original": {
+          "frame": 7465,
+          "x": 554.5625,
+          "y": 32,
+          "motion": [
+            40,
+            132,
+            40,
+            1,
+            1,
+            true,
+            10
+          ],
+          "state": 0,
+          "fraction": 32,
+          "previous_a": false
+        }
+      },
+      "j7396-a14": {
+        "states": 76,
+        "edits": [
+          7381,
+          7383,
+          7385
+        ],
+        "matched": true,
+        "original": {
+          "frame": 7465,
+          "x": 554.5625,
+          "y": 32,
+          "motion": [
+            40,
+            132,
+            40,
+            1,
+            1,
+            true,
+            10
+          ],
+          "state": 0,
+          "fraction": 136,
+          "previous_a": false
+        }
+      }
+    }
+  },
+  "physical": {
+    "native_advances": 10740,
+    "native_trace_sha256": "d863961804fbb4ba74fbce1a89ce15fba3fd3f9d42962eb8f107eefdab8abfe0",
+    "tapes": {
+      "j7394-a16": {
+        "warp_room_lock": 7596,
+        "world_eight": 7711,
+        "playable_8_1": 7933,
+        "checkpoint_7710": {
+          "frame": 7710,
+          "x": 815.1875,
+          "y": 125,
+          "camera": 770,
+          "separation": 45,
+          "speed": -40,
+          "y_speed": 4,
+          "force": 244,
+          "facing": 2,
+          "moving": 2,
+          "state": 1,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": -2,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ]
+        },
+        "right_pipe": {
+          "frame": 7659,
+          "x": 937.75,
+          "y": 128,
+          "camera": 770,
+          "separation": 167,
+          "speed": -24,
+          "y_speed": 0,
+          "force": 16,
+          "facing": 3,
+          "moving": 2,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": -2,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ]
+        },
+        "catwalk": {
+          "frame": 7431,
+          "x": 469.5625,
+          "y": 32,
+          "motion": [
+            40,
+            32,
+            40,
+            1,
+            1,
+            true,
+            0
+          ],
+          "state": 0,
+          "fraction": 32,
+          "previous_a": false
+        },
+        "low_pipe_checkpoint": {
+          "frame": 7410,
+          "x": 417.0625,
+          "y": -16,
+          "motion": [
+            40,
+            108,
+            40,
+            1,
+            1,
+            true,
+            0
+          ],
+          "state": 1,
+          "fraction": 64,
+          "previous_a": false
+        },
+        "phase": {
+          "frame": 7465,
+          "x": 554.5625,
+          "y": 32,
+          "motion": [
+            40,
+            104,
+            40,
+            1,
+            1,
+            true,
+            10
+          ],
+          "state": 0,
+          "fraction": 32,
+          "previous_a": false
+        }
+      },
+      "j7394-a16-raw": {
+        "warp_room_lock": 7596,
+        "world_eight": null,
+        "playable_8_1": null,
+        "checkpoint_7710": {
+          "frame": 7710,
+          "x": 894.5625,
+          "y": 176,
+          "camera": 770,
+          "separation": 124,
+          "speed": 0,
+          "y_speed": 0,
+          "force": 188,
+          "facing": 1,
+          "moving": 2,
+          "state": 0,
+          "engine": 8,
+          "timer": 3,
+          "collision": 255,
+          "scroll": 0,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ]
+        },
+        "right_pipe": {
+          "frame": 7660,
+          "x": 944.9375,
+          "y": 128,
+          "camera": 770,
+          "separation": 174,
+          "speed": -16,
+          "y_speed": 0,
+          "force": 44,
+          "facing": 2,
+          "moving": 2,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": -1,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ]
+        },
+        "catwalk": {
+          "frame": 7431,
+          "x": 469.5625,
+          "y": 32,
+          "motion": [
+            40,
+            60,
+            40,
+            1,
+            1,
+            true,
+            0
+          ],
+          "state": 0,
+          "fraction": 32,
+          "previous_a": false
+        },
+        "low_pipe_checkpoint": {
+          "frame": 7410,
+          "x": 417.0625,
+          "y": -16,
+          "motion": [
+            40,
+            136,
+            40,
+            1,
+            1,
+            true,
+            0
+          ],
+          "state": 1,
+          "fraction": 64,
+          "previous_a": false
+        },
+        "phase": {
+          "frame": 7465,
+          "x": 554.5625,
+          "y": 32,
+          "motion": [
+            40,
+            132,
+            40,
+            1,
+            1,
+            true,
+            10
+          ],
+          "state": 0,
+          "fraction": 32,
+          "previous_a": false
+        }
+      },
+      "j7396-a14": {
+        "warp_room_lock": 7596,
+        "world_eight": 7711,
+        "playable_8_1": 7933,
+        "checkpoint_7710": {
+          "frame": 7710,
+          "x": 815.1875,
+          "y": 125,
+          "camera": 770,
+          "separation": 45,
+          "speed": -40,
+          "y_speed": 4,
+          "force": 244,
+          "facing": 2,
+          "moving": 2,
+          "state": 1,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": -2,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ]
+        },
+        "right_pipe": {
+          "frame": 7659,
+          "x": 937.75,
+          "y": 128,
+          "camera": 770,
+          "separation": 167,
+          "speed": -24,
+          "y_speed": 0,
+          "force": 16,
+          "facing": 3,
+          "moving": 2,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": -2,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ]
+        },
+        "catwalk": {
+          "frame": 7431,
+          "x": 469.5625,
+          "y": 32,
+          "motion": [
+            40,
+            32,
+            40,
+            1,
+            1,
+            true,
+            0
+          ],
+          "state": 0,
+          "fraction": 136,
+          "previous_a": false
+        },
+        "low_pipe_checkpoint": {
+          "frame": 7410,
+          "x": 417.0625,
+          "y": -11,
+          "motion": [
+            40,
+            108,
+            40,
+            1,
+            1,
+            true,
+            0
+          ],
+          "state": 1,
+          "fraction": 104,
+          "previous_a": false
+        },
+        "phase": {
+          "frame": 7465,
+          "x": 554.5625,
+          "y": 32,
+          "motion": [
+            40,
+            104,
+            40,
+            1,
+            1,
+            true,
+            10
+          ],
+          "state": 0,
+          "fraction": 136,
+          "previous_a": false
+        }
+      },
+      "j7396-a14-raw": {
+        "warp_room_lock": 7596,
+        "world_eight": null,
+        "playable_8_1": null,
+        "checkpoint_7710": {
+          "frame": 7710,
+          "x": 894.5625,
+          "y": 176,
+          "camera": 770,
+          "separation": 124,
+          "speed": 0,
+          "y_speed": 0,
+          "force": 188,
+          "facing": 1,
+          "moving": 2,
+          "state": 0,
+          "engine": 8,
+          "timer": 3,
+          "collision": 255,
+          "scroll": 0,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ]
+        },
+        "right_pipe": {
+          "frame": 7660,
+          "x": 944.9375,
+          "y": 128,
+          "camera": 770,
+          "separation": 174,
+          "speed": -16,
+          "y_speed": 0,
+          "force": 44,
+          "facing": 2,
+          "moving": 2,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": -1,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ]
+        },
+        "catwalk": {
+          "frame": 7431,
+          "x": 469.5625,
+          "y": 32,
+          "motion": [
+            40,
+            60,
+            40,
+            1,
+            1,
+            true,
+            0
+          ],
+          "state": 0,
+          "fraction": 136,
+          "previous_a": false
+        },
+        "low_pipe_checkpoint": {
+          "frame": 7410,
+          "x": 417.0625,
+          "y": -11,
+          "motion": [
+            40,
+            136,
+            40,
+            1,
+            1,
+            true,
+            0
+          ],
+          "state": 1,
+          "fraction": 104,
+          "previous_a": false
+        },
+        "phase": {
+          "frame": 7465,
+          "x": 554.5625,
+          "y": 32,
+          "motion": [
+            40,
+            132,
+            40,
+            1,
+            1,
+            true,
+            10
+          ],
+          "state": 0,
+          "fraction": 136,
+          "previous_a": false
+        }
+      }
+    },
+    "pinned": {
+      "label": "j7394-a16",
+      "movie": "high-pipe-direct-catwalk.fm2",
+      "sha256": "195f19ce4c1f415e6a0900b2b471ffe5c8397f30483796c25149a041a8372d64",
+      "trace_sha256": "5938298638205442bd1e61b0bf24565b8c5cf19351bd92c5fdf61871e9b315fc",
+      "matching_native_samples": 561,
+      "final": {
+        "warp_room_lock": 7596,
+        "world_eight": 7711,
+        "playable_8_1": 7933,
+        "checkpoint_7710": {
+          "frame": 7710,
+          "x": 815.1875,
+          "y": 125,
+          "camera": 770,
+          "separation": 45,
+          "speed": -40,
+          "y_speed": 4,
+          "force": 244,
+          "facing": 2,
+          "moving": 2,
+          "state": 1,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": -2,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ]
+        },
+        "right_pipe": {
+          "frame": 7659,
+          "x": 937.75,
+          "y": 128,
+          "camera": 770,
+          "separation": 167,
+          "speed": -24,
+          "y_speed": 0,
+          "force": 16,
+          "facing": 3,
+          "moving": 2,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": -2,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ]
+        },
+        "catwalk": {
+          "frame": 7431,
+          "x": 469.5625,
+          "y": 32,
+          "motion": [
+            40,
+            32,
+            40,
+            1,
+            1,
+            true,
+            0
+          ],
+          "state": 0,
+          "fraction": 32,
+          "previous_a": false
+        },
+        "low_pipe_checkpoint": {
+          "frame": 7410,
+          "x": 417.0625,
+          "y": -16,
+          "motion": [
+            40,
+            108,
+            40,
+            1,
+            1,
+            true,
+            0
+          ],
+          "state": 1,
+          "fraction": 64,
+          "previous_a": false
+        },
+        "phase": {
+          "frame": 7465,
+          "x": 554.5625,
+          "y": 32,
+          "motion": [
+            40,
+            104,
+            40,
+            1,
+            1,
+            true,
+            10
+          ],
+          "state": 0,
+          "fraction": 32,
+          "previous_a": false
+        }
+      }
+    }
+  }
+}

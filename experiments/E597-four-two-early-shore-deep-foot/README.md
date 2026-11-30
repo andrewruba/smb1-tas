@@ -70,3 +70,64 @@ to obtain it.
 
 Keep bulk traces under ignored
 `local/experiments/E597/`.
+
+## Results
+
+The native playback matches all 50
+original-start samples for E594's
+retained approach and the identical
+fixed-input case. The alternate A10
+approach reaches the same X1000.0625
+support on 7015. The floor metatiles
+confirm air at X992 and solid ground
+at X1008 on Y208.
+
+The **36** trial tapes use **8,836**
+native advances. Each reaches the far
+shore at gap **131**. The first
+ground support falls on 7015–7019.
+A2 on 6977 is at Y174 on 7014, the
+deepest measured arrival at the first
+foot column at running cap. The
+six-row brake moves the X996 crossing
+to 7015. The actual result still
+snaps onto the shallow Y176 floor.
+No changed tape sets the side timer.
+
+| Actual route | X on 7014 | Y on 7014 | First shore floor | Gap after support |
+| --- | ---: | ---: | ---: | ---: |
+| E594 A3 on 6976 | 997.5625 | 173 | 7015 | 131 |
+| A2 on 6977 | 997.5625 | 174 | 7015 | 131 |
+| A2 on 6977, six-row brake | 995.9375 | 174 | 7015 | 131 |
+| E590 wider low route | 910.1875 | 161 | 7056 | 143 |
+
+The ordinary E594 cap line projects
+to X1362.5625 on 7160. At the tested
+shore, an ordinary first reset
+empties the speed. The **8,526**
+movement comparisons give it a free
+pixel east of that cap line on any
+first shore update from 7014 through
+7023. Even with repeated east
+corrections or two units of raw
+acceleration on subsequent updates,
+the maximum is **X1339.8125** on
+7160, **8.1875 pixels short** of the
+mouth.
+
+The early shore landing leaves extra
+grounded updates at the same world
+X. An ordinary first-foot reset
+cannot turn them into earlier-source
+pace under this bound. No new tape
+qualifies for original-start
+verification, a source test or a
+frame-rule gain.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+set -o pipefail
+experiment=experiments/E597-four-two-early-shore-deep-foot
+python3 -B "$experiment/shore.py" | diff -u "$experiment/evidence.json" -
+```

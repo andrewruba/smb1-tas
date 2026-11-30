@@ -46,3 +46,48 @@ and vertical phase, and an actual fast return.
    route also needs the calibrated displayed axe.
    Preserve both ports, commands and simultaneous
    directions. Keep bulk output under ignored E598.
+
+## Results
+
+Across 225 jump schedules, **182** reach the catwalk at
+full running pace without an intervening landing. The
+screen uses 19,125 ordered movement checks. Eight paths
+touch down on 7431, the earliest date on this pace line.
+At 7430 the right foot is still 15/16 pixel short of the
+X480 catwalk tile.
+
+The two selected paths use A16 on 7394 and A14 on 7396.
+Both land on 7431 at X469.5625/Y32, retaining vertical
+fractions 32 and 136. Their unchanged horizontal inputs
+carry force 132 into 7465 and the inherited return misses
+World 8. The force comparison uses 17,932 checks.
+B alone on **7381, 7383 and 7385** preserves cap and
+matches E564's exact horizontal state at 7465. The first
+inherited jump on 7466 resets the different vertical
+fractions. Both force-matched tapes then tie the verified
+World 8 entry and playable 8-1 dates.
+
+| Checkpoint | E564 via the low pipe | E598 direct catwalk |
+| --- | --- | --- |
+| 7410, X417.0625 | Y80, low-pipe support | Y−16, airborne |
+| First catwalk support | 7431, X469.5625/Y32 | 7431, X469.5625/Y32 |
+| Warp lock | 7596 | 7596 |
+| First right-pipe support | 7659, X937.75 | 7659, X937.75 |
+| 7710 checkpoint | X815.1875/Y125 | X815.1875/Y125 |
+| World 8 latch | 7711 | 7711 |
+| Playable 8-1 | 7933 | 7933 |
+
+Four changed native movies and a restored control take
+10,740 advances. Original-start FCEUX matches all 561
+native RAM rows for the retained A16 path. The
+[retained movie](candidates/high-pipe-direct-catwalk.fm2)
+bypasses the low-pipe landing and retains the fastest
+verified timing. It saves no frame rule.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+set -o pipefail
+experiment=experiments/E598-four-two-direct-catwalk-from-high-pipe
+python3 -B "$experiment/direct_catwalk.py" --play | diff -u "$experiment/evidence.json" -
+```
