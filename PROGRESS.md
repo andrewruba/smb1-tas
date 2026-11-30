@@ -603,6 +603,7 @@ R000 is the published reference. Later entries are locally verified project best
 | [E596: Carry an earlier direct tall footing on the verified gap-133 source line](experiments/E596-four-two-wide-direct-tall-graft/README.md) | active | R000 | Test earlier lift and direct near-to-tall contacts on the correctly timed E289 wide line, then carry their actual source states and audit one-pixel scroll. |
 | [E597: Check the deep first foot on the early 4-2 shore](experiments/E597-four-two-early-shore-deep-foot/README.md) | planned | R000 | Compare the narrow fast shore landing seam for a real first-foot camera hold with early source pace. |
 | [E598: Jump directly to the 4-2 catwalk from the second high pipe](experiments/E598-four-two-direct-catwalk-from-high-pipe/README.md) | planned | R000 | Check a later jump from the verified second high pipe that can bypass the low pipe and carry a new vertical phase to the fast return. |
+| [E599: Carry left facing into the early 4-2 source-pipe rehop](experiments/E599-four-two-left-facing-source-rehop/README.md) | planned | R000 | Prepare the facing before the tall approach and test whether doubled air acceleration carries the earlier camera-held rehop farther east. |
 
 See [the workflow](docs/WORKFLOW.md) for experiment setup, promotion, and commit conventions.
 Regenerate with `python3 scripts/update_progress.py`; verify with `python3 scripts/update_progress.py --check`.
