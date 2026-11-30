@@ -23,7 +23,7 @@ creates another real east correction after release.
 
 ## Bounds
 
-1. Authenticate the pinned E461 power-on run on 6938–6995.
+1. Authenticate the pinned E461 power-on run on 6938–7055.
    Watch X, signed raw speed, force, facing, camera, timer
    and vertical state. At release, the source scroll test
    gives the full positive integer X movement to the camera
@@ -51,3 +51,40 @@ creates another real east correction after release.
    gap-132 shore to the intended source and World 8. Keep
    both FM2 ports, command bytes and opposing directions.
    Store bulk observations under ignored local/experiments/E480.
+
+## Results
+
+The 188 changed histories and eight longer comparisons use
+25,876 NES advances including restoration controls. On
+the first unheld update, actual whole-pixel movement equals
+camera movement in every case. Fifty-eight changed histories
+get farther on 6982, and 123 reach the lift by 6995. Nine
+histories briefly get a gap of 132 or more. They all lack
+running pace on 6982, and the best gives up more than 54
+pixels at that checkpoint.
+
+Use Left without B on **6940**, followed by Right+B+A on
+**6941**, releasing A on the next update and removing the old
+tap on 6944. Mario takes off at positive raw speed with left
+facing and reaches raw 40 on **6949**, six frames earlier.
+The lead is **36/16 pixels** on 6982 and remains through 7055,
+with the same 131-pixel gap. Lift support and first dry shore
+each advance one frame. Pinned FCEUX matches all 118 native
+RAM samples for the [retained FM2](candidates/stacked-running-launch.fm2).
+
+| Route | X on 6982 | First lift support | First dry shore | X on 7044 | Gap |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| E461 control | 915.3125 | 6991 | 7020 | 1070.3125 | 131 |
+| E480 early A tap | 917.5625 | 6990 | 7019 | 1072.5625 | 131 |
+
+The new bridge pace is strong enough to carry into the terminal
+pipe approach. Its additional camera pixel still needs a real
+contact. Source-room entry and frame-rule timing remain open.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+set -o pipefail
+experiment=experiments/E480-four-two-stacked-release-jump
+python3 -B "$experiment/release_jump.py" --pin | diff -u "$experiment/evidence.json" -
+```

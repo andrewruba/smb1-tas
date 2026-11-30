@@ -1,0 +1,1425 @@
+{
+  "parent_trace_sha256": "438e0e2fb96158980e244f4dc97c602f886f3cde842225af34faeca8e1fe3db2",
+  "screen": {
+    "counters": {
+      "episodes": 189,
+      "control_replays": 1,
+      "emulated_frames": 17768,
+      "comparison_frames": 57
+    },
+    "trace_sha256": "bd97e5d853da981de5f42247ff7575c8b93774852eee6e7b08ec74287721dccf",
+    "movie_sha256": "822819fe904129b8a1cfc9b97900b706b64468d975834ea1becd7f2f956327ea",
+    "config_sha256": "eec6c126bf6ffd7f2f19106e0ec98d587af4536ed3c802ba7e45333d3ec4d61d",
+    "checked_control_samples": 58
+  },
+  "carry": {
+    "counters": {
+      "episodes": 9,
+      "control_replays": 1,
+      "emulated_frames": 8108,
+      "comparison_frames": 117
+    },
+    "trace_sha256": "3caa01531082ffca23ab7283c4a56204c8a82754d9efc0748b92f26e8bf9607f",
+    "movie_sha256": "822819fe904129b8a1cfc9b97900b706b64468d975834ea1becd7f2f956327ea",
+    "config_sha256": "3f773e6a9d8f4cd64cf237b2edd75464aa0c15c1832975ce1e2bc367d983cd66",
+    "checked_control_samples": 118
+  },
+  "number": 188,
+  "bridge_best": "a1-6941-prep2",
+  "bridge_best_result": {
+    "release": {
+      "frame": 6939,
+      "x16": 13030,
+      "y": 112,
+      "yfrac": 216,
+      "camera": 683,
+      "gap": 131,
+      "raw": 26,
+      "cache": 26,
+      "vy": 0,
+      "force": 84,
+      "side_timer": 0,
+      "sides": 255,
+      "grounded": true,
+      "live": true,
+      "active": 3,
+      "lift_box": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "lift_flag": 255,
+      "player_box": [
+        134,
+        132,
+        144,
+        144
+      ],
+      "pad": 65
+    },
+    "bridge": {
+      "frame": 6982,
+      "x16": 14681,
+      "y": 113,
+      "yfrac": 216,
+      "camera": 786,
+      "gap": 131,
+      "raw": 40,
+      "cache": 40,
+      "vy": 1,
+      "force": 188,
+      "side_timer": 0,
+      "sides": 255,
+      "grounded": false,
+      "live": true,
+      "active": 3,
+      "lift_box": [
+        154,
+        163,
+        202,
+        176
+      ],
+      "lift_flag": 255,
+      "player_box": [
+        134,
+        133,
+        144,
+        145
+      ],
+      "pad": 65
+    },
+    "end": {
+      "frame": 6995,
+      "x16": 15201,
+      "y": 144,
+      "yfrac": 232,
+      "camera": 819,
+      "gap": 131,
+      "raw": 40,
+      "cache": 40,
+      "vy": 0,
+      "force": 80,
+      "side_timer": 0,
+      "sides": 255,
+      "grounded": true,
+      "live": true,
+      "active": 3,
+      "lift_box": [
+        121,
+        175,
+        169,
+        188
+      ],
+      "lift_flag": 3,
+      "player_box": [
+        134,
+        163,
+        144,
+        175
+      ],
+      "pad": 65
+    },
+    "first_raw40": 6949,
+    "first_east_correction": null,
+    "max_live_gap": 131,
+    "first_lift_support": 6990,
+    "first_shore": null,
+    "west_stops": []
+  },
+  "first_raw40": 6949,
+  "wider_live_gap": 9,
+  "east_corrections": 0,
+  "above_baseline_x": 58,
+  "lift_supports": 123,
+  "carried": {
+    "baseline": {
+      "release": {
+        "frame": 6939,
+        "x16": 13030,
+        "y": 112,
+        "yfrac": 216,
+        "camera": 683,
+        "gap": 131,
+        "raw": 26,
+        "cache": 26,
+        "vy": 0,
+        "force": 84,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": true,
+        "live": true,
+        "active": 3,
+        "lift_box": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          134,
+          132,
+          144,
+          144
+        ],
+        "pad": 65
+      },
+      "bridge": {
+        "frame": 6982,
+        "x16": 14645,
+        "y": 112,
+        "yfrac": 184,
+        "camera": 784,
+        "gap": 131,
+        "raw": 40,
+        "cache": 40,
+        "vy": 1,
+        "force": 160,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": false,
+        "live": true,
+        "active": 3,
+        "lift_box": [
+          156,
+          163,
+          204,
+          176
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          134,
+          132,
+          144,
+          144
+        ],
+        "pad": 65
+      },
+      "end": {
+        "frame": 7055,
+        "x16": 17565,
+        "y": 176,
+        "yfrac": 168,
+        "camera": 966,
+        "gap": 131,
+        "raw": 40,
+        "cache": 40,
+        "vy": 0,
+        "force": 164,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": true,
+        "live": true,
+        "active": 3,
+        "lift_box": [
+          0,
+          231,
+          22,
+          244
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          134,
+          196,
+          144,
+          208
+        ],
+        "pad": 65
+      },
+      "first_raw40": 6955,
+      "first_east_correction": null,
+      "max_live_gap": 131,
+      "first_lift_support": 6991,
+      "first_shore": {
+        "frame": 7020,
+        "x16": 16165,
+        "y": 176,
+        "yfrac": 168,
+        "camera": 879,
+        "gap": 131,
+        "raw": 40,
+        "cache": 40,
+        "vy": 0,
+        "force": 120,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": true,
+        "live": true,
+        "active": 3,
+        "lift_box": [
+          61,
+          199,
+          109,
+          212
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          134,
+          198,
+          144,
+          210
+        ],
+        "pad": 193
+      },
+      "west_stops": [],
+      "shore_checkpoint": {
+        "frame": 7044,
+        "x16": 17125,
+        "y": 176,
+        "yfrac": 168,
+        "camera": 939,
+        "gap": 131,
+        "raw": 40,
+        "cache": 40,
+        "vy": 0,
+        "force": 216,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": true,
+        "live": true,
+        "active": 3,
+        "lift_box": [
+          1,
+          221,
+          49,
+          234
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          134,
+          196,
+          144,
+          208
+        ],
+        "pad": 193
+      }
+    },
+    "a2-6939-prep65": {
+      "release": {
+        "frame": 6939,
+        "x16": 13028,
+        "y": 108,
+        "yfrac": 0,
+        "camera": 683,
+        "gap": 131,
+        "raw": 24,
+        "cache": 24,
+        "vy": -4,
+        "force": 44,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": false,
+        "live": true,
+        "active": 3,
+        "lift_box": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          134,
+          128,
+          144,
+          140
+        ],
+        "pad": 193
+      },
+      "bridge": {
+        "frame": 6982,
+        "x16": 13772,
+        "y": 176,
+        "yfrac": 98,
+        "camera": 722,
+        "gap": 138,
+        "raw": 21,
+        "cache": 21,
+        "vy": 0,
+        "force": 220,
+        "side_timer": 1,
+        "sides": 255,
+        "grounded": true,
+        "live": true,
+        "active": 3,
+        "lift_box": [
+          218,
+          163,
+          255,
+          176
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          141,
+          196,
+          151,
+          208
+        ],
+        "pad": 65
+      },
+      "end": {
+        "frame": 7055,
+        "x16": 15463,
+        "y": 99,
+        "yfrac": 226,
+        "camera": 793,
+        "gap": 173,
+        "raw": 24,
+        "cache": 24,
+        "vy": 4,
+        "force": 220,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": false,
+        "live": false,
+        "active": 3,
+        "lift_box": [
+          147,
+          231,
+          195,
+          244
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          176,
+          119,
+          186,
+          131
+        ],
+        "pad": 65
+      },
+      "first_raw40": 7003,
+      "first_east_correction": null,
+      "max_live_gap": 142,
+      "first_lift_support": null,
+      "first_shore": null,
+      "west_stops": [
+        7014
+      ],
+      "shore_checkpoint": {
+        "frame": 7044,
+        "x16": 15199,
+        "y": 54,
+        "yfrac": 2,
+        "camera": 793,
+        "gap": 156,
+        "raw": 23,
+        "cache": 23,
+        "vy": 4,
+        "force": 236,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": false,
+        "live": false,
+        "active": 3,
+        "lift_box": [
+          147,
+          221,
+          195,
+          234
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          159,
+          74,
+          169,
+          86
+        ],
+        "pad": 193
+      }
+    },
+    "a1-6941-double67": {
+      "release": {
+        "frame": 6939,
+        "x16": 13028,
+        "y": 112,
+        "yfrac": 216,
+        "camera": 683,
+        "gap": 131,
+        "raw": 24,
+        "cache": 24,
+        "vy": 0,
+        "force": 44,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": true,
+        "live": true,
+        "active": 3,
+        "lift_box": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          134,
+          132,
+          144,
+          144
+        ],
+        "pad": 67
+      },
+      "bridge": {
+        "frame": 6982,
+        "x16": 13772,
+        "y": 176,
+        "yfrac": 50,
+        "camera": 722,
+        "gap": 138,
+        "raw": 21,
+        "cache": 21,
+        "vy": 0,
+        "force": 220,
+        "side_timer": 1,
+        "sides": 255,
+        "grounded": true,
+        "live": true,
+        "active": 3,
+        "lift_box": [
+          218,
+          163,
+          255,
+          176
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          141,
+          196,
+          151,
+          208
+        ],
+        "pad": 65
+      },
+      "end": {
+        "frame": 7055,
+        "x16": 15463,
+        "y": 99,
+        "yfrac": 178,
+        "camera": 793,
+        "gap": 173,
+        "raw": 24,
+        "cache": 24,
+        "vy": 4,
+        "force": 220,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": false,
+        "live": false,
+        "active": 3,
+        "lift_box": [
+          147,
+          231,
+          195,
+          244
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          176,
+          119,
+          186,
+          131
+        ],
+        "pad": 65
+      },
+      "first_raw40": 7003,
+      "first_east_correction": null,
+      "max_live_gap": 142,
+      "first_lift_support": null,
+      "first_shore": null,
+      "west_stops": [
+        7014
+      ],
+      "shore_checkpoint": {
+        "frame": 7044,
+        "x16": 15199,
+        "y": 53,
+        "yfrac": 210,
+        "camera": 793,
+        "gap": 156,
+        "raw": 23,
+        "cache": 23,
+        "vy": 4,
+        "force": 236,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": false,
+        "live": false,
+        "active": 3,
+        "lift_box": [
+          147,
+          221,
+          195,
+          234
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          159,
+          73,
+          169,
+          85
+        ],
+        "pad": 193
+      }
+    },
+    "a1-6940-prep67": {
+      "release": {
+        "frame": 6939,
+        "x16": 13028,
+        "y": 112,
+        "yfrac": 216,
+        "camera": 683,
+        "gap": 131,
+        "raw": 24,
+        "cache": 24,
+        "vy": 0,
+        "force": 44,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": true,
+        "live": true,
+        "active": 3,
+        "lift_box": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          134,
+          132,
+          144,
+          144
+        ],
+        "pad": 67
+      },
+      "bridge": {
+        "frame": 6982,
+        "x16": 13771,
+        "y": 176,
+        "yfrac": 50,
+        "camera": 722,
+        "gap": 138,
+        "raw": 21,
+        "cache": 21,
+        "vy": 0,
+        "force": 32,
+        "side_timer": 1,
+        "sides": 255,
+        "grounded": true,
+        "live": true,
+        "active": 3,
+        "lift_box": [
+          218,
+          163,
+          255,
+          176
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          141,
+          196,
+          151,
+          208
+        ],
+        "pad": 65
+      },
+      "end": {
+        "frame": 7055,
+        "x16": 15416,
+        "y": 95,
+        "yfrac": 178,
+        "camera": 793,
+        "gap": 170,
+        "raw": 24,
+        "cache": 24,
+        "vy": 4,
+        "force": 80,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": false,
+        "live": false,
+        "active": 3,
+        "lift_box": [
+          147,
+          231,
+          195,
+          244
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          173,
+          115,
+          183,
+          127
+        ],
+        "pad": 65
+      },
+      "first_raw40": 7004,
+      "first_east_correction": null,
+      "max_live_gap": 141,
+      "first_lift_support": null,
+      "first_shore": null,
+      "west_stops": [
+        7014,
+        7015
+      ],
+      "shore_checkpoint": {
+        "frame": 7044,
+        "x16": 15152,
+        "y": 49,
+        "yfrac": 114,
+        "camera": 793,
+        "gap": 154,
+        "raw": 23,
+        "cache": 23,
+        "vy": 4,
+        "force": 96,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": false,
+        "live": false,
+        "active": 3,
+        "lift_box": [
+          147,
+          221,
+          195,
+          234
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          157,
+          69,
+          167,
+          81
+        ],
+        "pad": 193
+      }
+    },
+    "a1-6940-prep2": {
+      "release": {
+        "frame": 6939,
+        "x16": 13026,
+        "y": 112,
+        "yfrac": 216,
+        "camera": 683,
+        "gap": 131,
+        "raw": 22,
+        "cache": 22,
+        "vy": 0,
+        "force": 236,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": true,
+        "live": true,
+        "active": 3,
+        "lift_box": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          134,
+          132,
+          144,
+          144
+        ],
+        "pad": 2
+      },
+      "bridge": {
+        "frame": 6982,
+        "x16": 13764,
+        "y": 176,
+        "yfrac": 50,
+        "camera": 722,
+        "gap": 138,
+        "raw": 20,
+        "cache": 20,
+        "vy": 0,
+        "force": 224,
+        "side_timer": 1,
+        "sides": 255,
+        "grounded": true,
+        "live": true,
+        "active": 3,
+        "lift_box": [
+          218,
+          163,
+          255,
+          176
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          141,
+          196,
+          151,
+          208
+        ],
+        "pad": 65
+      },
+      "end": {
+        "frame": 7055,
+        "x16": 15437,
+        "y": 95,
+        "yfrac": 178,
+        "camera": 793,
+        "gap": 171,
+        "raw": 24,
+        "cache": 24,
+        "vy": 4,
+        "force": 224,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": false,
+        "live": false,
+        "active": 3,
+        "lift_box": [
+          147,
+          231,
+          195,
+          244
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          174,
+          115,
+          184,
+          127
+        ],
+        "pad": 65
+      },
+      "first_raw40": 7004,
+      "first_east_correction": null,
+      "max_live_gap": 142,
+      "first_lift_support": null,
+      "first_shore": null,
+      "west_stops": [
+        7014
+      ],
+      "shore_checkpoint": {
+        "frame": 7044,
+        "x16": 15173,
+        "y": 49,
+        "yfrac": 114,
+        "camera": 793,
+        "gap": 155,
+        "raw": 23,
+        "cache": 23,
+        "vy": 4,
+        "force": 240,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": false,
+        "live": false,
+        "active": 3,
+        "lift_box": [
+          147,
+          221,
+          195,
+          234
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          158,
+          69,
+          168,
+          81
+        ],
+        "pad": 193
+      }
+    },
+    "a1-6939-prep65": {
+      "release": {
+        "frame": 6939,
+        "x16": 13028,
+        "y": 108,
+        "yfrac": 0,
+        "camera": 683,
+        "gap": 131,
+        "raw": 24,
+        "cache": 24,
+        "vy": -4,
+        "force": 44,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": false,
+        "live": true,
+        "active": 3,
+        "lift_box": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          134,
+          128,
+          144,
+          140
+        ],
+        "pad": 193
+      },
+      "bridge": {
+        "frame": 6982,
+        "x16": 13761,
+        "y": 176,
+        "yfrac": 50,
+        "camera": 720,
+        "gap": 140,
+        "raw": 20,
+        "cache": 20,
+        "vy": 0,
+        "force": 4,
+        "side_timer": 1,
+        "sides": 255,
+        "grounded": true,
+        "live": true,
+        "active": 3,
+        "lift_box": [
+          220,
+          163,
+          255,
+          176
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          143,
+          196,
+          153,
+          208
+        ],
+        "pad": 65
+      },
+      "end": {
+        "frame": 7055,
+        "x16": 15390,
+        "y": 91,
+        "yfrac": 82,
+        "camera": 791,
+        "gap": 170,
+        "raw": 24,
+        "cache": 24,
+        "vy": 4,
+        "force": 72,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": false,
+        "live": false,
+        "active": 3,
+        "lift_box": [
+          149,
+          231,
+          197,
+          244
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          173,
+          111,
+          183,
+          123
+        ],
+        "pad": 65
+      },
+      "first_raw40": 7005,
+      "first_east_correction": null,
+      "max_live_gap": 143,
+      "first_lift_support": null,
+      "first_shore": null,
+      "west_stops": [
+        7015,
+        7016
+      ],
+      "shore_checkpoint": {
+        "frame": 7044,
+        "x16": 15128,
+        "y": 45,
+        "yfrac": 114,
+        "camera": 791,
+        "gap": 154,
+        "raw": 22,
+        "cache": 22,
+        "vy": 4,
+        "force": 88,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": false,
+        "live": false,
+        "active": 3,
+        "lift_box": [
+          149,
+          221,
+          197,
+          234
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          157,
+          65,
+          167,
+          77
+        ],
+        "pad": 193
+      }
+    },
+    "a1-6941-double66": {
+      "release": {
+        "frame": 6939,
+        "x16": 13026,
+        "y": 112,
+        "yfrac": 216,
+        "camera": 683,
+        "gap": 131,
+        "raw": 22,
+        "cache": 22,
+        "vy": 0,
+        "force": 236,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": true,
+        "live": true,
+        "active": 3,
+        "lift_box": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          134,
+          132,
+          144,
+          144
+        ],
+        "pad": 66
+      },
+      "bridge": {
+        "frame": 6982,
+        "x16": 13724,
+        "y": 176,
+        "yfrac": 50,
+        "camera": 721,
+        "gap": 136,
+        "raw": 18,
+        "cache": 18,
+        "vy": 0,
+        "force": 92,
+        "side_timer": 3,
+        "sides": 255,
+        "grounded": true,
+        "live": true,
+        "active": 3,
+        "lift_box": [
+          219,
+          163,
+          255,
+          176
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          139,
+          196,
+          149,
+          208
+        ],
+        "pad": 65
+      },
+      "end": {
+        "frame": 7055,
+        "x16": 15351,
+        "y": 82,
+        "yfrac": 242,
+        "camera": 791,
+        "gap": 168,
+        "raw": 24,
+        "cache": 24,
+        "vy": 4,
+        "force": 200,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": false,
+        "live": false,
+        "active": 3,
+        "lift_box": [
+          149,
+          231,
+          197,
+          244
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          171,
+          102,
+          181,
+          114
+        ],
+        "pad": 65
+      },
+      "first_raw40": 7007,
+      "first_east_correction": null,
+      "max_live_gap": 143,
+      "first_lift_support": null,
+      "first_shore": null,
+      "west_stops": [
+        7017,
+        7018
+      ],
+      "shore_checkpoint": {
+        "frame": 7044,
+        "x16": 15093,
+        "y": 37,
+        "yfrac": 18,
+        "camera": 791,
+        "gap": 152,
+        "raw": 20,
+        "cache": 20,
+        "vy": 4,
+        "force": 216,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": false,
+        "live": false,
+        "active": 3,
+        "lift_box": [
+          149,
+          221,
+          197,
+          234
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          155,
+          57,
+          165,
+          69
+        ],
+        "pad": 193
+      }
+    },
+    "a1-6941-prep67": {
+      "release": {
+        "frame": 6939,
+        "x16": 13030,
+        "y": 112,
+        "yfrac": 216,
+        "camera": 683,
+        "gap": 131,
+        "raw": 26,
+        "cache": 26,
+        "vy": 0,
+        "force": 84,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": true,
+        "live": true,
+        "active": 3,
+        "lift_box": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          134,
+          132,
+          144,
+          144
+        ],
+        "pad": 65
+      },
+      "bridge": {
+        "frame": 6982,
+        "x16": 13733,
+        "y": 176,
+        "yfrac": 50,
+        "camera": 722,
+        "gap": 136,
+        "raw": 17,
+        "cache": 17,
+        "vy": 0,
+        "force": 60,
+        "side_timer": 1,
+        "sides": 255,
+        "grounded": true,
+        "live": true,
+        "active": 3,
+        "lift_box": [
+          218,
+          163,
+          255,
+          176
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          139,
+          196,
+          149,
+          208
+        ],
+        "pad": 65
+      },
+      "end": {
+        "frame": 7055,
+        "x16": 15368,
+        "y": 82,
+        "yfrac": 242,
+        "camera": 795,
+        "gap": 165,
+        "raw": 24,
+        "cache": 24,
+        "vy": 4,
+        "force": 120,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": false,
+        "live": false,
+        "active": 3,
+        "lift_box": [
+          145,
+          231,
+          193,
+          244
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          168,
+          102,
+          178,
+          114
+        ],
+        "pad": 65
+      },
+      "first_raw40": 7008,
+      "first_east_correction": null,
+      "max_live_gap": 140,
+      "first_lift_support": null,
+      "first_shore": null,
+      "west_stops": [
+        7017
+      ],
+      "shore_checkpoint": {
+        "frame": 7044,
+        "x16": 15108,
+        "y": 37,
+        "yfrac": 18,
+        "camera": 795,
+        "gap": 149,
+        "raw": 21,
+        "cache": 21,
+        "vy": 4,
+        "force": 136,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": false,
+        "live": false,
+        "active": 3,
+        "lift_box": [
+          145,
+          221,
+          193,
+          234
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          152,
+          57,
+          162,
+          69
+        ],
+        "pad": 193
+      }
+    },
+    "a1-6941-prep2": {
+      "release": {
+        "frame": 6939,
+        "x16": 13030,
+        "y": 112,
+        "yfrac": 216,
+        "camera": 683,
+        "gap": 131,
+        "raw": 26,
+        "cache": 26,
+        "vy": 0,
+        "force": 84,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": true,
+        "live": true,
+        "active": 3,
+        "lift_box": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          134,
+          132,
+          144,
+          144
+        ],
+        "pad": 65
+      },
+      "bridge": {
+        "frame": 6982,
+        "x16": 14681,
+        "y": 113,
+        "yfrac": 216,
+        "camera": 786,
+        "gap": 131,
+        "raw": 40,
+        "cache": 40,
+        "vy": 1,
+        "force": 188,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": false,
+        "live": true,
+        "active": 3,
+        "lift_box": [
+          154,
+          163,
+          202,
+          176
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          134,
+          133,
+          144,
+          145
+        ],
+        "pad": 65
+      },
+      "end": {
+        "frame": 7055,
+        "x16": 17601,
+        "y": 176,
+        "yfrac": 168,
+        "camera": 969,
+        "gap": 131,
+        "raw": 40,
+        "cache": 40,
+        "vy": 0,
+        "force": 192,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": true,
+        "live": true,
+        "active": 3,
+        "lift_box": [
+          0,
+          231,
+          19,
+          244
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          134,
+          196,
+          144,
+          208
+        ],
+        "pad": 65
+      },
+      "first_raw40": 6949,
+      "first_east_correction": null,
+      "max_live_gap": 131,
+      "first_lift_support": 6990,
+      "first_shore": {
+        "frame": 7019,
+        "x16": 16161,
+        "y": 176,
+        "yfrac": 168,
+        "camera": 879,
+        "gap": 131,
+        "raw": 40,
+        "cache": 40,
+        "vy": 0,
+        "force": 176,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": true,
+        "live": true,
+        "active": 3,
+        "lift_box": [
+          61,
+          198,
+          109,
+          211
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          134,
+          197,
+          144,
+          209
+        ],
+        "pad": 193
+      },
+      "west_stops": [],
+      "shore_checkpoint": {
+        "frame": 7044,
+        "x16": 17161,
+        "y": 176,
+        "yfrac": 168,
+        "camera": 941,
+        "gap": 131,
+        "raw": 40,
+        "cache": 40,
+        "vy": 0,
+        "force": 244,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": true,
+        "live": true,
+        "active": 3,
+        "lift_box": [
+          0,
+          221,
+          47,
+          234
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          134,
+          196,
+          144,
+          208
+        ],
+        "pad": 193
+      }
+    }
+  },
+  "winning_schedule": {
+    "6939": 65,
+    "6940": 2,
+    "6941": 193,
+    "6942": 65,
+    "6943": 65,
+    "6944": 65,
+    "6945": 65,
+    "6946": 65,
+    "6947": 65,
+    "6948": 65,
+    "6949": 65,
+    "6950": 65,
+    "6951": 65,
+    "6952": 65
+  },
+  "winner": "a1-6941-prep2",
+  "pin": {
+    "movie_sha256": "c3e2cc87095204d3c7ffaceb6acb89833fd7bbe20983db63b308bd9bdeffc7bf",
+    "trace_sha256": "4799005d65bacecc170e86d00616da123ac034bc0c8fa11d6f5dedbf5b307c36",
+    "matching_samples": 118,
+    "movie": "candidates/stacked-running-launch.fm2"
+  }
+}
