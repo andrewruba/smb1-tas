@@ -68,3 +68,37 @@ facing through the same Y32 landing.
    to two actual qualifiers verify timing from the original
    start in pinned FCEUX through the calibrated displayed
    axe. Keep bulk observations under `local/experiments/E402/`.
+
+## Pinned controller result
+
+Changing only controller 1 on 7535 to Left+B sets facing left
+while Mario remains at full eastward speed. The stock input
+debits 208 from force 220, leaving force 12 and raw +40 at
+X729.5625/Y64. The fresh jump carries the leftward facing to
+X757.0625/Y32 on 7546. Horizontal force is 164, raw and cached
+speed are 40, vertical fraction is 56, and camera X is 645.
+All 13 original-start FCEUX RAM samples agree with native.
+
+## Force and release result
+
+The 140 cap-preserving inputs before the turn can prepare all
+64 four-aligned residues at 7534. The 12 residues from 208
+through 252 keep raw +40 on the Left+B update. On the 11
+left-facing air updates, holding Right applies doubled
+friction while coasting leaves the byte unchanged. Those
+choices yield a stock controller path for every one of the
+64 roof residues. The model verifies all 17,856 preparation
+updates against the measured X and motion fields.
+
+The exact comparison completes 7,201,936 represented updates
+through 7630, with at most 22,093 states per layer. None of the
+64 left-facing roots reaches any of the 56 earlier-mouth
+releases. No pipe candidate qualifies for replay. The verified
+World 8 latch remains 7711.
+
+[Pinned movie](candidates/left-facing-zero-roof.fm2) · [Evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+python3 -B experiments/E402-four-two-left-facing-zero-roof/left_roof.py compare \
+  | diff -u experiments/E402-four-two-left-facing-zero-roof/evidence.json -
+```
