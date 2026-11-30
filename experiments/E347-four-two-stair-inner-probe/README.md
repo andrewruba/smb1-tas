@@ -77,3 +77,7 @@ move tranche, starting at its first unfinished hold and keeping the
 other search and replay limits. No standing profile needs another
 comparison. This finishes the continuous lower-stair jump family if
 all remaining holds fit the two tranches.
+
+The second tranche completes the walking class and leaves only
+running holds 30–32. Check those three holds in one last allowance
+of eight million moves under the same reverse and forward rules.
