@@ -66,3 +66,66 @@ with timer zero and a different retained fraction or force.
    Verify any qualifying movie from the original start in pinned FCEUX
    through the calibrated displayed axe. Keep exhaustive output in
    ignored `local/experiments/E374/`.
+
+## Initial bounded result
+
+The earlier E310 pace envelope again ends at launch 7616 and first
+downward sample 7636. Charging the slower first hop's missed capped
+distance and the independent braking deficit in the second flight
+removes every slower-first projected gate.
+
+The broad running first-hop arm finishes launches 7547–7566 before
+reaching 30 million movement checks during the next launch. The
+ordinary follow-up reaches both release dates in 3,730,139 bitset
+operations and finds no projected release from those earlier or
+partially processed running hops. The second-jump arm reaches its
+15-million-check limit while propagating the new grounded states,
+before it reaches any second downward gate. The earlier roof reland
+question remains incomplete. No candidate earned a timing replay.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+mkdir -p local/experiments/E374
+python3 -B experiments/E374-four-two-earlier-first-hop-relands/early.py screen \
+  > local/experiments/E374/screen.json
+python3 -B experiments/E374-four-two-earlier-first-hop-relands/early.py report \
+  | diff -u experiments/E374-four-two-earlier-first-hop-relands/evidence.json -
+```
+
+## Follow-up with necessary position and speed bounds
+
+Preserve the initial capped screen and receipt. Run a separate tranche
+with earlier elimination of motion that cannot reach a return target.
+Use the same pinned source, early running launch dates, loaded geometry,
+scorers and final timing requirements.
+
+- For an ordinary fall, work backward from the E345 target position
+  and raw speed pairs in each retained profile. Use the relaxed E342
+  ground relation, which also includes the unblocked first-hop air
+  moves. Retain the earliest necessary minimum X at each raw speed and
+  date. Keep exact position bits and exact motion for the later release
+  match. The backward allowance only decides whether an earlier maximum
+  can reach any necessary position, and grants lesser X as before.
+- For a direct second jump, work backward from each admitted downward
+  sample at its own date, raw speed and collision profile. Use E350's
+  relaxed air relation for exactly that jump's age. At the launch
+  predecessor, enforce the compatible absolute raw speed at takeoff
+  for its class. Then compose the bounds backward through the earlier
+  E342 relation. The first-hop pass may use the union of the two
+  branches. The second-jump ground pass uses only its own bound.
+- Recheck that the covered E360 cells match the post-lock E374
+  launch, age, collision profile and relaxed X/raw gate pairs before
+  removing motion through that covered ground maximum. If a broadened
+  cell remains, carry it independently and remove only exact covered
+  gate phases. Before lock, keep the new states unless the same exact
+  gate was checked. Retain all actual ground and air motion fields
+  for the scored descent, including any surviving phase absent from
+  the earlier comparison.
+- Allow eight million relaxed or backward relation checks. Recompute
+  the first-hop envelope with 30 million movement checks, 150,000
+  states per layer and 120 seconds. Prioritize first launches
+  7567–7584, then complete the earlier dates with the same tighter
+  rule. Use the initial arm limits again for the downstream checks
+  and any exact witness recovery. Write a separate screen and compact
+  receipt with any interrupted stage or remaining date range.

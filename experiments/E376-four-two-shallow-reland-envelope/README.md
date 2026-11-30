@@ -73,3 +73,28 @@ profiles from update 65 to the first support, Y207, or update
 100, whichever comes first. No new launch positions or input
 relaxations are introduced. A tail that reaches the model's
 first inner side sample still qualifies for the native check.
+
+## Result
+
+The verified terrain and movement model reproduce all eight
+updates in E252's pinned foothold trace. The complete envelope
+covers 96 profiles in 5,012 profile updates and represents
+2,389,404,424 relaxed horizontal transition alternatives.
+All eleven westward tails end within the amended bound.
+
+The farthest repeat descent reaches X759.4375/Y45. The farthest
+renewed Y48 support is X759.375, equal to the pinned start. The
+launch envelope is therefore stationary after one pass, with
+no X766 inner side sample. Waiting and repeated same-height
+ordinary jumps from this foothold stay west of the chamber
+gate under the stated bounds. No native search or timing
+trial qualified. The model ends an arc at a solid head hit,
+another landing height, the west exit, or Y207. Routes changing
+support height fall outside this closure.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+python3 -B experiments/E376-four-two-shallow-reland-envelope/relands.py \
+  | diff -u experiments/E376-four-two-shallow-reland-envelope/evidence.json -
+```
