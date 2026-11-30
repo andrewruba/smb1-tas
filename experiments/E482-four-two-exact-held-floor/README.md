@@ -41,3 +41,28 @@ input effects with the faster jump.
    calibrated displayed-axe checks. Preserve both ports,
    opposing directions and FM2 commands. Keep bulk
    observations in ignored local/experiments/E482.
+
+## Results
+
+The horizontal recurrence matches all 20 pinned updates.
+The six grounded layers end with 6,445 exact input states
+after 6940, including 156 with the required running cache.
+Across 80,744 grounded and post-launch comparisons, the
+last held X reaches at most **812.75** on 6938, with camera
+X681. The next whole camera pixel still needs **4/16**.
+
+The best projected raw-40 X on 6954 is **847.5625**, with
+gap 131 and force 172, matching the pinned E480 state.
+Every route tying both the best X and camera gap has that
+same terminal force. No modeled lead qualified for
+additional native or FCEUX replay. This bound covers
+the exact 6934 floor, grounded preparation through 6940
+and the fixed 6941 running jump.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+set -o pipefail
+experiment=experiments/E482-four-two-exact-held-floor
+python3 -B "$experiment/ground.py" | diff -u "$experiment/evidence.json" -
+```
