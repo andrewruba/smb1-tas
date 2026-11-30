@@ -571,6 +571,7 @@ R000 is the published reference. Later entries are locally verified project best
 | [E564: Launch from the earlier low pipe in the World 8 room](experiments/E564-four-two-early-low-pipe-launch/README.md) | partial_gain | R000 | A nine-update jump on 7411 and a grounded force preparation produce a distinct verified 7711 World 8 route. A matched sixteenth farther west delays roof release to 7632 and misses the inherited return. |
 | [E565: Advance the slow 4-2 roof reland's release](experiments/E565-four-two-slow-reland-early-release/README.md) | no_gain | R000 | The independent slow reland rejects both earlier run-offs. A pinned direct diagnostic reaches the right pipe on 7655 at X955/raw −13, one update before E197's direct support but with a weaker favorable return. |
 | [E566: Carry capped force into the wider source-pipe footing](experiments/E566-four-two-wide-landing-force/README.md) | no_gain | R000 | All 64 capped air forces and two physical landing controls yield 121 gap-133 footings. Exact brakes tie E435 and E557 on 7161; the complete 7160 diagnostic still needs 18/16 pixel. |
+| [E570: Prepare more horizontal force before the gap-132 crest](experiments/E570-four-two-sparse-precrest/README.md) | planned | R000 | Compare up to three pre-crest button changes, then check new real gap-132 ground phases against the E551 cap line. |
 
 See [the workflow](docs/WORKFLOW.md) for experiment setup, promotion, and commit conventions.
 Regenerate with `python3 scripts/update_progress.py`; verify with `python3 scripts/update_progress.py --check`.
