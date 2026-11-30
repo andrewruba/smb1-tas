@@ -47,3 +47,57 @@ then carry the same motion advantage toward the lift.
    calibrated displayed axe. Preserve controller 2,
    opposing directions and FM2 commands. Keep bulk
    output under ignored local/experiments/E492.
+
+4. If the projected early hops leave Mario airborne at
+   the lift launch, test the model's fastest grounded
+   recipe separately. Also try each one-to-four-update
+   Left+Right+B hold starting at 6950, followed by
+   ordinary Right+B. Deduplicate identical floor input.
+   Test fresh lift jumps on 6970–6975 with A15 or A17
+   so an earlier arrival can still meet the platform.
+   Allow at most 60 changed histories and 16,000 native
+   moves through 7055. Apply the same original-start
+   confirmation and scoring to any surviving lead.
+
+## Results
+
+The verified floor and camera model matches all 22
+unmodified movement updates from 6949 through 6971.
+Across 740,553 movement checks, the best held position
+is X861.8125, five sixteenths ahead of E489. The whole
+camera gap remains 122. From actual 6949 support, even
+the fastest freshly launched jump stays at Y138 or lower
+on screen through the 6960 second-strip reset deadline.
+The side-probe height band ends at Y135.
+
+The 48 immediate-hop trials miss the following lift
+launch and yield zero capped dry-shore states. The 48
+grounded continuation trials yield 36. Holding Left+Right+B
+on 6950–6953 raises raw speed from 21 to 23 on the final
+held update. Returning to Right+B from 6954 reaches raw 40
+earlier. Fresh Right+B+A on 6973 for 17 updates carries the
+increased speed over the lift. The two batches use 24,498
+native advances including the restored controls.
+
+| Frame | E489 X | Retuned X | Gain |
+| ---: | ---: | ---: | ---: |
+| 6953 | 861.5 | 861.8125 | 5/16 |
+| 6971 | 894.8125 | 898.4375 | 58/16 |
+| 6982 | 922.125 | 925.9375 | 61/16 |
+| 7044 | 1077.125 | 1080.9375 | 61/16 |
+| 7055 | 1104.625 | 1108.4375 | 61/16 |
+
+Original-start pinned FCEUX matches all 107 native samples
+through 7055 for the [retained movie](candidates/second-strip-floor-restart.fm2).
+The combined shore gain against E489's matched pre-recovery
+control is 65/16 pixels. The integer camera gap is still
+122 at the bridge and dry shore. E493 examines whether the
+additional pace can fund a later camera hold before the source.
+
+[Compact evidence](evidence.json)
+
+```sh
+set -o pipefail
+python3 -B experiments/E492-four-two-post-reset-floor-restart/restart.py \
+  | diff -u experiments/E492-four-two-post-reset-floor-restart/evidence.json -
+```

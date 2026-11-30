@@ -1,0 +1,183 @@
+{
+  "controls": {
+    "pinned": {
+      "remake": {
+        "matched_updates": 47,
+        "trace_sha256": "a3a4e19b8283b40b31cd1c37924ce74de6762621f87ddf471ede68fa8b267afb",
+        "movie_sha256": "192f82846d338f925eaf93a8cb81086429cdc2ed407f4140b370aa3c35be9b79",
+        "endpoint": {
+          "frame": 6843,
+          "x": 563.5,
+          "y": 84,
+          "camera": 431,
+          "gap": 132,
+          "speed": 40,
+          "force": 24,
+          "timer": 0,
+          "cached": 40
+        }
+      },
+      "early": {
+        "matched_updates": 47,
+        "trace_sha256": "0d0067ef01875b7b15c68b6618c3ed0b75bc7ac34f617d7a8efa36ff562e651c",
+        "movie_sha256": "e7b2e191d6b03a8b801665f3125d035aeac8b7586253f88b98b52703f56b5b46",
+        "endpoint": {
+          "frame": 6843,
+          "x": 563.125,
+          "y": 84,
+          "camera": 431,
+          "gap": 132,
+          "speed": 40,
+          "force": 52,
+          "timer": 0,
+          "cached": 40
+        }
+      }
+    },
+    "nesl_trace_sha256": "6832e616aecb91f97f215367ba15f71c9e42d79c523aea5254de2cbc99737e48"
+  },
+  "screens": {
+    "screen": {
+      "target_x": 563.5625,
+      "minimum_gap": 132,
+      "roots": 18,
+      "advances": 18802328,
+      "width": 24147,
+      "last_frame": 6821,
+      "interruptions": 0,
+      "outside": 0,
+      "mutable": 13696,
+      "head_upper_x": 563.5,
+      "head_leads": 0,
+      "dry_leads": 0,
+      "pinned": [
+        {
+          "root": "remake",
+          "endpoint": {
+            "frame": 6843,
+            "x": 547.1875,
+            "y": 84,
+            "camera": 415,
+            "gap": 132,
+            "speed": 38,
+            "force": 240,
+            "timer": 0,
+            "cached": 38
+          },
+          "kept": false,
+          "candidate_sha256": "d811dd00ec4f6684f8ddb064f6be2cfcd08cd98b561deb1813c848135534e24f",
+          "trace_sha256": "727553732072a7288aa39339f465efd5fc7851daad4d2834342870bfc22aa8d7",
+          "matched_prefix": 17,
+          "continuation_cut": false,
+          "head": {
+            "frame": 6814,
+            "x": 496.0,
+            "y": 77,
+            "camera": 364,
+            "gap": 132,
+            "speed": 24,
+            "force": 48,
+            "timer": 0,
+            "cached": 24
+          },
+          "tile_change": [
+            82,
+            35
+          ],
+          "head_y_speed": 0,
+          "first_floor": 6828,
+          "upper_x": 563.5
+        },
+        {
+          "root": "tie-21-inherited",
+          "endpoint": {
+            "frame": 6843,
+            "x": 547.1875,
+            "y": 84,
+            "camera": 415,
+            "gap": 132,
+            "speed": 38,
+            "force": 240,
+            "timer": 0,
+            "cached": 38
+          },
+          "kept": false,
+          "candidate_sha256": "1013c8d8b6d70491e24ee61e5fdd141fd286155b38c25f234605d1d2aa072071",
+          "trace_sha256": "22c87ad770846aaec15009ed74b29d9d7d82b3dc6efef20df673299e68ac978a",
+          "matched_prefix": 17,
+          "continuation_cut": false,
+          "head": {
+            "frame": 6814,
+            "x": 496.0,
+            "y": 77,
+            "camera": 364,
+            "gap": 132,
+            "speed": 24,
+            "force": 48,
+            "timer": 0,
+            "cached": 24
+          },
+          "tile_change": [
+            82,
+            35
+          ],
+          "head_y_speed": 0,
+          "first_floor": 6828,
+          "upper_x": 563.5
+        },
+        {
+          "root": "tie-21-right",
+          "endpoint": {
+            "frame": 6843,
+            "x": 544.8125,
+            "y": 84,
+            "camera": 412,
+            "gap": 132,
+            "speed": 38,
+            "force": 12,
+            "timer": 0,
+            "cached": 38
+          },
+          "kept": false,
+          "candidate_sha256": "1984c9a4a694ed49420063aabcc6313795d81ad623fe14b6c3babe48387812a3",
+          "trace_sha256": "d932f29d4605ac20d0039aea12c9bd7ef19c45f861674433a6ed90f7ff870e0f",
+          "matched_prefix": 18,
+          "continuation_cut": false,
+          "head": {
+            "frame": 6815,
+            "x": 496.0625,
+            "y": 77,
+            "camera": 364,
+            "gap": 132,
+            "speed": 24,
+            "force": 48,
+            "timer": 0,
+            "cached": 24
+          },
+          "tile_change": [
+            82,
+            35
+          ],
+          "head_y_speed": 0,
+          "first_floor": 6829,
+          "upper_x": 561.0625
+        }
+      ]
+    },
+    "wide": {
+      "target_x": 563.0625,
+      "minimum_gap": 133,
+      "roots": 18,
+      "advances": 22442016,
+      "width": 30549,
+      "last_frame": 6821,
+      "interruptions": 0,
+      "outside": 0,
+      "mutable": 6400,
+      "head_upper_x": 563.0,
+      "head_leads": 0,
+      "dry_leads": 0,
+      "pinned": []
+    }
+  }
+}

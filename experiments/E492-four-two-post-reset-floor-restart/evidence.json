@@ -1,0 +1,654 @@
+{
+  "checkpoint_frames": [
+    6953,
+    6971,
+    6982,
+    7044,
+    7055
+  ],
+  "checkpoint_fields": [
+    "x16",
+    "y",
+    "raw_x",
+    "gap",
+    "state",
+    "engine"
+  ],
+  "control": {
+    "movie_sha256": "8b69b8be06553c445cded00363c846abf3e6bb80cb4f2cba753ef0e78696e76d",
+    "trace_sha256": "6e49ff1cb64eab76515bd605dac435b33d12f4010d51de22995a71b33fb0c67a",
+    "matched_ground": 22,
+    "start": {
+      "frame": 6949,
+      "x": 856.625,
+      "y": 176,
+      "camera": 739,
+      "separation": 117,
+      "speed": 17,
+      "y_speed": 0,
+      "force": 48,
+      "facing": 2,
+      "moving": 1,
+      "state": 0,
+      "engine": 8,
+      "timer": 5,
+      "collision": 255,
+      "scroll": 1,
+      "destination": [
+        47,
+        0
+      ],
+      "slots": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "ids": [
+        0,
+        0,
+        6,
+        39,
+        0,
+        0
+      ]
+    },
+    "held": {
+      "frame": 6953,
+      "x": 861.5,
+      "y": 176,
+      "camera": 739,
+      "separation": 122,
+      "speed": 21,
+      "y_speed": 0,
+      "force": 164,
+      "facing": 1,
+      "moving": 1,
+      "state": 0,
+      "engine": 8,
+      "timer": 1,
+      "collision": 255,
+      "scroll": 1,
+      "destination": [
+        47,
+        0
+      ],
+      "slots": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "ids": [
+        0,
+        0,
+        6,
+        39,
+        0,
+        0
+      ]
+    },
+    "checkpoints": [
+      [
+        13784,
+        176,
+        21,
+        122,
+        0,
+        8
+      ],
+      [
+        14317,
+        176,
+        37,
+        122,
+        0,
+        8
+      ],
+      [
+        14754,
+        136,
+        40,
+        122,
+        1,
+        8
+      ],
+      [
+        17234,
+        176,
+        40,
+        122,
+        0,
+        8
+      ],
+      [
+        17674,
+        176,
+        40,
+        122,
+        0,
+        8
+      ]
+    ]
+  },
+  "side_bound": {
+    "date_max_cache_and_min_y_at_6960": {
+      "6950": [
+        17,
+        138
+      ],
+      "6951": [
+        19,
+        141
+      ],
+      "6952": [
+        21,
+        144
+      ],
+      "6953": [
+        23,
+        147
+      ],
+      "6954": [
+        25,
+        144
+      ],
+      "6955": [
+        27,
+        148
+      ],
+      "6956": [
+        29,
+        152
+      ],
+      "6957": [
+        31,
+        156
+      ],
+      "6958": [
+        33,
+        161
+      ],
+      "6959": [
+        35,
+        166
+      ],
+      "6960": [
+        37,
+        171
+      ]
+    },
+    "minimum_y": 138,
+    "latest_useful_reset": 6960
+  },
+  "model": {
+    "moves": 740553,
+    "ground_layers": {
+      "6950": 5,
+      "6951": 24,
+      "6952": 112,
+      "6953": 287,
+      "6954": 549,
+      "6955": 1108,
+      "6956": 1952,
+      "6957": 3360,
+      "6958": 5736,
+      "6959": 9475,
+      "6960": 14925,
+      "6961": 22155
+    },
+    "best_held_x16": 13789,
+    "best_held_gap": 122,
+    "projected": {
+      "hop-6955": [
+        122,
+        14375,
+        13840,
+        6955,
+        92,
+        [
+          67,
+          67,
+          67,
+          67,
+          65,
+          195
+        ]
+      ],
+      "hop-6956": [
+        122,
+        14375,
+        13867,
+        6956,
+        64,
+        [
+          67,
+          67,
+          67,
+          67,
+          65,
+          65,
+          195
+        ]
+      ],
+      "hop-6957": [
+        122,
+        14412,
+        13892,
+        6957,
+        140,
+        [
+          67,
+          67,
+          67,
+          67,
+          65,
+          65,
+          66,
+          195
+        ]
+      ],
+      "hop-6958": [
+        122,
+        14407,
+        13921,
+        6958,
+        112,
+        [
+          67,
+          67,
+          67,
+          67,
+          65,
+          65,
+          65,
+          66,
+          195
+        ]
+      ],
+      "hop-6959": [
+        122,
+        14402,
+        13951,
+        6959,
+        84,
+        [
+          67,
+          67,
+          67,
+          67,
+          65,
+          65,
+          65,
+          65,
+          66,
+          195
+        ]
+      ],
+      "hop-6960": [
+        122,
+        14396,
+        13982,
+        6960,
+        0,
+        [
+          67,
+          67,
+          67,
+          67,
+          65,
+          65,
+          65,
+          65,
+          65,
+          66,
+          195
+        ]
+      ],
+      "hop-6961": [
+        122,
+        14391,
+        14012,
+        6961,
+        228,
+        [
+          67,
+          67,
+          67,
+          67,
+          65,
+          65,
+          65,
+          65,
+          65,
+          65,
+          66,
+          195
+        ]
+      ],
+      "ground": [
+        122,
+        14375,
+        14014,
+        0,
+        180,
+        [
+          67,
+          67,
+          67,
+          67,
+          65,
+          65,
+          65,
+          65,
+          65,
+          65,
+          65,
+          65
+        ]
+      ]
+    }
+  },
+  "native": [
+    {
+      "receipt": {
+        "batch": "carry",
+        "trials": 48,
+        "advances": 12249,
+        "trace_sha256": "ea088b9c5f668f9c7321aab8a3b4ae6bbdd3703ae6555a5d73b843ce8f53a4db"
+      },
+      "dry_shore": 0,
+      "dry_shore_delta_x16_by_prefix": {},
+      "best_6971": {
+        "frame": 6971,
+        "x": 900.75,
+        "y": 154,
+        "camera": 778,
+        "separation": 122,
+        "speed": 40,
+        "y_speed": 3,
+        "force": 124,
+        "facing": 2,
+        "moving": 1,
+        "state": 1,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "ids": [
+          0,
+          0,
+          6,
+          39,
+          0,
+          0
+        ]
+      },
+      "bridge_given_gap": null
+    },
+    {
+      "receipt": {
+        "batch": "held-carry",
+        "trials": 48,
+        "advances": 12249,
+        "trace_sha256": "9b31da1de55a828ecbf745720236c1fc54033dc226664a90cd2994e070d088ad"
+      },
+      "dry_shore": 36,
+      "dry_shore_delta_x16_by_prefix": {
+        "lr1": 18,
+        "lr2": 35,
+        "lr3": 47,
+        "lr4": 61
+      },
+      "best_6971": {
+        "frame": 6971,
+        "x": 898.4375,
+        "y": 166,
+        "camera": 776,
+        "separation": 122,
+        "speed": 40,
+        "y_speed": -5,
+        "force": 156,
+        "facing": 1,
+        "moving": 1,
+        "state": 1,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 3,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "ids": [
+          0,
+          0,
+          6,
+          39,
+          0,
+          0
+        ]
+      },
+      "bridge_given_gap": 14815
+    }
+  ],
+  "pinned": {
+    "label": "lr4-lift6973-a17",
+    "batch": "held-carry",
+    "movie": "candidates/second-strip-floor-restart.fm2",
+    "sha256": "b2f0b4327f32009587c07623eeacfa0623c6b8fda7db73ed8b2677d9e36c3a2d",
+    "trace_sha256": "28bef843c1017b154b91df6db27d7c04890183f761541adaf091a52eaa9bb684",
+    "matched_samples": 107,
+    "points": [
+      {
+        "frame": 6953,
+        "x": 861.8125,
+        "y": 176,
+        "camera": 739,
+        "separation": 122,
+        "speed": 23,
+        "y_speed": 0,
+        "force": 176,
+        "facing": 3,
+        "moving": 1,
+        "state": 0,
+        "engine": 8,
+        "timer": 1,
+        "collision": 255,
+        "scroll": 1,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "ids": [
+          0,
+          0,
+          6,
+          39,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 6971,
+        "x": 898.4375,
+        "y": 176,
+        "camera": 776,
+        "separation": 122,
+        "speed": 40,
+        "y_speed": 0,
+        "force": 156,
+        "facing": 1,
+        "moving": 1,
+        "state": 0,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 3,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "ids": [
+          0,
+          0,
+          6,
+          39,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 6982,
+        "x": 925.9375,
+        "y": 133,
+        "camera": 803,
+        "separation": 122,
+        "speed": 40,
+        "y_speed": -4,
+        "force": 104,
+        "facing": 1,
+        "moving": 1,
+        "state": 1,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "ids": [
+          13,
+          0,
+          6,
+          39,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 7044,
+        "x": 1080.9375,
+        "y": 176,
+        "camera": 958,
+        "separation": 122,
+        "speed": 40,
+        "y_speed": 0,
+        "force": 160,
+        "facing": 1,
+        "moving": 1,
+        "state": 0,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "ids": [
+          13,
+          13,
+          0,
+          39,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 7055,
+        "x": 1108.4375,
+        "y": 176,
+        "camera": 986,
+        "separation": 122,
+        "speed": 40,
+        "y_speed": 0,
+        "force": 108,
+        "facing": 1,
+        "moving": 1,
+        "state": 0,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 3,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "ids": [
+          13,
+          13,
+          0,
+          39,
+          0,
+          0
+        ]
+      }
+    ]
+  }
+}
