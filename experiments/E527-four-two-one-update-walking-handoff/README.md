@@ -36,4 +36,42 @@ the measured cap shelf and test the closest real inputs.
    by 7710, playable 8-1 by 7912 and calibrated axe. Keep
    bulk evidence under ignored `local/experiments/E527/`.
 
-Results pending.
+The first comparison attains the charged X bound with an
+actual west correction. Verify that diagnostic from the
+original start through 6938, with its generated FM2 and
+full trace kept in ignored output.
+
+## Results
+
+The 6901 walking jump has four grounded preparation steps
+from the pinned shelf. E477's favorable bound gives all four
+raw 40. Leaving the real final speed cache at 24 or less
+costs at least 16/16 pixel on the last step. The earliest
+6923 foot can therefore reach at most **X791.5625** before
+collision, 7/16 pixel short of the X680 camera threshold.
+
+Even granting all seven inward feet after the first west
+correction and two more sixteenths of forward movement on
+6931, the left-side probe can start no farther east than
+**X797.6875**, 5/16 short of X798. This compares the two
+ordinary running-shelf preparations for E477's hypothetical
+walking-class handoff. An earlier displacement or contact
+before the measured shelf is outside the bound.
+
+The 20 distinct histories take **7,820 native advances**.
+Fourteen select the walking jump and six retain a running
+cache. Left+Right+B on 6900 and A17 on 6901 match the
+charged bound at the first foot. The actual west correction
+leaves **X790.5625/Y53 at camera X679 on 6923**. The side
+check on 6931 leaves X796.5/Y65 with Right blocked. All 43
+samples match independently pinned original-start FCEUX.
+The local diagnostic is reproducible from the batch.
+No earlier inward handoff or intended source replay qualifies.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+set -o pipefail
+experiment=experiments/E527-four-two-one-update-walking-handoff
+python3 -B "$experiment/handoff.py" | diff -u "$experiment/evidence.json" -
+```

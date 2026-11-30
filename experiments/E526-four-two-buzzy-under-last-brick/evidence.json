@@ -1,0 +1,535 @@
+{
+  "bounds": {
+    "pipe_feet": [
+      7106,
+      7122
+    ],
+    "brick_feet": [
+      7119,
+      7134
+    ],
+    "first_right_probe": 7106,
+    "first_pipe_y": 96,
+    "brick_y": 144,
+    "theoretical_max_capped_brick_box_bottom": 148,
+    "ordinary_buzzy_box_top": 193,
+    "dry_release_histories": 64,
+    "checked_warm_frames": 13,
+    "maximum_provisional_y_at_first_probe": 86,
+    "maximum_y_while_over_tall_pipe": 71
+  },
+  "controls": {
+    "original": {
+      "movie_sha256": "c5ad38c3a1bfeb6b61774564e0f1828f882cd382f2567118bf5d5843ad2f4f51",
+      "trace_sha256": "8a37de55d773909cb31518f5838ec2022f4ada511e21e2f61427cdb514752d3a",
+      "horizontal": [
+        {
+          "frame": 7127,
+          "x": 1289.0625,
+          "y": 47,
+          "speed": 40,
+          "y_speed": 3,
+          "player_box": [
+            126,
+            67,
+            136,
+            79
+          ],
+          "buzzy_box": [
+            136,
+            193,
+            148,
+            205
+          ],
+          "buzzy_x": 1300,
+          "buzzy_y": 184
+        },
+        {
+          "frame": 7129,
+          "x": 1294.0625,
+          "y": 56,
+          "speed": 40,
+          "y_speed": 5,
+          "player_box": [
+            126,
+            76,
+            136,
+            88
+          ],
+          "buzzy_box": [
+            130,
+            193,
+            142,
+            205
+          ],
+          "buzzy_x": 1299,
+          "buzzy_y": 184
+        },
+        {
+          "frame": 7131,
+          "x": 1299.0625,
+          "y": 65,
+          "speed": 40,
+          "y_speed": 4,
+          "player_box": [
+            126,
+            85,
+            136,
+            97
+          ],
+          "buzzy_box": [
+            124,
+            193,
+            136,
+            205
+          ],
+          "buzzy_x": 1298,
+          "buzzy_y": 184
+        },
+        {
+          "frame": 7133,
+          "x": 1304.0625,
+          "y": 73,
+          "speed": 40,
+          "y_speed": 4,
+          "player_box": [
+            126,
+            93,
+            136,
+            105
+          ],
+          "buzzy_box": [
+            118,
+            193,
+            130,
+            205
+          ],
+          "buzzy_x": 1297,
+          "buzzy_y": 184
+        }
+      ],
+      "capped_contact_updates": [
+        7127,
+        7129,
+        7131,
+        7133
+      ],
+      "lowest_capped_box_edge": 105,
+      "first_cap_loss": null,
+      "stomp_updates": [],
+      "cap_through_end": true
+    },
+    "warm": {
+      "tape": "n7055-a29-t7094-a16",
+      "movie_sha256": "7d2019103a4711cbe0d2d5679a3917ddfaa30b446a26dbab09539b2e1006a307",
+      "trace_sha256": "7be08ccfb99b82dd22750f0e9bdf49f141377d35506215cfc5a607ede4b9639e",
+      "horizontal": [
+        {
+          "frame": 7127,
+          "x": 1289.0625,
+          "y": 82,
+          "speed": 40,
+          "y_speed": 4,
+          "player_box": [
+            126,
+            102,
+            136,
+            114
+          ],
+          "buzzy_box": [
+            136,
+            193,
+            148,
+            205
+          ],
+          "buzzy_x": 1300,
+          "buzzy_y": 184
+        },
+        {
+          "frame": 7129,
+          "x": 1294.0625,
+          "y": 90,
+          "speed": 40,
+          "y_speed": 4,
+          "player_box": [
+            126,
+            110,
+            136,
+            122
+          ],
+          "buzzy_box": [
+            130,
+            193,
+            142,
+            205
+          ],
+          "buzzy_x": 1299,
+          "buzzy_y": 184
+        },
+        {
+          "frame": 7131,
+          "x": 1299.0625,
+          "y": 98,
+          "speed": 40,
+          "y_speed": 4,
+          "player_box": [
+            126,
+            118,
+            136,
+            130
+          ],
+          "buzzy_box": [
+            124,
+            193,
+            136,
+            205
+          ],
+          "buzzy_x": 1298,
+          "buzzy_y": 184
+        },
+        {
+          "frame": 7133,
+          "x": 1304.0625,
+          "y": 106,
+          "speed": 40,
+          "y_speed": 4,
+          "player_box": [
+            126,
+            126,
+            136,
+            138
+          ],
+          "buzzy_box": [
+            118,
+            193,
+            130,
+            205
+          ],
+          "buzzy_x": 1297,
+          "buzzy_y": 184
+        }
+      ],
+      "capped_contact_updates": [
+        7127,
+        7129,
+        7131,
+        7133
+      ],
+      "lowest_capped_box_edge": 138,
+      "first_cap_loss": null,
+      "stomp_updates": [],
+      "cap_through_end": true
+    },
+    "lift": {
+      "tape": "root0-n7053-a31-t7094-a17",
+      "movie_sha256": "7f745c047f0bf1a0c016dc4bb3cb24153fe1f81f52b0748867cebdb91d936c5e",
+      "trace_sha256": "1807cf2a64a160055ede4da46461a8225878c43a1fa4659115e4887984d27ca6",
+      "horizontal": [
+        {
+          "frame": 7127,
+          "x": 1289.0625,
+          "y": 77,
+          "speed": 40,
+          "y_speed": 4,
+          "player_box": [
+            126,
+            97,
+            136,
+            109
+          ],
+          "buzzy_box": [
+            136,
+            193,
+            148,
+            205
+          ],
+          "buzzy_x": 1300,
+          "buzzy_y": 184
+        },
+        {
+          "frame": 7129,
+          "x": 1294.0625,
+          "y": 85,
+          "speed": 40,
+          "y_speed": 4,
+          "player_box": [
+            126,
+            105,
+            136,
+            117
+          ],
+          "buzzy_box": [
+            130,
+            193,
+            142,
+            205
+          ],
+          "buzzy_x": 1299,
+          "buzzy_y": 184
+        },
+        {
+          "frame": 7131,
+          "x": 1299.0625,
+          "y": 93,
+          "speed": 40,
+          "y_speed": 4,
+          "player_box": [
+            126,
+            113,
+            136,
+            125
+          ],
+          "buzzy_box": [
+            124,
+            193,
+            136,
+            205
+          ],
+          "buzzy_x": 1298,
+          "buzzy_y": 184
+        },
+        {
+          "frame": 7133,
+          "x": 1304.0625,
+          "y": 101,
+          "speed": 40,
+          "y_speed": 4,
+          "player_box": [
+            126,
+            121,
+            136,
+            133
+          ],
+          "buzzy_box": [
+            118,
+            193,
+            130,
+            205
+          ],
+          "buzzy_x": 1297,
+          "buzzy_y": 184
+        }
+      ],
+      "capped_contact_updates": [
+        7127,
+        7129,
+        7131,
+        7133
+      ],
+      "lowest_capped_box_edge": 133,
+      "first_cap_loss": null,
+      "stomp_updates": [],
+      "cap_through_end": true
+    }
+  },
+  "advances": 7533,
+  "native_trace_sha256": "6faae385f754eea6d476f8840881ff25885b91554c65c8e925d32f827fca8fb0",
+  "outcomes": {
+    "j7094-a5": {
+      "horizontal": [],
+      "capped_contact_updates": [],
+      "lowest_capped_box_edge": null,
+      "first_cap_loss": {
+        "frame": 7106,
+        "x": 1235.5625,
+        "y": 70,
+        "engine": 8,
+        "speed": 0,
+        "timer": 16,
+        "collision": 254
+      },
+      "stomp_updates": [],
+      "cap_through_end": false
+    },
+    "j7094-a6": {
+      "horizontal": [],
+      "capped_contact_updates": [],
+      "lowest_capped_box_edge": null,
+      "first_cap_loss": {
+        "frame": 7111,
+        "x": 1249.0625,
+        "y": 64,
+        "engine": 11,
+        "speed": 0,
+        "timer": 0,
+        "collision": 255,
+        "player_box": [
+          126,
+          84,
+          136,
+          96
+        ],
+        "piranha_box": [
+          133,
+          86,
+          143,
+          92
+        ]
+      },
+      "stomp_updates": [],
+      "cap_through_end": false
+    },
+    "j7094-a7": {
+      "horizontal": [],
+      "capped_contact_updates": [],
+      "lowest_capped_box_edge": null,
+      "first_cap_loss": {
+        "frame": 7111,
+        "x": 1249.0625,
+        "y": 64,
+        "engine": 11,
+        "speed": 0,
+        "timer": 0,
+        "collision": 255,
+        "player_box": [
+          126,
+          84,
+          136,
+          96
+        ],
+        "piranha_box": [
+          133,
+          86,
+          143,
+          92
+        ]
+      },
+      "stomp_updates": [],
+      "cap_through_end": false
+    },
+    "j7094-a8": {
+      "horizontal": [],
+      "capped_contact_updates": [],
+      "lowest_capped_box_edge": null,
+      "first_cap_loss": {
+        "frame": 7111,
+        "x": 1249.0625,
+        "y": 64,
+        "engine": 11,
+        "speed": 0,
+        "timer": 0,
+        "collision": 255,
+        "player_box": [
+          126,
+          84,
+          136,
+          96
+        ],
+        "piranha_box": [
+          133,
+          86,
+          143,
+          92
+        ]
+      },
+      "stomp_updates": [],
+      "cap_through_end": false
+    },
+    "j7095-a5": {
+      "horizontal": [],
+      "capped_contact_updates": [],
+      "lowest_capped_box_edge": null,
+      "first_cap_loss": {
+        "frame": 7107,
+        "x": 1238.0625,
+        "y": 70,
+        "engine": 8,
+        "speed": 0,
+        "timer": 16,
+        "collision": 254
+      },
+      "stomp_updates": [],
+      "cap_through_end": false
+    },
+    "j7095-a6": {
+      "horizontal": [],
+      "capped_contact_updates": [],
+      "lowest_capped_box_edge": null,
+      "first_cap_loss": {
+        "frame": 7111,
+        "x": 1249.0625,
+        "y": 64,
+        "engine": 11,
+        "speed": 0,
+        "timer": 0,
+        "collision": 255,
+        "player_box": [
+          126,
+          84,
+          136,
+          96
+        ],
+        "piranha_box": [
+          133,
+          86,
+          143,
+          92
+        ]
+      },
+      "stomp_updates": [],
+      "cap_through_end": false
+    },
+    "j7095-a7": {
+      "horizontal": [],
+      "capped_contact_updates": [],
+      "lowest_capped_box_edge": null,
+      "first_cap_loss": {
+        "frame": 7111,
+        "x": 1249.0625,
+        "y": 64,
+        "engine": 11,
+        "speed": 0,
+        "timer": 0,
+        "collision": 255,
+        "player_box": [
+          126,
+          84,
+          136,
+          96
+        ],
+        "piranha_box": [
+          133,
+          86,
+          143,
+          92
+        ]
+      },
+      "stomp_updates": [],
+      "cap_through_end": false
+    },
+    "j7095-a8": {
+      "horizontal": [],
+      "capped_contact_updates": [],
+      "lowest_capped_box_edge": null,
+      "first_cap_loss": {
+        "frame": 7111,
+        "x": 1249.0625,
+        "y": 62,
+        "engine": 11,
+        "speed": 0,
+        "timer": 0,
+        "collision": 255,
+        "player_box": [
+          126,
+          82,
+          136,
+          94
+        ],
+        "piranha_box": [
+          133,
+          86,
+          143,
+          92
+        ]
+      },
+      "stomp_updates": [],
+      "cap_through_end": false
+    }
+  },
+  "pinned": {
+    "tape": "j7095-a8",
+    "movie_sha256": "a790d477ac96d031276bf29eb73b055b85fd13b4cb8584a16d005bab7e094426",
+    "trace_sha256": "72836b1eb7c15e204f93017a643ebaf1a03875463b4d29c3ebd7822ae8b4fc31",
+    "matching_samples": 45
+  }
+}
