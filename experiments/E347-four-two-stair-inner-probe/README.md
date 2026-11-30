@@ -55,3 +55,15 @@ an original-start calibrated finish if the split advances. Keep all
 original commands and both controller ports except the named
 controller 1 masks, including simultaneous directions. Store bulk
 evidence under ignored `local/experiments/E347/`.
+
+## Cover each dry speed class
+
+The first pass exhausted its cumulative bound in the running class.
+Use an admissible reverse position screen that grants any horizontal
+step up to the raw cap and any sign-compatible one-pixel response.
+The forward comparison still uses each simulated raw speed and the
+actual order of the probes. Give each of the three speed classes its
+own twelve-million-move allowance. Try the arcs whose apex is closest
+to Y37 first, then the other arcs. Keep the same position, depth,
+model layer and gameplay limits. Report any incomplete coverage
+separately by class.
