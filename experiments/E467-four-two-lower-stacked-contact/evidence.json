@@ -1,0 +1,175 @@
+{
+  "at_camera": {},
+  "contact_groups": {
+    "676/132": 1,
+    "676/64": 12,
+    "676/65": 6,
+    "676/66": 6,
+    "676/67": 12,
+    "676/68": 18,
+    "676/69": 6,
+    "676/70": 24,
+    "676/71": 18,
+    "678/71": 6,
+    "741/131": 36,
+    "741/132": 108
+  },
+  "first_contacts": 253,
+  "followup": null,
+  "highest_held": {
+    "first": {
+      "camera": 676,
+      "collision": 254,
+      "force": 56,
+      "frame": 6912,
+      "separation": 111,
+      "side_timer": 16,
+      "speed": 0,
+      "state": 1,
+      "x": 787.0,
+      "y": 71
+    },
+    "ground": {
+      "camera": 676,
+      "collision": 255,
+      "force": 24,
+      "frame": 6924,
+      "separation": 117,
+      "side_timer": 4,
+      "speed": 18,
+      "state": 0,
+      "x": 793.5,
+      "y": 112
+    },
+    "head": null,
+    "held": {
+      "camera": 676,
+      "collision": 255,
+      "force": 168,
+      "frame": 6927,
+      "separation": 121,
+      "side_timer": 1,
+      "speed": 21,
+      "state": 0,
+      "x": 797.25,
+      "y": 112
+    }
+  },
+  "lower_approach_bound": {
+    "dry_classes": {
+      "0": {
+        "crossing_updates": 32,
+        "max_crossing_y": 116,
+        "max_rise_in_y": 5,
+        "profiles": 32
+      },
+      "16": {
+        "crossing_updates": 35,
+        "max_crossing_y": 116,
+        "max_rise_in_y": 5,
+        "profiles": 35
+      },
+      "25": {
+        "crossing_updates": 32,
+        "max_crossing_y": 115,
+        "max_rise_in_y": 4,
+        "profiles": 32
+      }
+    },
+    "first_foot_x": 788,
+    "maximum_camera": 678,
+    "maximum_incoming_x": 790.4375,
+    "measured_runoff_y": {
+      "6903": 112,
+      "6904": 112,
+      "6905": 113,
+      "6906": 114,
+      "6907": 116,
+      "6908": 118,
+      "6909": 121,
+      "6910": 124,
+      "6911": 128,
+      "6912": 132
+    }
+  },
+  "lower_roots_at_camera": 0,
+  "opening": {
+    "control": {
+      "original_sha256": "34b561360c2b79f3d9f47b9b60d31508ed16b6c02d47787f82cf4f204fea8dc3",
+      "start": {
+        "camera": 636,
+        "collision": 255,
+        "force": 24,
+        "frame": 6896,
+        "separation": 112,
+        "side_timer": 0,
+        "speed": 40,
+        "state": 0,
+        "x": 748.0625,
+        "y": 112
+      },
+      "trace_sha256": "7e9a4a0ea957e43b8bb808fde2d7ed5995fcda60a67ab80398a2531dbc75a87d"
+    },
+    "counters": {
+      "comparison_frames": 48,
+      "control_replays": 1,
+      "emulated_frames": 19136,
+      "episodes": 254
+    },
+    "matched_control": 49,
+    "trace_sha256": "1e39edd767a22688500119527ec921da7f059fca3dd67e89ae752b3422926523"
+  },
+  "prior_descents": {
+    "descent": {
+      "farthest_camera": 676,
+      "first_stops": 137,
+      "lower_stops": 93,
+      "trace_sha256": "a84757f08360d82509871df063f16a785f4e286d7f26f16d066573d06dd02a7c"
+    },
+    "early-descent": {
+      "farthest_camera": 676,
+      "first_stops": 157,
+      "lower_stops": 157,
+      "trace_sha256": "507640c562a9cd59deddf0f7b2e6b080769030ee58fa7d04a1634542f2b87496"
+    }
+  },
+  "runoff": {
+    "first": {
+      "camera": 676,
+      "collision": 254,
+      "force": 88,
+      "frame": 6912,
+      "separation": 111,
+      "side_timer": 16,
+      "speed": 0,
+      "state": 2,
+      "x": 787.0625,
+      "y": 132
+    },
+    "ground": {
+      "camera": 676,
+      "collision": 255,
+      "force": 120,
+      "frame": 6923,
+      "separation": 113,
+      "side_timer": 5,
+      "speed": 8,
+      "state": 0,
+      "x": 789.75,
+      "y": 176
+    },
+    "head": null,
+    "held": {
+      "camera": 676,
+      "collision": 255,
+      "force": 8,
+      "frame": 6927,
+      "separation": 116,
+      "side_timer": 1,
+      "speed": 12,
+      "state": 0,
+      "x": 792.375,
+      "y": 176
+    }
+  }
+}
