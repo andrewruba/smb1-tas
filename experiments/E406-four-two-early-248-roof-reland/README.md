@@ -63,3 +63,33 @@ bound starts from the E310 east-facing setup.
 The comparison fixes one A2 hop and an ordinary final drop.
 Longer first holds, a fresh second jump and other starting
 coordinates are separate.
+
+## Pinned reland
+
+The two-update A hold returns to Y32 on 7569 at X814.5625
+with raw and cached speed 40, force 212, leftward facing and
+rightward movement. The stored Y fraction is exactly 248,
+the timer is zero and the side mask is clear. Pinned FCEUX
+from the original start matches all 24 native RAM samples.
+
+## Force phases and releases
+
+All 64 E402 controller preparations preserve the measured
+reland fields apart from horizontal force. The fixed hop
+adds 48 to that force modulo 256. The evidence maps each
+reland force to its authenticated E402 button preparation.
+The prefix and hop check verifies 19,328 updates.
+
+The exact grounded comparison completes both release dates
+in 27,141,127 represented advances, with a peak of 146,919
+states. None of the 64 controller-backed origins reaches
+any of the 416 releases on 7630 or the 528 on 7631. No
+earlier pipe route qualifies for playback. The verified
+World 8 latch remains 7711.
+
+[Pinned movie](candidates/early-left-248.fm2) · [Evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+python3 -B experiments/E406-four-two-early-248-roof-reland/medium_reland.py compare \
+  | diff -u experiments/E406-four-two-early-248-roof-reland/evidence.json -
+```

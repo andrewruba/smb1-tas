@@ -139,7 +139,8 @@ Reproduce with the pinned parent traces available under
 and replay receipts in `local/experiments/E404/compare.json`.
 
 ```sh
-python3 -B experiments/E404-four-two-shifted-west-roof-support/shifted.py compare
+python3 -B experiments/E404-four-two-shifted-west-roof-support/shifted.py compare \
+  | diff -u experiments/E404-four-two-shifted-west-roof-support/evidence.json -
 ```
 
 [Pinned east-facing movie](candidates/east.fm2) · [Pinned west-facing movie](candidates/west.fm2) · [Evidence](evidence.json) · [Result rows](results.csv)

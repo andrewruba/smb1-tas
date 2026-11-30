@@ -167,7 +167,7 @@ def preparations(label, samples, cap_coasts):
         assert motion[1] == force
     return preparations, dict(anchor=phase.FIRST, first_coasts=len(first), late_coasts=late,
                               turn_compatible=turn_compatible, checked_updates=checks + len(late),
-                              supported=len(preparations), minimum_toggles={f: len(p) for f, p in preparations.items()},
+                              supported=len(preparations), minimum_toggles={str(f): len(p) for f, p in preparations.items()},
                               grants=sorted(set(RESIDUES).difference(preparations)))
 
 
