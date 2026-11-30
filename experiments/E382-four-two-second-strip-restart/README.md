@@ -82,3 +82,56 @@ and remaining timer values against both bounds directly.
 Keep exhaustive output under ignored `local/experiments/E382/`.
 Retain compact partition counts and leading poses here. A modeled
 projection or earlier arrival at the wrong pipe earns no time saving.
+
+## First screen
+
+The pinned controls reproduce 59 airborne samples, 14 deep resets
+and five side resets. The E346 west-stop trace agrees on the first
+side stop and records no later timer refresh in its selected
+continuation. All 91 terrain cells at X800–896 agree across its
+47 observed updates.
+
+The [first receipt](evidence-first.json) records 689 of 693 distinct
+dated profiles, all running and medium walking profiles, and 80
+million transitions. The screen stops during the slow walking 6928
+A29 profile. A30, A31 and A32–35 remain unprocessed. Of the 50 scored
+groups, the strongest two use running A11 on 6925 or 6926. They end
+with a right-side probe against the west face on 6949 or 6950, at
+X858.0625 and camera X740. The 15 held updates can reach X871.875,
+giving 131 integer camera pixels. Their projected 6982 positions
+are X914.4375 and X911.9375. Neither passes the joint gate.
+
+The screen covers one continuous held-camera contact chain. It
+ends a chain at timer 1 or when the descending player passes Y135.
+A later hold after expiry is outside this comparison. The approach
+grants cap 40 to the running class and 24 to both walking classes
+before first contact. After contact all classes receive the cap-40
+and two-raw-unit relaxation. At equal movement state and camera, a
+larger timer preserves every dry contact that can occur within a
+shorter continuous hold. The timer is read by `ScrollHandler`,
+while the probes and dry movement use the same state regardless
+of the timer value.
+
+```sh
+python3 -B experiments/E382-four-two-second-strip-restart/restart.py \
+  | diff -u experiments/E382-four-two-second-strip-restart/evidence-first.json -
+```
+
+## Four-profile continuation plan
+
+Reconstruct only the four remaining slow walking profiles from the
+first receipt and the pinned vertical recurrence. Check the seven
+loaded columns at X800–896 and in particular the sampled terrain for
+the held corridor X832–897 against both replay controls. Give every
+profile the latest possible first ascending side refresh at any
+horizontal pose in the held corridor. For each vertical update
+through the first possible deep foot, record whether any ground or
+side probe can refresh the timer without changing the dry arc. If
+each profile needs more than 15 updates between possible contacts,
+the continuous hold ends before that deep foot. For these four
+profiles also check whether the first possible later reset leaves
+enough updates to regain raw 40 by 6982. Allow at most 240 vertical
+samples and 20,000 terrain-probe checks. If a continuous hold
+survives the scalar check, record that profile as incomplete before
+defining any further search. This continuation runs no controller
+movies and does not repeat the first screen.
