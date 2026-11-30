@@ -47,3 +47,31 @@ a better turn on the first descent through roof height.
    the complete run from the original start in pinned FCEUX and compare
    the calibrated displayed axe endpoint. Keep full search trees and
    traces under ignored `local/experiments/E355/`.
+
+## Result
+
+The E132 archive contains all 64 force-byte residues divisible by
+four at the same lock state, including the pinned E122 motion.
+The E350 model again matches 70 updates of the unchanged movie and
+70 updates of each pinned E315 jump control. The controls sample a
+direct fall at X957/Y32 on 7626 and a roof reland at X954.375/Y32 on
+7625.
+
+The pooled comparison completes all 100 launch and fall cohorts in
+28,640,318 movement checks, with a largest layer of 78,208 states.
+Across 73 populated cohorts it admits 151,472 horizontal states at
+the first downward roof-height sample, including X positions granted
+by the farthest-position bound. None produces a first pipe support
+or bypass compatible with the most favorable return to the mouth
+on 7710. No new movie qualified for a timing replay. The comparison
+covers a single direct jump from the recorded lock position.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+mkdir -p local/experiments/E355
+python3 -B experiments/E355-four-two-direct-jump-movement-phases/phases.py screen \
+  > local/experiments/E355/screen.json
+python3 -B experiments/E355-four-two-direct-jump-movement-phases/phases.py report \
+  | diff -u experiments/E355-four-two-direct-jump-movement-phases/evidence.json -
+```

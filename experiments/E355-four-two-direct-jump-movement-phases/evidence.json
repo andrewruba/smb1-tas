@@ -1,0 +1,72 @@
+{
+  "screen_sha256": "93acd855f44870e905ebcb681d629fc3b6bba672fca6912acdfbd3333b0a5cbc",
+  "controls": {
+    "parent": {
+      "parent_movie_sha256": "2410d4d8c12f2730db20185fd8515c009a3a54cf50688eaa1eb595ee221c5668",
+      "parent_trace_sha256": "def79bd2360e3f03c8af84ffdbe19600819af1035c67159ad5059e8915f312e1",
+      "terrain_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477"
+    },
+    "fresh_controls": {
+      "falling-lip": {
+        "trace_sha256": "87b7aa6f47256480d3ceee5b773122d8427397e5193046621452fea1b3f8c2b9",
+        "matched_updates": 70,
+        "launch": 7597,
+        "hold": 7,
+        "gate_frame": 7626,
+        "gate_x": 957.0,
+        "gate_y": 32,
+        "gate_airborne": true
+      },
+      "support": {
+        "trace_sha256": "52fa5385d5d4e806f748d95d55cdcdc37182f5546196688ead9e40dff4f54a4e",
+        "matched_updates": 70,
+        "launch": 7599,
+        "hold": 5,
+        "gate_frame": 7625,
+        "gate_x": 954.375,
+        "gate_y": 32,
+        "gate_airborne": false
+      }
+    },
+    "wall_projection": 814.25,
+    "first_gate": 7626,
+    "last_gate": 7652,
+    "pre_gate_x_floor": 849.5625,
+    "additional_holds_after_deadline": {
+      "96/33": 7653,
+      "96/34": 7653,
+      "96/35": 7654
+    }
+  },
+  "measured": {
+    "trace_sha256": "5642d485b558a8d92dc847059d905c379d80695b2a20199437190e36ff194f75",
+    "manifest_sha256": "0a600df964f2df23b434ccac33d5ae04e1352d33723e88338de903f9d4e25f79",
+    "measured_states": 64
+  },
+  "E350_evidence_sha256": "dd1afed5f5d9dd0b26368bbf6fab6951d9418ad86be599d6b37174e607d73bb1",
+  "E350_relaxed_sha256": "aaee97cb636173f2611804e22a433127fc6609ed99fc08c3c7cca31d90b544ec",
+  "exact": {
+    "roots": 64,
+    "cohorts": 100,
+    "complete": 100,
+    "movement_checks": 28640318,
+    "advances_by_stage": {
+      "ground": 3609104,
+      "launch": 977061,
+      "ascent": 9820089,
+      "descent": 14234064
+    },
+    "peak_by_stage": {
+      "ground": 78208,
+      "launch": 3021,
+      "ascent": 7983,
+      "descent": 9290
+    },
+    "interruption": null
+  },
+  "admitted_cohorts": 73,
+  "exact_phase_gates": 151472,
+  "supports": 0,
+  "bypasses": 0,
+  "qualifying_cohorts": []
+}
