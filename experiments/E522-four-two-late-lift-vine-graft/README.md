@@ -42,4 +42,45 @@ a different actor or camera state at the source.
    controllers, opposite direction pairs and movie commands.
    Keep bulk data under ignored `local/experiments/E522/`.
 
-Results pending.
+## Results
+
+The 178 lift inputs take **18,701 native advances**. They
+produce 137 running shore histories, 37 vine activations
+and 37 capped shore histories with no X1352 plant. Twenty-seven
+of the plant-free histories tie the existing X1109.0625 and
+gap 123 while changing the vine date or the allocation state.
+The earliest of those stands on dry ground on 7050. E512's
+plant-free line already stands on 7047. No new tape banks
+a position fraction or camera pixel through the shore.
+
+Fresh A20 on 7002 grows the vine on **7022**. Fresh A21 on
+7003 grows it on 7024. E512 grows it on 7018. The later
+activation changes where the objects are stored: on 7058
+the X1256 plant has slot 1 and the ordinary vine has slot 2.
+E512 uses the opposite order. The five ordinary slots are
+occupied during the initial source-plant allocation in both
+new prefixes.
+
+Their 18 near and 12 tall-pipe continuations take **18,250
+native advances**. Both selected prefixes reach the best safe
+foot on **7147 at X1339.0625/Y128, camera X1216**. It ties
+E512's position with the plant absent. None of the new
+continuations shows an ordinary slot vacancy in the X1105–1153
+Buzzy window. No new Buzzy appears east of X1380. On the
+capped source line, only four ordinary slots remain by the
+destination rewrite. It changes to 66/8 on 7149.
+
+The [retained movie](candidates/late-lift-vine.fm2) uses A20 on
+7002, A31 on 7053 and A23 on 7094. All 123 saved native
+observations match original-start FCEUX through 7163. The
+different lift and object phase survives to the source and
+ties its closest safe foot. No earlier intended source mouth
+or frame-rule gain qualifies.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+set -o pipefail
+experiment=experiments/E522-four-two-late-lift-vine-graft
+python3 -B "$experiment/graft.py" | diff -u "$experiment/evidence.json" -
+```
