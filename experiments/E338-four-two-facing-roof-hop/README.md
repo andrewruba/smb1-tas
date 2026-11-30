@@ -49,3 +49,42 @@ on the strongest distinct changed support. An optimistic return
 of X812.9375 or farther west earns an actual World 8 Down latch
 and 8-1 timing comparison. A qualified split earns full original-start
 verification. Store exhaustive evidence under `local/experiments/E338/`.
+
+## Result
+
+The model matches all 70 pinned parent updates. It compares
+10,681 base histories and 25,757 corner variants across 409
+retained prefixes, for 1,505,828 movement advances. The stock
+approach is already airborne at the proposed preparation for
+a jump on 7628, so none of the eight A holds at that launch date
+would produce the specified grounded preparation. The harness
+matches the model on all 504 movement updates in seven changed
+replays and completes the direct and restored controls.
+
+| Grounded preparation | Best right-pipe support | X on 7710 with relaxed return | Distance to mouth |
+| --- | --- | ---: | ---: |
+| Left+B | 7656, X956.875, raw −24 | 825.375 | 12.4375 pixels |
+| Left+Right+B | 7662, X939.5625, raw −24 | 823.0625 | 10.125 pixels |
+
+The [best changed support](candidates/best-support.fm2) uses
+Left+Right+B on 7615, a single Right+B+A update on 7616, and
+Left+B from 7629. The preparation retains facing 3 into the
+jump and uses the lower jump gravity. The changed support
+comes three updates later than the stock E122 support and
+1.8125 pixels farther east. The same relaxed comparison favors
+E122 by 9.3125 pixels. Pinned FCEUX
+from power-on matches all 73 native full-RAM samples. Neither
+preparation qualifies to attempt the earlier latch or split.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+python3 -B experiments/E338-four-two-facing-roof-hop/hop.py screen
+python3 -B experiments/E338-four-two-facing-roof-hop/hop.py native
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 -B experiments/E105-eight-four-nearer-fish/verify.py \
+  --movie experiments/E338-four-two-facing-roof-hop/candidates/best-support.fm2 \
+  --out local/experiments/E338/fceux-best-support-001 --start 7596 --end 7668
+python3 -B experiments/E338-four-two-facing-roof-hop/hop.py report \
+  | diff -u experiments/E338-four-two-facing-roof-hop/evidence.json -
+```

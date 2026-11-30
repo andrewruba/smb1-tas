@@ -65,3 +65,53 @@ The bound gives the extra position through 6843 independently of
 the camera and shelf. Discard a prefix only when even this grant
 cannot reach X564.125. Keep a separate count for pruned states, with
 up to five million advances and 400,000 states per repeated root.
+
+## Verified result
+
+The shelf model matches all 52 pinned E333 control updates and 2,400
+archived E316 early-launch updates. Its first pass completes 52,339,723
+advances and reaches at most 292,647 live states in a layer. Ten
+distinct shelf poses pass both optimistic gates. All ten come from
+the raw-zero roots and are already covered by E333's exact comparison.
+An independent 470,507-move ordinary acceleration calculation gives
+at most **X563.5 on 6843** for those ten.
+
+The repeat completes all seven capped raw +1 comparisons in another
+1,973,891 advances, pruning 746,931 moves below the pace gate. None
+can satisfy both relaxed gates under the tested inputs.
+
+The native runner uses 21,375 advances across fifteen changed
+histories and their controls. All 261 changed model updates through
+first open shelf support match their native observations. Both
+selected witnesses match 48 native full-RAM snapshots in pinned
+FCEUX from power-on.
+
+| Witness | First open shelf | X on 6843 | Integer camera gap |
+| --- | --- | ---: | ---: |
+| [Best pace](candidates/best-pace.fm2) | 6813, X494.625, force 88 | **564.375** | 129 |
+| [Held-camera comparison](candidates/best-held-camera.fm2) | 6814, X496, force 208 | **563.5** | 132 |
+
+The faster movie uses Right+A on 6797 and Right alone on 6798–6802,
+then Right+B through the shelf landing. It gains 1/4 pixel on E333's
+pace witness, but still has three fewer camera pixels than the
+ordinary source route requires. The held-camera witness ties E311
+and remains 5/8 pixel short. Neither qualifies for an earlier source
+pipe or playable 8-1 timing attempt.
+
+The first FCEUX launch with offscreen Qt timed out before emitting
+samples. The same input movie completed under minimal Qt. The initial
+log is retained under ignored local evidence.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+mkdir -p local/experiments/E339
+python3 -B experiments/E339-four-two-wider-shelf-steering/steering.py model \
+  > local/experiments/E339/model.json
+python3 -B experiments/E339-four-two-wider-shelf-steering/steering.py close \
+  > local/experiments/E339/closing-model.json
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy \
+  python3 -B experiments/E339-four-two-wider-shelf-steering/steering.py pin
+python3 -B experiments/E339-four-two-wider-shelf-steering/steering.py report \
+  | diff -u experiments/E339-four-two-wider-shelf-steering/evidence.json -
+```

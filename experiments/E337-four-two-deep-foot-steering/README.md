@@ -46,3 +46,38 @@ power-on in pinned FCEUX. A bridge with 132 camera pixels and
 sufficient pace earns a source-pipe continuation. Preserve both
 controller ports and all movie commands. Keep trial output under
 ignored local/experiments/E337/.
+
+## Result
+
+The movement model matches 774 archived deep-foot updates and 2,037
+held-recovery updates across 129 native histories, plus 46 updates
+in the two pinned E218 controls. The 128 distinct starts produce
+510 handoff states in 17,840 updates. Recovery adds 230,880 updates
+and gives 11,471 distinct terminal states. The best held position
+is still **X812.6875 at camera X681**, 5/16 pixel short of setting
+132 integer camera pixels.
+
+Pinned FCEUX matches all 23 modeled updates for each of two
+original-start inputs. The running exit ties E220 and reaches
+X914.3125 at raw speed 40 on 6982, with 131 integer camera pixels.
+The [fresh-hop witness](candidates/fresh-hop-on-hold.fm2) reaches
+the same held X on 6938 while rising. With the inherited bridge
+inputs it reaches X866 at raw speed 24 on 6982. No route qualifies
+for an earlier source-pipe test. The two initial offscreen runs
+timed out before producing observations. Minimal mode completed both
+movies without changes to their inputs.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+python3 -B experiments/E337-four-two-deep-foot-steering/steering.py screen
+python3 -B experiments/E337-four-two-deep-foot-steering/steering.py export
+for index in 00 01; do
+  QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 -B \
+    experiments/E105-eight-four-nearer-fish/verify.py \
+    --movie "local/experiments/E337/candidates/hold-$index.fm2" \
+    --out "local/experiments/E337/fceux-minimal-$index" --start 6915 --end 6982
+done
+python3 -B experiments/E337-four-two-deep-foot-steering/steering.py report \
+  | diff -u experiments/E337-four-two-deep-foot-steering/evidence.json -
+```
