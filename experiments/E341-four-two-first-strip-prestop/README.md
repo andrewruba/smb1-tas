@@ -69,3 +69,30 @@ At identical X, raw speed, moving direction and prior inward
 contact, keep the latest timer reset in this optimistic screen.
 End coverage explicitly at the advance cap if reached. Candidate
 admission and gameplay limits stay as defined above.
+
+## Exact restart from the measured ascending side
+
+The native trial found a matching running-class side stop at
+X787.9375/Y57 with camera X676 on 6913 and raw speed zero.
+Its fixed continuation does not perform an inward deep foot.
+Test the restart as a separate, exact input comparison. Use every
+distinct measured native state matching the ascent, camera X676,
+and pre-correction X788–788.9375 on 6913–6914. Verify the grounded
+and airborne movement against the native inherited suffix and the
+exact dry vertical profile. Keep simultaneous directions, commands
+and controller 2.
+
+Try all eight Left/Right/B classes through the upper collision bands.
+Use the actual movement cache, stored force, collision mask, and
+moving and facing directions. Check feet before sides, tracking each
+timer reset. End branches that change the fixed arc by hitting the
+head or getting an ordinary upper-row landing. Through the Y112
+lower-strip support and remaining hold, use E220's exact dry
+horizontal and ground-input choices, permitting a single grounded
+fresh A only in the last four held updates. Verify whether the
+new approach keeps 132 camera pixels and has enough remaining
+movement for X911.625 on 6982. At most eight million modeled
+advances and 120,000 states per layer. Replay at most eight leading
+histories through 6982, with bridge A on 6944, 6945, or 6946, and pin
+the strongest changed useful result from original start. Only an
+actual pace and separation pass earns a 7160 source continuation.
