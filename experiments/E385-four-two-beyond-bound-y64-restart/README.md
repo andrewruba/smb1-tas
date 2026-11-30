@@ -100,3 +100,31 @@ Any normal support outside the selected Y48 target ends the
 single-hop route. Retain the earlier best Y48 grant and repeat the
 E376 continuation only if the later screen improves it. The same
 X766 and pinned timing requirements apply before changed movies.
+
+## Completed result
+
+The backward position filter completes all 99 dry jump profiles
+for each of the measured and granted roots. Including the first
+pass, the comparison accounts for 2,451,385 forward phase operations,
+878,526 backward position checks and 8,988 profile updates.
+No route reaches X766 or a solid head obstruction. Neither family
+improves its earlier bound of X760.3125 on Y48.
+
+That granted support remains outside E376's measured X759.375
+origin. Its mathematical continuation is stationary and still
+falls short of the chamber gate. It earns no changed controller
+movie or timing comparison. The result covers one fresh jump
+after the measured or granted Y64 support, through the first
+ordinary landing.
+
+[Final evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+mkdir -p local/experiments/E385
+python3 -B experiments/E385-four-two-beyond-bound-y64-restart/restart.py initial \
+  > local/experiments/E385/screen.json
+diff -u experiments/E385-four-two-beyond-bound-y64-restart/evidence-first.json \
+  local/experiments/E385/screen.json
+python3 -B experiments/E385-four-two-beyond-bound-y64-restart/restart.py remainder \
+  | diff -u experiments/E385-four-two-beyond-bound-y64-restart/evidence.json -
+```

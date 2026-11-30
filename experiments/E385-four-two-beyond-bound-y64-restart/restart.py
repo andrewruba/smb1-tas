@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Bound one fresh jump from the farther-east stock 4-2 Y64 support."""
 
+import argparse
 import csv
 from collections import defaultdict
 from functools import cache
@@ -12,6 +13,7 @@ import sys
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 LOCAL = ROOT / "local/experiments"
+OUT = LOCAL / "E385"
 west_path = ROOT / "experiments/E381-four-two-west-roof-lip-drop/west.py"
 spec = importlib.util.spec_from_file_location("y64_west_checks", west_path)
 west_lip = importlib.util.module_from_spec(spec)
@@ -108,23 +110,70 @@ def arc(force, initial, rise, hold):
             break
 
 
-def envelope(limit, budget):
+def backward_probe_masks(trajectory, previous_best, budget):
+    future = 0
+    viable = {}
+    inner_band = MASK ^ ((1 << (INNER - WEST)) - 1)
+    landing_band = MASK ^ ((1 << (previous_best + 1 - PIXEL - WEST)) - 1)
+    for age, y, falling in reversed(trajectory):
+        current = 0
+        for (surface, touched_y, side), mask in shape(y, falling).items():
+            if surface == "head":
+                current |= mask
+                continue
+            if surface != "deep" and side == 2 and touched_y >= Y48:
+                current |= mask & inner_band
+            if surface == "support":
+                if touched_y == Y48:
+                    current |= mask & landing_band
+                continue
+            if y >= 207:
+                continue
+            branches = future
+            if surface == "deep" or side == 1:
+                branches |= shift(future, PIXEL)
+            if surface == "deep" or side == 2:
+                branches |= shift(future, -PIXEL)
+            current |= branches & mask
+        viable[age] = current
+        future = 0
+        if current and age > 1:
+            for raw in range(-40, 41):
+                budget["reverse_checks"] += 1
+                if budget["advances"] + budget["reverse_checks"] > MOVES:
+                    return None
+                future |= shift(current, raw)
+    return viable
+
+
+def envelope(limit, budget, earlier=None, previous_best=None):
     result = dict(launch_limit=limit / PIXEL, completed=0, interrupted=None, best_Y48=None,
-                  best_deep=None, best_head=None, hit=None)
+                  best_deep=None, best_head=None, hit=None) if earlier is None else (earlier | {"interrupted": None})
+    already = result["completed"]
+    ordinal = 0
     for force, initial, rise, low, high in jump.CLASSES:
         saturation = (-256 * initial + rise - 1) // rise
         origin = starting(limit, low, high)
         for hold in range(1, saturation + 1):
+            ordinal += 1
+            if ordinal <= already:
+                continue
+            trajectory = tuple(arc(force, initial, rise, hold))
+            lanes = backward_probe_masks(trajectory, previous_best, budget) if previous_best is not None else None
+            if previous_best is not None and lanes is None:
+                result["interrupted"] = dict(force=force, hold=hold, reason="reverse movement limit")
+                return result
             active = origin
-            for age, y, falling in arc(force, initial, rise, hold):
+            for age, y, falling in trajectory:
                 budget["updates"] += 1
                 incoming = defaultdict(int)
                 for (previous, direction), bits in active.items():
                     for raw in jump.sky_options(previous):
                         budget["advances"] += 1
                         moving = 1 if raw > 0 else 2 if raw < 0 else direction
-                        incoming[raw, moving] |= shift(bits, raw)
-                if budget["updates"] > PROFILES or budget["advances"] > MOVES:
+                        moved = shift(bits, raw)
+                        incoming[raw, moving] |= moved if lanes is None else moved & lanes[age]
+                if budget["updates"] > PROFILES or budget["advances"] + budget.get("reverse_checks", 0) > MOVES:
                     result["interrupted"] = dict(force=force, hold=hold, age=age, reason="work limit")
                     return result
                 following = defaultdict(int)
@@ -172,18 +221,41 @@ def envelope(limit, budget):
 
 def main():
     global stair
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("stage", nargs="?", choices=("initial", "remainder"), default="initial")
+    stage = parser.parse_args().stage
     relands, current, checks = west_lip.controls()
     stair = relands.stair
     real, observed = measured()
     maximum, tail = tail_limit()
-    budget = dict(advances=0, updates=0, peak=0)
-    actual_bound = envelope(real, budget)
-    granted_bound = envelope(maximum, budget)
+    earlier = None
+    previous_best = None
+    if stage == "remainder":
+        archive = OUT / "screen.json"
+        earlier = json.loads(archive.read_text())
+        assert json.loads(json.dumps(observed)) == earlier["measured"]
+        assert json.loads(json.dumps(tail)) == earlier["tail"]
+        budget = earlier["movement"] | {"reverse_checks": 0}
+        assert all(earlier[key]["completed"] == 24 for key in ("measured_root", "granted_root"))
+        previous_best = round(max(earlier[key]["best_Y48"]["x_after"] for key in ("measured_root", "granted_root")) * PIXEL)
+        actual_bound = envelope(real, budget, earlier["measured_root"], previous_best)
+        granted_bound = envelope(maximum, budget, earlier["granted_root"], previous_best)
+    else:
+        budget = dict(advances=0, updates=0, peak=0)
+        actual_bound = envelope(real, budget)
+        granted_bound = envelope(maximum, budget)
     highest = max((row["best_Y48"]["x_after"] for row in (actual_bound, granted_bound) if row["best_Y48"]), default=0)
-    continuation = list(west_lip.continuation(relands, round(highest * PIXEL))) if highest * PIXEL > current else []
-    print(json.dumps(dict(controls=checks, measured=observed, tail=tail, measured_root=actual_bound,
-                          granted_root=granted_bound, movement=budget, continuation=continuation,
-                          admitted_chamber=bool(actual_bound["hit"] or granted_bound["hit"] or any(row["hit"] for row in continuation))), indent=2))
+    if earlier is not None and round(highest * PIXEL) <= previous_best:
+        continuation = earlier["continuation"]
+    else:
+        continuation = list(west_lip.continuation(relands, round(highest * PIXEL))) if highest * PIXEL > current else []
+    result = dict(controls=checks, measured=observed, tail=tail, measured_root=actual_bound,
+                  granted_root=granted_bound, movement=budget, continuation=continuation,
+                  admitted_chamber=bool(actual_bound["hit"] or granted_bound["hit"] or any(row["hit"] for row in continuation)))
+    if earlier is not None:
+        result["initial_screen_sha256"] = roof.digest(archive)
+        result["targeted_prior_Y48"] = previous_best / PIXEL
+    print(json.dumps(result, indent=2))
 
 
 if __name__ == "__main__":

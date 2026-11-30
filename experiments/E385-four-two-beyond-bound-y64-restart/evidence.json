@@ -1,0 +1,276 @@
+{
+  "controls": {
+    "E310_trace_sha256": "a2aa5108840511bbe0c961871bc0f1bf8f959111a44501a74c197366d17967e7",
+    "E310_movie_sha256": "cd280dba13e0b5bed691d0ccfe343b17541176335d73831428b839831ae06ed4",
+    "start_x": 757.0625,
+    "start_fraction": 168,
+    "E252_foothold": {
+      "frame": 7560,
+      "x": 759.375,
+      "y": 48,
+      "raw": 0,
+      "checked_updates": 8,
+      "trace_sha256": "7dc163cff1db940115fe7b4530b34b15931de472eb1e6cb69e41a776ad50ddd0",
+      "terrain_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477"
+    },
+    "terrain_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477"
+  },
+  "measured": {
+    "trace_sha256": "671550a0d7bd9b409eeb790237f09c9375295cf6efa99aa748d579f137ea247d",
+    "movie_sha256": "94be45312a604cf004a5a0f6a623d3012c994268562c732e570a8bbaaba0130c",
+    "snapshots": [
+      {
+        "frame": 7542,
+        "x": 741.0,
+        "y": 57,
+        "grounded": false,
+        "motion": [
+          0,
+          8,
+          39,
+          2,
+          1,
+          true,
+          0
+        ],
+        "fraction": 24,
+        "fall_force": 144,
+        "side_timer": 16,
+        "collision_bits": 254
+      },
+      {
+        "frame": 7543,
+        "x": 741.875,
+        "y": 59,
+        "grounded": false,
+        "motion": [
+          0,
+          64,
+          2,
+          2,
+          2,
+          true,
+          0
+        ],
+        "fraction": 16,
+        "fall_force": 144,
+        "side_timer": 16,
+        "collision_bits": 253
+      },
+      {
+        "frame": 7544,
+        "x": 742.875,
+        "y": 61,
+        "grounded": false,
+        "motion": [
+          0,
+          64,
+          0,
+          2,
+          2,
+          true,
+          0
+        ],
+        "fraction": 152,
+        "fall_force": 144,
+        "side_timer": 16,
+        "collision_bits": 253
+      },
+      {
+        "frame": 7545,
+        "x": 741.875,
+        "y": 64,
+        "grounded": true,
+        "motion": [
+          0,
+          64,
+          0,
+          2,
+          2,
+          true,
+          0
+        ],
+        "fraction": 176,
+        "fall_force": 144,
+        "side_timer": 16,
+        "collision_bits": 254
+      }
+    ],
+    "episode": "j7527-h5-left7542-h6"
+  },
+  "tail": {
+    "tail_checks": {
+      "vertical": 11493,
+      "geometry": 11493
+    },
+    "maximum_deep_samples": 4,
+    "X": 743.375
+  },
+  "measured_root": {
+    "launch_limit": 741.875,
+    "completed": 99,
+    "interrupted": null,
+    "best_Y48": {
+      "force": 144,
+      "hold": 1,
+      "age": 17,
+      "y": 49,
+      "raw": -1,
+      "x": 760.3125,
+      "x_after": 760.3125
+    },
+    "best_deep": {
+      "force": 144,
+      "hold": 1,
+      "age": 16,
+      "y": 45,
+      "raw": 0,
+      "x": 759.375,
+      "x_after": 760.375
+    },
+    "best_head": null,
+    "hit": null
+  },
+  "granted_root": {
+    "launch_limit": 743.375,
+    "completed": 99,
+    "interrupted": null,
+    "best_Y48": {
+      "force": 144,
+      "hold": 1,
+      "age": 17,
+      "y": 49,
+      "raw": -1,
+      "x": 760.3125,
+      "x_after": 760.3125
+    },
+    "best_deep": {
+      "force": 144,
+      "hold": 1,
+      "age": 16,
+      "y": 45,
+      "raw": 0,
+      "x": 759.375,
+      "x_after": 760.375
+    },
+    "best_head": null,
+    "hit": null
+  },
+  "movement": {
+    "advances": 2451385,
+    "updates": 8988,
+    "peak": 121416,
+    "reverse_checks": 878526
+  },
+  "continuation": [
+    {
+      "hit": null,
+      "moves": 2397647627,
+      "updates": 5012,
+      "profiles": 96,
+      "tails": [
+        {
+          "profile": "standing",
+          "hold": 32,
+          "y": 94,
+          "vy": 4,
+          "x": 707.875
+        },
+        {
+          "profile": "walking",
+          "hold": 29,
+          "y": 93,
+          "vy": 4,
+          "x": 707.875
+        },
+        {
+          "profile": "walking",
+          "hold": 30,
+          "y": 90,
+          "vy": 4,
+          "x": 707.9375
+        },
+        {
+          "profile": "walking",
+          "hold": 31,
+          "y": 86,
+          "vy": 4,
+          "x": 707.9375
+        },
+        {
+          "profile": "walking",
+          "hold": 32,
+          "y": 83,
+          "vy": 4,
+          "x": 707.9375
+        },
+        {
+          "profile": "running",
+          "hold": 27,
+          "y": 93,
+          "vy": 4,
+          "x": 707.875
+        },
+        {
+          "profile": "running",
+          "hold": 28,
+          "y": 91,
+          "vy": 4,
+          "x": 707.9375
+        },
+        {
+          "profile": "running",
+          "hold": 29,
+          "y": 86,
+          "vy": 4,
+          "x": 707.9375
+        },
+        {
+          "profile": "running",
+          "hold": 30,
+          "y": 83,
+          "vy": 4,
+          "x": 707.9375
+        },
+        {
+          "profile": "running",
+          "hold": 31,
+          "y": 80,
+          "vy": 4,
+          "x": 707.9375
+        },
+        {
+          "profile": "running",
+          "hold": 32,
+          "y": 77,
+          "vy": 4,
+          "x": 727.1875
+        }
+      ],
+      "unfinished": [],
+      "best_support": [
+        12150,
+        [
+          "standing",
+          1,
+          21,
+          49,
+          -1
+        ]
+      ],
+      "best_deep": [
+        12151,
+        [
+          "standing",
+          1,
+          20,
+          45,
+          0
+        ]
+      ]
+    }
+  ],
+  "admitted_chamber": false,
+  "initial_screen_sha256": "5ef7c50f16a8f3e3b089cbf35dfe926102b9386f10e9b8375223740621a84256",
+  "targeted_prior_Y48": 760.3125
+}
