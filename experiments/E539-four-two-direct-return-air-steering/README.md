@@ -49,4 +49,29 @@ match the 7711 entry without an intermediate support.
   directions and commands. Keep bulk output under
   ignored `local/experiments/E539/`.
 
-Results pending.
+## Results
+
+The ordered comparison completes **1,564,359** moves.
+It retains at most 40,992 distinct direct states on one
+date and discards 16,388 intermediate-support transitions.
+It finds 478 eligible left-pipe entries on 7712. No
+direct path in this comparison admits Down on 7710 or
+7711. The best retained entry is X811.25 and the best
+7710 checkpoint is **X816.25**, both tying E532's
+pinned direct movie.
+
+The leading schedule releases B during the first seven
+updates of the E532 jump. It has the same facing
+preparation and A duration. The independent air
+masks offer no position gain among the direct routes
+that reach the mouth in time. No new movie qualifies for
+the bounded replay. The fastest verified local entry
+remains E518's two-jump return on 7711.
+
+[Compact evidence](evidence.json)
+
+```sh
+set -o pipefail
+experiment=experiments/E539-four-two-direct-return-air-steering
+python3 -B "$experiment/steering.py" | diff -u "$experiment/evidence.json" -
+```
