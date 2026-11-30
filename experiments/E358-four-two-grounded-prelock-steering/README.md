@@ -45,3 +45,33 @@ E345 release that the fixed roots missed.
    the playable 8-1 split, then verify any earlier latch and full
    displayed axe timing from the original start in pinned FCEUX.
    Keep bulk evidence in ignored `local/experiments/E358/`.
+
+## Result
+
+The backward fall check reproduces 416 exact target states for 7630
+and 528 for 7631 with the pinned vertical fraction 248. The wider
+frame-7620 E342 position envelope gives the same relaxed qualifying
+pairs and covers all 820 geometric releases by 7633.
+
+The search completes the frame-7584 to frame-7631 comparison in
+11,697,693 movement checks, with a largest layer of 140,436 states.
+At frame 7596 it removes nine exact duplicates of the E345 roots.
+It retains 28,664 states at 24 shifted positions from X880.5625
+through X882 and 101 new motion states at X882.0625. There are 535
+release transitions that match a target position and speed, including
+107 with matching facing and running flag. Zero match the complete
+motion required by a favorable fall.
+
+No new controller movie qualified for activation or timing replay.
+The result covers ground steering without a jump from the pinned
+E197 state. It preserves the existing 7711 verified World 8 latch.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+mkdir -p local/experiments/E358
+python3 -B experiments/E358-four-two-grounded-prelock-steering/grounded.py screen \
+  > local/experiments/E358/screen.json
+python3 -B experiments/E358-four-two-grounded-prelock-steering/grounded.py report \
+  | diff -u experiments/E358-four-two-grounded-prelock-steering/evidence.json -
+```
