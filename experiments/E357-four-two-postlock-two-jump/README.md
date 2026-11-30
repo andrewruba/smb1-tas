@@ -44,3 +44,45 @@ state for a separate exact comparison from the original-start movie.
 An actual candidate needs correct destination, playable 8-1 and
 calibrated pinned finish evidence. No new gameplay trial is planned
 unless the arithmetic yields a qualifying gate.
+
+## Result
+
+The three ordinary dry jump classes take at least 21, 24 and 21
+updates, respectively, from launch to the first downward roof-height
+sample. A first jump begun after 7596 can first reland on 7617.
+The second jump can therefore first launch on **7618**. Even allowing
+full running speed all the way west from X957, its first downward
+sample must occur by 7652. Its latest possible launch is 7632, so an
+eligible first hop must reland by 7631.
+
+A path that crosses X957 before its first reland has to move back
+west to reach the Y32 roof. The east wall cannot help its turn. Even
+uninterrupted cap travel reaches only X969.5625 by 7631, short of the
+first possible wall contact at X979. Between the lip and the wall,
+the Y32–36 landing band has air at both side probes, so it supplies
+no westward collision correction for a normal reland.
+
+In the relaxed movement relation, the seven raw speed maxima before
+a westward update, in reverse order, are 10, 12, 14, 16, 18, 20 and
+22. This grants the ground skid and walking cap drop even in the air.
+With at most 34 updates before that westward step, grant raw 40 on
+the other 27. The upper position is then
+`882.0625 + (27 × 40 + 112) / 16 = 956.5625`, west of X957.
+There is no time to cross the lip and return before the latest reland.
+
+While the first hop stays west of the lip, E350's relaxed prelaunch
+movement includes all ordinary air speeds in addition to ground
+movement. The reland has no horizontal correction there, and a fresh
+jump initializes its vertical fractions. The checked 100 relaxed
+launch and fall combinations permit their latest launch on **7616**,
+two updates before the earliest second launch. This covers post-lock
+first jumps from the measured lock position and speed. A jump begun
+before the lock is outside this timing bound. No new input movie
+qualifies for replay.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+python3 -B experiments/E357-four-two-postlock-two-jump/two_jumps.py \
+  | diff -u experiments/E357-four-two-postlock-two-jump/evidence.json -
+```

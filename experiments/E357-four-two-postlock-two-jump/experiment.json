@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "E357",
   "title": "Bound a second 4-2 roof jump after the warp lock",
-  "status": "active",
+  "status": "no_gain",
   "baseline_record": "R000",
   "created_at": "2026-11-29",
-  "summary": "Check whether a fresh hop after the measured warp lock can reland early enough for a second fresh jump and a World 8 latch by 7710.",
+  "summary": "The earliest second jump after a normal post-lock roof reland is 7618. The checked relaxed deadline requires a launch by 7616, including an allowance for all ordinary prelaunch ground and air speeds.",
   "record_ids": []
 }
