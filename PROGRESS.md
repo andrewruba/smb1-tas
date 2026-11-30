@@ -498,6 +498,7 @@ R000 is the published reference. Later entries are locally verified project best
 | [E491: Check whether a source-side stop can replace braking on the wide routes](experiments/E491-four-two-wide-terrain-brake/README.md) | no_gain | R000 | Both wider-camera movies run all 299 audited steps at cap. A late source-side brake still reaches at most X1344.0625 on the remake and X1343.0625 on the wider route. |
 | [E492: Retune the first floor after the second-strip reset](experiments/E492-four-two-post-reset-floor-restart/README.md) | partial_gain | R000 | Four Left+Right+B updates gain 61/16 pixels at cap through the shore over E489 in original-start FCEUX. Camera gap stays 122. |
 | [E493: Carry the faster gap-122 shore to the 4-2 source](experiments/E493-four-two-fast-gap-122-source/README.md) | partial_gain | R000 | Retimed jumps carry E492's gap-122 pace to X1338.4375/Y128 on 7147. Original-start FCEUX confirms the camera crossing on 7148. No usable side hold on either pace-eligible date and no early source entry. |
+| [E494: Measure the 4-2 gap-122 source contact and restart](experiments/E494-four-two-gap-122-contact-window/README.md) | planned | R000 | Compare the omitted tall-pipe jump holds and the stock acceleration after a 7146 or 7147 west correction. |
 
 See [the workflow](docs/WORKFLOW.md) for experiment setup, promotion, and commit conventions.
 Regenerate with `python3 scripts/update_progress.py`; verify with `python3 scripts/update_progress.py --check`.
