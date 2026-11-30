@@ -37,4 +37,29 @@ needs the actual source by 7160 and 47/0 through descent.
    Preserve ports, commands and simultaneous directions.
    Keep full traces under ignored `local/experiments/E545/`.
 
-Results pending.
+## Results
+
+The four native E542 archives contain 96 trials. The
+camera, position and dry-state screen admits 67 changed
+samples before deduplicating identical motion states.
+Adding the independently pinned E541 cap lead makes
+**31 distinct 7146 origins**. Three E542 representatives
+match original-start FCEUX on their starting row. The
+E541 control matches all 14 ordered movement updates.
+
+The union completes **6,696,906** movement comparisons.
+It grants first westward corrections on 7149–7152. Its
+farthest shallow foot is **X1347.9375 on 7156**, at camera
+X1216. That ties the E540 bound and remains one sixteenth
+before the mouth. None of the distinct later brick
+releases, tall-pipe rehops or the earlier lift's 10/16-pixel
+lead admits a safe mouth in this dry comparison. No
+terminal controller or timing replay qualifies.
+
+[Compact evidence](evidence.json)
+
+```sh
+set -o pipefail
+experiment=experiments/E545-four-two-new-wide-descent-coverage
+python3 -B "$experiment/descent.py" | diff -u "$experiment/evidence.json" -
+```

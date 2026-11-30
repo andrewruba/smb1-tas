@@ -1,0 +1,2287 @@
+{
+  "control": {
+    "movie_sha256": "162ea15178c423081ff6f7e6907de00f06bb8e8770486b2cad2854dbff789cea",
+    "trace_sha256": "0348151695629e6483a80aabc0cfc5f9660bc9cafbc213d934b111fd18c84767",
+    "game_source": {
+      "prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+      "ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164"
+    },
+    "last_brick": {
+      "frame": 7139,
+      "x": 1307.0625,
+      "y": 112,
+      "camera": 1176,
+      "separation": 131,
+      "speed": 40,
+      "y_speed": 0,
+      "force": 184,
+      "facing": 1,
+      "moving": 1,
+      "state": 0,
+      "engine": 8,
+      "timer": 0,
+      "collision": 255,
+      "scroll": 3,
+      "destination": [
+        47,
+        0
+      ],
+      "slots": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "ids": [
+        13,
+        13,
+        13,
+        2,
+        0,
+        0
+      ],
+      "x16": 20913,
+      "y_fraction": 0,
+      "y_carry": 104,
+      "y_force": 144,
+      "down_force": 144,
+      "right_brick": 92,
+      "past_brick": 0,
+      "source_plant": false
+    },
+    "release": {
+      "frame": 7140,
+      "x": 1309.5625,
+      "y": 112,
+      "camera": 1178,
+      "separation": 131,
+      "speed": 40,
+      "y_speed": 0,
+      "force": 156,
+      "facing": 1,
+      "moving": 1,
+      "state": 2,
+      "engine": 8,
+      "timer": 0,
+      "collision": 255,
+      "scroll": 2,
+      "destination": [
+        47,
+        0
+      ],
+      "slots": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "ids": [
+        0,
+        13,
+        13,
+        2,
+        0,
+        0
+      ],
+      "x16": 20953,
+      "y_fraction": 0,
+      "y_carry": 104,
+      "y_force": 144,
+      "down_force": 144,
+      "right_brick": 92,
+      "past_brick": 0,
+      "source_plant": false
+    },
+    "end": {
+      "frame": 7146,
+      "x": 1324.5625,
+      "y": 120,
+      "camera": 1193,
+      "separation": 131,
+      "speed": 40,
+      "y_speed": 3,
+      "force": 244,
+      "facing": 1,
+      "moving": 1,
+      "state": 2,
+      "engine": 8,
+      "timer": 0,
+      "collision": 255,
+      "scroll": 2,
+      "destination": [
+        47,
+        0
+      ],
+      "slots": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "ids": [
+        0,
+        13,
+        13,
+        2,
+        0,
+        0
+      ],
+      "x16": 21193,
+      "y_fraction": 96,
+      "y_carry": 216,
+      "y_force": 144,
+      "down_force": 144,
+      "right_brick": 92,
+      "past_brick": 0,
+      "source_plant": false
+    }
+  },
+  "batches": [
+    {
+      "batch": "direct",
+      "trials": 50,
+      "advances": 10155,
+      "trace_sha256": "3301eea27a53cf792dedb07eee919b5d6b36f857a3fae27eff30fd6acc5dfeb2",
+      "full_pace": 23
+    },
+    {
+      "batch": "rehop",
+      "trials": 40,
+      "advances": 9565,
+      "trace_sha256": "df74529abee0d01967dfc778bc04bb5bb26d80a5da6907737657a2f03b8db6ea",
+      "full_pace": 40
+    },
+    {
+      "batch": "brick-step",
+      "trials": 2,
+      "advances": 7323,
+      "trace_sha256": "bb689308b3f65972a69fff89da12727435df93effed9fe7b95e8f3e253e8f4af",
+      "full_pace": 0
+    },
+    {
+      "batch": "brick-run-brake",
+      "trials": 4,
+      "advances": 7441,
+      "trace_sha256": "e082deb5fa91f5693acfbb390ae0bfebda931e643d6dfaae0becbf6c3bcffe3f",
+      "full_pace": 0
+    }
+  ],
+  "tall_roots": [
+    {
+      "case": "j7088-a28",
+      "foot": {
+        "frame": 7125,
+        "x": 1272.0625,
+        "y": 64,
+        "camera": 1141,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 0,
+        "force": 64,
+        "facing": 1,
+        "moving": 1,
+        "state": 0,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 3,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          13,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 20353,
+        "y_fraction": 0,
+        "y_carry": 32,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      }
+    },
+    {
+      "case": "j7089-a27",
+      "foot": {
+        "frame": 7125,
+        "x": 1272.0625,
+        "y": 64,
+        "camera": 1141,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 0,
+        "force": 64,
+        "facing": 1,
+        "moving": 1,
+        "state": 0,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 3,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          13,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 20353,
+        "y_fraction": 0,
+        "y_carry": 88,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      }
+    },
+    {
+      "case": "j7088-a28",
+      "foot": {
+        "frame": 7126,
+        "x": 1274.5625,
+        "y": 64,
+        "camera": 1143,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 0,
+        "force": 36,
+        "facing": 1,
+        "moving": 1,
+        "state": 0,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          13,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 20393,
+        "y_fraction": 0,
+        "y_carry": 32,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      }
+    },
+    {
+      "case": "j7088-a29",
+      "foot": {
+        "frame": 7126,
+        "x": 1274.5625,
+        "y": 64,
+        "camera": 1143,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 0,
+        "force": 36,
+        "facing": 1,
+        "moving": 1,
+        "state": 0,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          13,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 20393,
+        "y_fraction": 0,
+        "y_carry": 120,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      }
+    }
+  ],
+  "full_pace_distinct_changed_shapes": 19,
+  "leading": [
+    "j7088-a29",
+    "j7089-a32",
+    "left-4-ending-7140"
+  ],
+  "approach_representatives": [
+    {
+      "case": "j7088-a28",
+      "batch": "direct",
+      "end": {
+        "frame": 7146,
+        "x": 1324.5625,
+        "y": 123,
+        "camera": 1193,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 4,
+        "force": 244,
+        "facing": 1,
+        "moving": 1,
+        "state": 2,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 21193,
+        "y_fraction": 0,
+        "y_carry": 224,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      }
+    },
+    {
+      "case": "j7088-a29",
+      "batch": "direct",
+      "end": {
+        "frame": 7146,
+        "x": 1324.5625,
+        "y": 124,
+        "camera": 1193,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 4,
+        "force": 244,
+        "facing": 1,
+        "moving": 1,
+        "state": 2,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 21193,
+        "y_fraction": 0,
+        "y_carry": 56,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      }
+    },
+    {
+      "case": "j7088-a32",
+      "batch": "direct",
+      "end": {
+        "frame": 7146,
+        "x": 1324.5625,
+        "y": 137,
+        "camera": 1193,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 4,
+        "force": 244,
+        "facing": 1,
+        "moving": 1,
+        "state": 1,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 21193,
+        "y_fraction": 0,
+        "y_carry": 64,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      }
+    },
+    {
+      "case": "j7089-a30",
+      "batch": "direct",
+      "end": {
+        "frame": 7146,
+        "x": 1324.5625,
+        "y": 139,
+        "camera": 1193,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 4,
+        "force": 244,
+        "facing": 1,
+        "moving": 1,
+        "state": 1,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 21193,
+        "y_fraction": 0,
+        "y_carry": 104,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      }
+    },
+    {
+      "case": "j7089-a31",
+      "batch": "direct",
+      "end": {
+        "frame": 7146,
+        "x": 1324.5625,
+        "y": 136,
+        "camera": 1193,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 4,
+        "force": 244,
+        "facing": 1,
+        "moving": 1,
+        "state": 1,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 21193,
+        "y_fraction": 0,
+        "y_carry": 128,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      }
+    },
+    {
+      "case": "j7089-a32",
+      "batch": "direct",
+      "end": {
+        "frame": 7146,
+        "x": 1324.5625,
+        "y": 133,
+        "camera": 1193,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 4,
+        "force": 244,
+        "facing": 1,
+        "moving": 1,
+        "state": 1,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 21193,
+        "y_fraction": 0,
+        "y_carry": 64,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      }
+    },
+    {
+      "case": "root1-j7088-a28-to7126-a1",
+      "batch": "rehop",
+      "end": {
+        "frame": 7146,
+        "x": 1324.5625,
+        "y": 65,
+        "camera": 1193,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 4,
+        "force": 244,
+        "facing": 1,
+        "moving": 1,
+        "state": 1,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 21193,
+        "y_fraction": 0,
+        "y_carry": 40,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      }
+    },
+    {
+      "case": "root1-j7088-a28-to7126-a2",
+      "batch": "rehop",
+      "end": {
+        "frame": 7146,
+        "x": 1324.5625,
+        "y": 58,
+        "camera": 1193,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 4,
+        "force": 244,
+        "facing": 1,
+        "moving": 1,
+        "state": 1,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 21193,
+        "y_fraction": 0,
+        "y_carry": 248,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      }
+    },
+    {
+      "case": "root1-j7088-a28-to7126-a3",
+      "batch": "rehop",
+      "end": {
+        "frame": 7146,
+        "x": 1324.5625,
+        "y": 60,
+        "camera": 1193,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 4,
+        "force": 244,
+        "facing": 1,
+        "moving": 1,
+        "state": 1,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 21193,
+        "y_fraction": 0,
+        "y_carry": 144,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      }
+    },
+    {
+      "case": "root1-j7088-a28-to7126-a4",
+      "batch": "rehop",
+      "end": {
+        "frame": 7146,
+        "x": 1324.5625,
+        "y": 63,
+        "camera": 1193,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 4,
+        "force": 244,
+        "facing": 1,
+        "moving": 1,
+        "state": 1,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 21193,
+        "y_fraction": 0,
+        "y_carry": 240,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      }
+    },
+    {
+      "case": "root1-j7088-a28-to7126-a5",
+      "batch": "rehop",
+      "end": {
+        "frame": 7146,
+        "x": 1324.5625,
+        "y": 69,
+        "camera": 1193,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 4,
+        "force": 244,
+        "facing": 1,
+        "moving": 1,
+        "state": 1,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 21193,
+        "y_fraction": 0,
+        "y_carry": 24,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      }
+    },
+    {
+      "case": "root1-j7088-a28-to7126-a7",
+      "batch": "rehop",
+      "end": {
+        "frame": 7146,
+        "x": 1324.5625,
+        "y": 68,
+        "camera": 1193,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 4,
+        "force": 244,
+        "facing": 1,
+        "moving": 1,
+        "state": 1,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 21193,
+        "y_fraction": 0,
+        "y_carry": 200,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      }
+    },
+    {
+      "case": "root1-j7088-a28-to7126-a8",
+      "batch": "rehop",
+      "end": {
+        "frame": 7146,
+        "x": 1324.5625,
+        "y": 66,
+        "camera": 1193,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 4,
+        "force": 244,
+        "facing": 1,
+        "moving": 1,
+        "state": 1,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 21193,
+        "y_fraction": 0,
+        "y_carry": 32,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      }
+    },
+    {
+      "case": "root1-j7088-a28-to7127-a1",
+      "batch": "rehop",
+      "end": {
+        "frame": 7146,
+        "x": 1324.5625,
+        "y": 61,
+        "camera": 1193,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 4,
+        "force": 244,
+        "facing": 1,
+        "moving": 1,
+        "state": 1,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 21193,
+        "y_fraction": 0,
+        "y_carry": 40,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      }
+    },
+    {
+      "case": "root1-j7088-a28-to7127-a2",
+      "batch": "rehop",
+      "end": {
+        "frame": 7146,
+        "x": 1324.5625,
+        "y": 54,
+        "camera": 1193,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 4,
+        "force": 244,
+        "facing": 1,
+        "moving": 1,
+        "state": 1,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 21193,
+        "y_fraction": 0,
+        "y_carry": 248,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      }
+    },
+    {
+      "case": "root1-j7088-a28-to7127-a3",
+      "batch": "rehop",
+      "end": {
+        "frame": 7146,
+        "x": 1324.5625,
+        "y": 56,
+        "camera": 1193,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 4,
+        "force": 244,
+        "facing": 1,
+        "moving": 1,
+        "state": 1,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 21193,
+        "y_fraction": 0,
+        "y_carry": 144,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      }
+    },
+    {
+      "case": "root1-j7088-a28-to7127-a4",
+      "batch": "rehop",
+      "end": {
+        "frame": 7146,
+        "x": 1324.5625,
+        "y": 59,
+        "camera": 1193,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 4,
+        "force": 244,
+        "facing": 1,
+        "moving": 1,
+        "state": 1,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 21193,
+        "y_fraction": 0,
+        "y_carry": 240,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      }
+    },
+    {
+      "case": "root1-j7088-a28-to7127-a7",
+      "batch": "rehop",
+      "end": {
+        "frame": 7146,
+        "x": 1324.5625,
+        "y": 64,
+        "camera": 1193,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 4,
+        "force": 244,
+        "facing": 1,
+        "moving": 1,
+        "state": 1,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 21193,
+        "y_fraction": 0,
+        "y_carry": 200,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      }
+    },
+    {
+      "case": "root1-j7088-a28-to7127-a8",
+      "batch": "rehop",
+      "end": {
+        "frame": 7146,
+        "x": 1324.5625,
+        "y": 62,
+        "camera": 1193,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 4,
+        "force": 244,
+        "facing": 1,
+        "moving": 1,
+        "state": 1,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 21193,
+        "y_fraction": 0,
+        "y_carry": 32,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      }
+    }
+  ],
+  "pinned": [
+    {
+      "movie": "experiments/E542-four-two-wide-brick-release/candidates/j7088-a29.fm2",
+      "movie_sha256": "8f461a7e3e4302db7691ebd67c8d8f6bd7a6c8fcae72eb1d31ab7ca5e5096e71",
+      "fceux_trace_sha256": "b4b32becf3749934d78be532c72b8b1e94ac32a4da01fc8887850891f829c163",
+      "matching_rows": 60,
+      "source": {
+        "frame": 7146,
+        "x": 1324.5625,
+        "y": 124,
+        "camera": 1193,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 4,
+        "force": 244,
+        "facing": 1,
+        "moving": 1,
+        "state": 2,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 21193,
+        "y_fraction": 0,
+        "y_carry": 56,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      }
+    },
+    {
+      "movie": "experiments/E542-four-two-wide-brick-release/candidates/j7089-a32.fm2",
+      "movie_sha256": "359f83d371a5355acbc747ea869c82aa3d10579355fdf11be2374f9f3554c4ce",
+      "fceux_trace_sha256": "222d5f1c0220e6f2cdce0d98a551a0d84fe0cefe98910784ff17ce067fdb97c9",
+      "matching_rows": 60,
+      "source": {
+        "frame": 7146,
+        "x": 1324.5625,
+        "y": 133,
+        "camera": 1193,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 4,
+        "force": 244,
+        "facing": 1,
+        "moving": 1,
+        "state": 1,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 21193,
+        "y_fraction": 0,
+        "y_carry": 64,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      }
+    },
+    {
+      "movie": "experiments/E542-four-two-wide-brick-release/candidates/left-4-ending-7140.fm2",
+      "movie_sha256": "0206b2ae00049917e5d1e2766a23e63bd3155f8147401815d201e5f9d561756a",
+      "fceux_trace_sha256": "203949d2307c6e028e55ca0e8fd50d04f0f410ac81316f04ffea3a3e15501315",
+      "matching_rows": 60,
+      "source": {
+        "frame": 7146,
+        "x": 1323.75,
+        "y": 118,
+        "camera": 1192,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 2,
+        "force": 204,
+        "facing": 1,
+        "moving": 1,
+        "state": 2,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 21180,
+        "y_fraction": 208,
+        "y_carry": 8,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      }
+    }
+  ],
+  "final_brick_steps": {
+    "left-7140": [
+      {
+        "frame": 7140,
+        "x": 1309.5,
+        "y": 112,
+        "camera": 1178,
+        "separation": 131,
+        "speed": 39,
+        "y_speed": 0,
+        "force": 232,
+        "facing": 2,
+        "moving": 1,
+        "state": 2,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 20952,
+        "y_fraction": 0,
+        "y_carry": 104,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      },
+      {
+        "frame": 7141,
+        "x": 1312.0,
+        "y": 112,
+        "camera": 1181,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 0,
+        "force": 176,
+        "facing": 2,
+        "moving": 1,
+        "state": 2,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 3,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 20992,
+        "y_fraction": 144,
+        "y_carry": 104,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      },
+      {
+        "frame": 7146,
+        "x": 1324.5,
+        "y": 120,
+        "camera": 1193,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 3,
+        "force": 152,
+        "facing": 2,
+        "moving": 1,
+        "state": 2,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 21192,
+        "y_fraction": 96,
+        "y_carry": 216,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      }
+    ],
+    "both-7140": [
+      {
+        "frame": 7140,
+        "x": 1308.5625,
+        "y": 112,
+        "camera": 1177,
+        "separation": 131,
+        "speed": 24,
+        "y_speed": 0,
+        "force": 136,
+        "facing": 3,
+        "moving": 1,
+        "state": 0,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 1,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 20937,
+        "y_fraction": 0,
+        "y_carry": 104,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      },
+      {
+        "frame": 7141,
+        "x": 1310.1875,
+        "y": 112,
+        "camera": 1179,
+        "separation": 131,
+        "speed": 26,
+        "y_speed": 0,
+        "force": 80,
+        "facing": 1,
+        "moving": 1,
+        "state": 2,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 20963,
+        "y_fraction": 0,
+        "y_carry": 104,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      },
+      {
+        "frame": 7146,
+        "x": 1319.0625,
+        "y": 118,
+        "camera": 1188,
+        "separation": 131,
+        "speed": 30,
+        "y_speed": 2,
+        "force": 196,
+        "facing": 1,
+        "moving": 1,
+        "state": 2,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 21105,
+        "y_fraction": 208,
+        "y_carry": 8,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      }
+    ],
+    "left-2-ending-7140": [
+      {
+        "frame": 7140,
+        "x": 1309.4375,
+        "y": 112,
+        "camera": 1178,
+        "separation": 131,
+        "speed": 39,
+        "y_speed": 0,
+        "force": 32,
+        "facing": 2,
+        "moving": 1,
+        "state": 2,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 20951,
+        "y_fraction": 0,
+        "y_carry": 104,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      },
+      {
+        "frame": 7141,
+        "x": 1311.9375,
+        "y": 112,
+        "camera": 1180,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 0,
+        "force": 232,
+        "facing": 2,
+        "moving": 1,
+        "state": 2,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 20991,
+        "y_fraction": 144,
+        "y_carry": 104,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      },
+      {
+        "frame": 7146,
+        "x": 1324.4375,
+        "y": 120,
+        "camera": 1193,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 3,
+        "force": 208,
+        "facing": 2,
+        "moving": 1,
+        "state": 2,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 3,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 21191,
+        "y_fraction": 96,
+        "y_carry": 216,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      }
+    ],
+    "left-3-ending-7140": [
+      {
+        "frame": 7140,
+        "x": 1309.375,
+        "y": 112,
+        "camera": 1178,
+        "separation": 131,
+        "speed": 38,
+        "y_speed": 0,
+        "force": 88,
+        "facing": 2,
+        "moving": 1,
+        "state": 2,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 20950,
+        "y_fraction": 0,
+        "y_carry": 104,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      },
+      {
+        "frame": 7141,
+        "x": 1311.875,
+        "y": 112,
+        "camera": 1180,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 0,
+        "force": 32,
+        "facing": 2,
+        "moving": 1,
+        "state": 2,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 20990,
+        "y_fraction": 144,
+        "y_carry": 104,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      },
+      {
+        "frame": 7146,
+        "x": 1324.375,
+        "y": 120,
+        "camera": 1193,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 3,
+        "force": 8,
+        "facing": 2,
+        "moving": 1,
+        "state": 2,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 3,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 21190,
+        "y_fraction": 96,
+        "y_carry": 216,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      }
+    ],
+    "left-4-ending-7140": [
+      {
+        "frame": 7140,
+        "x": 1308.9375,
+        "y": 112,
+        "camera": 1177,
+        "separation": 131,
+        "speed": 36,
+        "y_speed": 0,
+        "force": 144,
+        "facing": 2,
+        "moving": 1,
+        "state": 0,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 20943,
+        "y_fraction": 0,
+        "y_carry": 104,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      },
+      {
+        "frame": 7141,
+        "x": 1311.3125,
+        "y": 112,
+        "camera": 1180,
+        "separation": 131,
+        "speed": 38,
+        "y_speed": 0,
+        "force": 88,
+        "facing": 1,
+        "moving": 1,
+        "state": 2,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 3,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 20981,
+        "y_fraction": 0,
+        "y_carry": 104,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      },
+      {
+        "frame": 7146,
+        "x": 1323.75,
+        "y": 118,
+        "camera": 1192,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 2,
+        "force": 204,
+        "facing": 1,
+        "moving": 1,
+        "state": 2,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 21180,
+        "y_fraction": 208,
+        "y_carry": 8,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      }
+    ],
+    "left-5-ending-7140": [
+      {
+        "frame": 7140,
+        "x": 1308.625,
+        "y": 112,
+        "camera": 1177,
+        "separation": 131,
+        "speed": 35,
+        "y_speed": 0,
+        "force": 200,
+        "facing": 2,
+        "moving": 1,
+        "state": 0,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 20938,
+        "y_fraction": 0,
+        "y_carry": 104,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      },
+      {
+        "frame": 7141,
+        "x": 1310.9375,
+        "y": 112,
+        "camera": 1179,
+        "separation": 131,
+        "speed": 37,
+        "y_speed": 0,
+        "force": 144,
+        "facing": 1,
+        "moving": 1,
+        "state": 2,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 20975,
+        "y_fraction": 0,
+        "y_carry": 104,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      },
+      {
+        "frame": 7146,
+        "x": 1323.25,
+        "y": 118,
+        "camera": 1192,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 2,
+        "force": 4,
+        "facing": 1,
+        "moving": 1,
+        "state": 2,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 3,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "x16": 21172,
+        "y_fraction": 208,
+        "y_carry": 8,
+        "y_force": 144,
+        "down_force": 144,
+        "right_brick": 92,
+        "past_brick": 0,
+        "source_plant": false
+      }
+    ]
+  }
+}

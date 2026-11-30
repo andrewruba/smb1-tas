@@ -45,4 +45,44 @@ ones are actually available from these controller rows.
    playable 8-1 by 7912 and calibrated displayed axe.
    Keep bulk outputs under ignored `local/experiments/E544/`.
 
-Results pending.
+## Results
+
+The clear-side comparison matches all 14 original E540
+updates, then completes **3,154,132** exact input effects.
+An initial search reached the width cap on 7157. The
+completed pass stops carrying settled Y128 cases after
+scoring 7157. Even moving west at cap, those cases keep
+a foot on the pipe through 7160. Clear-side movement
+cannot exceed the starting 131-pixel camera gap, so the
+last safe integer column remains 1347.
+
+The three native schedules and restored control take
+7,216 advances. One reaches **X1347.9375/Y128 on 7156**
+at camera X1216 and raw 37, matching the last safe
+sixteenth from E540's favorable bound. The first reset
+arm instead reaches **X1333.4375/Y136 on 7150**, raw zero
+and side timer 16. The selected reset remains **5.4375
+pixels** short of the mouth even with favorable recovery.
+The 7151–7152 first resets granted by the earlier
+relaxation do not occur on these measured dry inputs.
+
+The [pinned Down replay](candidates/early-vine-boundary-down.fm2)
+uses six neutral updates on 7147–7152, Left on 7153,
+neutral on 7154–7155 and Left+Right on 7156. It enters on
+**7157** at X1348.9375, camera X1217 and saved scroll +1.
+The source initially retains 47/0. On 7158 camera X1218
+selects 66/8. The original-start movie confirms entrance
+8 and matches all 15 native samples. This enters one
+update earlier than E537's diagnostic with two fewer
+saved scroll pixels. No verified case retains 47/0
+through the earlier descent. The first minimal Qt
+launch timed out with zero samples. The same movie
+completed with the offscreen setting.
+
+[Compact evidence](evidence.json)
+
+```sh
+set -o pipefail
+experiment=experiments/E544-four-two-early-vine-boundary-inputs
+python3 -B "$experiment/brake.py" | diff -u "$experiment/evidence.json" -
+```
