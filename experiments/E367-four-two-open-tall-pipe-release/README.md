@@ -45,3 +45,16 @@ enough time. Any promising path must still survive the live plant.
    World 8 timing continuations with pinned original-start FCEUX
    verification through playable 8-1 and the displayed axe. Keep
    raw traces and unused movies under ignored `local/experiments/E367/`.
+
+## Grounded east release comparison
+
+The independent-jump comparison reaches its layer limit on 7110.
+Keep that interruption explicit. Test the distinct low release that
+E327 verified in the emulator. Keep A released while Mario stays at
+Y80 inside the tall pipe. Explore the exact grounded inputs and allow
+the ordinary first east run-off; exclude a west exit or a drop from a
+different height before that run-off. Once the east run-off occurs,
+allow fresh jumps and any of the original movement classes through
+7152. This second arm has the same 12-million-move and 450,000-state
+ceilings. It asks whether the verified low route can keep the gap
+without needing an early jump through the plant's vertical band.

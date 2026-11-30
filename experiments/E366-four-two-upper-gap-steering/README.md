@@ -53,3 +53,31 @@ by 7912. Check the calibrated displayed axe from the original start.
    source-pipe and World 8 timing trial. Preserve controller 2,
    movie commands and other controller 1 rows. Keep bulk data and
    unused exports under `local/experiments/E366/`.
+
+## First-contact follow-up
+
+The initial full comparison reached its layer ceiling on 6785
+after 2,516,152 checks and before any observed X480 contact. That
+arm is incomplete. The follow-up concentrates on the first crossing
+that can make a new or improved contact by 6789, at most one update
+later than E344's pinned inward foot. End a trajectory when it
+settles normally on the east bank at Y112 and X468 or eastward.
+Any later approach requiring a return west is outside this arm.
+
+The unsupported gap begins at X461. Without A, the last ordinary
+Y112 support sets raw vertical speed and movement force to zero.
+Grant the whole fractional range and the fastest dry fall force
+144. A first foot at Y117 or deeper needs at least five additional
+vertical updates after leaving support. Thus a contact by 6789
+needs the first unsupported sample by 6784. For every active
+grounded approach, grant an immediate running cap and require
+that it still be able to leave the shelf by that date. When Mario
+is already airborne, verify the remaining height and X travel to
+one of the eligible wall probe strips. Keep exact motion, contact
+order and phase for all surviving inputs. This bound applies to
+the early contact deadline and keeps the later first-contact
+possibilities outside the follow-up result.
+
+Use one additional eight-million-check tranche and the original
+350,000-state limit. Record both arms' actual coverage. Retain the
+same four continuation roots and native/start-of-run timing limits.
