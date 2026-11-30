@@ -90,3 +90,40 @@ and E427 would land back on the roof on the same approach.
 
 This test covers the stated A8 input preparation and one
 second-jump timing.
+
+## Pinned A8 reland
+
+The [A8 movie](candidates/left-a8-coast.fm2) changes only
+controller 1 on 7547–7554 and 7571–7578. The first pinned
+startup timed out with zero trace rows. The isolated retry
+completed and all **33** overlapping native and original-start
+FCEUX RAM samples agree. On 7578 Small Mario is supported at
+**X837.0625/Y32**, with raw and cached speed 40, leftward
+facing, rightward motion, force 100, timer zero and stored
+Y fraction 48.
+
+## Exact gate comparison
+
+The older reconstruction reproduces all 2,004 E356 states and
+20 additional E374 states in 10,203,737 movement checks. At
+identical motion the older launch layer reaches X837.0. The
+measured A8 state is 1/16 pixel farther east.
+
+| Second launch | A hold | First downward gate | Admitted states | Exact archived overlap | New descent states |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 7579 | 31 | 7634 | 971 | 971 | 0 |
+
+The new pass takes 24,591 movement checks. All admitted X and
+horizontal motion states match the earlier check at Y32,
+vertical speed 4, move force zero, stored fraction 128 and the
+same complete fall collision profile. No new return or timing
+trial qualifies. The verified World 8 latch remains 7711 and
+playable 8-1 remains 7933.
+
+[Evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+python3 -B experiments/E429-four-two-7579-a31-roof-drop/a8_drop.py observe
+python3 -B experiments/E429-four-two-7579-a31-roof-drop/a8_drop.py compare \
+  | diff -u experiments/E429-four-two-7579-a31-roof-drop/evidence.json -
+```
