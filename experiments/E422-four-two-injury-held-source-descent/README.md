@@ -93,3 +93,59 @@ bringing the camera no farther than X1216.
 This check concerns the retained dry source approaches and nearby
 stock actors. An unobserved earlier powered route or a different
 horizontal position writer remains a separate prerequisite.
+
+## Results
+
+The source timing check confirms that the first background-capable
+controller call comes 16 updates after a hit, so the latest useful
+hit is **7144**. The size animation prevents ordinary movement until
+hit plus 52 at the earliest. Even granting every animation phase,
+there are at most three ordinary movement updates before scheduled
+cleanup. Standing Super Mario's collision box is wider than Small
+Mario's. The two normal pipe-foot probes keep the same horizontal
+offsets after the size change.
+
+The pipe countdown and the side timer use different update paths.
+A master timer of 49 at a successful latch would preserve the
+side timer across all 48 descent updates. The pinned E260 early
+entry reaches 47/0 on 7160 with both timers zero. It reaches
+camera X1217 on 7161 and changes to 66/8 on 7162. The unchanged
+control uses all 48 descent updates and reaches playable warp-room
+control on 7236.
+
+The archive check authenticates 12 receipts. Among the **12,936**
+live hit-window rows scored, none is powered and none reaches a
+possible standing collision with the source Piranha while in the
+required window. The farthest X with camera at most X1216 and
+destination 47/0 is **X1328.9375**. It appears in both E136
+far-strip batches, with one observed sample on 7136 and another
+on 7143. The size animation admits zero ordinary movement updates
+before 7160 from either date. The separate Piranha-bearing E128
+route actually enters the small-player death routine on 7155 at
+X1343.875/Y128, camera X1212, eleven updates after the hit deadline.
+
+From the E218 cap line, even granting full-speed movement from the
+first control call reaches only **X1323.3125** by 7160, **24.6875
+pixels short**. E136's earlier X1310.5/camera X1198 pose on 7121
+has additional pace. Staying unheld at the ordinary camera gap
+keeps it below X1329 while camera X1216 is still safe. Even granting
+an immediate one-pixel east correction at the prior brick strip
+on 7122 and the fastest dry restart from there reaches at most
+X1340.375 by 7144. The comparison allows X1340.5 as the earliest
+mouth approach with three free running updates at the end of the
+size animation. This last bound covers a return correction at
+that strip and grants the most favorable timing for those moves.
+
+The conditional descent mechanism has no timed controller setup
+in the retained routes. The scan grants ordinary movement and
+checks actual actor, position and camera fields together. An
+earlier powered prefix, a geometry change during the shrink, or
+another source of motion would need separate evidence. No new
+movie qualifies for replay. The verified World 8 latch stays 7711.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+python3 -B experiments/E422-four-two-injury-held-source-descent/observe.py \
+  | diff -u experiments/E422-four-two-injury-held-source-descent/evidence.json -
+```

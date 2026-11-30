@@ -113,3 +113,45 @@ outside this comparison.
    entry by 7710, playable 8-1 and calibrated displayed axe from
    the original start in pinned FCEUX. Keep bulk observations
    under `local/experiments/E421/`.
+
+## Result
+
+The backward speed and position checks reproduce the 7569
+boundary and all 1,000 exact release targets. Across **841,620**
+signed-speed checks, the independent and existing masks agree.
+The maximum spare pace is seven raw position units for the zero
+signature and 24 for the 248 signature. The retained E025 side
+probe on 7548 shows the one-pixel correction and speed reset,
+and the next update still has raw speed zero.
+
+The latest admissible first roof support is **7597**. The
+staircase audit checks all 99 held-A profiles and grants 153
+hypothetical rising head contacts. It takes 8,638 vertical
+updates and 134 geometry checks. The first-rise exclusion holds
+at all five treads. Y112 can sample Y36 after 37 updates, one
+later than the estimated first crossing above. The latest
+Y112 roof sample is therefore 7556, which leaves the overall
+deadline unchanged. The maximum Y48 arc and cap-compatible
+launch date give a theoretical deadline. They remain allowances
+in the exact comparison.
+
+| Fall signature | Dates with admitted roots | Granted origins | Ground movement advances | Peak layer | Last frame | Matches |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Zero | 7570–7597 | 96,768 | 5,221,041 | 24,235 | 7630 | 0 |
+| 248 | 7570–7597 | 555,520 | 30,290,296 | 146,919 | 7631 | 0 |
+
+Both comparisons finish within every limit. No root earns a
+controller recovery trial. The verified World 8 latch stays
+7711 and playable 8-1 stays 7933. This result covers first dry,
+near-cap roof supports on the verified room entry and ordinary
+ground steering to the first east fall.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+mkdir -p local/experiments/E421
+python3 -B experiments/E421-four-two-late-first-roof-support/late_support.py \
+  > local/experiments/E421/comparison.json
+python3 -B experiments/E421-four-two-late-first-roof-support/late_support.py --report \
+  | diff -u experiments/E421-four-two-late-first-roof-support/evidence.json -
+```
