@@ -1,0 +1,414 @@
+{
+  "controls": {
+    "terrain_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "e122": {
+      "sha256": "def79bd2360e3f03c8af84ffdbe19600819af1035c67159ad5059e8915f312e1",
+      "checked_movement": 51,
+      "actual_latch": 7711,
+      "observed_down_x": 812.6875,
+      "end_x": 815.1875,
+      "landing_frame": 7659,
+      "landing_x16": 15004,
+      "motion": [
+        -24,
+        0,
+        24,
+        3,
+        2,
+        true,
+        0
+      ],
+      "actual_x16_on_7710": 13043,
+      "actual_playable": 7933,
+      "actual_source_latch": 7161
+    },
+    "e442": {
+      "sha256": "17f3af9d6bf9a8c530857c26dcc1a5cd401c4c09c5ec09e45661be70744b9a1f",
+      "checked_movement": 54,
+      "actual_latch": 7712,
+      "observed_down_x": 811.75,
+      "end_x": 816.6875,
+      "landing_frame": 7657,
+      "landing_x16": 15105,
+      "motion": [
+        -24,
+        84,
+        24,
+        3,
+        2,
+        true,
+        0
+      ],
+      "actual_x16_on_7710": 13067,
+      "actual_playable": 7933
+    },
+    "e434": {
+      "sha256": "cc7250d0c9a12e57e1c06a02811fdce3fd610691670bd9e3e649163090dee2ac",
+      "checked_movement": 51,
+      "actual_latch": 7711,
+      "observed_down_x": 812.6875,
+      "end_x": 815.1875,
+      "landing_frame": 7659,
+      "landing_x16": 15004,
+      "motion": [
+        -24,
+        20,
+        24,
+        3,
+        2,
+        true,
+        0
+      ],
+      "actual_x16_on_7710": 13043,
+      "actual_playable": 7933
+    },
+    "e471": {
+      "landing_frame": 7658,
+      "landing_x16": 15061,
+      "motion": [
+        -24,
+        28,
+        24,
+        3,
+        2,
+        true,
+        0
+      ],
+      "actual_x16_on_7710": 13061,
+      "actual_latch": 7712,
+      "actual_playable": 7933,
+      "sha256": "390c56756bd8f57ff90737f5352fe784869e6df8168bb3b8e58cb7a93fe715b8"
+    }
+  },
+  "bounds": {
+    "e122": {
+      "measured": {
+        "checks": 74190,
+        "widths": {
+          "7660": 7,
+          "7661": 27,
+          "7662": 63,
+          "7663": 120,
+          "7664": 227,
+          "7665": 284,
+          "7666": 314,
+          "7667": 368,
+          "7668": 482,
+          "7669": 580,
+          "7670": 819
+        },
+        "position_cutoff_x16": 13067,
+        "best": {
+          "x16_on_7670": 14643,
+          "motion": [
+            -40,
+            144,
+            40,
+            1,
+            2,
+            false,
+            0
+          ],
+          "projected_x16_on_7710": 13043
+        },
+        "with_first_correction_after_7670_x16": 13059
+      },
+      "granted": {
+        "checks": 1388280,
+        "widths": {
+          "7660": 817,
+          "7661": 1412,
+          "7662": 1655,
+          "7663": 2416,
+          "7664": 4501,
+          "7665": 5132,
+          "7666": 5844,
+          "7667": 6575,
+          "7668": 7917,
+          "7669": 9815,
+          "7670": 12527
+        },
+        "position_cutoff_x16": 13067,
+        "best": {
+          "x16_on_7670": 14643,
+          "motion": [
+            -40,
+            144,
+            40,
+            1,
+            2,
+            false,
+            0
+          ],
+          "projected_x16_on_7710": 13043
+        },
+        "with_first_correction_after_7670_x16": 13059
+      },
+      "corrected": {
+        "checks": 2942,
+        "arbitrary_first_correction_x16": 13036,
+        "first_through_7670": {
+          "x16_on_7710": 13374,
+          "frame": 7660,
+          "direction": "east"
+        },
+        "right_clamp_grant_x16": 13664
+      }
+    },
+    "e434": {
+      "measured": {
+        "checks": 70410,
+        "widths": {
+          "7660": 7,
+          "7661": 27,
+          "7662": 63,
+          "7663": 115,
+          "7664": 210,
+          "7665": 274,
+          "7666": 291,
+          "7667": 353,
+          "7668": 453,
+          "7669": 553,
+          "7670": 788
+        },
+        "position_cutoff_x16": 13067,
+        "best": {
+          "x16_on_7670": 14643,
+          "motion": [
+            -40,
+            164,
+            40,
+            1,
+            2,
+            false,
+            0
+          ],
+          "projected_x16_on_7710": 13043
+        },
+        "with_first_correction_after_7670_x16": 13059
+      },
+      "granted": {
+        "checks": 1388280,
+        "widths": {
+          "7660": 817,
+          "7661": 1412,
+          "7662": 1655,
+          "7663": 2416,
+          "7664": 4501,
+          "7665": 5132,
+          "7666": 5844,
+          "7667": 6575,
+          "7668": 7917,
+          "7669": 9815,
+          "7670": 12527
+        },
+        "position_cutoff_x16": 13067,
+        "best": {
+          "x16_on_7670": 14643,
+          "motion": [
+            -40,
+            144,
+            40,
+            1,
+            2,
+            false,
+            0
+          ],
+          "projected_x16_on_7710": 13043
+        },
+        "with_first_correction_after_7670_x16": 13059
+      },
+      "corrected": {
+        "checks": 2942,
+        "arbitrary_first_correction_x16": 13036,
+        "first_through_7670": {
+          "x16_on_7710": 13374,
+          "frame": 7660,
+          "direction": "east"
+        },
+        "right_clamp_grant_x16": 13664
+      }
+    },
+    "e442": {
+      "measured": {
+        "checks": 3600,
+        "widths": {
+          "7658": 7,
+          "7659": 10,
+          "7660": 10,
+          "7661": 15,
+          "7662": 12,
+          "7663": 7,
+          "7664": 4,
+          "7665": 4,
+          "7666": 4,
+          "7667": 4,
+          "7668": 10,
+          "7669": 32,
+          "7670": 71
+        },
+        "position_cutoff_x16": 13067,
+        "best": {
+          "x16_on_7670": 14667,
+          "motion": [
+            -40,
+            0,
+            40,
+            2,
+            2,
+            true,
+            0
+          ],
+          "projected_x16_on_7710": 13067
+        },
+        "with_first_correction_after_7670_x16": 13083
+      },
+      "granted": {
+        "checks": 157350,
+        "widths": {
+          "7658": 657,
+          "7659": 494,
+          "7660": 434,
+          "7661": 607,
+          "7662": 397,
+          "7663": 242,
+          "7664": 200,
+          "7665": 178,
+          "7666": 172,
+          "7667": 232,
+          "7668": 469,
+          "7669": 971,
+          "7670": 1597
+        },
+        "position_cutoff_x16": 13067,
+        "best": {
+          "x16_on_7670": 14664,
+          "motion": [
+            -40,
+            0,
+            40,
+            1,
+            2,
+            false,
+            0
+          ],
+          "projected_x16_on_7710": 13064
+        },
+        "with_first_correction_after_7670_x16": 13080
+      },
+      "corrected": {
+        "checks": 4326,
+        "arbitrary_first_correction_x16": 13057,
+        "first_through_7670": {
+          "x16_on_7710": 13395,
+          "frame": 7658,
+          "direction": "east"
+        },
+        "right_clamp_grant_x16": 13584
+      }
+    },
+    "e471": {
+      "measured": {
+        "checks": 8520,
+        "widths": {
+          "7659": 7,
+          "7660": 11,
+          "7661": 29,
+          "7662": 26,
+          "7663": 29,
+          "7664": 25,
+          "7665": 18,
+          "7666": 27,
+          "7667": 18,
+          "7668": 32,
+          "7669": 61,
+          "7670": 134
+        },
+        "position_cutoff_x16": 13067,
+        "best": {
+          "x16_on_7670": 14661,
+          "motion": [
+            -40,
+            0,
+            40,
+            2,
+            2,
+            true,
+            9
+          ],
+          "projected_x16_on_7710": 13061
+        },
+        "with_first_correction_after_7670_x16": 13077
+      },
+      "granted": {
+        "checks": 274800,
+        "widths": {
+          "7659": 657,
+          "7660": 494,
+          "7661": 882,
+          "7662": 888,
+          "7663": 963,
+          "7664": 627,
+          "7665": 520,
+          "7666": 605,
+          "7667": 674,
+          "7668": 1049,
+          "7669": 1609,
+          "7670": 2430
+        },
+        "position_cutoff_x16": 13067,
+        "best": {
+          "x16_on_7670": 14660,
+          "motion": [
+            -40,
+            0,
+            40,
+            1,
+            2,
+            false,
+            0
+          ],
+          "projected_x16_on_7710": 13060
+        },
+        "with_first_correction_after_7670_x16": 13076
+      },
+      "corrected": {
+        "checks": 3613,
+        "arbitrary_first_correction_x16": 13053,
+        "first_through_7670": {
+          "x16_on_7710": 13391,
+          "frame": 7659,
+          "direction": "east"
+        },
+        "right_clamp_grant_x16": 13624
+      }
+    }
+  },
+  "exact_window_probes": {
+    "vertical_profiles": 39,
+    "highest_y": 75,
+    "lowest_y": 128,
+    "coverage": {
+      "e122": {
+        "westmost_x16": 14620,
+        "eastmost_x16": 15004
+      },
+      "e434": {
+        "westmost_x16": 14620,
+        "eastmost_x16": 15004
+      },
+      "e442": {
+        "westmost_x16": 14641,
+        "eastmost_x16": 15105
+      },
+      "e471": {
+        "westmost_x16": 14637,
+        "eastmost_x16": 15061
+      }
+    }
+  },
+  "scalar_tail_checks": 81726,
+  "total_checks": 3460979,
+  "incumbent_x16": 13043,
+  "mouth_x16": 13007
+}

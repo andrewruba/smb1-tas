@@ -1,0 +1,557 @@
+{
+  "control": {
+    "original_sha256": "34b561360c2b79f3d9f47b9b60d31508ed16b6c02d47787f82cf4f204fea8dc3",
+    "trace_sha256": "7e9a4a0ea957e43b8bb808fde2d7ed5995fcda60a67ab80398a2531dbc75a87d",
+    "start": {
+      "frame": 6896,
+      "x": 748.0625,
+      "y": 112,
+      "camera": 636,
+      "separation": 112,
+      "speed": 40,
+      "force": 24,
+      "side_timer": 0,
+      "collision": 255,
+      "state": 0
+    }
+  },
+  "archived_trace_sha256": "1e39edd767a22688500119527ec921da7f059fca3dd67e89ae752b3422926523",
+  "prior": {
+    "cases": 253,
+    "heads": 0,
+    "head_groups": {},
+    "first_floor": null,
+    "same_update_stop": 0,
+    "post_head_stop": 0
+  },
+  "tested": {
+    "cases": 114,
+    "heads": 0,
+    "head_groups": {},
+    "first_floor": null,
+    "same_update_stop": 0,
+    "post_head_stop": 0
+  },
+  "initial": {
+    "batch": "opening",
+    "trials": 114,
+    "advances": 12928,
+    "trace_sha256": "f4e58a66192407232b71400066e4c1773d25a463246134795a3c39d73c259e88"
+  },
+  "delayed": {
+    "cases": 120,
+    "heads": 2,
+    "head_groups": {
+      "6914/71/680": 1,
+      "6914/76/680": 1
+    },
+    "first_floor": 6926,
+    "same_update_stop": 1,
+    "post_head_stop": 1
+  },
+  "delayed_receipt": {
+    "batch": "braked-running",
+    "trials": 120,
+    "advances": 13240,
+    "trace_sha256": "0a69cc793d5f27132233a51f41634138d4dfaf8792ac366a7c37a15e43374399"
+  },
+  "delayed_ground": {
+    "6904": {
+      "live_running_jumps": 15,
+      "farthest": {
+        "frame": 6903,
+        "x": 764.9375,
+        "y": 112,
+        "camera": 652,
+        "separation": 112,
+        "speed": 36,
+        "y_speed": 0,
+        "force": 208,
+        "facing": 1,
+        "moving": 1,
+        "state": 0,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "ids": [
+          6,
+          6,
+          6,
+          39,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "selected": {
+    "run-a5-on-6904-brake5-0": {
+      "head": {
+        "frame": 6914,
+        "x": 791.0625,
+        "y": 71,
+        "camera": 680,
+        "separation": 111,
+        "speed": 0,
+        "y_speed": 0,
+        "force": 156,
+        "facing": 1,
+        "moving": 1,
+        "state": 1,
+        "engine": 8,
+        "timer": 16,
+        "collision": 254,
+        "scroll": 3,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "ids": [
+          6,
+          0,
+          6,
+          39,
+          0,
+          0
+        ],
+        "column": 800
+      },
+      "first_west": {
+        "frame": 6914,
+        "x": 791.0625,
+        "y": 71,
+        "camera": 680,
+        "separation": 111,
+        "speed": 0,
+        "y_speed": 0,
+        "force": 156,
+        "facing": 1,
+        "moving": 1,
+        "state": 1,
+        "engine": 8,
+        "timer": 16,
+        "collision": 254,
+        "scroll": 3,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "ids": [
+          6,
+          0,
+          6,
+          39,
+          0,
+          0
+        ]
+      },
+      "last_hold": {
+        "frame": 6930,
+        "x": 795.5625,
+        "y": 112,
+        "camera": 680,
+        "separation": 115,
+        "speed": 12,
+        "y_speed": 0,
+        "force": 36,
+        "facing": 1,
+        "moving": 1,
+        "state": 0,
+        "engine": 8,
+        "timer": 1,
+        "collision": 255,
+        "scroll": 1,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "ids": [
+          6,
+          0,
+          6,
+          39,
+          0,
+          0
+        ]
+      },
+      "floor": {
+        "frame": 6928,
+        "x": 794.125,
+        "y": 112,
+        "camera": 680,
+        "separation": 114,
+        "speed": 10,
+        "y_speed": 0,
+        "force": 92,
+        "facing": 1,
+        "moving": 1,
+        "state": 0,
+        "engine": 8,
+        "timer": 3,
+        "collision": 255,
+        "scroll": 1,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "ids": [
+          6,
+          0,
+          6,
+          39,
+          0,
+          0
+        ]
+      },
+      "bridge": null
+    },
+    "run-a3-on-6904-brake5-0": {
+      "head": {
+        "frame": 6914,
+        "x": 792.0625,
+        "y": 76,
+        "camera": 680,
+        "separation": 112,
+        "speed": 40,
+        "y_speed": 0,
+        "force": 156,
+        "facing": 1,
+        "moving": 1,
+        "state": 1,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 3,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "ids": [
+          6,
+          0,
+          6,
+          39,
+          0,
+          0
+        ],
+        "column": 800
+      },
+      "first_west": null,
+      "last_hold": null,
+      "floor": {
+        "frame": 6926,
+        "x": 822.0625,
+        "y": 112,
+        "camera": 710,
+        "separation": 112,
+        "speed": 40,
+        "y_speed": 0,
+        "force": 76,
+        "facing": 1,
+        "moving": 1,
+        "state": 0,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 3,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "ids": [
+          0,
+          0,
+          6,
+          39,
+          0,
+          0
+        ]
+      },
+      "bridge": null
+    }
+  },
+  "continuation": {
+    "batch": "recover",
+    "trials": 24,
+    "advances": 9132,
+    "trace_sha256": "da02f5d4272004e9240735c9a2d98fcd8847bdcd18524d19a6c470361e409f8c"
+  },
+  "best_name": "run-a5-on-6904-brake5-0-l1-d1-b1",
+  "best": {
+    "frame": 6982,
+    "x": 859.125,
+    "y": 176,
+    "camera": 740,
+    "separation": 119,
+    "speed": 15,
+    "y_speed": 0,
+    "force": 180,
+    "facing": 1,
+    "moving": 1,
+    "state": 0,
+    "engine": 8,
+    "timer": 0,
+    "collision": 255,
+    "scroll": 1,
+    "destination": [
+      47,
+      0
+    ],
+    "slots": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "ids": [
+      0,
+      0,
+      6,
+      39,
+      0,
+      0
+    ]
+  },
+  "pin": null,
+  "witnessed_head": [
+    {
+      "frame": 6913,
+      "x": 789.5625,
+      "y": 73,
+      "camera": 677,
+      "separation": 112,
+      "speed": 40,
+      "y_speed": -2,
+      "force": 184,
+      "facing": 1,
+      "moving": 1,
+      "state": 1,
+      "engine": 8,
+      "timer": 0,
+      "collision": 255,
+      "scroll": 2,
+      "destination": [
+        47,
+        0
+      ],
+      "slots": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "ids": [
+        6,
+        0,
+        6,
+        39,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 6914,
+      "x": 791.0625,
+      "y": 71,
+      "camera": 680,
+      "separation": 111,
+      "speed": 0,
+      "y_speed": 0,
+      "force": 156,
+      "facing": 1,
+      "moving": 1,
+      "state": 1,
+      "engine": 8,
+      "timer": 16,
+      "collision": 254,
+      "scroll": 3,
+      "destination": [
+        47,
+        0
+      ],
+      "slots": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "ids": [
+        6,
+        0,
+        6,
+        39,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 6915,
+      "x": 790.0625,
+      "y": 71,
+      "camera": 680,
+      "separation": 110,
+      "speed": 0,
+      "y_speed": 0,
+      "force": 156,
+      "facing": 1,
+      "moving": 1,
+      "state": 1,
+      "engine": 8,
+      "timer": 16,
+      "collision": 254,
+      "scroll": 0,
+      "destination": [
+        47,
+        0
+      ],
+      "slots": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "ids": [
+        6,
+        0,
+        6,
+        39,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 6916,
+      "x": 790.0625,
+      "y": 72,
+      "camera": 680,
+      "separation": 110,
+      "speed": 0,
+      "y_speed": 1,
+      "force": 156,
+      "facing": 1,
+      "moving": 1,
+      "state": 1,
+      "engine": 8,
+      "timer": 15,
+      "collision": 255,
+      "scroll": 0,
+      "destination": [
+        47,
+        0
+      ],
+      "slots": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "ids": [
+        6,
+        0,
+        6,
+        39,
+        0,
+        0
+      ]
+    }
+  ],
+  "witnessed_head_pin": {
+    "movie": "candidates/simultaneous-head-and-side.fm2",
+    "movie_sha256": "13eafb51dfd2f15ddeabb523b64c2759620a8e0a62cf94e85330f0e28f5398a6",
+    "trace_sha256": "3ded6afa3074e6913f3ea0d4c13f4bd072a078ae34f7aca57d27134b2805e273",
+    "matches": 53,
+    "side_hooks": [
+      [
+        6914,
+        "side_check",
+        35
+      ],
+      [
+        6914,
+        "impede",
+        35
+      ],
+      [
+        6915,
+        "side_check",
+        35
+      ],
+      [
+        6915,
+        "impede",
+        35
+      ]
+    ]
+  }
+}
