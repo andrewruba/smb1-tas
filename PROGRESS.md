@@ -488,6 +488,7 @@ R000 is the published reference. Later entries are locally verified project best
 | [E481: Carry the faster stacked-brick release to the 4-2 source](experiments/E481-four-two-early-stack-source/README.md) | partial_gain | R000 | Pinned E480 reaches plant-free X1342.5625 on 7152 at raw 40 and gap 131. The faster A20 and A21 descents yield no camera-safe mouth in 9,572,000 ordered checks, with both 1/16 pixel short. |
 | [E482: Compare all grounded preparations for the faster 4-2 jump](experiments/E482-four-two-exact-held-floor/README.md) | no_gain | R000 | All 80,744 grounded and launch comparisons from E461's first floor tie the X812.75 hold and E480's X847.5625 cap with the same force. The hold remains 4/16 pixel short. |
 | [E483: Pair pre-crest coasts on the gap-133 4-2 route](experiments/E483-four-two-paired-crest-prep/README.md) | no_gain | R000 | All 66 B-only row pairs reduce to five viable crest states. Among 40 native carries one ties E479's X1073.3125 at gap 133 with a distinct force. Exact grounded and jump comparisons from both floor phases tie the existing cap pace. |
+| [E487: Check a head bump before the first stacked-brick hold](experiments/E487-four-two-first-strip-head-contact/README.md) | planned | R000 | Compare physical head collisions and the next ordered foot or side contacts at the first stacked-brick strip. |
 
 See [the workflow](docs/WORKFLOW.md) for experiment setup, promotion, and commit conventions.
 Regenerate with `python3 scripts/update_progress.py`; verify with `python3 scripts/update_progress.py --check`.
