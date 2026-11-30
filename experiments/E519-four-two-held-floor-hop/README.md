@@ -36,4 +36,51 @@ horizontal force. Check the actual earlier held-floor updates
    and calibrated displayed axe. Keep raw traces under ignored
    `local/experiments/E519/`.
 
-Results pending.
+### Carry an airborne lead onto the lift directly
+
+The short-jump comparison reaches X901.5625 on 6971 at
+raw 40, 2.5 pixels ahead of E512, while already descending.
+There is no dry support to launch again before the lift.
+Use the eight strongest distinct horizontal takeoff
+prefixes from the first comparison that preserve gap 123
+and a positive cap lead. Keep their measured preparation
+and hold A for 5–32 updates on the same launch. Follow with
+Right+B through the lift's first support and the dry shore.
+Try the existing A18 vine input on 6998 only where the
+long jump has reached stable lift support by 6997.
+Allow 224 histories and 46,000 advances through 7059.
+Check whether the leading real lift contact carries the
+cohort's lead to raw 40 at the dry shore. Pin at most one
+materially useful original-start route.
+
+## Results
+
+The shorter-jump comparison gives 225 changed histories and
+21,455 native advances. Both prefixes reach the full running
+speed ahead of E512, but they are still descending when the
+last footing for the lift jump passes below them. None of
+the measured ground returns meets the pace or camera gate.
+
+The [pinned short jump](candidates/early-airborne-speed.fm2)
+uses Left+B on 6955 and fresh A4 on 6956. It reaches
+**X901.5625/Y155 at raw 40 on 6971**, 2.5 pixels east of
+E512 with the same 123-pixel gap. It still has that
+horizontal lead at X929.0625 on 6982, by which time it
+has fallen to Y199. FCEUX matches all 34 native samples.
+
+All 224 longer arcs incur a brick head bump before 6971.
+The leading A32 tape hits the X880/Y144 brick on 6963 at
+X881.5625/Y140 and raw 39. The saved vertical speed changes
+from -4 to zero and the tile changes from 0xc1 to 0x23.
+Releasing A later cannot keep this trajectory high enough
+to clear the gap. These trials use 38,978 native advances
+and produce neither lift support nor a capped dry shore.
+The gain is confined to the pre-lift approach.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+set -o pipefail
+experiment=experiments/E519-four-two-held-floor-hop
+python3 -B "$experiment/hop.py" | diff -u "$experiment/evidence.json" -
+```
