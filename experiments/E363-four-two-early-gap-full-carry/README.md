@@ -43,3 +43,36 @@ extend the held camera while using the earlier floor's travel time.
    new split and complete run from power-on in pinned FCEUX. Keep
    unselected movies and raw observations under ignored
    `local/experiments/E363/`.
+
+## Result
+
+The original-start FCEUX foot and all three native floor roots match
+15 modeled updates each. The native archive gives three distinct
+grounded Y128 states on 6790. All have camera X357, raw speed zero
+and the 16-update hold. The pinned foot control touches the excluded
+coin at X464/Y192 on 6804. All four modeled comparisons lose the
+necessary pace or camera condition before that point.
+
+| Starting state | Modeled movement checks | Largest layer |
+| --- | ---: | ---: |
+| Pinned inward foot on 6788 | 960,176 | 47,091 |
+| Early floor at X469.125, first archived state | 383,248 | 22,383 |
+| Early floor at X469.25 | 390,376 | 24,183 |
+| Early floor at X469.125, second archived state | 383,000 | 22,373 |
+
+After **2,116,800** movement checks, no ordinary branch remains at
+the end of the 6798 update. No limit interrupts the comparison, and
+no retained branch reaches a mutable head or unsupported tile
+contact before the pace and camera checks eliminate it. The result
+covers the measured early gap starts. It supplies no 6843 candidate
+or earlier source-pipe timing replay.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+mkdir -p local/experiments/E363
+python3 -B experiments/E363-four-two-early-gap-full-carry/gap.py screen \
+  > local/experiments/E363/screen.json
+python3 -B experiments/E363-four-two-early-gap-full-carry/gap.py report \
+  | diff -u experiments/E363-four-two-early-gap-full-carry/evidence.json -
+```

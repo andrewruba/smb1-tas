@@ -1,0 +1,266 @@
+{
+  "controls": {
+    "pinned-east-foot": {
+      "movie": "experiments/E344-four-two-isolated-brick-hold/candidates/upper-gap-contact.fm2",
+      "movie_sha256": "664fbce0de4c36fc5d42cf03fabdd42ca58a6324e6e220b0dbb842f3dfc57807",
+      "trace_sha256": "21e250ea7997be8f3bacd7f2091eada744528b8c9c40536cc4a2fab662342d77",
+      "control_moves": 15,
+      "control_stop": {
+        "frame": 6804,
+        "reason": "unsupported tile",
+        "cell": [
+          464,
+          192
+        ],
+        "tile": 194
+      },
+      "unsupported_tiles": 3,
+      "root": {
+        "frame": 6788,
+        "x": 469.125,
+        "y": 120,
+        "camera": 357,
+        "separation": 112,
+        "speed": 0,
+        "y_speed": 3,
+        "force": 104,
+        "facing": 3,
+        "moving": 2,
+        "state": 2,
+        "engine": 8,
+        "timer": 16,
+        "collision": 253,
+        "scroll": 0,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ids": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "early-floor-1": {
+      "movie": "local/experiments/E344/gap-02/candidates/b6782-both-4-l3-c4.fm2",
+      "movie_sha256": "a7914a80407c3d381bfc13207958ccddf03ad0e8ae1494c91e98a32e8a80fe4e",
+      "trace_sha256": "fa372a642b175c131dc634982c086ccb2cad32a3f608007bfa232e5e92dd8a65",
+      "control_moves": 15,
+      "control_stop": null,
+      "unsupported_tiles": 3,
+      "root": {
+        "frame": 6790,
+        "x": 469.125,
+        "y": 128,
+        "camera": 357,
+        "separation": 112,
+        "speed": 0,
+        "y_speed": 0,
+        "force": 104,
+        "facing": 3,
+        "moving": 2,
+        "state": 0,
+        "engine": 8,
+        "timer": 16,
+        "collision": 254,
+        "scroll": 0,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ids": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "early-floor-2": {
+      "movie": "local/experiments/E344/gap-02/candidates/b6782-both-4-l4-c0.fm2",
+      "movie_sha256": "19454bff2b079ee9d4da95f470083c9814bec68d53f19b196a54879cd2d001fc",
+      "trace_sha256": "fa372a642b175c131dc634982c086ccb2cad32a3f608007bfa232e5e92dd8a65",
+      "control_moves": 15,
+      "control_stop": null,
+      "unsupported_tiles": 3,
+      "root": {
+        "frame": 6790,
+        "x": 469.25,
+        "y": 128,
+        "camera": 357,
+        "separation": 112,
+        "speed": 0,
+        "y_speed": 0,
+        "force": 8,
+        "facing": 3,
+        "moving": 1,
+        "state": 0,
+        "engine": 8,
+        "timer": 16,
+        "collision": 254,
+        "scroll": 0,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ids": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "early-floor-3": {
+      "movie": "local/experiments/E344/gap-02/candidates/b6782-both-4-l4-c4.fm2",
+      "movie_sha256": "6c05d4e65331b23e625b029148dda52dbbde9e10db81e9ab90bbad17e7b69cb3",
+      "trace_sha256": "fa372a642b175c131dc634982c086ccb2cad32a3f608007bfa232e5e92dd8a65",
+      "control_moves": 15,
+      "control_stop": null,
+      "unsupported_tiles": 3,
+      "root": {
+        "frame": 6790,
+        "x": 469.125,
+        "y": 128,
+        "camera": 357,
+        "separation": 112,
+        "speed": 0,
+        "y_speed": 0,
+        "force": 104,
+        "facing": 3,
+        "moving": 2,
+        "state": 0,
+        "engine": 8,
+        "timer": 16,
+        "collision": 254,
+        "scroll": 0,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ids": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "results": {
+    "pinned-east-foot": {
+      "root": "pinned-east-foot",
+      "complete": true,
+      "interrupted": null,
+      "advances": 960176,
+      "outside_terrain": 0,
+      "mutable_head_contact": 0,
+      "pace_pruned": 602796,
+      "camera_pruned": 21644,
+      "endpoint_by_gap": [],
+      "qualifying": [],
+      "last_layer": {
+        "frame": 6798,
+        "expansions": 25216,
+        "states": 0
+      },
+      "peak": 47091
+    },
+    "early-floor-1": {
+      "root": "early-floor-1",
+      "complete": true,
+      "interrupted": null,
+      "advances": 383248,
+      "outside_terrain": 0,
+      "mutable_head_contact": 0,
+      "pace_pruned": 257586,
+      "camera_pruned": 8784,
+      "endpoint_by_gap": [],
+      "qualifying": [],
+      "last_layer": {
+        "frame": 6798,
+        "expansions": 14288,
+        "states": 0
+      },
+      "peak": 22383
+    },
+    "early-floor-2": {
+      "root": "early-floor-2",
+      "complete": true,
+      "interrupted": null,
+      "advances": 390376,
+      "outside_terrain": 0,
+      "mutable_head_contact": 0,
+      "pace_pruned": 263764,
+      "camera_pruned": 7780,
+      "endpoint_by_gap": [],
+      "qualifying": [],
+      "last_layer": {
+        "frame": 6798,
+        "expansions": 11616,
+        "states": 0
+      },
+      "peak": 24183
+    },
+    "early-floor-3": {
+      "root": "early-floor-3",
+      "complete": true,
+      "interrupted": null,
+      "advances": 383000,
+      "outside_terrain": 0,
+      "mutable_head_contact": 0,
+      "pace_pruned": 257506,
+      "camera_pruned": 8784,
+      "endpoint_by_gap": [],
+      "qualifying": [],
+      "last_layer": {
+        "frame": 6798,
+        "expansions": 14288,
+        "states": 0
+      },
+      "peak": 22373
+    }
+  }
+}
