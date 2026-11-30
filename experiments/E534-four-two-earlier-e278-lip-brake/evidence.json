@@ -1,0 +1,320 @@
+{
+  "control": {
+    "movie_sha256": "785031c8002c6492efcace378e36da91bcc0d19c294fe8a3951992cc2b634d6b",
+    "native_trace_sha256": "7572b6056020a3cb9d3b203eec1d0faa69833f7f7dd11469db487853484cf894",
+    "fceux_e471_trace_sha256": "45f699c36c77be97aeca118249eeb39b7935724df9eaca0ce2f7fe29c449ff99",
+    "matched_overlap": 6,
+    "matched_updates": 38,
+    "fceux_control_trace": "ec47b80ee633c5fc5c596b90764ed2726ebd98d63234566aa8310f2554726ede",
+    "pinned_samples": 42,
+    "earliest_control": {
+      "frame": 7617,
+      "x": 934.25,
+      "y": 32,
+      "camera": 770,
+      "separation": 164,
+      "speed": 40,
+      "y_speed": 0,
+      "force": 224,
+      "facing": 1,
+      "moving": 1,
+      "state": 0,
+      "engine": 8,
+      "timer": 0,
+      "collision": 255,
+      "scroll": 3,
+      "destination": [
+        47,
+        0
+      ],
+      "slots": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ids": [
+        13,
+        13,
+        13,
+        0,
+        0,
+        0
+      ]
+    },
+    "earlier_reference_trace": "17f3af9d6bf9a8c530857c26dcc1a5cd401c4c09c5ec09e45661be70744b9a1f"
+  },
+  "releases": {
+    "7629": {
+      "model": {
+        "release": 7629,
+        "support": 7657,
+        "prior_x": 944.0625,
+        "needed_x": 940.5,
+        "start_passes_relaxation": true,
+        "peak": 83522,
+        "states": {
+          "7618": 5,
+          "7619": 20,
+          "7620": 70,
+          "7621": 206,
+          "7622": 587,
+          "7623": 1727,
+          "7624": 4875,
+          "7625": 9384,
+          "7626": 26568,
+          "7627": 64435,
+          "7628": 83522,
+          "7629": 76480,
+          "7630": 59707,
+          "7631": 41910,
+          "7632": 28215,
+          "7633": 16609,
+          "7634": 10466,
+          "7635": 8554,
+          "7636": 6634,
+          "7637": 5716,
+          "7638": 5128,
+          "7639": 4608,
+          "7640": 4130,
+          "7641": 2902,
+          "7642": 573,
+          "7643": 28,
+          "7644": 0
+        },
+        "advances": 3957640,
+        "truncated": null,
+        "terminal": 0,
+        "best": null
+      },
+      "pinned": null
+    },
+    "7630": {
+      "model": {
+        "release": 7630,
+        "support": 7658,
+        "prior_x": 941.3125,
+        "needed_x": 938.0,
+        "start_passes_relaxation": true,
+        "peak": 113232,
+        "states": {
+          "7618": 5,
+          "7619": 24,
+          "7620": 95,
+          "7621": 330,
+          "7622": 992,
+          "7623": 2932,
+          "7624": 6936,
+          "7625": 19421,
+          "7626": 48256,
+          "7627": 100980,
+          "7628": 113232,
+          "7629": 100792,
+          "7630": 75887,
+          "7631": 50745,
+          "7632": 30442,
+          "7633": 18028,
+          "7634": 15268,
+          "7635": 13518,
+          "7636": 11491,
+          "7637": 10424,
+          "7638": 9052,
+          "7639": 7566,
+          "7640": 6758,
+          "7641": 5240,
+          "7642": 2296,
+          "7643": 686,
+          "7644": 247,
+          "7645": 117,
+          "7646": 65,
+          "7647": 36,
+          "7648": 8,
+          "7649": 8,
+          "7650": 8,
+          "7651": 2,
+          "7652": 2,
+          "7653": 2,
+          "7654": 4,
+          "7655": 6,
+          "7656": 8,
+          "7657": 10,
+          "7658": 12
+        },
+        "advances": 6941636,
+        "truncated": null,
+        "terminal": 12,
+        "best": {
+          "x": 941.3125,
+          "motion": [
+            -24,
+            8,
+            24,
+            3,
+            2,
+            true,
+            0
+          ],
+          "vertical": [
+            0,
+            128,
+            0,
+            0,
+            184
+          ],
+          "bits": 255
+        },
+        "landing_positions": [
+          941.3125
+        ],
+        "landing_forces": [
+          8,
+          28,
+          72,
+          92,
+          104,
+          124,
+          168,
+          188,
+          200,
+          220,
+          232,
+          252
+        ]
+      },
+      "pinned": null
+    }
+  },
+  "fixed_suffix": {
+    "ref_trace_sha256": "390c56756bd8f57ff90737f5352fe784869e6df8168bb3b8e58cb7a93fe715b8",
+    "ref_x_on_7710": 816.3125,
+    "outcomes": {
+      "8": {
+        "x_on_7710": 816.25,
+        "x_on_inherited_down": 811.3125,
+        "y_on_inherited_down": 128,
+        "accepts_7712": true
+      },
+      "72": {
+        "x_on_7710": 816.375,
+        "x_on_inherited_down": 811.4375,
+        "y_on_inherited_down": 128,
+        "accepts_7712": true
+      },
+      "104": {
+        "x_on_7710": 816.4375,
+        "x_on_inherited_down": 811.5,
+        "y_on_inherited_down": 128,
+        "accepts_7712": true
+      },
+      "168": {
+        "x_on_7710": 830.625,
+        "x_on_inherited_down": 830.5,
+        "y_on_inherited_down": 157,
+        "accepts_7712": false
+      },
+      "200": {
+        "x_on_7710": 830.75,
+        "x_on_inherited_down": 830.625,
+        "y_on_inherited_down": 157,
+        "accepts_7712": false
+      },
+      "232": {
+        "x_on_7710": 830.8125,
+        "x_on_inherited_down": 830.6875,
+        "y_on_inherited_down": 157,
+        "accepts_7712": false
+      }
+    },
+    "pinned": {
+      "force": 8,
+      "movie_sha256": "11de0b8795c507bb883566b9f85b9a37a3e8d78229c8cfd9425530fcea219841",
+      "trace_sha256": "114b1fa9fa7f2c1368601fb8aae6016323ce208873953270804aabee7511fe1f",
+      "release": {
+        "frame": 7630,
+        "x": 957.0,
+        "y": 32,
+        "camera": 770,
+        "separation": 187,
+        "speed": 14,
+        "y_speed": 0,
+        "force": 72,
+        "facing": 3,
+        "moving": 1,
+        "state": 2,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 1,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ids": [
+          13,
+          13,
+          13,
+          0,
+          0,
+          0
+        ]
+      },
+      "landing": {
+        "frame": 7658,
+        "x": 941.3125,
+        "y": 128,
+        "camera": 770,
+        "separation": 171,
+        "speed": -24,
+        "y_speed": 0,
+        "force": 8,
+        "facing": 3,
+        "moving": 2,
+        "state": 0,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": -1,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ids": [
+          13,
+          13,
+          13,
+          0,
+          0,
+          0
+        ]
+      },
+      "preparation_rows": {
+        "7619": "RLD...B.",
+        "7620": "RLD...B."
+      },
+      "latch": 7712,
+      "playable": 7933,
+      "x_on_7710": 816.25,
+      "west_gain_16": 1,
+      "verified_movement_updates": 95,
+      "retained": "new-right-pipe-force-8.fm2"
+    }
+  }
+}
