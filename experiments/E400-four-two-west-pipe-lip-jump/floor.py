@@ -226,8 +226,19 @@ def inspect_roofs():
     print(json.dumps(result, indent=2))
 
 
-def match_release():
+def match_release(remainder=False):
     roots = load(OUT / "roofs.json")["selected"]
+    if remainder:
+        first_path = Path(__file__).with_name("evidence-first.json")
+        first = load(first_path)
+        assert first["roofs"]["selected"] == roots
+        assert first["releases"]["phases"]["248"]["result"]["interrupted"] == {"date": 7620, "limit": "movement"}
+        assert first["releases"]["phases"]["0"]["result"]["counts"]["matches"] == 0
+        roots = [row.copy() for row in roots if row["phase"] == 248]
+        assert len(roots) == 1 and (roots[0]["frame"], roots[0]["x"], roots[0]["fraction"]) == (7546, 757.0625, 136)
+        retained = first_path.parent / first["retained_movies"]["248"]["path"]
+        assert digest(retained) == first["retained_movies"]["248"]["sha256"] == roots[0]["movie_sha256"]
+        roots[0]["movie"] = str(retained.relative_to(ROOT))
     archive = module("west_floor_release_archive", EXPERIMENTS / "E397-four-two-archived-roof-roots/roots.py")
     _, tiles, control = archive.first.prelock.controls()
     benchmark, baseline = archive.first.support()
@@ -238,7 +249,7 @@ def match_release():
         x = round(row["x"] * 16)
         key = row["phase"], row["frame"]
         seeds[key][x, tuple(row["motion"])] = row
-    remaining, end = 35_000_000, monotonic() + 120
+    remaining, end = (45_000_000 if remainder else 35_000_000), monotonic() + 120
     archive.MAX_WIDTH = 220_000
     results, unfunded = {}, []
     for phase in sorted({phase for phase, _ in seeds}):
@@ -258,18 +269,20 @@ def match_release():
         results[phase] = dict(goals=sum(len(value) for value in goals.values()), archived_gates=fall, result=result)
         remaining -= result["counts"].get("advances", 0)
     result = dict(verified_control=control, benchmark=baseline, phases=results, untested_phases=unfunded)
-    report(OUT / "releases.json", result)
+    if remainder:
+        result["initial_evidence_sha256"] = digest(first_path)
+    report(OUT / ("release-final.json" if remainder else "releases.json"), result)
     print(json.dumps(result, indent=2))
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("stage", choices=("native", "pin", "roofs", "release"))
+    parser.add_argument("stage", choices=("native", "pin", "roofs", "release", "final"))
     args = parser.parse_args()
     if args.stage == "roofs":
         inspect_roofs()
-    elif args.stage == "release":
-        match_release()
+    elif args.stage in ("release", "final"):
+        match_release(remainder=args.stage == "final")
     else:
         first_stage(pinned=args.stage == "pin")
 

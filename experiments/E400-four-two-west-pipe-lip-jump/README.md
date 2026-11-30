@@ -123,3 +123,28 @@ outcome. The other seven modeled roof states stay outside this
 pin-and-match comparison. A match still earns the previously
 defined live warp, pipe and timing check within its original
 controller replay allowance.
+
+## Final result
+
+The full 248-signature comparison finishes through 7631 in
+33,083,147 represented updates with a peak of 146,919 states.
+It matches none of the 944 releases. The completed zero- and
+248-signature comparisons cover both pinned force-140 roots
+and all 1,000 E345 releases. Other horizontal phases remain a
+separate comparison.
+
+The earlier Y96 foothold and zero-signature roof phase are
+verified setup improvements. No path earns a changed pipe
+replay. The verified World 8 latch stays 7711 and playable 8-1
+stays 7933.
+
+[Final 248-signature receipt](evidence.json) · [Result rows](results.csv)
+
+```sh
+python3 -B experiments/E400-four-two-west-pipe-lip-jump/floor.py native
+python3 -B experiments/E400-four-two-west-pipe-lip-jump/floor.py pin
+python3 -B experiments/E400-four-two-west-pipe-lip-jump/floor.py roofs
+python3 -B experiments/E400-four-two-west-pipe-lip-jump/floor.py release
+python3 -B experiments/E400-four-two-west-pipe-lip-jump/floor.py final \
+  | diff -u experiments/E400-four-two-west-pipe-lip-jump/evidence.json -
+```
