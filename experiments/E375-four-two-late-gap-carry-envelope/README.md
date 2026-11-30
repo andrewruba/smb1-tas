@@ -63,3 +63,55 @@ through descent, take the World 8 pipe by 7710, and reach playable
 
 Keep raw calculations and unselected movie data under
 `local/experiments/E375/`.
+
+## Result
+
+The calculation checks the pinned E344 carry and its recorded speed
+resets. The first envelope completes **16,020** transitions. It grants
+support at every usable height, friction 456/256 and starting force
+255 after every reset. It uses all 15 held updates and the most
+favorable fractional separation after the camera resumes scrolling.
+
+| First contact | Best X with the required gap, deep or held floor | West-side-only stop |
+| ---: | ---: | ---: |
+| 6790 | **564.8125** | 562.8125 |
+| 6791 | 562.3125 | 560.3125 |
+| 6792 | 559.8125 | 557.8125 |
+| 6793 | 557.3125 | 555.3125 |
+| 6794 | 554.8125 | 552.8125 |
+
+The first envelope leaves one contact date. At the leading 6790
+deep foot, the extra motion loss after the initial recovery can be
+at most **11.1875 pixels**. The exhaustive 570-check comparison of
+reset blocks admits one schedule under that allowance and the camera
+gate, **seven consecutive eastward corrections** immediately after
+the first stop, followed by the uninterrupted run.
+
+The first-contact assumptions are the A-released western departure
+on or after 6782, the ordinary dry fall force 144, and a first
+westward stop with no earlier reset. All 256 initial vertical
+fractions give incoming 6790 foot samples from Y117 through Y128,
+at downward speed 2 or greater before a shallow landing. Seven
+consecutive eastward corrections keep the left probe beyond the
+X448 brick and short of X480. Even the last possible pre-correction
+position is X474.9375, below the left-probe threshold at X478.
+
+An early east correction therefore needs a descending deep foot.
+From Y117 at downward speed 2 with the most favorable phase, the
+next four heights are Y119, Y121, Y124 and Y128. The fourth update
+leaves the deep band before a fresh jump can take effect. Starting
+on grounded Y128 offers a shallow foot or a rising jump on the
+first update, with the left-side probe still short of the wall.
+This rules out the required seven-reset sequence.
+
+The envelope closes the remaining ordinary first-contact dates
+6790–6794 from E370 without a wider approach search. Mutated terrain,
+changed departure geometry and other route families are outside
+this result. No controller or timing replay qualifies.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+python3 -B experiments/E375-four-two-late-gap-carry-envelope/envelope.py \
+  | diff -u experiments/E375-four-two-late-gap-carry-envelope/evidence.json -
+```
