@@ -1,0 +1,887 @@
+{
+  "comparison": {
+    "counts": {
+      "advances": 1520,
+      "joint rejection": 1414
+    },
+    "exhausted": {
+      "7101": 7102,
+      "None": 7102
+    },
+    "initial_joint_rejections": [],
+    "layers": [
+      {
+        "advances": 512,
+        "frame": 7101,
+        "states_by_launch": {
+          "7101": 6,
+          "None": 15
+        }
+      },
+      {
+        "advances": 1520,
+        "frame": 7102,
+        "states_by_launch": {}
+      }
+    ],
+    "limits": [],
+    "passes": []
+  },
+  "controls": {
+    "body_trace_sha256": "bf09ac12087c586bd42380f39c4c2e7a8f7167ead7eefaa98f8caa5acc52273c",
+    "late_launch_pace_bound": 1335.625,
+    "live_plant": {
+      "native_box_updates": 176,
+      "native_deaths": 48,
+      "native_histories": 48,
+      "native_trace_sha256": "26817fb8361afbb3549b4abf581947c18dc724b8cd9510b7a38bcfd828852748",
+      "pinned_box_updates": 32,
+      "support": {
+        "early-body": {
+          "control_stop": null,
+          "matched_updates": 2,
+          "movie": "experiments/E327-four-two-earlier-tall-pipe-body/candidates/early-body.fm2",
+          "movie_sha256": "71167e59b937229b1effa87ee8efa69a504f7165a5f6b5022e0fde17b9c0378f",
+          "root": {
+            "camera": 1130,
+            "collision": 253,
+            "destination": [
+              47,
+              0
+            ],
+            "engine": 8,
+            "facing": 2,
+            "force": 20,
+            "frame": 7100,
+            "ids": [
+              13,
+              13,
+              0,
+              2,
+              13,
+              0
+            ],
+            "moving": 2,
+            "scroll": 0,
+            "separation": 117,
+            "slots": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            "speed": 0,
+            "state": 0,
+            "timer": 16,
+            "x": 1247.375,
+            "y": 80,
+            "y_speed": 0
+          },
+          "trace_sha256": "9d2a1cf842f9353820cc3e42a0d64b4b707a80b69ed1bf21c74256d89b53dd26",
+          "unmodeled_tiles": [
+            {
+              "cell": [
+                1232,
+                144
+              ],
+              "tile": 93
+            },
+            {
+              "cell": [
+                1296,
+                144
+              ],
+              "tile": 92
+            }
+          ]
+        },
+        "under-plant": {
+          "control_stop": null,
+          "matched_updates": 32,
+          "movie": "experiments/E327-four-two-earlier-tall-pipe-body/candidates/under-plant.fm2",
+          "movie_sha256": "599688be96abe9f9886fd5fa17672533fd12fc0000c8270308da72cebcf0b31b",
+          "root": {
+            "camera": 1130,
+            "collision": 253,
+            "destination": [
+              47,
+              0
+            ],
+            "engine": 8,
+            "facing": 2,
+            "force": 20,
+            "frame": 7100,
+            "ids": [
+              13,
+              13,
+              0,
+              2,
+              13,
+              0
+            ],
+            "moving": 2,
+            "scroll": 0,
+            "separation": 117,
+            "slots": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            "speed": 0,
+            "state": 0,
+            "timer": 16,
+            "x": 1247.375,
+            "y": 80,
+            "y_speed": 0
+          },
+          "trace_sha256": "f786965140db24de9c91cdda2d2f18e4b7b59505faa006ae5a0769d40721f0fa",
+          "unmodeled_tiles": [
+            {
+              "cell": [
+                1232,
+                144
+              ],
+              "tile": 93
+            },
+            {
+              "cell": [
+                1296,
+                144
+              ],
+              "tile": 92
+            }
+          ]
+        }
+      }
+    },
+    "neutral": [
+      {
+        "checked_updates": 25,
+        "fatal": {
+          "camera": 1142,
+          "collision": 255,
+          "destination": [
+            47,
+            0
+          ],
+          "engine": 11,
+          "facing": 2,
+          "force": 52,
+          "frame": 7125,
+          "ids": [
+            13,
+            13,
+            0,
+            2,
+            13,
+            0
+          ],
+          "moving": 1,
+          "scroll": 2,
+          "separation": 120,
+          "slots": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "speed": 0,
+          "state": 1,
+          "timer": 0,
+          "x": 1262.125,
+          "y": 64,
+          "y_speed": -4
+        },
+        "last_safe": {
+          "camera": 1140,
+          "collision": 255,
+          "destination": [
+            47,
+            0
+          ],
+          "engine": 8,
+          "facing": 2,
+          "force": 148,
+          "frame": 7124,
+          "ids": [
+            13,
+            13,
+            0,
+            2,
+            13,
+            0
+          ],
+          "moving": 1,
+          "scroll": 1,
+          "separation": 120,
+          "slots": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "speed": 24,
+          "state": 1,
+          "timer": 0,
+          "x": 1260.625,
+          "y": 61,
+          "y_speed": 4
+        },
+        "movie_sha256": "af76beb0aed25f925e408770a63771fb356d5e65b5ce186772f102359fc27dd3",
+        "name": "root-3-west-0-7"
+      },
+      {
+        "checked_updates": 27,
+        "fatal": {
+          "camera": 1145,
+          "collision": 255,
+          "destination": [
+            47,
+            0
+          ],
+          "engine": 11,
+          "facing": 2,
+          "force": 116,
+          "frame": 7127,
+          "ids": [
+            13,
+            13,
+            0,
+            2,
+            13,
+            0
+          ],
+          "moving": 1,
+          "scroll": 2,
+          "separation": 120,
+          "slots": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "speed": 0,
+          "state": 1,
+          "timer": 0,
+          "x": 1265.125,
+          "y": 63,
+          "y_speed": -4
+        },
+        "last_safe": {
+          "camera": 1143,
+          "collision": 255,
+          "destination": [
+            47,
+            0
+          ],
+          "engine": 8,
+          "facing": 2,
+          "force": 212,
+          "frame": 7126,
+          "ids": [
+            13,
+            13,
+            0,
+            2,
+            13,
+            0
+          ],
+          "moving": 1,
+          "scroll": 1,
+          "separation": 120,
+          "slots": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "speed": 24,
+          "state": 1,
+          "timer": 0,
+          "x": 1263.625,
+          "y": 59,
+          "y_speed": 4
+        },
+        "movie_sha256": "ba2f744977b1dfcc5bfe1bbf7b02e9471af9433537a000fee23af8b777447f12",
+        "name": "root-3-west-0-9"
+      },
+      {
+        "checked_updates": 25,
+        "fatal": {
+          "camera": 1140,
+          "collision": 255,
+          "destination": [
+            47,
+            0
+          ],
+          "engine": 11,
+          "facing": 2,
+          "force": 128,
+          "frame": 7125,
+          "ids": [
+            13,
+            13,
+            0,
+            2,
+            13,
+            0
+          ],
+          "moving": 1,
+          "scroll": 1,
+          "separation": 119,
+          "slots": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "speed": 0,
+          "state": 1,
+          "timer": 0,
+          "x": 1259.625,
+          "y": 61,
+          "y_speed": -4
+        },
+        "last_safe": {
+          "camera": 1139,
+          "collision": 255,
+          "destination": [
+            47,
+            0
+          ],
+          "engine": 8,
+          "facing": 2,
+          "force": 224,
+          "frame": 7124,
+          "ids": [
+            13,
+            13,
+            0,
+            2,
+            13,
+            0
+          ],
+          "moving": 1,
+          "scroll": 2,
+          "separation": 119,
+          "slots": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "speed": 24,
+          "state": 1,
+          "timer": 0,
+          "x": 1258.125,
+          "y": 57,
+          "y_speed": 3
+        },
+        "movie_sha256": "74ab9c5b0a68d68a2be96d4aa006df9b6894474b5d1fd2e506b3869cc1d5c862",
+        "name": "root-3-west-1-7"
+      },
+      {
+        "checked_updates": 29,
+        "fatal": {
+          "camera": 1146,
+          "collision": 255,
+          "destination": [
+            47,
+            0
+          ],
+          "engine": 11,
+          "facing": 2,
+          "force": 0,
+          "frame": 7129,
+          "ids": [
+            13,
+            13,
+            0,
+            2,
+            13,
+            0
+          ],
+          "moving": 1,
+          "scroll": 1,
+          "separation": 119,
+          "slots": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "speed": 0,
+          "state": 1,
+          "timer": 0,
+          "x": 1265.625,
+          "y": 64,
+          "y_speed": -4
+        },
+        "last_safe": {
+          "camera": 1145,
+          "collision": 255,
+          "destination": [
+            47,
+            0
+          ],
+          "engine": 8,
+          "facing": 2,
+          "force": 96,
+          "frame": 7128,
+          "ids": [
+            13,
+            13,
+            0,
+            2,
+            13,
+            0
+          ],
+          "moving": 1,
+          "scroll": 2,
+          "separation": 119,
+          "slots": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "speed": 24,
+          "state": 1,
+          "timer": 0,
+          "x": 1264.125,
+          "y": 63,
+          "y_speed": 4
+        },
+        "movie_sha256": "9e73e93b7558a010a019eee72bf51588eecbb052470cda037b498a36bd0d721b",
+        "name": "root-3-west-1-9"
+      }
+    ],
+    "neutral_trace_sha256": "26817fb8361afbb3549b4abf581947c18dc724b8cd9510b7a38bcfd828852748",
+    "roots": [
+      {
+        "camera": 1130,
+        "frame": 7100,
+        "ground": true,
+        "id": "coast-0-turn-7096",
+        "motion": [
+          0,
+          196,
+          2,
+          2,
+          2,
+          true,
+          0
+        ],
+        "movie_sha256": "18694b6400b13fa205f19f99bd3c8d2ae90e524b844c2b5c6f12dd06a322ae5a",
+        "separation": 113,
+        "sides": 2,
+        "timer": 16,
+        "x": 1243.3125,
+        "y": 80,
+        "y_force": 0,
+        "y_fraction": 176,
+        "y_speed": 0
+      },
+      {
+        "camera": 1130,
+        "frame": 7100,
+        "ground": true,
+        "id": "coast-1-turn-7096",
+        "motion": [
+          0,
+          252,
+          2,
+          2,
+          2,
+          true,
+          0
+        ],
+        "movie_sha256": "248af4533229a3223ec0b40c2286f7a61b931fd5b9696a533221b0e25cc7dcd4",
+        "separation": 113,
+        "sides": 2,
+        "timer": 16,
+        "x": 1243.3125,
+        "y": 80,
+        "y_force": 0,
+        "y_fraction": 176,
+        "y_speed": 0
+      },
+      {
+        "camera": 1130,
+        "frame": 7100,
+        "ground": true,
+        "id": "coast-2-turn-7096",
+        "motion": [
+          0,
+          52,
+          1,
+          2,
+          2,
+          true,
+          0
+        ],
+        "movie_sha256": "c9abde9dd87525a4d7058a4de3c135bed7d4f43b99886a2bf4498a5611e9efa8",
+        "separation": 113,
+        "sides": 2,
+        "timer": 16,
+        "x": 1243.375,
+        "y": 80,
+        "y_force": 0,
+        "y_fraction": 176,
+        "y_speed": 0
+      },
+      {
+        "camera": 1130,
+        "frame": 7100,
+        "ground": true,
+        "id": "coast-3-turn-7096",
+        "motion": [
+          0,
+          108,
+          2,
+          2,
+          2,
+          true,
+          0
+        ],
+        "movie_sha256": "ac0d6a0055860c94e757df46fd7bab9c9a0ab86218cd0b3f0e94fd24e97d1525",
+        "separation": 113,
+        "sides": 2,
+        "timer": 16,
+        "x": 1243.3125,
+        "y": 80,
+        "y_force": 0,
+        "y_fraction": 176,
+        "y_speed": 0
+      },
+      {
+        "camera": 1130,
+        "frame": 7100,
+        "ground": true,
+        "id": "coast-4-turn-7096",
+        "motion": [
+          0,
+          164,
+          2,
+          2,
+          2,
+          true,
+          0
+        ],
+        "movie_sha256": "458ec02b1ea44dfad4cc957fd69578520f6b2eec5697ff9348ca9ca4c2ad8101",
+        "separation": 113,
+        "sides": 2,
+        "timer": 16,
+        "x": 1243.3125,
+        "y": 80,
+        "y_force": 0,
+        "y_fraction": 176,
+        "y_speed": 0
+      },
+      {
+        "camera": 1130,
+        "frame": 7100,
+        "ground": true,
+        "id": "coast-5-turn-7096",
+        "motion": [
+          0,
+          220,
+          2,
+          2,
+          2,
+          true,
+          0
+        ],
+        "movie_sha256": "519bdcd513702a74767d9f58a847c42b4f4dc1719a241f414051355baa5c097c",
+        "separation": 113,
+        "sides": 2,
+        "timer": 16,
+        "x": 1243.3125,
+        "y": 80,
+        "y_force": 0,
+        "y_fraction": 176,
+        "y_speed": 0
+      },
+      {
+        "camera": 1130,
+        "frame": 7100,
+        "ground": true,
+        "id": "coast-6-turn-7096",
+        "motion": [
+          0,
+          20,
+          1,
+          2,
+          2,
+          true,
+          0
+        ],
+        "movie_sha256": "13020cd532b8089030629b13713d13031fabc96ccca6960d7e7325d7b1dc535f",
+        "separation": 113,
+        "sides": 2,
+        "timer": 16,
+        "x": 1243.375,
+        "y": 80,
+        "y_force": 0,
+        "y_fraction": 176,
+        "y_speed": 0
+      },
+      {
+        "camera": 1130,
+        "frame": 7100,
+        "ground": true,
+        "id": "coast-7-turn-7096",
+        "motion": [
+          0,
+          76,
+          2,
+          2,
+          2,
+          true,
+          0
+        ],
+        "movie_sha256": "d20727db5ce13a06e0a5c92b2d86b17927cc5f152484e78cac101e9840a77067",
+        "separation": 113,
+        "sides": 2,
+        "timer": 16,
+        "x": 1243.3125,
+        "y": 80,
+        "y_force": 0,
+        "y_fraction": 176,
+        "y_speed": 0
+      }
+    ]
+  },
+  "projection": {
+    "fallback": 0,
+    "limited": false,
+    "reset_checks": 167706,
+    "states": 11875
+  },
+  "witness": {
+    "counts": {
+      "advances": 27,
+      "plant_rejections": 1
+    },
+    "first_clear": null,
+    "samples": [
+      {
+        "camera": 1130,
+        "eligible": true,
+        "frame": 7101,
+        "ground": false,
+        "incoming_x": 1243,
+        "incoming_y": 76,
+        "motion": [
+          -1,
+          68,
+          1,
+          2,
+          2,
+          true,
+          0
+        ],
+        "pad": 194,
+        "projected_x": 1350.5625,
+        "separation": 113,
+        "sides": 2,
+        "timer": 15,
+        "x": 1243.3125,
+        "y": 76,
+        "y_force": 32,
+        "y_fraction": 0,
+        "y_speed": -4
+      },
+      {
+        "camera": 1130,
+        "eligible": false,
+        "frame": 7102,
+        "ground": false,
+        "incoming_x": 1243,
+        "incoming_y": 72,
+        "motion": [
+          -1,
+          68,
+          1,
+          2,
+          2,
+          true,
+          0
+        ],
+        "pad": 192,
+        "projected_x": 1348.0,
+        "separation": 113,
+        "sides": 2,
+        "timer": 14,
+        "x": 1243.25,
+        "y": 72,
+        "y_force": 64,
+        "y_fraction": 32,
+        "y_speed": -4
+      },
+      {
+        "camera": 1130,
+        "eligible": false,
+        "frame": 7103,
+        "ground": false,
+        "incoming_x": 1243,
+        "incoming_y": 68,
+        "motion": [
+          -1,
+          68,
+          1,
+          2,
+          2,
+          true,
+          0
+        ],
+        "pad": 192,
+        "projected_x": 1345.4375,
+        "separation": 113,
+        "sides": 3,
+        "timer": 13,
+        "x": 1243.1875,
+        "y": 68,
+        "y_force": 96,
+        "y_fraction": 96,
+        "y_speed": -4
+      },
+      {
+        "camera": 1130,
+        "eligible": false,
+        "frame": 7104,
+        "ground": false,
+        "incoming_x": 1243,
+        "incoming_y": 64,
+        "motion": [
+          0,
+          20,
+          0,
+          2,
+          2,
+          true,
+          0
+        ],
+        "pad": 193,
+        "projected_x": 1342.9375,
+        "separation": 113,
+        "sides": 3,
+        "timer": 12,
+        "x": 1243.1875,
+        "y": 64,
+        "y_force": 128,
+        "y_fraction": 192,
+        "y_speed": -4
+      },
+      {
+        "camera": 1142,
+        "eligible": false,
+        "frame": 7124,
+        "ground": false,
+        "incoming_x": 1260,
+        "incoming_y": 51,
+        "motion": [
+          24,
+          244,
+          24,
+          2,
+          1,
+          true,
+          0
+        ],
+        "pad": 65,
+        "projected_x": 1327.4375,
+        "separation": 118,
+        "sides": 3,
+        "timer": 0,
+        "x": 1260.9375,
+        "y": 51,
+        "y_force": 176,
+        "y_fraction": 80,
+        "y_speed": 3
+      },
+      {
+        "camera": 1144,
+        "eligible": false,
+        "frame": 7125,
+        "ground": false,
+        "incoming_x": 1262,
+        "incoming_y": 55,
+        "motion": [
+          24,
+          148,
+          24,
+          2,
+          1,
+          true,
+          0
+        ],
+        "pad": 65,
+        "projected_x": 1326.4375,
+        "separation": 118,
+        "sides": 3,
+        "timer": 0,
+        "x": 1262.4375,
+        "y": 55,
+        "y_force": 32,
+        "y_fraction": 0,
+        "y_speed": 4
+      },
+      {
+        "camera": 1145,
+        "eligible": false,
+        "frame": 7126,
+        "ground": false,
+        "incoming_x": 1263,
+        "incoming_y": 59,
+        "motion": [
+          24,
+          52,
+          24,
+          2,
+          1,
+          true,
+          0
+        ],
+        "pad": 65,
+        "projected_x": 1325.4375,
+        "separation": 118,
+        "sides": 3,
+        "timer": 0,
+        "x": 1263.9375,
+        "y": 59,
+        "y_force": 0,
+        "y_fraction": 32,
+        "y_speed": 4
+      },
+      {
+        "frame": 7127,
+        "incoming_x": 1265,
+        "incoming_y": 63,
+        "pad": 65,
+        "result": "modeled path stops"
+      }
+    ]
+  }
+}

@@ -1,0 +1,402 @@
+{
+  "pins": {
+    "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+    "source_sha256": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "terrain_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "anchors": {
+      "Y80": {
+        "episode": "j7528-h1-both7542-h6",
+        "frame": 7554,
+        "x": 723.4375,
+        "y": 80,
+        "raw": 0,
+        "abs_cache": 24,
+        "collision_bits": 254,
+        "movie_sha256": "0a2eae7098efb477eb21d1a5d2a3d4a1cf61e22b4962f9531b2428932afd06aa",
+        "trace_sha256": "671550a0d7bd9b409eeb790237f09c9375295cf6efa99aa748d579f137ea247d"
+      },
+      "Y96": {
+        "frame": 7526,
+        "x": 702.0625,
+        "y": 96,
+        "speed": 40
+      },
+      "E310": {
+        "7510": {
+          "x": 667.0625,
+          "y": 128,
+          "speed": 40
+        },
+        "7522": {
+          "x": 697.0625,
+          "y": 96,
+          "speed": 40
+        },
+        "7534": {
+          "x": 727.0625,
+          "y": 64,
+          "speed": 40
+        }
+      }
+    }
+  },
+  "starts": {
+    "48": 761.3125,
+    "64": 749.5625,
+    "80": 733.9375,
+    "96": 717.9375,
+    "112": 701.9375
+  },
+  "lower_guards": {
+    "80": 733.8125,
+    "96": 717.8125,
+    "112": 701.8125
+  },
+  "initial": [
+    {
+      "height": 48,
+      "launch_limit": 761.3125,
+      "completed": 99,
+      "preferred": [],
+      "head": null,
+      "inner": null,
+      "improved": {},
+      "cut": null
+    },
+    {
+      "height": 64,
+      "launch_limit": 749.5625,
+      "completed": 99,
+      "preferred": [
+        {
+          "force": 96,
+          "hold": 1,
+          "apex": 37
+        },
+        {
+          "force": 112,
+          "hold": 2,
+          "apex": 38
+        }
+      ],
+      "head": null,
+      "inner": null,
+      "improved": {},
+      "cut": null
+    },
+    {
+      "height": 80,
+      "launch_limit": 733.9375,
+      "completed": 99,
+      "preferred": [
+        {
+          "force": 96,
+          "hold": 1,
+          "apex": 53
+        },
+        {
+          "force": 96,
+          "hold": 7,
+          "apex": 39
+        },
+        {
+          "force": 96,
+          "hold": 8,
+          "apex": 37
+        },
+        {
+          "force": 112,
+          "hold": 2,
+          "apex": 54
+        },
+        {
+          "force": 112,
+          "hold": 8,
+          "apex": 39
+        },
+        {
+          "force": 112,
+          "hold": 9,
+          "apex": 37
+        },
+        {
+          "force": 144,
+          "hold": 5,
+          "apex": 38
+        }
+      ],
+      "head": null,
+      "inner": null,
+      "improved": {},
+      "cut": null
+    },
+    {
+      "height": 96,
+      "launch_limit": 717.9375,
+      "completed": 99,
+      "preferred": [
+        {
+          "force": 96,
+          "hold": 7,
+          "apex": 55
+        },
+        {
+          "force": 96,
+          "hold": 8,
+          "apex": 53
+        },
+        {
+          "force": 96,
+          "hold": 16,
+          "apex": 38
+        },
+        {
+          "force": 96,
+          "hold": 17,
+          "apex": 37
+        },
+        {
+          "force": 112,
+          "hold": 8,
+          "apex": 55
+        },
+        {
+          "force": 112,
+          "hold": 9,
+          "apex": 53
+        },
+        {
+          "force": 112,
+          "hold": 18,
+          "apex": 38
+        },
+        {
+          "force": 112,
+          "hold": 19,
+          "apex": 37
+        },
+        {
+          "force": 144,
+          "hold": 5,
+          "apex": 54
+        },
+        {
+          "force": 144,
+          "hold": 11,
+          "apex": 38
+        }
+      ],
+      "head": null,
+      "inner": null,
+      "improved": {},
+      "cut": null
+    },
+    {
+      "height": 112,
+      "launch_limit": 701.9375,
+      "completed": 99,
+      "preferred": [
+        {
+          "force": 96,
+          "hold": 16,
+          "apex": 54
+        },
+        {
+          "force": 96,
+          "hold": 17,
+          "apex": 53
+        },
+        {
+          "force": 112,
+          "hold": 18,
+          "apex": 54
+        },
+        {
+          "force": 112,
+          "hold": 19,
+          "apex": 53
+        },
+        {
+          "force": 144,
+          "hold": 11,
+          "apex": 54
+        },
+        {
+          "force": 144,
+          "hold": 19,
+          "apex": 38
+        },
+        {
+          "force": 144,
+          "hold": 20,
+          "apex": 37
+        }
+      ],
+      "head": null,
+      "inner": null,
+      "improved": {},
+      "cut": null
+    }
+  ],
+  "work": {
+    "forward": 5075764,
+    "backward": 2601072,
+    "updates": 20058,
+    "width": 115720
+  },
+  "departures": {
+    "vertical": 16192,
+    "scalar": 19420,
+    "same_height": {
+      "48": 741.4375,
+      "64": 725.4375,
+      "80": 709.4375,
+      "96": 693.4375,
+      "112": 677.4375
+    },
+    "caps": [
+      {
+        "source": 48,
+        "target": 64,
+        "best": 742.6875,
+        "age": 10,
+        "force": 96,
+        "fraction": 0,
+        "deep": 4
+      },
+      {
+        "source": 48,
+        "target": 80,
+        "best": 726.3125,
+        "age": 14,
+        "force": 96,
+        "fraction": 96,
+        "deep": 3
+      },
+      {
+        "source": 48,
+        "target": 96,
+        "best": 710.4375,
+        "age": 17,
+        "force": 144,
+        "fraction": 0,
+        "deep": 3
+      },
+      {
+        "source": 48,
+        "target": 112,
+        "best": 694.4375,
+        "age": 21,
+        "force": 144,
+        "fraction": 0,
+        "deep": 3
+      },
+      {
+        "source": 64,
+        "target": 80,
+        "best": 726.6875,
+        "age": 10,
+        "force": 96,
+        "fraction": 0,
+        "deep": 4
+      },
+      {
+        "source": 64,
+        "target": 96,
+        "best": 710.3125,
+        "age": 14,
+        "force": 96,
+        "fraction": 96,
+        "deep": 3
+      },
+      {
+        "source": 64,
+        "target": 112,
+        "best": 694.4375,
+        "age": 17,
+        "force": 144,
+        "fraction": 0,
+        "deep": 3
+      },
+      {
+        "source": 80,
+        "target": 96,
+        "best": 710.6875,
+        "age": 10,
+        "force": 96,
+        "fraction": 0,
+        "deep": 4
+      },
+      {
+        "source": 80,
+        "target": 112,
+        "best": 694.3125,
+        "age": 14,
+        "force": 96,
+        "fraction": 96,
+        "deep": 3
+      },
+      {
+        "source": 96,
+        "target": 112,
+        "best": 694.6875,
+        "age": 10,
+        "force": 96,
+        "fraction": 0,
+        "deep": 4
+      }
+    ]
+  },
+  "ground": {
+    "80": {
+      "clear_side_step_stop": 724.4375,
+      "blocked_side_next_x": 733.9375,
+      "inner_x": 734.0,
+      "verified_right_side": true,
+      "closed": true
+    },
+    "96": {
+      "clear_side_step_stop": 708.4375,
+      "blocked_side_next_x": 717.9375,
+      "inner_x": 718.0,
+      "verified_right_side": true,
+      "closed": true
+    },
+    "112": {
+      "clear_side_step_stop": 692.4375,
+      "blocked_side_next_x": 701.9375,
+      "inner_x": 702.0,
+      "verified_right_side": true,
+      "closed": true
+    },
+    "48": {
+      "clear_side_step_stop": 756.4375,
+      "blocked_side_next_x": 761.4375,
+      "inner_x": 766.0,
+      "verified_right_side": true,
+      "closed": true
+    },
+    "64": {
+      "clear_side_step_stop": 740.4375,
+      "blocked_side_next_x": 749.6875,
+      "inner_x": 750.0,
+      "verified_right_side": true,
+      "closed": true
+    }
+  },
+  "limits": {
+    "80": 733.8125,
+    "96": 717.8125,
+    "112": 701.8125,
+    "48": 761.3125,
+    "64": 749.5625
+  },
+  "continuation": [],
+  "continuation_work": {
+    "forward": 0,
+    "backward": 0,
+    "updates": 0,
+    "width": 0
+  },
+  "status": "stationary"
+}

@@ -77,3 +77,38 @@ so it cannot constitute a pace pass.
    above. Keep both original controller ports and movie commands
    outside the described controller 1 masks. Keep raw evidence
    under `local/experiments/E393/`.
+
+## Result
+
+All eight native west supports match the pinned east replay's
+loaded terrain, plant slot, timer and game counter on 7100.
+The four old western launches match 106 dry movement and box
+updates through their first fatal checks on 7125–7129. From
+the still-blocked western foothold with no earlier jump, a first
+launch on 7108 already has a relaxed X1335.625 position ceiling
+on 7152. The exact search retains the earlier launch window.
+
+The modeled negative launch avoids both early west ejections.
+On 7103 it reaches X1243.1875, **1.8125 pixels** ahead of the
+neutral A9 control. The reversal reaches raw zero with force
+20 on 7104, while the older neutral control has force 228.
+By 7126 the lead is only **0.3125 pixel**, at X1263.9375/Y59.
+The coming 7127 odd check still has incoming integer X1265 at
+Y63, inside the stock live plant box. The explicit check takes
+27 modeled advances and gives no live clearance.
+
+All eight roots pass the initial favorable arithmetic. The
+independent input comparison takes **1,520 exact advances** and
+empties on 7102. The joint position and camera check rejects
+1,414 moves before any later launch. There are no out-of-model
+tiles, mutable head contacts or plant exclusions in that exact
+frontier. The favorable envelope uses 11,875 cache states and
+167,706 reset checks without fallback or limits. No 7152 pass,
+changed native history or earlier source timing results.
+
+[Compact evidence](evidence.json)
+
+```sh
+python3 -B experiments/E393-four-two-west-tall-pipe-release/west_release.py search \
+  | diff -u experiments/E393-four-two-west-tall-pipe-release/evidence.json -
+```

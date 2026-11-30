@@ -52,3 +52,45 @@ actual Down input date.
 The archived comparison only scores the explicitly named inputs
 and available frame windows. It does not combine unmatched input
 and state histories across route families.
+
+## Result
+
+The 26 authenticated archives yield 100,363 samples from 3,872
+trace episodes in the selected window. They contain 382 source
+latches by 7160 with a preceding playable sample. All 382 reach
+destination 66/8 in the observed window. Of these, 370 already
+have 66/8 at the latch. The other 12 begin with 47/0 and change
+during descent, including both pinned E260 entries on 7160.
+The later destination is already observed in all 377 cases
+whose traces end before the full 48-update descent completes.
+
+All 89 near-mouth playable poses with destination 47/0 fit the
+terminal movement model. The 2,848 Down masks give 1,376 mouth
+positions by 7160 with pipe foot height granted. Of these, 1,312
+save positive whole-pixel movement and cross the camera limit
+within the descent model. The remaining 64 save zero and all
+already have camera X1217. No tested terminal input both reaches
+the mouth and holds camera X1216 or earlier.
+
+| Pose frame | Farthest X with destination 47/0 and camera no greater than X1216 | Archive |
+| ---: | ---: | --- |
+| 7156 | 1347.4375 | E128 vine transfer |
+| 7157 | 1347.5625 | E128 vine transfer |
+| 7158 | 1347.5625 | E128 vine transfer |
+| 7159 | 1347.0625 | E260, E288 and E311 |
+
+The terminal movement calculation reproduces X, raw speed,
+saved scroll and camera at all four pinned E260 latches. Both
+early replays save +1 and finish descent at 66/8. Both late
+controls save zero at X1216 and retain 47/0. The comparison
+produces no candidate for a new controller replay. It covers
+one input update from the archived poses with ordinary dry
+scrolling. Earlier input changes and new ways to stall the
+destination remain outside this check.
+
+[Compact evidence](evidence.json)
+
+```sh
+python3 -B experiments/E395-four-two-early-source-archive-check/archive.py \
+  | diff -u experiments/E395-four-two-early-source-archive-check/evidence.json -
+```

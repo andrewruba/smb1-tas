@@ -72,3 +72,46 @@ Y112 expand the lower grants enough to change that result.
    Verify playable 8-1 and the calibrated displayed axe from
    the original start in pinned FCEUX before claiming a gain.
    Keep bulk evidence in `local/experiments/E392/`.
+
+## First relands and closure
+
+All 495 fresh profiles finish. No first lower reland enters
+either of the two raw-position units immediately west of its
+next inner side. The renewed support bounds are therefore
+tighter than the original exposed launch grants.
+
+| Support | Initial launch grant | Renewed support upper bound | Next inner side |
+| --- | ---: | ---: | ---: |
+| Y80 | X733.9375 | X733.8125 | X734 |
+| Y96 | X717.9375 | X717.8125 | X718 |
+| Y112 | X701.9375 | X701.8125 | X702 |
+
+The loaded right side stops positive raw motion through the
+first post-reland ground sample. Even adding two raw units
+from each renewed bound leaves that sample one raw unit west
+of its next inner side. A full-speed approach from the open
+part of the step also stops within the renewed bound. E391's
+upper bounds of X761.3125 on Y48 and X749.5625 on Y64 cover
+all transfers back to those heights from these same or smaller
+launch grants. No new closure pass is needed.
+
+The no-jump comparison checks all 768 force and fraction
+profiles and their translated intervening support bands. Its
+farthest grants on Y64, Y80, Y96 and Y112 are respectively
+X742.6875, X726.6875, X710.6875 and X694.6875. The same-height
+ground renewals stay within the corresponding bounds. This
+stage uses 16,192 vertical updates and 19,420 scalar checks.
+
+The jump screen uses 5,075,764 forward operations and
+2,601,072 backward checks in 20,058 forward updates. Peak
+width is 115,720 states. It finds no live X766 probe or solid
+head hit. The five-height closure is stationary. Renewals on
+Y128 or lower remain outside the comparison. No changed
+movie qualifies, and the verified World 8 latch stays 7711.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+python3 -B experiments/E392-four-two-lower-stair-renewal/renewal.py \
+  | diff -u experiments/E392-four-two-lower-stair-renewal/evidence.json -
+```

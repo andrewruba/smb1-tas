@@ -1,0 +1,701 @@
+{
+  "controls": {
+    "E260/first-control-001": {
+      "entry": 7161,
+      "latch": {
+        "x": 1348.9375,
+        "y": 128,
+        "camera": 1216,
+        "raw": 14,
+        "force": 184,
+        "timer": 0,
+        "destination": [
+          47,
+          0
+        ],
+        "saved_scroll": 0,
+        "flags": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "enemy_data_offset": 15,
+        "engine": 3,
+        "occupied": 4
+      },
+      "end_of_descent": {
+        "x": 1348.9375,
+        "y": 176,
+        "camera": 1216,
+        "raw": 14,
+        "force": 184,
+        "timer": 0,
+        "destination": [
+          47,
+          0
+        ],
+        "saved_scroll": 0,
+        "flags": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "enemy_data_offset": 15,
+        "engine": 3,
+        "occupied": 4
+      }
+    },
+    "E260/first-early-001": {
+      "entry": 7160,
+      "latch": {
+        "x": 1348.0625,
+        "y": 128,
+        "camera": 1216,
+        "raw": 16,
+        "force": 88,
+        "timer": 0,
+        "destination": [
+          47,
+          0
+        ],
+        "saved_scroll": 1,
+        "flags": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "enemy_data_offset": 15,
+        "engine": 3,
+        "occupied": 4
+      },
+      "end_of_descent": {
+        "x": 1348.0625,
+        "y": 176,
+        "camera": 1264,
+        "raw": 16,
+        "force": 88,
+        "timer": 0,
+        "destination": [
+          66,
+          8
+        ],
+        "saved_scroll": 1,
+        "flags": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "enemy_data_offset": 18,
+        "engine": 3,
+        "occupied": 4
+      }
+    },
+    "E260/remake-control-001": {
+      "entry": 7161,
+      "latch": {
+        "x": 1348.9375,
+        "y": 128,
+        "camera": 1216,
+        "raw": 14,
+        "force": 228,
+        "timer": 0,
+        "destination": [
+          47,
+          0
+        ],
+        "saved_scroll": 0,
+        "flags": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "enemy_data_offset": 15,
+        "engine": 3,
+        "occupied": 4
+      },
+      "end_of_descent": {
+        "x": 1348.9375,
+        "y": 176,
+        "camera": 1216,
+        "raw": 14,
+        "force": 228,
+        "timer": 0,
+        "destination": [
+          47,
+          0
+        ],
+        "saved_scroll": 0,
+        "flags": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "enemy_data_offset": 15,
+        "engine": 3,
+        "occupied": 4
+      }
+    },
+    "E260/remake-early-001": {
+      "entry": 7160,
+      "latch": {
+        "x": 1348.0625,
+        "y": 128,
+        "camera": 1216,
+        "raw": 16,
+        "force": 132,
+        "timer": 0,
+        "destination": [
+          47,
+          0
+        ],
+        "saved_scroll": 1,
+        "flags": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "enemy_data_offset": 15,
+        "engine": 3,
+        "occupied": 4
+      },
+      "end_of_descent": {
+        "x": 1348.0625,
+        "y": 176,
+        "camera": 1264,
+        "raw": 16,
+        "force": 132,
+        "timer": 0,
+        "destination": [
+          66,
+          8
+        ],
+        "saved_scroll": 1,
+        "flags": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "enemy_data_offset": 18,
+        "engine": 3,
+        "occupied": 4
+      }
+    }
+  },
+  "archive_bytes": 473882893,
+  "archive_count": 26,
+  "aggregate": {
+    "selected_rows": 100363,
+    "episodes": 3872,
+    "mouth_range_rows": 89,
+    "down_masks": 2848,
+    "Down needs a destination stall": 1376,
+    "observed_latches": 382,
+    "incomplete_descents": 377,
+    "later destination at latch": 370,
+    "later destination during descent": 12
+  },
+  "score": {
+    "rows": 100363,
+    "scored_rows": 89,
+    "scroll_safe": [],
+    "last_destinations": {
+      "[66, 8]": 382
+    },
+    "mouth_masks_by_latch": {
+      "7157": 672,
+      "7158": 160,
+      "7159": 224,
+      "7160": 320
+    },
+    "mouth_masks_by_saved_scroll": {
+      "3": 32,
+      "2": 672,
+      "1": 608,
+      "0": 64
+    },
+    "zero_scroll_cameras": {
+      "1217": 64
+    }
+  },
+  "archives": {
+    "E077/body-001": {
+      "trace_sha256": "42fad43368024189e1bda166b8f8c75e201db3eba1c7d263dbb01586b87b3931",
+      "source_movie": "local/experiments/E071/tall-pipe-001/candidates/j7096-h16-prep0.fm2",
+      "source_sha256": "2c37fd7b28f6fe656518775c758714da279da88843ad01f5b146d35afc3fc44e",
+      "measurement": "local native",
+      "counts": {
+        "selected_rows": 14644,
+        "episodes": 523
+      },
+      "candidates": 523,
+      "leaders": {
+        "7156": 1335.3125,
+        "7157": 1336.1875,
+        "7158": 1337.125,
+        "7159": 1338.1875
+      }
+    },
+    "E077/descending-001": {
+      "trace_sha256": "bfc1f94b077b4219c2853160aee4c0ef757fe584f210f2e7e0e00b48b02c4b6a",
+      "source_movie": "local/experiments/E071/tall-pipe-001/candidates/j7097-h16-prep0.fm2",
+      "source_sha256": "e7635a0d643f932f333b1a7970e545c02d9f69fd72bd849ef3a0e527b1ea9840",
+      "measurement": "local native",
+      "counts": {
+        "selected_rows": 14644,
+        "episodes": 523
+      },
+      "candidates": 523,
+      "leaders": {
+        "7156": 1333.8125,
+        "7157": 1334.25,
+        "7158": 1334.75,
+        "7159": 1335.3125
+      }
+    },
+    "E077/lower-001": {
+      "trace_sha256": "8eda5fbd75030c5f01c1017866ed79d695af55a7751769bf2810b0707becd3e8",
+      "source_movie": "local/experiments/E071/tall-pipe-001/candidates/j7095-h14-prep0.fm2",
+      "source_sha256": "e2efedbef85251ef4c4f8543cf868b1d80ce445ef914b944f1f8cd6de12feddf",
+      "measurement": "local native",
+      "counts": {
+        "selected_rows": 14644,
+        "episodes": 523
+      },
+      "candidates": 523,
+      "leaders": {
+        "7156": 1333.0625,
+        "7157": 1333.4375,
+        "7158": 1333.9375,
+        "7159": 1334.5
+      }
+    },
+    "E128/agent-opening/cam1217-001": {
+      "trace_sha256": "a7fbd6b609b75d5305aaec4458f9fd8c6583c8ac95c2bbc0d43599f9bed7a7a6",
+      "source_movie": "local/experiments/E128/agent-opening/late-transfer-001/candidates/p7063-h27-q7101-h20.fm2",
+      "source_sha256": "fcb14b8aa030ca31b3269131c6921520efdfeebd9f5443a37862a7f88cdde72a",
+      "measurement": "local native",
+      "counts": {
+        "selected_rows": 493,
+        "episodes": 17
+      },
+      "candidates": 17,
+      "leaders": {}
+    },
+    "E128/agent-opening/cam1217-vine-001": {
+      "trace_sha256": "f39bbd7677c8cc7cccc820315420dc03eae7d0c8710a80cd99f93ce87c308b0b",
+      "source_movie": "local/experiments/E128/agent-opening/late-vine-transfer-001/candidates/p7063-h27-q7101-h20.fm2",
+      "source_sha256": "f80bee18caf39e434334713b8d117baa9ebc184c913bf4809daa8c1428b515ae",
+      "measurement": "local native",
+      "counts": {
+        "selected_rows": 493,
+        "episodes": 17,
+        "mouth_range_rows": 26,
+        "down_masks": 832,
+        "Down needs a destination stall": 544,
+        "observed_latches": 16,
+        "incomplete_descents": 16,
+        "later destination at latch": 7,
+        "later destination during descent": 9
+      },
+      "candidates": 17,
+      "leaders": {
+        "7156": 1347.4375,
+        "7157": 1347.5625,
+        "7158": 1347.5625
+      }
+    },
+    "E128/agent-opening/early-ground-pulse-001": {
+      "trace_sha256": "50cb76cc97a6c9d5d0af18a281f58e6d57c25a57681359dac950d3aa40b41e5d",
+      "source_movie": "local/experiments/E128/agent-opening/goombas-001/candidates/j6853-h1-brake1.fm2",
+      "source_sha256": "fe800c589e96fca8a297bfdfacbc36fa9c338351d6a3da5a177739aee74b9b07",
+      "measurement": "local native",
+      "counts": {},
+      "candidates": 37,
+      "leaders": {}
+    },
+    "E128/agent-opening/late-transfer-001": {
+      "trace_sha256": "091fcf579efb6d0b5e5658dfd9bc21cc2ee84eab72ffd7f0942b883bda2ac091",
+      "source_movie": "local/experiments/E128/agent-opening/gap-cross-001/candidates/j6978-h9-k7011-h7.fm2",
+      "source_sha256": "5efac827637090e883ade4ed1fce7bd53628594160eb42ad5d0ba632108256e8",
+      "measurement": "local native",
+      "counts": {
+        "selected_rows": 1805,
+        "episodes": 361
+      },
+      "candidates": 361,
+      "leaders": {}
+    },
+    "E128/agent-opening/late-vine-transfer-001": {
+      "trace_sha256": "1275f13e6c69c2757247438adf4d7f7a87900207a5910af6c7281dc7a8b29943",
+      "source_movie": "local/experiments/E128/agent-opening/gap-cross-001/candidates/j6978-h8-k7003-h20.fm2",
+      "source_sha256": "9aaa96216813d4f10484ac463785eafb03a7a839330fdef5b2c07f72396e1780",
+      "measurement": "local native",
+      "counts": {
+        "selected_rows": 1805,
+        "episodes": 361
+      },
+      "candidates": 361,
+      "leaders": {}
+    },
+    "E128/fceux-early-latch-wrong-destination-001": {
+      "trace_sha256": "8e95fcfdc6eb8bf4826a8ea6f438766a78ffa93a6064bcb7e518d001eacc90b3",
+      "source_movie": "experiments/E128-four-two-clip-steering/candidates/early-latch-wrong-destination.fm2",
+      "source_sha256": "e4c492692714f7e2420e5b6ac12fd3f59e78188474cc48df568db7a9ec856e70",
+      "measurement": "pinned FCEUX",
+      "counts": {
+        "selected_rows": 92,
+        "episodes": 1,
+        "mouth_range_rows": 2,
+        "down_masks": 64,
+        "Down needs a destination stall": 32,
+        "observed_latches": 1,
+        "later destination during descent": 1
+      },
+      "candidates": 0,
+      "leaders": {
+        "7156": 1345.0625,
+        "7157": 1346.125,
+        "7158": 1347.125
+      }
+    },
+    "E128/fceux-plant-free-approach-001": {
+      "trace_sha256": "e694898d47fc8fbe6f17e845b3bcd17450a4bd3e9f6b77a5756037ee6aab83bf",
+      "source_movie": "experiments/E128-four-two-clip-steering/candidates/plant-free-approach.fm2",
+      "source_sha256": "f80bee18caf39e434334713b8d117baa9ebc184c913bf4809daa8c1428b515ae",
+      "measurement": "pinned FCEUX",
+      "counts": {
+        "selected_rows": 5,
+        "episodes": 1
+      },
+      "candidates": 0,
+      "leaders": {}
+    },
+    "E128/fceux-zero-scroll-wrong-destination-001": {
+      "trace_sha256": "ae747e76bea928bf849e2dcbecfc376dfcf7504ca1e2eb1e4c7984c04adecc21",
+      "source_movie": "local/experiments/E128/zero.fm2",
+      "source_sha256": "8cad43461a49310ca6c84e8dc45949ff82c1250b041844565d68907847f3dc61",
+      "measurement": "pinned FCEUX",
+      "counts": {
+        "selected_rows": 85,
+        "episodes": 1,
+        "mouth_range_rows": 3,
+        "down_masks": 96,
+        "Down needs a destination stall": 64,
+        "observed_latches": 1,
+        "later destination at latch": 1
+      },
+      "candidates": 0,
+      "leaders": {
+        "7156": 1345.0625,
+        "7157": 1346.125,
+        "7158": 1347.125
+      }
+    },
+    "E260/first-control-001": {
+      "trace_sha256": "0d042668d81746329f9e393b20ee2617ed36014d3da5ef714ca6cf108650a002",
+      "source_movie": "local/experiments/E236/first.fm2",
+      "source_sha256": "488829b0ef3ef6c9c4162398adb85210807c660bbcf23f15634c5aa9ddca5bed",
+      "measurement": "pinned FCEUX",
+      "counts": {
+        "selected_rows": 96,
+        "episodes": 1,
+        "mouth_range_rows": 2,
+        "down_masks": 64,
+        "Down needs a destination stall": 32
+      },
+      "candidates": 0,
+      "leaders": {
+        "7156": 1343.5,
+        "7157": 1344.8125,
+        "7158": 1346.0,
+        "7159": 1347.0625
+      }
+    },
+    "E260/first-early-001": {
+      "trace_sha256": "a9d0bd59935315080b8a002daa792855e3fcc11e95f5cd17a09854d5815d708f",
+      "source_movie": "local/experiments/E260/first-early.fm2",
+      "source_sha256": "5cf6a3297247d76c4c55fa7caca98aa2f45b450642c9dbae8777dacd3f1d56d7",
+      "measurement": "pinned FCEUX",
+      "counts": {
+        "selected_rows": 96,
+        "episodes": 1,
+        "mouth_range_rows": 2,
+        "down_masks": 64,
+        "Down needs a destination stall": 32,
+        "observed_latches": 1,
+        "later destination during descent": 1
+      },
+      "candidates": 0,
+      "leaders": {
+        "7156": 1343.5,
+        "7157": 1344.8125,
+        "7158": 1346.0,
+        "7159": 1347.0625
+      }
+    },
+    "E260/remake-control-001": {
+      "trace_sha256": "397f6f744f14be371e2d44913680029954300b9d93776c7717a819218db77f30",
+      "source_movie": "local/experiments/E236/remake.fm2",
+      "source_sha256": "5f437dd1c008536c4d2ca2a1d1a6589851c9621706de9cadd51736a8407e3f29",
+      "measurement": "pinned FCEUX",
+      "counts": {
+        "selected_rows": 96,
+        "episodes": 1,
+        "mouth_range_rows": 2,
+        "down_masks": 64,
+        "Down needs a destination stall": 32
+      },
+      "candidates": 0,
+      "leaders": {
+        "7156": 1343.4375,
+        "7157": 1344.75,
+        "7158": 1345.9375,
+        "7159": 1347.0625
+      }
+    },
+    "E260/remake-early-001": {
+      "trace_sha256": "7a335c5b8badef54ae8dc3246c5e28d4492179dcdc53ac47d8845107ed6a9ef7",
+      "source_movie": "local/experiments/E260/remake-early.fm2",
+      "source_sha256": "d9988b877f5ae52524e8c98e1d13d3120f9aeb47a06436cbbb8b927e99a2fdea",
+      "measurement": "pinned FCEUX",
+      "counts": {
+        "selected_rows": 96,
+        "episodes": 1,
+        "mouth_range_rows": 2,
+        "down_masks": 64,
+        "Down needs a destination stall": 32,
+        "observed_latches": 1,
+        "later destination during descent": 1
+      },
+      "candidates": 0,
+      "leaders": {
+        "7156": 1343.4375,
+        "7157": 1344.75,
+        "7158": 1345.9375,
+        "7159": 1347.0625
+      }
+    },
+    "E288/remake": {
+      "trace_sha256": "4f56cc8578194ffe20b9e350581ca79e8736edcb496034b10d2dc15c4243a79c",
+      "source_movie": "local/experiments/E236/remake.fm2",
+      "source_sha256": "5f437dd1c008536c4d2ca2a1d1a6589851c9621706de9cadd51736a8407e3f29",
+      "measurement": "pinned FCEUX",
+      "counts": {
+        "selected_rows": 98,
+        "episodes": 1,
+        "mouth_range_rows": 2,
+        "down_masks": 64,
+        "Down needs a destination stall": 32
+      },
+      "candidates": 0,
+      "leaders": {
+        "7156": 1343.4375,
+        "7157": 1344.75,
+        "7158": 1345.9375,
+        "7159": 1347.0625
+      }
+    },
+    "E288/wide": {
+      "trace_sha256": "24a1fc909d5a468e8f323ababeee9e194c7437d34deda29a3f3e5c55ec714e79",
+      "source_movie": "experiments/E286-four-two-airborne-clip-recovery/candidates/wider-shelf-force.fm2",
+      "source_sha256": "858009da56516f497f6eec3519ce610737a3d8c5cf7e7ebc36f083b4ddb89be0",
+      "measurement": "pinned FCEUX",
+      "counts": {
+        "selected_rows": 98,
+        "episodes": 1,
+        "mouth_range_rows": 1,
+        "down_masks": 32
+      },
+      "candidates": 0,
+      "leaders": {
+        "7156": 1342.9375,
+        "7157": 1344.25,
+        "7158": 1345.4375,
+        "7159": 1346.5625
+      }
+    },
+    "E289/wide-0": {
+      "trace_sha256": "672182a7f6b18311579664eb8384c705b48fa97c1fdebb4ae4a1832ce1e75d50",
+      "source_movie": "local/experiments/E289/wide-0.fm2",
+      "source_sha256": "775c89808188303ad830d5720029bd5832418cefec98175c039f27b406887cd5",
+      "measurement": "pinned FCEUX",
+      "counts": {
+        "selected_rows": 95,
+        "episodes": 1,
+        "mouth_range_rows": 2,
+        "down_masks": 64,
+        "Down needs a destination stall": 32
+      },
+      "candidates": 0,
+      "leaders": {
+        "7156": 1343.125,
+        "7157": 1344.5,
+        "7158": 1345.75,
+        "7159": 1346.9375
+      }
+    },
+    "E289/wide-1": {
+      "trace_sha256": "967ae4441c885abeea2b5fa1df66783a21427844a4d9bc7a119b54692e391bdb",
+      "source_movie": "local/experiments/E289/wide-1.fm2",
+      "source_sha256": "4e669d5b8bd2d1256b54b13e5ea3c7699d828abde24ff821b77763622a49caf8",
+      "measurement": "pinned FCEUX",
+      "counts": {
+        "selected_rows": 95,
+        "episodes": 1,
+        "mouth_range_rows": 2,
+        "down_masks": 64,
+        "Down needs a destination stall": 32
+      },
+      "candidates": 0,
+      "leaders": {
+        "7156": 1343.375,
+        "7157": 1344.6875,
+        "7158": 1345.875,
+        "7159": 1347.0
+      }
+    },
+    "E311/fceux-transfer-001": {
+      "trace_sha256": "a3a4e19b8283b40b31cd1c37924ce74de6762621f87ddf471ede68fa8b267afb",
+      "source_movie": "local/experiments/E311/transfer.fm2",
+      "source_sha256": "192f82846d338f925eaf93a8cb81086429cdc2ed407f4140b370aa3c35be9b79",
+      "measurement": "pinned FCEUX",
+      "counts": {
+        "selected_rows": 98,
+        "episodes": 1,
+        "mouth_range_rows": 2,
+        "down_masks": 64,
+        "Down needs a destination stall": 32
+      },
+      "candidates": 0,
+      "leaders": {
+        "7156": 1343.4375,
+        "7157": 1344.75,
+        "7158": 1345.9375,
+        "7159": 1347.0625
+      }
+    },
+    "E320/entry-01": {
+      "trace_sha256": "aab0950dbce43ee0512b2cf00c17b3062e4dbe761f57c73969c362fa4eb37064",
+      "source_movie": "local/experiments/E320/pipes-01/candidates/pipes-7061-27-7100-16.fm2",
+      "source_sha256": "dfe4d04d08b4f0c359413ff620cbef556479ed73d9f95bad222c4f8582f03196",
+      "measurement": "local native",
+      "counts": {
+        "selected_rows": 16863,
+        "episodes": 511
+      },
+      "candidates": 511,
+      "leaders": {
+        "7156": 1331.0625,
+        "7157": 1330.9375,
+        "7158": 1330.9375,
+        "7159": 1330.9375
+      }
+    },
+    "E320/entry-02": {
+      "trace_sha256": "20d1ba3cf88f10497f5f10f9d6135a188ac4b8e635ca86c9e641fba8443df934",
+      "source_movie": "local/experiments/E320/pipes-01/candidates/pipes-7061-27-7098-20.fm2",
+      "source_sha256": "b990b0301c87cb9f86a85c57f19c71a030db2d5efa4717af24f200e7a7e63b85",
+      "measurement": "local native",
+      "counts": {
+        "selected_rows": 16863,
+        "episodes": 511,
+        "observed_latches": 135,
+        "incomplete_descents": 135,
+        "later destination at latch": 135,
+        "mouth_range_rows": 39,
+        "down_masks": 1248,
+        "Down needs a destination stall": 480
+      },
+      "candidates": 511,
+      "leaders": {
+        "7156": 1345.4375,
+        "7157": 1345.1875,
+        "7158": 1345.9375,
+        "7159": 1345.9375
+      }
+    },
+    "E320/entry-03": {
+      "trace_sha256": "41ec0d44800f74213830acb062b938100a18292451979e64db70d18f463f7572",
+      "source_movie": "local/experiments/E320/pipes-01/candidates/pipes-7061-27-7100-23.fm2",
+      "source_sha256": "cafd5e3c27f992996687e1ca1bc4833d5919a73dfaaa34e08448d90173753f13",
+      "measurement": "local native",
+      "counts": {
+        "selected_rows": 16863,
+        "episodes": 511,
+        "observed_latches": 226,
+        "incomplete_descents": 226,
+        "later destination at latch": 226
+      },
+      "candidates": 511,
+      "leaders": {}
+    },
+    "E320/fceux-closest-camera-001": {
+      "trace_sha256": "98d3bd93074b17eba9ac3b1560b466d98c8a8fbb61f05f42079c52a412687aa5",
+      "source_movie": "experiments/E320-four-two-fast-release-source/candidates/closest-camera.fm2",
+      "source_sha256": "27f2324255f17691f017256bab4f61ec49e2bb0bcad4a6cece14a18c8e8a37b4",
+      "measurement": "pinned FCEUX",
+      "counts": {
+        "selected_rows": 98,
+        "episodes": 1,
+        "mouth_range_rows": 1,
+        "down_masks": 32
+      },
+      "candidates": 0,
+      "leaders": {
+        "7156": 1343.5625,
+        "7157": 1344.4375,
+        "7158": 1345.25,
+        "7159": 1345.9375
+      }
+    },
+    "E320/fceux-earliest-distinct-entry-001": {
+      "trace_sha256": "76326edb260f5bc8a5581f21525e3d33e61271158c7d37b7f6092cd4a05197b1",
+      "source_movie": "experiments/E320-four-two-fast-release-source/candidates/earliest-distinct-entry.fm2",
+      "source_sha256": "80327f0940442e85fc92d04c6de7b4def1740c95ae21004a72e19e5dcb4ac693",
+      "measurement": "pinned FCEUX",
+      "counts": {
+        "selected_rows": 98,
+        "episodes": 1,
+        "mouth_range_rows": 1,
+        "down_masks": 32,
+        "observed_latches": 1,
+        "later destination at latch": 1
+      },
+      "candidates": 0,
+      "leaders": {}
+    },
+    "E327/release-001": {
+      "trace_sha256": "26817fb8361afbb3549b4abf581947c18dc724b8cd9510b7a38bcfd828852748",
+      "source_movie": "experiments/E326-four-two-early-near-pipe-rebound/candidates/earlier-ledge.fm2",
+      "source_sha256": "e091d95f3a1f901aa9aedf1c96b8346ee1977656f43cca385c4797822516ac0e",
+      "measurement": "local native",
+      "counts": {},
+      "candidates": 89,
+      "leaders": {}
+    }
+  }
+}
