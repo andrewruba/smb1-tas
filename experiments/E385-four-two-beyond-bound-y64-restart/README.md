@@ -1,0 +1,65 @@
+# E385 · Test a renewed jump from the farther-east 4-2 Y64 stair support
+
+The verified World 8 pipe latch is 7711 and playable 8-1 starts on
+7933. An equivalent latch by 7710 can catch playable 8-1 on 7912.
+The immediate geometric gate is a live X766 inner side sample at
+Y48 or deeper without a prior ordinary east-roof transit. Require
+actual chamber entry, warp activation, the correct World 8 latch
+and original-start pinned timing for any claimed gain.
+
+E072's retained `j7527-h5-left7542-h6` is grounded on 7545 at
+X741.875/Y64, with raw and cached speed zero, vertical fraction
+176 and side timer 16. It reaches X742.875/Y61 the update before
+landing. E347's ordinary Y64 launch envelope goes only to
+X740.4375. E377 checks single launches from other lower support
+heights, while E381 ends at the first deeper support. A fresh
+jump from the later measured root, or a farther-east supported
+root from the E381 tail, can change the time of the inward foot.
+
+## Bounded comparison
+
+1. Verify the retained E072 native trace, input movie and receipt.
+   Check its two inward feet before 7545, normal Y64 landing,
+   right-side response, collision bits, speed cache and side timer.
+   Reproduce the unchanged pinned E310 and E252 controls and match
+   the loaded E025 Y64, Y48 and roof geometry. Compare the verified
+   head, feet and side order in the original movement routines.
+2. Recheck E381's generous Y64 tail separately. A west miss of
+   Y48 keeps X at or west of X739.9375 on the last normal Y48
+   sample. At vertical speed at least 3, the next deep band
+   Y53–63 has at most four checked samples. The first inward
+   crossing at air cap 24 gives up the outward pixel. The first
+   later inward correction must set negative raw motion. Use these
+   facts and the Y64 side check to verify any tighter granted
+   post-support maximum. Otherwise keep the broader admitted
+   E381 bound plus any favorable final side correction. Keep this
+   start separate from the measured E072 root. Grant every
+   supported X up to the relevant bound, nonpositive grounded
+   raw speed in the side-contact zone, and all compatible fresh
+   launch classes. Bound ordinary motion before takeoff with the
+   same side stop. Allow up to 25,000 approach calculations.
+3. Compare the 99 distinct dry held-A profiles from each starting
+   family with the real foot and side order. Permit all relaxed
+   horizontal changes within the original cap and two-raw-unit
+   friction limit, retaining the moving direction at zero where
+   needed. Record any solid head contact before ending the arc.
+   End on the first normal support; inspect the sides after a
+   support before ending. A normal Y32 landing ends this route.
+   Keep the maximum Y48 support and the deepest chamber-side
+   sample. Allow 12,800 profile updates, six million represented
+   phase transitions and 120,000 states per layer. Renewed jumps
+   after a different Y64 or lower support remain outside this
+   single-hop comparison.
+4. A granted Y48 support farther east than X759.375 only earns
+   E376's mathematical reland continuation, up to two closure
+   passes of 6,400 profile updates each. Only a direct X766
+   sample or an E376 continuation to X766 earns new inputs.
+   Pin the unchanged E072 input prefix in FCEUX before using it
+   for changed comparisons. An optimistic granted root needs a
+   real stock controller witness. Try at most 384 controller
+   schedules and 40,000 native advances. Preserve simultaneous
+   inputs, controller 2 and FM2 commands. A qualifying path must
+   reach the live chamber, activate the warp and enter World 8
+   by 7710. Verify playable 8-1 and the calibrated displayed axe
+   in pinned FCEUX from the original start. Keep bulk evidence
+   under ignored `local/experiments/E385/`.
