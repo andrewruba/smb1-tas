@@ -59,3 +59,30 @@ earn one original-start pinned FCEUX replay. An actual earlier
 source candidate needs its own 7160 latch and 7912 playable split
 verification. Keep bulk results and attempted movies in
 `local/experiments/E344/`.
+
+## Approach the same gap from the upper shelf
+
+The lower-route scout never entered the isolated brick's X/Y collision
+band while keeping a fresh camera stop. The loaded Y144 ceiling to
+the west blocks the early launches from underneath. E128 already
+crosses the isolated brick on top at Y112. Its first unsupported
+update is 6782 at X463.0625 and its next normal support is 6784 at
+X468.0625, with running cap throughout. At walking pace, a delayed
+foot in the gap could descend into the invalid landing height at the
+X480 face. Test whether this produces an earlier or deeper offset
+setup while there is still room to recover to running pace.
+
+Use E128's pinned `upper-shelf-run.fm2` after 6775, with the native
+control checked against all corresponding archived RAM. Compare
+Left+B and Left+Right+B on 6776–6782 with one to six updates of that
+mask, and either no additional braking or one to four further
+Left+B updates. Follow with Right+B or a four-update B release.
+The A bit stays released for this comparison so the floor gap can
+start the fall. Run through 6805 with at most 840 changed histories
+and 46,000 native advances including controls. Score actual Y117–127
+east and west corrections at the X480 foot, distinct first Y128
+supports before the ordinary date, and their joint pace and camera
+potential. If a new branch meets the earlier pace projection, reuse
+the same 6843 continuation bounds and pin one strongest new witness
+from the upper route. A later contact too near to judge by pace also
+earns a comparison against the measured ordinary X480 floor.
