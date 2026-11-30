@@ -81,3 +81,41 @@ all remaining holds fit the two tranches.
 The second tranche completes the walking class and leaves only
 running holds 30–32. Check those three holds in one last allowance
 of eight million moves under the same reverse and forward rules.
+
+## Result
+
+The movement model matches 27 four-tap staircase updates, 24
+E113 contact updates and seven E252 contact updates in the pinned
+replays. The new probe routine separately agrees on 14 descending
+updates, including the inward corrections and stair landings.
+
+The three completed tranches cover **96** dry jump profiles in
+**57,500,520** distinct forward movement checks and **5,305,600**
+reverse geometry checks. No admitted position reaches the X766
+inner probe while below the roof. The deepest position recorded
+among states kept by the reverse screen is X758.375. The known
+E252 X760.3125 is an observed contact outside those retained
+target-reaching lanes. No new native trial qualifies.
+
+This result covers a continuous dry launch from the measured Y64
+stair, with ordinary first head and foot order and the recorded
+terrain. A prior change to the launch support, a head bounce, or
+a sequence with an intermediate landing and renewed jump would
+need a separate model.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+mkdir -p local/experiments/E347
+python3 -B experiments/E347-four-two-stair-inner-probe/stair.py \
+  > local/experiments/E347/classes.json
+python3 -B experiments/E347-four-two-stair-inner-probe/stair.py \
+  --remaining local/experiments/E347/classes.json \
+  > local/experiments/E347/remaining.json
+python3 -B experiments/E347-four-two-stair-inner-probe/stair.py --max-advances 8000000 \
+  --remaining local/experiments/E347/classes.json \
+  --remaining local/experiments/E347/remaining.json \
+  > local/experiments/E347/long-running.json
+python3 -B experiments/E347-four-two-stair-inner-probe/stair.py --report \
+  | diff -u experiments/E347-four-two-stair-inner-probe/evidence.json -
+```

@@ -1,0 +1,192 @@
+{
+  "controls": {
+    "terrain_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "e122_trace_sha256": "def79bd2360e3f03c8af84ffdbe19600819af1035c67159ad5059e8915f312e1",
+    "lower_stair_trace_sha256": "a2aa5108840511bbe0c961871bc0f1bf8f959111a44501a74c197366d17967e7",
+    "lower_stair_checked": 27,
+    "contacts": {
+      "E113": {
+        "updates": 24,
+        "maximum_deep_x": 760.25,
+        "trace_sha256": "55d7b383da37caa14dde5b2bcc4a985e5213e41a73a1454e1f1d9a6312a76914"
+      },
+      "E252": {
+        "updates": 7,
+        "maximum_deep_x": 760.3125,
+        "trace_sha256": "76ba5789df357021cd179256c47de0cccb00e8562141269d841381e14fa54692"
+      }
+    },
+    "probe_updates": 14
+  },
+  "stages": {
+    "classes": {
+      "advances": 34754205,
+      "geometry_checks": 3919360,
+      "results": {
+        "running": {
+          "profiles": 32,
+          "advances": 11999712,
+          "peak": 77674,
+          "tested": 21,
+          "interrupted": {
+            "holds": [
+              22
+            ],
+            "update": 22,
+            "states": 77906
+          },
+          "best_inward_depth": {
+            "x": 758.375,
+            "before_x": 757.375,
+            "y": 39,
+            "update": 14,
+            "holds": [
+              1
+            ],
+            "speed": 0,
+            "grounded": false,
+            "speed_class": "running"
+          },
+          "best_high_step": null
+        },
+        "walking": {
+          "profiles": 32,
+          "advances": 11979028,
+          "peak": 39594,
+          "tested": 24,
+          "interrupted": {
+            "holds": [
+              25
+            ],
+            "update": 27,
+            "states": 39405
+          },
+          "best_inward_depth": {
+            "x": 758.375,
+            "before_x": 757.375,
+            "y": 42,
+            "update": 17,
+            "holds": [
+              1
+            ],
+            "speed": 0,
+            "grounded": false,
+            "speed_class": "walking"
+          },
+          "best_high_step": null
+        },
+        "standing": {
+          "profiles": 32,
+          "advances": 10775465,
+          "peak": 44084,
+          "tested": 32,
+          "interrupted": null,
+          "best_inward_depth": {
+            "x": 758.375,
+            "before_x": 757.375,
+            "y": 41,
+            "update": 17,
+            "holds": [
+              3
+            ],
+            "speed": 0,
+            "grounded": false,
+            "speed_class": "standing"
+          },
+          "best_high_step": null
+        }
+      },
+      "passing": []
+    },
+    "remaining": {
+      "advances": 16631383,
+      "geometry_checks": 1166080,
+      "results": {
+        "running": {
+          "profiles": 32,
+          "advances": 11934182,
+          "peak": 109115,
+          "tested": 8,
+          "interrupted": {
+            "holds": [
+              30
+            ],
+            "update": 32,
+            "states": 108885
+          },
+          "best_inward_depth": {
+            "x": 757.4375,
+            "before_x": 758.4375,
+            "y": 39,
+            "update": 42,
+            "holds": [
+              22
+            ],
+            "speed": 0,
+            "grounded": false,
+            "speed_class": "running"
+          },
+          "best_high_step": null,
+          "already_tested": 21
+        },
+        "walking": {
+          "profiles": 32,
+          "advances": 4697201,
+          "peak": 45602,
+          "tested": 8,
+          "interrupted": null,
+          "best_inward_depth": {
+            "x": 756.4375,
+            "before_x": 757.4375,
+            "y": 39,
+            "update": 44,
+            "holds": [
+              25
+            ],
+            "speed": 0,
+            "grounded": false,
+            "speed_class": "walking"
+          },
+          "best_high_step": null,
+          "already_tested": 24
+        }
+      },
+      "passing": []
+    },
+    "long-running": {
+      "advances": 6114932,
+      "geometry_checks": 220160,
+      "results": {
+        "running": {
+          "profiles": 32,
+          "advances": 6114932,
+          "peak": 112592,
+          "tested": 3,
+          "interrupted": null,
+          "best_inward_depth": {
+            "x": 757.4375,
+            "before_x": 758.4375,
+            "y": 39,
+            "update": 49,
+            "holds": [
+              30
+            ],
+            "speed": 0,
+            "grounded": false,
+            "speed_class": "running"
+          },
+          "best_high_step": null,
+          "already_tested": 29
+        }
+      },
+      "passing": []
+    }
+  },
+  "covered": {
+    "running": 32,
+    "walking": 32,
+    "standing": 32
+  },
+  "total_advances": 57500520,
+  "total_geometry_checks": 5305600
+}
