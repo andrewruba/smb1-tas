@@ -95,3 +95,40 @@ This comparison covers a single last-air brake after full pace
 through 7545 and continuous steering after the first landing.
 Earlier brakes, larger raw speed losses and fresh roof jumps
 remain separate.
+
+## Pinned landings
+
+All three original-start FCEUX replays match the native captures
+on all 13 RAM samples per movie. The native batch uses 7,594
+advances including its restored control. Both raw-39 arrivals
+keep camera X645. The west raw-38 arrival lands one integer
+pixel farther left and keeps camera X644. Every landing has
+Y32, side mask 255, Y fraction 56 and fall force 144.
+
+| Pinned movie | X on 7546 | Raw and cached speed | Force | Camera |
+| --- | ---: | ---: | ---: | ---: |
+| [East raw 39](candidates/east-39.fm2) | 757.0 | 39 | 196 | 645 |
+| [West raw 39](candidates/west-39.fm2) | 757.0 | 39 | 20 | 645 |
+| [West raw 38](candidates/west-38.fm2) | 756.9375 | 38 | 76 | 644 |
+
+## Exact phase result
+
+The stock movement and collision checks reproduce all 64 force
+phases per facing on 7545. Applying the last-air brake gives 57
+east raw-39, 14 west raw-39 and 50 west raw-38 preparations.
+The prefix model checks 24,330 movement updates and the release
+comparison admits all 121 slower poses. The east raw-39 example's
+first B-only ground update reaches X759.375 with raw 38 and force
+244. The 576 movement classes from E407's full-speed starting
+motions leave that successor outside E407's first layer.
+
+The union completes 5,923,822 moves through 7630, peaking at
+17,972 states. It reaches none of the 56 exact zero-signature
+release states. The verified World 8 latch stays on 7711, with
+playable 8-1 on 7933.
+
+[Evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+python3 -B experiments/E411-four-two-slower-first-roof-support/brake.py compare
+```

@@ -65,3 +65,28 @@ The bound fixes a full-speed 7546 support and a continuous
 ground route to the first ordinary fall. Other starting dates,
 lower raw speed, altered terrain and fresh roof jumps remain
 separate.
+
+## Result
+
+The two original-start traces verify the measured east- and
+west-facing states, and their X positions match the full-speed
+line from X62.0625 on 7268. The loaded E025 roof verifies the
+western support threshold at X756. The fall check reproduces
+all 416 releases on 7630 and all 528 on 7631.
+
+All 2,304 starts pass the necessary position and raw-speed
+filter, including 65 controller-backed states and 2,239 grants.
+The single union pass completes through 7631 in 41,237,121
+represented movements with a peak of 146,919 states per layer.
+No start matches a release. An independent run of the same
+exact bitset solver produces the same counts and outcome.
+
+No predecessor or movie recovery qualifies. The verified
+World 8 latch stays 7711, with playable 8-1 on 7933.
+
+[Evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+python3 -B experiments/E412-four-two-earliest-248-position-envelope/positions.py \
+  | diff -u experiments/E412-four-two-earliest-248-position-envelope/evidence.json -
+```

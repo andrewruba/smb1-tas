@@ -1,0 +1,525 @@
+{
+  "continuation": {
+    "counts": {
+      "added_origins": 121,
+      "admitted_origins": 121,
+      "advances": 5923822,
+      "distinct_origins": 121,
+      "matches": 0,
+      "phase_advances": 1206836,
+      "widest": 17972
+    },
+    "first_admitted": 7546,
+    "interrupted": null,
+    "last_admitted": 7546,
+    "last_complete": 7630,
+    "offsets_from_running_ceiling": [
+      -0.125,
+      -0.0625
+    ],
+    "selected": []
+  },
+  "controls": {
+    "E197_support_x": 951.5,
+    "E350": {
+      "additional_holds_after_deadline": {
+        "96/33": 7653,
+        "96/34": 7653,
+        "96/35": 7654
+      },
+      "first_gate": 7626,
+      "fresh_controls": {
+        "falling-lip": {
+          "gate_airborne": true,
+          "gate_frame": 7626,
+          "gate_x": 957.0,
+          "gate_y": 32,
+          "hold": 7,
+          "launch": 7597,
+          "matched_updates": 70,
+          "trace_sha256": "87b7aa6f47256480d3ceee5b773122d8427397e5193046621452fea1b3f8c2b9"
+        },
+        "support": {
+          "gate_airborne": false,
+          "gate_frame": 7625,
+          "gate_x": 954.375,
+          "gate_y": 32,
+          "hold": 5,
+          "launch": 7599,
+          "matched_updates": 70,
+          "trace_sha256": "52fa5385d5d4e806f748d95d55cdcdc37182f5546196688ead9e40dff4f54a4e"
+        }
+      },
+      "last_gate": 7652,
+      "parent": {
+        "parent_movie_sha256": "2410d4d8c12f2730db20185fd8515c009a3a54cf50688eaa1eb595ee221c5668",
+        "parent_trace_sha256": "def79bd2360e3f03c8af84ffdbe19600819af1035c67159ad5059e8915f312e1",
+        "terrain_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477"
+      },
+      "pre_gate_x_floor": 849.5625,
+      "wall_projection": 814.25
+    },
+    "changed_trace_sha256": "9306649499d4797aca0ac8f062bfce1be88bd1ab3d4811b39ed40810fdcefe80",
+    "prelock_updates_matched": 152,
+    "unchanged_trace_sha256": "def79bd2360e3f03c8af84ffdbe19600819af1035c67159ad5059e8915f312e1"
+  },
+  "fall_gates": {
+    "cohort": {
+      "backward_advances": 1232624,
+      "facing": [
+        3
+      ],
+      "forward_advances": 1230768,
+      "granted": 19200,
+      "peak": 31088,
+      "qualifying": 56,
+      "release_position_speed_pairs": [
+        [
+          957.0,
+          12
+        ],
+        [
+          957.0625,
+          12
+        ],
+        [
+          957.125,
+          12
+        ],
+        [
+          957.1875,
+          12
+        ],
+        [
+          957.25,
+          12
+        ]
+      ],
+      "reverse_counts": [
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        72,
+        96,
+        144,
+        224,
+        304,
+        368,
+        416,
+        464
+      ],
+      "running": [
+        true
+      ]
+    },
+    "envelope_evidence_sha256": "73eccc2c13212526456787bb2241322ed0369f4413c80f3a774fea8ba764ca5b",
+    "gate_sha256": "2b7b25d8b01d2fcb053c6a8c2efbb7ae5dac0f8b3b59bb54762a87e03eafa0ad"
+  },
+  "first_ground": {
+    "e407_movement_classes": 576,
+    "frame": 7547,
+    "input": 64,
+    "motion": [
+      38,
+      244,
+      38,
+      1,
+      1,
+      true,
+      0
+    ],
+    "x": 759.375
+  },
+  "observation": {
+    "cases": {
+      "east-39": {
+        "changes": {
+          "7546": 66
+        },
+        "eligible": true,
+        "frames": {
+          "7545": {
+            "cache": 40,
+            "camera": 642,
+            "facing": 1,
+            "fall": 144,
+            "force": 168,
+            "frame": 7545,
+            "moving": 1,
+            "pad": 65,
+            "raw": 40,
+            "running": true,
+            "side_timer": 0,
+            "sides": 255,
+            "state": 1,
+            "timer": 0,
+            "vy": -1,
+            "x": 754.5625,
+            "y": 32,
+            "y_force": 208,
+            "y_fraction": 104
+          },
+          "7546": {
+            "cache": 39,
+            "camera": 645,
+            "facing": 1,
+            "fall": 144,
+            "force": 196,
+            "frame": 7546,
+            "moving": 1,
+            "pad": 66,
+            "raw": 39,
+            "running": true,
+            "side_timer": 0,
+            "sides": 255,
+            "state": 0,
+            "timer": 0,
+            "vy": 0,
+            "x": 757.0,
+            "y": 32,
+            "y_force": 0,
+            "y_fraction": 56
+          }
+        },
+        "movie": "local/experiments/E411/last-air-001/candidates/east-39.fm2",
+        "movie_sha256": "11512a596c7696ecc76cff75537e781f7a258e6e610643de3635c831538de1e4",
+        "samples": 13,
+        "trace_sha256": "ac23c93cc2a923811f6528bc193b765b3b359e016ef2dbada76346b14c60bc22"
+      },
+      "west-38": {
+        "changes": {
+          "7535": 66,
+          "7545": 64,
+          "7546": 66
+        },
+        "eligible": true,
+        "frames": {
+          "7545": {
+            "cache": 40,
+            "camera": 642,
+            "facing": 2,
+            "fall": 144,
+            "force": 20,
+            "frame": 7545,
+            "moving": 1,
+            "pad": 64,
+            "raw": 40,
+            "running": true,
+            "side_timer": 0,
+            "sides": 255,
+            "state": 1,
+            "timer": 0,
+            "vy": -1,
+            "x": 754.5625,
+            "y": 32,
+            "y_force": 208,
+            "y_fraction": 104
+          },
+          "7546": {
+            "cache": 38,
+            "camera": 644,
+            "facing": 2,
+            "fall": 144,
+            "force": 76,
+            "frame": 7546,
+            "moving": 1,
+            "pad": 66,
+            "raw": 38,
+            "running": true,
+            "side_timer": 0,
+            "sides": 255,
+            "state": 0,
+            "timer": 0,
+            "vy": 0,
+            "x": 756.9375,
+            "y": 32,
+            "y_force": 0,
+            "y_fraction": 56
+          }
+        },
+        "movie": "local/experiments/E411/last-air-001/candidates/west-38.fm2",
+        "movie_sha256": "edea51a75b887e370f0095562afca56eeacc735704e61648061e3c8172b12f8e",
+        "samples": 13,
+        "trace_sha256": "30e61a968e25bd2f5b6ee81494c7448b557e170c9e11ec88bede3e88a79f3a42"
+      },
+      "west-39": {
+        "changes": {
+          "7535": 66,
+          "7546": 66
+        },
+        "eligible": true,
+        "frames": {
+          "7545": {
+            "cache": 40,
+            "camera": 642,
+            "facing": 2,
+            "fall": 144,
+            "force": 220,
+            "frame": 7545,
+            "moving": 1,
+            "pad": 65,
+            "raw": 40,
+            "running": true,
+            "side_timer": 0,
+            "sides": 255,
+            "state": 1,
+            "timer": 0,
+            "vy": -1,
+            "x": 754.5625,
+            "y": 32,
+            "y_force": 208,
+            "y_fraction": 104
+          },
+          "7546": {
+            "cache": 39,
+            "camera": 645,
+            "facing": 2,
+            "fall": 144,
+            "force": 20,
+            "frame": 7546,
+            "moving": 1,
+            "pad": 66,
+            "raw": 39,
+            "running": true,
+            "side_timer": 0,
+            "sides": 255,
+            "state": 0,
+            "timer": 0,
+            "vy": 0,
+            "x": 757.0,
+            "y": 32,
+            "y_force": 0,
+            "y_fraction": 56
+          }
+        },
+        "movie": "local/experiments/E411/last-air-001/candidates/west-39.fm2",
+        "movie_sha256": "93d45ee9b231696525436519752fdb5c8f31e0a9bcda3e9a759e4d532b43b778",
+        "samples": 13,
+        "trace_sha256": "c8c3354cf677c4037710f90498b91cbe419a195c21e1cb601cf58fdfc8045472"
+      }
+    },
+    "native": {
+      "comparison_frames": 12,
+      "control_replays": 1,
+      "emulated_frames": 7594,
+      "episodes": 4
+    },
+    "parents": {
+      "E400": {
+        "archives": [
+          {
+            "archive": "E311/fceux-transfer-001",
+            "first": 7267,
+            "last": 7473,
+            "movie_sha256": "192f82846d338f925eaf93a8cb81086429cdc2ed407f4140b370aa3c35be9b79",
+            "trace_sha256": "a3a4e19b8283b40b31cd1c37924ce74de6762621f87ddf471ede68fa8b267afb"
+          },
+          {
+            "archive": "E400/fceux-hold32-7484-001",
+            "first": 7473,
+            "last": 7520,
+            "movie_sha256": "881f6010330cc5215fa63c275b92a667ff114b61926ce8b5ebd55f7a830524d2",
+            "trace_sha256": "3a15a3adf536e3f34ffd0cea610df077bb63649fccdc19c049e80b432aba69da"
+          },
+          {
+            "archive": "E400/fceux-roof-2-001",
+            "first": 7520,
+            "last": 7546,
+            "movie_sha256": "74f310f4336cde861f95d5bb63f4d22ce91131b5a8644aff700fab7f86025a28",
+            "trace_sha256": "ea8f60773008b3de4ba206931b5752214d87c8e693b1b58182c9bcd1898008d2"
+          }
+        ],
+        "arrival": {
+          "camera": 645,
+          "fall": 144,
+          "frame": 7546,
+          "motion": [
+            40,
+            140,
+            40,
+            1,
+            1,
+            true,
+            0
+          ],
+          "phase": 0,
+          "x": 757.0625,
+          "y": 32,
+          "y_fraction": 56
+        },
+        "movie": "experiments/E400-four-two-west-pipe-lip-jump/candidates/west-lip-zero-roof.fm2"
+      },
+      "E402_movie_sha256": "d4b6d83f3776cce41d3b4761824cba55bc84e4a0b4ae4a6c7c296bbee4479766",
+      "E402_trace_sha256": "f2b1f9c1b4a1e5f6cfb4154568ce3b4285f1b299a052f2390824547d541967f8",
+      "terrain_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477"
+    }
+  },
+  "preparation": {
+    "checks": 24330,
+    "east_coasts": 149,
+    "late_checks": 10,
+    "minimum_optional_coasts": {
+      "east-39": {
+        "28": 58,
+        "32": 49,
+        "36": 40,
+        "40": 31,
+        "44": 22,
+        "48": 13,
+        "52": 4,
+        "56": 59,
+        "60": 50,
+        "64": 41,
+        "68": 32,
+        "72": 23,
+        "76": 14,
+        "80": 5,
+        "84": 60,
+        "88": 51,
+        "92": 42,
+        "96": 33,
+        "100": 24,
+        "104": 15,
+        "108": 6,
+        "112": 61,
+        "116": 52,
+        "120": 43,
+        "124": 34,
+        "128": 25,
+        "132": 16,
+        "136": 7,
+        "140": 62,
+        "144": 53,
+        "148": 44,
+        "152": 35,
+        "156": 26,
+        "160": 17,
+        "164": 8,
+        "168": 63,
+        "172": 54,
+        "176": 45,
+        "180": 36,
+        "184": 27,
+        "188": 18,
+        "192": 9,
+        "196": 0,
+        "200": 55,
+        "204": 46,
+        "208": 37,
+        "212": 28,
+        "216": 19,
+        "220": 10,
+        "224": 1,
+        "228": 56,
+        "232": 47,
+        "236": 38,
+        "240": 29,
+        "244": 20,
+        "248": 11,
+        "252": 2
+      },
+      "west-38": {
+        "56": 37,
+        "60": 28,
+        "64": 19,
+        "68": 10,
+        "72": 6,
+        "76": 1,
+        "80": 47,
+        "84": 38,
+        "88": 29,
+        "92": 20,
+        "96": 11,
+        "100": 6,
+        "104": 2,
+        "108": 52,
+        "112": 43,
+        "116": 34,
+        "120": 25,
+        "124": 16,
+        "128": 7,
+        "132": 2,
+        "136": 57,
+        "140": 48,
+        "144": 34,
+        "148": 25,
+        "152": 16,
+        "156": 7,
+        "160": 3,
+        "164": 53,
+        "168": 44,
+        "172": 35,
+        "176": 26,
+        "180": 17,
+        "184": 8,
+        "188": 3,
+        "192": 58,
+        "196": 49,
+        "200": 35,
+        "204": 26,
+        "208": 17,
+        "212": 8,
+        "216": 4,
+        "220": 54,
+        "224": 45,
+        "228": 36,
+        "232": 27,
+        "236": 18,
+        "240": 9,
+        "244": 4,
+        "248": 59,
+        "252": 50
+      },
+      "west-39": {
+        "0": 36,
+        "4": 27,
+        "8": 18,
+        "12": 9,
+        "16": 5,
+        "20": 0,
+        "24": 46,
+        "28": 37,
+        "32": 28,
+        "36": 19,
+        "40": 10,
+        "44": 5,
+        "48": 1,
+        "52": 51
+      }
+    },
+    "represented_air_phases": {
+      "east": 64,
+      "west": 64
+    },
+    "supported": {
+      "east-39": 57,
+      "west-38": 50,
+      "west-39": 14
+    },
+    "unsupported": {
+      "east-39": [],
+      "west-38": [],
+      "west-39": []
+    },
+    "west_air_coasts": 10,
+    "west_pre_turn_coasts": 140
+  }
+}
