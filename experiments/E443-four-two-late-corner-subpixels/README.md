@@ -59,3 +59,33 @@ sequence before the next shelf.
    meeting X564.125 earns a real 47/0 entry on 7160, World 8 entry
    on 7710, playable 8-1 on 7912 and calibrated displayed-axe
    comparison. Keep bulk output in ignored `local/experiments/E443/`.
+
+## Results
+
+The wall batch completed 157 changed controller schedules. The 37
+continuations covered six of the 22 distinct observed shelf states.
+The two batches used 18,801 native advances and both restored
+controls matched the original-start FCEUX RAM throughout their
+observation windows.
+
+Right+A on 6798 followed by Right on 6799 gives the strongest
+projected early shelf. Mario reaches X494.3125/Y112 at raw 24 on
+6814, one update before the pinned late movie. The shelf holds
+130 integer camera pixels. The best continuation from this measured
+footing reaches X561.625 on 6843, **7/16 pixel** ahead of the pinned
+late movie at the same date and two camera pixels short of its
+separation. E317's earlier compressed comparator already reaches
+X561.8125 with the same 130-pixel separation.
+
+Nineteen changed endpoints keep live raw 40 and 132 camera pixels.
+Their strongest X is **561.1875**, a tie with E317 and 37/16 pixels
+behind E311. No changed schedule earns a separate original-start
+FCEUX replay or an early source-pipe timing check.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+set -o pipefail
+python3 -B experiments/E443-four-two-late-corner-subpixels/late.py \
+  | diff -u experiments/E443-four-two-late-corner-subpixels/evidence.json -
+```
