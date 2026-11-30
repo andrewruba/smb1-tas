@@ -86,3 +86,40 @@ potential. If a new branch meets the earlier pace projection, reuse
 the same 6843 continuation bounds and pin one strongest new witness
 from the upper route. A later contact too near to judge by pace also
 earns a comparison against the measured ordinary X480 floor.
+
+## Results
+
+The lower approach completes **1,736** changed controller histories
+in **103,760** native advances, including controls. None achieves the
+targeted foothold or new inward correction. In the loaded map the
+continuous Y144 ceiling to the west blocks the tested early rises
+from underneath.
+
+The upper route adds **560** changed histories and **30,470**
+native advances. Four histories make an inward deep-foot correction
+at the X480 face, and three reach Y128 support before the usual
+6796 support. The strongest early support reaches X469.25 with
+camera X357 on **6790**. The retained
+[upper-gap movie](candidates/upper-gap-contact.fm2) reaches
+**X469.125/Y120 at camera X357** on **6788** with raw speed zero
+and the camera hold refreshed. The pinned power-on replay matches
+every byte across 31 native RAM samples.
+
+Four distinct early contacts earn 196 changed restart histories and
+four inherited comparisons. The best endpoint by camera separation
+then X on 6843 reaches **X560.3125** at running speed with **119**
+camera pixels. None of the branches meets both the pace and camera
+requirements for the earlier source pipe. The earlier foot and
+support are route diagnostics. No new 8-1 timing was measured.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+python3 -B experiments/E344-four-two-isolated-brick-hold/hold.py scout
+python3 -B experiments/E344-four-two-isolated-brick-hold/upper_gap.py scout
+python3 -B experiments/E344-four-two-isolated-brick-hold/upper_gap.py follow
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 -B \
+  experiments/E344-four-two-isolated-brick-hold/upper_gap.py pin
+python3 -B experiments/E344-four-two-isolated-brick-hold/hold.py report
+python3 -B experiments/E344-four-two-isolated-brick-hold/upper_gap.py report
+```

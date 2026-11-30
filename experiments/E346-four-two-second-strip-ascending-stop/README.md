@@ -67,3 +67,51 @@ mechanism. No projection alone earns a timing claim.
 
 Retain only compact evidence and selected FM2s here. Keep full
 trial dumps and inactive exports under ignored `local/experiments/E346/`.
+
+## Results
+
+The vertical recurrence and probe order match 59 airborne updates,
+14 deep resets and five side resets in the two pinned approaches.
+The relaxed screen reaches its **18-million-move cap** during the
+running-class 6926 launch with A held for 26 updates. Its 672 distinct
+relaxed side-stop positions include five joint projections from A11
+launches using cameras 740 or 741. These projections grant acceleration
+and imply no controller-reachable bridge. The later running profiles
+and both walking classes remain outside the completed screen.
+
+The native scout compares **580 changed inputs** in 42,423 advances
+including prefix and restoration. All three overlapping control RAM
+snapshots match the pinned fast descent. Of 348 observed ascending
+side stops, 31 distinct movement and vertical states match two of the
+selected projected groups. Both measured groups stop on 6938 at Y121.
+The modeled 6926 geometries do not have matching stops in these
+scout inputs. Three changed histories reach the 6982 position cutoff.
+None also keeps the 132 camera pixels.
+
+The exact recovery starts from 12 of those observed stops and
+completes **786,728** advances. Its recurrence matches 72 held
+updates in the three pinned controls. No modeled recovery from
+these roots reaches the 126-pixel reporting threshold under the
+fixed vertical arc and actual side contacts. No earlier source
+approach earns a replay.
+
+Original-start pinned FCEUX confirms the
+[west stop](candidates/west-stop.fm2) at X851.9375/Y121 with camera
+X740 on 6938, matching all 47 native full-RAM observations. Its
+scout recovery makes no inward reset and reaches X881.625 with
+112 camera pixels on 6982. This verifies the farther-west stop
+and the limit of its fixed recovery. The frame-rule target remains
+open, and no changed input earned a pipe timing test.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+mkdir -p local/experiments/E346
+python3 -B experiments/E346-four-two-second-strip-ascending-stop/approach.py screen \
+  > local/experiments/E346/screen.json
+python3 -B experiments/E346-four-two-second-strip-ascending-stop/scout.py scout
+python3 -B experiments/E346-four-two-second-strip-ascending-stop/scout.py exact
+python3 -B experiments/E346-four-two-second-strip-ascending-stop/scout.py west-witness
+python3 -B experiments/E346-four-two-second-strip-ascending-stop/scout.py report \
+  | diff -u experiments/E346-four-two-second-strip-ascending-stop/evidence.json -
+```
