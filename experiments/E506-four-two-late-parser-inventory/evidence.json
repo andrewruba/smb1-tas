@@ -1,0 +1,421 @@
+{
+  "terrain": {
+    "source_hashes": {
+      "prg": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+      "listing": "7632fbed440361dad1e447dbbdc9bd3896b1540e541504e7de195b6a1084eee3",
+      "original_rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "assembled_rom": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "objects.asm": "b9fbea0d03404a66977e3f4f400db56e48ece23f104da5e5d383683573b3198b",
+      "enemies.asm": "6757f4541c62467555302e26135faad42ef2ecc4ae6a267b29ad20c52615efe2"
+    },
+    "late_buzzy_x": 1408,
+    "buzzy_offset": 13,
+    "buzzy_camera": [
+      1105,
+      1153
+    ],
+    "old_plant_x": 1160,
+    "first_erase_camera": 1177,
+    "source_rewrite_x": 1520,
+    "rewrite_offset": 15,
+    "first_rewrite_camera": 1217,
+    "star_block": [
+      1296,
+      144
+    ]
+  },
+  "coverage": {
+    "wide": {
+      "trace_sha256": "77c743e6f6e1cfabf48a0d35a24170c3ac7fc06d421e9b759052305476d578f6",
+      "changed": 25,
+      "samples": 1775,
+      "covers_buzzy": 25,
+      "frees_ordinary_during_window": 0,
+      "extra_buzzy": 0,
+      "star_rising": 0,
+      "star_in_special_slot": 0,
+      "highest_y_number_in_star_corridor": 102,
+      "five_ordinary_late": 0
+    },
+    "fast": {
+      "trace_sha256": "a7aaa367b414c0a4641cf19cae5d7f4b4b88a69a0b891c9aa212ad3ba8a39270",
+      "changed": 32,
+      "samples": 1216,
+      "covers_buzzy": 1,
+      "frees_ordinary_during_window": 0,
+      "extra_buzzy": 0,
+      "star_rising": 0,
+      "star_in_special_slot": 0,
+      "highest_y_number_in_star_corridor": null,
+      "five_ordinary_late": 0
+    }
+  },
+  "pinned": {
+    "wide": {
+      "movie_sha256": "1f716f9ab506f8fa1a33c874db28b8e31fecde7eac0eadddaba4efdda5c33c95",
+      "trace_sha256": "5eb490d9acacabf928f8641b9e67852a688ae7f4f1d54aa8fcda05377edee9a3",
+      "buzzy_observations": 20,
+      "buzzy_window_free": [],
+      "late_rows": 16,
+      "max_ordinary_at_or_past_rewrite": 4,
+      "all_six_after_rewrite": 0,
+      "additional_buzzy_samples": 0,
+      "star_samples": 0,
+      "rising_head_samples": 0,
+      "star_probe_rows": 7,
+      "max_y_at_star": 76,
+      "loaded_tiles": [
+        92
+      ],
+      "first_rewrite": {
+        "frame": 7148,
+        "x": 1341.375,
+        "y": 128,
+        "camera": 1218,
+        "separation": 123,
+        "speed": 40,
+        "y_speed": 0,
+        "force": 108,
+        "facing": 1,
+        "moving": 1,
+        "state": 0,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 3,
+        "destination": [
+          66,
+          8
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          13,
+          2,
+          0,
+          0
+        ],
+        "actors": [
+          {
+            "slot": 1,
+            "id": 13,
+            "x": 1432,
+            "y": 136
+          },
+          {
+            "slot": 2,
+            "id": 13,
+            "x": 1256,
+            "y": 81
+          },
+          {
+            "slot": 3,
+            "id": 2,
+            "x": 1289,
+            "y": 184
+          },
+          {
+            "slot": 4,
+            "id": 0,
+            "x": 1192,
+            "y": 184
+          }
+        ],
+        "area_type": 2,
+        "enemy_offset": 18,
+        "parser_task": 7,
+        "scroll_lock": 0,
+        "power_up_type": 0,
+        "change_timer": 0
+      }
+    },
+    "fast": {
+      "movie_sha256": "1ad1488567af279cf55fb9e0300f6cf764fc8103516977584cf5c7f66e50df9d",
+      "trace_sha256": "b3571375537f9599c358329f9a018e7f4fa9c57370790275e0f71f04ce29843b",
+      "buzzy_observations": 19,
+      "buzzy_window_free": [],
+      "late_rows": 16,
+      "max_ordinary_at_or_past_rewrite": 4,
+      "all_six_after_rewrite": 0,
+      "additional_buzzy_samples": 0,
+      "star_samples": 0,
+      "rising_head_samples": 0,
+      "star_probe_rows": 7,
+      "max_y_at_star": 73,
+      "loaded_tiles": [
+        92
+      ],
+      "first_rewrite": {
+        "frame": 7149,
+        "x": 1343.9375,
+        "y": 128,
+        "camera": 1221,
+        "separation": 122,
+        "speed": 40,
+        "y_speed": 0,
+        "force": 80,
+        "facing": 1,
+        "moving": 1,
+        "state": 0,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          66,
+          8
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          2,
+          13,
+          13,
+          0,
+          0
+        ],
+        "actors": [
+          {
+            "slot": 1,
+            "id": 2,
+            "x": 1289,
+            "y": 184
+          },
+          {
+            "slot": 2,
+            "id": 13,
+            "x": 1256,
+            "y": 82
+          },
+          {
+            "slot": 3,
+            "id": 13,
+            "x": 1432,
+            "y": 136
+          },
+          {
+            "slot": 4,
+            "id": 0,
+            "x": 1193,
+            "y": 184
+          }
+        ],
+        "area_type": 2,
+        "enemy_offset": 18,
+        "parser_task": 5,
+        "scroll_lock": 0,
+        "power_up_type": 0,
+        "change_timer": 0
+      }
+    }
+  },
+  "earliest_down": {
+    "movie_sha256": "3e6708e254cb1b8e68fd9b58bf29e497bb4f06abb0aca25e632fa33731d462d0",
+    "trace_sha256": "6e6ba03893892b07d3876db6baa6802add93be099919f53668adfee51b102d8a",
+    "matched_before_edit": 4,
+    "at_latch": {
+      "frame": 7151,
+      "x": 1348.8125,
+      "y": 128,
+      "camera": 1225,
+      "separation": 123,
+      "speed": 39,
+      "y_speed": 0,
+      "force": 100,
+      "facing": 1,
+      "moving": 1,
+      "state": 0,
+      "engine": 3,
+      "timer": 0,
+      "collision": 255,
+      "scroll": 2,
+      "destination": [
+        66,
+        8
+      ],
+      "slots": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "ids": [
+        0,
+        13,
+        13,
+        2,
+        0,
+        0
+      ],
+      "actors": [
+        {
+          "slot": 1,
+          "id": 13,
+          "x": 1432,
+          "y": 136
+        },
+        {
+          "slot": 2,
+          "id": 13,
+          "x": 1256,
+          "y": 82
+        },
+        {
+          "slot": 3,
+          "id": 2,
+          "x": 1288,
+          "y": 184
+        },
+        {
+          "slot": 4,
+          "id": 0,
+          "x": 1193,
+          "y": 184
+        }
+      ],
+      "area_type": 2,
+      "enemy_offset": 18,
+      "parser_task": 4,
+      "scroll_lock": 0,
+      "power_up_type": 0,
+      "change_timer": 48
+    },
+    "final_descent": {
+      "frame": 7199,
+      "x": 1348.8125,
+      "y": 176,
+      "camera": 1269,
+      "separation": 79,
+      "speed": 39,
+      "y_speed": 0,
+      "force": 100,
+      "facing": 1,
+      "moving": 1,
+      "state": 0,
+      "engine": 3,
+      "timer": 0,
+      "collision": 255,
+      "scroll": 2,
+      "destination": [
+        66,
+        8
+      ],
+      "slots": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "ids": [
+        0,
+        13,
+        13,
+        2,
+        0,
+        0
+      ],
+      "actors": [
+        {
+          "slot": 1,
+          "id": 13,
+          "x": 1432,
+          "y": 136
+        },
+        {
+          "slot": 2,
+          "id": 13,
+          "x": 1256,
+          "y": 96
+        },
+        {
+          "slot": 3,
+          "id": 2,
+          "x": 1294,
+          "y": 184
+        },
+        {
+          "slot": 4,
+          "id": 0,
+          "x": 1217,
+          "y": 184
+        }
+      ],
+      "area_type": 2,
+      "enemy_offset": 18,
+      "parser_task": 0,
+      "scroll_lock": 0,
+      "power_up_type": 0,
+      "change_timer": 0
+    },
+    "six_occupied_descent_updates": 0,
+    "descent_destinations": [
+      [
+        66,
+        8
+      ]
+    ],
+    "loaded": {
+      "frame": 7225,
+      "x": 2072.0,
+      "y": 32,
+      "camera": 2048,
+      "separation": 24,
+      "speed": 0,
+      "y_speed": 0,
+      "force": 0,
+      "facing": 1,
+      "moving": 0,
+      "state": 0,
+      "engine": 7,
+      "timer": 0,
+      "collision": 255,
+      "scroll": 0,
+      "destination": [
+        66,
+        8
+      ],
+      "slots": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ids": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actors": [],
+      "area_type": 2,
+      "enemy_offset": 17,
+      "parser_task": 0,
+      "scroll_lock": 1,
+      "power_up_type": 0,
+      "change_timer": 0
+    }
+  }
+}

@@ -41,3 +41,39 @@ it is empty, even with all five ordinary slots filled.
 4. A new 47/0 source by 7160 earns World 8 by 7710, 8-1 by
    7912 and the calibrated displayed axe. Keep bulk traces
    under ignored `local/experiments/E506/`.
+
+## Results
+
+The byte-verified level records place the extra Buzzy at X1408
+and the destination change at X1520. The Buzzy can allocate
+from camera X1105 through X1153. The old X1160 plant can first
+erase on camera X1177, 24 pixels beyond that allocation window.
+
+Both pinned lines fill all five ordinary slots throughout the
+Buzzy window. The first plant then erases and the game skips
+the extra Buzzy. Of 57 changed native histories, all 25 wide
+histories and one fast history have samples in the Buzzy window.
+None of those 26 shows a vacancy there. No sampled level history
+has a fifth ordinary actor at the source rewrite. None has a
+rising head probe on the late star or a star in slot five. The
+star by itself would still leave a vacant ordinary slot. This
+comparison does not close unrelated ways to change that earlier
+actor inventory.
+
+The one-row Down edit latches on **7151** at X1348.8125 with
+camera X1225 and destination 66/8. All 49 descent observations
+retain 66/8 and have at least one empty slot. The bonus room
+appears on **7225**, seven updates earlier than the archived
+E320 wrong-room comparison. The initial four new samples
+match the unchanged movie byte for byte. The replay establishes
+an earlier unusable entrance, with no intended 47/0 or World 8
+timing gain. The changed FM2 is reproduced by the script under
+ignored `local/experiments/E506/`.
+
+[Compact evidence](evidence.json)
+
+```sh
+set -o pipefail
+python3 -B experiments/E506-four-two-late-parser-inventory/inventory.py \
+  | diff -u experiments/E506-four-two-late-parser-inventory/evidence.json -
+```
