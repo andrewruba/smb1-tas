@@ -85,3 +85,39 @@ second-launch root can still converge to an already checked drop.
 This comparison fixes both launch dates and A holds. It leaves
 other early roof jumps and other second-jump cells outside its
 scope.
+
+## Pinned A6 reland
+
+The [A6 movie](candidates/left-a6.fm2) changes only controller 1
+on 7547–7552. All 30 native and original-start FCEUX RAM samples
+match. On 7575 Small Mario lands at **X829.5625/Y32**, with raw
+and cached speed 40, leftward facing, rightward motion, force
+76, timer zero and stored Y fraction 216. The 64 verified E402
+force preparations preserve the same reland in 1,856 movement
+checks.
+
+## Exact downward gate
+
+The older reconstruction takes 7,889,619 movement checks and
+reproduces all 2,242 E356 and 26 additional E374 gate states.
+It also confirms the 26 new left-facing full-speed phases at
+the launch, including the measured force-76 state. The second
+jump reaches the first downward gate on 7632 at vertical state
+Y33, speed 4, move force zero and stored fraction 64.
+
+| Second launch | A hold | Downward gate | Admitted states | Exact archived overlap | New descent states |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 7576 | 32 | 7632 | 2,172 | 2,172 | 0 |
+
+The new comparison uses 67,122 movement checks. Every admitted
+downward X and motion tuple is present in the archived gate
+set with the same vertical state and fall profile. No new
+descent or timing trial qualifies. The verified World 8 latch
+remains 7711 and playable 8-1 remains 7933.
+
+[Evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+python3 -B experiments/E425-four-two-7576-left-second-drop/a6_relay.py compare \
+  | diff -u experiments/E425-four-two-7576-left-second-drop/evidence.json -
+```

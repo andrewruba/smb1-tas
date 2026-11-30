@@ -70,3 +70,59 @@ This comparison covers ordinary movement and no new camera hold
 after the first shelf. It keeps the timing target on the existing
 source route. Changed on-route contacts and different room entries
 remain separate.
+
+## Results
+
+The two movement calculations agree through 7160. From 6843 the
+independent speed relation grants the same maximum even when the
+initial velocity is free. It must give up at least 96 sixteenths
+of a pixel before the entrance-column check. Its fastest granted
+tail moves at raw 24, 23, 21, 19 and 17 before a raw-15 Down
+update. The final positive subpixel step cannot enter a new
+integer column without adding saved scroll. The earlier-time
+distance bound excludes every zero-scroll latch before 7158.
+
+The relation and cache checks agree with 1,935,360 E210 exact
+input effects. The forward and backward arithmetic uses 794,660
+movement checks. The exact suffix on 7154 needs only raw speeds
+38–40 at their separate forward X bounds. The first suffix pass
+granted all 256 fractional-force bytes and reached the remainder
+of its four-million-check allowance. The completed pass uses all
+64 four-aligned force values. All four observed roots have that
+alignment and the original dry adders preserve it. It grants all
+three nonzero facings, both running flags, timers 0–10 and the
+independent ground/air inputs. It completes 586,368 exact checks
+and needs at least 98 sixteenths of a pixel of lost pace, matching
+E332's tighter cutoff. This puts the joint ordinary setup gate at
+**X564.125 on 6843 with at least 132 integer camera pixels**.
+
+| Pinned 6843 route | Shelf X | Maximum retained separation | Upper entrance X on 7160 |
+| --- | ---: | ---: | ---: |
+| E311 transfer | 563.5 | 132 | 1347.375 |
+| E286 wide | 563.0 | 133 | 1346.875 |
+| E333 closer camera | 563.625 | 131 | 1347.5 |
+| E339 best pace | 564.375 | 129 | 1348.25 |
+
+The E339 pace exceeds the X gate in the model. Its separation
+falls three pixels short. E311 has the strongest bound among
+observed routes with enough separation and misses the pipe mouth
+by 5/8 pixel. The scroll recurrence covers 1,911 relative-X and
+integer-movement pairs. A saved positive pixel would keep scrolling
+while the player's relative X exceeds the source threshold. For
+48 descent updates at one pixel per update, E260's camera ceiling
+requires entry camera X1168 or earlier, at least 180 pixels of
+separation at the mouth. These shelf approaches retain at most
+133. The E260 early and ordinary traces reproduce the resulting
+moving and stationary descent paths through all 48 updates.
+
+No approach qualifies among these four first-shelf states with
+ordinary motion and no new camera hold. A new contact after the
+shelf remains outside the comparison. No controller replay or
+timing gain qualified. The verified World 8 pipe remains on 7711.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+python3 -B experiments/E424-four-two-brake-from-full-shelf/envelope.py \
+  | diff -u experiments/E424-four-two-brake-from-full-shelf/evidence.json -
+```

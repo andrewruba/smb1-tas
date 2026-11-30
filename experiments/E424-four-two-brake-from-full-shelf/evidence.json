@@ -1,0 +1,376 @@
+{
+  "source_sha256": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+  "controls": {
+    "shelf": {
+      "E311/fceux-transfer-001": {
+        "proof": {
+          "kind": "pinned FCEUX",
+          "movie": "local/experiments/E311/transfer.fm2",
+          "movie_sha256": "192f82846d338f925eaf93a8cb81086429cdc2ed407f4140b370aa3c35be9b79",
+          "trace_sha256": "a3a4e19b8283b40b31cd1c37924ce74de6762621f87ddf471ede68fa8b267afb",
+          "updates": 1357
+        },
+        "frame": 6843,
+        "x": 563.5,
+        "camera": 431,
+        "separation": 132,
+        "motion": [
+          40,
+          24,
+          40,
+          2,
+          1,
+          false,
+          0
+        ]
+      },
+      "E286/wide/direct-a01-6813-rr": {
+        "proof": {
+          "kind": "pinned FCEUX",
+          "movie": "local/experiments/E286/wide/a01-6813-rr.fm2",
+          "movie_sha256": "858009da56516f497f6eec3519ce610737a3d8c5cf7e7ebc36f083b4ddb89be0",
+          "trace_sha256": "aad6ded306e127d1dbb1ac7b214ba25579e65c9631ed2b47ba588d2314f1fee4",
+          "updates": 51
+        },
+        "frame": 6843,
+        "x": 563.0,
+        "camera": 430,
+        "separation": 133,
+        "motion": [
+          40,
+          24,
+          40,
+          2,
+          1,
+          false,
+          0
+        ]
+      },
+      "E333/pinned-closer-camera": {
+        "proof": {
+          "kind": "pinned FCEUX",
+          "movie": "experiments/E333-four-two-coupled-low-force-restart/candidates/closer-camera.fm2",
+          "movie_sha256": "ae14c5abd3c53da4a1186742db3e9bce31b41782820597135e7e361df6d17e30",
+          "trace_sha256": "c1d95a025816fa6cbf94ca9c1709cb93fd8892f8f831c6ee8ac3b6d2eb0323e1",
+          "updates": 48
+        },
+        "frame": 6843,
+        "x": 563.625,
+        "camera": 432,
+        "separation": 131,
+        "motion": [
+          40,
+          52,
+          40,
+          1,
+          1,
+          true,
+          10
+        ]
+      },
+      "E339/pinned-best-pace": {
+        "proof": {
+          "kind": "pinned FCEUX",
+          "movie": "experiments/E339-four-two-wider-shelf-steering/candidates/best-pace.fm2",
+          "movie_sha256": "cfc62e3b7ed5c89058177b8f7e14549f87f26d536477f32eccd4d2d72993a95c",
+          "trace_sha256": "66f3c60494ea6677efeb560cc7ad51140a16152ac2de4207bf5f9446dbdf0c93",
+          "updates": 48
+        },
+        "frame": 6843,
+        "x": 564.375,
+        "camera": 435,
+        "separation": 129,
+        "motion": [
+          40,
+          16,
+          40,
+          1,
+          1,
+          true,
+          10
+        ]
+      }
+    },
+    "pipe": {
+      "E260/remake-early-001": {
+        "proof": {
+          "kind": "pinned FCEUX",
+          "movie": "local/experiments/E260/remake-early.fm2",
+          "movie_sha256": "d9988b877f5ae52524e8c98e1d13d3120f9aeb47a06436cbbb8b927e99a2fdea",
+          "trace_sha256": "7a335c5b8badef54ae8dc3246c5e28d4492179dcdc53ac47d8845107ed6a9ef7",
+          "updates": 96
+        },
+        "latch": 7160,
+        "x": 1348.0625,
+        "saved_scroll": 1,
+        "checked_descent": 48,
+        "destination": [
+          66,
+          8
+        ]
+      },
+      "E260/remake-control-001": {
+        "proof": {
+          "kind": "pinned FCEUX",
+          "movie": "local/experiments/E236/remake.fm2",
+          "movie_sha256": "5f437dd1c008536c4d2ca2a1d1a6589851c9621706de9cadd51736a8407e3f29",
+          "trace_sha256": "397f6f744f14be371e2d44913680029954300b9d93776c7717a819218db77f30",
+          "updates": 96
+        },
+        "latch": 7161,
+        "x": 1348.9375,
+        "saved_scroll": 0,
+        "checked_descent": 48,
+        "destination": [
+          47,
+          0
+        ]
+      }
+    },
+    "capped_control_updates": 299
+  },
+  "transition_checks": 1935360,
+  "forward_cap": {
+    "moves": 154826,
+    "by_date": {
+      "7158": {
+        "entrance_advance": 12464,
+        "pre_latch": 12464,
+        "terminal_raw": 15,
+        "final_raw_values": [
+          40,
+          40,
+          40,
+          40,
+          40,
+          40,
+          40,
+          40,
+          40,
+          24,
+          23,
+          21,
+          19,
+          17,
+          15
+        ],
+        "cap_loss": 96
+      },
+      "7159": {
+        "entrance_advance": 12504,
+        "pre_latch": 12504,
+        "terminal_raw": 15,
+        "final_raw_values": [
+          40,
+          40,
+          40,
+          40,
+          40,
+          40,
+          40,
+          40,
+          40,
+          24,
+          23,
+          21,
+          19,
+          17,
+          15
+        ],
+        "cap_loss": 96
+      },
+      "7160": {
+        "entrance_advance": 12544,
+        "pre_latch": 12544,
+        "terminal_raw": 15,
+        "final_raw_values": [
+          40,
+          40,
+          40,
+          40,
+          40,
+          40,
+          40,
+          40,
+          40,
+          24,
+          23,
+          21,
+          19,
+          17,
+          15
+        ],
+        "cap_loss": 96
+      }
+    }
+  },
+  "forward_any": {
+    "moves": 160719,
+    "by_date": {
+      "7158": {
+        "entrance_advance": 12464,
+        "pre_latch": 12464,
+        "terminal_raw": 15,
+        "final_raw_values": [
+          40,
+          40,
+          40,
+          40,
+          40,
+          40,
+          40,
+          40,
+          40,
+          24,
+          23,
+          21,
+          19,
+          17,
+          15
+        ],
+        "cap_loss": 96
+      },
+      "7159": {
+        "entrance_advance": 12504,
+        "pre_latch": 12504,
+        "terminal_raw": 15,
+        "final_raw_values": [
+          40,
+          40,
+          40,
+          40,
+          40,
+          40,
+          40,
+          40,
+          40,
+          24,
+          23,
+          21,
+          19,
+          17,
+          15
+        ],
+        "cap_loss": 96
+      },
+      "7160": {
+        "entrance_advance": 12544,
+        "pre_latch": 12544,
+        "terminal_raw": 15,
+        "final_raw_values": [
+          40,
+          40,
+          40,
+          40,
+          40,
+          40,
+          40,
+          40,
+          40,
+          24,
+          23,
+          21,
+          19,
+          17,
+          15
+        ],
+        "cap_loss": 96
+      }
+    }
+  },
+  "backward": {
+    "7158": {
+      "full_cap_start": 96,
+      "all_starting_speeds": 96,
+      "moves": 159198
+    },
+    "7159": {
+      "full_cap_start": 96,
+      "all_starting_speeds": 96,
+      "moves": 159705
+    },
+    "7160": {
+      "full_cap_start": 96,
+      "all_starting_speeds": 96,
+      "moves": 160212
+    }
+  },
+  "exact_tail": {
+    "start": 7154,
+    "candidates": {
+      "38": 12438,
+      "39": 12439,
+      "40": 12440
+    },
+    "widths": {
+      "7154": 12672,
+      "7155": 704,
+      "7156": 1872,
+      "7157": 2320,
+      "7158": 1568,
+      "7159": 768,
+      "7160": 0
+    },
+    "transition_checks": 586368,
+    "best": {
+      "entrance_advance": 12542,
+      "cap_loss": 98,
+      "previous_motion": [
+        17,
+        128,
+        17,
+        3,
+        1,
+        true,
+        0
+      ],
+      "terminal_motion": [
+        15,
+        224,
+        15,
+        3,
+        1,
+        true,
+        0
+      ]
+    }
+  },
+  "scroll": {
+    "arithmetic_checks": 1911,
+    "maximum_shelf_gap": 133,
+    "minimum_mouth_camera": 1215,
+    "maximum_camera_for_plus_one_descent": 1168,
+    "minimum_gap_for_plus_one_at_mouth": 180
+  },
+  "bounds": {
+    "E311/fceux-transfer-001": {
+      "entrance_x_upper": 1347.5,
+      "distance_to_mouth": 0.5,
+      "refined_x_upper": 1347.375,
+      "separation_upper": 132,
+      "jointly_admissible": false
+    },
+    "E286/wide/direct-a01-6813-rr": {
+      "entrance_x_upper": 1347.0,
+      "distance_to_mouth": 1.0,
+      "refined_x_upper": 1346.875,
+      "separation_upper": 133,
+      "jointly_admissible": false
+    },
+    "E333/pinned-closer-camera": {
+      "entrance_x_upper": 1347.625,
+      "distance_to_mouth": 0.375,
+      "refined_x_upper": 1347.5,
+      "separation_upper": 131,
+      "jointly_admissible": false
+    },
+    "E339/pinned-best-pace": {
+      "entrance_x_upper": 1348.375,
+      "distance_to_mouth": -0.375,
+      "refined_x_upper": 1348.25,
+      "separation_upper": 129,
+      "jointly_admissible": false
+    }
+  },
+  "minimum_shelf_x": 564.125
+}
