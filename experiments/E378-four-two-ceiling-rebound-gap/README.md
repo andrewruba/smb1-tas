@@ -115,3 +115,30 @@ its reset combinations to six million. If either arithmetic limit
 is reached, retain the unchecked paths under the original E363
 predicate. No new changed native histories are needed unless the
 exact carry reaches the 6843 gate.
+
+The independently pinned primary matches all 29 scout RAM rows
+through 6790 from the original start. The refined primary carry
+matches the E375 arithmetic control and completes 9,680 exact
+advances. Its last layer is empty on 6792. The refinement uses
+16,597 arithmetic states and 297,438 reset combinations, with no
+fallback. The earlier Y128 support is verified local progress.
+
+## Remaining observed contact states
+
+The 20 qualifying native scout histories give 12 distinct contact
+roots by frame, full modeled state and loaded terrain. Four roots
+already received exact carry checks. Account for the remaining eight
+held contact roots from the original scout files. Verify their movie
+and trace receipts, classify the exact timing and held collision,
+and compare the inherited updates from each candidate using E363's
+ordered movement and loaded block buffer.
+
+Reuse the primary follow-up's E375 arithmetic with one shared cache
+and the same limits. Screen each full root for the combined 6843
+pace and separation gate. An arithmetic rejection ends that root.
+For surviving roots, use the unchanged E363 movement model and the
+same necessary projection. Allow at most one million exact moves
+per root, 12 million combined and 450,000 states in each layer.
+Keep any arithmetic limit, exact layer cap, changed terrain or
+missing observation attached to the affected root. No new controller
+search or replay earns a timing claim without an actual joint pass.
