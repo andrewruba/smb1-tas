@@ -43,3 +43,38 @@ pinned original-start diagnostic. A qualifying carry earns an
 earlier source-pipe replay through the destination and 8-1, then
 calibrated full-run verification. Use only stock controller input.
 Keep raw traces and trial movies in ignored `local/experiments/E353/`.
+
+## Result
+
+The three predecessor searches completed 2,119,840 modeled updates.
+Of 1,440 mutable head contacts excluded by the static model, 1,104
+passed the permissive pace and camera screen. Grouping by root, tile,
+height and frame left five histories. All five hit the brick at
+X496/Y80 on frames 6813–6815. Each actual contact writes metatile
+0x23 and sets `BlockBounceTimer` to 16.
+
+Across 195 changed continuations and two replay controls, the
+native harness performed 22,945 advances. The fastest endpoint on
+6843 is X547.3125 at raw speed 40 with the required camera gap of
+132. It is 16.8125 pixels short of the pace threshold. The largest
+camera gap is 134 at X546.4375 and raw speed 39. None of the tested
+post-bump schedules qualifies for a source-pipe continuation.
+
+Pinned FCEUX independently replays the earliest hit on frame 6813
+from power-on and matches all 48 RAM observations from 6796 through
+6843. The diagnostic preserves that early terrain change for
+comparison. This result bounds the chosen first hits and the tested
+post-bump schedules. No earlier playable split was measured.
+
+[Pinned diagnostic movie](candidates/early-brick-bump.fm2) · [Compact evidence](evidence.json)
+
+```sh
+mkdir -p local/experiments/E353
+python3 -B experiments/E353-four-two-brick-bump-carry/bump.py screen \
+  > local/experiments/E353/screen.json
+python3 -B experiments/E353-four-two-brick-bump-carry/bump.py native \
+  > local/experiments/E353/native.json
+QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy python3 -B \
+  experiments/E353-four-two-brick-bump-carry/bump.py pin \
+  | diff -u experiments/E353-four-two-brick-bump-carry/evidence.json -
+```

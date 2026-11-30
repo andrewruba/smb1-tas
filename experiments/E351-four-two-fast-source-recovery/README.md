@@ -46,3 +46,37 @@ most X1216 through the descent. Use at most 75,000 native advances
 for the proposed roots, preserving both ports and all original
 commands. Pin any new useful change from the original start in
 pinned FCEUX. Keep bulk output under ignored local/experiments/E351/.
+
+## Result
+
+The ordered collision calculation matches 21 ordinary updates across
+the two original-start E320 FCEUX replays, their 7158 source latch in
+the later destination, and 1,105 native westward corrections. The
+576 archived tall-pipe inputs yield 27 pace-eligible observations
+and eight distinct starting movement states. The five running starts
+carry 129 camera pixels at Y112–128. Three other starts already hold
+the camera after a stop at X1332–1332.0625 and Y142–150.
+
+The bounded comparison completes **1,833,131** advances through all
+three dry jump classes from these starts. It grants an independent
+grounded launch, A hold or release, and relaxed horizontal motion
+before and after the first contact. Each candidate keeps its dry
+vertical recurrence, feet-before-sides order, speed reset and
+camera timer. The source-pipe body and its shallow support are in
+the loaded sample. The pace filter grants a free one-pixel east
+correction on every future frame as an alternative to accelerating.
+
+No running branch with sufficient forward pace and camera X1216 or
+less reaches a camera-holding source collision. The top-support
+comparison reaches **X1345.9375 at camera X1216**, 2.0625 pixels west
+of the latch threshold. All surviving paths run out of allowable
+camera movement by 7159. No new native history qualifies. This
+covers the archive's frame-7148 roots with ordinary dry movement
+and leaves different approaches to those roots open.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+python3 -B experiments/E351-four-two-fast-source-recovery/recovery.py \
+  | diff -u experiments/E351-four-two-fast-source-recovery/evidence.json -
+```

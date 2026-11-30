@@ -1,0 +1,91 @@
+{
+  "controls": {
+    "parent": {
+      "parent_movie_sha256": "2410d4d8c12f2730db20185fd8515c009a3a54cf50688eaa1eb595ee221c5668",
+      "parent_trace_sha256": "def79bd2360e3f03c8af84ffdbe19600819af1035c67159ad5059e8915f312e1",
+      "terrain_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477"
+    },
+    "fresh_controls": {
+      "falling-lip": {
+        "trace_sha256": "87b7aa6f47256480d3ceee5b773122d8427397e5193046621452fea1b3f8c2b9",
+        "matched_updates": 70,
+        "launch": 7597,
+        "hold": 7,
+        "gate_frame": 7626,
+        "gate_x": 957.0,
+        "gate_y": 32,
+        "gate_airborne": true
+      },
+      "support": {
+        "trace_sha256": "52fa5385d5d4e806f748d95d55cdcdc37182f5546196688ead9e40dff4f54a4e",
+        "matched_updates": 70,
+        "launch": 7599,
+        "hold": 5,
+        "gate_frame": 7625,
+        "gate_x": 954.375,
+        "gate_y": 32,
+        "gate_airborne": false
+      }
+    },
+    "wall_projection": 814.25,
+    "first_gate": 7626,
+    "last_gate": 7652,
+    "pre_gate_x_floor": 849.5625,
+    "additional_holds_after_deadline": {
+      "96/33": 7653,
+      "96/34": 7653,
+      "96/35": 7654
+    }
+  },
+  "relaxed": {
+    "sha256": "aaee97cb636173f2611804e22a433127fc6609ed99fc08c3c7cca31d90b544ec",
+    "vertical_choices": 96,
+    "vertical_profiles": 26,
+    "admitted_profiles": 4,
+    "completed_profiles": 4,
+    "positive_profiles": 2,
+    "advances": 1155037,
+    "gate_pairs_by_positive_profile": [
+      624,
+      623
+    ],
+    "best": {
+      "projected_x": 806.5,
+      "frame": 7656,
+      "x": 938.0,
+      "raw": -24,
+      "gate_frame": 7632,
+      "gate_x": 957.0,
+      "gate_raw": 10,
+      "launch": 7597,
+      "gravity": 144,
+      "hold": 11
+    }
+  },
+  "exact": {
+    "sha256": "78832b7e3cdf3b302258100ab514848d08ee83ea9bccc79719e77036eedffea7",
+    "cohorts": 100,
+    "completed": 100,
+    "advances": {
+      "ground": 2528158,
+      "launch": 652848,
+      "ascent": 7693989,
+      "descent": 11000616
+    },
+    "peaks": {
+      "ground": 73719,
+      "launch": 3010,
+      "ascent": 7905,
+      "descent": 8114
+    },
+    "interrupted": null,
+    "admitted_cohorts": 73,
+    "exact_phase_gates": 116298,
+    "qualified_supports": 0,
+    "qualified_bypasses": 0,
+    "first_launch": 7597,
+    "last_launch": 7616,
+    "first_gate": 7628,
+    "last_gate": 7636
+  }
+}
