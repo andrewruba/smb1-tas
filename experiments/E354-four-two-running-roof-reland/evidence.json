@@ -1,0 +1,132 @@
+{
+  "screen_sha256": "46ddbfe24e5cd9ffe603b5ebf9c8d13921dd82368339aacb49e9d3035d130d27",
+  "controls": {
+    "parent": {
+      "parent_movie_sha256": "2410d4d8c12f2730db20185fd8515c009a3a54cf50688eaa1eb595ee221c5668",
+      "parent_trace_sha256": "def79bd2360e3f03c8af84ffdbe19600819af1035c67159ad5059e8915f312e1",
+      "terrain_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477"
+    },
+    "fresh_controls": {
+      "falling-lip": {
+        "trace_sha256": "87b7aa6f47256480d3ceee5b773122d8427397e5193046621452fea1b3f8c2b9",
+        "matched_updates": 70,
+        "launch": 7597,
+        "hold": 7,
+        "gate_frame": 7626,
+        "gate_x": 957.0,
+        "gate_y": 32,
+        "gate_airborne": true
+      },
+      "support": {
+        "trace_sha256": "52fa5385d5d4e806f748d95d55cdcdc37182f5546196688ead9e40dff4f54a4e",
+        "matched_updates": 70,
+        "launch": 7599,
+        "hold": 5,
+        "gate_frame": 7625,
+        "gate_x": 954.375,
+        "gate_y": 32,
+        "gate_airborne": false
+      }
+    },
+    "wall_projection": 814.25,
+    "first_gate": 7626,
+    "last_gate": 7652,
+    "pre_gate_x_floor": 849.5625,
+    "additional_holds_after_deadline": {
+      "96/33": 7653,
+      "96/34": 7653,
+      "96/35": 7654
+    }
+  },
+  "gates": {
+    "envelope_report_sha256": "2b7b25d8b01d2fcb053c6a8c2efbb7ae5dac0f8b3b59bb54762a87e03eafa0ad",
+    "envelope_evidence_sha256": "73eccc2c13212526456787bb2241322ed0369f4413c80f3a774fea8ba764ca5b",
+    "counts_by_phase_and_date": {
+      "0/7630": 56,
+      "248/7630": 416,
+      "248/7631": 528
+    },
+    "total": 1000
+  },
+  "registered_measured_roots": {
+    "trace_sha256": "5642d485b558a8d92dc847059d905c379d80695b2a20199437190e36ff194f75",
+    "manifest_sha256": "0a600df964f2df23b434ccac33d5ae04e1352d33723e88338de903f9d4e25f79",
+    "measured_states": 64
+  },
+  "searches": {
+    "E122": {
+      "roots": 1,
+      "advances": {
+        "air": 5528523,
+        "pre_launch": 356871,
+        "post_land": 2368772
+      },
+      "total_checks": 8254166,
+      "peak_by_stage": {
+        "air": 12789,
+        "reland": 12354,
+        "pre_launch": 33568,
+        "post_land": 83589
+      },
+      "completed_launches": [
+        7597,
+        7598,
+        7599,
+        7600,
+        7601,
+        7602,
+        7603,
+        7604,
+        7605,
+        7606,
+        7607,
+        7608,
+        7609,
+        7610
+      ],
+      "relands_by_phase": {
+        "0": 55735,
+        "248": 38402
+      },
+      "interruption": null,
+      "matched_releases": 0
+    },
+    "E132": {
+      "roots": 63,
+      "advances": {
+        "air": 12357225,
+        "pre_launch": 2880139,
+        "post_land": 2915317
+      },
+      "total_checks": 18152681,
+      "peak_by_stage": {
+        "air": 14215,
+        "reland": 13185,
+        "pre_launch": 125486,
+        "post_land": 89955
+      },
+      "completed_launches": [
+        7597,
+        7598,
+        7599,
+        7600,
+        7601,
+        7602,
+        7603,
+        7604,
+        7605,
+        7606,
+        7607,
+        7608,
+        7609,
+        7610
+      ],
+      "relands_by_phase": {
+        "0": 78607,
+        "248": 54722
+      },
+      "interruption": null,
+      "matched_releases": 0
+    }
+  }
+}

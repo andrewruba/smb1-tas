@@ -57,3 +57,42 @@ before the ordinary first departure.
    preserve no more than two distinct verified diagnostic movies.
    Use only ordinary controller inputs. Keep full traces and trial
    movies under ignored `local/experiments/E354/`.
+
+## Result
+
+The backward fall check reproduces all 1,000 release states from
+E345 with a favorable 7710 return. There are 56 on frame 7630 for
+the fraction-zero profile, 416 on 7630 for the fraction-248 profile
+and 528 on 7631 for the fraction-248 profile. All require facing 3
+and the running speed flag. The pinned E315 control confirms that
+the first downward roof-height sample relands when a foot still
+overlaps the roof.
+
+The search completes all 14 launch dates 7597–7610 from both the
+pinned E122 state and the remaining 63 lock phases archived in
+E132. It retains exact X and the horizontal state in ground and
+air, keeping one controller history per reachable state. Collision
+profiles group equal reland states with the same vertical fraction
+behavior on the later run-off. Timer zero in the air is equivalent
+for horizontal friction, and the timer expires on the shortest
+possible reland in any case.
+
+| Starting states | Exact movement checks | Peak layer | Relands in profile 0 | Relands in profile 248 | Matched releases |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Pinned E122 | 8,254,166 | 83,589 | 55,735 | 38,402 | 0 |
+| Other 63 E132 lock phases | 18,152,681 | 125,486 | 78,607 | 54,722 | 0 |
+
+No qualifying release earned a further gameplay replay. The result
+covers one running-class hop and normal roof reland at the measured
+lock position. Different lock positions or collision geometry remain
+outside the comparison.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+mkdir -p local/experiments/E354
+python3 -B experiments/E354-four-two-running-roof-reland/reland.py screen \
+  > local/experiments/E354/screen.json
+python3 -B experiments/E354-four-two-running-roof-reland/reland.py report \
+  | diff -u experiments/E354-four-two-running-roof-reland/evidence.json -
+```
