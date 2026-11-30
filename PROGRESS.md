@@ -415,6 +415,7 @@ R000 is the published reference. Later entries are locally verified project best
 | [E408: Reach the earliest 4-2 roof facing left in the 248 signature](experiments/E408-four-two-earliest-left-248-roof/README.md) | active | R000 | Planned pinned five-row controller edit to carry left facing to the earliest 248-signature roof support, then a bounded check of the 944 earlier-release targets. |
 | [E409: Accelerate under the first 4-2 pipe plant after the skid threshold](experiments/E409-four-two-near-pipe-ground-restart/README.md) | planned | R000 | Compare the archived E130 frame-7062 Y144 phases with a delayed Left+Right+B restart after cached speed reaches 11, scoring plant clearance, camera and useful pace jointly. |
 | [E410: Compare early running roof hops from the left-facing 4-2 start](experiments/E410-four-two-early-left-hop-envelope/README.md) | active | R000 | Extend the two pinned left-facing short hops to all early running holds and compatible cap-preserving force starts before the ordinary return. |
+| [E411: Brake on the first 4-2 roof landing](experiments/E411-four-two-slower-first-roof-support/README.md) | planned | R000 | Check three last-air brakes that reach the frame-7546 zero-signature roof at raw speed 39 or 38, then compare compatible controller force phases against the 56 early World 8 releases. |
 
 See [the workflow](docs/WORKFLOW.md) for experiment setup, promotion, and commit conventions.
 Regenerate with `python3 scripts/update_progress.py`; verify with `python3 scripts/update_progress.py --check`.
