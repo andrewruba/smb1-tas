@@ -116,6 +116,19 @@ def pin(batch, label, rows):
                 trace_sha256=sha, matched_samples=len(anchored))
 
 
+def room_verification(pinned, previous):
+    folder = OUT / "fceux-room"
+    if not (folder / "validation.json").is_file():
+        return None
+    rows, sha = stairs.pinned(folder, HERE / pinned["movie"], 7148, 7240)
+    overlap = set(rows) & set(previous)
+    assert all(rows[date] == previous[date] for date in overlap)
+    appearance = next(date for date, ram in rows.items() if date > GATE and ram[0x0E] == 7)
+    ready = next((date for date, ram in rows.items() if date > appearance and ram[0x0E] == 8), None)
+    return dict(trace_sha256=sha, matching_samples=len(overlap), first_room=shore.point(appearance, rows[appearance]),
+                playable=shore.point(ready, rows[ready]) if ready else None)
+
+
 def run(screen_only):
     parent, trace_shas = controls()
     original = stairs.movie_pads(MOVIE)
@@ -140,16 +153,25 @@ def run(screen_only):
     retained = [row for row in outcomes if row["latch"] is not None and row["first_new_destination"] is None
                 and row["samples"][END]["destination"] == (47, 0)]
     actual = [row for row in outcomes if row["latch"] is not None]
+    matching = 0
+    for row in actual:
+        attempt = row["samples"][row["latch"]]
+        predicted = row["projection"]
+        matching += (attempt["frame"], attempt["camera"], attempt["x16"], attempt["saved_scroll"]) == (
+            predicted["frame"], predicted["camera"], predicted["x16"], 0,
+        )
     winner = min(retained or actual, key=lambda row: (row["latch"], row["projection"]["camera"], row["projection"]["x16"]), default=None)
-    proof = None
+    proof, room = None, None
     if not screen_only and early["vine_frame"] is not None and early["first_source_plant"] is None:
         proof = pin("mouth", winner["case"], trials[winner["case"]]) if winner else pin("composition", trial, combined)
+        if winner:
+            room = room_verification(proof, trials[winner["case"]])
     assert first["counters"]["emulated_frames"] + (second["counters"]["emulated_frames"] if second else 0) <= 19_000
     OUT.mkdir(parents=True, exist_ok=True)
     floor.report(OUT / "all-outcomes.json", outcomes)
     return dict(parent_movie_sha256=floor.digest(MOVIE), parent_trace_shas=trace_shas, first_batch=first, composition=early,
-                brake_search=maths, second_batch=second, actual_latches=len(actual), retained_at_7163=len(retained),
-                earliest_selected_latch=winner, pinned=proof)
+                brake_search=maths, second_batch=second, actual_latches=len(actual), matching_model_latches=matching,
+                retained_at_7163=len(retained), earliest_selected_latch=winner, pinned=proof, room=room)
 
 
 if __name__ == "__main__":
