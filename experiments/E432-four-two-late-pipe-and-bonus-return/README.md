@@ -94,3 +94,55 @@ early latch and gives the documented return free travel time into its
 next room. Other position writers, the real vine, lift, plant and
 occupied enemy-slot branches are outside this experiment. Keep compact
 evidence here and larger local receipts under `local/experiments/E432/`.
+
+## Results
+
+The comparison reproduced the World 8 latch on 7711 and playable 8-1
+on 7933 in the pinned E311 gameplay. The PRG0 decode agreed with the
+three sampled early pipe caps. The source mouth at X1344 uses tiles
+`$10/$11`. The pipes at X1152 and X1248 use `$12/$13`.
+
+| Route | Favorable start | Earliest crossing | Margin at 7710 |
+| --- | --- | ---: | ---: |
+| Direct late side exit, allowing contact as early as X2979 | 6584 at X40 | 7760 | 50 frames late |
+| Direct far vertical, X3428 | 6584 at X40 | 7940 | 230 frames late |
+| Bonus return to far vertical, X3428 | 7233 at X2104 | 7763 | 53 frames late |
+| Bonus return to late side exit, X2979 | 7233 at X2104 | 7583 | 127 frames early |
+
+These are lower bounds on arrival from the stated starts. They grant
+instant 2.5 pixels per frame, full forward travel on each advance and
+zero descent, loading or terrain cost. The late side exit at level-object
+X2992 uses the ordinary side-exit engine. The main stream's late world-4
+destination at X3040 is pointer 37/page 11, with no World 8 update.
+
+The far vertical pipe starts at X3424. Both Small Mario foot probes can
+match its `$10/$11` tiles from integer X3428–3436. Their low X bytes
+`$64–$6c` select the middle slot for every defined warp group, giving
+World 3, 5 or 7. The main room's warp actor is encoded at X2944, with a
+normal scroll lock at X3136 and a warp selector writer at X3680.
+
+| Area-pointer write in the bonus stream | Decoded destination |
+| --- | --- |
+| X1808 | 34/10, World 4-1 |
+| X2320 | 65/8, main underground 4-2 |
+
+E320 overwrote 47/0 with 66/8 on 7157 and latched the vertical pipe on
+7158. It entered the bonus room on 7232 at X2072, camera X2048, with
+scroll lock 1 and warp selector 0. On 7233 it selected 65/8 at enemy
+offset 41. A return to main page 8 establishes a left camera boundary
+of X2048, past the old source mouth. The return bounds grant the
+largest stock entrance offset, 56 pixels, on the selector-update
+frame itself. The bonus room has no warp actor or warp selector writer.
+
+The three late bounds and the destinations leave zero qualifying
+routes in scope. No controller input changed and no native pilot ran.
+The result checks 185 decoded records and 1,455 archived FCEUX
+observations.
+
+Reproduce the tracked [evidence](evidence.json) from the repo root
+with the verified local PRG0 and both archived replays.
+
+```sh
+experiment=experiments/E432-four-two-late-pipe-and-bonus-return
+python3 -B "$experiment/late_pipes.py" | diff -u "$experiment/evidence.json" -
+```
