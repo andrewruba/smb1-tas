@@ -433,6 +433,7 @@ R000 is the published reference. Later entries are locally verified project best
 | [E426: Re-jump from a lower first-corner landing in 4-2](experiments/E426-four-two-lower-corner-rebound/README.md) | no_gain | R000 | Pinned the frame-6784 Y144 footing and a fresh A tap to Y112. The best of 384 continuations reaches X552 with 115 camera pixels on 6843, short of X564.125 and 132. |
 | [E427: Check four frame-7577 roof jumps after a grounded brake](experiments/E427-four-two-7577-left-second-drop/README.md) | no_gain | R000 | Pinned Left+B on 7576 gives a new starting state 1/16 pixel ahead of the earlier motion maximum. All admitted descent states for the four 7577 second-jump holds overlap the matching E356/E374 gates, so no timing trial qualifies. |
 | [E428: Run off the 4-2 lift without bumping the vine](experiments/E428-four-two-lift-runoff/README.md) | planned | R000 | Test an earlier far-shore landing from the pinned E311 lift and measure the changes to plant allocation and the 47/0 source approach. |
+| [E429: Check the frame-7579 A31 jump after a left-facing A8 reland](experiments/E429-four-two-7579-a31-roof-drop/README.md) | planned | R000 | Pin the left-facing A8 roof reland from E402 and compare only the frame-7579 A31 jump at the 7634 downward gate, subtracting exact E356/E374 overlap against the World 8 deadline on 7710. |
 
 See [the workflow](docs/WORKFLOW.md) for experiment setup, promotion, and commit conventions.
 Regenerate with `python3 scripts/update_progress.py`; verify with `python3 scripts/update_progress.py --check`.
