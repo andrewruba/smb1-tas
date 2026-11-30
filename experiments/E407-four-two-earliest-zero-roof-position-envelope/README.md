@@ -75,3 +75,32 @@ The bound covers the dated full-speed zero-signature supports and
 continuous ground steering through their first ordinary fall.
 Other dates, earlier arrival paths, slower raw speed on 7546,
 the fraction-248 fall signature and fresh roof jumps are separate.
+
+## Completed comparisons
+
+The four pinned controls reproduce the archived movement counts and
+reconfirm the cap line from X62.0625 on 7268 through X757.0625 on
+7546. The backward check reproduces all 56 zero-signature gates.
+The necessary position and raw-speed screen admits 1,024 of the
+2,304 starting states, including all 256 controller-backed states
+and 768 of the positional grants.
+
+| Comparison | Represented moves | Peak states | Exact release matches |
+| --- | ---: | ---: | ---: |
+| E401 east at X757.0625 | 7,213,949 | 22,093 | 0 |
+| E402 west at X757.0625 | 7,201,936 | 22,093 | 0 |
+| E404 east at X757.0 | 5,907,142 | 17,972 | 0 |
+| E404 west at X757.0 | 5,898,180 | 17,972 | 0 |
+| All 18 positions and both facings | 7,287,486 | 22,093 | 0 |
+
+All five passes complete through 7630. An independent pass through
+the original E397 solver gives the same union counts. The full
+position envelope produces no earlier controller target. The
+verified World 8 latch remains 7711, with playable 8-1 on 7933.
+
+[Evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+python3 -B experiments/E407-four-two-earliest-zero-roof-position-envelope/positions.py \
+  | diff -u experiments/E407-four-two-earliest-zero-roof-position-envelope/evidence.json -
+```

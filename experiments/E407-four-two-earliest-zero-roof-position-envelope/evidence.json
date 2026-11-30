@@ -1,0 +1,272 @@
+{
+  "controls": {
+    "E401-east": {
+      "admitted": {
+        "controller_backed": 64
+      },
+      "counts": {
+        "added_origins": 64,
+        "admitted_origins": 64,
+        "advances": 7213949,
+        "distinct_origins": 64,
+        "matches": 0,
+        "phase_advances": 1351631,
+        "widest": 22093
+      },
+      "interrupted": null,
+      "last_complete": 7630,
+      "matches_archive": true,
+      "motion": [
+        40,
+        140,
+        40,
+        1,
+        1,
+        true,
+        0
+      ],
+      "proof": {
+        "archive": "E400/fceux-roof-2-001",
+        "first": 7520,
+        "last": 7546,
+        "movie_sha256": "74f310f4336cde861f95d5bb63f4d22ce91131b5a8644aff700fab7f86025a28",
+        "trace_sha256": "ea8f60773008b3de4ba206931b5752214d87c8e693b1b58182c9bcd1898008d2"
+      },
+      "x": 757.0625
+    },
+    "E402-west": {
+      "admitted": {
+        "controller_backed": 64
+      },
+      "counts": {
+        "added_origins": 64,
+        "admitted_origins": 64,
+        "advances": 7201936,
+        "distinct_origins": 64,
+        "matches": 0,
+        "phase_advances": 1349337,
+        "widest": 22093
+      },
+      "interrupted": null,
+      "last_complete": 7630,
+      "matches_archive": true,
+      "motion": [
+        40,
+        164,
+        40,
+        2,
+        1,
+        true,
+        0
+      ],
+      "proof": {
+        "movie_sha256": "d4b6d83f3776cce41d3b4761824cba55bc84e4a0b4ae4a6c7c296bbee4479766",
+        "trace_sha256": "f2b1f9c1b4a1e5f6cfb4154568ce3b4285f1b299a052f2390824547d541967f8"
+      },
+      "x": 757.0625
+    },
+    "E404-east": {
+      "admitted": {
+        "controller_backed": 64
+      },
+      "counts": {
+        "added_origins": 64,
+        "admitted_origins": 64,
+        "advances": 5907142,
+        "distinct_origins": 64,
+        "matches": 0,
+        "phase_advances": 1206364,
+        "widest": 17972
+      },
+      "interrupted": null,
+      "last_complete": 7630,
+      "matches_archive": true,
+      "motion": [
+        40,
+        196,
+        40,
+        1,
+        1,
+        true,
+        0
+      ],
+      "proof": {
+        "movie_sha256": "263d8e973498ea3c2005965023f674981d77511748d784cc968e8da4c84c9820",
+        "trace_sha256": "89c2b6e61d170684d0057b5e24febece8085f81275211cff8c95212f93f1d476"
+      },
+      "x": 757.0
+    },
+    "E404-west": {
+      "admitted": {
+        "controller_backed": 64
+      },
+      "counts": {
+        "added_origins": 64,
+        "admitted_origins": 64,
+        "advances": 5898180,
+        "distinct_origins": 64,
+        "matches": 0,
+        "phase_advances": 1204360,
+        "widest": 17972
+      },
+      "interrupted": null,
+      "last_complete": 7630,
+      "matches_archive": true,
+      "motion": [
+        40,
+        20,
+        40,
+        2,
+        1,
+        true,
+        0
+      ],
+      "proof": {
+        "movie_sha256": "b33bda33d83d50a17f44d3df09f194fa844393b814e7acbf5e3606f89130f633",
+        "trace_sha256": "9b4b54f421d4c63a84c76ed49124d6e65599ac3a8ef66752647d8aa5cc95d2b2"
+      },
+      "x": 757.0
+    }
+  },
+  "fall_gates": {
+    "cohort": {
+      "backward_advances": 1232624,
+      "facing": [
+        3
+      ],
+      "forward_advances": 1230768,
+      "granted": 19200,
+      "peak": 31088,
+      "qualifying": 56,
+      "release_position_speed_pairs": [
+        [
+          957.0,
+          12
+        ],
+        [
+          957.0625,
+          12
+        ],
+        [
+          957.125,
+          12
+        ],
+        [
+          957.1875,
+          12
+        ],
+        [
+          957.25,
+          12
+        ]
+      ],
+      "reverse_counts": [
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        72,
+        96,
+        144,
+        224,
+        304,
+        368,
+        416,
+        464
+      ],
+      "running": [
+        true
+      ]
+    },
+    "envelope_evidence_sha256": "73eccc2c13212526456787bb2241322ed0369f4413c80f3a774fea8ba764ca5b",
+    "gate_sha256": "2b7b25d8b01d2fcb053c6a8c2efbb7ae5dac0f8b3b59bb54762a87e03eafa0ad"
+  },
+  "prelock_controls": {
+    "E197_support_x": 951.5,
+    "E350": {
+      "additional_holds_after_deadline": {
+        "96/33": 7653,
+        "96/34": 7653,
+        "96/35": 7654
+      },
+      "first_gate": 7626,
+      "fresh_controls": {
+        "falling-lip": {
+          "gate_airborne": true,
+          "gate_frame": 7626,
+          "gate_x": 957.0,
+          "gate_y": 32,
+          "hold": 7,
+          "launch": 7597,
+          "matched_updates": 70,
+          "trace_sha256": "87b7aa6f47256480d3ceee5b773122d8427397e5193046621452fea1b3f8c2b9"
+        },
+        "support": {
+          "gate_airborne": false,
+          "gate_frame": 7625,
+          "gate_x": 954.375,
+          "gate_y": 32,
+          "hold": 5,
+          "launch": 7599,
+          "matched_updates": 70,
+          "trace_sha256": "52fa5385d5d4e806f748d95d55cdcdc37182f5546196688ead9e40dff4f54a4e"
+        }
+      },
+      "last_gate": 7652,
+      "parent": {
+        "parent_movie_sha256": "2410d4d8c12f2730db20185fd8515c009a3a54cf50688eaa1eb595ee221c5668",
+        "parent_trace_sha256": "def79bd2360e3f03c8af84ffdbe19600819af1035c67159ad5059e8915f312e1",
+        "terrain_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477"
+      },
+      "pre_gate_x_floor": 849.5625,
+      "wall_projection": 814.25
+    },
+    "changed_trace_sha256": "9306649499d4797aca0ac8f062bfce1be88bd1ab3d4811b39ed40810fdcefe80",
+    "prelock_updates_matched": 152,
+    "unchanged_trace_sha256": "def79bd2360e3f03c8af84ffdbe19600819af1035c67159ad5059e8915f312e1"
+  },
+  "receipt": {
+    "cap_anchor": 7268,
+    "cap_anchor_x": 62.0625,
+    "cap_line_updates": 278,
+    "ceiling": 757.0625,
+    "gate_sha256": "2b7b25d8b01d2fcb053c6a8c2efbb7ae5dac0f8b3b59bb54762a87e03eafa0ad",
+    "terrain_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "west_support": 756.0
+  },
+  "recovery": null,
+  "union": {
+    "admitted": {
+      "controller_backed": 256,
+      "grant": 768
+    },
+    "counts": {
+      "added_origins": 1024,
+      "admitted_origins": 1024,
+      "advances": 7287486,
+      "distinct_origins": 2304,
+      "matches": 0,
+      "phase_advances": 1352457,
+      "widest": 22093
+    },
+    "interrupted": null,
+    "last_complete": 7630
+  }
+}
