@@ -65,3 +65,35 @@ before that correction and use the camera from the same update.
    check. Keep both controller ports and all commands outside the
    defined controller 1 changes. Keep raw observations and all trial
    data under `local/experiments/E359/`.
+
+## Result
+
+The capped recurrence connects all **64** frame-6766 starting
+remainders to their archived E314 observations on 6770 in 2,752
+phase checks. The inherited ground comparison matches all 128
+archived updates. The ground search includes the stale coin at
+X448/Y192, which can be collected without impeding player movement.
+Six grounded updates produce **24,702** distinct running launch
+states after the conservative position screen.
+
+The ground and air comparison completes **11,801,248** movement
+checks. The largest air layer holds 358,358 states. The generous
+arc reaches X474.4375, while the modeled stock inputs tie the
+previous **X473.6875 at camera X361** first foot on 6789 in 22
+distinct contact states. Every deeper position through camera X362
+misses the comparison's movement constraints. The closest contact
+remains 1/16 pixel short of the continuation gate. No native restart
+or source timing replay qualified.
+
+E314 recorded 14 distinct movement states at the same contact
+position. The E359 summary retains the tie count and the single
+leading state. Its raw and cached speeds of 38 and force of 84 match
+the E317 leader. The remaining tied states have no saved field-by-field
+comparison for ranking a later floor restart.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+python3 -B experiments/E359-four-two-earlier-corner-steering/steer.py \
+  | diff -u experiments/E359-four-two-earlier-corner-steering/evidence.json -
+```
