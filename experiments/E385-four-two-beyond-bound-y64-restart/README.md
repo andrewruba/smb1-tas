@@ -63,3 +63,40 @@ root from the E381 tail, can change the time of the inward foot.
    by 7710. Verify playable 8-1 and the calibrated displayed axe
    in pinned FCEUX from the original start. Keep bulk evidence
    under ignored `local/experiments/E385/`.
+
+## Initial bounded result
+
+The retained E072 RAM agrees with the verified model for the two
+inward deep feet and the Y64 landing and side stop. The E381 tail
+grants a Y64 foothold no farther than X743.375 after its final side
+check. Both starting bounds complete running holds 1–24 and reach
+the width limit during hold 25. No completed arc reaches X766 or
+a solid head obstruction.
+
+The largest granted Y48 support is X760.3125 on a running
+one-update hold. An E376 continuation from this granted position
+finishes one stationary pass and finds no X766 sample. The grant
+therefore earns no gameplay trial. Keep this capped attempt in
+[the first receipt](evidence-first.json).
+
+## Unfinished profiles with backward probe bounds
+
+Continue only the 75 unfinished profiles in each starting family.
+The first receipt's 1,074,524 movement checks and 3,200 profile
+updates remain charged to the original limits. Give the remaining
+work at most 4,925,476 phase and position-relation operations,
+9,600 profile updates, and 120,000 exact position and motion
+states per layer.
+
+For each dry vertical schedule, work backward from the first
+solid head hit, an inner X766 side probe at Y48 or deeper, or a
+normal Y48 landing that can finish strictly east of X760.3125.
+Grant all horizontal steps up to raw 40 before actual movement.
+Allow any geometrically compatible one-pixel foot or side
+correction and also allow no correction when building this
+necessary position filter. Keep the original phase and direction
+rules and the actual correction signs in the forward checks.
+Any normal support outside the selected Y48 target ends the
+single-hop route. Retain the earlier best Y48 grant and repeat the
+E376 continuation only if the later screen improves it. The same
+X766 and pinned timing requirements apply before changed movies.
