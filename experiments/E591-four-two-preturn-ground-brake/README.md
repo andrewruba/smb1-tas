@@ -38,3 +38,37 @@ possibility directly.
    the earlier playable timing and calibrated axe. Keep
    both ports, opposing directions and commands. Keep
    bulk traces under ignored local E591.
+
+## Results
+
+The earlier original-start control matches the E587
+transfer through 7660. All 64 native preparations verify
+X914.5625/Y32 at raw 40 on 7609, with the same movement
+state except for force. The native batch uses **15,734**
+advances. The measured force-28 start with E564's exact
+inputs reproduces its 7659 support in the ordered model.
+
+| Run-off | First support | Best X | Force states at best X |
+| ---: | ---: | ---: | ---: |
+| 7630 | 7658 | 941.3125 | 48 |
+| 7631 | 7659 | 937.75 | 56 |
+| 7632 | 7660 | 935.5625 | 64 |
+| 7633 | 7661 | — | 0 |
+
+All four comparisons complete. The bitsets represent
+**814,782,420 ground moves**, and the ordered descent
+takes **7,596,396** air moves. The largest layers hold
+2,167,453 ground states and 137,540 air states. The
+earlier brake admits every measured support line at the
+same position. No route gains another sixteenth or meets
+the later 7661 projection, so no new candidate qualifies
+for return or full timing verification. E518 retains the
+earliest verified World 8 entry on 7711.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+set -o pipefail
+experiment=experiments/E591-four-two-preturn-ground-brake
+python3 -B "$experiment/preturn.py" --play | diff -u "$experiment/evidence.json" -
+```
