@@ -67,3 +67,51 @@ The comparison concerns the first head bump from the original
 Y176 running floor and a fresh jump from the resulting Y144
 footing. The upper shelf's prior head-contact and no-jump routes
 remain outside this scope.
+
+## Results
+
+The opening comparison covers 60 changed schedules and a restored
+control in 8,378 native advances. Forty schedules bump the brick
+and fifteen reach the Y144 footing. The fifteen group into three
+movement states, all on 6784. The stock Right+B opening bumps the
+brick on 6779 at X455.5625/Y140 and settles at X467.0625/Y144 on
+6784. The side correction drops the raw speed from 40 to 0 and
+leaves cached speed 40, camera X356 and hold timer 16. The E137
+trace has zero matching landings. Eight archived E344 scout
+histories already show the steady footing at identical movement,
+camera and block state. The B-only and Left+B preparations yield
+two other measured force bytes at that footing.
+
+All three states receive 128 controller schedules through 6843.
+Three restored controls bring this stage to 43,362 native
+advances. A total of 144 schedules reach Y112 support. The best
+position and the widest camera separation come from the Left+B
+preparation on 6783 and the fresh Right+B+A tap on 6785. The
+pinned [re-jump movie](candidates/lower-corner-rejump.fm2) shows
+these samples.
+
+| Frame | X | Y | Raw speed | Cached speed | Camera separation |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 6784 | 467 | 144 | 0 | 40 | 111 |
+| 6785 | 466 | 139 | 0 | 0 | 110 |
+| 6795 | 468.3125 | 112 | 7 | 7 | 112 |
+| 6843 | 552 | 112 | 40 | 40 | 115 |
+
+The two selected movies match pinned original-start FCEUX across
+27 and 60 native RAM samples respectively. Their edits affect only
+controller 1 in the planned window. The best endpoint trails the
+E424 gate by 12.125 position pixels and 17 integer camera pixels.
+No schedule qualifies for a source-pipe continuation. The verified
+World 8 latch remains 7711 and playable 8-1 remains 7933.
+
+[Opening movie](candidates/lower-corner-footing.fm2) ·
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+python3 -B experiments/E426-four-two-lower-corner-rebound/rebound.py report \
+  | diff -u experiments/E426-four-two-lower-corner-rebound/evidence.json -
+```
+
+The report reads the ignored E137 and E344 scout archives and
+E311/E137 pinned traces. The 384 detailed continuation results
+are in `local/experiments/E426/recovery-receipt.json`.

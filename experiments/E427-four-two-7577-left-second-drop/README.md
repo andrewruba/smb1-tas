@@ -91,3 +91,42 @@ an old state at the descent gate.
 This comparison fixes the E425 force-76 reland and the grounded
 Left+B row. Other A6 preparation phases and other second launch
 dates remain outside this pass.
+
+## Pinned starting state
+
+The [ground brake movie](candidates/left-ground-brake.fm2) changes
+only controller 1 on 7576. The two native and original-start
+FCEUX RAM samples match. Small Mario remains supported on 7576
+at **X831.9375/Y32**, with raw and cached speed 38, leftward
+facing, rightward motion, force 172, timer zero, stored Y
+fraction 216 and clear side probes. The earlier comparison,
+within the same four-cell position and speed bounds, reaches
+only X831.875 with identical horizontal motion. The pinned
+starting pose improves that maximum by 1/16 pixel.
+
+## Exact overlap at the downward gates
+
+The older reconstruction takes 8,637,594 movement checks and
+reproduces all four E356 and E374 state counts. The new shared
+horizontal pass takes 23,547 checks. Both A30 and A31 reach
+their first downward sample on 7632, with different vertical
+states. Each is compared to its own archived fall profile.
+
+| A hold | Gate | Y / stored fraction | Admitted states | Exact archived overlap | New descent states |
+| ---: | ---: | --- | ---: | ---: | ---: |
+| 29 | 7631 | 34 / 120 | 763 | 763 | 0 |
+| 30 | 7632 | 35 / 104 | 995 | 995 | 0 |
+| 31 | 7632 | 32 / 128 | 995 | 995 | 0 |
+| 32 | 7633 | 33 / 64 | 1,049 | 1,049 | 0 |
+
+All bounds finish. The new starting movement state adds no
+unmatched descent state at any of the four gates. No return
+or timing trial qualifies. The verified World 8 latch remains
+7711 and playable 8-1 remains 7933.
+
+[Evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+python3 -B experiments/E427-four-two-7577-left-second-drop/brake_relay.py compare \
+  | diff -u experiments/E427-four-two-7577-left-second-drop/evidence.json -
+```
