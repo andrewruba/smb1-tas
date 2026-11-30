@@ -370,6 +370,7 @@ R000 is the published reference. Later entries are locally verified project best
 | [E362: Match 4-2 ground steering from all 64 earlier roof phases](experiments/E362-four-two-earlier-ground-phase-overlap/README.md) | no_gain | R000 | Completed exact ground steering from all 64 E132 frame-7560 states in 32,259,344 movement checks. None reached any of the 944 favorable World 8 release states for 7710. |
 | [E363: Carry the six-frame-earlier 4-2 gap landing through the shelf](experiments/E363-four-two-early-gap-full-carry/README.md) | no_gain | R000 | Across 2,116,800 ordinary movement checks from the E344 inward foot and three earlier floor states, no branch retains sufficient source-pipe pace and camera potential through 6798. |
 | [E364: Match 4-2 steering from the earlier fraction-zero reland](experiments/E364-four-two-earlier-zero-fraction-steering/README.md) | no_gain | R000 | The pinned E162 frame-7558 reland and a separate envelope of 63 added force residues both exhausted their exact ground states on 7627, short of the 56 World 8 return gates on 7630. |
+| [E365: Bound the lift-side camera hold in 4-2](experiments/E365-four-two-lift-side-bound/README.md) | planned | R000 | Verify whether the descending lift can hold the camera from the E130 fast prefix while retaining the far-shore support and correct earlier source-pipe pace. |
 
 See [the workflow](docs/WORKFLOW.md) for experiment setup, promotion, and commit conventions.
 Regenerate with `python3 scripts/update_progress.py`; verify with `python3 scripts/update_progress.py --check`.
