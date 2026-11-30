@@ -1,0 +1,147 @@
+{
+  "controls": {
+    "pilot_trace_sha256": "a2aa5108840511bbe0c961871bc0f1bf8f959111a44501a74c197366d17967e7",
+    "map_trace_sha256": "d905d585f850725188e59de53187b91f41ffce7292e7639aee41edc20f43431e",
+    "map_csv_sha256": "7cd8a3b9cb7e6e2b08aeb6a20c6f57e40fb887a7d1dad84ace7cdfcdcd025c27",
+    "pilot_movie_sha256": "cd280dba13e0b5bed691d0ccfe343b17541176335d73831428b839831ae06ed4",
+    "verified_tiles": 80,
+    "pilot_supports": {
+      "7510": {
+        "x": 667.0625,
+        "y": 128,
+        "speed": 40
+      },
+      "7522": {
+        "x": 697.0625,
+        "y": 96,
+        "speed": 40
+      },
+      "7534": {
+        "x": 727.0625,
+        "y": 64,
+        "speed": 40
+      }
+    },
+    "retimed_y96": {
+      "frame": 7526,
+      "x": 702.0625,
+      "y": 96,
+      "speed": 40
+    },
+    "shallow_movie_sha256": "014023f637a2f2e7b74e4ef2ab67efe8634f388dcf6a176f1841662174873128",
+    "shallow_trace_sha256": "7dc163cff1db940115fe7b4530b34b15931de472eb1e6cb69e41a776ad50ddd0",
+    "shallow_contacts": {
+      "7559": {
+        "x": 760.3125,
+        "y": 47,
+        "state": 1
+      },
+      "7560": {
+        "x": 759.375,
+        "y": 48,
+        "state": 0
+      }
+    },
+    "source_sha256": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137"
+  },
+  "vertical_steps": 11961,
+  "represented_checks": 23922,
+  "optimistic_37_band": [
+    37,
+    37,
+    37,
+    38,
+    39,
+    40,
+    42,
+    44,
+    47,
+    50
+  ],
+  "target_x": 766.0,
+  "results": {
+    "80": {
+      "west_cap_x": 722.9375,
+      "east_zero_speed_x": 733.9375,
+      "profiles": 96,
+      "head_candidates": [],
+      "exceptional": [
+        {
+          "speed_class": "running",
+          "hold": 5,
+          "start": "west-cap",
+          "kind": "foot first sampled from west",
+          "apex": 38,
+          "side_air_through": 15,
+          "deep_samples": 6,
+          "first_shallow_side_x": 762.5625
+        },
+        {
+          "speed_class": "walking",
+          "hold": 8,
+          "start": "east-zero",
+          "kind": "foot first sampled from west",
+          "apex": 37,
+          "side_air_through": 20,
+          "deep_samples": 8,
+          "first_shallow_side_x": 764.5625
+        }
+      ],
+      "best": {
+        "speed_class": "running",
+        "hold": 3,
+        "start": "west-cap",
+        "kind": "outer side before foot",
+        "apex": 44,
+        "side_air_through": 0,
+        "deep_samples": 3,
+        "first_shallow_side_x": 765.5625
+      }
+    },
+    "96": {
+      "west_cap_x": 706.9375,
+      "east_zero_speed_x": 717.9375,
+      "profiles": 96,
+      "head_candidates": [],
+      "exceptional": [],
+      "best": {
+        "speed_class": "running",
+        "hold": 8,
+        "start": "west-cap",
+        "kind": "outer side before foot",
+        "apex": 45,
+        "side_air_through": 0,
+        "deep_samples": 3,
+        "first_shallow_side_x": 765.5625
+      }
+    },
+    "112": {
+      "west_cap_x": 690.9375,
+      "east_zero_speed_x": 701.9375,
+      "profiles": 96,
+      "head_candidates": [],
+      "exceptional": [
+        {
+          "speed_class": "running",
+          "hold": 20,
+          "start": "west-cap",
+          "kind": "foot first sampled from west",
+          "apex": 37,
+          "side_air_through": 26,
+          "deep_samples": 6,
+          "first_shallow_side_x": 762.5625
+        }
+      ],
+      "best": {
+        "speed_class": "running",
+        "hold": 14,
+        "start": "west-cap",
+        "kind": "outer side before foot",
+        "apex": 47,
+        "side_air_through": 0,
+        "deep_samples": 2,
+        "first_shallow_side_x": 765.5625
+      }
+    }
+  }
+}
