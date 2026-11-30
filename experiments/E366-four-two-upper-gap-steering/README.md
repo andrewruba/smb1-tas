@@ -81,3 +81,52 @@ possibilities outside the follow-up result.
 Use one additional eight-million-check tranche and the original
 350,000-state limit. Record both arms' actual coverage. Retain the
 same four continuation roots and native/start-of-run timing limits.
+
+## Result
+
+The movement calculation matches all 21 inherited E128 updates and
+15 E344 updates through its early Y128 floor. The saved E344 and
+E363 files provide 813 distinct previous contact and floor states.
+
+| Comparison | Movement checks | Last coverage |
+| --- | ---: | --- |
+| Initial approach | 2,516,152 | Width limit on 6785, before a contact |
+| Early first crossing | 3,113,463 | Width limit on 6787, with 16,409 contacts |
+| First X480 reset with the tighter reach bound | 3,204,859 | Width limit on 6787, with 17,155 contacts |
+| Earliest possible contact | 232,189 | Complete through 6787 |
+| First X480 reset through the next update | 1,449,489 | Advance limit during 6788, with 105,985 contacts |
+
+The tighter comparison hands off at the first X480 reset. It grants
+maximum acceleration until that point. A prior east correction at
+the isolated brick can move Mario to at most X462.9375. The bound
+allows that position, a fresh zero-speed recovery, and a subsequent
+first X480 sample. This covers the direct first crossing with A
+released. Returning from normal Y112 support on the east bank is a
+different approach.
+
+The complete earliest-contact comparison finds 17,155 first contacts
+on **6787**, all westward deep-foot responses. The farthest reaches
+**X468.8125/Y117 at camera X357**. At camera X356 the bound is
+X467.9375. The incomplete 6788 comparison adds a westward deep foot
+at X468.9375/Y117 with camera X357, only 1/8 pixel farther east one
+update later. It also observes a modeled westward side correction at
+X466.9375/Y120 with camera X355, raw speed zero and cache 15.
+
+All four selected early states complete their exact shelf comparisons
+in **3,266,112** further checks without reaching the joint pace and
+camera gate. No native replay qualifies. Coverage of 6788 and later
+first contacts remains incomplete.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+mkdir -p local/experiments/E366
+for stage in carry early first-reset earliest next-update; do
+  output="$stage"
+  if [ "$stage" = carry ]; then output=check; fi
+  python3 -B experiments/E366-four-two-upper-gap-steering/upper.py "$stage" \
+    > "local/experiments/E366/$output.json"
+done
+python3 -B experiments/E366-four-two-upper-gap-steering/upper.py report \
+  | diff -u experiments/E366-four-two-upper-gap-steering/evidence.json -
+```
