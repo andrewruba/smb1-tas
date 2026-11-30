@@ -103,3 +103,43 @@ the eight-update coast, force 100, as the authenticated control.
    bulk evidence in `local/experiments/E430/`.
 
 The second-jump comparison covers the three stated holds.
+
+## Verified coast preparations
+
+One native batch completes all seven coast histories in 7,834
+advances. Its E429 control matches all 33 pinned RAM samples.
+Each changed history reaches the expected force at
+**X837.0625/Y32 on 7578**, with raw and cached speed 40,
+leftward facing, rightward motion, timer zero and stored Y
+fraction 48. The [force-236 representative](candidates/coast-force-236.fm2)
+matches all 33 native RAM samples from the original start in
+pinned FCEUX. Its first Qt-minimal startup completes.
+
+## Shared descent comparison
+
+The older reconstruction uses 10,205,123 movement checks
+and reproduces all six archived state counts for A30–A32.
+Its maximum at identical launch motion is X837.0 for each of
+the seven measured forces. All seven preparations advance
+that maximum by 1/16 pixel.
+
+| A hold | Gate | Y / stored fraction | Admitted states | Exact archived overlap | New descent states |
+| ---: | ---: | --- | ---: | ---: | ---: |
+| 30 | 7634 | 35 / 104 | 971 | 971 | 0 |
+| 31 | 7634 | 32 / 128 | 971 | 971 | 0 |
+| 32 | 7635 | 33 / 64 | 495 | 495 | 0 |
+
+The shared frontier uses 30,114 new movement checks and
+finishes within the limits. Every admitted descent state
+matches old X, motion, vertical state and fall collision
+profile. No return or timing trial qualifies. The verified
+World 8 latch remains 7711 and playable 8-1 remains 7933.
+
+[Evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+python3 -B experiments/E430-four-two-a8-cap-phase-union/coast_union.py observe
+python3 -B experiments/E430-four-two-a8-cap-phase-union/coast_union.py pin
+python3 -B experiments/E430-four-two-a8-cap-phase-union/coast_union.py compare \
+  | diff -u experiments/E430-four-two-a8-cap-phase-union/evidence.json -
+```
