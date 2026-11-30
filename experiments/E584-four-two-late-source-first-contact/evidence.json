@@ -1,0 +1,742 @@
+{
+  "control": {
+    "E581_movie": "fab476df259e80effc210183f7275fcf353f5bf6bf20c5222d2a56ac478dfdb3",
+    "E581_trace": "b0e3a0c3f9c2e51a0b8c727a5800397d759a78993a4c4a8fdcae255fad781fd7",
+    "E576": {
+      "movie_sha256": "0067a5a87a1049353bc07c70c67eec2b3ae5bfa53694e2f558ee11084e01d2bb",
+      "trace_sha256": "5b1e874dadbca2e99b1efbd4d3933838f912ead27e41aaef8aa56bc369dd5ecc",
+      "tall": {
+        "frame": 7112,
+        "x": 1236.0,
+        "y": 64,
+        "camera": 1104,
+        "separation": 132,
+        "speed": 40,
+        "y_speed": 0,
+        "force": 32,
+        "facing": 1,
+        "moving": 1,
+        "state": 0,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 3,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          13,
+          2,
+          13,
+          13,
+          0,
+          0
+        ],
+        "x16": 19776,
+        "actors": [
+          [
+            13,
+            1160,
+            142
+          ],
+          [
+            2,
+            1313,
+            184
+          ],
+          [
+            13,
+            1256,
+            72
+          ],
+          [
+            13,
+            1432,
+            152
+          ],
+          [
+            0,
+            1197,
+            184
+          ]
+        ],
+        "vine": false,
+        "y_carry": 32,
+        "y_fraction": 0,
+        "y_force": 144,
+        "down_force": 144
+      },
+      "prior_brake": {
+        "frame": 7159,
+        "x": 1347.125,
+        "y": 128,
+        "camera": 1215,
+        "separation": 132,
+        "speed": 17,
+        "y_speed": 0,
+        "force": 140,
+        "facing": 3,
+        "moving": 1,
+        "state": 0,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 1,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          2,
+          13,
+          13,
+          0,
+          0
+        ],
+        "x16": 21554,
+        "actors": [
+          [
+            2,
+            1290,
+            184
+          ],
+          [
+            13,
+            1256,
+            82
+          ],
+          [
+            13,
+            1432,
+            136
+          ],
+          [
+            0,
+            1193,
+            184
+          ]
+        ],
+        "vine": false,
+        "y_carry": 8,
+        "y_fraction": 0,
+        "y_force": 144,
+        "down_force": 144
+      }
+    },
+    "A2_native": {
+      "batch": "tall-launch",
+      "trials": 99,
+      "advances": 11556,
+      "trace_sha256": "27897082f0c3b53c0c8303323acdfe278cbd361422b343f0f4bcca2ac78507ac"
+    },
+    "A2_source": {
+      "renewed": null,
+      "brick": null,
+      "pipe": 7151,
+      "stop": null,
+      "exit_routine": null,
+      "exit_engine": null,
+      "x7150_ticks": 21296,
+      "y7150": 126,
+      "raw7150": 40,
+      "clean_7150": true,
+      "jump": true
+    }
+  },
+  "native": {
+    "receipt": {
+      "batch": "long-arc",
+      "trials": 52,
+      "advances": 9866,
+      "trace_sha256": "aedc1569791007394bb4bdafce6fe47309e58fe59fe318456281dcea7700d987"
+    },
+    "counts": {
+      "shallow": [
+        [
+          7151,
+          18
+        ]
+      ],
+      "first_stop": [
+        [
+          7151,
+          34
+        ]
+      ],
+      "distinct_clear_descents": 4
+    }
+  },
+  "checked": {
+    "a2-control": {
+      "matched": 11,
+      "first": {
+        "frame": 7151,
+        "x": 1333.5,
+        "y": 128,
+        "raw": 40,
+        "y_speed": 0,
+        "camera": 1201,
+        "state": 0,
+        "force": 220,
+        "pipe": false,
+        "shove": 0,
+        "scroll": 2
+      },
+      "root": {
+        "frame": 7149,
+        "x": 1328.5,
+        "y": 122,
+        "raw": 40,
+        "y_speed": 4,
+        "camera": 1196,
+        "state": 1,
+        "force": 20
+      },
+      "moves": 36,
+      "states": {
+        "7150": 3,
+        "7151": 0,
+        "7152": 0,
+        "7153": 0,
+        "7154": 0,
+        "7155": 0,
+        "7156": 0,
+        "7157": 0,
+        "7158": 0,
+        "7159": 0,
+        "7160": 0
+      },
+      "stops": [],
+      "best_stop": null,
+      "latches": [],
+      "shallow": [
+        [
+          7151,
+          0,
+          27
+        ]
+      ],
+      "first_contact": null,
+      "correct": null
+    },
+    "tall7113-a19": {
+      "matched": 2,
+      "first": {
+        "frame": 7151,
+        "x": 1332.5,
+        "y": 138,
+        "raw": 0,
+        "y_speed": 4,
+        "camera": 1201,
+        "state": 1,
+        "force": 220,
+        "pipe": false,
+        "shove": -1,
+        "scroll": 2
+      },
+      "root": {
+        "frame": 7149,
+        "x": 1328.5,
+        "y": 130,
+        "raw": 40,
+        "y_speed": 4,
+        "camera": 1196,
+        "state": 1,
+        "force": 20
+      },
+      "moves": 36,
+      "states": {
+        "7150": 3,
+        "7151": 0,
+        "7152": 0,
+        "7153": 0,
+        "7154": 0,
+        "7155": 0,
+        "7156": 0,
+        "7157": 0,
+        "7158": 0,
+        "7159": 0,
+        "7160": 0
+      },
+      "stops": [
+        [
+          7151,
+          -1,
+          27
+        ]
+      ],
+      "best_stop": {
+        "frame": 7151,
+        "x": 1332.5,
+        "y": 138,
+        "raw": 0,
+        "y_speed": 4,
+        "camera": 1201,
+        "state": 1,
+        "force": 20,
+        "sides": 254,
+        "shove": -1,
+        "terminal_x": 1340.625
+      },
+      "latches": [],
+      "shallow": [],
+      "first_contact": null,
+      "correct": null
+    },
+    "tall7114-a19": {
+      "matched": 2,
+      "first": {
+        "frame": 7151,
+        "x": 1332.5,
+        "y": 134,
+        "raw": 0,
+        "y_speed": 4,
+        "camera": 1201,
+        "state": 1,
+        "force": 220,
+        "pipe": false,
+        "shove": -1,
+        "scroll": 2
+      },
+      "root": {
+        "frame": 7149,
+        "x": 1328.5,
+        "y": 126,
+        "raw": 40,
+        "y_speed": 4,
+        "camera": 1196,
+        "state": 1,
+        "force": 20
+      },
+      "moves": 36,
+      "states": {
+        "7150": 3,
+        "7151": 0,
+        "7152": 0,
+        "7153": 0,
+        "7154": 0,
+        "7155": 0,
+        "7156": 0,
+        "7157": 0,
+        "7158": 0,
+        "7159": 0,
+        "7160": 0
+      },
+      "stops": [
+        [
+          7151,
+          -1,
+          27
+        ]
+      ],
+      "best_stop": {
+        "frame": 7151,
+        "x": 1332.5,
+        "y": 134,
+        "raw": 0,
+        "y_speed": 4,
+        "camera": 1201,
+        "state": 1,
+        "force": 20,
+        "sides": 254,
+        "shove": -1,
+        "terminal_x": 1340.625
+      },
+      "latches": [],
+      "shallow": [],
+      "first_contact": null,
+      "correct": null
+    },
+    "tall7115-a19": {
+      "matched": 11,
+      "first": {
+        "frame": 7151,
+        "x": 1333.5,
+        "y": 128,
+        "raw": 40,
+        "y_speed": 0,
+        "camera": 1201,
+        "state": 0,
+        "force": 220,
+        "pipe": false,
+        "shove": 0,
+        "scroll": 2
+      },
+      "root": {
+        "frame": 7149,
+        "x": 1328.5,
+        "y": 122,
+        "raw": 40,
+        "y_speed": 4,
+        "camera": 1196,
+        "state": 1,
+        "force": 20
+      },
+      "moves": 36,
+      "states": {
+        "7150": 3,
+        "7151": 0,
+        "7152": 0,
+        "7153": 0,
+        "7154": 0,
+        "7155": 0,
+        "7156": 0,
+        "7157": 0,
+        "7158": 0,
+        "7159": 0,
+        "7160": 0
+      },
+      "stops": [],
+      "best_stop": null,
+      "latches": [],
+      "shallow": [
+        [
+          7151,
+          0,
+          27
+        ]
+      ],
+      "first_contact": null,
+      "correct": null
+    }
+  },
+  "lower_body": {
+    "7140": {
+      "matched": 11,
+      "checks": 16668,
+      "layers": {
+        "7141": 3,
+        "7142": 7,
+        "7143": 16,
+        "7144": 33,
+        "7145": 61,
+        "7146": 107,
+        "7147": 177,
+        "7148": 280,
+        "7149": 426,
+        "7150": 625,
+        "7151": 116,
+        "7152": 0,
+        "7153": 0
+      },
+      "contacts": [
+        [
+          7151,
+          138,
+          1,
+          -1,
+          4915
+        ],
+        [
+          7152,
+          142,
+          1,
+          -1,
+          1044
+        ]
+      ],
+      "best": null
+    },
+    "7139": {
+      "matched": 12,
+      "checks": 29232,
+      "layers": {
+        "7140": 3,
+        "7141": 8,
+        "7142": 18,
+        "7143": 38,
+        "7144": 72,
+        "7145": 125,
+        "7146": 205,
+        "7147": 320,
+        "7148": 478,
+        "7149": 691,
+        "7150": 970,
+        "7151": 310,
+        "7152": 9,
+        "7153": 0
+      },
+      "contacts": [
+        [
+          7151,
+          138,
+          1,
+          -1,
+          6756
+        ],
+        [
+          7152,
+          142,
+          1,
+          -1,
+          2763
+        ],
+        [
+          7153,
+          144,
+          0,
+          -1,
+          81
+        ]
+      ],
+      "best": {
+        "frame": 7153,
+        "x": 1331.9375,
+        "y": 144,
+        "raw": 0,
+        "y_speed": 0,
+        "camera": 1200,
+        "state": 0,
+        "force": 40,
+        "terminal_x": 1338.0625,
+        "incoming_x": 1332.9375,
+        "sides": 254,
+        "shove": -1,
+        "pipe": false,
+        "pads": [
+          ".L......",
+          ".L......",
+          ".L......",
+          ".L......",
+          ".L......",
+          ".L......",
+          ".L......",
+          ".L......",
+          ".L......",
+          ".L......",
+          ".L......",
+          "........",
+          "R.......",
+          "R......."
+        ]
+      }
+    }
+  },
+  "original_start": {
+    "movie": "candidates/lower-body-contact.fm2",
+    "case": "tall7113-a19",
+    "inherited": 28,
+    "matched_changed": 14,
+    "incoming_y": 146,
+    "foot_tiles": [
+      0,
+      20
+    ],
+    "pre_foot": {
+      "frame": 7152,
+      "x": 1330.9375,
+      "y": 142,
+      "camera": 1198,
+      "separation": 132,
+      "speed": 31,
+      "y_speed": 4,
+      "force": 68,
+      "facing": 1,
+      "moving": 1,
+      "state": 1,
+      "engine": 8,
+      "timer": 0,
+      "collision": 255,
+      "scroll": 1,
+      "destination": [
+        47,
+        0
+      ],
+      "slots": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "ids": [
+        0,
+        2,
+        13,
+        13,
+        0,
+        0
+      ],
+      "x16": 21295,
+      "actors": [
+        [
+          2,
+          1293,
+          184
+        ],
+        [
+          13,
+          1256,
+          79
+        ],
+        [
+          13,
+          1432,
+          136
+        ],
+        [
+          0,
+          1190,
+          184
+        ]
+      ],
+      "vine": false,
+      "y_carry": 32,
+      "y_fraction": 0,
+      "y_force": 144,
+      "down_force": 144
+    },
+    "foot": {
+      "frame": 7153,
+      "x": 1331.9375,
+      "y": 144,
+      "camera": 1200,
+      "separation": 131,
+      "speed": 0,
+      "y_speed": 0,
+      "force": 40,
+      "facing": 1,
+      "moving": 1,
+      "state": 0,
+      "engine": 8,
+      "timer": 16,
+      "collision": 254,
+      "scroll": 2,
+      "destination": [
+        47,
+        0
+      ],
+      "slots": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "ids": [
+        0,
+        2,
+        13,
+        13,
+        0,
+        0
+      ],
+      "x16": 21311,
+      "actors": [
+        [
+          2,
+          1293,
+          184
+        ],
+        [
+          13,
+          1256,
+          79
+        ],
+        [
+          13,
+          1432,
+          136
+        ],
+        [
+          0,
+          1190,
+          184
+        ]
+      ],
+      "vine": false,
+      "y_carry": 32,
+      "y_fraction": 0,
+      "y_force": 144,
+      "down_force": 144
+    },
+    "attempted_down": {
+      "frame": 7160,
+      "x": 1330.125,
+      "y": 152,
+      "camera": 1200,
+      "separation": 130,
+      "speed": 1,
+      "y_speed": 3,
+      "force": 152,
+      "facing": 1,
+      "moving": 1,
+      "state": 2,
+      "engine": 8,
+      "timer": 13,
+      "collision": 255,
+      "scroll": 0,
+      "destination": [
+        47,
+        0
+      ],
+      "slots": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "ids": [
+        0,
+        2,
+        13,
+        13,
+        0,
+        0
+      ],
+      "x16": 21282,
+      "actors": [
+        [
+          2,
+          1289,
+          184
+        ],
+        [
+          13,
+          1256,
+          83
+        ],
+        [
+          13,
+          1432,
+          136
+        ],
+        [
+          0,
+          1194,
+          184
+        ]
+      ],
+      "vine": false,
+      "y_carry": 144,
+      "y_fraction": 96,
+      "y_force": 144,
+      "down_force": 144
+    },
+    "archive": "fceux-lower-body-contact-offscreen",
+    "movie_sha256": "975b4f96239e54c725e1bf28a03fdd771ac0eef86038e108519afea7120f84df",
+    "trace_sha256": "cfe82013f4dc6b5dbd298359cd51c10d14d21a28edda780588fbfe05e48bb58a"
+  }
+}
