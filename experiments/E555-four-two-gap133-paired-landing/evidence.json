@@ -1,0 +1,266 @@
+{
+  "controls": {
+    "e552_correct_trace": "667708f35b92d2117352c5aef559e58298c2f632620bbe549c6bd12dfea4556a",
+    "e552_early_trace": "c0a044c0f8ce048b40c325c76522254af20d49df75218bd4a797dde471039e79",
+    "e552_exact_early": {
+      "frame": 7167,
+      "x": 1348.0,
+      "y": 128,
+      "camera": 1215,
+      "separation": 133,
+      "speed": 16,
+      "y_speed": 0,
+      "force": 212,
+      "facing": 3,
+      "moving": 1,
+      "state": 0,
+      "engine": 3,
+      "timer": 0,
+      "collision": 255,
+      "scroll": 1,
+      "destination": [
+        47,
+        0
+      ],
+      "slots": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "ids": [
+        0,
+        13,
+        13,
+        2,
+        0,
+        0
+      ],
+      "x16": 21568,
+      "actors": [
+        [
+          13,
+          1432,
+          136
+        ],
+        [
+          13,
+          1256,
+          82
+        ],
+        [
+          2,
+          1288,
+          184
+        ],
+        [
+          0,
+          1193,
+          184
+        ]
+      ],
+      "vine": false
+    },
+    "e552_tall_controls": [
+      {
+        "case": "lift7007-a24-near7067-a31-tall7108-a20",
+        "movie_sha256": "b0717fd626b40b5a11b640ef20f0fe825f5e1693b91f2a3ac23fcde584e65112",
+        "footage": {
+          "frame": 7158,
+          "x": 1333.3125,
+          "y": 128,
+          "camera": 1200,
+          "separation": 133,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 152,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "ids": [
+            0,
+            13,
+            13,
+            2,
+            0,
+            0
+          ],
+          "x16": 21333,
+          "actors": [
+            [
+              13,
+              1432,
+              136
+            ],
+            [
+              13,
+              1256,
+              78
+            ],
+            [
+              2,
+              1293,
+              184
+            ],
+            [
+              0,
+              1189,
+              184
+            ]
+          ],
+          "vine": false
+        }
+      },
+      {
+        "case": "lift7007-a24-near7067-a31-tall7109-a21",
+        "movie_sha256": "d432afa4d0ad4a08f1aa631abbb9f295936b9ba2bf9f39d9fb4d630943c98d90",
+        "footage": {
+          "frame": 7159,
+          "x": 1335.8125,
+          "y": 128,
+          "camera": 1202,
+          "separation": 133,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 124,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 2,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "ids": [
+            0,
+            13,
+            13,
+            2,
+            0,
+            0
+          ],
+          "x16": 21373,
+          "actors": [
+            [
+              13,
+              1432,
+              136
+            ],
+            [
+              13,
+              1256,
+              78
+            ],
+            [
+              2,
+              1292,
+              184
+            ],
+            [
+              0,
+              1189,
+              184
+            ]
+          ],
+          "vine": false
+        }
+      }
+    ]
+  },
+  "native": [
+    {
+      "parent": "lift7007-a24-near7067-a31-tall7108-a20",
+      "observations": {
+        "no_pace_cost": 336,
+        "fraction_spent": 176
+      },
+      "first_foot": {
+        "7158": 512
+      },
+      "distinct_starts": 14,
+      "receipt": {
+        "batch": "landing-1",
+        "trials": 512,
+        "advances": 10753,
+        "trace_sha256": "cddbf0886e6084348c651e0cc531d5076fd9b7504c103c428f65d0d4822f60e5"
+      }
+    },
+    {
+      "parent": "lift7007-a24-near7067-a31-tall7109-a21",
+      "observations": {
+        "no_pace_cost": 216,
+        "fraction_spent": 296
+      },
+      "first_foot": {
+        "7159": 512
+      },
+      "distinct_starts": 17,
+      "receipt": {
+        "batch": "landing-2",
+        "trials": 512,
+        "advances": 10754,
+        "trace_sha256": "39f5bc1bf9d80b16eab14fa9ba24aa3385094382544f6e626a3ca75ba9b10dc6"
+      }
+    }
+  ],
+  "e552_single_roots": 9,
+  "distinct_ground_roots": 31,
+  "exact": {
+    "checks": 10859,
+    "actual_entry_recipes": 0,
+    "minimal_granted_x16": null,
+    "nearest": null
+  },
+  "diagnostic": {
+    "checks": 96868,
+    "actual_entry_recipes": 0,
+    "minimal_granted_x16": 13,
+    "nearest": {
+      "root": [
+        7158,
+        21333,
+        [
+          40,
+          152,
+          40,
+          1,
+          1,
+          true,
+          0
+        ]
+      ],
+      "batch": 1,
+      "case": "p111"
+    }
+  },
+  "pinned": null
+}

@@ -46,3 +46,61 @@ different force values at the same actual 132-pixel source footing.
    and calibrated displayed axe establish the timing goal.
    Preserve both ports, commands and opposing directions.
    Keep bulk evidence under ignored local E558.
+
+### Match the brake on the earlier phase source
+
+The new brake qualifies from E551's original force 80. Its 7157
+position is one sixteenth east of E550's paired moving-lift route,
+which has force 140. Remove Right on the seven latest eligible
+E550 airborne updates to select force 80 while preserving A and
+B. Follow the exact new brake on both movies. Add one original-start
+FCEUX control through 7248 and compare each movement update, integer
+X before Down, saved scroll and destination. This tests whether the
+banked sixteenth changes the actual outcome at the same force.
+
+## Results
+
+The 63 changed histories and restored control take 11,317
+native updates. They produce all 64 horizontal force phases
+at the same original gap-132 pipe support on 7157. All 66
+sampled positions, heights, movement states and camera values
+agree with the original approach in every variant. The source
+Piranha stays absent.
+
+The exact brake comparison takes 1,040,282 checks. Eight
+forces from 64 through 92 in steps of four admit Down on 7167.
+The original force 80 qualifies without an airborne change.
+On 7158–7166, hold Left on 7159 and both Left and Right on 7162.
+Use neutral on the other seven updates, then Down on 7167.
+The [original-start movie](candidates/capped-force-7167.fm2) enters
+47/0 at X1348.9375, camera X1216 and zero saved scroll. The
+intended room becomes playable on **7242**, one update earlier
+than E551's retained brake. The fastest established 4-2 source
+route still enters on 7161. This experiment measures the local
+source and warp-room gain.
+
+The force-matched control removes Right on 7151–7157 of the
+older E550 approach. Both replays use the same brake and match
+all ten horizontal speed and force updates. Their positions
+differ by exactly **1/16 pixel** throughout the comparison.
+
+| Observation | Earlier E550 position | E551 position lead |
+| --- | ---: | ---: |
+| Source support on 7157 | X1332.25 | X1332.3125 |
+| Before Down on 7166 | X1347.9375 | X1348.0 |
+| Down on 7167 | X1348.875 | X1348.9375 |
+| Whole-pixel scroll on Down | +1 | 0 |
+| Destination on 7169 | 66/8 | 47/0 |
+
+The sixteenth moves the whole-pixel step to the update before
+Down. Both movies advance 15 sixteenths on Down. Only the
+faster approach remains in the same integer column, so the
+descent repeats zero scroll and stays on the intended route.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+set -o pipefail
+experiment=experiments/E558-four-two-gap132-source-force
+python3 -B "$experiment/phases.py" | diff -u "$experiment/evidence.json" -
+```
