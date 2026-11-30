@@ -70,3 +70,60 @@ both ports, commands and simultaneous directions. Check
 actual World 8 and playable 8-1 through 7940. A 7710
 latch needs 7912 playable 8-1 and the calibrated displayed
 axe. Keep bulk output ignored under E613.
+
+## Results
+
+The original-start controls match all 52 ordered
+movements from each right-pipe footing through the
+World 8 latch. The three roots have the same raw
+speed, cache, facing and running timer. Their force,
+running-speed byte, and vertical carry differ. The
+relevant loaded roof and pipe tiles also agree at both
+camera locks. `X_Physics` takes the same nonzero
+`RunningSpeed` branch for 39 and 40. The fresh A
+edges clear the previous vertical carry.
+
+| Measured foothold | Free-acceleration X on 7710 | Exact opening, favorable X on 7710 | Exact opening, favorable X on 7711 |
+| --- | ---: | ---: | ---: |
+| E610, X769 | 814.25 | 815.6875 | 813.1875 |
+| E579, X770 | 814.0625 | 815.5 | 813.0 |
+| E574, X770 | 814.6875 | 816.125 | 813.625 |
+
+The exact opening comparisons use 1,672,980 movement
+effects. They allow the full horizontal effect set
+through 7670 before granting two raw speed units per
+update to the running cap. E610 reaches the ordinary
+ceiling in both checkpoints. An allowed first side
+correction after 7670 gives a weaker lower bound of
+X816.6875 on 7710 or X814.1875 on 7711. The ordinary
+7711 bound is still 4/16 pixel east of the mouth.
+
+The ordered comparison finishes 3,861,898 movements
+with a peak of 125,630 states. The [retuned return](candidates/x769-return-retune.fm2)
+starts its second hop with B+A on 7685 at the same
+raw −40 pace and drops the inherited A on 7690. It
+lands on the left pipe on **7705 at X828.1875/Y128**,
+five updates before E610. Mario stays grounded and
+at the same horizontal pace through the mouth. The
+7711 Down comparison reaches X813.25, 5/16 pixel
+east of the threshold, and still enters on 7712.
+The native batch uses 7,868 advances. Original-start
+FCEUX verifies the retuned World 8 entry on **7712**
+and playable 8-1 on **7933**, matching all 53 selected
+native RAM samples.
+
+The adjacent 7628 dry departure uses 18,527,445
+represented ground moves and 4,030,832 ordered air
+moves. Its 12 modeled support states tie E538 at X948.6875 on
+7656 at raw −24. Favorable continuation reaches only
+X817.1875 on 7710 and X814.6875 on 7711. It earns no
+new replay. Neither the earlier left-pipe footing nor
+the earlier right-pipe support advances the frame rule.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+set -o pipefail
+experiment=experiments/E613-four-two-x769-pipe-return
+python3 -B "$experiment/return_x769.py" --play | diff -u "$experiment/evidence.json" -
+```

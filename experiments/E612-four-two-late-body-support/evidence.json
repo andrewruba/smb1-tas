@@ -1,0 +1,592 @@
+{
+  "control": {
+    "E609_trace": "f8131b5ee71696f2fe089328d9a14e8bd71949c4eaed00ad9b0d42f5c99756d7",
+    "E606_trace": "c56a1319faf84c2ebba27fb90ed151ab91106b592b988d842e122889339a9f01",
+    "tiles": [
+      [
+        0,
+        16,
+        17
+      ],
+      [
+        0,
+        20,
+        21
+      ]
+    ],
+    "points": [
+      {
+        "frame": 7147,
+        "x": 1309.875,
+        "y": 100,
+        "camera": 1192,
+        "separation": 117,
+        "speed": 40,
+        "y_speed": 4,
+        "force": 96,
+        "facing": 2,
+        "moving": 1,
+        "state": 2,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "cache": 40,
+        "flags": 65,
+        "y_fraction": 112
+      },
+      {
+        "frame": 7155,
+        "x": 1329.875,
+        "y": 134,
+        "camera": 1212,
+        "separation": 117,
+        "speed": 40,
+        "y_speed": 4,
+        "force": 160,
+        "facing": 2,
+        "moving": 1,
+        "state": 2,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "cache": 40,
+        "flags": 65,
+        "y_fraction": 112
+      },
+      {
+        "frame": 7156,
+        "x": 1331.375,
+        "y": 138,
+        "camera": 1215,
+        "separation": 116,
+        "speed": 0,
+        "y_speed": 4,
+        "force": 104,
+        "facing": 2,
+        "moving": 1,
+        "state": 2,
+        "engine": 8,
+        "timer": 16,
+        "collision": 254,
+        "scroll": 3,
+        "destination": [
+          47,
+          0
+        ],
+        "cache": 40,
+        "flags": 65,
+        "y_fraction": 0
+      },
+      {
+        "frame": 7157,
+        "x": 1330.375,
+        "y": 142,
+        "camera": 1215,
+        "separation": 115,
+        "speed": 0,
+        "y_speed": 4,
+        "force": 104,
+        "facing": 2,
+        "moving": 1,
+        "state": 2,
+        "engine": 8,
+        "timer": 16,
+        "collision": 254,
+        "scroll": 0,
+        "destination": [
+          47,
+          0
+        ],
+        "cache": 0,
+        "flags": 65,
+        "y_fraction": 112
+      },
+      {
+        "frame": 7158,
+        "x": 1330.375,
+        "y": 147,
+        "camera": 1215,
+        "separation": 115,
+        "speed": 0,
+        "y_speed": 4,
+        "force": 104,
+        "facing": 2,
+        "moving": 1,
+        "state": 2,
+        "engine": 8,
+        "timer": 15,
+        "collision": 255,
+        "scroll": 0,
+        "destination": [
+          47,
+          0
+        ],
+        "cache": 0,
+        "flags": 65,
+        "y_fraction": 0
+      },
+      {
+        "frame": 7160,
+        "x": 1330.5625,
+        "y": 155,
+        "camera": 1215,
+        "separation": 115,
+        "speed": 2,
+        "y_speed": 4,
+        "force": 200,
+        "facing": 2,
+        "moving": 1,
+        "state": 2,
+        "engine": 8,
+        "timer": 13,
+        "collision": 255,
+        "scroll": 0,
+        "destination": [
+          47,
+          0
+        ],
+        "cache": 2,
+        "flags": 65,
+        "y_fraction": 0
+      }
+    ]
+  },
+  "trials": {
+    "response": {
+      "receipt": {
+        "batch": "signed-side-response",
+        "trials": 64,
+        "advances": 7420,
+        "trace_sha256": "07670cbe7ea578ebf22dd70bbdaeb6220e1221e9e9f764176d7dfb4cb349dc12"
+      },
+      "counts": {
+        "body": [],
+        "side": [
+          [
+            7157,
+            32
+          ],
+          [
+            7160,
+            8
+          ]
+        ],
+        "mouth": [],
+        "best_7160_gain_ticks": 7,
+        "max_7158_cap_plus_ejection_ceiling": 1338.1875,
+        "safe_7160": 64
+      }
+    },
+    "delay": {
+      "receipt": {
+        "batch": "delay-to-lower-row",
+        "trials": 48,
+        "advances": 7797,
+        "trace_sha256": "6bce377a44aa09f5cb100d0818978cc9e51ba302270870d06b04bbb14e23f38a"
+      },
+      "counts": {
+        "body": [
+          [
+            7158,
+            11
+          ]
+        ],
+        "side": [
+          [
+            7156,
+            14
+          ],
+          [
+            7157,
+            22
+          ],
+          [
+            7158,
+            10
+          ],
+          [
+            7159,
+            2
+          ]
+        ],
+        "mouth": [],
+        "best_7160_gain_ticks": 6,
+        "max_7158_cap_plus_ejection_ceiling": 1339.3125,
+        "safe_7160": 48
+      }
+    },
+    "jump": {
+      "receipt": {
+        "batch": "fresh-body-jump",
+        "trials": 8,
+        "advances": 7277,
+        "trace_sha256": "96e51de60e47557a80909d87ecc609576bbb504f27b09689d7718a8ece2f2df9"
+      },
+      "counts": {
+        "body": [
+          [
+            7158,
+            8
+          ]
+        ],
+        "side": [
+          [
+            7158,
+            8
+          ]
+        ],
+        "mouth": [],
+        "best_7160_gain_ticks": 25,
+        "max_7158_cap_plus_ejection_ceiling": 1339.3125,
+        "safe_7160": 8
+      }
+    }
+  },
+  "leading_response": {
+    "case": "p_L_-___",
+    "body": null,
+    "body_at": null,
+    "mouth": null,
+    "side": null,
+    "deadline": {
+      "frame": 7160,
+      "x": 1331.0,
+      "y": 155,
+      "camera": 1215,
+      "separation": 116,
+      "speed": -1,
+      "y_speed": 4,
+      "force": 208,
+      "facing": 2,
+      "moving": 2,
+      "state": 2,
+      "engine": 8,
+      "timer": 12,
+      "collision": 254,
+      "scroll": 0,
+      "destination": [
+        47,
+        0
+      ],
+      "cache": 1,
+      "flags": 65,
+      "y_fraction": 0
+    },
+    "safe_end": true,
+    "safe_7158": true,
+    "after_first": {
+      "frame": 7157,
+      "x": 1331.25,
+      "y": 142,
+      "camera": 1215,
+      "separation": 116,
+      "speed": -2,
+      "y_speed": 4,
+      "force": 160,
+      "facing": 2,
+      "moving": 2,
+      "state": 2,
+      "engine": 8,
+      "timer": 15,
+      "collision": 254,
+      "scroll": 0,
+      "destination": [
+        47,
+        0
+      ],
+      "cache": 2,
+      "flags": 2,
+      "y_fraction": 112
+    },
+    "candidate_foot": {
+      "frame": 7158,
+      "x": 1331.125,
+      "y": 147,
+      "camera": 1215,
+      "separation": 116,
+      "speed": -2,
+      "y_speed": 4,
+      "force": 160,
+      "facing": 2,
+      "moving": 2,
+      "state": 2,
+      "engine": 8,
+      "timer": 14,
+      "collision": 254,
+      "scroll": 0,
+      "destination": [
+        47,
+        0
+      ],
+      "cache": 2,
+      "flags": 0,
+      "y_fraction": 0
+    },
+    "safe_gain": 7,
+    "crude_ceiling_from_7158": 1338.125
+  },
+  "pinned": {
+    "case": "left-7148-7153-a-_LB",
+    "movie": "candidates/late-body-preparation.fm2",
+    "matched": 14,
+    "points": [
+      {
+        "frame": 7153,
+        "x": 1322.5,
+        "y": 125,
+        "camera": 1205,
+        "separation": 117,
+        "speed": 29,
+        "y_speed": 4,
+        "force": 176,
+        "facing": 2,
+        "moving": 1,
+        "state": 2,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "cache": 29,
+        "flags": 66,
+        "y_fraction": 112
+      },
+      {
+        "frame": 7154,
+        "x": 1324.4375,
+        "y": 130,
+        "camera": 1207,
+        "separation": 117,
+        "speed": 31,
+        "y_speed": 4,
+        "force": 120,
+        "facing": 2,
+        "moving": 1,
+        "state": 2,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "cache": 31,
+        "flags": 65,
+        "y_fraction": 0
+      },
+      {
+        "frame": 7155,
+        "x": 1326.5,
+        "y": 134,
+        "camera": 1209,
+        "separation": 117,
+        "speed": 33,
+        "y_speed": 4,
+        "force": 64,
+        "facing": 2,
+        "moving": 1,
+        "state": 2,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "cache": 33,
+        "flags": 65,
+        "y_fraction": 112
+      },
+      {
+        "frame": 7156,
+        "x": 1328.6875,
+        "y": 138,
+        "camera": 1211,
+        "separation": 117,
+        "speed": 35,
+        "y_speed": 4,
+        "force": 8,
+        "facing": 2,
+        "moving": 1,
+        "state": 2,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "cache": 35,
+        "flags": 65,
+        "y_fraction": 0
+      },
+      {
+        "frame": 7157,
+        "x": 1330.9375,
+        "y": 142,
+        "camera": 1213,
+        "separation": 117,
+        "speed": 36,
+        "y_speed": 4,
+        "force": 208,
+        "facing": 2,
+        "moving": 1,
+        "state": 2,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "cache": 36,
+        "flags": 65,
+        "y_fraction": 112
+      },
+      {
+        "frame": 7158,
+        "x": 1332.3125,
+        "y": 144,
+        "camera": 1216,
+        "separation": 116,
+        "speed": 0,
+        "y_speed": 0,
+        "force": 152,
+        "facing": 2,
+        "moving": 1,
+        "state": 0,
+        "engine": 8,
+        "timer": 16,
+        "collision": 254,
+        "scroll": 3,
+        "destination": [
+          47,
+          0
+        ],
+        "cache": 38,
+        "flags": 65,
+        "y_fraction": 0
+      },
+      {
+        "frame": 7159,
+        "x": 1332.1875,
+        "y": 139,
+        "camera": 1216,
+        "separation": 116,
+        "speed": -2,
+        "y_speed": -5,
+        "force": 208,
+        "facing": 2,
+        "moving": 2,
+        "state": 1,
+        "engine": 8,
+        "timer": 15,
+        "collision": 254,
+        "scroll": 0,
+        "destination": [
+          47,
+          0
+        ],
+        "cache": 2,
+        "flags": 194,
+        "y_fraction": 40
+      },
+      {
+        "frame": 7160,
+        "x": 1332.125,
+        "y": 134,
+        "camera": 1216,
+        "separation": 116,
+        "speed": -1,
+        "y_speed": -5,
+        "force": 104,
+        "facing": 2,
+        "moving": 2,
+        "state": 1,
+        "engine": 8,
+        "timer": 14,
+        "collision": 255,
+        "scroll": 0,
+        "destination": [
+          47,
+          0
+        ],
+        "cache": 1,
+        "flags": 65,
+        "y_fraction": 184
+      }
+    ],
+    "archive": "fceux-late-body-preparation-offscreen",
+    "movie_sha256": "e782820185814fb584d108c937d7fd0814824ff01efea653a130ca55b3b5d536",
+    "trace_sha256": "08e28e688f64c69d10592c6ec8838c978bddee5d944978e25220b24a5833455d"
+  },
+  "best_body": {
+    "case": "left-7148-7153-a-_LB",
+    "origin": "left-7148-7153",
+    "foot": {
+      "frame": 7158,
+      "x": 1332.3125,
+      "y": 144,
+      "camera": 1216,
+      "separation": 116,
+      "speed": 0,
+      "y_speed": 0,
+      "force": 152,
+      "facing": 2,
+      "moving": 1,
+      "state": 0,
+      "engine": 8,
+      "timer": 16,
+      "collision": 254,
+      "scroll": 3,
+      "destination": [
+        47,
+        0
+      ],
+      "cache": 38,
+      "flags": 65,
+      "y_fraction": 0
+    },
+    "launch": {
+      "frame": 7159,
+      "x": 1332.1875,
+      "y": 139,
+      "camera": 1216,
+      "separation": 116,
+      "speed": -2,
+      "y_speed": -5,
+      "force": 208,
+      "facing": 2,
+      "moving": 2,
+      "state": 1,
+      "engine": 8,
+      "timer": 15,
+      "collision": 254,
+      "scroll": 0,
+      "destination": [
+        47,
+        0
+      ],
+      "cache": 2,
+      "flags": 194,
+      "y_fraction": 40
+    }
+  }
+}

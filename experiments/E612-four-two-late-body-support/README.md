@@ -58,3 +58,47 @@ avoid the second ejection. Score both at the 7160 gate.
 Preserve both controller ports, commands and both
 simultaneous direction pairs. Keep full emulator
 traces under ignored `local/experiments/E612/`.
+
+## Results
+
+All 64 signed responses to E609's existing side stop
+keep 47/0 through 7160. Left alone on 7157 and neutral
+on 7158 prevent the next west ejection. Mario keeps
+camera X1215 and reaches **X1331 on 7160**, a gain of
+**7/16 pixel** over E609. He is falling at Y155 and
+still moving slightly west.
+
+Eleven of the 48 earlier brakes give actual Y144
+support on 7158. The [retained movie](candidates/late-body-preparation.fm2)
+uses Left+B on **7148–7153**, Right+B until the body
+foot, and Left+B+A on **7159**. It reaches the lower
+foot at X1332.3125 and raw/cache 0/38, with camera X1216
+and a fresh 16-update scroll hold. All eight new A
+histories launch from the measured support. The
+retained leftward A avoids the next west ejection.
+
+| Frame | E609 X/Y | E612 X/Y | E612 raw / camera |
+| --- | ---: | ---: | ---: |
+| 7156 | 1331.375 / 138 | 1328.6875 / 138 | 35 / 1211 |
+| 7157 | 1330.375 / 142 | 1330.9375 / 142 | 36 / 1213 |
+| 7158 body foot | 1330.375 / 147 | 1332.3125 / 144 | 0 / 1216 |
+| 7159 fresh A | 1330.4375 / 151 | 1332.1875 / 139 | -2 / 1216 |
+| 7160 | 1330.5625 / 155 | 1332.125 / 134 | -1 / 1216 |
+
+Original-start FCEUX matches all 14 native samples
+on the selected route. It improves deadline
+X by **25/16 pixel** and has 47/0 at X1216.
+Granting cap speed and one favorable side correction
+on each of the two remaining updates from 7158 gives
+a maximum of **X1339.3125** among the measured paths.
+The entrance starts at X1348, so none of these roots
+reaches the 7160 source mouth or saves the rule.
+
+[Compact evidence](evidence.json) · [Comparison rows](results.csv)
+
+```sh
+set -o pipefail
+experiment=experiments/E612-four-two-late-body-support
+python3 -B "$experiment/body.py" --play | diff -u "$experiment/evidence.json" -
+python3 -B "$experiment/body.py" --csv | diff -u "$experiment/results.csv" -
+```

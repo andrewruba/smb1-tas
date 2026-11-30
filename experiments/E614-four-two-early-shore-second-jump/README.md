@@ -11,3 +11,29 @@ Stock small-player feet are X+3 and X+12. The near Y128 pipe begins at X1152, so
 3. Pin one real useful gain from original-start FCEUX. If there is a qualifying brake or an actual new Down opportunity, inspect the real entry and its 47/0 destination through the intended room. Require World 8 by 7710, playable 8-1 by 7912 and calibrated displayed axe to score a frame-rule advance.
 
 Preserve movie commands, port two and simultaneous direction masks. Keep bulk output under ignored `local/experiments/E614/`.
+
+## Results
+
+The 51 controller tapes use 31,836 native updates. The unmodified shore matches E608 through 7070. Of the six short hops, only A1 on 7043 renews its dry foot in time for the bounded second launch. Its A9 on 7064 starts from real support and misses the near-pipe top. Four long-jump tapes reach the near-pipe top. A17 on 7045 reaches the earliest one at X1143 on 7075, one update after E596's near support.
+
+From the 7075 near foot, both A28 on 7076 and A26 on 7077 reach the genuine Y64 tall foot on 7113 with raw 40 and gap 133. A left-facing A8 continuation reaches the same X1333 running cap as E602 on the source floor, with force 0 in place of 168. The X1352 source Piranha still occupies slot 4.
+
+| Checkpoint | Frame | X / Y | Raw | Camera |
+| --- | ---: | ---: | ---: | ---: |
+| E608 shore | 7042 | 1060.5 / 176 | 40 | 927 |
+| A17 near foot | 7075 | 1143 / 128 | 40 | 1010 |
+| A28 tall foot | 7113 | 1238 / 64 | 40 | 1105 |
+| Left-facing source foot | 7151 | 1333 / 128 | 40 | 1200 |
+| Piranha collision | 7155 | 1343 / 128 | 0 | 1210 |
+| Source deadline | 7160 | 1343 / 128 | 0 | 1210 |
+
+On 7155 all six source continuations touch the X1352 plant while it is at Y136 with its 25-update timer. The tested left-facing movie's player right edge is 146 and the plant's left edge is 145 in camera-relative coordinates. The collision changes the engine from normal play to death. Every tape remains at X1343 on 7160, five pixels short of the mouth. Their constant-cap X would otherwise be X1353 on 7159 and X1355.5 on 7160. The measured source approach carries a different force into the same footing. The plant stops it before an eligible dry brake, and the E602 18/16-pixel benchmark still governs the comparable plant-free root. No candidate qualified for original-start FCEUX or frame-rule timing.
+
+```sh
+set -o pipefail
+experiment=experiments/E614-four-two-early-shore-second-jump
+python3 -B "$experiment/second_shore.py" | diff -u "$experiment/evidence.json" -
+python3 -B "$experiment/second_shore.py" --csv | diff -u "$experiment/results.csv" -
+```
+
+[Trace receipts and decisive poses](evidence.json) · [Trial results](results.csv)

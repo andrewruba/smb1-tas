@@ -44,3 +44,61 @@ feet, signed fall speed and saved integer scroll.
 
 Preserve both controllers, opposing directions and commands.
 Keep exhaustive data under ignored `local/experiments/E615/`.
+
+### Match the entire plant-free finishing input
+
+Run one additional native movie with E602's actual controller
+1 rows from 7114 through 7161 on the no-vine route. Preserve
+earlier rows, port two and commands. Compare normal movement
+and ordered boxes to E602 from the same cap checkpoint through
+the first difference near the plant. Allow at most 7,300 native
+advances through 7166. Pin this matched approach if it isolates
+the plant while retaining the earlier physical setup.
+
+## Results
+
+The 61 native descents took 10,452 advances. Thirty-six
+jumps hit the tall-pipe plant on 7117. Thirteen approaches
+landed on the Y128 source pipe on 7151 and hit its plant on
+7155, including the copied brake. All twelve surviving
+approaches passed below the source top and reached no entry.
+
+The [matched-input replay](candidates/matched-source-plant.fm2)
+copies the E602 finishing input from the 7113 tall footing.
+Its movement matches E602 on every update from 7113 to 7154.
+FCEUX verifies all 54 selected native RAM samples from
+power-on. On 7155 both movies reach X1342.625/Y128 at
+camera X1209. The active plant's left edge meets Mario's
+right edge at camera-relative X146 and the engine switches
+to death. E602 keeps raw speed 40 and enters the pipe on
+7161 with zero saved scroll and destination 47/0.
+
+All twelve live descents show the source plant stationary
+with world box (1355, 150)–(1365, 156) through the deadline.
+The last eligible enemy check before either latch is on
+7159. With ordinary gap-133 movement, the feet must reach
+the mouth column before Down to allow zero saved scroll.
+The fall calculation allows up to 6 pixels in one update
+and 10 pixels in two. It includes fractional carry and
+all three ordinary gravity inputs.
+
+| Proposed latch | Possible integer X on 7159 | Possible Y on 7159 | Player boxes | Plant-clear boxes |
+| --- | ---: | ---: | ---: | ---: |
+| 7160 | 1348–1349 | 122–132 | 22 | 0 |
+| 7161 | 1345–1349 | 118–132 | 75 | 0 |
+
+All boxes overlap at the preceding check under these
+conditions. This limits a last-update Down press with the
+observed active plant, ordinary descent and the gap-133
+camera. Earlier changes to the plant or a different
+movement state are outside the bound. The experiment
+found no earlier source entry or frame-rule gain.
+
+[Compact evidence](evidence.json) · [Native results](results.csv)
+
+```sh
+set -o pipefail
+experiment=experiments/E615-four-two-live-source-plant-window
+python3 -B "$experiment/plant_window.py" --play | diff -u "$experiment/evidence.json" -
+python3 -B "$experiment/plant_window.py" --csv | diff -u "$experiment/results.csv" -
+```
