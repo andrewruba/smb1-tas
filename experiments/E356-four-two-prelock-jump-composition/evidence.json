@@ -1,0 +1,187 @@
+{
+  "controls": {
+    "E350": {
+      "parent": {
+        "parent_movie_sha256": "2410d4d8c12f2730db20185fd8515c009a3a54cf50688eaa1eb595ee221c5668",
+        "parent_trace_sha256": "def79bd2360e3f03c8af84ffdbe19600819af1035c67159ad5059e8915f312e1",
+        "terrain_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477"
+      },
+      "fresh_controls": {
+        "falling-lip": {
+          "trace_sha256": "87b7aa6f47256480d3ceee5b773122d8427397e5193046621452fea1b3f8c2b9",
+          "matched_updates": 70,
+          "launch": 7597,
+          "hold": 7,
+          "gate_frame": 7626,
+          "gate_x": 957.0,
+          "gate_y": 32,
+          "gate_airborne": true
+        },
+        "support": {
+          "trace_sha256": "52fa5385d5d4e806f748d95d55cdcdc37182f5546196688ead9e40dff4f54a4e",
+          "matched_updates": 70,
+          "launch": 7599,
+          "hold": 5,
+          "gate_frame": 7625,
+          "gate_x": 954.375,
+          "gate_y": 32,
+          "gate_airborne": false
+        }
+      },
+      "wall_projection": 814.25,
+      "first_gate": 7626,
+      "last_gate": 7652,
+      "pre_gate_x_floor": 849.5625,
+      "additional_holds_after_deadline": {
+        "96/33": 7653,
+        "96/34": 7653,
+        "96/35": 7654
+      }
+    },
+    "unchanged_trace_sha256": "def79bd2360e3f03c8af84ffdbe19600819af1035c67159ad5059e8915f312e1",
+    "changed_trace_sha256": "9306649499d4797aca0ac8f062bfce1be88bd1ab3d4811b39ed40810fdcefe80",
+    "prelock_updates_matched": 152,
+    "E197_support_x": 951.5
+  },
+  "direct_sha256": "1da48dc4705c4da36f9757c2ddb1a9a4b3dba19aba9ee751e398c75a0f11338e",
+  "direct": {
+    "E197": {
+      "relaxed": {
+        "schedules": 99,
+        "profiles": 26,
+        "advances": 1154752,
+        "qualifying_cohorts": 97,
+        "interrupted": false
+      },
+      "exact": {
+        "advances": 16151270,
+        "peak_by_stage": {
+          "ground": 37435,
+          "launch": 2507,
+          "ascent": 7790,
+          "descent": 7045
+        },
+        "advances_by_stage": {
+          "ground": 368545,
+          "launch": 133125,
+          "ascent": 6554604,
+          "descent": 9094996
+        },
+        "complete": 97,
+        "interrupted": null,
+        "launch_dates": [
+          7585,
+          7586,
+          7587,
+          7588,
+          7589,
+          7590,
+          7591,
+          7592,
+          7593,
+          7594,
+          7595,
+          7596
+        ],
+        "admitted_cohorts": 68,
+        "exact_gates": 95637,
+        "supports": 0,
+        "bypasses": 0,
+        "qualifying_cohorts": 0
+      }
+    },
+    "E310": {
+      "relaxed": {
+        "schedules": 99,
+        "profiles": 26,
+        "advances": 1154472,
+        "qualifying_cohorts": 91,
+        "interrupted": false
+      },
+      "control": {
+        "trace_sha256": "a2aa5108840511bbe0c961871bc0f1bf8f959111a44501a74c197366d17967e7",
+        "movie_sha256": "cd280dba13e0b5bed691d0ccfe343b17541176335d73831428b839831ae06ed4",
+        "checks": 54
+      },
+      "earliest_relaxed_launch": 7569,
+      "exact": {
+        "advances": 33710024,
+        "peak_by_stage": {
+          "ground": 110203,
+          "launch": 3045,
+          "ascent": 7978,
+          "descent": 6939
+        },
+        "advances_by_stage": {
+          "ground": 10883818,
+          "launch": 970170,
+          "ascent": 11687244,
+          "descent": 10168792
+        },
+        "complete": 91,
+        "interrupted": null,
+        "launch_dates": [
+          7572,
+          7573,
+          7574,
+          7575,
+          7576,
+          7577,
+          7578,
+          7579,
+          7580,
+          7581,
+          7582,
+          7583,
+          7584
+        ],
+        "admitted_cohorts": 71,
+        "exact_gates": 107197,
+        "supports": 0,
+        "bypasses": 0,
+        "qualifying_cohorts": 0
+      }
+    }
+  },
+  "reland_sha256": "456c4641db03ca923c9a171a87efc295eaafcc8bfba342648d3aff5c6470a661",
+  "E197_reland": {
+    "advance_count": 24514443,
+    "peak_by_stage": {
+      "air": 12919,
+      "reland": 12792,
+      "pre_launch": 21916,
+      "post_land": 151031
+    },
+    "advances_by_stage": {
+      "air": 8853222,
+      "pre_launch": 143804,
+      "post_land": 15517417
+    },
+    "launch_dates": [
+      7585,
+      7586,
+      7587,
+      7588,
+      7589,
+      7590,
+      7591,
+      7592,
+      7593,
+      7594,
+      7595,
+      7596
+    ],
+    "interrupted": null,
+    "matched": 0,
+    "gate_counts": {
+      "0/7630": 56,
+      "248/7630": 416,
+      "248/7631": 528
+    },
+    "reland_states": {
+      "0": 182082,
+      "248": 174250
+    },
+    "pre_reversal_x_ceiling": 956.5625
+  }
+}

@@ -58,3 +58,48 @@ combine an early descent with a faster westward turn.
    confirm the destination and playable split, and replay the full run
    in pinned FCEUX through the calibrated displayed axe. Keep raw
    search and emulator evidence under ignored `local/experiments/E356/`.
+
+## Result
+
+The movement model matches all 152 updates across the unchanged E122
+and changed E197 traces from 7584 through 7660. The original-start
+controls confirm the camera at X740 before activation and X770 with
+warp control 6 on 7596. The changed control reaches the right pipe
+at X951.5/Y128 on 7656, with raw speed −14.
+
+The direct comparison covers all 99 dry A hold schedules. E197's
+frame-7584 state admits 97 relaxed cohorts, and the earlier E310
+state admits another 91 for launches before the E197 window. The
+first surviving E310 relaxed launch is 7572. Exact steering through
+first pipe height produces zero supports or bypasses compatible
+with the favorable 7710 return.
+
+| Starting state | Launch dates with relaxed qualifiers | Exact cohorts completed | Exact movement checks | Largest layer |
+| --- | --- | ---: | ---: | ---: |
+| E197, frame 7584 | 7585–7596 | 97 | 16,151,270 | 37,435 |
+| E310, frame 7546 | 7572–7584 | 91 | 33,710,024 | 110,203 |
+
+The E197 reland arm completes all 12 launch dates in 24,514,443
+movement checks. It records 356,332 distinct reland states grouped by
+frame and fall profile. None reaches any of the 1,000 exact E345
+release gates with a favorable return. The maximum X before a
+westward reversal by 7631 is X956.5625 even when all grounded
+speed changes are granted in air. This keeps the first reland
+west of the lip within the relevant release window.
+
+No new movie qualified for a timing replay. The direct result covers
+both fixed starting positions. The reland result covers the E197
+window starting on 7584. Earlier relands from E310 and a purely
+grounded prelock approach remain open.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+mkdir -p local/experiments/E356
+for stage in direct reland; do
+  python3 -B experiments/E356-four-two-prelock-jump-composition/prelock.py "$stage" \
+    > "local/experiments/E356/$stage.json"
+done
+python3 -B experiments/E356-four-two-prelock-jump-composition/prelock.py report \
+  | diff -u experiments/E356-four-two-prelock-jump-composition/evidence.json -
+```
