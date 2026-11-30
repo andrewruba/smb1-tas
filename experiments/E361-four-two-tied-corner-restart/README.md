@@ -53,3 +53,31 @@ axe in pinned FCEUX from the original start.
    pinned FCEUX. If a path meets the pace gate, retain it for a bounded
    source continuation and real original-start World 8 timing. Keep
    generated traces and unselected movies under `local/experiments/E361/`.
+
+## Result
+
+The two arms complete **14,541,484** modeled movement checks. They
+reproduce all **22** E359 contacts and **14** E314 contacts at
+X473.6875/Y118 and camera X361 on 6789, including the complete input
+prefix for each state. All 14 E314 states appear in the E359 set.
+
+The eight additional states have forces 56–84 in steps of four.
+Each matches a prior state in every field except `RunningSpeed`
+at `$0703`, which holds 39 in the additional state and 40 in the
+prior state. Their actual raw and cached speeds are both 38 before
+the forced stop. The only source read of `RunningSpeed` branches
+on zero versus nonzero. Both stored values take the same friction
+branch. The forced stop therefore leaves the same 14 movement
+states for the recovery, and both inherited input histories lead
+to the same 14 Y128 floor states as the earlier contacts.
+
+The correction and seven following updates match both pinned E311
+and E318 traces. The exact comparison found no new restart state
+to carry to 6843. No native histories or timing replays qualified.
+
+[Exact states and input prefixes](evidence.json) · [Result row](results.csv)
+
+```sh
+python3 -B experiments/E361-four-two-tied-corner-restart/ties.py \
+  | diff -u experiments/E361-four-two-tied-corner-restart/evidence.json -
+```
