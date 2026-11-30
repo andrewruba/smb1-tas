@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Bound a first inward west-bank correction after the upper 4-2 rebound."""
 
+import argparse
 from collections import Counter, defaultdict
 from functools import cache
 import json
@@ -111,7 +112,7 @@ def ground_starts(start):
     return by_date
 
 
-def compare(start, tiles):
+def compare(start, tiles, skip=0, deadline=LAST, limit_moves=ADVANCES):
     ground = ground_starts(start)
     projected, counts, candidates = refine.Projection(), Counter(), {}
     first_gap = west.segment(west.GAP_START, west.GAP_END)
@@ -126,11 +127,11 @@ def compare(start, tiles):
 
     def screen_profile(date, speed_label, arc, holds, initial):
         shallow = next((f for f, point in enumerate(arc, date) if point[1] >= 0 and 112 <= point[0] <= 116), None)
-        if shallow is None or shallow >= LAST:
+        if shallow is None or shallow >= deadline:
             return None
         active = initial
         for frame, (y, speed, _, _) in enumerate(arc, date):
-            if not active or frame > LAST or y >= 136:
+            if not active or frame > deadline or y >= 136:
                 break
             if frame <= shallow:
                 cutoff = max(west.WEST, west.GAP_START - MAX_RAW * (shallow - frame))
@@ -141,10 +142,12 @@ def compare(start, tiles):
             for previous, bits in active.items():
                 choices = air(previous)
                 work = bits.bit_count() * len(choices)
-                if counts["advances"] + work > ADVANCES:
+                if counts["advances"] + work > limit_moves:
                     return dict(frame=frame, reason="movement limit")
                 counts["advances"] += work
                 for raw in choices:
+                    if raw > 2 * (deadline - frame) and deadline != LAST:
+                        continue
                     incoming[raw] |= west.shift(bits, raw) & possible
             if speed < 0 or y < 112:
                 active = {raw: bits for raw, bits in incoming.items() if bits}
@@ -172,6 +175,7 @@ def compare(start, tiles):
                 return dict(frame=frame, reason="layer limit")
         return None
 
+    ordinal = 0
     limit = None
     for name, initial, rise, fall, low, high in CLASSES:
         arcs = defaultdict(list)
@@ -183,6 +187,9 @@ def compare(start, tiles):
         for date, starting in ground.items():
             seeds = {raw: bits for raw, bits in starting.items() if low <= abs(raw) <= high}
             for path, holds in arcs.items():
+                ordinal += 1
+                if ordinal <= skip:
+                    continue
                 limit = screen_profile(date, name, path, holds, seeds)
                 if limit:
                     limit.update(launch=date, speed_class=name, holds=holds)
@@ -204,6 +211,31 @@ def compare(start, tiles):
                 projection=dict(states=projected.states, reset_checks=projected.reset_checks))
 
 
-if __name__ == "__main__":
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("stage", nargs="?", choices=("initial", "remainder"), default="initial")
+    stage = parser.parse_args().stage
     start, tiles, verification = controls()
-    print(json.dumps(dict(controls=verification, result=compare(start, tiles)), indent=2))
+    result = {"controls": verification}
+    if stage == "initial":
+        result["result"] = compare(start, tiles)
+    else:
+        first = Path(__file__).with_name("evidence-first.json")
+        previous = json.loads(first.read_text())
+        assert verification == previous["controls"]
+        counted = previous["result"]["dated_profiles"]
+        assert counted == 245 and previous["result"]["limit"]["holds"] == [3]
+        projected = refine.Projection()
+        generous = {}
+        for frame in range(6782, LAST + 1):
+            extra = projected.reset(shelf.CHECK - frame, west.MAX_GAP)
+            generous[frame] = (462 * PIXEL + 15 + extra) / PIXEL if extra != refine.NONE else None
+        deadline = max(frame for frame, x in generous.items() if x is not None and x >= shelf.TARGET / PIXEL)
+        result.update(initial_sha256=carry.digest(first), initial_profiles=counted,
+                      relaxed_dates=generous, latest_viable_contact=deadline,
+                      result=compare(start, tiles, skip=counted, deadline=deadline, limit_moves=20_000_000))
+    print(json.dumps(result, indent=2))
+
+
+if __name__ == "__main__":
+    main()

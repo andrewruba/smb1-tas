@@ -78,3 +78,30 @@ with raw speed too high to reach that sign by the last viable date.
 Keep the original vertical and camera assumptions. Allow another
 20 million represented moves and the original layer limit. No new
 controller histories are needed unless the projected gate passes.
+
+## Result
+
+The vertical model matches **41** updates in the E378 and E379
+power-on controls, including both ceiling bumps and their falling
+fractions. The strongest starting X and camera gap can still
+project to X564.3125 if the correction occurs on **6789**. On 6790
+the same generous pair reaches only X561.8125. The necessary
+latest first inward correction is therefore 6789.
+
+The first pass completes 245 dated profiles in 14,999,777 movement
+checks before stopping. The signed-speed follow-up completes the
+remaining 78 in **3,158,314** checks with no limit reached. Across
+all **323** profiles, no first X448 inward correction is admitted
+by the applicable deadline. No controller trial qualifies. The
+result covers an uninterrupted direct ceiling rebound from the
+pinned upper shelf. It leaves new jumps after a bank reland and
+routes already holding the camera outside scope.
+
+[Initial evidence](evidence-first.json) · [Final evidence](evidence.json)
+
+```sh
+python3 -B experiments/E390-four-two-rebound-west-gap-contact/rebound_return.py initial \
+  | diff -u experiments/E390-four-two-rebound-west-gap-contact/evidence-first.json -
+python3 -B experiments/E390-four-two-rebound-west-gap-contact/rebound_return.py remainder \
+  | diff -u experiments/E390-four-two-rebound-west-gap-contact/evidence.json -
+```
