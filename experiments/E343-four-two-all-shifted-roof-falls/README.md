@@ -40,3 +40,23 @@ FCEUX checks correct destination and playable split, and any actual
 earlier split earns a calibrated full-run replay. No modeled projection
 is scored as a split. Keep trial dumps under ignored
 `local/experiments/E343/`.
+
+## Result
+
+The search reproduces all **3,486** exact E342 releases from the ten
+measured preparations. The fall checks finish all six cohorts in
+**2,292,668** exact advances. The widest layer has 25,866 states.
+All 3,486 releases pass the initial braking bound. None produces a
+right-pipe support that survives the westward position screen for
+7710. No candidate earns a gameplay or timing replay.
+
+This covers the measured shifted preparations with Y fraction 248
+and no new jump or roof reland. The search preserves exact horizontal
+and collision state under all four direction masks below the corner.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+python3 -B experiments/E343-four-two-all-shifted-roof-falls/fall.py \
+  | diff -u experiments/E343-four-two-all-shifted-roof-falls/evidence.json -
+```
