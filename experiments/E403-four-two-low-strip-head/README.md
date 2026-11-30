@@ -80,3 +80,25 @@ conditional emulator budgets. Preserve the two receipts. Do
 not repeat the 105 completed intervals or treat the cut interval
 as covered. A second movement cap leaves the remaining interval
 count explicit. [First receipt](evidence-first.json)
+
+## Geometric completion plan
+
+The second positional pass adds 133 completed intervals and
+reaches its 52-million-move limit during the 6940 running
+launch with ten A updates. Across both passes, 238 completed
+intervals grant zero low head states. [Second receipt](evidence-second.json)
+
+For the full interval list, encode the sixteenth-pixel positions
+as bitsets indexed by signed speed and remembered direction.
+Camera and timer affect this route's eventual score. Neither
+changes the first head and side geometry in the loaded strip.
+Drop those fields only for this necessary geometric screen.
+Use the same starting X grants, signed speed limits, first-head
+exclusions and side-reset order. Stop head paths at their first
+bump. Permit 1.5 million position-mask transitions and four
+million terrain-mask checks. Check that the new screen agrees
+on all 238 previously completed intervals. If it admits a lower
+head, restore camera and timer for those intervals and apply the
+original post-head check under a separate 12-million-move pre-head
+allowance. Record incomplete intervals and retain the earlier
+receipts.

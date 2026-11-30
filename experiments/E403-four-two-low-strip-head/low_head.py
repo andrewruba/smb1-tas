@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Bound lower first head contacts at the second stock 4-2 strip."""
 
+import argparse
 from collections import Counter
 from itertools import product
 import json
@@ -80,7 +81,7 @@ def reset(motion, response):
     return motion
 
 
-def heads(tiles):
+def heads(tiles, skip, move_limit):
     profile_count, candidates = profiles()
     counts, roots, by_height, caps = Counter(), {}, Counter(), []
 
@@ -88,7 +89,8 @@ def heads(tiles):
         return dict(profiles=profile_count, distinct_intervals=len(candidates), counts=counts,
                     caps=caps, by_height=by_height, distinct_heads=len(roots))
 
-    for samples, context in sorted(candidates.items(), key=lambda item: (item[0][-1][0], item[0][-1][1][0])):
+    ordered = sorted(candidates.items(), key=lambda item: (item[0][-1][0], item[0][-1][1][0]))
+    for samples, context in ordered[skip:]:
         counts["started_profiles"] += 1
         start, end = samples[0][0] - 1, samples[-1][0]
         lower = MIN_HEAD - CAP * (end - start)
@@ -104,7 +106,7 @@ def heads(tiles):
             for prior in sorted(active):
                 raw = prior[1]
                 for speed in range(max(-CAP, raw - 2), min(CAP, raw + 2) + 1):
-                    if counts["moves"] == MAX_MOVES:
+                    if counts["moves"] == move_limit:
                         caps.append(dict(context, date=date, reason="movement"))
                         return roots, receipt()
                     counts["moves"] += 1
@@ -145,19 +147,32 @@ def heads(tiles):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--remaining", action="store_true")
+    args = parser.parse_args()
     controls, tiles = head.controls_and_tiles()
     terrain_check(tiles)
     native, witnessed, _, observed, observation = recover.observe()
     pinned = recover.pin_receipts(native, witnessed)
     assert min(row["after"]["vertical"][0] for row in observed.values()) == 133
-    roots, first = heads(tiles)
+    skip, move_limit, reference = 0, MAX_MOVES, {}
+    if args.remaining:
+        path = Path(__file__).with_name("evidence-first.json")
+        prior = json.loads(path.read_text())
+        assert prior["checked_controls"] == json.loads(json.dumps(controls)) and prior["E399_pins"] == pinned
+        first = prior["first"]
+        assert first["counts"]["moves"] == MAX_MOVES and not first["distinct_heads"] and first["caps"]
+        skip, move_limit = first["counts"]["completed_profiles"], 52_000_000
+        assert (skip, first["distinct_intervals"]) == (105, 392)
+        reference = dict(first_receipt_sha256=head.geo.digest(path), previously_completed=skip)
+    roots, first = heads(tiles, skip, move_limit)
     print(f"First head comparison: {len(roots):,} states, {first['counts']['moves']:,} moves", file=sys.stderr, flush=True)
     context = {str(index): row for index, row in enumerate(roots.values())}
     result = recover.screen({key: str(index) for index, key in enumerate(roots)}, tiles) if roots else None
     if result:
         result["best"]["head"] = context[result["best"].pop("episode")]
     print(json.dumps(dict(checked_controls=controls, E399_pins=pinned, E399_observed_heads=observation["observed_heads"],
-                          first=first, continuation=result), indent=2))
+                          first=first, continuation=result, **reference), indent=2))
 
 
 if __name__ == "__main__":

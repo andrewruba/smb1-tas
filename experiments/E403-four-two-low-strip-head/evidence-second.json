@@ -1,0 +1,75 @@
+{
+  "checked_controls": {
+    "E130/fceux-fast-descent-001": {
+      "trace_sha256": "1e00092895f93ca5ebcf482e10404e35dd59b833e454cfb2e135c32a7824b64f"
+    },
+    "E130/fceux-earlier-thin-strip-001": {
+      "trace_sha256": "81f2128aba76ab06d01dddcae79cdd486e2689d303c6bd8ae9560e3546b0b173",
+      "airborne_updates": 35,
+      "deep_resets": 7,
+      "side_resets": 2
+    },
+    "E154/fceux-inward-001": {
+      "trace_sha256": "fedfbddd25ce4811b290fcc4e5268eedd57e5ecb669cfe60be38612f6e1b4e22",
+      "airborne_updates": 24,
+      "side_resets": 3,
+      "deep_resets": 7
+    },
+    "E346 west stop": {
+      "trace_sha256": "422e4cfaa50eef40d536826de9f759e988140ea9a196d58f3e2070c9572d36bb",
+      "frame": 6938,
+      "stop": {
+        "x": 851.9375,
+        "camera": 740,
+        "speed": 0,
+        "timer": 16,
+        "y": 121,
+        "offset": 111
+      },
+      "later_contacts": []
+    },
+    "loaded terrain": {
+      "cells": 91,
+      "first_column": 800,
+      "last_column": 896
+    }
+  },
+  "E399_pins": {
+    "j6930-h4-p0-none": {
+      "movie_sha256": "bcba8cdb9a26329e767a7beef2951be26e9fbd3af15924c4e797872e3f615f89",
+      "trace_sha256": "b04a28168a45e1b3f1115e226f4f3ab41bd3f72899df5f18e758df45cf673c7d",
+      "matching_full_ram_rows": 62
+    },
+    "j6931-h8-p0-none": {
+      "movie_sha256": "2ca06c672d64ad81d53cd7fdd6e20f046a11350ab73118b60586373d182452f5",
+      "trace_sha256": "3e64f41f408fab14abc76db1e2b2c0a004e709969ce9034955769d755164be89",
+      "matching_full_ram_rows": 62
+    }
+  },
+  "E399_observed_heads": 342,
+  "first": {
+    "profiles": 2415,
+    "distinct_intervals": 392,
+    "counts": {
+      "started_profiles": 134,
+      "highest_layer": 38868,
+      "moves": 52000000,
+      "earlier_or_other_head": 6238769,
+      "completed_profiles": 133
+    },
+    "caps": [
+      {
+        "launch": 6940,
+        "speed_class": 25,
+        "hold": 10,
+        "date": 6947,
+        "reason": "movement"
+      }
+    ],
+    "by_height": {},
+    "distinct_heads": 0
+  },
+  "continuation": null,
+  "first_receipt_sha256": "b949f862533c3203dee3218a0669d54052c0f87548d834d4b8919dbd8f5617f3",
+  "previously_completed": 105
+}
