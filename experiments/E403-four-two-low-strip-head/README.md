@@ -90,9 +90,9 @@ intervals grant zero low head states. [Second receipt](evidence-second.json)
 
 For the full interval list, encode the sixteenth-pixel positions
 as bitsets indexed by signed speed and remembered direction.
-Camera and timer affect this route's eventual score. Neither
-changes the first head and side geometry in the loaded strip.
-Drop those fields only for this necessary geometric screen.
+Camera and timer affect the eventual score. Within the loaded
+strip, the first head and side probes depend on position, speed
+and remembered direction. Omit camera and timer for this screen.
 Use the same starting X grants, signed speed limits, first-head
 exclusions and side-reset order. Stop head paths at their first
 bump. Permit 1.5 million position-mask transitions and four
@@ -102,3 +102,28 @@ head, restore camera and timer for those intervals and apply the
 original post-head check under a separate 12-million-move pre-head
 allowance. Record incomplete intervals and retain the earlier
 receipts.
+
+## Result
+
+The position masks complete **all 392 intervals** from the
+2,415 dated dry jump profiles. They check 723,344 position
+transitions and 5,760 terrain probes. No state reaches a first
+head contact at Y126, Y127 or Y132. This agrees with both
+camera-aware tranches across their 238 completed intervals.
+
+The completed scope uses the straight first jump from E130's
+6921 floor start, including any earlier side corrections in
+that jump. A second jump or actor interaction remains outside
+the checked scope. No low head state qualified for recovery or
+native playback. The best verified World 8 entry remains 7711.
+
+[Geometric receipt](evidence.json) · [Result row](results.csv)
+
+```sh
+python3 -B experiments/E403-four-two-low-strip-head/low_head.py \
+  | diff -u experiments/E403-four-two-low-strip-head/evidence-first.json -
+python3 -B experiments/E403-four-two-low-strip-head/low_head.py --remaining \
+  | diff -u experiments/E403-four-two-low-strip-head/evidence-second.json -
+python3 -B experiments/E403-four-two-low-strip-head/complete.py \
+  | diff -u experiments/E403-four-two-low-strip-head/evidence.json -
+```

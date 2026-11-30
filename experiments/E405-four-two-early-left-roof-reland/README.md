@@ -70,3 +70,41 @@ This comparison uses one fixed running first hop, one natural
 roof reland and an ordinary final fall. Longer first holds,
 fresh second jumps and shifted earlier staircase roots remain
 separate.
+
+## Pinned reland and brake
+
+The one-update A press and following coast reach normal Y32
+support on 7567 at X809.5625 with raw and cached speed 40.
+Facing is left, movement is right, force is 68 and vertical
+fraction is 40. This fraction has the zero-signature fall
+profile. Left+B on 7568 then reaches X811.9375 at raw 38
+and force 164, as predicted. Pinned FCEUX from the original
+start agrees on all 23 native RAM samples.
+
+At full X pace, a ground-only last left turn retains at
+most force 44. Its doubled-friction follow-up cannot give
+force 164 at raw 38 with only two raw-position units of lost
+pace. The pinned airborne arrival supplies that distinct
+state while settling again on the original roof.
+
+## Force and release result
+
+Each of E402's 64 button preparations preserves the reland's
+position, speed, facing and zero signature. The fixed jump
+adds 160 to the horizontal force modulo 256. The evidence
+maps each reland force back to its authenticated E402 prefix,
+followed by the same pinned hop. This comparison verifies
+19,200 preparation and hop updates.
+
+The exact ground check completes 5,081,692 represented moves
+through 7630 and reaches a peak of 22,093 states. None of the
+64 controller-backed roots matches any of the 56 releases.
+No pipe candidate qualifies for replay. The verified World 8
+latch remains 7711.
+
+[Pinned movie](candidates/early-left-reland.fm2) · [Evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+python3 -B experiments/E405-four-two-early-left-roof-reland/early_reland.py compare \
+  | diff -u experiments/E405-four-two-early-left-roof-reland/evidence.json -
+```
