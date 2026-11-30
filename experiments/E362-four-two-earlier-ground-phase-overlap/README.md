@@ -46,3 +46,34 @@ could reach an E345 release that these narrower starts miss.
    any earlier latch and the resulting playable 8-1 split and full
    displayed axe timing from the original start in FCEUX. Keep raw
    traces and search output under ignored `local/experiments/E362/`.
+
+## Result
+
+The E132 traces confirm all 64 force phases at frame 7560. The roots
+share X792.0625/Y32, raw and cached speed +40, camera X680, warp
+control zero, running timer zero and vertical fraction 248. The
+backward fall check reproduces 416 exact releases on 7630 and 528
+on 7631 with a favorable return.
+
+The position bitset marks the exact distance lost from the capped
+pace, in sixteenths of a pixel. An update shifts each set bit by
+40 minus the new raw speed. Intersecting with the backward positions
+retains every still-admissible X and uses one bit per exact position.
+
+The comparison completes all 71 updates through 7631 in 32,259,344
+represented movement checks. The largest layer holds 146,919 exact
+position and motion states across at most 9,348 motion tuples. It
+removes the one identical E358 root at 7584 and all 64 E345 roots
+at 7596. None of the remaining paths reaches any of the 944 exact
+favorable release states. No new controller movie qualified for
+warp activation or timing replay. The verified latch remains 7711.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+mkdir -p local/experiments/E362
+python3 -B experiments/E362-four-two-earlier-ground-phase-overlap/phases.py screen \
+  > local/experiments/E362/screen.json
+python3 -B experiments/E362-four-two-earlier-ground-phase-overlap/phases.py report \
+  | diff -u experiments/E362-four-two-earlier-ground-phase-overlap/evidence.json -
+```
