@@ -70,3 +70,39 @@ endpoint bound because replacing a capped step after the reset can
 add no more than that step before it. Discard only states failing
 both allowances. Keep separate counts for the camera prune and
 the original position prune.
+
+## Results
+
+The model matches all 47 updates for each of the remake, early
+wall jump and both pinned E339 witnesses. It matches 28 updates
+of the faster E294 route before the first mutable head contact.
+On 6825 that actual route replaces the overhead brick in the
+buffer and clears vertical speed, so it leaves the static-terrain
+comparison at that update. Mutating contacts were counted and
+excluded separately.
+
+The first pass completes the remake and early roots. The faster
+root uses all eight million allowed updates and stops in the
+6843 layer. The joint prune completes its repeat and all eleven
+additional E316 phase roots. That pass checks 8,618,848 movement
+updates, with 2,400 inherited phase updates checked against the
+archived controls. No variant qualifies at X564.125, raw 40 and
+132 camera pixels. The runs use 18,716,792 exact model advances
+in total, including the interrupted pass.
+
+The result covers the observed terrain and named floor states.
+Intermediate landings and new jump inputs remain in the model
+until their ongoing pace or camera bounds fail. Mutable brick
+contacts, moved actors and changed terrain need separate trials.
+No native source timing follow-up qualified in this static
+terrain family.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+mkdir -p local/experiments/E349
+python3 -B experiments/E349-four-two-open-shelf-carry/continuous.py screen \
+  > local/experiments/E349/screen.json
+python3 -B experiments/E349-four-two-open-shelf-carry/continuous.py joint \
+  > local/experiments/E349/joint.json
+```
