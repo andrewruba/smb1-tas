@@ -68,8 +68,10 @@ def summary(rows):
     plant = next((f for f, r in rows.items() if any(r[0x0F + i] and r[0x16 + i] == 13
                   and r[0x6E + i] * 256 + r[0x87 + i] == 1352 for i in range(6))), None)
     first_cap = next((f for f, v in points.items() if v["live"] and v["raw"] == 40), None)
+    first_lift_band = next((v for v in points.values() if 927 * 16 <= v["x16"] < 935 * 16 and v["live"]), None)
     return dict(bridge=points[BRIDGE], first_shore=shore, sample_7044=points[SHORE], sample_7056=points[COMPOSE],
-                first_cap=first_cap, first_vine=vine, first_source_plant=plant, west_stops=stopped)
+                first_cap=first_cap, first_vine=vine, first_source_plant=plant, west_stops=stopped,
+                first_lift_band=first_lift_band)
 
 
 def pins(label, case, samples):
@@ -98,7 +100,7 @@ def run(screen_only):
     winner = max(on_pace or fast_shore, key=lambda case: (score[case]["sample_7044"]["x16"],
                  score[case]["sample_7056"]["gap"], score[case]["bridge"]["x16"]), default=None)
     improve = winner and (winner in on_pace or score[winner]["sample_7044"]["x16"] > benchmarks[SHORE]["x16"])
-    second, extra, proof, vine_proof = None, {}, None, None
+    second, extra, proof, vine_proof, bridge_proof = None, {}, None, None, None
     if improve:
         tests = {}
         for launch, held in product(range(7003, 7007), (20, 24, 28)):
@@ -115,10 +117,15 @@ def run(screen_only):
             if live_vines:
                 vine_case = max(live_vines, key=lambda case: extra[case]["sample_7056"]["x16"])
                 vine_proof = pins(f"{PARENT}-coast", vine_case, vines[vine_case])
+    elif not screen_only and fastest_bridge:
+        bridge = score[fastest_bridge]["bridge"]
+        if bridge["gap"] >= 131 and bridge["x16"] > benchmarks[BRIDGE]["x16"]:
+            bridge_proof = pins(PARENT, fastest_bridge, initial[fastest_bridge])
     lift.helper.report(OUT / "all-results.json", dict(initial=score, vine=extra))
     return dict(sources=sources, control=benchmarks, first=first, second=second, far_shore_options=len(fast_shore),
                 bridge_leader=dict(case=fastest_bridge, **score[fastest_bridge]) if fastest_bridge else None,
                 shore_leader=dict(case=winner, **score[winner]) if winner else None, pinned_shore=proof,
+                pinned_bridge=bridge_proof,
                 vine_trials=extra, pinned_vine=vine_proof)
 
 

@@ -40,5 +40,38 @@ lift support or camera hold instead of inferring it from X alone.
    start FCEUX. Only a measured 132-pixel approach at adequate pace
    earns a separate source and calibrated full-run comparison.
 
+If the bridge improves while the own trajectory misses far-shore
+support, pin one fastest live bridge diagnostic through 7056.
+Retain its verified positional gain and observed failure separately
+from the established E441 shore route.
+
 Keep unselected FM2s and bulk output under ignored
 `local/experiments/E452/`.
+
+## Results
+
+All 120 changed movies complete in 18,309 native updates. The
+restored control matches all 20 overlapping FCEUX RAM samples.
+Eleven tapes make a measured west-side lift stop. No changed tape
+reaches live far-shore support, so the conditional vine comparison
+has no qualifying starting state.
+
+The fastest [bridge movie](candidates/earlier-bridge-restart.fm2)
+uses Left+B on 6965 and one Right+B+A update on 6966. It reaches
+raw 40 on **6974**, two updates earlier than E441, and reaches
+**X919.0625/Y161 on 6982** at gap 131. The position is **21/16
+pixels ahead** of E441 on the same frame. It enters the lift's west
+X band on 6986 at X929.0625/Y177. Its player box is already below
+the lift's collision box. The position improvement does not survive
+to a live shore state, and no earlier source input qualifies.
+
+Pinned FCEUX from power-on matches all 94 native RAM observations
+through 7056, including the faster bridge and later fall.
+
+[Evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+set -o pipefail
+experiment=experiments/E452-four-two-earlier-bridge-restart
+python3 -B "$experiment/restart.py" | diff -u "$experiment/evidence.json" -
+```
