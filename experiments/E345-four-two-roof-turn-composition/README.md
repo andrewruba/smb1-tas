@@ -146,3 +146,63 @@ diagnostic screen. Replay the strongest distinct support from
 power-on in pinned FCEUX, preserving only a compact receipt
 and useful movie. If its optimistic projection still misses
 X812.9375, record the physical shortfall without a timing claim.
+
+## Results
+
+The initial general ground searches reached the 130,000-state
+limit on 7605 (fraction zero) and 7610 (fraction 248), before any
+fall. The alternate check completes all 386 release position/speed
+pairs and all **148,224** granted horizontal states in **10,718,368**
+air updates. The backward pass finds 1,000 distinct hypothetical
+release states that can project far enough west, across the three
+cohorts below. Every one is facing 3 with the running flag set.
+None is compatible with the recorded ground preparation.
+
+| Retained Y fraction | Release frame | Granted roots with a qualifying fall | Best relaxed projection on 7710 |
+| --- | ---: | ---: | ---: |
+| 0 | 7630 | 56 | X812.6875 |
+| 248 | 7630 | 416 | X811.6875 |
+| 248 | 7631 | 528 | X811.8125 |
+
+The narrower search completes all branches from the original lock
+parents, including all 71 cap-prepared fraction-zero starts, in
+9,993,066 ground updates. A separate **16,364,135** ground updates
+complete the same matching from all 64 original E132 force phases.
+The independent 7596 search is complete within this no-jump
+scope for both preparations. The reachable facing-3 setup at
+X957 and raw +11 on 7631 has force 160, outside the hypothetical
+qualifying residues for that exact release. The fraction-zero
+parents do not reach any of their five qualifying X/raw pairs.
+
+The [original-start witness](candidates/facing-three-return.fm2)
+takes X957/Y32 at raw +11 on 7631 with facing 3 and force 160.
+Pinned FCEUX matches all 35 modeled grounded updates and all 28
+modeled fall updates. It lands on 7659 at **X937.75/Y128**, raw
+−24 and force zero. Its optimistic return reaches only **X813.75**
+on 7710, **13/16 pixel** east of the pipe mouth, tying the earlier
+best projection. The diagnostic replay stops at the right pipe.
+
+This closes the checked 7627–7632 ordinary first falls from the
+specified locked states and preparation families. On 7633 the
+E342 relaxed envelope already admits all 820 geometric
+departure pairs. For each positive raw speed through 40,
+exactly that many sixteenth-pixel positions could cross from
+below X957 on one update. Both fall profiles miss the mouth
+even from this full set. A later release in the same geometry
+has less time through 7710, so allowing later ordinary
+departures cannot help. Other lock states, fresh jumps, and
+relands that change the drop geometry are outside this
+comparison. The earlier World 8 latch and playable 8-1 split
+remain unverified.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+mkdir -p local/experiments/E345
+for pair in screen:screen envelope:fall-envelope match:match measured:measured replay:replay; do
+  python3 -B experiments/E345-four-two-roof-turn-composition/turn.py "${pair%:*}" \
+    > "local/experiments/E345/${pair#*:}.json"
+done
+python3 -B experiments/E345-four-two-roof-turn-composition/report.py \
+  | diff -u experiments/E345-four-two-roof-turn-composition/evidence.json -
+```

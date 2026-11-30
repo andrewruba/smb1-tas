@@ -1,0 +1,635 @@
+{
+  "controls": {
+    "clean_updates": 28,
+    "correction_updates": 6,
+    "correction_trace_sha256": "8ffd090b430e522aa0e7732bb361eac5e5c0e74d555ac3166da887b1eca11c87",
+    "trace_sha256": "def79bd2360e3f03c8af84ffdbe19600819af1035c67159ad5059e8915f312e1",
+    "terrain_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "whole_roof_fraction_profiles": 2,
+    "stock_geometry_updates": 28,
+    "wall_projection": 814.25,
+    "first_seven_wall_retreat_x_floor": 974.5,
+    "zero_trace_sha256": "dc956ae8c7183086d7e836e6673e5740cc5c2829333d650f0436659b19a4a2ee",
+    "zero_fall_checks": {
+      "clear-drop.fm2": {
+        "trace_sha256": "ab15805b9eb445f02cdb403ae664f4796919b4ed6bc262db8683e9f772a90395",
+        "ground_updates": 11,
+        "air_updates": 29
+      },
+      "corner-contact.fm2": {
+        "trace_sha256": "ad1110a555021df6cbb15f1cf768fdb50fac03ab8e8fd14d610bce866f10730a",
+        "ground_updates": 12,
+        "air_updates": 29
+      }
+    },
+    "zero_cap_updates": 78
+  },
+  "envelope_receipt_sha256": "73eccc2c13212526456787bb2241322ed0369f4413c80f3a774fea8ba764ca5b",
+  "gate_sha256": "2b7b25d8b01d2fcb053c6a8c2efbb7ae5dac0f8b3b59bb54762a87e03eafa0ad",
+  "phases": {
+    "0": {
+      "initial_ground_search": {
+        "setups": 71,
+        "admitted": 71,
+        "ground_updates": 800432,
+        "interrupt_frame": 7605,
+        "peak_completed_layer": 100083,
+        "last_completed_frame": 7604
+      },
+      "fall_envelope": {
+        "granted": 54912,
+        "total_air_updates": 3353264,
+        "dates": {
+          "7628": {
+            "granted": 5760,
+            "advances": 324104,
+            "interrupted": null,
+            "qualifiers": 0,
+            "best": null
+          },
+          "7629": {
+            "granted": 12672,
+            "advances": 725560,
+            "interrupted": null,
+            "qualifiers": 0,
+            "best": null
+          },
+          "7630": {
+            "granted": 19200,
+            "advances": 1232624,
+            "interrupted": null,
+            "qualifiers": 320,
+            "best": {
+              "frame": 7659,
+              "x": 936.6875,
+              "speed": -24,
+              "projection": 812.6875,
+              "release_x": 957.0,
+              "release_motion": [
+                12,
+                0,
+                12,
+                3,
+                1,
+                true,
+                0
+              ]
+            }
+          },
+          "7631": {
+            "granted": 17280,
+            "advances": 1070976,
+            "interrupted": null,
+            "qualifiers": 0,
+            "best": null
+          }
+        }
+      },
+      "exact_qualifying_release_states": {
+        "7630": {
+          "granted": 19200,
+          "forward_advances": 1230768,
+          "backward_advances": 1232624,
+          "peak": 31088,
+          "reverse_counts": [
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            72,
+            96,
+            144,
+            224,
+            304,
+            368,
+            416,
+            464
+          ],
+          "qualifying": 56,
+          "release_position_speed_pairs": [
+            [
+              957.0,
+              12
+            ],
+            [
+              957.0625,
+              12
+            ],
+            [
+              957.125,
+              12
+            ],
+            [
+              957.1875,
+              12
+            ],
+            [
+              957.25,
+              12
+            ]
+          ],
+          "facing": [
+            3
+          ],
+          "running": [
+            true
+          ]
+        }
+      },
+      "pinned_parent_ground_match": {
+        "7620": {
+          "setups": 76,
+          "admitted": 76,
+          "ground_updates": 21425,
+          "interrupt_frame": null,
+          "peak_completed_layer": 1290,
+          "last_completed_frame": 7627
+        },
+        "7616": {
+          "setups": 76,
+          "admitted": 76,
+          "ground_updates": 257104,
+          "interrupt_frame": null,
+          "peak_completed_layer": 13786,
+          "last_completed_frame": 7627
+        },
+        "7612": {
+          "setups": 76,
+          "admitted": 76,
+          "ground_updates": 649037,
+          "interrupt_frame": null,
+          "peak_completed_layer": 21692,
+          "last_completed_frame": 7627
+        },
+        "7596": {
+          "setups": 71,
+          "admitted": 71,
+          "ground_updates": 2257976,
+          "interrupt_frame": null,
+          "peak_completed_layer": 22093,
+          "last_completed_frame": 7627
+        }
+      },
+      "controller_reachable_qualifiers": 0
+    },
+    "248": {
+      "initial_ground_search": {
+        "setups": 1,
+        "admitted": 1,
+        "ground_updates": 1196782,
+        "interrupt_frame": 7610,
+        "peak_completed_layer": 106899,
+        "last_completed_frame": 7609
+      },
+      "fall_envelope": {
+        "granted": 93312,
+        "total_air_updates": 7365104,
+        "dates": {
+          "7627": {
+            "granted": 2304,
+            "advances": 80544,
+            "interrupted": null,
+            "qualifiers": 0,
+            "best": null
+          },
+          "7628": {
+            "granted": 9600,
+            "advances": 559192,
+            "interrupted": null,
+            "qualifiers": 0,
+            "best": null
+          },
+          "7629": {
+            "granted": 17664,
+            "advances": 1095480,
+            "interrupted": null,
+            "qualifiers": 0,
+            "best": null
+          },
+          "7630": {
+            "granted": 23808,
+            "advances": 1781472,
+            "interrupted": null,
+            "qualifiers": 1680,
+            "best": {
+              "frame": 7658,
+              "x": 938.1875,
+              "speed": -24,
+              "projection": 811.6875,
+              "release_x": 957.0,
+              "release_motion": [
+                12,
+                0,
+                12,
+                3,
+                1,
+                true,
+                0
+              ]
+            }
+          },
+          "7631": {
+            "granted": 21504,
+            "advances": 1637744,
+            "interrupted": null,
+            "qualifiers": 1512,
+            "best": {
+              "frame": 7659,
+              "x": 935.8125,
+              "speed": -24,
+              "projection": 811.8125,
+              "release_x": 957.1875,
+              "release_motion": [
+                10,
+                0,
+                10,
+                3,
+                1,
+                true,
+                0
+              ]
+            }
+          },
+          "7632": {
+            "granted": 18432,
+            "advances": 2210672,
+            "interrupted": null,
+            "qualifiers": 0,
+            "best": null
+          }
+        }
+      },
+      "exact_qualifying_release_states": {
+        "7630": {
+          "granted": 23808,
+          "forward_advances": 1770368,
+          "backward_advances": 1781472,
+          "peak": 40614,
+          "reverse_counts": [
+            416,
+            416,
+            416,
+            416,
+            416,
+            416,
+            416,
+            416,
+            416,
+            416,
+            416,
+            432,
+            440,
+            472,
+            496,
+            536,
+            592,
+            632,
+            736,
+            856,
+            1024,
+            1272,
+            1640,
+            2080,
+            2528,
+            3024,
+            3152,
+            2632
+          ],
+          "qualifying": 416,
+          "release_position_speed_pairs": [
+            [
+              957.0,
+              12
+            ],
+            [
+              957.0625,
+              12
+            ],
+            [
+              957.125,
+              12
+            ],
+            [
+              957.1875,
+              12
+            ],
+            [
+              957.25,
+              12
+            ],
+            [
+              957.3125,
+              12
+            ],
+            [
+              957.375,
+              12
+            ],
+            [
+              957.4375,
+              12
+            ]
+          ],
+          "facing": [
+            3
+          ],
+          "running": [
+            true
+          ]
+        },
+        "7631": {
+          "granted": 21504,
+          "forward_advances": 1627120,
+          "backward_advances": 1637744,
+          "peak": 38960,
+          "reverse_counts": [
+            528,
+            528,
+            528,
+            528,
+            528,
+            528,
+            528,
+            528,
+            528,
+            528,
+            528,
+            552,
+            568,
+            624,
+            664,
+            728,
+            792,
+            880,
+            1040,
+            1248,
+            1544,
+            1992,
+            2432,
+            2864,
+            3224,
+            3392,
+            3224,
+            2544
+          ],
+          "qualifying": 528,
+          "release_position_speed_pairs": [
+            [
+              957.0,
+              10
+            ],
+            [
+              957.0,
+              11
+            ],
+            [
+              957.0625,
+              10
+            ],
+            [
+              957.0625,
+              11
+            ],
+            [
+              957.125,
+              10
+            ],
+            [
+              957.1875,
+              10
+            ],
+            [
+              957.25,
+              10
+            ],
+            [
+              957.3125,
+              10
+            ],
+            [
+              957.375,
+              10
+            ],
+            [
+              957.4375,
+              10
+            ],
+            [
+              957.5,
+              10
+            ],
+            [
+              957.5625,
+              10
+            ]
+          ],
+          "facing": [
+            3
+          ],
+          "running": [
+            true
+          ]
+        }
+      },
+      "pinned_parent_ground_match": {
+        "7620": {
+          "setups": 11,
+          "admitted": 11,
+          "ground_updates": 23808,
+          "interrupt_frame": null,
+          "peak_completed_layer": 1247,
+          "last_completed_frame": 7631
+        },
+        "7616": {
+          "setups": 8,
+          "admitted": 8,
+          "ground_updates": 276555,
+          "interrupt_frame": null,
+          "peak_completed_layer": 13577,
+          "last_completed_frame": 7631
+        },
+        "7612": {
+          "setups": 8,
+          "admitted": 8,
+          "ground_updates": 996988,
+          "interrupt_frame": null,
+          "peak_completed_layer": 52691,
+          "last_completed_frame": 7631
+        },
+        "7596": {
+          "setups": 1,
+          "admitted": 1,
+          "ground_updates": 5510173,
+          "interrupt_frame": null,
+          "peak_completed_layer": 110891,
+          "last_completed_frame": 7631
+        }
+      },
+      "controller_reachable_qualifiers": 0
+    }
+  },
+  "late_ordinary_release_bound": {
+    "first_fully_granted_release": 7633,
+    "all_geometric_release_pairs": 820,
+    "relaxed_projection_by_phase": {
+      "0": 814.25,
+      "248": 814.25
+    },
+    "mouth": 812.9375
+  },
+  "measured_preparation": {
+    "trace_sha256": "5642d485b558a8d92dc847059d905c379d80695b2a20199437190e36ff194f75",
+    "manifest_sha256": "0a600df964f2df23b434ccac33d5ae04e1352d33723e88338de903f9d4e25f79",
+    "measured_states": 64
+  },
+  "measured_preparation_ground_match": {
+    "7620": {
+      "setups": 76,
+      "admitted": 76,
+      "ground_updates": 126461,
+      "interrupt_frame": null,
+      "peak_completed_layer": 6857,
+      "last_completed_frame": 7631
+    },
+    "7616": {
+      "setups": 76,
+      "admitted": 76,
+      "ground_updates": 1028995,
+      "interrupt_frame": null,
+      "peak_completed_layer": 57646,
+      "last_completed_frame": 7631
+    },
+    "7612": {
+      "setups": 76,
+      "admitted": 76,
+      "ground_updates": 3106656,
+      "interrupt_frame": null,
+      "peak_completed_layer": 145423,
+      "last_completed_frame": 7631
+    },
+    "7596": {
+      "setups": 64,
+      "admitted": 64,
+      "ground_updates": 12102023,
+      "interrupt_frame": null,
+      "peak_completed_layer": 146919,
+      "last_completed_frame": 7631
+    }
+  },
+  "measured_preparation_reachable_qualifiers": 0,
+  "measured_preparation_nearest_release": {
+    "frame": 7631,
+    "release_x": 957.0,
+    "release_motion": [
+      11,
+      160,
+      11,
+      3,
+      1,
+      true,
+      1
+    ],
+    "force_delta": 132,
+    "coast": 0,
+    "prep": [],
+    "ground": [
+      65,
+      65,
+      65,
+      65,
+      71,
+      65,
+      71,
+      65,
+      65,
+      71,
+      65,
+      65,
+      66,
+      65,
+      71,
+      65,
+      66,
+      65,
+      66,
+      65,
+      66,
+      65,
+      66,
+      65,
+      66,
+      65,
+      67,
+      71,
+      71,
+      71,
+      71,
+      71,
+      71,
+      71,
+      71
+    ],
+    "measured_trial": "p004-t09-d7629-c1"
+  },
+  "diagnostic_movie": {
+    "ground_updates": 35,
+    "air_updates": 28,
+    "original_start_movie_sha256": "a5dd6b06bcee8df9231d108d8a7a85ded5109ed149f5f9563eb956fb894aa1a9",
+    "trace_sha256": "774d8e1c7c977e8a8fd16ef63cd7cbcfe95c001ca3d5a61474b3145a4fbfe84f",
+    "release_frame": 7631,
+    "release": [
+      15312,
+      [
+        11,
+        160,
+        11,
+        3,
+        1,
+        true,
+        0
+      ],
+      2,
+      32,
+      0,
+      0,
+      248
+    ],
+    "support_frame": 7659,
+    "support": [
+      15004,
+      [
+        -24,
+        0,
+        24,
+        3,
+        2,
+        true,
+        0
+      ],
+      0,
+      128,
+      0,
+      0,
+      184
+    ],
+    "support_projection": 813.75,
+    "projected_shortfall": 0.8125
+  }
+}
