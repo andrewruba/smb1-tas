@@ -62,3 +62,21 @@ actual geometry before and after these unobserved contacts.
    A verified bridge earns a correctly loaded source-pipe
    and World 8 timing test. Keep bulk outcomes under
    ignored `local/experiments/E403/`.
+
+## First tranche and remaining intervals
+
+The first comparison reaches its 12-million-move limit during
+the 106th interval. The 105 completed intervals grant zero low
+head states. The interrupted profile is a 6928 standing-class
+launch with 13 A updates. Its current sample is 6937. Keep that
+interval in the follow-up because it did not finish.
+
+Use the same pinned controls, exact dry vertical profiles,
+ordered head, foot and side rules, and deterministic interval
+ordering. Verify the first receipt and resume at interval 106
+of 392. Use a separate 52-million-move allowance, the same
+175,000-state layer limit, and the original post-head and
+conditional emulator budgets. Preserve the two receipts. Do
+not repeat the 105 completed intervals or treat the cut interval
+as covered. A second movement cap leaves the remaining interval
+count explicit. [First receipt](evidence-first.json)

@@ -409,6 +409,7 @@ R000 is the published reference. Later entries are locally verified project best
 | [E402: Start the earliest 4-2 roof turn facing left](experiments/E402-four-two-left-facing-zero-roof/README.md) | no_gain | R000 | Pinned f7535 Left+B gives left facing at the same f7546 full-speed zero-signature roof support. All 64 force residues are button-supported and finish the 56-release comparison with no match. |
 | [E403: Check the unobserved low head contacts at the second 4-2 strip](experiments/E403-four-two-low-strip-head/README.md) | active | R000 | Check whether a first underside contact at Y126, Y127 or Y132 can carry enough camera hold and pace after the ordered side and foot responses. |
 | [E404: Shift the earliest 4-2 roof support by one sixteenth](experiments/E404-four-two-shifted-west-roof-support/README.md) | planned | R000 | Verify one-tick cap brakes that shift the frame-7546 zero-signature support to X757.0, then compare each validated facing against the 56 exact World 8 release gates. |
+| [E405: Reland the earliest 4-2 roof jump facing left](experiments/E405-four-two-early-left-roof-reland/README.md) | active | R000 | Planned stock A1 reland from E402, one pinned controller witness and a bounded match against the 56 zero-signature releases for a 7710 latch. |
 
 See [the workflow](docs/WORKFLOW.md) for experiment setup, promotion, and commit conventions.
 Regenerate with `python3 scripts/update_progress.py`; verify with `python3 scripts/update_progress.py --check`.
