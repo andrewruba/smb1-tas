@@ -62,3 +62,36 @@ and the actual end of the last camera hold.
 
 Keep exhaustive observations and unused exports under
 `local/experiments/E340/`.
+
+## Results
+
+The native scout completes **984 changed histories** and the
+restoration check, using 37,487 emulator advances. It records 426
+first stops. The saved comparisons supply 1,550 distinct movement
+and vertical starts across 61 post-stop trajectories with A released.
+The selected 24 roots include 14 new scout histories. Their predicted
+first lower support ranges from 6955 through 6966. Each has 11 updates
+between the last possible correction and that support, so changing
+the absolute landing date supplies no additional recovery update on
+the floor in these profiles.
+
+The model matches 72 held updates across three original-start
+pinned FCEUX controls and completes **2,756,328** advances over the
+selected roots. Branches reaching a different upper support are
+excluded, as are recoveries that would need to continue after the
+camera hold expires. A late ground hop is allowed only in the final
+six movement updates, where its rise stays clear of the brick row.
+The best result is the existing E130 geometry at X876.75 and camera
+X745 on 6963, **1/4 pixel short** of the 132-pixel hold. The E154
+comparison reaches X876.6875 with camera X746. None of the new
+geometries passes both the hold and bridge screens, so the comparison
+produces no new pipe timing or calibrated run result.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+python3 -B experiments/E340-four-two-second-strip-geometry/geometry.py scout
+python3 -B experiments/E340-four-two-second-strip-geometry/geometry.py screen
+python3 -B experiments/E340-four-two-second-strip-geometry/geometry.py report \
+  | diff -u experiments/E340-four-two-second-strip-geometry/evidence.json -
+```
