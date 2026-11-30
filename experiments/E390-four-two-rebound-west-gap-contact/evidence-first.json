@@ -1,0 +1,83 @@
+{
+  "controls": {
+    "upper_trace_sha256": "19ccd8a46980c76993658febd1041587df6f9c91d9b1f4d7fa68c900a5e74cde",
+    "west_bank": {
+      "movie": "experiments/E128-four-two-clip-steering/candidates/upper-shelf-run.fm2",
+      "movie_sha256": "fa025e7518acd7217528d5b89d848c92e4a011c96124c54e623fd37b6cd3913d",
+      "trace_sha256": "19ccd8a46980c76993658febd1041587df6f9c91d9b1f4d7fa68c900a5e74cde",
+      "control_moves": 19,
+      "control_stop": null,
+      "unsupported_tiles": 3,
+      "root": {
+        "frame": 6775,
+        "x": 445.5625,
+        "y": 112,
+        "camera": 333,
+        "separation": 112,
+        "speed": 40,
+        "y_speed": 0,
+        "force": 64,
+        "facing": 1,
+        "moving": 1,
+        "state": 0,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ids": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "head_controls": [
+      {
+        "movie_sha256": "31e446868ad900008e5da44fd29382e0de8e90d6cbb7349562b4c8969087e871",
+        "trace_sha256": "c71e816a550aa23461d0ebe8acf187062986d9415c4b3402b408d01279d24263",
+        "head": 6771,
+        "vertical_updates": 21
+      },
+      {
+        "movie_sha256": "9c9817aad66789687063926bc95a420b7d5c5443aab224dddee64fdddc8d87cc",
+        "trace_sha256": "1ef5b7fd1630fae1c4342cf46eb51915aaf8b17ad62b856debf252ff07cdd5dc",
+        "head": 6768,
+        "vertical_updates": 20
+      }
+    ]
+  },
+  "result": {
+    "dated_profiles": 245,
+    "advances": 14999777,
+    "peak": 6551,
+    "limit": {
+      "frame": 6787,
+      "reason": "movement limit",
+      "launch": 6765,
+      "speed_class": "running",
+      "holds": [
+        3
+      ]
+    },
+    "contacts": [],
+    "projection": {
+      "states": 0,
+      "reset_checks": 0
+    }
+  }
+}

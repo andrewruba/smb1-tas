@@ -58,3 +58,23 @@ first eastward correction sooner than the ordinary walk-off.
 The single rebound must remain airborne through the shallow gap
 sample. A west-bank reland followed by a new launch or a prior
 horizontal reset is outside this comparison.
+
+## Complete the remaining launch profiles
+
+The first comparison matches the full rebound phase in both pinned
+controls. It covers 245 dated profiles before the movement budget
+stops the running 6765 launch with a three-update hold. None of the
+covered profiles produces a first inward X448 correction. Preserve
+the initial receipt and finish only the interrupted profile and
+the later launch profiles.
+
+Give the strongest possible first X448 correction X462.9375 and
+an independent initial gap of 113.9375. Use the same E378 projection
+on every date in the target window to find the latest date worth
+pursuing. A dry player who has already started that jump can brake
+by at most two raw units per update while remaining in air. A first
+inward correction still needs nonpositive raw. Exclude positions
+with raw speed too high to reach that sign by the last viable date.
+Keep the original vertical and camera assumptions. Allow another
+20 million represented moves and the original layer limit. No new
+controller histories are needed unless the projected gate passes.
