@@ -46,3 +46,27 @@ Measure through 7160 and the correct area load. Independently pin
 any qualifying World 8 latch and playable split, followed by full
 calibrated replay. Keep unselected movies and raw traces under
 `local/experiments/E349/`.
+
+## Joint camera prune and additional floor roots
+
+The first comparison completes the remake and early wall-jump roots.
+The faster E294 floor hits the advance limit in the final layer.
+Repeat that root with a camera-and-pace bound, then apply the same
+comparison to the eleven verified E316 floor phases used by E339.
+Deduplicate identical exact root states, keeping one original movie.
+Use eight million movement checks for the repeated faster root and
+four million per new floor phase. Keep the original width limit.
+
+Without a later side-timer reset, ordinary scrolling cannot increase
+a gap beyond 112 after the current hold ends. Give the player all
+optimistic progress through the remaining timer and retain the
+state if that could produce a 132-pixel gap. If not, a new collision
+must trigger another hold. That collision clears raw speed, and
+reaching raw 40 again takes at least 20 updates at two raw units per
+update. Grant the collision one cap-speed step and a bonus eastward
+pixel, then grant the remaining capped travel and one-pixel motion
+when beneficial. The earliest future reset gives the greatest such
+endpoint bound because replacing a capped step after the reset can
+add no more than that step before it. Discard only states failing
+both allowances. Keep separate counts for the camera prune and
+the original position prune.
