@@ -48,4 +48,60 @@ an occupied plant or may change source slot conditions.
   and simultaneous direction bits. Keep bulk traces
   under ignored `local/experiments/E540/`.
 
-Results pending.
+### Check the new plant-free descent
+
+The selected vine carry reaches 7146 at X1324.5625/Y120
+with gap 131, destination 47/0 and raw 40. Authenticate
+its actual descent against E351's ordered source tiles
+and the 14 pinned transitions through 7160. Reuse E450's
+favorable dry horizontal and repeated foot allowance
+from this measured root. Apply the camera X1216 ceiling
+and compare the 7160 mouth. Allow up to nine million
+ordered updates. Any qualifying grant needs a separately
+measured controller path and original-start check.
+
+## Results
+
+There are nine fresh lift dates. The 63 tested jumps
+give 22 vine bumps and 22 plant-free capped shore
+recoveries. The selected A22 on 7003 bumps the vine on
+**7024** at X1019.5625/Y77, three updates earlier than
+E446. It regains Y176 ground on **7052** at X1089.5625,
+three updates earlier than E446. It retains the original
+raw-40 X line and gap 131.
+
+The [retained replay](candidates/wide-vine-source.fm2)
+then uses A17 on 7057 and A30 on 7088. The two pipe
+batches compare 60 near and 25 far trajectories.
+The three native batches take **36,790 advances**.
+The retained case is the only one still on the full
+pace line on 7152. FCEUX from the original start
+matches all 159 shared samples. The X1352 source
+Piranha stays absent through the measured horizon.
+
+| Checkpoint | X | Y | Camera | Destination |
+| ---: | ---: | ---: | ---: | --- |
+| 7146 | 1324.5625 | 120 | 1193 | 47/0 |
+| 7152 | 1339.5625 | 128 | 1208 | 47/0 |
+| 7155 | 1347.0625 | 128 | 1216 | 47/0 |
+| 7160 | 1359.5625 | 128 | 1228 | 66/8 |
+
+The unchanged cap approach crosses the safe camera
+boundary after 7155. The ordered check matches 14
+pinned updates and completes **3,222,806** favorable
+dry movement comparisons. It grants first westward
+resets on 7150–7152. Its farthest safe shallow foot
+is X1347.9375 at camera X1216 on 7156, one sixteenth
+before the mouth. No such mouth qualifies by 7160.
+The new route retains a plant-free, earlier vine
+phase through the source approach.
+
+[Replay evidence](evidence.json) ·
+[Ordered source evidence](source-evidence.json) · [Result rows](results.csv)
+
+```sh
+set -o pipefail
+experiment=experiments/E540-four-two-wide-shore-vine-carry
+python3 -B "$experiment/shore.py" | diff -u "$experiment/evidence.json" -
+python3 -B "$experiment/source.py" | diff -u "$experiment/source-evidence.json" -
+```

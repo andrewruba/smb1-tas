@@ -1,0 +1,563 @@
+{
+  "control": {
+    "parent_movie_sha256": "a394dfb7f4cbda2762d903706814df378c71701b9f7c03ed2f2c4eba8572e644",
+    "parent_trace_sha256": "77f04bee9fc0cd3d70a4338e68f622a034f745d89982914c1b4925fbd8209a2d",
+    "prior_prepare_sha256": "4b53084ef4cb2e3d49bff41994cbabc928e4d16f6438f0ef45fa0c06ec556a8c",
+    "prior_carry_sha256": "dab2374ea644293d5217b19ea1d48101a666284867eab9d7328eb3949dcae5d8",
+    "plant_left_edge": 1259,
+    "player_right_offset": 13,
+    "earliest_checked": 7115,
+    "strongest_prior_7146_x16": 21142
+  },
+  "validation": {
+    "precheck_updates": 1396,
+    "existing_running_clearances": 20,
+    "checked_postplant_air_updates": 780
+  },
+  "exact": {
+    "7114": {
+      "states": [
+        5,
+        24,
+        106,
+        121,
+        333
+      ],
+      "checks": 1560,
+      "safe_before_plant": 89,
+      "leading": [
+        [
+          [
+            20422,
+            [
+              40,
+              116,
+              40,
+              2,
+              1,
+              false,
+              0
+            ]
+          ],
+          19932,
+          [
+            29,
+            76,
+            29,
+            2,
+            1,
+            false,
+            7
+          ],
+          [
+            3,
+            65,
+            2,
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            20409,
+            [
+              40,
+              172,
+              40,
+              2,
+              1,
+              false,
+              0
+            ]
+          ],
+          19930,
+          [
+            27,
+            132,
+            27,
+            2,
+            1,
+            false,
+            7
+          ],
+          [
+            3,
+            65,
+            2,
+            1,
+            0
+          ]
+        ]
+      ]
+    },
+    "7115": {
+      "states": [
+        5,
+        24,
+        106,
+        444,
+        530
+      ],
+      "checks": 2592,
+      "safe_before_plant": 184,
+      "leading": [
+        [
+          [
+            20417,
+            [
+              40,
+              144,
+              40,
+              2,
+              1,
+              false,
+              0
+            ]
+          ],
+          19932,
+          [
+            28,
+            104,
+            28,
+            2,
+            1,
+            false,
+            7
+          ],
+          [
+            3,
+            65,
+            1,
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            20407,
+            [
+              40,
+              172,
+              40,
+              2,
+              1,
+              false,
+              0
+            ]
+          ],
+          19928,
+          [
+            27,
+            132,
+            27,
+            2,
+            1,
+            false,
+            7
+          ],
+          [
+            1,
+            65,
+            1,
+            2,
+            1
+          ]
+        ]
+      ]
+    }
+  },
+  "native": {
+    "first_stops": {
+      "7151": 16
+    },
+    "earliest_foot": {
+      "frame": 7151,
+      "x": 1333.5625,
+      "y": 128,
+      "camera": 1202,
+      "separation": 131,
+      "speed": 40,
+      "y_speed": 0,
+      "force": 136,
+      "facing": 2,
+      "moving": 1,
+      "state": 0,
+      "engine": 8,
+      "timer": 0,
+      "collision": 255,
+      "scroll": 2,
+      "destination": [
+        47,
+        0
+      ],
+      "slots": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "ids": [
+        0,
+        13,
+        2,
+        13,
+        0,
+        0
+      ],
+      "trial": "launch7115-p1-a11"
+    },
+    "best_safe": {
+      "frame": 7157,
+      "x": 1347.9375,
+      "y": 128,
+      "camera": 1216,
+      "separation": 131,
+      "speed": 40,
+      "y_speed": 0,
+      "force": 224,
+      "facing": 1,
+      "moving": 1,
+      "state": 0,
+      "engine": 8,
+      "timer": 0,
+      "collision": 255,
+      "scroll": 2,
+      "destination": [
+        47,
+        0
+      ],
+      "slots": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "ids": [
+        0,
+        13,
+        2,
+        13,
+        0,
+        0
+      ],
+      "trial": "launch7115-p2-a9"
+    },
+    "max_7146_x16": 21142,
+    "gain_over_prior_best_x16": 0,
+    "receipt": {
+      "batch": "carry",
+      "trials": 28,
+      "advances": 8610,
+      "trace_sha256": "02adf1dd0b907b0eb2cd8d7f8e64c168669f8232b28dc60b6c716255721e079c"
+    }
+  },
+  "pinned": {
+    "movie_sha256": "1ef369bfe2c48ed6250c61e0883f0aec937aecd35b537ef392d64826e8187c75",
+    "trace_sha256": "6c8f64c60461adafcb67b813c3da9aedc74c0a9ef85b43b46294dfcf3e11f4c7",
+    "matching_native_samples": 48,
+    "destination_rewrite": 7159,
+    "loaded_entrance": 8,
+    "points": [
+      {
+        "frame": 7146,
+        "x": 1320.4375,
+        "y": 110,
+        "camera": 1189,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 4,
+        "force": 188,
+        "facing": 2,
+        "moving": 1,
+        "state": 1,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 3,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          2,
+          13,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 7157,
+        "x": 1347.9375,
+        "y": 128,
+        "camera": 1216,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 0,
+        "force": 224,
+        "facing": 1,
+        "moving": 1,
+        "state": 0,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          2,
+          13,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 7158,
+        "x": 1350.4375,
+        "y": 128,
+        "camera": 1219,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 0,
+        "force": 16,
+        "facing": 1,
+        "moving": 1,
+        "state": 0,
+        "engine": 3,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 3,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          2,
+          13,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 7159,
+        "x": 1350.4375,
+        "y": 129,
+        "camera": 1222,
+        "separation": 128,
+        "speed": 40,
+        "y_speed": 0,
+        "force": 16,
+        "facing": 1,
+        "moving": 1,
+        "state": 0,
+        "engine": 3,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 3,
+        "destination": [
+          66,
+          8
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          2,
+          13,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 7160,
+        "x": 1350.4375,
+        "y": 130,
+        "camera": 1225,
+        "separation": 125,
+        "speed": 40,
+        "y_speed": 0,
+        "force": 16,
+        "facing": 1,
+        "moving": 1,
+        "state": 0,
+        "engine": 3,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 3,
+        "destination": [
+          66,
+          8
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          2,
+          13,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 7206,
+        "x": 1350.4375,
+        "y": 176,
+        "camera": 1272,
+        "separation": 78,
+        "speed": 40,
+        "y_speed": 0,
+        "force": 16,
+        "facing": 1,
+        "moving": 1,
+        "state": 0,
+        "engine": 3,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 3,
+        "destination": [
+          66,
+          8
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          13,
+          2,
+          13,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 7208,
+        "x": 0.0,
+        "y": 0,
+        "camera": 2048,
+        "separation": -2048,
+        "speed": 0,
+        "y_speed": 0,
+        "force": 0,
+        "facing": 0,
+        "moving": 0,
+        "state": 0,
+        "engine": 0,
+        "timer": 0,
+        "collision": 0,
+        "scroll": 0,
+        "destination": [
+          66,
+          8
+        ],
+        "slots": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ids": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 7239,
+        "x": 2072.0,
+        "y": 34,
+        "camera": 2048,
+        "separation": 24,
+        "speed": 0,
+        "y_speed": 0,
+        "force": 0,
+        "facing": 1,
+        "moving": 0,
+        "state": 2,
+        "engine": 7,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 0,
+        "destination": [
+          65,
+          8
+        ],
+        "slots": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ids": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  }
+}
