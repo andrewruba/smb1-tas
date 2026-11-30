@@ -45,3 +45,57 @@ the bridge with equal or better camera separation. The real
 bridge gate is X911.625 at raw 40 and 132 integer camera pixels.
 A pass earns the source and World 8 timing replay. Keep bulk
 receipts under ignored `local/experiments/E458/`.
+
+## Results
+
+The two openings reproduce 453 archived control updates and
+complete 724,680 gameplay movement and probe checks. The X680
+arm produces 13 new first-foot states. After the six inward
+feet on 6920 it ties E179 at X797.8125. Testing all 4,008 next
+inputs across its 501 retained states reaches at most X797.9375
+before the Y66 side probe on 6921. No left probe reaches the
+brick and no east correction occurs.
+
+The X681 arm produces 318 new first-foot states. The selected
+opening reaches X792.9375/Y54 with force 244 on 6915. It gains
+1/16 pixel by the last deep foot on 6921 and keeps that lead
+through both side corrections and the lower-brick landing.
+The [selected running movie](candidates/refined-stacked-strip.fm2)
+retains **1/16 pixel** on the last held update and through the
+frame-6982 bridge. Horizontal force matches the E220 control
+from the 6923 contact through the tracked downstream samples.
+
+| Checkpoint | E220 control X | E458 selected X | Shared camera | Shared raw speed |
+| --- | ---: | ---: | ---: | ---: |
+| Last deep foot, 6921 | 798.8125 | 798.875 | 681 | 0 |
+| Lower-brick support, 6934 | 807.3125 | 807.375 | 681 | 18 |
+| Last held update, 6938 | 812.6875 | 812.75 | 681 | 24 |
+| Bridge, 6982 | 914.3125 | 914.375 | 783 | 40 |
+
+Pinned FCEUX 2.8.0 replays the control and two leaders from
+power-on. The control matches 62 archived full-RAM samples and
+each new movie matches all 30 modeled movement updates.
+The second leader ties the held X at raw 23, reaching
+X913.6875 on 6982. The improved hold is **1/4 pixel short** of
+the next camera pixel. The selected bridge has running pace
+and 131 integer camera pixels. No source or World 8 timing
+replay qualifies under these bounds.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+set -o pipefail
+experiment=experiments/E458-four-two-stacked-strip-contact-phase
+out=local/experiments/E458
+mkdir -p "$out"
+python3 -B "$experiment/contact.py" model > "$out/model.json"
+python3 -B "$experiment/contact.py" export
+observer=experiments/E105-eight-four-nearer-fish/verify.py
+control=experiments/E220-four-two-upper-side-timer/candidates/refined-first-strip-hold.fm2
+export QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy
+python3 -B "$observer" --movie "$control" --out "$out/pin-control" --start 6921 --end 6982
+for leader in leader-1 leader-2; do
+  python3 -B "$observer" --movie "$out/$leader.fm2" --out "$out/pin-$leader" --start 6908 --end 6982
+done
+python3 -B "$experiment/contact.py" report | diff -u "$experiment/evidence.json" -
+```
