@@ -64,3 +64,51 @@ arc before the second contact, an actor-assisted move or an earlier
 starting state falls outside the comparison. Save the scalar checks,
 pinned observations and result under E383. Keep any bulk output under
 ignored `local/experiments/E383/`.
+
+## Results
+
+The pinned E346 stop on 6938 moves one pixel west after the running
+step, clears raw speed and sets timer 16. The timer is 1 on 6953. On
+6954 the camera first moves again, from X740 to X741. PRG0 decrements
+the timer before dispatching the game routine (126–141). In player
+control, movement precedes `ScrollHandler`, then background collision
+(4391–4415). A deep foot jumps straight to `ImpedePlayerMove`
+(11215–11220). The ordinary side path calls it once and returns
+(11331–11334). Across 159 archived updates, the Goombas are at
+X633–739 and the lift stays at X940 with zero horizontal carry. Its
+box cannot give the player a second correction at the strip.
+
+Dry airborne control calls friction once when a direction is present
+and otherwise coasts (4748–4796). The walking cap is 24 and the
+running cap is 40. From positive raw at least 25, the cached absolute
+speed selects the running cap. Below 25, either cap preserves
+positive speed when accelerating. Subtraction can drop positive raw
+speed by at most two. Friction and clamp order come from PRG0
+4991–5048 and 5091–5135. The eastward correction requires incoming
+raw zero or negative, while the westward correction accepts raw
+zero or positive (11547–11578).
+
+The [compact evidence](evidence.json) records 2,196 scalar checks,
+including all 256 starting force phases at the eight critical
+runway lengths. Regaining raw +40 from zero needs at least 22
+updates and costs at least 418 sixteenths of a pixel compared with
+running continuously. A 16-update gap costs at least 374 ticks
+even with a free pixel east on its closing correction. Granting
+an eastward correction regardless of speed rules out gaps of at
+least 18 updates on the 823-tick budget. The signed calculation
+checks both directions across every available two-reset gap.
+
+| Reset sequence with an expired hold | Minimum granted pace loss | Upper X on 6982 at raw +40 |
+| --- | ---: | ---: |
+| Two resets, second westward | 840 ticks | 910.5625 |
+| Two resets, second eastward | 934 ticks | 904.6875 |
+| Three or more resets | 830 ticks | 911.1875 |
+
+The most favorable case remains **7/16 pixel short** of X911.625.
+No controller history qualifies for a replay through the bridge or
+source pipe. [Result row](results.csv)
+
+```sh
+python3 -B experiments/E383-four-two-separate-strip-holds/holds.py \
+  | diff -u experiments/E383-four-two-separate-strip-holds/evidence.json -
+```

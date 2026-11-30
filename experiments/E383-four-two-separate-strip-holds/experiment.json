@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "E383",
   "title": "Bound separate camera holds at the second 4-2 brick strip",
-  "status": "planned",
+  "status": "no_gain",
   "baseline_record": "R000",
   "created_at": "2026-11-29",
-  "summary": "Check whether any expired second-strip camera hold can be restarted without losing the raw speed and X position needed on 6982.",
+  "summary": "An expired second-strip camera hold costs at least 830 sixteenths of a pixel within the dry running family. The strongest bound is X911.1875 at raw 40 on 6982, 7/16 short of the position gate.",
   "record_ids": []
 }

@@ -58,3 +58,29 @@ states hidden within an E353 group remain to be checked.
    and World 8 timing continuation. Keep simultaneous directions,
    original movie commands and controller 2. Store bulk outputs
    under ignored `local/experiments/E386/`.
+
+## Result
+
+The head-motion conversion agrees with all five E353 native bump
+controls, including the full two-update neighborhood of the pinned
+6813 hit. The 14 starting roots complete **664,688** movement checks.
+The broad predecessor bound leaves **276** distinct first head
+outcomes, and none qualifies for running speed in air. Their
+descent corridors match the verified map with no earlier side or
+foot correction.
+
+The best favorable carry begins the bump on **6814** at X496/Y77,
+raw and cached speed 24, with camera X364. Granting the first Y112
+support on 6826 and the maximum subsequent acceleration and hold
+reaches only **X552.75** on 6843, 11.375 pixels short of X564.125.
+The arithmetic completes without a cap or fallback, and no head
+state qualifies for native continuation. This covers the named
+starting roots and the X496/Y80 first-bump window. It does not
+make a claim about different ceiling tiles or later bumps.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+python3 -B experiments/E386-four-two-running-ceiling-bump/shelf_bump.py \
+  | diff -u experiments/E386-four-two-running-ceiling-bump/evidence.json -
+```

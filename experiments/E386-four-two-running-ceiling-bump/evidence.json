@@ -1,0 +1,449 @@
+{
+  "controls": {
+    "shelf": {
+      "remake": {
+        "updates": 47,
+        "reason": null,
+        "trace_sha256": "a3a4e19b8283b40b31cd1c37924ce74de6762621f87ddf471ede68fa8b267afb",
+        "movie_sha256": "192f82846d338f925eaf93a8cb81086429cdc2ed407f4140b370aa3c35be9b79"
+      },
+      "early": {
+        "updates": 47,
+        "reason": null,
+        "trace_sha256": "0d0067ef01875b7b15c68b6618c3ed0b75bc7ac34f617d7a8efa36ff562e651c",
+        "movie_sha256": "e7b2e191d6b03a8b801665f3125d035aeac8b7586253f88b98b52703f56b5b46"
+      },
+      "speed": {
+        "updates": 28,
+        "reason": {
+          "frame": 6825,
+          "reason": "head hits a mutable block"
+        },
+        "trace_sha256": "6509bf06dd9d3f513b3ee51e48c9ed808060a1c1a9aef928bae1315a81c98ff5",
+        "movie_sha256": "2274bd42b248c6123acbb255386f6420be4c1ba78b4849fa54ea30ea0b4145fa"
+      },
+      "best-held-camera": {
+        "updates": 47,
+        "reason": null,
+        "trace_sha256": "334852613eda9d941086b310749fc601e2d5e4e5d6b4872708a8fbf5a90fbfe3",
+        "movie_sha256": "4c3623e6074b4ca62e5d4e114eb1d39896b8346877b79a73ffb84c5af625fb42"
+      },
+      "best-pace": {
+        "updates": 47,
+        "reason": null,
+        "trace_sha256": "66f3c60494ea6677efeb560cc7ad51140a16152ac2de4207bf5f9446dbdf0c93",
+        "movie_sha256": "cfc62e3b7ed5c89058177b8f7e14549f87f26d536477f32eccd4d2d72993a95c"
+      }
+    },
+    "phases": {
+      "known_launches": 2400,
+      "phase_trace_sha256": "3b2788d175f8ab4634b8f19cb6f2f1e29be61c9bfbec70ed5c4eb682e1e8a7f8"
+    },
+    "head_controls": [
+      {
+        "frame": 6814,
+        "x": 495.0,
+        "y": 77,
+        "speed": 24,
+        "cache": 24,
+        "camera": 361,
+        "phase": [
+          16,
+          240,
+          112
+        ],
+        "movie_sha256": "8b8d487bfff8c7f9d33dfda0187decac68bb91fb9423a4bcad50383a172dab6c"
+      },
+      {
+        "frame": 6815,
+        "x": 497.0,
+        "y": 77,
+        "speed": 24,
+        "cache": 24,
+        "camera": 364,
+        "phase": [
+          16,
+          240,
+          112
+        ],
+        "movie_sha256": "fa15e90df1278fb7e48445387078f651b71d9fbe52129c7d6333033a9046f7a0"
+      },
+      {
+        "frame": 6814,
+        "x": 495.0,
+        "y": 77,
+        "speed": 24,
+        "cache": 24,
+        "camera": 361,
+        "phase": [
+          16,
+          240,
+          112
+        ],
+        "movie_sha256": "4a2898d87338f551199b8bbfd27b56e5874debf338109e1d7e15b4837e19cac6"
+      },
+      {
+        "frame": 6815,
+        "x": 497.0,
+        "y": 77,
+        "speed": 24,
+        "cache": 24,
+        "camera": 364,
+        "phase": [
+          16,
+          240,
+          112
+        ],
+        "movie_sha256": "1a24230f21ed4088bf204e6cb38ae20816cc1dfbd52947427b9313f064231235"
+      },
+      {
+        "frame": 6813,
+        "x": 493.3125,
+        "y": 77,
+        "speed": 24,
+        "cache": 24,
+        "camera": 361,
+        "phase": [
+          16,
+          240,
+          112
+        ],
+        "movie_sha256": "31fff02a1fedf66a293cb43cd52a06a45cfa70503b35abdeab78eded53de3348"
+      }
+    ],
+    "head_pin_sha256": "94f6d7f3921f4efa1efd3d745c67961ec994f33b3312cdcf5e9f65d6410019cb"
+  },
+  "result": {
+    "moves": 664688,
+    "outcomes": {
+      "remake": {
+        "moves": 78544,
+        "peak": 608,
+        "pace_camera_pruned": 51283,
+        "new_head_states": 240,
+        "final_date": 6816,
+        "interrupt": null
+      },
+      "early": {
+        "moves": 81112,
+        "peak": 634,
+        "pace_camera_pruned": 52957,
+        "new_head_states": 36,
+        "final_date": 6816,
+        "interrupt": null
+      },
+      "speed": {
+        "moves": 11184,
+        "peak": 110,
+        "pace_camera_pruned": 8212,
+        "final_date": 6811,
+        "interrupt": null
+      },
+      "f32-neutral": {
+        "moves": 78304,
+        "peak": 608,
+        "pace_camera_pruned": 51131,
+        "final_date": 6816,
+        "interrupt": null
+      },
+      "f32-last": {
+        "moves": 16456,
+        "peak": 142,
+        "pace_camera_pruned": 11710,
+        "final_date": 6814,
+        "interrupt": null
+      },
+      "f36-neutral": {
+        "moves": 78304,
+        "peak": 608,
+        "pace_camera_pruned": 51131,
+        "final_date": 6816,
+        "interrupt": null
+      },
+      "f36-last": {
+        "moves": 16456,
+        "peak": 142,
+        "pace_camera_pruned": 11710,
+        "final_date": 6814,
+        "interrupt": null
+      },
+      "f44-neutral": {
+        "moves": 78544,
+        "peak": 608,
+        "pace_camera_pruned": 51283,
+        "final_date": 6816,
+        "interrupt": null
+      },
+      "f44-last": {
+        "moves": 16984,
+        "peak": 142,
+        "pace_camera_pruned": 12062,
+        "final_date": 6814,
+        "interrupt": null
+      },
+      "f48-neutral": {
+        "moves": 78688,
+        "peak": 608,
+        "pace_camera_pruned": 51437,
+        "final_date": 6816,
+        "interrupt": null
+      },
+      "f48-last": {
+        "moves": 17136,
+        "peak": 141,
+        "pace_camera_pruned": 12230,
+        "final_date": 6814,
+        "interrupt": null
+      },
+      "f52-neutral": {
+        "moves": 78688,
+        "peak": 608,
+        "pace_camera_pruned": 51437,
+        "final_date": 6816,
+        "interrupt": null
+      },
+      "f52-last": {
+        "moves": 17304,
+        "peak": 144,
+        "pace_camera_pruned": 12378,
+        "final_date": 6814,
+        "interrupt": null
+      },
+      "e311-last": {
+        "moves": 16984,
+        "peak": 142,
+        "pace_camera_pruned": 12062,
+        "final_date": 6814,
+        "interrupt": null
+      }
+    },
+    "distinct_head_states": 276,
+    "running_head_states": 0,
+    "unverified_descent_probes": 0,
+    "leaders": [
+      {
+        "cap": 24,
+        "earliest_support": 6826,
+        "unverified_probe": null,
+        "joint_x": 552.75,
+        "pace_x": 552.75,
+        "eligible": false,
+        "frame": 6814,
+        "x": 496.0,
+        "y": 77,
+        "camera": 364,
+        "gap": 132,
+        "speed": 24,
+        "force": 48,
+        "timer": 0,
+        "cached": 24,
+        "predecessor": "remake"
+      },
+      {
+        "cap": 24,
+        "earliest_support": 6826,
+        "unverified_probe": null,
+        "joint_x": 552.75,
+        "pace_x": 552.75,
+        "eligible": false,
+        "frame": 6814,
+        "x": 496.0,
+        "y": 77,
+        "camera": 364,
+        "gap": 132,
+        "speed": 24,
+        "force": 208,
+        "timer": 0,
+        "cached": 24,
+        "predecessor": "remake"
+      },
+      {
+        "cap": 24,
+        "earliest_support": 6826,
+        "unverified_probe": null,
+        "joint_x": 552.75,
+        "pace_x": 552.75,
+        "eligible": false,
+        "frame": 6814,
+        "x": 496.0,
+        "y": 77,
+        "camera": 364,
+        "gap": 132,
+        "speed": 24,
+        "force": 48,
+        "timer": 0,
+        "cached": 24,
+        "predecessor": "remake"
+      },
+      {
+        "cap": 24,
+        "earliest_support": 6826,
+        "unverified_probe": null,
+        "joint_x": 552.75,
+        "pace_x": 552.75,
+        "eligible": false,
+        "frame": 6814,
+        "x": 496.0,
+        "y": 77,
+        "camera": 364,
+        "gap": 132,
+        "speed": 24,
+        "force": 208,
+        "timer": 0,
+        "cached": 24,
+        "predecessor": "remake"
+      },
+      {
+        "cap": 24,
+        "earliest_support": 6826,
+        "unverified_probe": null,
+        "joint_x": 552.75,
+        "pace_x": 552.75,
+        "eligible": false,
+        "frame": 6814,
+        "x": 496.0,
+        "y": 77,
+        "camera": 364,
+        "gap": 132,
+        "speed": 24,
+        "force": 112,
+        "timer": 0,
+        "cached": 24,
+        "predecessor": "remake"
+      },
+      {
+        "cap": 24,
+        "earliest_support": 6826,
+        "unverified_probe": null,
+        "joint_x": 552.75,
+        "pace_x": 552.75,
+        "eligible": false,
+        "frame": 6814,
+        "x": 496.0,
+        "y": 77,
+        "camera": 364,
+        "gap": 132,
+        "speed": 24,
+        "force": 112,
+        "timer": 0,
+        "cached": 24,
+        "predecessor": "remake"
+      },
+      {
+        "cap": 24,
+        "earliest_support": 6826,
+        "unverified_probe": null,
+        "joint_x": 552.6875,
+        "pace_x": 552.6875,
+        "eligible": false,
+        "frame": 6814,
+        "x": 495.9375,
+        "y": 77,
+        "camera": 363,
+        "gap": 132,
+        "speed": 23,
+        "force": 48,
+        "timer": 0,
+        "cached": 23,
+        "predecessor": "remake"
+      },
+      {
+        "cap": 24,
+        "earliest_support": 6826,
+        "unverified_probe": null,
+        "joint_x": 552.6875,
+        "pace_x": 552.6875,
+        "eligible": false,
+        "frame": 6814,
+        "x": 495.9375,
+        "y": 77,
+        "camera": 363,
+        "gap": 132,
+        "speed": 23,
+        "force": 48,
+        "timer": 0,
+        "cached": 23,
+        "predecessor": "remake"
+      },
+      {
+        "cap": 24,
+        "earliest_support": 6826,
+        "unverified_probe": null,
+        "joint_x": 552.625,
+        "pace_x": 552.625,
+        "eligible": false,
+        "frame": 6814,
+        "x": 495.875,
+        "y": 77,
+        "camera": 363,
+        "gap": 132,
+        "speed": 22,
+        "force": 144,
+        "timer": 0,
+        "cached": 22,
+        "predecessor": "remake"
+      },
+      {
+        "cap": 24,
+        "earliest_support": 6826,
+        "unverified_probe": null,
+        "joint_x": 552.625,
+        "pace_x": 552.625,
+        "eligible": false,
+        "frame": 6814,
+        "x": 495.875,
+        "y": 77,
+        "camera": 363,
+        "gap": 132,
+        "speed": 22,
+        "force": 144,
+        "timer": 0,
+        "cached": 22,
+        "predecessor": "remake"
+      },
+      {
+        "cap": 24,
+        "earliest_support": 6826,
+        "unverified_probe": null,
+        "joint_x": 552.625,
+        "pace_x": 552.625,
+        "eligible": false,
+        "frame": 6814,
+        "x": 495.875,
+        "y": 77,
+        "camera": 363,
+        "gap": 132,
+        "speed": 24,
+        "force": 48,
+        "timer": 0,
+        "cached": 24,
+        "predecessor": "remake"
+      },
+      {
+        "cap": 24,
+        "earliest_support": 6826,
+        "unverified_probe": null,
+        "joint_x": 552.625,
+        "pace_x": 552.625,
+        "eligible": false,
+        "frame": 6814,
+        "x": 495.875,
+        "y": 77,
+        "camera": 363,
+        "gap": 132,
+        "speed": 24,
+        "force": 48,
+        "timer": 0,
+        "cached": 24,
+        "predecessor": "remake"
+      }
+    ],
+    "eligible": [],
+    "projection": {
+      "states": 8815,
+      "reset_checks": 77628,
+      "fallback": 0,
+      "limited": false
+    }
+  }
+}
