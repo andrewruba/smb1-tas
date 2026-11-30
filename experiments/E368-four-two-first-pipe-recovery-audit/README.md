@@ -45,3 +45,49 @@ mechanism to realize the additional movement.
    comparisons E350 and E356 already used E342’s wider terminal
    score. Use only the retained traces, verified map and original
    game routines. Keep full local inputs outside the tracked report.
+
+## Result
+
+The original-start E345 witness lands on the right pipe at
+X937.75/Y128 on 7659 with raw speed −24. Both scorers reach only
+X813.75 on 7710, **13/16 pixel east** of the World 8 mouth limit.
+The broader score gives no additional movement at this speed.
+
+The trace check reads 55,109 rows from 70 retained files. It scores
+387 first crossings in 33 files. Nine scores change and zero new
+observations qualify. The closest changed case is grounded raw −13
+at X955.875/Y128 on 7655. Its score improves from X828.9375 to
+X828.875, still 15.9375 pixels short.
+
+For both dry profiles, a first ordinary fall that stays airborne
+must reach at least X957 before the invalid-foot band. A deep foot
+can shift west by at most one pixel. In the Y48–55 roof-side band,
+westward air speed caps at raw −24 and a left-side collision adds
+an eastward pixel. Each blocked update loses at most half a pixel
+west. This yields X953 at the last blocked sample for fraction 248
+and X952 for fraction zero. The next 19 updates have clear probes
+through first pipe height, west of the separately bounded east wall.
+
+| Retained vertical fraction | Earliest first pipe height | Least first-height X at speed ≥ 0 | X on 7710 with the wider score |
+| --- | ---: | ---: | ---: |
+| 248 | 7654 | 934.25 | 814.5 |
+| 0 | 7655 | 933.25 | 816 |
+
+A negative terminal speed can change the score only at raw −13
+through −1. Backward speed limits put these arrivals at or east
+of X925.75, so they cannot bypass the right pipe on its west.
+The eastern bypass at X957 or farther east also misses, even with
+instant raw −40. For a right-pipe landing, it takes at least four
+updates to leave west of X916 at full cap and six more to fall to
+Y136, where the side probe can touch the pipe. The normal score
+already grants a full westward pixel from update eight onward.
+Eastward departure also leaves the pipe on the wrong side for a
+westward correction. The 1,669 arithmetic steps therefore close
+the scoring difference for these two stock fall profiles.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+python3 -B experiments/E368-four-two-first-pipe-recovery-audit/audit.py \
+  | diff -u experiments/E368-four-two-first-pipe-recovery-audit/evidence.json -
+```

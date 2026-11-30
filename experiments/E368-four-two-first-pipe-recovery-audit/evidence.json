@@ -1,0 +1,86 @@
+{
+  "mouth": 812.9375,
+  "deadline": 7710,
+  "witness": {
+    "frame": 7659,
+    "x": 937.75,
+    "y": 128,
+    "raw_speed": -24,
+    "state": 0,
+    "E345": 813.75,
+    "E342": 813.75,
+    "movie_sha256": "a5dd6b06bcee8df9231d108d8a7a85ded5109ed149f5f9563eb956fb894aa1a9",
+    "trace_sha256": "774d8e1c7c977e8a8fd16ef63cd7cbcfe95c001ca3d5a61474b3145a4fbfe84f",
+    "miss_pixels": 0.8125
+  },
+  "geometry": {
+    "columns_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "listing_sha256": "7632fbed440361dad1e447dbbdc9bd3896b1540e541504e7de195b6a1084eee3",
+    "E336_evidence_sha256": "79999c322759f7c26ddd708221c7f09b783beb322296306f72545d357187526b",
+    "wall_return_bound": 814.25,
+    "opening_x": 62.0625,
+    "roof_edge": 957,
+    "pipe_left_edge": 916,
+    "side_probe_y": 24,
+    "first_pipe_side_y": 136
+  },
+  "bounds": {
+    "profiles": {
+      "248": {
+        "control": {
+          "trace_sha256": "def79bd2360e3f03c8af84ffdbe19600819af1035c67159ad5059e8915f312e1",
+          "release": 7631
+        },
+        "last_blocked_age": 9,
+        "last_blocked_y": 52,
+        "extreme_x_last_blocked": 953.0,
+        "free_updates": 19,
+        "earliest_first_height": 7654,
+        "first_height_x_nonnegative": 934.25,
+        "nonnegative_X_on_deadline": 814.5,
+        "first_height_x_at_least_minus_13": 926.75
+      },
+      "0": {
+        "control": {
+          "trace_sha256": "ab15805b9eb445f02cdb403ae664f4796919b4ed6bc262db8683e9f772a90395",
+          "release": 7631
+        },
+        "last_blocked_age": 10,
+        "last_blocked_y": 55,
+        "extreme_x_last_blocked": 952.0,
+        "free_updates": 19,
+        "earliest_first_height": 7655,
+        "first_height_x_nonnegative": 933.25,
+        "nonnegative_X_on_deadline": 816.0,
+        "first_height_x_at_least_minus_13": 925.75
+      }
+    },
+    "west_edge_updates": 4,
+    "drop_updates": 6,
+    "first_slow_west_pipe_side_update": 10,
+    "first_west_pipe_side_after_east_exit": 17,
+    "weak_ramp_updates": 7,
+    "east_bypass_X_on_deadline": 817.0,
+    "arithmetic_steps": 1669
+  },
+  "archived": {
+    "eligible_files": 70,
+    "total_bytes": 242450190,
+    "trace_rows": 55109,
+    "files_with_crossings": 33,
+    "first_crossings": 387,
+    "changed_scores": 9,
+    "newly_qualifying": [],
+    "closest_changed": {
+      "frame": 7655,
+      "x": 955.875,
+      "y": 128,
+      "raw_speed": -13,
+      "state": 0,
+      "E345": 828.9375,
+      "E342": 828.875,
+      "trace": "E330/leaders-001/trace.csv",
+      "episode": "j7611-h1-p2-g1-b7618-2"
+    }
+  }
+}
