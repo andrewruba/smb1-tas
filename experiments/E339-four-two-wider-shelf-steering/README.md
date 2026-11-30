@@ -50,3 +50,18 @@ ports and all movie commands. Independently pin up to two selected
 outcomes. A measured qualifying carry earns a dedicated source and
 split check. Keep trial dumps and unused exports in
 `local/experiments/E339/`.
+
+### Complete the capped positive-speed comparisons
+
+The initial model reached its per-root advance limit for seven
+raw +1 starts on 6816 or 6817. Repeat only those roots with a pace
+prune after the independent steering window. From any current raw
+speed, grant two raw units of acceleration per subsequent update
+up to 40. Where that allowance is below a pixel, grant a full
+eastward pixel instead. `ImpedePlayerMove` only adds that pixel at
+nonpositive raw speed and resets it, so this grants at least the
+progress of a modeled terrain correction as well as dry movement.
+The bound gives the extra position through 6843 independently of
+the camera and shelf. Discard a prefix only when even this grant
+cannot reach X564.125. Keep a separate count for pruned states, with
+up to five million advances and 400,000 states per repeated root.

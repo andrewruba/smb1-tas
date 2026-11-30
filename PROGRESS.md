@@ -345,6 +345,7 @@ R000 is the published reference. Later entries are locally verified project best
 | [E337: Steer through the first 4-2 strip's deep foot contacts](experiments/E337-four-two-deep-foot-steering/README.md) | active | R000 | Compare the first X800 strip's deep-foot steering and upper-side recovery jointly across the archived running phases. |
 | [E338: Prepare facing before the 4-2 warp-roof hop](experiments/E338-four-two-facing-roof-hop/README.md) | planned | R000 | Test opposite-facing and simultaneous-direction grounded preparation before fresh warp-roof hops, then steer the falling corner and check the 7710 World 8 pipe deadline. |
 | [E339: Extend independent steering at the first 4-2 shelf](experiments/E339-four-two-wider-shelf-steering/README.md) | planned | R000 | Compare a wider six-update steering window from the three pinned E333 floor states and the eleven verified E316 approaches. |
+| [E340: Compare different contact geometry at the second 4-2 strip](experiments/E340-four-two-second-strip-geometry/README.md) | active | R000 | Compare different first-foot heights and side-to-floor timings at the X864 strip, then optimize the held-camera recovery for the earlier source pipe. |
 
 See [the workflow](docs/WORKFLOW.md) for experiment setup, promotion, and commit conventions.
 Regenerate with `python3 scripts/update_progress.py`; verify with `python3 scripts/update_progress.py --check`.
