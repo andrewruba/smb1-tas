@@ -93,3 +93,44 @@ gate before testing a drop as new.
 The comparison fixes the A4 first hop and the immediate second
 launch. Longer or shorter first holds, a later second launch and
 other contact geometry remain separate.
+
+## Pinned reland and second-jump movement
+
+The A4 returns to normal Y32 support on 7572 at X822.0625,
+raw and cached speed 40, force 244, facing left, moving right
+and stored Y fraction 112. Right+B+A on 7573 starts the second
+jump at X824.5625 and resets the vertical fraction to zero.
+The air brake on 7574 reaches X826.9375/Y22 at raw 38 and
+force 244 while still facing left. All 29 original-start FCEUX
+RAM samples match native.
+
+## Exact downward gate comparison
+
+All 64 E402 button preparations preserve the pinned A4
+reland after 19,520 prefix and hop checks. The first hop adds
+80 to horizontal force modulo 256. The evidence maps each
+reland force to its E402 input preparation.
+
+The old E356 ground and air comparison reproduces the
+archived gate counts in 5,969,844 movement checks. The E374
+receipt independently confirms zero additional states in
+these three cells. The new comparison takes 118,110 movement
+checks with a peak of 830 states.
+
+| Second A hold | First downward gate | Admitted from new roots | Identical to checked gate states | New drop states |
+| --- | ---: | ---: | ---: | ---: |
+| 30 updates | 7628 | 0 | 0 | 0 |
+| 31 updates | 7628 | 0 | 0 | 0 |
+| 32 updates | 7629 | 316 | 316 | 0 |
+
+The measured early second-jump motion yields no additional
+position and motion pair at the required downward gates. No
+new drop qualifies for playback or timing. The verified World
+8 latch stays 7711.
+
+[Pinned movie](candidates/early-left-a4-relay.fm2) · [Evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+python3 -B experiments/E415-four-two-earliest-left-second-drop/second_drop.py compare \
+  | diff -u experiments/E415-four-two-earliest-left-second-drop/evidence.json -
+```
