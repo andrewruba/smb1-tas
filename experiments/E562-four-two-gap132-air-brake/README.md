@@ -43,3 +43,47 @@ the change using the already verified ordered foot and side probes.
    inputs. Any project timing gain still needs World 8 by 7710,
    playable 8-1 by 7912 and a faster calibrated displayed axe.
    Keep bulk evidence under ignored local E562.
+
+### Measure the remaining 7166 distance
+
+If the real comparison ties 7167, make a separate pass with the
+same actual inputs and a 7166 deadline. Only at the final Down,
+grant up to 2.5 more pixels of X with the ordinary camera at
+gap 132, then run the same horizontal update and ordered foot
+check. Use another eight million checks and the same state limit.
+Record the smallest useful hypothetical position gain separately
+from all physical controller results.
+
+## Results
+
+The 72 tall-jump histories take 11,028 native updates. Thirteen
+distinct plant-free descents hold the E551 cap line to the
+source, including eight at source support on 7157, two on
+7158, and three on 7159. The ordered calculation matches all
+117 common updates from the selected native descents and 17
+updates from the original-start E558 brake and approach.
+
+The actual-position comparison completes **3,955,237** ordered
+checks. It admits zero latches through 7166 and 456 eligible
+state/input pairs on 7167. Its strongest preceding pose is
+**X1348.0 at raw 17 on 7166**, tying E558. One such model starts
+with the new 7107 A15 descent and brakes in the air on 7156–7157.
+The alternate geometry and brake do not advance the known gate,
+so the comparison has no new pinned candidate.
+
+The separate terminal-position comparison uses **2,101,070**
+checks. Its closest 7166 setup reaches X1346.1875 at raw 17
+on the preceding update. Granting **29/16 pixel** would bring
+that pose to X1348.0, allowing Down to reach X1348.9375 at
+camera X1216 with zero whole-pixel movement. This is a target
+for an earlier physical position gain on this branch. The
+actual route still enters on 7167, and the project-best
+correct entry remains 7161.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+set -o pipefail
+experiment=experiments/E562-four-two-gap132-air-brake
+python3 -B "$experiment/air_brake.py" | diff -u "$experiment/evidence.json" -
+```
