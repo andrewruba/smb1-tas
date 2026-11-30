@@ -97,3 +97,70 @@ the 6938–6942 first deep stop window and one uninterrupted hold.
 Shallow relands, new head bumps, later first resets and actor
 interactions remain separate. Keep compact evidence here and
 bulk observations under ignored `local/experiments/E416/`.
+
+## Results
+
+The [geometry screen](evidence-geometry.json) completes all 693
+dated profiles in 1,382,223 checks. It finds 1,350 distinct first
+stops and nine joint projections. Every projection uses a running
+A11 jump on 6924, 6925 or 6926, first contacts at Y118 on 6940,
+6941 or 6942, and starts its hold at camera X744, X745 or X746.
+The best relaxed separation is 133.6875. That projection includes
+the known E130 control, which measures 131.75 at the end of its hold.
+
+The [exact comparison](evidence-exact.json) matches the pinned E130
+controller trace for 19 updates through the first foot and 23 held
+updates. It checks the six later camera/date groups from the 6921
+floor, including all effective launch and steering masks in the fixed jump
+profiles. The archive comparison finds 43 matching exact states in
+the six groups, all on 6941 and all outside E224 and E340's selected
+exact roots. The 21,124 distinct 6942 contacts have no matching
+archive state.
+
+| First reset | Camera X | Exact first contacts | Best held X | Gap to 132 |
+| --- | ---: | ---: | ---: | ---: |
+| 6941 | 744 | 12,830 | Below 875 | More than 1 pixel |
+| 6941 | 745 | 9,048 | 876.75 on 6964 | 1/4 pixel |
+| 6941 | 746 | 2,232 | 877.25 on 6964 | 3/4 pixel |
+| 6942 | 744 | 12,331 | Below 875 | More than 1 pixel |
+| 6942 | 745 | 7,093 | 876.75 on 6965 | 1/4 pixel |
+| 6942 | 746 | 1,700 | 877.25 on 6965 | 3/4 pixel |
+
+The combined 6942 carry hit the width limit on the first attempt.
+The initial guard checked the layer after assembling it and reported
+181,615 pending states. The completed carry separates the camera
+columns and checks the cap before admitting each distinct state.
+Before the last possible brick contact, it rejects only states whose
+ordered relaxed contact and 456/256 restart bound falls below 131
+held pixels. After the last contact, equal horizontal motion, camera,
+timer and hop state have the same translation on the verified flat
+floor, so the farthest X preserves both gates. The completed carry uses
+1,918,297 opening, bound and carry checks and peaks at 51,811 states.
+The two attempts use 3,507,851 checks in total.
+
+At camera X745 both leading holds show raw speed 24 and a favorable
+6982 position bound of X918.0 or X915.5. Neither has the required
+camera separation. No native recovery or earlier source trial
+qualified. The three projected 6940 camera groups were outside the
+six selected exact comparisons. Their archived full-motion overlaps
+below are relative to this catalog. E224 has 64 starting states in
+its own comparison. The camera-X746 E340 overlap is its pinned E154
+control.
+
+| Archived 6940 cohort | Catalog states | Also in E224 | Selected in E340 |
+| --- | ---: | ---: | ---: |
+| Camera X744 | 4 | 0 | 0 |
+| Camera X745 | 152 | 8 | 1 |
+| Camera X746 | 50 | 0 | 1 |
+
+The 6940 snapshots share the measured vertical signature and
+relative collision dates with the later groups. Horizontal-state
+containment across those dates remains unverified. The best verified
+World 8 pipe entry stays at 7711. [Result rows](results.csv)
+
+```sh
+python3 -B experiments/E416-four-two-first-deep-strip-reset/first_deep.py \
+  | diff -u experiments/E416-four-two-first-deep-strip-reset/evidence-geometry.json -
+python3 -B experiments/E416-four-two-first-deep-strip-reset/exact.py \
+  | diff -u experiments/E416-four-two-first-deep-strip-reset/evidence-exact.json -
+```

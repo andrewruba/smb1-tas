@@ -1,0 +1,1211 @@
+{
+  "controls": {
+    "E402": {
+      "movie_sha256": "d4b6d83f3776cce41d3b4761824cba55bc84e4a0b4ae4a6c7c296bbee4479766",
+      "trace_sha256": "f2b1f9c1b4a1e5f6cfb4154568ce3b4285f1b299a052f2390824547d541967f8",
+      "motion": [
+        40,
+        164,
+        40,
+        2,
+        1,
+        true,
+        0
+      ],
+      "phases": 64,
+      "terrain_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477"
+    },
+    "E405": {
+      "movie_sha256": "3ece232ee1320b1b4deac8ebc3ecea27480bebac36c81b96ae4f8dfc148a309e",
+      "trace_sha256": "4051b62e498ef1651bf0c72d5e561917d8c8793409c861edbd9a33d6a6fea3db",
+      "hold": 1,
+      "reland": 7567,
+      "motion": [
+        40,
+        68,
+        40,
+        2,
+        1,
+        true,
+        0
+      ],
+      "fraction": 40,
+      "phase": 0,
+      "matched_updates": 21
+    },
+    "E406": {
+      "movie_sha256": "e49cf167d9fbe574870d0a353a5b87535cc37ebc38bee5d4a5613a089e36a929",
+      "trace_sha256": "a6857885a092c42b9b0a5792f3d16c51ab56c2dc1e4d1b4bfc5a8e6aea67f400",
+      "hold": 2,
+      "reland": 7569,
+      "motion": [
+        40,
+        212,
+        40,
+        2,
+        1,
+        true,
+        0
+      ],
+      "fraction": 248,
+      "phase": 248,
+      "matched_updates": 23
+    },
+    "E415": {
+      "movie_sha256": "219b3db4323febed2452699074ca672208d1ffb129f435b3a4e58a3ff61bda18",
+      "trace_sha256": "733ee9e62c4da341abe940721826a9efc681019b552d20208dbd688d730d7a7f",
+      "reland": 7572,
+      "x": 822.0625,
+      "motion": [
+        40,
+        244,
+        40,
+        2,
+        1,
+        true,
+        0
+      ],
+      "fraction": 112
+    }
+  },
+  "archived_controls": {
+    "prelock": {
+      "E350": {
+        "parent": {
+          "parent_movie_sha256": "2410d4d8c12f2730db20185fd8515c009a3a54cf50688eaa1eb595ee221c5668",
+          "parent_trace_sha256": "def79bd2360e3f03c8af84ffdbe19600819af1035c67159ad5059e8915f312e1",
+          "terrain_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477"
+        },
+        "fresh_controls": {
+          "falling-lip": {
+            "trace_sha256": "87b7aa6f47256480d3ceee5b773122d8427397e5193046621452fea1b3f8c2b9",
+            "matched_updates": 70,
+            "launch": 7597,
+            "hold": 7,
+            "gate_frame": 7626,
+            "gate_x": 957.0,
+            "gate_y": 32,
+            "gate_airborne": true
+          },
+          "support": {
+            "trace_sha256": "52fa5385d5d4e806f748d95d55cdcdc37182f5546196688ead9e40dff4f54a4e",
+            "matched_updates": 70,
+            "launch": 7599,
+            "hold": 5,
+            "gate_frame": 7625,
+            "gate_x": 954.375,
+            "gate_y": 32,
+            "gate_airborne": false
+          }
+        },
+        "wall_projection": 814.25,
+        "first_gate": 7626,
+        "last_gate": 7652,
+        "pre_gate_x_floor": 849.5625,
+        "additional_holds_after_deadline": {
+          "96/33": 7653,
+          "96/34": 7653,
+          "96/35": 7654
+        }
+      },
+      "unchanged_trace_sha256": "def79bd2360e3f03c8af84ffdbe19600819af1035c67159ad5059e8915f312e1",
+      "changed_trace_sha256": "9306649499d4797aca0ac8f062bfce1be88bd1ab3d4811b39ed40810fdcefe80",
+      "prelock_updates_matched": 152,
+      "E197_support_x": 951.5
+    },
+    "original": {
+      "trace_sha256": "a2aa5108840511bbe0c961871bc0f1bf8f959111a44501a74c197366d17967e7",
+      "movie_sha256": "cd280dba13e0b5bed691d0ccfe343b17541176335d73831428b839831ae06ed4",
+      "checks": 54
+    },
+    "relaxed": {
+      "schedules": 99,
+      "profiles": 26,
+      "advances": 236798,
+      "reports": [
+        {
+          "gate_pairs": 94,
+          "fall_samples": [
+            37,
+            41,
+            45,
+            49,
+            53,
+            57,
+            61,
+            65,
+            69,
+            73,
+            77,
+            81,
+            85,
+            89,
+            93,
+            97,
+            101,
+            105,
+            109,
+            113,
+            117,
+            121,
+            125,
+            129
+          ],
+          "peak": 1022,
+          "advances": 168134,
+          "support": 3894,
+          "best": {
+            "support": {
+              "projected_x": 808.25,
+              "frame": 7654,
+              "x": 944.75,
+              "raw": -24,
+              "gate_frame": 7630,
+              "gate_x": 957.0,
+              "gate_raw": 16,
+              "launch": 7574,
+              "gravity": 144,
+              "hold": 32
+            }
+          },
+          "qualifying_roots": 3,
+          "leads": [
+            {
+              "projected_x": 808.25,
+              "frame": 7654,
+              "x": 944.75,
+              "raw": -24,
+              "gate_frame": 7630,
+              "gate_x": 957.0,
+              "gate_raw": 16,
+              "launch": 7574,
+              "gravity": 144,
+              "hold": 32
+            },
+            {
+              "projected_x": 809.5625,
+              "frame": 7653,
+              "x": 948.5625,
+              "raw": -24,
+              "gate_frame": 7629,
+              "gate_x": 957.0,
+              "gate_raw": 19,
+              "launch": 7574,
+              "gravity": 144,
+              "hold": 30
+            },
+            {
+              "projected_x": 812.5625,
+              "frame": 7652,
+              "x": 954.0625,
+              "raw": -24,
+              "gate_frame": 7628,
+              "gate_x": 957.0,
+              "gate_raw": 23,
+              "launch": 7574,
+              "gravity": 144,
+              "hold": 29
+            }
+          ]
+        },
+        {
+          "gate_pairs": 25,
+          "fall_samples": [
+            36,
+            40,
+            44,
+            48,
+            52,
+            56,
+            60,
+            64,
+            68,
+            72,
+            76,
+            80,
+            84,
+            88,
+            92,
+            96,
+            100,
+            104,
+            108,
+            112,
+            116,
+            120,
+            124,
+            128
+          ],
+          "peak": 429,
+          "advances": 68664,
+          "support": 1688,
+          "best": {
+            "support": {
+              "projected_x": 809.5625,
+              "frame": 7653,
+              "x": 948.5625,
+              "raw": -24,
+              "gate_frame": 7629,
+              "gate_x": 957.0,
+              "gate_raw": 19,
+              "launch": 7574,
+              "gravity": 144,
+              "hold": 31
+            }
+          },
+          "qualifying_roots": 1,
+          "leads": [
+            {
+              "projected_x": 809.5625,
+              "frame": 7653,
+              "x": 948.5625,
+              "raw": -24,
+              "gate_frame": 7629,
+              "gate_x": 957.0,
+              "gate_raw": 19,
+              "launch": 7574,
+              "gravity": 144,
+              "hold": 31
+            }
+          ]
+        }
+      ],
+      "qualifying_cohorts": 4,
+      "interrupted": false
+    },
+    "old_exact_counts": {
+      "29": [
+        7628,
+        0
+      ],
+      "30": [
+        7629,
+        316
+      ],
+      "31": [
+        7629,
+        316
+      ],
+      "32": [
+        7630,
+        1030
+      ]
+    },
+    "old_second_counts": {
+      "29": 0,
+      "30": 0,
+      "31": 0,
+      "32": 0
+    }
+  },
+  "backwards": {
+    "advances": 79673,
+    "advances_by_stage": {
+      "direct_backward": 79673
+    },
+    "peak_by_stage": {}
+  },
+  "reconstruction": {
+    "advances": 6624188,
+    "advances_by_stage": {
+      "ground": 5886899,
+      "launch": 74610,
+      "ascent": 662679
+    },
+    "peak_by_stage": {
+      "ground": 87972,
+      "launch": 3021,
+      "ascent": 5150
+    }
+  },
+  "reconstruction_interruption": null,
+  "first_hop": {
+    "launches": [
+      {
+        "launch": 7547,
+        "holds": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "reland_dates": [
+          7567,
+          7569,
+          7570,
+          7572,
+          7573
+        ]
+      },
+      {
+        "launch": 7548,
+        "holds": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "reland_dates": [
+          7568,
+          7570,
+          7571,
+          7573
+        ]
+      },
+      {
+        "launch": 7549,
+        "holds": [
+          1,
+          2,
+          3
+        ],
+        "reland_dates": [
+          7569,
+          7571,
+          7572
+        ]
+      },
+      {
+        "launch": 7550,
+        "holds": [
+          1,
+          2,
+          3
+        ],
+        "reland_dates": [
+          7570,
+          7572,
+          7573
+        ]
+      },
+      {
+        "launch": 7551,
+        "holds": [
+          1,
+          2
+        ],
+        "reland_dates": [
+          7571,
+          7573
+        ]
+      },
+      {
+        "launch": 7552,
+        "holds": [
+          1
+        ],
+        "reland_dates": [
+          7572
+        ]
+      },
+      {
+        "launch": 7553,
+        "holds": [
+          1
+        ],
+        "reland_dates": [
+          7573
+        ]
+      }
+    ],
+    "reland_maxima": {
+      "7567": 326,
+      "7568": 842,
+      "7569": 1002,
+      "7570": 1002,
+      "7571": 1002,
+      "7572": 1002,
+      "7573": 1002
+    },
+    "first_updates": 544502,
+    "second_starts": 5952,
+    "west_miss_maximum_at_last_gate": 913.4375,
+    "projected_A5": {
+      "frame": 7573,
+      "x": 824.5625,
+      "motion": [
+        40,
+        188,
+        40,
+        2,
+        1,
+        true,
+        0
+      ]
+    }
+  },
+  "comparison": {
+    "advances": 706283,
+    "advances_by_stage": {
+      "launch": 44100,
+      "ascent": 551679,
+      "before_first": 39588,
+      "added_ground": 70916
+    },
+    "peak_by_stage": {
+      "ascent": 1060,
+      "before_first": 5298,
+      "added_ground": 5952
+    }
+  },
+  "interrupted": null,
+  "cells": [
+    {
+      "hold": 29,
+      "gate": 7628,
+      "gate_vertical": [
+        34,
+        4,
+        0,
+        120
+      ],
+      "target_pairs": 1,
+      "fall_signature": [
+        [
+          4,
+          3,
+          2,
+          false,
+          false
+        ],
+        [
+          4,
+          4,
+          2,
+          false,
+          false
+        ],
+        [
+          4,
+          4,
+          2,
+          false,
+          false
+        ],
+        [
+          5,
+          4,
+          3,
+          true,
+          false
+        ],
+        [
+          5,
+          4,
+          3,
+          false,
+          false
+        ],
+        [
+          5,
+          5,
+          3,
+          false,
+          false
+        ],
+        [
+          5,
+          5,
+          3,
+          false,
+          false
+        ],
+        [
+          6,
+          5,
+          4,
+          true,
+          false
+        ],
+        [
+          6,
+          5,
+          4,
+          false,
+          false
+        ],
+        [
+          6,
+          6,
+          4,
+          false,
+          false
+        ],
+        [
+          6,
+          6,
+          4,
+          false,
+          false
+        ],
+        [
+          7,
+          6,
+          5,
+          true,
+          false
+        ],
+        [
+          7,
+          6,
+          5,
+          false,
+          false
+        ],
+        [
+          7,
+          7,
+          5,
+          false,
+          false
+        ],
+        [
+          7,
+          7,
+          5,
+          false,
+          false
+        ],
+        [
+          8,
+          7,
+          6,
+          true,
+          false
+        ],
+        [
+          8,
+          7,
+          6,
+          false,
+          false
+        ],
+        [
+          8,
+          8,
+          6,
+          false,
+          false
+        ],
+        [
+          8,
+          8,
+          6,
+          false,
+          false
+        ],
+        [
+          9,
+          8,
+          7,
+          true,
+          false
+        ],
+        [
+          9,
+          8,
+          7,
+          false,
+          false
+        ],
+        [
+          9,
+          9,
+          7,
+          false,
+          false
+        ],
+        [
+          9,
+          9,
+          7,
+          false,
+          false
+        ],
+        [
+          10,
+          9,
+          8,
+          true,
+          true
+        ]
+      ],
+      "reconstructed": 0,
+      "used_prior_overlap": true,
+      "reached": 0,
+      "old_overlap": 0,
+      "new": 0,
+      "best": null,
+      "supports": null,
+      "bypasses": null
+    },
+    {
+      "hold": 30,
+      "gate": 7629,
+      "gate_vertical": [
+        35,
+        4,
+        0,
+        104
+      ],
+      "target_pairs": 25,
+      "fall_signature": [
+        [
+          4,
+          3,
+          2,
+          false,
+          false
+        ],
+        [
+          4,
+          4,
+          2,
+          false,
+          false
+        ],
+        [
+          4,
+          4,
+          2,
+          false,
+          false
+        ],
+        [
+          5,
+          4,
+          3,
+          true,
+          false
+        ],
+        [
+          5,
+          4,
+          3,
+          false,
+          false
+        ],
+        [
+          5,
+          5,
+          3,
+          false,
+          false
+        ],
+        [
+          5,
+          5,
+          3,
+          false,
+          false
+        ],
+        [
+          6,
+          5,
+          4,
+          true,
+          false
+        ],
+        [
+          6,
+          5,
+          4,
+          false,
+          false
+        ],
+        [
+          6,
+          6,
+          4,
+          false,
+          false
+        ],
+        [
+          6,
+          6,
+          4,
+          false,
+          false
+        ],
+        [
+          7,
+          6,
+          5,
+          true,
+          false
+        ],
+        [
+          7,
+          6,
+          5,
+          false,
+          false
+        ],
+        [
+          7,
+          7,
+          5,
+          false,
+          false
+        ],
+        [
+          7,
+          7,
+          5,
+          false,
+          false
+        ],
+        [
+          8,
+          7,
+          6,
+          true,
+          false
+        ],
+        [
+          8,
+          7,
+          6,
+          false,
+          false
+        ],
+        [
+          8,
+          8,
+          6,
+          false,
+          false
+        ],
+        [
+          8,
+          8,
+          6,
+          false,
+          false
+        ],
+        [
+          9,
+          8,
+          7,
+          true,
+          false
+        ],
+        [
+          9,
+          8,
+          7,
+          false,
+          false
+        ],
+        [
+          9,
+          9,
+          7,
+          false,
+          false
+        ],
+        [
+          9,
+          9,
+          7,
+          false,
+          false
+        ],
+        [
+          10,
+          9,
+          8,
+          true,
+          true
+        ]
+      ],
+      "reconstructed": 316,
+      "used_prior_overlap": true,
+      "reached": 316,
+      "old_overlap": 316,
+      "new": 0,
+      "best": null,
+      "supports": null,
+      "bypasses": null
+    },
+    {
+      "hold": 31,
+      "gate": 7629,
+      "gate_vertical": [
+        32,
+        4,
+        0,
+        128
+      ],
+      "target_pairs": 25,
+      "fall_signature": [
+        [
+          4,
+          3,
+          2,
+          true,
+          false
+        ],
+        [
+          4,
+          4,
+          2,
+          false,
+          false
+        ],
+        [
+          4,
+          4,
+          2,
+          false,
+          false
+        ],
+        [
+          5,
+          4,
+          3,
+          true,
+          false
+        ],
+        [
+          5,
+          4,
+          3,
+          true,
+          false
+        ],
+        [
+          5,
+          5,
+          3,
+          false,
+          false
+        ],
+        [
+          5,
+          5,
+          3,
+          false,
+          false
+        ],
+        [
+          6,
+          5,
+          4,
+          true,
+          false
+        ],
+        [
+          6,
+          5,
+          4,
+          true,
+          false
+        ],
+        [
+          6,
+          6,
+          4,
+          false,
+          false
+        ],
+        [
+          6,
+          6,
+          4,
+          false,
+          false
+        ],
+        [
+          7,
+          6,
+          5,
+          true,
+          false
+        ],
+        [
+          7,
+          6,
+          5,
+          true,
+          false
+        ],
+        [
+          7,
+          7,
+          5,
+          false,
+          false
+        ],
+        [
+          7,
+          7,
+          5,
+          false,
+          false
+        ],
+        [
+          8,
+          7,
+          6,
+          true,
+          false
+        ],
+        [
+          8,
+          7,
+          6,
+          true,
+          false
+        ],
+        [
+          8,
+          8,
+          6,
+          false,
+          false
+        ],
+        [
+          8,
+          8,
+          6,
+          false,
+          false
+        ],
+        [
+          9,
+          8,
+          7,
+          true,
+          false
+        ],
+        [
+          9,
+          8,
+          7,
+          true,
+          false
+        ],
+        [
+          9,
+          9,
+          7,
+          false,
+          false
+        ],
+        [
+          9,
+          9,
+          7,
+          false,
+          false
+        ],
+        [
+          10,
+          9,
+          8,
+          true,
+          true
+        ]
+      ],
+      "reconstructed": 316,
+      "used_prior_overlap": true,
+      "reached": 316,
+      "old_overlap": 316,
+      "new": 0,
+      "best": null,
+      "supports": null,
+      "bypasses": null
+    },
+    {
+      "hold": 32,
+      "gate": 7630,
+      "gate_vertical": [
+        33,
+        4,
+        0,
+        64
+      ],
+      "target_pairs": 69,
+      "fall_signature": [
+        [
+          4,
+          3,
+          2,
+          false,
+          false
+        ],
+        [
+          4,
+          4,
+          2,
+          false,
+          false
+        ],
+        [
+          4,
+          4,
+          2,
+          false,
+          false
+        ],
+        [
+          5,
+          4,
+          3,
+          true,
+          false
+        ],
+        [
+          5,
+          4,
+          3,
+          false,
+          false
+        ],
+        [
+          5,
+          5,
+          3,
+          false,
+          false
+        ],
+        [
+          5,
+          5,
+          3,
+          false,
+          false
+        ],
+        [
+          6,
+          5,
+          4,
+          true,
+          false
+        ],
+        [
+          6,
+          5,
+          4,
+          false,
+          false
+        ],
+        [
+          6,
+          6,
+          4,
+          false,
+          false
+        ],
+        [
+          6,
+          6,
+          4,
+          false,
+          false
+        ],
+        [
+          7,
+          6,
+          5,
+          true,
+          false
+        ],
+        [
+          7,
+          6,
+          5,
+          false,
+          false
+        ],
+        [
+          7,
+          7,
+          5,
+          false,
+          false
+        ],
+        [
+          7,
+          7,
+          5,
+          false,
+          false
+        ],
+        [
+          8,
+          7,
+          6,
+          true,
+          false
+        ],
+        [
+          8,
+          7,
+          6,
+          false,
+          false
+        ],
+        [
+          8,
+          8,
+          6,
+          false,
+          false
+        ],
+        [
+          8,
+          8,
+          6,
+          false,
+          false
+        ],
+        [
+          9,
+          8,
+          7,
+          true,
+          false
+        ],
+        [
+          9,
+          8,
+          7,
+          false,
+          false
+        ],
+        [
+          9,
+          9,
+          7,
+          false,
+          false
+        ],
+        [
+          9,
+          9,
+          7,
+          false,
+          false
+        ],
+        [
+          10,
+          9,
+          8,
+          true,
+          true
+        ]
+      ],
+      "reconstructed": 1030,
+      "used_prior_overlap": true,
+      "reached": 1030,
+      "old_overlap": 1030,
+      "new": 0,
+      "best": null,
+      "supports": null,
+      "bypasses": null
+    }
+  ]
+}

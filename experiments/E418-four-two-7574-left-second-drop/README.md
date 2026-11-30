@@ -85,3 +85,57 @@ overlap check at the downward gate. The A5 pose is a prediction.
 
 This comparison fixes the second launch at 7574. Other dates,
 slower first jumps and different contact geometry remain separate.
+
+## Completed first hops
+
+The E402, E405, E406 and E415 replay receipts verify the
+earliest left-facing support and the three retained reland
+controls. The earliest eligible first reland is 7567. A
+west miss at X755.9375 on that date could reach only
+X913.4375 even at full cap by the last downward gate on
+7630. Any retained first hop must therefore have caught
+the roof on its first normal Y32–36 sample.
+
+| First launch | First holds that can reland by 7573 |
+| --- | --- |
+| 7547 | 1–5 |
+| 7548 | 1–4 |
+| 7549 | 1–3 |
+| 7550 | 1–3 |
+| 7551 | 1–2 |
+| 7552 | 1 |
+| 7553 | 1 |
+
+The comparison includes all 19 dated hold choices. It
+retains 5,952 complete horizontal motion maxima before
+the second takeoff, including the projected full-speed
+A5 arrival at X824.5625 with left facing and force 188.
+That particular arrival remains a model state.
+
+## Exact downward gate result
+
+The old exact reconstruction uses 6,624,188 movement
+checks and reproduces all saved E356 counts. The new first
+and second movement pass uses 706,283 checks. The direct
+backward position and speed filter takes 79,673 checks in
+addition to the necessary geometry work. Every retained
+downward state agrees with a previously checked state at
+the same X, with the same complete movement and equivalent
+vertical state and fall profile.
+
+| Second A hold | First downward gate | Admitted from new roots | Exact old overlap | New drop states |
+| --- | ---: | ---: | ---: | ---: |
+| 29 updates | 7628 | 0 | 0 | 0 |
+| 30 updates | 7629 | 316 | 316 | 0 |
+| 31 updates | 7629 | 316 | 316 | 0 |
+| 32 updates | 7630 | 1,030 | 1,030 | 0 |
+
+No new descent qualifies. The comparison runs no changed
+controller movie, and the verified World 8 latch stays 7711.
+
+[Evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+python3 -B experiments/E418-four-two-7574-left-second-drop/delta.py \
+  | diff -u experiments/E418-four-two-7574-left-second-drop/evidence.json -
+```

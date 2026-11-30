@@ -1,0 +1,731 @@
+{
+  "controls": {
+    "anchor_controls": {
+      "E130/fceux-earlier-thin-strip-001": {
+        "airborne_updates": 35,
+        "deep_resets": 7,
+        "side_resets": 2,
+        "trace_sha256": "81f2128aba76ab06d01dddcae79cdd486e2689d303c6bd8ae9560e3546b0b173"
+      },
+      "E130/fceux-fast-descent-001": {
+        "trace_sha256": "1e00092895f93ca5ebcf482e10404e35dd59b833e454cfb2e135c32a7824b64f"
+      },
+      "E154/fceux-inward-001": {
+        "airborne_updates": 24,
+        "deep_resets": 7,
+        "side_resets": 3,
+        "trace_sha256": "fedfbddd25ce4811b290fcc4e5268eedd57e5ecb669cfe60be38612f6e1b4e22"
+      },
+      "E346 west stop": {
+        "frame": 6938,
+        "later_contacts": [],
+        "stop": {
+          "camera": 740,
+          "offset": 111,
+          "speed": 0,
+          "timer": 16,
+          "x": 851.9375,
+          "y": 121
+        },
+        "trace_sha256": "422e4cfaa50eef40d536826de9f759e988140ea9a196d58f3e2070c9572d36bb"
+      },
+      "loaded terrain": {
+        "cells": 91,
+        "first_column": 800,
+        "last_column": 896
+      }
+    },
+    "prg_sha256": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+    "thin_strip": {
+      "frames": {
+        "6939": [
+          855.4375,
+          118,
+          40,
+          743,
+          0
+        ],
+        "6940": [
+          856.9375,
+          118,
+          0,
+          745,
+          16
+        ],
+        "6948": [
+          864.875,
+          134,
+          0,
+          745,
+          16
+        ],
+        "6963": [
+          876.75,
+          176,
+          24,
+          745,
+          1
+        ],
+        "6982": [
+          916.8125,
+          178,
+          40,
+          785,
+          0
+        ]
+      },
+      "movie": "8f7383ad1a6bfaf27d02fb0dfaa5644dec7c782ae02233d9712ee326f802aa60",
+      "native_inward_resets": 8,
+      "trace": "81f2128aba76ab06d01dddcae79cdd486e2689d303c6bd8ae9560e3546b0b173",
+      "verified_held_updates": 23
+    }
+  },
+  "screen": {
+    "approach_positions": 1082823,
+    "carry_moves": 291600,
+    "completed": 693,
+    "completed_by_partition": [
+      {
+        "complete": 32,
+        "launch": 6922,
+        "launch_class": 25,
+        "planned": 32
+      },
+      {
+        "complete": 32,
+        "launch": 6923,
+        "launch_class": 25,
+        "planned": 32
+      },
+      {
+        "complete": 32,
+        "launch": 6924,
+        "launch_class": 25,
+        "planned": 32
+      },
+      {
+        "complete": 32,
+        "launch": 6925,
+        "launch_class": 25,
+        "planned": 32
+      },
+      {
+        "complete": 32,
+        "launch": 6926,
+        "launch_class": 25,
+        "planned": 32
+      },
+      {
+        "complete": 32,
+        "launch": 6927,
+        "launch_class": 25,
+        "planned": 32
+      },
+      {
+        "complete": 32,
+        "launch": 6928,
+        "launch_class": 25,
+        "planned": 32
+      },
+      {
+        "complete": 35,
+        "launch": 6922,
+        "launch_class": 16,
+        "planned": 35
+      },
+      {
+        "complete": 35,
+        "launch": 6923,
+        "launch_class": 16,
+        "planned": 35
+      },
+      {
+        "complete": 35,
+        "launch": 6924,
+        "launch_class": 16,
+        "planned": 35
+      },
+      {
+        "complete": 35,
+        "launch": 6925,
+        "launch_class": 16,
+        "planned": 35
+      },
+      {
+        "complete": 35,
+        "launch": 6926,
+        "launch_class": 16,
+        "planned": 35
+      },
+      {
+        "complete": 35,
+        "launch": 6927,
+        "launch_class": 16,
+        "planned": 35
+      },
+      {
+        "complete": 35,
+        "launch": 6928,
+        "launch_class": 16,
+        "planned": 35
+      },
+      {
+        "complete": 32,
+        "launch": 6922,
+        "launch_class": 0,
+        "planned": 32
+      },
+      {
+        "complete": 32,
+        "launch": 6923,
+        "launch_class": 0,
+        "planned": 32
+      },
+      {
+        "complete": 32,
+        "launch": 6924,
+        "launch_class": 0,
+        "planned": 32
+      },
+      {
+        "complete": 32,
+        "launch": 6925,
+        "launch_class": 0,
+        "planned": 32
+      },
+      {
+        "complete": 32,
+        "launch": 6926,
+        "launch_class": 0,
+        "planned": 32
+      },
+      {
+        "complete": 32,
+        "launch": 6927,
+        "launch_class": 0,
+        "planned": 32
+      },
+      {
+        "complete": 32,
+        "launch": 6928,
+        "launch_class": 0,
+        "planned": 32
+      }
+    ],
+    "distinct_first_stops": 1350,
+    "interruption": null,
+    "leaders": [
+      {
+        "a_hold": [
+          11
+        ],
+        "bridge_x": 923.75,
+        "camera": 745,
+        "first_frame": 6940,
+        "first_y": 118,
+        "frame": 6948,
+        "held_offset": 133.6875,
+        "inward": true,
+        "last_contact": 6948,
+        "last_probe": "west-side sample",
+        "last_x": 864.875,
+        "launch": 6924,
+        "launch_class": 25,
+        "pre_x": [
+          857.0,
+          857.9375
+        ],
+        "raw": 0,
+        "timer": 16,
+        "x": 864.875
+      },
+      {
+        "a_hold": [
+          11
+        ],
+        "bridge_x": 921.25,
+        "camera": 745,
+        "first_frame": 6941,
+        "first_y": 118,
+        "frame": 6949,
+        "held_offset": 133.6875,
+        "inward": true,
+        "last_contact": 6949,
+        "last_probe": "west-side sample",
+        "last_x": 864.875,
+        "launch": 6925,
+        "launch_class": 25,
+        "pre_x": [
+          857.0,
+          857.9375
+        ],
+        "raw": 0,
+        "timer": 16,
+        "x": 864.875
+      },
+      {
+        "a_hold": [
+          11
+        ],
+        "bridge_x": 918.75,
+        "camera": 745,
+        "first_frame": 6942,
+        "first_y": 118,
+        "frame": 6950,
+        "held_offset": 133.6875,
+        "inward": true,
+        "last_contact": 6950,
+        "last_probe": "west-side sample",
+        "last_x": 864.875,
+        "launch": 6926,
+        "launch_class": 25,
+        "pre_x": [
+          857.0,
+          857.9375
+        ],
+        "raw": 0,
+        "timer": 16,
+        "x": 864.875
+      },
+      {
+        "a_hold": [
+          11
+        ],
+        "bridge_x": 921.75,
+        "camera": 746,
+        "first_frame": 6941,
+        "first_y": 118,
+        "frame": 6949,
+        "held_offset": 133.1875,
+        "inward": true,
+        "last_contact": 6949,
+        "last_probe": "west-side sample",
+        "last_x": 865.375,
+        "launch": 6925,
+        "launch_class": 25,
+        "pre_x": [
+          858.0,
+          858.4375
+        ],
+        "raw": 0,
+        "timer": 16,
+        "x": 865.375
+      },
+      {
+        "a_hold": [
+          11
+        ],
+        "bridge_x": 919.25,
+        "camera": 746,
+        "first_frame": 6942,
+        "first_y": 118,
+        "frame": 6950,
+        "held_offset": 133.1875,
+        "inward": true,
+        "last_contact": 6950,
+        "last_probe": "west-side sample",
+        "last_x": 865.375,
+        "launch": 6926,
+        "launch_class": 25,
+        "pre_x": [
+          858.0,
+          858.4375
+        ],
+        "raw": 0,
+        "timer": 16,
+        "x": 865.375
+      },
+      {
+        "a_hold": [
+          11
+        ],
+        "bridge_x": 923.875,
+        "camera": 746,
+        "first_frame": 6940,
+        "first_y": 118,
+        "frame": 6948,
+        "held_offset": 132.8125,
+        "inward": true,
+        "last_contact": 6948,
+        "last_probe": "west-side sample",
+        "last_x": 865.0,
+        "launch": 6924,
+        "launch_class": 25,
+        "pre_x": [
+          858.0,
+          858.0625
+        ],
+        "raw": 0,
+        "timer": 16,
+        "x": 865.0
+      },
+      {
+        "a_hold": [
+          11
+        ],
+        "bridge_x": 921.875,
+        "camera": 744,
+        "first_frame": 6940,
+        "first_y": 118,
+        "frame": 6948,
+        "held_offset": 132.8125,
+        "inward": true,
+        "last_contact": 6948,
+        "last_probe": "west-side sample",
+        "last_x": 863.0,
+        "launch": 6924,
+        "launch_class": 25,
+        "pre_x": [
+          856.0,
+          856.9375
+        ],
+        "raw": 0,
+        "timer": 16,
+        "x": 863.0
+      },
+      {
+        "a_hold": [
+          11
+        ],
+        "bridge_x": 919.375,
+        "camera": 744,
+        "first_frame": 6941,
+        "first_y": 118,
+        "frame": 6949,
+        "held_offset": 132.8125,
+        "inward": true,
+        "last_contact": 6949,
+        "last_probe": "west-side sample",
+        "last_x": 863.0,
+        "launch": 6925,
+        "launch_class": 25,
+        "pre_x": [
+          856.0,
+          856.9375
+        ],
+        "raw": 0,
+        "timer": 16,
+        "x": 863.0
+      },
+      {
+        "a_hold": [
+          11
+        ],
+        "bridge_x": 916.875,
+        "camera": 744,
+        "first_frame": 6942,
+        "first_y": 118,
+        "frame": 6950,
+        "held_offset": 132.8125,
+        "inward": true,
+        "last_contact": 6950,
+        "last_probe": "west-side sample",
+        "last_x": 863.0,
+        "launch": 6926,
+        "launch_class": 25,
+        "pre_x": [
+          856.0,
+          856.9375
+        ],
+        "raw": 0,
+        "timer": 16,
+        "x": 863.0
+      },
+      {
+        "a_hold": [
+          11
+        ],
+        "bridge_x": 920.25,
+        "camera": 742,
+        "first_frame": 6939,
+        "first_y": 118,
+        "frame": 6947,
+        "held_offset": 130.6875,
+        "inward": true,
+        "last_contact": 6947,
+        "last_probe": "east-side sample",
+        "last_x": 858.875,
+        "launch": 6923,
+        "launch_class": 25,
+        "pre_x": [
+          854.0,
+          854.9375
+        ],
+        "raw": 0,
+        "timer": 16,
+        "x": 858.875
+      },
+      {
+        "a_hold": [
+          11
+        ],
+        "bridge_x": 919.25,
+        "camera": 741,
+        "first_frame": 6939,
+        "first_y": 118,
+        "frame": 6947,
+        "held_offset": 130.6875,
+        "inward": true,
+        "last_contact": 6947,
+        "last_probe": "east-side sample",
+        "last_x": 857.875,
+        "launch": 6923,
+        "launch_class": 25,
+        "pre_x": [
+          853.0,
+          853.9375
+        ],
+        "raw": 0,
+        "timer": 16,
+        "x": 857.875
+      },
+      {
+        "a_hold": [
+          11
+        ],
+        "bridge_x": 918.75,
+        "camera": 743,
+        "first_frame": 6940,
+        "first_y": 118,
+        "frame": 6948,
+        "held_offset": 130.6875,
+        "inward": true,
+        "last_contact": 6948,
+        "last_probe": "east-side sample",
+        "last_x": 859.875,
+        "launch": 6924,
+        "launch_class": 25,
+        "pre_x": [
+          855.0,
+          855.9375
+        ],
+        "raw": 0,
+        "timer": 16,
+        "x": 859.875
+      }
+    ],
+    "peak_width": 1780,
+    "planned": 693,
+    "qualifiers": [
+      {
+        "a_hold": [
+          11
+        ],
+        "bridge_x": 921.875,
+        "camera": 744,
+        "first_frame": 6940,
+        "first_y": 118,
+        "frame": 6948,
+        "held_offset": 132.8125,
+        "inward": true,
+        "last_contact": 6948,
+        "last_probe": "west-side sample",
+        "last_x": 863.0,
+        "launch": 6924,
+        "launch_class": 25,
+        "pre_x": [
+          856.0,
+          856.9375
+        ],
+        "raw": 0,
+        "timer": 16,
+        "x": 863.0
+      },
+      {
+        "a_hold": [
+          11
+        ],
+        "bridge_x": 923.75,
+        "camera": 745,
+        "first_frame": 6940,
+        "first_y": 118,
+        "frame": 6948,
+        "held_offset": 133.6875,
+        "inward": true,
+        "last_contact": 6948,
+        "last_probe": "west-side sample",
+        "last_x": 864.875,
+        "launch": 6924,
+        "launch_class": 25,
+        "pre_x": [
+          857.0,
+          857.9375
+        ],
+        "raw": 0,
+        "timer": 16,
+        "x": 864.875
+      },
+      {
+        "a_hold": [
+          11
+        ],
+        "bridge_x": 923.875,
+        "camera": 746,
+        "first_frame": 6940,
+        "first_y": 118,
+        "frame": 6948,
+        "held_offset": 132.8125,
+        "inward": true,
+        "last_contact": 6948,
+        "last_probe": "west-side sample",
+        "last_x": 865.0,
+        "launch": 6924,
+        "launch_class": 25,
+        "pre_x": [
+          858.0,
+          858.0625
+        ],
+        "raw": 0,
+        "timer": 16,
+        "x": 865.0
+      },
+      {
+        "a_hold": [
+          11
+        ],
+        "bridge_x": 919.375,
+        "camera": 744,
+        "first_frame": 6941,
+        "first_y": 118,
+        "frame": 6949,
+        "held_offset": 132.8125,
+        "inward": true,
+        "last_contact": 6949,
+        "last_probe": "west-side sample",
+        "last_x": 863.0,
+        "launch": 6925,
+        "launch_class": 25,
+        "pre_x": [
+          856.0,
+          856.9375
+        ],
+        "raw": 0,
+        "timer": 16,
+        "x": 863.0
+      },
+      {
+        "a_hold": [
+          11
+        ],
+        "bridge_x": 921.25,
+        "camera": 745,
+        "first_frame": 6941,
+        "first_y": 118,
+        "frame": 6949,
+        "held_offset": 133.6875,
+        "inward": true,
+        "last_contact": 6949,
+        "last_probe": "west-side sample",
+        "last_x": 864.875,
+        "launch": 6925,
+        "launch_class": 25,
+        "pre_x": [
+          857.0,
+          857.9375
+        ],
+        "raw": 0,
+        "timer": 16,
+        "x": 864.875
+      },
+      {
+        "a_hold": [
+          11
+        ],
+        "bridge_x": 921.75,
+        "camera": 746,
+        "first_frame": 6941,
+        "first_y": 118,
+        "frame": 6949,
+        "held_offset": 133.1875,
+        "inward": true,
+        "last_contact": 6949,
+        "last_probe": "west-side sample",
+        "last_x": 865.375,
+        "launch": 6925,
+        "launch_class": 25,
+        "pre_x": [
+          858.0,
+          858.4375
+        ],
+        "raw": 0,
+        "timer": 16,
+        "x": 865.375
+      },
+      {
+        "a_hold": [
+          11
+        ],
+        "bridge_x": 916.875,
+        "camera": 744,
+        "first_frame": 6942,
+        "first_y": 118,
+        "frame": 6950,
+        "held_offset": 132.8125,
+        "inward": true,
+        "last_contact": 6950,
+        "last_probe": "west-side sample",
+        "last_x": 863.0,
+        "launch": 6926,
+        "launch_class": 25,
+        "pre_x": [
+          856.0,
+          856.9375
+        ],
+        "raw": 0,
+        "timer": 16,
+        "x": 863.0
+      },
+      {
+        "a_hold": [
+          11
+        ],
+        "bridge_x": 918.75,
+        "camera": 745,
+        "first_frame": 6942,
+        "first_y": 118,
+        "frame": 6950,
+        "held_offset": 133.6875,
+        "inward": true,
+        "last_contact": 6950,
+        "last_probe": "west-side sample",
+        "last_x": 864.875,
+        "launch": 6926,
+        "launch_class": 25,
+        "pre_x": [
+          857.0,
+          857.9375
+        ],
+        "raw": 0,
+        "timer": 16,
+        "x": 864.875
+      },
+      {
+        "a_hold": [
+          11
+        ],
+        "bridge_x": 919.25,
+        "camera": 746,
+        "first_frame": 6942,
+        "first_y": 118,
+        "frame": 6950,
+        "held_offset": 133.1875,
+        "inward": true,
+        "last_contact": 6950,
+        "last_probe": "west-side sample",
+        "last_x": 865.375,
+        "launch": 6926,
+        "launch_class": 25,
+        "pre_x": [
+          858.0,
+          858.4375
+        ],
+        "raw": 0,
+        "timer": 16,
+        "x": 865.375
+      }
+    ],
+    "qualifying_groups": 9,
+    "scored_groups": 160,
+    "terrain_checks": 7800
+  }
+}
