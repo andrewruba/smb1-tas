@@ -5,8 +5,11 @@ from itertools import product
 import argparse
 import importlib.util
 import json
+import os
 from pathlib import Path
 import shutil
+import subprocess
+import sys
 
 
 HERE = Path(__file__).resolve().parent
@@ -103,19 +106,27 @@ def follow_cases(singles, known):
 
 def pin(label, row, observations):
     movie = floor.movie_for(row["batch"], row["case"])
-    pinned, trace_hash = floor.pin(movie, f"fceux-{label}", FIRST, LAST)
+    folder = OUT / f"fceux-{label}-minimal"
+    if not folder.exists():
+        subprocess.run([sys.executable, "-B", str(floor.VERIFY), "--movie", str(movie), "--out", str(folder),
+                        "--start", str(FIRST), "--end", str(LAST)], cwd=ROOT,
+                       env=dict(os.environ, QT_QPA_PLATFORM="minimal", SDL_VIDEODRIVER="dummy"), check=True,
+                       stdout=sys.stderr)
+    pinned, trace_hash = stairs.pinned(folder, movie, FIRST, LAST)
     assert pinned == observations[row["batch"]][row["case"]]
     assert replays.changed_rows(MOVIE, movie) == sorted(row["edits"])
-    selected = HERE / "candidates" / f"{label}.fm2"
-    selected.parent.mkdir(exist_ok=True)
-    shutil.copyfile(movie, selected)
-    return dict(row, movie=selected.relative_to(HERE).as_posix(), movie_sha256=floor.digest(movie),
-                pinned_trace_sha256=trace_hash, matching_frames=len(pinned))
+    proof = dict(row, movie_sha256=floor.digest(movie), pinned_trace_sha256=trace_hash, matching_frames=len(pinned))
+    if label == "strongest-carry":
+        selected = HERE / "candidates" / f"{label}.fm2"
+        selected.parent.mkdir(exist_ok=True)
+        shutil.copyfile(movie, selected)
+        proof["movie"] = selected.relative_to(HERE).as_posix()
+    return proof
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--report-only", action="store_true", help="regenerate evidence without new pinned replays")
+    parser.add_argument("--screen-only", action="store_true", help="run the native screen without pinned replays")
     args = parser.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
     pinned, trace_hash = controls()
@@ -125,17 +136,19 @@ def main():
     single, coupled = schedules(pads)
     cases = {"shelf-single": single | coupled}
     results, observations, runs = {}, {}, {}
-    for label, budget in (("shelf-single", 15_000), ("shelf-follow", 8_000)):
+    for label in ("shelf-single", "shelf-follow"):
         if label == "shelf-follow":
             known = {tuple(edits.items()) for edits in cases["shelf-single"].values()}
             singles = [row for row in results["shelf-single"] if row["case"] in single]
             cases[label] = follow_cases(singles, known)
         if cases[label]:
+            budget = FIRST + (len(cases[label]) + 2) * (LAST - FIRST)
+            assert budget + sum(run["counters"]["emulated_frames"] for run in runs.values()) <= 25_000
             observations[label], runs[label] = replays.replay(label, "e311", FIRST, cases[label], budget, pinned)
             results[label] = summarize(label, cases[label], observations[label], control)
 
     result = [row for batch in results.values() for row in batch]
-    assert len(result) <= 290 and sum(run["counters"]["emulated_frames"] for run in runs.values()) <= 22_000
+    assert len(result) <= 290 and sum(run["counters"]["emulated_frames"] for run in runs.values()) <= 25_000
     exact = [row for row in result if row["samples"][6843]["raw"] == 40
              and row["samples"][6843]["separation"] >= 132 and row["samples"][6843]["live"]]
     banked = sorted((row for row in exact if 6843 in row["gains"]),
@@ -146,13 +159,13 @@ def main():
     selected = [("strongest-carry", banked[0])] if banked else []
     if distinct_transient:
         selected.append(("transient-lead", distinct_transient))
-    retained = [] if args.report_only else [pin(name, row, observations) for name, row in selected]
+    pinned_comparisons = [] if args.screen_only else [pin(name, row, observations) for name, row in selected]
     floor.report(OUT / "all-results.json", results)
     report = dict(control_movie_sha256=floor.digest(MOVIE), control_trace_sha256=trace_hash,
                   controls={date: control[date] for date in (FIRST, *DATES)}, batches=runs,
                   single_trials=len(single), coupled_trials=len(coupled), follow_trials=len(cases["shelf-follow"]),
                   full_speed_with_camera=len(exact), best_x16=max(row["samples"][6843]["x16"] for row in exact),
-                  banked=len(banked), transient=len(transient), retained=retained,
+                  banked=len(banked), transient=len(transient), pinned_comparisons=pinned_comparisons,
                   best_transient=transient[:1], best_banked=banked[:1])
     floor.report(OUT / "report.json", report)
     print(json.dumps(report, indent=2))

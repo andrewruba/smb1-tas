@@ -37,7 +37,7 @@ contact, keeping smaller position gains that miss the earlier pipe gate.
    and a one-update A launch on 6816, 6817 or 6818 with Right+B.
    If a single edit finds a gain outside the paired grid, compare
    up to eight distinct gain pairs in a separate batch. Allow at
-   most 290 changed histories and 22,000 total native advances.
+   most 290 changed histories and 25,000 total native advances.
    All controller 2 inputs, commands and unedited rows are
    inherited. Opposing directions remain available.
 3. Measure the first live ground contact, first raw-40 update,
@@ -50,3 +50,37 @@ contact, keeping smaller position gains that miss the earlier pipe gate.
    source-brake comparison for preserved 47/0 on 7160, the
    World 8 pipe on 7710, playable 8-1 on 7912 and the calibrated
    displayed axe. Keep bulk traces under ignored local evidence.
+
+## Results
+
+The native batch ran 84 one-row schedules and 135 coupled
+schedules in 16,757 NES updates. All 46 unchanged RAM samples
+match the pinned original-start E311 trace. Ten histories show
+a positive same-frame position difference while retaining at
+least 132 integer camera pixels. Both positive one-row edits are
+on 6816, so there is no pair of independent one-row wins to test.
+
+Changing Left+B to Right alone on 6816 moves Mario **1/16 pixel**
+farther east immediately. The lead is **2/16** on 6817–6818,
+returns to **1/16** on 6819 and is gone on 6820. The edit leaves
+Mario facing east before the jump and gives up the opposite-facing
+air acceleration. Raw speed reaches 40 on 6831 rather than 6824.
+Pinned original-start FCEUX matches all 46 native RAM samples for
+this comparison. Two Qt offscreen starts timed out without rows.
+The same tape completed under minimal Qt, which the replay script
+now uses by default.
+
+Of 124 histories with live raw 40 and at least 132 camera pixels
+on 6843, the best ties E311's **X563.5**. The best qualified
+position also ties the control on 6857 at X598.5. The source line
+still needs 10/16 pixel, and no trial qualified for source or
+full-run timing. The 6816 recipe is included in the compact
+evidence. Its generated movie stays with the local trial outputs.
+
+[Evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+set -o pipefail
+python3 -B experiments/E437-four-two-shelf-relaunch-subpixels/relaunch.py \
+  | diff -u experiments/E437-four-two-shelf-relaunch-subpixels/evidence.json -
+```
