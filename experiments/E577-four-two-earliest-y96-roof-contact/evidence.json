@@ -1,0 +1,425 @@
+{
+  "controls": {
+    "terrain_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "e311_trace_sha256": "a3a4e19b8283b40b31cd1c37924ce74de6762621f87ddf471ede68fa8b267afb",
+    "e568_trace_sha256": "96ec98380069c20bea0a5d4d91866b1a1112c9d2f60432a75ae435deb08b6295",
+    "firsts": {
+      "hold32-7484": {
+        "movie_sha256": "881f6010330cc5215fa63c275b92a667ff114b61926ce8b5ebd55f7a830524d2",
+        "trace_sha256": "3a15a3adf536e3f34ffd0cea610df077bb63649fccdc19c049e80b432aba69da",
+        "support": {
+          "frame": 7520,
+          "x": 692.0625,
+          "y": 96,
+          "motion": [
+            40,
+            100,
+            40,
+            1,
+            1,
+            true,
+            0
+          ],
+          "carry": 32,
+          "y_force": 0,
+          "fall_force": 144,
+          "sides": 3
+        }
+      },
+      "hold32-7485": {
+        "movie_sha256": "0254ebd5a8416490669517b5f37181ff0f2e1101f0d2e8fde8fc0413e3372344",
+        "trace_sha256": "88fe3fc9163e71f22624a3b0823d5260a274ba232fd744d2d7ae6868dbfac39b",
+        "support": {
+          "frame": 7520,
+          "x": 692.0625,
+          "y": 96,
+          "motion": [
+            40,
+            100,
+            40,
+            1,
+            1,
+            true,
+            0
+          ],
+          "carry": 224,
+          "y_force": 0,
+          "fall_force": 144,
+          "sides": 3
+        }
+      }
+    }
+  },
+  "screen": {
+    "schedules": 174,
+    "moves": 13224,
+    "paired_after_takeoff": 87,
+    "first_heights": {
+      "hold32-7484": {
+        "64": 11,
+        "48": 23,
+        "32": 53
+      },
+      "hold32-7485": {
+        "64": 11,
+        "48": 23,
+        "32": 53
+      }
+    },
+    "roof_dates": {
+      "hold32-7484": {
+        "7546": 4,
+        "7547": 2,
+        "7548": 2,
+        "7549": 3,
+        "7550": 3,
+        "7552": 2,
+        "7553": 2,
+        "7554": 3,
+        "7555": 4,
+        "7556": 4,
+        "7557": 4,
+        "7558": 3,
+        "7559": 3,
+        "7560": 4,
+        "7561": 4,
+        "7551": 2,
+        "7562": 3,
+        "7563": 1
+      },
+      "hold32-7485": {
+        "7546": 4,
+        "7547": 2,
+        "7548": 2,
+        "7549": 3,
+        "7550": 3,
+        "7552": 2,
+        "7553": 2,
+        "7554": 3,
+        "7555": 4,
+        "7556": 4,
+        "7557": 4,
+        "7558": 3,
+        "7559": 3,
+        "7560": 4,
+        "7561": 4,
+        "7551": 2,
+        "7562": 3,
+        "7563": 1
+      }
+    },
+    "roof_profiles": {
+      "0": 22,
+      "248": 84
+    },
+    "head_hits": 0,
+    "farthest_stair": {
+      "48": 756.0625,
+      "64": 739.0625
+    }
+  },
+  "new": {},
+  "native": {
+    "hold32-7484": {
+      "trace_sha256": "dc9dd82cb0ed0b432b324cf639fd939ca655e1451e2a0b5293b22768ae782aa1",
+      "advances": 7824,
+      "checks": {
+        "hold32-7484-7521-a16": {
+          "root": "hold32-7484",
+          "jump": 7521,
+          "hold": 16,
+          "first": {
+            "frame": 7546,
+            "x": 757.0625,
+            "y": 32,
+            "motion": [
+              40,
+              140,
+              40,
+              1,
+              1,
+              true,
+              0
+            ],
+            "carry": 16,
+            "y_force": 0,
+            "fall_force": 144,
+            "sides": 3
+          },
+          "roof": {
+            "frame": 7546,
+            "x": 757.0625,
+            "y": 32,
+            "motion": [
+              40,
+              140,
+              40,
+              1,
+              1,
+              true,
+              0
+            ],
+            "carry": 16,
+            "y_force": 0,
+            "fall_force": 144,
+            "sides": 3
+          },
+          "dry_profile": 0,
+          "lock": {
+            "frame": 7596,
+            "x": 882.0625,
+            "y": 32,
+            "motion": [
+              40,
+              20,
+              40,
+              1,
+              1,
+              true,
+              10
+            ],
+            "carry": 16,
+            "y_force": 0,
+            "fall_force": 144,
+            "sides": 3
+          },
+          "impacts": [],
+          "same_roof_key_in_e568": false,
+          "outside": false,
+          "inner_contact": false,
+          "beyond_cap": false,
+          "outside_stair": false,
+          "lock_observed": [
+            6,
+            770
+          ],
+          "ram_samples": 77,
+          "movie_sha256": "ccfb1482f3ebdcbd7f2812828312ff743905894f8675f02d22d30ab1c84824e6"
+        },
+        "hold32-7484-7523-a32": {
+          "root": "hold32-7484",
+          "jump": 7523,
+          "hold": 32,
+          "first": {
+            "frame": 7563,
+            "x": 799.5625,
+            "y": 32,
+            "motion": [
+              40,
+              176,
+              40,
+              1,
+              1,
+              true,
+              0
+            ],
+            "carry": 64,
+            "y_force": 0,
+            "fall_force": 144,
+            "sides": 3
+          },
+          "roof": {
+            "frame": 7563,
+            "x": 799.5625,
+            "y": 32,
+            "motion": [
+              40,
+              176,
+              40,
+              1,
+              1,
+              true,
+              0
+            ],
+            "carry": 64,
+            "y_force": 0,
+            "fall_force": 144,
+            "sides": 3
+          },
+          "dry_profile": 248,
+          "lock": {
+            "frame": 7596,
+            "x": 882.0625,
+            "y": 32,
+            "motion": [
+              40,
+              20,
+              40,
+              1,
+              1,
+              true,
+              10
+            ],
+            "carry": 64,
+            "y_force": 0,
+            "fall_force": 144,
+            "sides": 3
+          },
+          "impacts": [],
+          "same_roof_key_in_e568": false,
+          "outside": false,
+          "inner_contact": false,
+          "beyond_cap": false,
+          "outside_stair": false,
+          "lock_observed": [
+            6,
+            770
+          ],
+          "ram_samples": 77,
+          "movie_sha256": "a1796eab4909193155adb1927737bf17d8cecc8ce32a107544dcd5da56f2ed9e"
+        }
+      }
+    },
+    "hold32-7485": {
+      "trace_sha256": "a0c0f9b7383503fb994ab49ef34e471c1a5fb665f0a9ca1acb9f2a60736fa99c",
+      "advances": 7824,
+      "checks": {
+        "hold32-7485-7521-a16": {
+          "root": "hold32-7485",
+          "jump": 7521,
+          "hold": 16,
+          "first": {
+            "frame": 7546,
+            "x": 757.0625,
+            "y": 32,
+            "motion": [
+              40,
+              140,
+              40,
+              1,
+              1,
+              true,
+              0
+            ],
+            "carry": 16,
+            "y_force": 0,
+            "fall_force": 144,
+            "sides": 3
+          },
+          "roof": {
+            "frame": 7546,
+            "x": 757.0625,
+            "y": 32,
+            "motion": [
+              40,
+              140,
+              40,
+              1,
+              1,
+              true,
+              0
+            ],
+            "carry": 16,
+            "y_force": 0,
+            "fall_force": 144,
+            "sides": 3
+          },
+          "dry_profile": 0,
+          "lock": {
+            "frame": 7596,
+            "x": 882.0625,
+            "y": 32,
+            "motion": [
+              40,
+              20,
+              40,
+              1,
+              1,
+              true,
+              10
+            ],
+            "carry": 16,
+            "y_force": 0,
+            "fall_force": 144,
+            "sides": 3
+          },
+          "impacts": [],
+          "same_roof_key_in_e568": false,
+          "outside": false,
+          "inner_contact": false,
+          "beyond_cap": false,
+          "outside_stair": false,
+          "lock_observed": [
+            6,
+            770
+          ],
+          "ram_samples": 77,
+          "movie_sha256": "f06a3b1a00722504ba5e0706ea628d1a27dc544f7813451cb0c10852d98f12d1"
+        },
+        "hold32-7485-7521-a32": {
+          "root": "hold32-7485",
+          "jump": 7521,
+          "hold": 32,
+          "first": {
+            "frame": 7561,
+            "x": 794.5625,
+            "y": 32,
+            "motion": [
+              40,
+              232,
+              40,
+              1,
+              1,
+              true,
+              0
+            ],
+            "carry": 64,
+            "y_force": 0,
+            "fall_force": 144,
+            "sides": 3
+          },
+          "roof": {
+            "frame": 7561,
+            "x": 794.5625,
+            "y": 32,
+            "motion": [
+              40,
+              232,
+              40,
+              1,
+              1,
+              true,
+              0
+            ],
+            "carry": 64,
+            "y_force": 0,
+            "fall_force": 144,
+            "sides": 3
+          },
+          "dry_profile": 248,
+          "lock": {
+            "frame": 7596,
+            "x": 882.0625,
+            "y": 32,
+            "motion": [
+              40,
+              20,
+              40,
+              1,
+              1,
+              true,
+              10
+            ],
+            "carry": 64,
+            "y_force": 0,
+            "fall_force": 144,
+            "sides": 3
+          },
+          "impacts": [],
+          "same_roof_key_in_e568": false,
+          "outside": false,
+          "inner_contact": false,
+          "beyond_cap": false,
+          "outside_stair": false,
+          "lock_observed": [
+            6,
+            770
+          ],
+          "ram_samples": 77,
+          "movie_sha256": "8d05dcd48cdd67ea12de3f872870ff0e465ce6ce95ba9eb6ea16150615dc2902"
+        }
+      }
+    }
+  },
+  "pin": null
+}
