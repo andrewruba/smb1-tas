@@ -1,0 +1,132 @@
+{
+  "controls": {
+    "E130/fceux-earlier-thin-strip-001": {
+      "airborne_updates": 35,
+      "deep_resets": 7,
+      "side_resets": 2,
+      "trace_sha256": "81f2128aba76ab06d01dddcae79cdd486e2689d303c6bd8ae9560e3546b0b173"
+    },
+    "E130/fceux-fast-descent-001": {
+      "trace_sha256": "1e00092895f93ca5ebcf482e10404e35dd59b833e454cfb2e135c32a7824b64f"
+    },
+    "E154/fceux-inward-001": {
+      "airborne_updates": 24,
+      "deep_resets": 7,
+      "side_resets": 3,
+      "trace_sha256": "fedfbddd25ce4811b290fcc4e5268eedd57e5ecb669cfe60be38612f6e1b4e22"
+    },
+    "E346 west stop": {
+      "frame": 6938,
+      "later_contacts": [],
+      "stop": {
+        "camera": 740,
+        "offset": 111,
+        "speed": 0,
+        "timer": 16,
+        "x": 851.9375,
+        "y": 121
+      },
+      "trace_sha256": "422e4cfaa50eef40d536826de9f759e988140ea9a196d58f3e2070c9572d36bb"
+    },
+    "loaded terrain": {
+      "cells": 91,
+      "first_column": 800,
+      "last_column": 896
+    }
+  },
+  "e383_sha256": "0fefe8f61bccae73a3d927f48392bd891c2acec02b0af88055b1f8fb85a59774",
+  "screen": {
+    "admissible_gaps": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "cap_recovery_rows": [
+      {
+        "camera": 739,
+        "cap_second_pre_x": 858.625,
+        "first_stop": 6938,
+        "first_y": 130,
+        "gap": 11,
+        "hold": [
+          9
+        ],
+        "largest_first_stop_x": 850.9375,
+        "last_earlier_foot": 6946,
+        "launch": 6928,
+        "launch_class": 25,
+        "minimum_second_pre_x": 858.1875,
+        "probe": "right side",
+        "second_stop": 6949,
+        "second_y": 133,
+        "stock_second_pre_x": 855.375
+      },
+      {
+        "camera": 740,
+        "cap_second_pre_x": 859.4375,
+        "first_stop": 6938,
+        "first_y": 130,
+        "gap": 11,
+        "hold": [
+          9
+        ],
+        "largest_first_stop_x": 851.9375,
+        "last_earlier_foot": 6946,
+        "launch": 6928,
+        "launch_class": 25,
+        "minimum_second_pre_x": 859.1875,
+        "probe": "right side",
+        "second_stop": 6949,
+        "second_y": 133,
+        "stock_second_pre_x": 855.375
+      }
+    ],
+    "pair_checks": 7605,
+    "profiles": 693,
+    "same_arc_qualifiers": [],
+    "shallow_west_best": {
+      "camera": 739,
+      "earliest_departure": 6943,
+      "first_stop": 6938,
+      "first_y": 120,
+      "gap": 12,
+      "hold": [
+        12
+      ],
+      "largest_first_stop_x": 850.9375,
+      "launch": 6925,
+      "launch_class": 25,
+      "margin_ticks": -56,
+      "minimum_second_pre_x": 858.75,
+      "second_stop": 6950,
+      "shallow": 6942,
+      "west_runoff_pre_x": 855.25
+    },
+    "shallow_west_qualifiers": [],
+    "vertical_checks": 25264
+  },
+  "standing": {
+    "checked_x_interval": [
+      837,
+      873
+    ],
+    "checks": 5481,
+    "earliest_fresh_jump_y117": null,
+    "fresh_jump_head_candidates": [],
+    "fresh_jump_shallow_candidates": [],
+    "fresh_jump_updates": 13,
+    "head_columns": [
+      832,
+      848,
+      864,
+      880
+    ],
+    "side_columns": [
+      832,
+      848,
+      864,
+      880
+    ]
+  }
+}
