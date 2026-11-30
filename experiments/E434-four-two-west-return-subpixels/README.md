@@ -64,3 +64,37 @@ the pinned E122 and E311 position traces.
    7710 earns a separate early Down trial and displayed-axe
    verification. A pixel gain alone is reported as local
    improvement. Keep bulk data under ignored `local/experiments/E434/`.
+
+## Measured subpixel gain
+
+The first two native batches run 344 changed histories in 47,184
+updates including both restored controls. The strongest E122
+samples with a verified native latch tie the parent at the tracked
+checkpoints, so the follow-up runs 18 ground-turn and jump
+preparations plus the fixed E131 continuation in 9,972 updates.
+Five follow-up histories reach the World 8 pipe on 7711. The
+E131 continuation loses 1/16 pixel at 7710. The fastest exact
+E122 approach remains X815.1875 on 7710.
+
+The [E311 three-coast movie](candidates/three-capped-coasts.fm2)
+changes only controller 1 on 7657–7659 from Left+B to B alone.
+It reaches the same first right-pipe support at X937.75/Y128 on
+7659 with force 20 in place of 52. The inherited run reaches
+raw −40 at X917.6875 on 7669. The **1/8-pixel west lead** carries
+into the World 8 latch at X812.6875 on 7711. At 7710 it ties E122's
+position, with Y126 instead of Y125.
+
+Pinned original-start FCEUX matches 57 native RAM samples and
+confirms playable 8-1 on 7933. No measured approach is west
+enough for the earlier Down on 7710. The reported gain is local
+to the E311 return.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+python3 -B experiments/E434-four-two-west-return-subpixels/trim.py report \
+  | diff -u experiments/E434-four-two-west-return-subpixels/evidence.json -
+```
+
+The detailed native schedule results are in the ignored
+`local/experiments/E434/all-results.json`.
