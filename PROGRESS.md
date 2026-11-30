@@ -368,6 +368,7 @@ R000 is the published reference. Later entries are locally verified project best
 | [E360: Check whether a prelock 4-2 roof reland improves a second jump](experiments/E360-four-two-prelock-reland-second-jump/README.md) | no_gain | R000 | The pinned frame-7610 reland and modeled E356 first hops add 17 exact downward states beyond E355’s single-jump comparison. All miss the favorable World 8 return by 7710. |
 | [E361: Compare the tied first-corner restarts in 4-2](experiments/E361-four-two-tied-corner-restart/README.md) | no_gain | R000 | The 22 earlier-preparation ties contain the same 14 movement states as the prior ties. Eight extra states change only the nonzero running-speed flag. No distinct restart or timing replay qualifies. |
 | [E362: Match 4-2 ground steering from all 64 earlier roof phases](experiments/E362-four-two-earlier-ground-phase-overlap/README.md) | active | R000 | Test exact grounded steering from E132’s 64 recorded frame-7560 phases for a new ordinary release with a World 8 return by 7710. |
+| [E363: Carry the six-frame-earlier 4-2 gap landing through the shelf](experiments/E363-four-two-early-gap-full-carry/README.md) | active | R000 | Search independent steering and fresh jumps after the pinned E344 inward foot and its measured earlier Y128 floor starts for both the source-pipe pace and camera hold. |
 
 See [the workflow](docs/WORKFLOW.md) for experiment setup, promotion, and commit conventions.
 Regenerate with `python3 scripts/update_progress.py`; verify with `python3 scripts/update_progress.py --check`.
