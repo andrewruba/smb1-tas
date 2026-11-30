@@ -119,3 +119,30 @@ grounded advances and 220,000 states per layer per phase total.
 For a controller-reachable fall, first try the independent
 Down pulse and Left+B return from the reached support. A real
 7710 World 8 latch earns pinned playable 8-1 and full timing.
+
+## Measured pre-lock force phases and nearest reachable comparison
+
+The exact ground comparison finds no projected-mouth release from
+the two pinned parents. The closest matching position and speed
+from the fraction-248 parent is X957 on 7631, with raw +11,
+cache 11, facing 3 and running speed true. Its force is 160,
+outside the qualifying force range for that pair. E132 archives
+a distinct setup family before this ground turn. Its inputs vary
+two airborne runs at cap. Test all exact E132 frame-7596 states
+that match the pinned X, roof fraction, lock and camera. Require
+the measured movie and trace hashes. Use one exact input history
+per state and the preceding 25-million-advance and
+220,000-state limits as a separate budget for this root family.
+Keep the same release gates and latest-first branching schedule.
+
+For diagnostic playability, retain the closest measured
+position/speed/facing/force comparisons and give up to eight
+exact releases with no matching fall up to three million total
+fall updates under all four direction classes. In this arm, relax
+the mouth projection by up to four pixels so an exact first
+support can survive to the endpoint. Score existing positive
+qualifiers at the real mouth, irrespective of the wider
+diagnostic screen. Replay the strongest distinct support from
+power-on in pinned FCEUX, preserving only a compact receipt
+and useful movie. If its optimistic projection still misses
+X812.9375, record the physical shortfall without a timing claim.
