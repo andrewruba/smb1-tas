@@ -103,3 +103,31 @@ The bound covers the ordinary frame-7546 Y32 feet landing with
 the stock dry last flight and both normal fall signatures.
 Faster preceding X, renewed roof jumps and motion resets from
 side or actor contacts remain separate.
+
+## Verified controls and comparison result
+
+The three E411 traces verify 11 dry flight updates each. The
+two E412 traces verify 13 each. The two fall signatures and
+the shared X756 roof cutoff match the earlier measurements.
+The effective grounded Left+Right check returns raw speed 24
+even with B and a live timer. That row and its successor spend
+at least 30 units, above the 17-unit allowance. The E411 control
+reproduces all 5,923,822 ground moves and its zero matches.
+
+| Fall signature | Admitted controller-backed states | Admitted grants | Ground moves | Peak states | Completed through | Exact release matches |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Zero | 121 | 1,927 | 5,970,151 | 17,972 | 7630 | 0 |
+| 248 | 0 | 9,472 | 39,001,002 | 137,571 | 7631 | 0 |
+
+Both passes complete below their movement, width and time caps.
+The zero-signature arm reaches none of its 56 earlier releases.
+The 248-signature arm reaches none of its 944 earlier releases.
+No slower setup qualifies for earlier controller recovery. The
+verified World 8 pipe remains on 7711 and playable 8-1 on 7933.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+python3 -B experiments/E413-four-two-slower-roof-position-envelope/slower.py \
+  | diff -u experiments/E413-four-two-slower-roof-position-envelope/evidence.json -
+```

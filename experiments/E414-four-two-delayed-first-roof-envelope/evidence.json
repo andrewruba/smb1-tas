@@ -1,0 +1,390 @@
+{
+  "controls": {
+    "cap_line": {
+      "terrain_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+      "west_support": 756.0,
+      "cap_anchor": 7268,
+      "cap_anchor_x": 62.0625,
+      "cap_line_updates": 278,
+      "ceiling": 757.0625,
+      "controls": {
+        "1": {
+          "movie": "experiments/E400-four-two-west-pipe-lip-jump/candidates/west-lip-248-roof.fm2",
+          "movie_sha256": "99be49aaeb350e897dfaf37240c0d748191d0dac83cc92c26159e530fe9431af",
+          "trace_sha256": "95021abef923e9d55b62e8136dd984f7a99b205676a15c1686b8d9d2a9202218",
+          "motion": [
+            40,
+            140,
+            40,
+            1,
+            1,
+            true,
+            0
+          ],
+          "x": 757.0625,
+          "fraction": 136,
+          "fall_force": 144,
+          "verified_residues": [
+            140
+          ],
+          "prior_counts": {
+            "distinct_origins": 1,
+            "admitted_origins": 1,
+            "added_origins": 1,
+            "widest": 146919,
+            "phase_advances": 2167620,
+            "advances": 33083147,
+            "matches": 0
+          }
+        },
+        "2": {
+          "movie": "experiments/E408-four-two-earliest-left-248-roof/candidates/earliest-left-248.fm2",
+          "movie_sha256": "9a89cfc5af138bda5269e1d42e44e8d56ab595df9f5e9f9d3feb20b6a75771da",
+          "trace_sha256": "01c7b91c824481c74b61535eba61908b6d3d0da5ff2615b56dffa7f6ddfda5c5",
+          "motion": [
+            40,
+            140,
+            40,
+            2,
+            1,
+            true,
+            0
+          ],
+          "x": 757.0625,
+          "fraction": 136,
+          "fall_force": 144,
+          "verified_residues": [
+            0,
+            4,
+            8,
+            12,
+            16,
+            20,
+            24,
+            28,
+            32,
+            36,
+            40,
+            44,
+            48,
+            52,
+            56,
+            60,
+            64,
+            68,
+            72,
+            76,
+            80,
+            84,
+            88,
+            92,
+            96,
+            100,
+            104,
+            108,
+            112,
+            116,
+            120,
+            124,
+            128,
+            132,
+            136,
+            140,
+            144,
+            148,
+            152,
+            156,
+            160,
+            164,
+            168,
+            172,
+            176,
+            180,
+            184,
+            188,
+            192,
+            196,
+            200,
+            204,
+            208,
+            212,
+            216,
+            220,
+            224,
+            228,
+            232,
+            236,
+            240,
+            244,
+            248,
+            252
+          ],
+          "prior_counts": {
+            "distinct_origins": 64,
+            "admitted_origins": 64,
+            "added_origins": 64,
+            "widest": 146919,
+            "phase_advances": 2497789,
+            "advances": 40194133,
+            "matches": 0
+          }
+        }
+      }
+    },
+    "zero_observed": {
+      "controls": {
+        "clean_updates": 28,
+        "correction_updates": 6,
+        "correction_trace_sha256": "8ffd090b430e522aa0e7732bb361eac5e5c0e74d555ac3166da887b1eca11c87",
+        "trace_sha256": "def79bd2360e3f03c8af84ffdbe19600819af1035c67159ad5059e8915f312e1",
+        "terrain_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+        "whole_roof_fraction_profiles": 2,
+        "stock_geometry_updates": 28,
+        "wall_projection": 814.25,
+        "first_seven_wall_retreat_x_floor": 974.5,
+        "zero_trace_sha256": "dc956ae8c7183086d7e836e6673e5740cc5c2829333d650f0436659b19a4a2ee",
+        "zero_fall_checks": {
+          "clear-drop.fm2": {
+            "trace_sha256": "ab15805b9eb445f02cdb403ae664f4796919b4ed6bc262db8683e9f772a90395",
+            "ground_updates": 11,
+            "air_updates": 29
+          },
+          "corner-contact.fm2": {
+            "trace_sha256": "ad1110a555021df6cbb15f1cf768fdb50fac03ab8e8fd14d610bce866f10730a",
+            "ground_updates": 12,
+            "air_updates": 29
+          }
+        },
+        "zero_cap_updates": 78
+      },
+      "start_x": 787.0625,
+      "motion": [
+        40,
+        92,
+        40,
+        1,
+        1,
+        true,
+        0
+      ],
+      "movie_sha256": "5d0961a55d705c0bfc6c20cbd10f47245a4601baabe8198bb4f77aed7a59b465",
+      "excluded_family_size": 71
+    },
+    "phase_248_observed": {
+      "trace_sha256": "5642d485b558a8d92dc847059d905c379d80695b2a20199437190e36ff194f75",
+      "manifest_sha256": "0a600df964f2df23b434ccac33d5ae04e1352d33723e88338de903f9d4e25f79",
+      "measured_states": 64,
+      "earlier_states": 64,
+      "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+      "runtime_sha256": "efb9b59a88e3069560c55b7dce8f0457346f0ea61de6cd2ee5ac5471f8196a71"
+    }
+  },
+  "prelock_controls": {
+    "E350": {
+      "parent": {
+        "parent_movie_sha256": "2410d4d8c12f2730db20185fd8515c009a3a54cf50688eaa1eb595ee221c5668",
+        "parent_trace_sha256": "def79bd2360e3f03c8af84ffdbe19600819af1035c67159ad5059e8915f312e1",
+        "terrain_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477"
+      },
+      "fresh_controls": {
+        "falling-lip": {
+          "trace_sha256": "87b7aa6f47256480d3ceee5b773122d8427397e5193046621452fea1b3f8c2b9",
+          "matched_updates": 70,
+          "launch": 7597,
+          "hold": 7,
+          "gate_frame": 7626,
+          "gate_x": 957.0,
+          "gate_y": 32,
+          "gate_airborne": true
+        },
+        "support": {
+          "trace_sha256": "52fa5385d5d4e806f748d95d55cdcdc37182f5546196688ead9e40dff4f54a4e",
+          "matched_updates": 70,
+          "launch": 7599,
+          "hold": 5,
+          "gate_frame": 7625,
+          "gate_x": 954.375,
+          "gate_y": 32,
+          "gate_airborne": false
+        }
+      },
+      "wall_projection": 814.25,
+      "first_gate": 7626,
+      "last_gate": 7652,
+      "pre_gate_x_floor": 849.5625,
+      "additional_holds_after_deadline": {
+        "96/33": 7653,
+        "96/34": 7653,
+        "96/35": 7654
+      }
+    },
+    "unchanged_trace_sha256": "def79bd2360e3f03c8af84ffdbe19600819af1035c67159ad5059e8915f312e1",
+    "changed_trace_sha256": "9306649499d4797aca0ac8f062bfce1be88bd1ab3d4811b39ed40810fdcefe80",
+    "prelock_updates_matched": 152,
+    "E197_support_x": 951.5
+  },
+  "phases": {
+    "0": {
+      "fall_gates": {
+        "gate_sha256": "2b7b25d8b01d2fcb053c6a8c2efbb7ae5dac0f8b3b59bb54762a87e03eafa0ad",
+        "envelope_evidence_sha256": "73eccc2c13212526456787bb2241322ed0369f4413c80f3a774fea8ba764ca5b",
+        "cohort": {
+          "granted": 19200,
+          "forward_advances": 1230768,
+          "backward_advances": 1232624,
+          "peak": 31088,
+          "reverse_counts": [
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            72,
+            96,
+            144,
+            224,
+            304,
+            368,
+            416,
+            464
+          ],
+          "qualifying": 56,
+          "release_position_speed_pairs": [
+            [
+              957.0,
+              12
+            ],
+            [
+              957.0625,
+              12
+            ],
+            [
+              957.125,
+              12
+            ],
+            [
+              957.1875,
+              12
+            ],
+            [
+              957.25,
+              12
+            ]
+          ],
+          "facing": [
+            3
+          ],
+          "running": [
+            true
+          ]
+        }
+      },
+      "comparison": {
+        "counts": {
+          "advances": 7343420,
+          "phase_advances": 1357729,
+          "positions": 11454,
+          "grants": 1466112,
+          "admissions": 23552,
+          "added": 19328,
+          "peak": 23008
+        },
+        "admitted_by_date": {
+          "7547": 1024,
+          "7548": 1024,
+          "7549": 1024,
+          "7550": 1024,
+          "7551": 1024,
+          "7552": 1024,
+          "7553": 1024,
+          "7554": 1024,
+          "7555": 1024,
+          "7556": 1024,
+          "7557": 1024,
+          "7558": 1024,
+          "7559": 1024,
+          "7560": 1024,
+          "7561": 1024,
+          "7562": 1024,
+          "7563": 1024,
+          "7564": 1024,
+          "7565": 1024,
+          "7566": 1024,
+          "7567": 1024,
+          "7568": 1024,
+          "7569": 1024
+        },
+        "last_complete": 7630,
+        "interrupted": null,
+        "matching_releases": 0,
+        "witness": null
+      }
+    },
+    "248": {
+      "fall_gates": {
+        "gate_sha256": "2b7b25d8b01d2fcb053c6a8c2efbb7ae5dac0f8b3b59bb54762a87e03eafa0ad",
+        "envelope_receipt_sha256": "73eccc2c13212526456787bb2241322ed0369f4413c80f3a774fea8ba764ca5b",
+        "counts": {
+          "7630": 416,
+          "7631": 528
+        }
+      },
+      "comparison": {
+        "counts": {
+          "advances": 41378771,
+          "phase_advances": 2504392,
+          "positions": 11454,
+          "grants": 1466112,
+          "admissions": 73600,
+          "added": 60400,
+          "peak": 146919
+        },
+        "admitted_by_date": {
+          "7547": 3200,
+          "7548": 3200,
+          "7549": 3200,
+          "7550": 3200,
+          "7551": 3200,
+          "7552": 3200,
+          "7553": 3200,
+          "7554": 3200,
+          "7555": 3200,
+          "7556": 3200,
+          "7557": 3200,
+          "7558": 3200,
+          "7559": 3200,
+          "7560": 3200,
+          "7561": 3200,
+          "7562": 3200,
+          "7563": 3200,
+          "7564": 3200,
+          "7565": 3200,
+          "7566": 3200,
+          "7567": 3200,
+          "7568": 3200,
+          "7569": 3200
+        },
+        "last_complete": 7631,
+        "interrupted": null,
+        "matching_releases": 0,
+        "witness": null
+      }
+    }
+  }
+}

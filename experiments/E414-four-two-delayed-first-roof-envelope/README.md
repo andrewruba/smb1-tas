@@ -52,3 +52,30 @@ earlier-input support with an original-start replay confirming
 camera X770 and warp control 6, a 7710 pipe entry, playable 8-1
 and the calibrated axe. Keep bulk receipts under
 `local/experiments/E414/`.
+
+## Result
+
+The authenticated cap line and roof give 11,454 dated positions
+across the 23 starting dates. Both facings and 64 force phases
+give 1,466,112 allowed dated states per fall signature. The
+position and speed constraints admit eight positions per date for
+the zero signature and 25 per date for the 248 signature. The
+observed 7558 and 7560 controls agree with the timing, position
+and movement states used in the comparison.
+
+| Signature | Admitted origins | Movement advances | Peak states | Last frame | Matching releases |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 0 | 23,552 | 7,343,420 | 23,008 | 7630 | 0 of 56 |
+| 248 | 73,600 | 41,378,771 | 146,919 | 7631 | 0 of 944 |
+
+Both comparisons finish inside the caps. Changing when a full-speed
+first landing occurs within these 23 dates, its X within the cap
+line, or its facing and force produces zero qualifying ordinary
+releases. This comparison adds no controller movie or timing gain.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+python3 -B experiments/E414-four-two-delayed-first-roof-envelope/landings.py \
+  | diff -u experiments/E414-four-two-delayed-first-roof-envelope/evidence.json -
+```
