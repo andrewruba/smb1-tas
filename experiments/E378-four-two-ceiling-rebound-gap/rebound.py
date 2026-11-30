@@ -180,10 +180,24 @@ def pin(observed, play):
                 matched_updates=len(rows))
 
 
+def report():
+    observed = carry.load(OUT / "carry.json")
+    final = carry.load(OUT / "remaining.json")
+    refined = carry.load(OUT / "refined.json")
+    assert len(final["states"]) == 12 and refined["result"]["complete"]
+    asserted_pin = pin(observed, False)
+    witness_ids = {name: dict(path=row["path"], sha256=row["sha256"], contact=row["contact"], floor=row["floor"])
+                   for name, row in observed["witnessed"].items()}
+    return observed | dict(witnessed=witness_ids, pinned=asserted_pin, refined=refined, remaining=final)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("stage", choices=("scout", "inspect", "carry", "pin"))
+    parser.add_argument("stage", choices=("scout", "inspect", "carry", "pin", "report"))
     args = parser.parse_args()
+    if args.stage == "report":
+        print(json.dumps(report(), indent=2, sort_keys=True))
+        return
     data = scout(args.stage == "scout")
     if args.stage == "carry":
         data["carry"] = exact(data)

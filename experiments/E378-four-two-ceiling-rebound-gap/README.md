@@ -142,3 +142,37 @@ per root, 12 million combined and 450,000 states in each layer.
 Keep any arithmetic limit, exact layer cap, changed terrain or
 missing observation attached to the affected root. No new controller
 search or replay earns a timing claim without an actual joint pass.
+
+## Result
+
+All eight remaining roots pass the arithmetic screen. Their exact
+comparisons complete **47,720** moves in total, with no width limit,
+advance limit, unsupported terrain or fallback. Each loses the
+joint pace and camera condition. The three alternative roots from
+the original comparison also finish their supported model layers,
+with paths that reach unsupported terrain counted outside their
+scope. Those three record 25,408, 40,192 and 26,416 such moves.
+The refined primary and eight later comparisons encounter zero
+unsupported moves. The result accounts for the **12 distinct
+observed scout contacts** within the stated model scope.
+
+The [pinned ceiling rebound](candidates/ceiling-rebound.fm2) reaches
+the Y128 floor on 6788, two updates earlier than E344's strongest
+early floor. None of the tested carries supplies the earlier source
+approach. No World 8 or full-run timing was measured.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+mkdir -p local/experiments/E378
+for stage in scout carry pin; do
+  python3 -B experiments/E378-four-two-ceiling-rebound-gap/rebound.py "$stage" \
+    > "local/experiments/E378/$stage.json"
+done
+python3 -B experiments/E378-four-two-ceiling-rebound-gap/refine.py \
+  > local/experiments/E378/refined.json
+python3 -B experiments/E378-four-two-ceiling-rebound-gap/remaining.py \
+  > local/experiments/E378/remaining.json
+python3 -B experiments/E378-four-two-ceiling-rebound-gap/rebound.py report \
+  | diff -u experiments/E378-four-two-ceiling-rebound-gap/evidence.json -
+```

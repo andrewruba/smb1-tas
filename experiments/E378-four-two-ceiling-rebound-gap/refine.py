@@ -3,7 +3,6 @@
 
 from functools import cache
 import json
-from pathlib import Path
 import sys
 
 import rebound
@@ -53,10 +52,11 @@ class Projection:
         top = raw + (255 + FRICTION * remaining) // 256
         result = NONE
         if top >= CAP_SPEED and separation_after(separation, raw, remaining, held) >= envelope.GAP:
-            # Any path resetting speed again needs its final raw-zero
-            # recovery. Its preceding motion loses at least the time
-            # spent at that reset, so the full uninterrupted block is
-            # already an upper bound on final forward progress.
+            # A path with another reset has at least 22 final moves
+            # from raw zero. Those cost the full initial recovery
+            # deficit, and each reset adds positive loss versus cap.
+            # The uninterrupted valid block starts at raw >= zero,
+            # so it already bounds every such path's displacement.
             return forward(raw, remaining)
         latest = remaining - envelope.MIN_CAP_AGE
         for moves in range(latest + 1):
