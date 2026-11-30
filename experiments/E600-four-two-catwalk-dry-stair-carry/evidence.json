@@ -1,0 +1,919 @@
+{
+  "controls": {
+    "terrain_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "e518_trace_sha256": "29bbc0439dbcb80b4608ca1351a88520835d00a570d9e3b60955827bcb7c77c5",
+    "e564_trace_sha256": "adb3e14be59b10bd005f92e0b8828f5db561ba72c5c68f8af8585105b2d7804b",
+    "second_pipe": {
+      "frame": 7380,
+      "x": 342.0625,
+      "y": 48,
+      "motion": [
+        40,
+        208,
+        40,
+        1,
+        1,
+        true,
+        0
+      ],
+      "state": 0,
+      "fraction": 192,
+      "previous_a": false
+    },
+    "cap_x_before_catwalk": 467.0625,
+    "missing_sixteenths_on_7430": 15,
+    "references": {
+      "E518": {
+        "warp_room_lock": 7596,
+        "world_eight": 7711,
+        "playable_8_1": 7933,
+        "checkpoint_7710": {
+          "frame": 7710,
+          "x": 815.1875,
+          "y": 125,
+          "camera": 770,
+          "separation": 45,
+          "speed": -40,
+          "y_speed": 4,
+          "force": 228,
+          "facing": 2,
+          "moving": 2,
+          "state": 1,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": -2,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ]
+        },
+        "right_pipe": {
+          "frame": 7659,
+          "x": 937.75,
+          "y": 128,
+          "camera": 770,
+          "separation": 167,
+          "speed": -24,
+          "y_speed": 0,
+          "force": 0,
+          "facing": 3,
+          "moving": 2,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": -2,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "E564": {
+        "warp_room_lock": 7596,
+        "world_eight": 7711,
+        "playable_8_1": 7933,
+        "checkpoint_7710": {
+          "frame": 7710,
+          "x": 815.1875,
+          "y": 125,
+          "camera": 770,
+          "separation": 45,
+          "speed": -40,
+          "y_speed": 4,
+          "force": 244,
+          "facing": 2,
+          "moving": 2,
+          "state": 1,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": -2,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ]
+        },
+        "right_pipe": {
+          "frame": 7659,
+          "x": 937.75,
+          "y": 128,
+          "camera": 770,
+          "separation": 167,
+          "speed": -24,
+          "y_speed": 0,
+          "force": 16,
+          "facing": 3,
+          "moving": 2,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": -2,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "catwalk_native_sha256": "d863961804fbb4ba74fbce1a89ce15fba3fd3f9d42962eb8f107eefdab8abfe0",
+    "original_start_catwalk_sha256": "5938298638205442bd1e61b0bf24565b8c5cf19351bd92c5fdf61871e9b315fc",
+    "post_jump_reset": {
+      "32": {
+        "frame": 7466,
+        "x": 557.0625,
+        "y": 27,
+        "motion": [
+          40,
+          76,
+          40,
+          1,
+          1,
+          true,
+          9
+        ],
+        "state": 1,
+        "fraction": 0,
+        "previous_a": true,
+        "vy": -5,
+        "fall_force": 144,
+        "cost": 0.0,
+        "side_flags": 3
+      },
+      "136": {
+        "frame": 7466,
+        "x": 557.0625,
+        "y": 27,
+        "motion": [
+          40,
+          76,
+          40,
+          1,
+          1,
+          true,
+          9
+        ],
+        "state": 1,
+        "fraction": 0,
+        "previous_a": true,
+        "vy": -5,
+        "fall_force": 144,
+        "cost": 0.0,
+        "side_flags": 3
+      },
+      "160": {
+        "frame": 7466,
+        "x": 557.0625,
+        "y": 27,
+        "motion": [
+          40,
+          76,
+          40,
+          1,
+          1,
+          true,
+          9
+        ],
+        "state": 1,
+        "fraction": 0,
+        "previous_a": true,
+        "vy": -5,
+        "fall_force": 144,
+        "cost": 0.0,
+        "side_flags": 3
+      }
+    }
+  },
+  "dry_controls": {
+    "32": {
+      "fraction": 32,
+      "edits": {},
+      "release": {
+        "frame": 7466,
+        "x": 557.0625,
+        "y": 32,
+        "motion": [
+          40,
+          76,
+          40,
+          1,
+          1,
+          true,
+          10
+        ],
+        "state": 2,
+        "fraction": 32,
+        "previous_a": false,
+        "vy": 0,
+        "fall_force": 144,
+        "cost": 0.0,
+        "side_flags": 3
+      },
+      "first_stair": {
+        "frame": 7503,
+        "x": 642.5625,
+        "y": 160,
+        "motion": [
+          0,
+          120,
+          0,
+          1,
+          1,
+          true,
+          0
+        ],
+        "state": 0,
+        "fraction": 224,
+        "previous_a": false,
+        "vy": 0,
+        "fall_force": 144,
+        "cost": 7.0,
+        "side_flags": 3
+      },
+      "first_obstacle": {
+        "frame": 7501,
+        "x": 643.5625,
+        "y": 155,
+        "motion": [
+          0,
+          120,
+          40,
+          1,
+          1,
+          true,
+          0
+        ],
+        "state": 2,
+        "fraction": 224,
+        "previous_a": false,
+        "vy": 4,
+        "fall_force": 144,
+        "cost": 1.0,
+        "side_flags": 2
+      },
+      "checkpoint": {
+        "frame": 7515,
+        "x": 642.125,
+        "y": 160,
+        "motion": [
+          0,
+          96,
+          0,
+          1,
+          1,
+          false,
+          10
+        ],
+        "state": 0,
+        "fraction": 224,
+        "previous_a": false,
+        "vy": 0,
+        "fall_force": 144,
+        "cost": 37.4375,
+        "side_flags": 3
+      }
+    },
+    "136": {
+      "fraction": 136,
+      "edits": {},
+      "release": {
+        "frame": 7466,
+        "x": 557.0625,
+        "y": 32,
+        "motion": [
+          40,
+          76,
+          40,
+          1,
+          1,
+          true,
+          10
+        ],
+        "state": 2,
+        "fraction": 136,
+        "previous_a": false,
+        "vy": 0,
+        "fall_force": 144,
+        "cost": 0.0,
+        "side_flags": 3
+      },
+      "first_stair": {
+        "frame": 7502,
+        "x": 642.5625,
+        "y": 160,
+        "motion": [
+          0,
+          120,
+          0,
+          1,
+          1,
+          true,
+          0
+        ],
+        "state": 0,
+        "fraction": 72,
+        "previous_a": false,
+        "vy": 0,
+        "fall_force": 144,
+        "cost": 4.5,
+        "side_flags": 2
+      },
+      "first_obstacle": {
+        "frame": 7501,
+        "x": 643.5625,
+        "y": 156,
+        "motion": [
+          0,
+          120,
+          40,
+          1,
+          1,
+          true,
+          0
+        ],
+        "state": 2,
+        "fraction": 72,
+        "previous_a": false,
+        "vy": 4,
+        "fall_force": 144,
+        "cost": 1.0,
+        "side_flags": 2
+      },
+      "checkpoint": {
+        "frame": 7515,
+        "x": 642.125,
+        "y": 160,
+        "motion": [
+          0,
+          96,
+          0,
+          1,
+          1,
+          false,
+          10
+        ],
+        "state": 0,
+        "fraction": 72,
+        "previous_a": false,
+        "vy": 0,
+        "fall_force": 144,
+        "cost": 37.4375,
+        "side_flags": 3
+      }
+    },
+    "160": {
+      "fraction": 160,
+      "edits": {},
+      "release": {
+        "frame": 7466,
+        "x": 557.0625,
+        "y": 32,
+        "motion": [
+          40,
+          76,
+          40,
+          1,
+          1,
+          true,
+          10
+        ],
+        "state": 2,
+        "fraction": 160,
+        "previous_a": false,
+        "vy": 0,
+        "fall_force": 144,
+        "cost": 0.0,
+        "side_flags": 3
+      },
+      "first_stair": {
+        "frame": 7502,
+        "x": 642.5625,
+        "y": 160,
+        "motion": [
+          0,
+          120,
+          0,
+          1,
+          1,
+          true,
+          0
+        ],
+        "state": 0,
+        "fraction": 96,
+        "previous_a": false,
+        "vy": 0,
+        "fall_force": 144,
+        "cost": 4.5,
+        "side_flags": 2
+      },
+      "first_obstacle": {
+        "frame": 7501,
+        "x": 643.5625,
+        "y": 156,
+        "motion": [
+          0,
+          120,
+          40,
+          1,
+          1,
+          true,
+          0
+        ],
+        "state": 2,
+        "fraction": 96,
+        "previous_a": false,
+        "vy": 4,
+        "fall_force": 144,
+        "cost": 1.0,
+        "side_flags": 2
+      },
+      "checkpoint": {
+        "frame": 7515,
+        "x": 642.125,
+        "y": 160,
+        "motion": [
+          0,
+          96,
+          0,
+          1,
+          1,
+          false,
+          10
+        ],
+        "state": 0,
+        "fraction": 96,
+        "previous_a": false,
+        "vy": 0,
+        "fall_force": 144,
+        "cost": 37.4375,
+        "side_flags": 3
+      }
+    }
+  },
+  "screen": {
+    "checks": 42075,
+    "early_change_checks": 3825,
+    "counts": {
+      "retained": 900,
+      "Y160": 900
+    },
+    "release_dates": {
+      "7466": 870,
+      "7467": 30
+    },
+    "first_obstacle_dates": {
+      "7501": 900
+    },
+    "max_first_stair_speed": {
+      "32": 1,
+      "136": 0,
+      "160": 0
+    }
+  },
+  "renewal": {
+    "ordered_checks": 0,
+    "tested_roots": 0,
+    "upper_stair_states": 0,
+    "main_roof_poses": 0,
+    "best": null
+  },
+  "physical": {
+    "native_advances": 8055,
+    "native_trace_sha256": "00b91dd678a8a5af7336d99a02c5ac3f997073e8ee01ace001ad9ba5af458755",
+    "retained": {
+      "case": "carry-136",
+      "movie": "catwalk-dry-stair.fm2",
+      "sha256": "d427cdebd37ab0dc157005345a8613bcab43a378f21adfa226c799cfa1e627a0",
+      "trace_sha256": "d30608b61aeb2bf09375392464430d6107a13be0ace6c9c92685679ec0a308a1",
+      "matched_native_samples": 136,
+      "outcome": {
+        "fraction": 136,
+        "edits": {
+          "7504": ".L....B."
+        },
+        "release": {
+          "frame": 7466,
+          "x": 557.0625,
+          "y": 32,
+          "motion": [
+            40,
+            76,
+            40,
+            1,
+            1,
+            true,
+            10
+          ],
+          "state": 2,
+          "fraction": 136,
+          "previous_a": false,
+          "vy": 0,
+          "fall_force": 144,
+          "cost": 0.0,
+          "side_flags": 3
+        },
+        "first_stair": {
+          "frame": 7502,
+          "x": 642.5625,
+          "y": 160,
+          "motion": [
+            0,
+            120,
+            0,
+            1,
+            1,
+            true,
+            0
+          ],
+          "state": 0,
+          "fraction": 72,
+          "previous_a": false,
+          "vy": 0,
+          "fall_force": 144,
+          "cost": 4.5,
+          "side_flags": 2
+        },
+        "first_obstacle": {
+          "frame": 7501,
+          "x": 643.5625,
+          "y": 156,
+          "motion": [
+            0,
+            120,
+            40,
+            1,
+            1,
+            true,
+            0
+          ],
+          "state": 2,
+          "fraction": 72,
+          "previous_a": false,
+          "vy": 4,
+          "fall_force": 144,
+          "cost": 1.0,
+          "side_flags": 2
+        },
+        "checkpoint": {
+          "frame": 7515,
+          "x": 642.9375,
+          "y": 160,
+          "motion": [
+            5,
+            80,
+            5,
+            1,
+            1,
+            false,
+            10
+          ],
+          "state": 0,
+          "fraction": 72,
+          "previous_a": false,
+          "vy": 0,
+          "fall_force": 144,
+          "cost": 36.625,
+          "side_flags": 3
+        }
+      }
+    },
+    "comparison": {
+      "carry-32": {
+        "fraction": 32,
+        "edits": {
+          "7505": "......B."
+        },
+        "release": {
+          "frame": 7466,
+          "x": 557.0625,
+          "y": 32,
+          "motion": [
+            40,
+            76,
+            40,
+            1,
+            1,
+            true,
+            10
+          ],
+          "state": 2,
+          "fraction": 32,
+          "previous_a": false,
+          "vy": 0,
+          "fall_force": 144,
+          "cost": 0.0,
+          "side_flags": 3
+        },
+        "first_stair": {
+          "frame": 7503,
+          "x": 642.5625,
+          "y": 160,
+          "motion": [
+            0,
+            120,
+            0,
+            1,
+            1,
+            true,
+            0
+          ],
+          "state": 0,
+          "fraction": 224,
+          "previous_a": false,
+          "vy": 0,
+          "fall_force": 144,
+          "cost": 7.0,
+          "side_flags": 3
+        },
+        "first_obstacle": {
+          "frame": 7501,
+          "x": 643.5625,
+          "y": 155,
+          "motion": [
+            0,
+            120,
+            40,
+            1,
+            1,
+            true,
+            0
+          ],
+          "state": 2,
+          "fraction": 224,
+          "previous_a": false,
+          "vy": 4,
+          "fall_force": 144,
+          "cost": 1.0,
+          "side_flags": 2
+        },
+        "checkpoint": {
+          "frame": 7515,
+          "x": 642.9375,
+          "y": 160,
+          "motion": [
+            5,
+            4,
+            5,
+            1,
+            1,
+            false,
+            10
+          ],
+          "state": 0,
+          "fraction": 224,
+          "previous_a": false,
+          "vy": 0,
+          "fall_force": 144,
+          "cost": 36.625,
+          "side_flags": 3
+        }
+      },
+      "carry-136": {
+        "fraction": 136,
+        "edits": {
+          "7504": ".L....B."
+        },
+        "release": {
+          "frame": 7466,
+          "x": 557.0625,
+          "y": 32,
+          "motion": [
+            40,
+            76,
+            40,
+            1,
+            1,
+            true,
+            10
+          ],
+          "state": 2,
+          "fraction": 136,
+          "previous_a": false,
+          "vy": 0,
+          "fall_force": 144,
+          "cost": 0.0,
+          "side_flags": 3
+        },
+        "first_stair": {
+          "frame": 7502,
+          "x": 642.5625,
+          "y": 160,
+          "motion": [
+            0,
+            120,
+            0,
+            1,
+            1,
+            true,
+            0
+          ],
+          "state": 0,
+          "fraction": 72,
+          "previous_a": false,
+          "vy": 0,
+          "fall_force": 144,
+          "cost": 4.5,
+          "side_flags": 2
+        },
+        "first_obstacle": {
+          "frame": 7501,
+          "x": 643.5625,
+          "y": 156,
+          "motion": [
+            0,
+            120,
+            40,
+            1,
+            1,
+            true,
+            0
+          ],
+          "state": 2,
+          "fraction": 72,
+          "previous_a": false,
+          "vy": 4,
+          "fall_force": 144,
+          "cost": 1.0,
+          "side_flags": 2
+        },
+        "checkpoint": {
+          "frame": 7515,
+          "x": 642.9375,
+          "y": 160,
+          "motion": [
+            5,
+            80,
+            5,
+            1,
+            1,
+            false,
+            10
+          ],
+          "state": 0,
+          "fraction": 72,
+          "previous_a": false,
+          "vy": 0,
+          "fall_force": 144,
+          "cost": 36.625,
+          "side_flags": 3
+        }
+      },
+      "carry-160": {
+        "fraction": 160,
+        "edits": {
+          "7504": ".L....B."
+        },
+        "release": {
+          "frame": 7466,
+          "x": 557.0625,
+          "y": 32,
+          "motion": [
+            40,
+            76,
+            40,
+            1,
+            1,
+            true,
+            10
+          ],
+          "state": 2,
+          "fraction": 160,
+          "previous_a": false,
+          "vy": 0,
+          "fall_force": 144,
+          "cost": 0.0,
+          "side_flags": 3
+        },
+        "first_stair": {
+          "frame": 7502,
+          "x": 642.5625,
+          "y": 160,
+          "motion": [
+            0,
+            120,
+            0,
+            1,
+            1,
+            true,
+            0
+          ],
+          "state": 0,
+          "fraction": 96,
+          "previous_a": false,
+          "vy": 0,
+          "fall_force": 144,
+          "cost": 4.5,
+          "side_flags": 2
+        },
+        "first_obstacle": {
+          "frame": 7501,
+          "x": 643.5625,
+          "y": 156,
+          "motion": [
+            0,
+            120,
+            40,
+            1,
+            1,
+            true,
+            0
+          ],
+          "state": 2,
+          "fraction": 96,
+          "previous_a": false,
+          "vy": 4,
+          "fall_force": 144,
+          "cost": 1.0,
+          "side_flags": 2
+        },
+        "checkpoint": {
+          "frame": 7515,
+          "x": 642.9375,
+          "y": 160,
+          "motion": [
+            5,
+            80,
+            5,
+            1,
+            1,
+            false,
+            10
+          ],
+          "state": 0,
+          "fraction": 96,
+          "previous_a": false,
+          "vy": 0,
+          "fall_force": 144,
+          "cost": 36.625,
+          "side_flags": 3
+        }
+      }
+    }
+  }
+}

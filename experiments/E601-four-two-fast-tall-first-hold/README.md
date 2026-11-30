@@ -66,3 +66,87 @@ faster east restart after the direction changes.
 
 Preserve both controller ports, commands and simultaneous
 directions. Bulk output stays under ignored `local/experiments/E601/`.
+
+### Relaunch from the measured 7092 Y80 body
+
+The first pass finds Y80 at X1236.25 on 7092 with left
+facing, cache 37, force 8 and camera X1125. The retained
+next Left+B gives another actual Y80 support at
+X1236.125, now moving left with cache 2. Test a fresh
+jump before the west ejection walks off either real foot.
+Use A, Left+A, Left+B+A or Left+Right+B+A on 7093 or
+7094 and an A hold of one, two, four, eight or twelve
+updates. On the delayed cases inherit the verified
+7093 Left+B. Use Right+B otherwise after takeoff.
+Allow 40 changed movies and 12,000 native advances
+through 7160. Measure first rising clearance, held gap,
+actual plant pass and the same 7160 screen. A genuine
+earlier held body relaunch or usable gain earns one
+more original-start FCEUX replay. The final selected
+movie should preserve the stronger geometry.
+
+### Clear the tall plant with a longer early rehop
+
+The immediate A-only launch gains the most original
+camera separation in the short screen. It reaches
+X1248.5 on 7110 at walking cap, and its short releases
+hit the tall Piranha before X1267. From that one actual
+7092 Y80 support and the same A-only first input, compare
+A13–24, A28 and A32, keeping Right+B after takeoff.
+Use 14 native movies and at most 9,000 advances through
+7160. Check whether the extra rise clears the plant,
+where the first real grounded restart occurs, and how
+much gap and X reach the joint gate. The cap ceiling
+from X1248.5 on 7110 is X1331 on 7143, one pixel short
+of the earliest useful lower source contact. Preserve
+an original-start witness of genuine plant clearance
+at the larger gap if observed, within one final replay.
+
+## Results
+
+The 90 approach tapes produce 63 first stops on 7091 and
+27 on 7092. Left+B on 7054, the fresh A24 on 7055, and
+Left+B on 7089–7091 give **Y80 on 7092 at X1236.25**.
+The side stop holds camera X1125 and keeps cache 37.
+This is eight updates earlier than E327's interior
+foothold, with the foot still at the west edge. A20
+on the same inputs instead finds an independently
+replayed Y96 foot at the same X and camera.
+
+The 36 ordinary releases fail to produce an eastward
+correction or clear X1267. Holding Left once from the
+Y80 foot keeps support for one more update at X1236.125,
+but the new cache falls to 2. Neither ordinary release
+produces a joint source continuation.
+
+Forty short rehops and 14 longer variants try the two
+real Y80 starts. Ten short arcs regain Y64 on 7109–7111.
+The earliest such roof foot is X1244.8125/Y64 on 7109,
+raw 21 and gap 117. Even immediate running cap from
+there reaches only X1329.8125 by 7143. The longer holds
+keep walking speed through the plant and all lose normal
+control at X1259/Y59 on 7117. Their cap ceiling on 7143
+is **X1331**, one pixel short of even the first lower
+source foot. No trial regains raw 40 after the first hold.
+
+The [original-start replay](candidates/early-tall-body-rehop.fm2)
+matches all 108 native samples. It uses fresh A alone
+on 7093 and holds A for eight updates with Right+B
+after takeoff. It confirms Y80 on 7092 and holds camera
+X1125 through 7108. On 7110 it reaches **X1248.5**, gap
+**120** and raw 24. The X1256 plant stops it on 7119.
+Without another hold, gap 120 leaves the camera-safe
+position at most X1336.9375, still 177/16 short of the
+mouth. The earlier body foot and eight-pixel gap gain
+are verified locally. None of the 180 native tapes
+qualifies for an earlier 47/0 entry. The four native
+batches use 42,708 advances including restored controls.
+
+[Compact evidence](evidence.json) · [Native observations](results.csv)
+
+```sh
+set -o pipefail
+experiment=experiments/E601-four-two-fast-tall-first-hold
+python3 -B "$experiment/first_hold.py" | diff -u "$experiment/evidence.json" -
+python3 -B "$experiment/first_hold.py" --csv | diff -u "$experiment/results.csv" -
+```

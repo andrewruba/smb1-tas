@@ -63,3 +63,42 @@ renewed upward jump from any useful early footing.
    the earlier gate, verify World 8 by 7710, playable
    8-1 by 7912 and the calibrated displayed axe.
    Keep bulk work ignored under E600.
+
+## Results
+
+The three inherited 7466 jumps erase their carry
+bytes on the takeoff update. Removing A lets all
+three carry values reach the dry stair. The ordinary
+run-off happens on 7466. Thirty small offsets keep
+one more catwalk update and release on 7467. Across
+**900** paths and **45,900** ordered movement checks,
+every path loses running speed at the first active
+stair side check on 7501. The first support is always
+Y160, with best raw speed +1. No path qualifies for
+the renewed-jump comparison.
+
+| Handoff carry | Unchanged dry side-stop Y on 7501 | First Y160 stair support | Unchanged X on 7515 |
+| ---: | ---: | --- | ---: |
+| 32 | 155 | 7503 at X642.5625/raw 0 | 642.125 |
+| 136 | 156 | 7502 at X642.5625/raw 0 | 642.125 |
+| 160 | 156 | 7502 at X642.5625/raw 0 | 642.125 |
+
+The [retained carry-136 movie](candidates/catwalk-dry-stair.fm2)
+uses Left+B on 7504. It reaches X642.9375 with raw +5 on
+7515, **13/16 pixel** farther east than its matched dry
+control. It is still **36.625 pixels behind** the inherited
+cap route, leaving the 7710 pipe gate out of reach.
+
+The three changed native tapes and restored control take
+8,055 advances. The power-on FCEUX replay matches all 136
+native RAM samples through 7515 and preserves the correct
+7161 source and 7236 room. No faster warp-room turn or
+frame rule is verified.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+set -o pipefail
+experiment=experiments/E600-four-two-catwalk-dry-stair-carry
+python3 -B "$experiment/dry_stair.py" --play | diff -u "$experiment/evidence.json" -
+```

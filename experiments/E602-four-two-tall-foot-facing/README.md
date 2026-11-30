@@ -84,3 +84,64 @@ Preserve both ports, commands and
 opposing directions. Keep bulk
 traces under ignored
 `local/experiments/E602/`.
+
+## Results
+
+The incumbent matches ten dry movement
+updates through 7161. The exact 3,354-step
+7160 calculation finds no zero-scroll
+entry. Its minimum extra position with
+a tuned brake is **20/16 pixel**.
+
+All 12 native movies keep X1240.5 and
+raw 40 on 7114 while setting facing
+left. They give five distinct dry
+source movement states. The full-speed
+handoff with Right+B+A on 7115 and no
+extra coast reaches X1333/Y128 on
+7151 with left facing and force 168.
+Its minimum 7160 deficit is **18/16
+pixel**. That is a conditional
+improvement of 2/16. It does not
+move the physical cap line farther
+east on 7151.
+
+The strongest actual 7161 preparation
+uses **Left alone on 7114, Left+B+A
+on 7115, and B+A on 7116**. The
+two-step takeoff delay in speed costs
+4/16 at the source foot. Its different
+facing and force admit an alternative
+ground brake at camera X1216. This
+matches E435's existing wider latch
+with E596's earlier tall-pipe setup.
+
+| Checkpoint | E596 X / raw | E602 X / raw | E602 camera |
+| --- | ---: | ---: | ---: |
+| Dry source foot, 7151 | 1333 / 40 | 1332.75 / 40 | 1199 |
+| Before the final brake, 7159 | 1347.0625 / 18 | 1347.9375 / 19 | 1214 |
+| Through the mouth column, 7160 | 1348.0625 / 16 | 1349 / 17 | 1216 |
+| Zero-scroll Down, 7161 | 1348.9375 / 14 | 1349.9375 / 15 | 1216 |
+
+On 7160 the retuned line still
+advances two integer camera pixels.
+On 7161 the [retained original-start
+movie](candidates/earlier-tall-facing.fm2)
+enters with saved scroll zero and
+retains 47/0 throughout descent.
+Intended room control begins on
+7236. Its replay matches all 39
+native preparation samples. The
+native batch takes 7,673 advances
+and the exact movement comparisons
+take 134,324 checks. No tested
+phase gives an earlier source latch
+or frame-rule gain.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+set -o pipefail
+experiment=experiments/E602-four-two-tall-foot-facing
+python3 -B "$experiment/facing.py" | diff -u "$experiment/evidence.json" -
+```
