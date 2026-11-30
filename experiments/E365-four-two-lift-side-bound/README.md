@@ -71,3 +71,48 @@ them below before any gameplay continuation.
    separately bounded source and World 8 timing continuation. Keep
    all other controller 1 rows, both controller ports, and original
    movie commands. Keep bulk observations under `local/experiments/E365/`.
+
+## Result
+
+The lift is active at the pinned 6939 root. Both archived movies
+agree on all **48** lift-box observations from 6978 through 7025.
+Mario's small-player box and the lift's X940–988 box confirm the
+right-side correction interval at integer X977–985. The lift
+never adds horizontal carry. The eight archived shoreline columns
+match the live block buffer on the far-shore approach. The first
+right foot reaches the far shore at X996. Shallow support is possible
+at Y176–180 and again at Y192–196 on the lower floor row.
+
+The comparison completes **11,441** offline checks. A single west
+stop from gap 112 reaches at most **125** camera pixels before the
+hold ends. Two spatially separated resets cost at least **52.25**
+pixels even with a favorable one-pixel east correction on the second,
+against **51.4375** available. The first eastward stop can occur no
+earlier than **6994** after the favorable brake, and the last useful
+one for the ordinary source pace is **7001**.
+
+With the single-stop camera budget of X868, the best-case first
+approach to X996 has Y202. Even relaxing that camera constraint to
+check a later shoreline refresh, the best case has **Y199**, three
+pixels below the deepest shallow support. The next descending foot
+is still deep or below the background collision limit. Walking clear
+of the lift to the east already moves the camera to at least X874.
+A fresh jump from the lift top while within its horizontal span
+leaves the box from above and samples the top band on return before
+descending far enough for a side correction.
+
+The dry profiles cover the three launch classes from both western
+support heights, continuous A holds of 1–33 updates, and the ordinary
+run-off. The two additional medium holds at 34 and 35 updates first
+reach even the earliest possible side height on their 51st update,
+at vertical speed +4. After 35 held updates the rise has ended and
+longer holds share that falling profile. This covers the recorded
+lift phase, dry movement, and the ordinary source approach. No input
+met the native test gate. No emulator or timing replay ran.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+python3 -B experiments/E365-four-two-lift-side-bound/lift.py \
+  | diff -u experiments/E365-four-two-lift-side-bound/evidence.json -
+```
