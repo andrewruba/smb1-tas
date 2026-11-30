@@ -102,3 +102,72 @@ fixed E130 floor, no prior horizontal reset and one uninterrupted
 camera hold. Head-bump and shallow-reland openings remain separate.
 Keep compact findings here and bulk observations under ignored
 `local/experiments/E423/`.
+
+## Results
+
+The [geometry receipt](evidence.json) covers both date partitions
+and all 2,277 deduplicated dry profiles. It finds 8,051 distinct
+first stops in 12,862,518 terrain, approach and movement checks.
+Peak width is 1,685. The comparison reaches no scope or budget cap.
+The extended tile check agrees across 143 cells in six observations.
+
+| First reset | 6943 | 6944 | 6945 | 6946 | 6947 | 6948 | 6949–6953 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Relaxed joint projections | 3 | 3 | 3 | 4 | 4 | 1 | 0 |
+
+All 18 projections use the first Y118 descending sample of the
+running A11 arc. The two closest-geometric camera-X745 groups on
+6943 and 6944 project 133.6875 held pixels and X916.25 or X913.75
+on 6982. Those values grant +2 raw units on each contact step and
+456/256 for every update after the last reset.
+
+The stock cache and facing rules tighten the camera bound for this
+one remaining shape. The initial west reset gives at most 111.9375
+pixels of separation and clears raw speed. It is followed by six
+deep-foot heights, then two side-only heights. Any final reset
+leaves at least 11 airborne movement updates before lower support.
+
+| Last reset and contact history | Upper held separation |
+| --- | ---: |
+| West reset | 131.75 |
+| East reset preserving a high stale speed cache | 127.75 |
+| East reset with a low cache and at most seven east resets | 131.75 |
+| Eight east resets with the more favorable facing | 131.875 |
+
+A west final reset costs a pixel and leaves at most seven preceding
+updates that can each add a pixel. A high cached speed can survive
+to a final east reset only if friction has been skipped since the
+first westward stop. Raw stays zero with remembered right motion
+through the deep feet. At most the two later side-only samples can
+then eject east. Any intervening friction leaves a cache below 25
+because the maximum signed speed change from the first raw zero
+is two units per update across the eight contact updates. From the
+last raw zero, granting 416/256 for the airborne movement and
+456/256 through the possible four floor updates adds at most
+12.6875 pixels. With seven or fewer east resets, the eight contact
+updates can add at most 7.125 pixels before that restart.
+
+Eight east resets require a negative raw tick on the first inward
+foot and leave Mario moving left after the last reset. The dry
+running launch can preserve right or left facing from this flat
+floor. Left+Right on the floor caps a positive approach at 24,
+and regaining running speed there writes a cardinal facing. A
+ground skid can briefly copy facing 3 to the moving-direction byte.
+That branch first clears raw speed at cache below 11 and cannot
+preserve a running cache through the simultaneous input. Facing
+left gives at most 208/256 on the first free air step, followed by
+416/256 for ten air steps and a generous 456/256 for four floor
+steps. That adds 12 pixels. Facing right can use 416/256 to start
+and then at most 208/256 while moving right in the air. Both stay
+short of 132 even with force phase 255.
+
+The tightened shape bound leaves no group eligible for exact
+controller recovery or a new emulator replay. The best verified
+World 8 pipe remains 7711. The conclusion applies to a first deep
+west reset from the pinned floor and the planned continuous dry
+hold. [Result rows](results.csv)
+
+```sh
+python3 -B experiments/E423-four-two-late-first-deep-strip-reset/late.py \
+  | diff -u experiments/E423-four-two-late-first-deep-strip-reset/evidence.json -
+```
