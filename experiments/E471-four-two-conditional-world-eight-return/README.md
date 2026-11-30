@@ -50,3 +50,80 @@ of the real follow-up heights can clear both gaps.
    8-1 and axe timing in pinned FCEUX. Keep bulk data in
    ignored local/experiments/E471. Preserve both controller
    ports and FM2 commands in physical comparisons.
+
+Compare the observed 7659 support date over X934–938 in the
+same conditional model and budget. Where the late first jumps
+reach the middle pipe and the last approach without a modeled
+latch, replay up to ten of them with Down on 7711 to verify the
+late-jump result against the restored current route.
+
+### Continue the closest archived 7658 support
+
+The E278 native episode b7602-3-d7630-1 reaches X941.3125
+on 7658 at raw -24, face 3 and force 220. This is beyond the
+conditional 7710 limit. Compare its ordinary return to the
+earlier E442 landing on 7657. Authenticate the E278 movie
+and native trace. Starting with its first capped sample on
+7653, clear Left on the last zero to five airborne updates
+before support. Preserve X, Y and other movement, with force
+as the only post-landing motion difference. Reuse the same
+two restart preparations and short holds from the conditional
+comparison, trying an actual modeled Down through 7712.
+Pin the unmodified-phase and best different-phase returns
+from power-on through playable 8-1. Score same-date X
+independently of position on the first support and local
+pipe-entry date. Allow up to two original-start movies and
+use the remaining movement budget.
+
+## Results
+
+The ordered movement matches 156 updates in the three pinned
+returns and reproduces the World 8 pipe contact for all three.
+E122 and E434 use Down on 7711 at X812.6875. E442 first uses
+Down on 7712. The left pipe needs both of Small Mario's feet
+to sample the X800 and X816 top tiles. The east edge of the
+eligible X range is X812.9375.
+
+The late-first-jump comparison tries 41 opening schedules.
+Twenty-four make middle-pipe support and none projects a latch
+by 7711. Ten native candidates and the restored E122 control
+use 8,295 advances. Every candidate agrees with the movement
+model through its Down attempt. The closest candidate reaches
+X816.6875 at raw -40 on 7710, which is 3.75 pixels east of the
+early mouth and 1.5 pixels behind E122 at that date.
+
+The conditional screen completes 5,928,072 movement updates.
+The eastmost eligible first right-pipe X for each sampled phase
+is as follows. These are modeled start positions, with the
+tested stock return geometry and one of the two restart input
+sequences. No movie is claimed to enter these supports.
+
+| First support | Force 0 | Force 20 | Force 84 | Force 236 |
+| --- | ---: | ---: | ---: | ---: |
+| 7657 | 940.5 | 940.5 | 940.3125 | 939.9375 |
+| 7658 | 938.0 | 938.0 | 937.8125 | 937.4375 |
+| 7659 | 935.5 | 935.5 | 935.3125 | 934.9375 |
+
+The actual E278 episode makes support at **X941.3125 on 7658**,
+with raw -24 and force 220. The six coast preparations complete
+94,098 modeled movement checks. Releasing Left on 7657–7658
+changes the support force to 28 with the same position and
+speed. Both best paths land on the middle pipe on 7681. The
+[retained coast movie](candidates/earlier-supported-return.fm2)
+then reaches **X816.3125 on 7710**, **7/16 pixel** farther west
+than the matching unmodified-force route. It is 3/8 pixel
+farther west than E442's 7657-support return at the same
+deadline, and 3.375 pixels east of the actual 7710 mouth.
+
+The unmodified-phase and two-coast movies each match all 59
+modeled updates from power-on FCEUX. Both enter World 8 on
+7712 and first reach playable 8-1 on 7933. The 7711 best local
+entry and the earlier frame-rule deadline remain open.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+set -o pipefail
+experiment=experiments/E471-four-two-conditional-world-eight-return
+python3 -B "$experiment/return_path.py" --native | diff -u "$experiment/evidence.json" -
+```
