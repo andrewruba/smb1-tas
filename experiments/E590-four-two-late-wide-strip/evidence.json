@@ -1,0 +1,4961 @@
+{
+  "authenticated": {
+    "parent": {
+      "movie_sha256": "56c9af84113a272203e7fd8438b309ae228d8c7b85a45e749709146e7206c569",
+      "trace_sha256": "679305fcc1fbff3822decafc6c0763b78b4ed7112399b9d9102cb2ed54a359e9",
+      "aligned_fields": [
+        206,
+        29,
+        87,
+        1792,
+        1797,
+        51,
+        69,
+        1923,
+        1925,
+        1168,
+        159,
+        1075
+      ],
+      "aligned_samples": 111,
+      "prior": {
+        "e479_movie": "73ddb4793eb5ac1d49b64d075145ea64ec5a2619750ea48b768c06dab85ae3c9",
+        "e479_trace": "4c7e9ef931877c3d2056641b7198c6bb6c0a2a86956f1f39ec28e76dbe071bba",
+        "archives": {
+          "coasts": {
+            "trace_sha256": "cba358e9f27dee5be5d4ce6a93461c1f4e29754554efeb13e51063b3b005a0da",
+            "trials": 24
+          },
+          "coasts-remaining": {
+            "trace_sha256": "837a732ac216ebc3c167719052dfdce3973807629d57af20008b3823b2ec1f30",
+            "trials": 16
+          }
+        }
+      }
+    },
+    "seed_archive": "9ee3891598c4ca24b89d344f61b868bd0695f3420de5b2913d9b610f2df6c02b",
+    "movies": {
+      "0": "36ea31f674fb6c62323e909a802606e11dab4a946c64c53c8f3a6d923a06955f",
+      "1": "edfa68d8904068e7a2e8b0ab185cac485d71503b8d8d3fe28895d8497155636e"
+    }
+  },
+  "receipt": {
+    "batch": "hold",
+    "trials": 32,
+    "advances": 11443,
+    "trace_sha256": "73703f836215b047b23bac0e7a0e4069ba41c07069438b7cacae9d3b9969d596"
+  },
+  "observed": {
+    "y133-c0-right": {
+      "held": 6990,
+      "grounded": 6986,
+      "cap": 7012,
+      "launch": 7012,
+      "points": {
+        "6975": {
+          "frame": 6975,
+          "x": 851.375,
+          "y": 133,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 140,
+          "timer": 16
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 851.375,
+          "y": 137,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 140,
+          "timer": 15
+        },
+        "6986": {
+          "frame": 6986,
+          "x": 857.0,
+          "y": 176,
+          "camera": 719,
+          "separation": 138,
+          "state": 0,
+          "speed": 16,
+          "force": 204,
+          "timer": 5
+        },
+        "6990": {
+          "frame": 6990,
+          "x": 861.875,
+          "y": 176,
+          "camera": 719,
+          "separation": 142,
+          "state": 0,
+          "speed": 21,
+          "force": 64,
+          "timer": 1
+        },
+        "7012": {
+          "frame": 7012,
+          "x": 904.5,
+          "y": 176,
+          "camera": 762,
+          "separation": 142,
+          "state": 0,
+          "speed": 40,
+          "force": 216,
+          "timer": 0
+        },
+        "7021": {
+          "frame": 7021,
+          "x": 926.0,
+          "y": 184,
+          "camera": 785,
+          "separation": 141,
+          "state": 2,
+          "speed": 0,
+          "force": 220,
+          "timer": 16
+        }
+      }
+    },
+    "y133-c0-left": {
+      "held": 6990,
+      "grounded": 6986,
+      "cap": 7013,
+      "launch": 7013,
+      "points": {
+        "6975": {
+          "frame": 6975,
+          "x": 851.375,
+          "y": 133,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 140,
+          "timer": 16
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 851.25,
+          "y": 137,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": -2,
+          "force": 236,
+          "timer": 15
+        },
+        "6986": {
+          "frame": 6986,
+          "x": 855.875,
+          "y": 176,
+          "camera": 719,
+          "separation": 136,
+          "state": 0,
+          "speed": 15,
+          "force": 44,
+          "timer": 5
+        },
+        "6990": {
+          "frame": 6990,
+          "x": 860.25,
+          "y": 176,
+          "camera": 719,
+          "separation": 141,
+          "state": 0,
+          "speed": 19,
+          "force": 160,
+          "timer": 1
+        },
+        "7012": {
+          "frame": 7012,
+          "x": 900.625,
+          "y": 176,
+          "camera": 759,
+          "separation": 141,
+          "state": 0,
+          "speed": 39,
+          "force": 56,
+          "timer": 0
+        },
+        "7013": {
+          "frame": 7013,
+          "x": 903.125,
+          "y": 176,
+          "camera": 762,
+          "separation": 141,
+          "state": 0,
+          "speed": 40,
+          "force": 28,
+          "timer": 0
+        },
+        "7021": {
+          "frame": 7021,
+          "x": 923.125,
+          "y": 180,
+          "camera": 782,
+          "separation": 141,
+          "state": 2,
+          "speed": 40,
+          "force": 60,
+          "timer": 0
+        }
+      }
+    },
+    "y133-c1-right": {
+      "held": 6990,
+      "grounded": 6986,
+      "cap": 7011,
+      "launch": 7011,
+      "points": {
+        "6975": {
+          "frame": 6975,
+          "x": 851.375,
+          "y": 133,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 236,
+          "timer": 16
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 851.375,
+          "y": 137,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 236,
+          "timer": 15
+        },
+        "6986": {
+          "frame": 6986,
+          "x": 857.25,
+          "y": 176,
+          "camera": 719,
+          "separation": 138,
+          "state": 0,
+          "speed": 17,
+          "force": 44,
+          "timer": 5
+        },
+        "6990": {
+          "frame": 6990,
+          "x": 862.125,
+          "y": 176,
+          "camera": 719,
+          "separation": 143,
+          "state": 0,
+          "speed": 21,
+          "force": 160,
+          "timer": 1
+        },
+        "7011": {
+          "frame": 7011,
+          "x": 902.6875,
+          "y": 176,
+          "camera": 759,
+          "separation": 143,
+          "state": 0,
+          "speed": 40,
+          "force": 84,
+          "timer": 0
+        },
+        "7012": {
+          "frame": 7012,
+          "x": 905.1875,
+          "y": 176,
+          "camera": 762,
+          "separation": 143,
+          "state": 0,
+          "speed": 40,
+          "force": 56,
+          "timer": 0
+        },
+        "7021": {
+          "frame": 7021,
+          "x": 926.6875,
+          "y": 184,
+          "camera": 784,
+          "separation": 142,
+          "state": 2,
+          "speed": 0,
+          "force": 60,
+          "timer": 16
+        }
+      }
+    },
+    "y133-c1-left": {
+      "held": 6990,
+      "grounded": 6986,
+      "cap": 7013,
+      "launch": 7013,
+      "points": {
+        "6975": {
+          "frame": 6975,
+          "x": 851.375,
+          "y": 133,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 236,
+          "timer": 16
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 851.3125,
+          "y": 137,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": -1,
+          "force": 76,
+          "timer": 15
+        },
+        "6986": {
+          "frame": 6986,
+          "x": 856.125,
+          "y": 176,
+          "camera": 719,
+          "separation": 137,
+          "state": 0,
+          "speed": 15,
+          "force": 140,
+          "timer": 5
+        },
+        "6990": {
+          "frame": 6990,
+          "x": 860.75,
+          "y": 176,
+          "camera": 719,
+          "separation": 141,
+          "state": 0,
+          "speed": 20,
+          "force": 0,
+          "timer": 1
+        },
+        "7012": {
+          "frame": 7012,
+          "x": 901.625,
+          "y": 176,
+          "camera": 760,
+          "separation": 141,
+          "state": 0,
+          "speed": 39,
+          "force": 152,
+          "timer": 0
+        },
+        "7013": {
+          "frame": 7013,
+          "x": 904.125,
+          "y": 176,
+          "camera": 763,
+          "separation": 141,
+          "state": 0,
+          "speed": 40,
+          "force": 124,
+          "timer": 0
+        },
+        "7021": {
+          "frame": 7021,
+          "x": 924.125,
+          "y": 182,
+          "camera": 783,
+          "separation": 141,
+          "state": 2,
+          "speed": 40,
+          "force": 156,
+          "timer": 0
+        }
+      }
+    },
+    "y133-c2-right": {
+      "held": 6990,
+      "grounded": 6986,
+      "cap": 7012,
+      "launch": 7012,
+      "points": {
+        "6975": {
+          "frame": 6975,
+          "x": 851.375,
+          "y": 133,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 76,
+          "timer": 16
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 851.375,
+          "y": 137,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 76,
+          "timer": 15
+        },
+        "6986": {
+          "frame": 6986,
+          "x": 856.8125,
+          "y": 176,
+          "camera": 719,
+          "separation": 137,
+          "state": 0,
+          "speed": 16,
+          "force": 140,
+          "timer": 5
+        },
+        "6990": {
+          "frame": 6990,
+          "x": 861.6875,
+          "y": 176,
+          "camera": 719,
+          "separation": 142,
+          "state": 0,
+          "speed": 21,
+          "force": 0,
+          "timer": 1
+        },
+        "7012": {
+          "frame": 7012,
+          "x": 903.9375,
+          "y": 176,
+          "camera": 761,
+          "separation": 142,
+          "state": 0,
+          "speed": 40,
+          "force": 152,
+          "timer": 0
+        },
+        "7021": {
+          "frame": 7021,
+          "x": 926.4375,
+          "y": 182,
+          "camera": 784,
+          "separation": 142,
+          "state": 2,
+          "speed": 40,
+          "force": 156,
+          "timer": 0
+        }
+      }
+    },
+    "y133-c2-left": {
+      "held": 6990,
+      "grounded": 6986,
+      "cap": 7014,
+      "launch": 7014,
+      "points": {
+        "6975": {
+          "frame": 6975,
+          "x": 851.375,
+          "y": 133,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 76,
+          "timer": 16
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 851.25,
+          "y": 137,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": -2,
+          "force": 172,
+          "timer": 15
+        },
+        "6986": {
+          "frame": 6986,
+          "x": 855.6875,
+          "y": 176,
+          "camera": 719,
+          "separation": 136,
+          "state": 0,
+          "speed": 14,
+          "force": 236,
+          "timer": 5
+        },
+        "6990": {
+          "frame": 6990,
+          "x": 860.0625,
+          "y": 176,
+          "camera": 719,
+          "separation": 141,
+          "state": 0,
+          "speed": 19,
+          "force": 96,
+          "timer": 1
+        },
+        "7012": {
+          "frame": 7012,
+          "x": 900.125,
+          "y": 176,
+          "camera": 759,
+          "separation": 141,
+          "state": 0,
+          "speed": 38,
+          "force": 248,
+          "timer": 0
+        },
+        "7014": {
+          "frame": 7014,
+          "x": 905.0625,
+          "y": 176,
+          "camera": 764,
+          "separation": 141,
+          "state": 0,
+          "speed": 40,
+          "force": 192,
+          "timer": 0
+        },
+        "7021": {
+          "frame": 7021,
+          "x": 922.5625,
+          "y": 180,
+          "camera": 781,
+          "separation": 141,
+          "state": 2,
+          "speed": 40,
+          "force": 252,
+          "timer": 0
+        }
+      }
+    },
+    "y133-c3-right": {
+      "held": 6990,
+      "grounded": 6986,
+      "cap": 7011,
+      "launch": 7011,
+      "points": {
+        "6975": {
+          "frame": 6975,
+          "x": 851.375,
+          "y": 133,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 172,
+          "timer": 16
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 851.375,
+          "y": 137,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 172,
+          "timer": 15
+        },
+        "6986": {
+          "frame": 6986,
+          "x": 857.0625,
+          "y": 176,
+          "camera": 719,
+          "separation": 138,
+          "state": 0,
+          "speed": 16,
+          "force": 236,
+          "timer": 5
+        },
+        "6990": {
+          "frame": 6990,
+          "x": 861.9375,
+          "y": 176,
+          "camera": 719,
+          "separation": 142,
+          "state": 0,
+          "speed": 21,
+          "force": 96,
+          "timer": 1
+        },
+        "7011": {
+          "frame": 7011,
+          "x": 902.25,
+          "y": 176,
+          "camera": 760,
+          "separation": 142,
+          "state": 0,
+          "speed": 40,
+          "force": 20,
+          "timer": 0
+        },
+        "7012": {
+          "frame": 7012,
+          "x": 904.75,
+          "y": 176,
+          "camera": 762,
+          "separation": 142,
+          "state": 0,
+          "speed": 40,
+          "force": 248,
+          "timer": 0
+        },
+        "7021": {
+          "frame": 7021,
+          "x": 926.25,
+          "y": 184,
+          "camera": 785,
+          "separation": 141,
+          "state": 2,
+          "speed": 0,
+          "force": 252,
+          "timer": 16
+        }
+      }
+    },
+    "y133-c3-left": {
+      "held": 6990,
+      "grounded": 6986,
+      "cap": 7013,
+      "launch": 7013,
+      "points": {
+        "6975": {
+          "frame": 6975,
+          "x": 851.375,
+          "y": 133,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 172,
+          "timer": 16
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 851.3125,
+          "y": 137,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": -1,
+          "force": 12,
+          "timer": 15
+        },
+        "6986": {
+          "frame": 6986,
+          "x": 856.0,
+          "y": 176,
+          "camera": 719,
+          "separation": 137,
+          "state": 0,
+          "speed": 15,
+          "force": 76,
+          "timer": 5
+        },
+        "6990": {
+          "frame": 6990,
+          "x": 860.4375,
+          "y": 176,
+          "camera": 719,
+          "separation": 141,
+          "state": 0,
+          "speed": 19,
+          "force": 192,
+          "timer": 1
+        },
+        "7012": {
+          "frame": 7012,
+          "x": 901.0,
+          "y": 176,
+          "camera": 760,
+          "separation": 141,
+          "state": 0,
+          "speed": 39,
+          "force": 88,
+          "timer": 0
+        },
+        "7013": {
+          "frame": 7013,
+          "x": 903.5,
+          "y": 176,
+          "camera": 762,
+          "separation": 141,
+          "state": 0,
+          "speed": 40,
+          "force": 60,
+          "timer": 0
+        },
+        "7021": {
+          "frame": 7021,
+          "x": 923.5,
+          "y": 180,
+          "camera": 782,
+          "separation": 141,
+          "state": 2,
+          "speed": 40,
+          "force": 92,
+          "timer": 0
+        }
+      }
+    },
+    "y133-c4-right": {
+      "held": 6990,
+      "grounded": 6986,
+      "cap": 7012,
+      "launch": 7012,
+      "points": {
+        "6975": {
+          "frame": 6975,
+          "x": 851.375,
+          "y": 133,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 12,
+          "timer": 16
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 851.375,
+          "y": 137,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 12,
+          "timer": 15
+        },
+        "6986": {
+          "frame": 6986,
+          "x": 856.6875,
+          "y": 176,
+          "camera": 719,
+          "separation": 137,
+          "state": 0,
+          "speed": 16,
+          "force": 76,
+          "timer": 5
+        },
+        "6990": {
+          "frame": 6990,
+          "x": 861.375,
+          "y": 176,
+          "camera": 719,
+          "separation": 142,
+          "state": 0,
+          "speed": 20,
+          "force": 192,
+          "timer": 1
+        },
+        "7012": {
+          "frame": 7012,
+          "x": 903.3125,
+          "y": 176,
+          "camera": 761,
+          "separation": 142,
+          "state": 0,
+          "speed": 40,
+          "force": 88,
+          "timer": 0
+        },
+        "7021": {
+          "frame": 7021,
+          "x": 925.8125,
+          "y": 182,
+          "camera": 783,
+          "separation": 142,
+          "state": 2,
+          "speed": 40,
+          "force": 92,
+          "timer": 0
+        }
+      }
+    },
+    "y133-c4-left": {
+      "held": 6990,
+      "grounded": 6986,
+      "cap": 7014,
+      "launch": 7014,
+      "points": {
+        "6975": {
+          "frame": 6975,
+          "x": 851.375,
+          "y": 133,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 12,
+          "timer": 16
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 851.25,
+          "y": 137,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": -2,
+          "force": 108,
+          "timer": 15
+        },
+        "6986": {
+          "frame": 6986,
+          "x": 855.5625,
+          "y": 176,
+          "camera": 719,
+          "separation": 136,
+          "state": 0,
+          "speed": 14,
+          "force": 172,
+          "timer": 5
+        },
+        "6990": {
+          "frame": 6990,
+          "x": 859.9375,
+          "y": 176,
+          "camera": 719,
+          "separation": 140,
+          "state": 0,
+          "speed": 19,
+          "force": 32,
+          "timer": 1
+        },
+        "7012": {
+          "frame": 7012,
+          "x": 899.625,
+          "y": 176,
+          "camera": 759,
+          "separation": 140,
+          "state": 0,
+          "speed": 38,
+          "force": 184,
+          "timer": 0
+        },
+        "7014": {
+          "frame": 7014,
+          "x": 904.5625,
+          "y": 176,
+          "camera": 764,
+          "separation": 140,
+          "state": 0,
+          "speed": 40,
+          "force": 128,
+          "timer": 0
+        },
+        "7021": {
+          "frame": 7021,
+          "x": 922.0625,
+          "y": 180,
+          "camera": 782,
+          "separation": 140,
+          "state": 2,
+          "speed": 40,
+          "force": 188,
+          "timer": 0
+        }
+      }
+    },
+    "y133-c5-right": {
+      "held": 6990,
+      "grounded": 6986,
+      "cap": 7012,
+      "launch": 7012,
+      "points": {
+        "6975": {
+          "frame": 6975,
+          "x": 851.375,
+          "y": 133,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 108,
+          "timer": 16
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 851.375,
+          "y": 137,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 108,
+          "timer": 15
+        },
+        "6986": {
+          "frame": 6986,
+          "x": 856.9375,
+          "y": 176,
+          "camera": 719,
+          "separation": 137,
+          "state": 0,
+          "speed": 16,
+          "force": 172,
+          "timer": 5
+        },
+        "6990": {
+          "frame": 6990,
+          "x": 861.8125,
+          "y": 176,
+          "camera": 719,
+          "separation": 142,
+          "state": 0,
+          "speed": 21,
+          "force": 32,
+          "timer": 1
+        },
+        "7012": {
+          "frame": 7012,
+          "x": 904.25,
+          "y": 176,
+          "camera": 762,
+          "separation": 142,
+          "state": 0,
+          "speed": 40,
+          "force": 184,
+          "timer": 0
+        },
+        "7021": {
+          "frame": 7021,
+          "x": 926.75,
+          "y": 184,
+          "camera": 784,
+          "separation": 142,
+          "state": 2,
+          "speed": 40,
+          "force": 188,
+          "timer": 0
+        }
+      }
+    },
+    "y133-c5-left": {
+      "held": 6990,
+      "grounded": 6986,
+      "cap": 7014,
+      "launch": 7014,
+      "points": {
+        "6975": {
+          "frame": 6975,
+          "x": 851.375,
+          "y": 133,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 108,
+          "timer": 16
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 851.25,
+          "y": 137,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": -2,
+          "force": 204,
+          "timer": 15
+        },
+        "6986": {
+          "frame": 6986,
+          "x": 855.8125,
+          "y": 176,
+          "camera": 719,
+          "separation": 136,
+          "state": 0,
+          "speed": 15,
+          "force": 12,
+          "timer": 5
+        },
+        "6990": {
+          "frame": 6990,
+          "x": 860.1875,
+          "y": 176,
+          "camera": 719,
+          "separation": 141,
+          "state": 0,
+          "speed": 19,
+          "force": 128,
+          "timer": 1
+        },
+        "7012": {
+          "frame": 7012,
+          "x": 900.4375,
+          "y": 176,
+          "camera": 759,
+          "separation": 141,
+          "state": 0,
+          "speed": 39,
+          "force": 24,
+          "timer": 0
+        },
+        "7014": {
+          "frame": 7014,
+          "x": 905.375,
+          "y": 176,
+          "camera": 764,
+          "separation": 141,
+          "state": 0,
+          "speed": 40,
+          "force": 224,
+          "timer": 0
+        },
+        "7021": {
+          "frame": 7021,
+          "x": 922.875,
+          "y": 180,
+          "camera": 781,
+          "separation": 141,
+          "state": 2,
+          "speed": 40,
+          "force": 28,
+          "timer": 0
+        }
+      }
+    },
+    "y133-c6-right": {
+      "held": 6990,
+      "grounded": 6986,
+      "cap": 7011,
+      "launch": 7011,
+      "points": {
+        "6975": {
+          "frame": 6975,
+          "x": 851.375,
+          "y": 133,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 204,
+          "timer": 16
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 851.375,
+          "y": 137,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 204,
+          "timer": 15
+        },
+        "6986": {
+          "frame": 6986,
+          "x": 857.1875,
+          "y": 176,
+          "camera": 719,
+          "separation": 138,
+          "state": 0,
+          "speed": 17,
+          "force": 12,
+          "timer": 5
+        },
+        "6990": {
+          "frame": 6990,
+          "x": 862.0625,
+          "y": 176,
+          "camera": 719,
+          "separation": 143,
+          "state": 0,
+          "speed": 21,
+          "force": 128,
+          "timer": 1
+        },
+        "7011": {
+          "frame": 7011,
+          "x": 902.5,
+          "y": 176,
+          "camera": 759,
+          "separation": 143,
+          "state": 0,
+          "speed": 40,
+          "force": 52,
+          "timer": 0
+        },
+        "7012": {
+          "frame": 7012,
+          "x": 905.0,
+          "y": 176,
+          "camera": 762,
+          "separation": 143,
+          "state": 0,
+          "speed": 40,
+          "force": 24,
+          "timer": 0
+        },
+        "7021": {
+          "frame": 7021,
+          "x": 926.5,
+          "y": 184,
+          "camera": 784,
+          "separation": 142,
+          "state": 2,
+          "speed": 0,
+          "force": 28,
+          "timer": 16
+        }
+      }
+    },
+    "y133-c6-left": {
+      "held": 6990,
+      "grounded": 6986,
+      "cap": 7013,
+      "launch": 7013,
+      "points": {
+        "6975": {
+          "frame": 6975,
+          "x": 851.375,
+          "y": 133,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 204,
+          "timer": 16
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 851.3125,
+          "y": 137,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": -1,
+          "force": 44,
+          "timer": 15
+        },
+        "6986": {
+          "frame": 6986,
+          "x": 856.0625,
+          "y": 176,
+          "camera": 719,
+          "separation": 137,
+          "state": 0,
+          "speed": 15,
+          "force": 108,
+          "timer": 5
+        },
+        "6990": {
+          "frame": 6990,
+          "x": 860.5625,
+          "y": 176,
+          "camera": 719,
+          "separation": 141,
+          "state": 0,
+          "speed": 19,
+          "force": 224,
+          "timer": 1
+        },
+        "7012": {
+          "frame": 7012,
+          "x": 901.3125,
+          "y": 176,
+          "camera": 760,
+          "separation": 141,
+          "state": 0,
+          "speed": 39,
+          "force": 120,
+          "timer": 0
+        },
+        "7013": {
+          "frame": 7013,
+          "x": 903.8125,
+          "y": 176,
+          "camera": 762,
+          "separation": 141,
+          "state": 0,
+          "speed": 40,
+          "force": 92,
+          "timer": 0
+        },
+        "7021": {
+          "frame": 7021,
+          "x": 923.8125,
+          "y": 180,
+          "camera": 782,
+          "separation": 141,
+          "state": 2,
+          "speed": 40,
+          "force": 124,
+          "timer": 0
+        }
+      }
+    },
+    "y133-c7-right": {
+      "held": 6990,
+      "grounded": 6986,
+      "cap": 7012,
+      "launch": 7012,
+      "points": {
+        "6975": {
+          "frame": 6975,
+          "x": 851.375,
+          "y": 133,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 44,
+          "timer": 16
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 851.375,
+          "y": 137,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 44,
+          "timer": 15
+        },
+        "6986": {
+          "frame": 6986,
+          "x": 856.75,
+          "y": 176,
+          "camera": 719,
+          "separation": 137,
+          "state": 0,
+          "speed": 16,
+          "force": 108,
+          "timer": 5
+        },
+        "6990": {
+          "frame": 6990,
+          "x": 861.5,
+          "y": 176,
+          "camera": 719,
+          "separation": 142,
+          "state": 0,
+          "speed": 20,
+          "force": 224,
+          "timer": 1
+        },
+        "7012": {
+          "frame": 7012,
+          "x": 903.625,
+          "y": 176,
+          "camera": 761,
+          "separation": 142,
+          "state": 0,
+          "speed": 40,
+          "force": 120,
+          "timer": 0
+        },
+        "7021": {
+          "frame": 7021,
+          "x": 926.125,
+          "y": 182,
+          "camera": 784,
+          "separation": 142,
+          "state": 2,
+          "speed": 40,
+          "force": 124,
+          "timer": 0
+        }
+      }
+    },
+    "y133-c7-left": {
+      "held": 6990,
+      "grounded": 6986,
+      "cap": 7014,
+      "launch": 7014,
+      "points": {
+        "6975": {
+          "frame": 6975,
+          "x": 851.375,
+          "y": 133,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 44,
+          "timer": 16
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 851.25,
+          "y": 137,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": -2,
+          "force": 140,
+          "timer": 15
+        },
+        "6986": {
+          "frame": 6986,
+          "x": 855.625,
+          "y": 176,
+          "camera": 719,
+          "separation": 136,
+          "state": 0,
+          "speed": 14,
+          "force": 204,
+          "timer": 5
+        },
+        "6990": {
+          "frame": 6990,
+          "x": 860.0,
+          "y": 176,
+          "camera": 719,
+          "separation": 141,
+          "state": 0,
+          "speed": 19,
+          "force": 64,
+          "timer": 1
+        },
+        "7012": {
+          "frame": 7012,
+          "x": 899.875,
+          "y": 176,
+          "camera": 758,
+          "separation": 141,
+          "state": 0,
+          "speed": 38,
+          "force": 216,
+          "timer": 0
+        },
+        "7014": {
+          "frame": 7014,
+          "x": 904.8125,
+          "y": 176,
+          "camera": 763,
+          "separation": 141,
+          "state": 0,
+          "speed": 40,
+          "force": 160,
+          "timer": 0
+        },
+        "7021": {
+          "frame": 7021,
+          "x": 922.3125,
+          "y": 180,
+          "camera": 781,
+          "separation": 141,
+          "state": 2,
+          "speed": 40,
+          "force": 220,
+          "timer": 0
+        }
+      }
+    },
+    "y134-c0-right": {
+      "held": 6990,
+      "grounded": 6985,
+      "cap": 7012,
+      "launch": 7012,
+      "points": {
+        "6975": {
+          "frame": 6975,
+          "x": 851.375,
+          "y": 134,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 140,
+          "timer": 16
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 851.375,
+          "y": 138,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 140,
+          "timer": 15
+        },
+        "6985": {
+          "frame": 6985,
+          "x": 856.0,
+          "y": 176,
+          "camera": 719,
+          "separation": 137,
+          "state": 0,
+          "speed": 15,
+          "force": 44,
+          "timer": 6
+        },
+        "6990": {
+          "frame": 6990,
+          "x": 861.625,
+          "y": 176,
+          "camera": 719,
+          "separation": 142,
+          "state": 0,
+          "speed": 20,
+          "force": 132,
+          "timer": 1
+        },
+        "7012": {
+          "frame": 7012,
+          "x": 903.25,
+          "y": 176,
+          "camera": 761,
+          "separation": 142,
+          "state": 0,
+          "speed": 40,
+          "force": 28,
+          "timer": 0
+        },
+        "7021": {
+          "frame": 7021,
+          "x": 925.75,
+          "y": 181,
+          "camera": 783,
+          "separation": 142,
+          "state": 2,
+          "speed": 40,
+          "force": 32,
+          "timer": 0
+        }
+      }
+    },
+    "y134-c0-left": {
+      "held": 6990,
+      "grounded": 6985,
+      "cap": 7014,
+      "launch": 7014,
+      "points": {
+        "6975": {
+          "frame": 6975,
+          "x": 851.375,
+          "y": 134,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 140,
+          "timer": 16
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 851.25,
+          "y": 138,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": -2,
+          "force": 236,
+          "timer": 15
+        },
+        "6985": {
+          "frame": 6985,
+          "x": 854.9375,
+          "y": 176,
+          "camera": 719,
+          "separation": 135,
+          "state": 0,
+          "speed": 13,
+          "force": 140,
+          "timer": 6
+        },
+        "6990": {
+          "frame": 6990,
+          "x": 860.1875,
+          "y": 176,
+          "camera": 719,
+          "separation": 141,
+          "state": 0,
+          "speed": 18,
+          "force": 228,
+          "timer": 1
+        },
+        "7012": {
+          "frame": 7012,
+          "x": 899.5625,
+          "y": 176,
+          "camera": 758,
+          "separation": 141,
+          "state": 0,
+          "speed": 38,
+          "force": 124,
+          "timer": 0
+        },
+        "7014": {
+          "frame": 7014,
+          "x": 904.5,
+          "y": 176,
+          "camera": 763,
+          "separation": 141,
+          "state": 0,
+          "speed": 40,
+          "force": 68,
+          "timer": 0
+        },
+        "7021": {
+          "frame": 7021,
+          "x": 922.0,
+          "y": 179,
+          "camera": 781,
+          "separation": 141,
+          "state": 2,
+          "speed": 40,
+          "force": 128,
+          "timer": 0
+        }
+      }
+    },
+    "y134-c1-right": {
+      "held": 6990,
+      "grounded": 6985,
+      "cap": 7012,
+      "launch": 7012,
+      "points": {
+        "6975": {
+          "frame": 6975,
+          "x": 851.375,
+          "y": 134,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 236,
+          "timer": 16
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 851.375,
+          "y": 138,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 236,
+          "timer": 15
+        },
+        "6985": {
+          "frame": 6985,
+          "x": 856.1875,
+          "y": 176,
+          "camera": 719,
+          "separation": 137,
+          "state": 0,
+          "speed": 15,
+          "force": 140,
+          "timer": 6
+        },
+        "6990": {
+          "frame": 6990,
+          "x": 862.0625,
+          "y": 176,
+          "camera": 719,
+          "separation": 143,
+          "state": 0,
+          "speed": 20,
+          "force": 228,
+          "timer": 1
+        },
+        "7012": {
+          "frame": 7012,
+          "x": 904.1875,
+          "y": 176,
+          "camera": 761,
+          "separation": 143,
+          "state": 0,
+          "speed": 40,
+          "force": 124,
+          "timer": 0
+        },
+        "7021": {
+          "frame": 7021,
+          "x": 926.6875,
+          "y": 184,
+          "camera": 783,
+          "separation": 143,
+          "state": 2,
+          "speed": 40,
+          "force": 128,
+          "timer": 0
+        }
+      }
+    },
+    "y134-c1-left": {
+      "held": 6990,
+      "grounded": 6985,
+      "cap": 7014,
+      "launch": 7014,
+      "points": {
+        "6975": {
+          "frame": 6975,
+          "x": 851.375,
+          "y": 134,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 236,
+          "timer": 16
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 851.3125,
+          "y": 138,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": -1,
+          "force": 76,
+          "timer": 15
+        },
+        "6985": {
+          "frame": 6985,
+          "x": 855.1875,
+          "y": 176,
+          "camera": 719,
+          "separation": 136,
+          "state": 0,
+          "speed": 13,
+          "force": 236,
+          "timer": 6
+        },
+        "6990": {
+          "frame": 6990,
+          "x": 860.5,
+          "y": 176,
+          "camera": 719,
+          "separation": 141,
+          "state": 0,
+          "speed": 19,
+          "force": 68,
+          "timer": 1
+        },
+        "7012": {
+          "frame": 7012,
+          "x": 900.375,
+          "y": 176,
+          "camera": 759,
+          "separation": 141,
+          "state": 0,
+          "speed": 38,
+          "force": 220,
+          "timer": 0
+        },
+        "7014": {
+          "frame": 7014,
+          "x": 905.3125,
+          "y": 176,
+          "camera": 764,
+          "separation": 141,
+          "state": 0,
+          "speed": 40,
+          "force": 164,
+          "timer": 0
+        },
+        "7021": {
+          "frame": 7021,
+          "x": 922.8125,
+          "y": 179,
+          "camera": 781,
+          "separation": 141,
+          "state": 2,
+          "speed": 40,
+          "force": 224,
+          "timer": 0
+        }
+      }
+    },
+    "y134-c2-right": {
+      "held": 6990,
+      "grounded": 6985,
+      "cap": 7013,
+      "launch": 7013,
+      "points": {
+        "6975": {
+          "frame": 6975,
+          "x": 851.375,
+          "y": 134,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 76,
+          "timer": 16
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 851.375,
+          "y": 138,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 76,
+          "timer": 15
+        },
+        "6985": {
+          "frame": 6985,
+          "x": 855.8125,
+          "y": 176,
+          "camera": 719,
+          "separation": 136,
+          "state": 0,
+          "speed": 14,
+          "force": 236,
+          "timer": 6
+        },
+        "6990": {
+          "frame": 6990,
+          "x": 861.4375,
+          "y": 176,
+          "camera": 719,
+          "separation": 142,
+          "state": 0,
+          "speed": 20,
+          "force": 68,
+          "timer": 1
+        },
+        "7012": {
+          "frame": 7012,
+          "x": 902.6875,
+          "y": 176,
+          "camera": 760,
+          "separation": 142,
+          "state": 0,
+          "speed": 39,
+          "force": 220,
+          "timer": 0
+        },
+        "7013": {
+          "frame": 7013,
+          "x": 905.1875,
+          "y": 176,
+          "camera": 763,
+          "separation": 142,
+          "state": 0,
+          "speed": 40,
+          "force": 192,
+          "timer": 0
+        },
+        "7021": {
+          "frame": 7021,
+          "x": 925.1875,
+          "y": 181,
+          "camera": 783,
+          "separation": 142,
+          "state": 2,
+          "speed": 40,
+          "force": 224,
+          "timer": 0
+        }
+      }
+    },
+    "y134-c2-left": {
+      "held": 6990,
+      "grounded": 6985,
+      "cap": 7014,
+      "launch": 7014,
+      "points": {
+        "6975": {
+          "frame": 6975,
+          "x": 851.375,
+          "y": 134,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 76,
+          "timer": 16
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 851.25,
+          "y": 138,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": -2,
+          "force": 172,
+          "timer": 15
+        },
+        "6985": {
+          "frame": 6985,
+          "x": 854.8125,
+          "y": 176,
+          "camera": 719,
+          "separation": 135,
+          "state": 0,
+          "speed": 13,
+          "force": 76,
+          "timer": 6
+        },
+        "6990": {
+          "frame": 6990,
+          "x": 859.875,
+          "y": 176,
+          "camera": 719,
+          "separation": 140,
+          "state": 0,
+          "speed": 18,
+          "force": 164,
+          "timer": 1
+        },
+        "7012": {
+          "frame": 7012,
+          "x": 898.9375,
+          "y": 176,
+          "camera": 758,
+          "separation": 140,
+          "state": 0,
+          "speed": 38,
+          "force": 60,
+          "timer": 0
+        },
+        "7014": {
+          "frame": 7014,
+          "x": 903.875,
+          "y": 176,
+          "camera": 763,
+          "separation": 140,
+          "state": 0,
+          "speed": 40,
+          "force": 4,
+          "timer": 0
+        },
+        "7021": {
+          "frame": 7021,
+          "x": 921.375,
+          "y": 178,
+          "camera": 781,
+          "separation": 140,
+          "state": 2,
+          "speed": 40,
+          "force": 64,
+          "timer": 0
+        }
+      }
+    },
+    "y134-c3-right": {
+      "held": 6990,
+      "grounded": 6985,
+      "cap": 7012,
+      "launch": 7012,
+      "points": {
+        "6975": {
+          "frame": 6975,
+          "x": 851.375,
+          "y": 134,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 172,
+          "timer": 16
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 851.375,
+          "y": 138,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 172,
+          "timer": 15
+        },
+        "6985": {
+          "frame": 6985,
+          "x": 856.0625,
+          "y": 176,
+          "camera": 719,
+          "separation": 137,
+          "state": 0,
+          "speed": 15,
+          "force": 76,
+          "timer": 6
+        },
+        "6990": {
+          "frame": 6990,
+          "x": 861.75,
+          "y": 176,
+          "camera": 719,
+          "separation": 142,
+          "state": 0,
+          "speed": 20,
+          "force": 164,
+          "timer": 1
+        },
+        "7012": {
+          "frame": 7012,
+          "x": 903.5625,
+          "y": 176,
+          "camera": 761,
+          "separation": 142,
+          "state": 0,
+          "speed": 40,
+          "force": 60,
+          "timer": 0
+        },
+        "7021": {
+          "frame": 7021,
+          "x": 926.0625,
+          "y": 181,
+          "camera": 784,
+          "separation": 142,
+          "state": 2,
+          "speed": 40,
+          "force": 64,
+          "timer": 0
+        }
+      }
+    },
+    "y134-c3-left": {
+      "held": 6990,
+      "grounded": 6985,
+      "cap": 7014,
+      "launch": 7014,
+      "points": {
+        "6975": {
+          "frame": 6975,
+          "x": 851.375,
+          "y": 134,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 172,
+          "timer": 16
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 851.3125,
+          "y": 138,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": -1,
+          "force": 12,
+          "timer": 15
+        },
+        "6985": {
+          "frame": 6985,
+          "x": 855.0625,
+          "y": 176,
+          "camera": 719,
+          "separation": 136,
+          "state": 0,
+          "speed": 13,
+          "force": 172,
+          "timer": 6
+        },
+        "6990": {
+          "frame": 6990,
+          "x": 860.375,
+          "y": 176,
+          "camera": 719,
+          "separation": 141,
+          "state": 0,
+          "speed": 19,
+          "force": 4,
+          "timer": 1
+        },
+        "7012": {
+          "frame": 7012,
+          "x": 899.875,
+          "y": 176,
+          "camera": 758,
+          "separation": 141,
+          "state": 0,
+          "speed": 38,
+          "force": 156,
+          "timer": 0
+        },
+        "7014": {
+          "frame": 7014,
+          "x": 904.8125,
+          "y": 176,
+          "camera": 763,
+          "separation": 141,
+          "state": 0,
+          "speed": 40,
+          "force": 100,
+          "timer": 0
+        },
+        "7021": {
+          "frame": 7021,
+          "x": 922.3125,
+          "y": 179,
+          "camera": 781,
+          "separation": 141,
+          "state": 2,
+          "speed": 40,
+          "force": 160,
+          "timer": 0
+        }
+      }
+    },
+    "y134-c4-right": {
+      "held": 6990,
+      "grounded": 6985,
+      "cap": 7013,
+      "launch": 7013,
+      "points": {
+        "6975": {
+          "frame": 6975,
+          "x": 851.375,
+          "y": 134,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 12,
+          "timer": 16
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 851.375,
+          "y": 138,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 12,
+          "timer": 15
+        },
+        "6985": {
+          "frame": 6985,
+          "x": 855.6875,
+          "y": 176,
+          "camera": 719,
+          "separation": 136,
+          "state": 0,
+          "speed": 14,
+          "force": 172,
+          "timer": 6
+        },
+        "6990": {
+          "frame": 6990,
+          "x": 861.3125,
+          "y": 176,
+          "camera": 719,
+          "separation": 142,
+          "state": 0,
+          "speed": 20,
+          "force": 4,
+          "timer": 1
+        },
+        "7012": {
+          "frame": 7012,
+          "x": 902.1875,
+          "y": 176,
+          "camera": 760,
+          "separation": 142,
+          "state": 0,
+          "speed": 39,
+          "force": 156,
+          "timer": 0
+        },
+        "7013": {
+          "frame": 7013,
+          "x": 904.6875,
+          "y": 176,
+          "camera": 762,
+          "separation": 142,
+          "state": 0,
+          "speed": 40,
+          "force": 128,
+          "timer": 0
+        },
+        "7021": {
+          "frame": 7021,
+          "x": 924.6875,
+          "y": 181,
+          "camera": 782,
+          "separation": 142,
+          "state": 2,
+          "speed": 40,
+          "force": 160,
+          "timer": 0
+        }
+      }
+    },
+    "y134-c4-left": {
+      "held": 6990,
+      "grounded": 6985,
+      "cap": 7015,
+      "launch": 7015,
+      "points": {
+        "6975": {
+          "frame": 6975,
+          "x": 851.375,
+          "y": 134,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 12,
+          "timer": 16
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 851.25,
+          "y": 138,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": -2,
+          "force": 108,
+          "timer": 15
+        },
+        "6985": {
+          "frame": 6985,
+          "x": 854.6875,
+          "y": 176,
+          "camera": 719,
+          "separation": 135,
+          "state": 0,
+          "speed": 13,
+          "force": 12,
+          "timer": 6
+        },
+        "6990": {
+          "frame": 6990,
+          "x": 859.6875,
+          "y": 176,
+          "camera": 719,
+          "separation": 140,
+          "state": 0,
+          "speed": 18,
+          "force": 100,
+          "timer": 1
+        },
+        "7012": {
+          "frame": 7012,
+          "x": 898.375,
+          "y": 176,
+          "camera": 758,
+          "separation": 140,
+          "state": 0,
+          "speed": 37,
+          "force": 252,
+          "timer": 0
+        },
+        "7015": {
+          "frame": 7015,
+          "x": 905.6875,
+          "y": 176,
+          "camera": 765,
+          "separation": 140,
+          "state": 0,
+          "speed": 40,
+          "force": 168,
+          "timer": 0
+        },
+        "7021": {
+          "frame": 7021,
+          "x": 920.6875,
+          "y": 178,
+          "camera": 780,
+          "separation": 140,
+          "state": 2,
+          "speed": 40,
+          "force": 0,
+          "timer": 0
+        }
+      }
+    },
+    "y134-c5-right": {
+      "held": 6990,
+      "grounded": 6985,
+      "cap": 7013,
+      "launch": 7013,
+      "points": {
+        "6975": {
+          "frame": 6975,
+          "x": 851.375,
+          "y": 134,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 108,
+          "timer": 16
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 851.375,
+          "y": 138,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 108,
+          "timer": 15
+        },
+        "6985": {
+          "frame": 6985,
+          "x": 855.9375,
+          "y": 176,
+          "camera": 719,
+          "separation": 136,
+          "state": 0,
+          "speed": 15,
+          "force": 12,
+          "timer": 6
+        },
+        "6990": {
+          "frame": 6990,
+          "x": 861.5625,
+          "y": 176,
+          "camera": 719,
+          "separation": 142,
+          "state": 0,
+          "speed": 20,
+          "force": 100,
+          "timer": 1
+        },
+        "7012": {
+          "frame": 7012,
+          "x": 903.0,
+          "y": 176,
+          "camera": 761,
+          "separation": 142,
+          "state": 0,
+          "speed": 39,
+          "force": 252,
+          "timer": 0
+        },
+        "7013": {
+          "frame": 7013,
+          "x": 905.5,
+          "y": 176,
+          "camera": 763,
+          "separation": 142,
+          "state": 0,
+          "speed": 40,
+          "force": 224,
+          "timer": 0
+        },
+        "7021": {
+          "frame": 7021,
+          "x": 925.5,
+          "y": 181,
+          "camera": 783,
+          "separation": 142,
+          "state": 2,
+          "speed": 40,
+          "force": 0,
+          "timer": 0
+        }
+      }
+    },
+    "y134-c5-left": {
+      "held": 6990,
+      "grounded": 6985,
+      "cap": 7014,
+      "launch": 7014,
+      "points": {
+        "6975": {
+          "frame": 6975,
+          "x": 851.375,
+          "y": 134,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 108,
+          "timer": 16
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 851.25,
+          "y": 138,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": -2,
+          "force": 204,
+          "timer": 15
+        },
+        "6985": {
+          "frame": 6985,
+          "x": 854.875,
+          "y": 176,
+          "camera": 719,
+          "separation": 135,
+          "state": 0,
+          "speed": 13,
+          "force": 108,
+          "timer": 6
+        },
+        "6990": {
+          "frame": 6990,
+          "x": 860.0,
+          "y": 176,
+          "camera": 719,
+          "separation": 141,
+          "state": 0,
+          "speed": 18,
+          "force": 196,
+          "timer": 1
+        },
+        "7012": {
+          "frame": 7012,
+          "x": 899.25,
+          "y": 176,
+          "camera": 758,
+          "separation": 141,
+          "state": 0,
+          "speed": 38,
+          "force": 92,
+          "timer": 0
+        },
+        "7014": {
+          "frame": 7014,
+          "x": 904.1875,
+          "y": 176,
+          "camera": 763,
+          "separation": 141,
+          "state": 0,
+          "speed": 40,
+          "force": 36,
+          "timer": 0
+        },
+        "7021": {
+          "frame": 7021,
+          "x": 921.6875,
+          "y": 179,
+          "camera": 780,
+          "separation": 141,
+          "state": 2,
+          "speed": 40,
+          "force": 96,
+          "timer": 0
+        }
+      }
+    },
+    "y134-c6-right": {
+      "held": 6990,
+      "grounded": 6985,
+      "cap": 7012,
+      "launch": 7012,
+      "points": {
+        "6975": {
+          "frame": 6975,
+          "x": 851.375,
+          "y": 134,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 204,
+          "timer": 16
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 851.375,
+          "y": 138,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 204,
+          "timer": 15
+        },
+        "6985": {
+          "frame": 6985,
+          "x": 856.125,
+          "y": 176,
+          "camera": 719,
+          "separation": 137,
+          "state": 0,
+          "speed": 15,
+          "force": 108,
+          "timer": 6
+        },
+        "6990": {
+          "frame": 6990,
+          "x": 861.875,
+          "y": 176,
+          "camera": 719,
+          "separation": 142,
+          "state": 0,
+          "speed": 20,
+          "force": 196,
+          "timer": 1
+        },
+        "7012": {
+          "frame": 7012,
+          "x": 903.875,
+          "y": 176,
+          "camera": 761,
+          "separation": 142,
+          "state": 0,
+          "speed": 40,
+          "force": 92,
+          "timer": 0
+        },
+        "7021": {
+          "frame": 7021,
+          "x": 926.375,
+          "y": 181,
+          "camera": 784,
+          "separation": 142,
+          "state": 2,
+          "speed": 40,
+          "force": 96,
+          "timer": 0
+        }
+      }
+    },
+    "y134-c6-left": {
+      "held": 6990,
+      "grounded": 6985,
+      "cap": 7014,
+      "launch": 7014,
+      "points": {
+        "6975": {
+          "frame": 6975,
+          "x": 851.375,
+          "y": 134,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 204,
+          "timer": 16
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 851.3125,
+          "y": 138,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": -1,
+          "force": 44,
+          "timer": 15
+        },
+        "6985": {
+          "frame": 6985,
+          "x": 855.125,
+          "y": 176,
+          "camera": 719,
+          "separation": 136,
+          "state": 0,
+          "speed": 13,
+          "force": 204,
+          "timer": 6
+        },
+        "6990": {
+          "frame": 6990,
+          "x": 860.4375,
+          "y": 176,
+          "camera": 719,
+          "separation": 141,
+          "state": 0,
+          "speed": 19,
+          "force": 36,
+          "timer": 1
+        },
+        "7012": {
+          "frame": 7012,
+          "x": 900.125,
+          "y": 176,
+          "camera": 759,
+          "separation": 141,
+          "state": 0,
+          "speed": 38,
+          "force": 188,
+          "timer": 0
+        },
+        "7014": {
+          "frame": 7014,
+          "x": 905.0625,
+          "y": 176,
+          "camera": 764,
+          "separation": 141,
+          "state": 0,
+          "speed": 40,
+          "force": 132,
+          "timer": 0
+        },
+        "7021": {
+          "frame": 7021,
+          "x": 922.5625,
+          "y": 179,
+          "camera": 781,
+          "separation": 141,
+          "state": 2,
+          "speed": 40,
+          "force": 192,
+          "timer": 0
+        }
+      }
+    },
+    "y134-c7-right": {
+      "held": 6990,
+      "grounded": 6985,
+      "cap": 7013,
+      "launch": 7013,
+      "points": {
+        "6975": {
+          "frame": 6975,
+          "x": 851.375,
+          "y": 134,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 44,
+          "timer": 16
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 851.375,
+          "y": 138,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 44,
+          "timer": 15
+        },
+        "6985": {
+          "frame": 6985,
+          "x": 855.75,
+          "y": 176,
+          "camera": 719,
+          "separation": 136,
+          "state": 0,
+          "speed": 14,
+          "force": 204,
+          "timer": 6
+        },
+        "6990": {
+          "frame": 6990,
+          "x": 861.375,
+          "y": 176,
+          "camera": 719,
+          "separation": 142,
+          "state": 0,
+          "speed": 20,
+          "force": 36,
+          "timer": 1
+        },
+        "7012": {
+          "frame": 7012,
+          "x": 902.4375,
+          "y": 176,
+          "camera": 760,
+          "separation": 142,
+          "state": 0,
+          "speed": 39,
+          "force": 188,
+          "timer": 0
+        },
+        "7013": {
+          "frame": 7013,
+          "x": 904.9375,
+          "y": 176,
+          "camera": 762,
+          "separation": 142,
+          "state": 0,
+          "speed": 40,
+          "force": 160,
+          "timer": 0
+        },
+        "7021": {
+          "frame": 7021,
+          "x": 924.9375,
+          "y": 181,
+          "camera": 782,
+          "separation": 142,
+          "state": 2,
+          "speed": 40,
+          "force": 192,
+          "timer": 0
+        }
+      }
+    },
+    "y134-c7-left": {
+      "held": 6990,
+      "grounded": 6985,
+      "cap": 7015,
+      "launch": 7015,
+      "points": {
+        "6975": {
+          "frame": 6975,
+          "x": 851.375,
+          "y": 134,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": 0,
+          "force": 44,
+          "timer": 16
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 851.25,
+          "y": 138,
+          "camera": 719,
+          "separation": 132,
+          "state": 1,
+          "speed": -2,
+          "force": 140,
+          "timer": 15
+        },
+        "6985": {
+          "frame": 6985,
+          "x": 854.75,
+          "y": 176,
+          "camera": 719,
+          "separation": 135,
+          "state": 0,
+          "speed": 13,
+          "force": 44,
+          "timer": 6
+        },
+        "6990": {
+          "frame": 6990,
+          "x": 859.75,
+          "y": 176,
+          "camera": 719,
+          "separation": 140,
+          "state": 0,
+          "speed": 18,
+          "force": 132,
+          "timer": 1
+        },
+        "7012": {
+          "frame": 7012,
+          "x": 898.625,
+          "y": 176,
+          "camera": 758,
+          "separation": 140,
+          "state": 0,
+          "speed": 38,
+          "force": 28,
+          "timer": 0
+        },
+        "7015": {
+          "frame": 7015,
+          "x": 906.0,
+          "y": 176,
+          "camera": 766,
+          "separation": 140,
+          "state": 0,
+          "speed": 40,
+          "force": 200,
+          "timer": 0
+        },
+        "7021": {
+          "frame": 7021,
+          "x": 921.0,
+          "y": 178,
+          "camera": 781,
+          "separation": 140,
+          "state": 2,
+          "speed": 40,
+          "force": 32,
+          "timer": 0
+        }
+      }
+    }
+  },
+  "shore": {
+    "receipt": {
+      "batch": "lift",
+      "trials": 12,
+      "advances": 9239,
+      "trace_sha256": "356f511b2259f505c82c8aa1aa0976e77b74f0ec226ea44056e32c0b643b3a7e"
+    },
+    "observed": {
+      "y133-c1-right-j7012-a3": {
+        "root": "y133-c1-right",
+        "jump": 7012,
+        "end": {
+          "frame": 7055,
+          "x": 995.1875,
+          "y": 214,
+          "camera": 852,
+          "separation": 143,
+          "speed": 5,
+          "y_speed": 4,
+          "force": 40,
+          "facing": 1,
+          "moving": 1,
+          "state": 2,
+          "engine": 8,
+          "timer": 9,
+          "collision": 255,
+          "scroll": 1,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "dry": false,
+        "first_lift": {
+          "frame": 7037,
+          "x": 967.6875,
+          "y": 183,
+          "camera": 824,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 124,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 2,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            6,
+            39,
+            0,
+            0
+          ]
+        }
+      },
+      "y133-c1-right-j7012-a5": {
+        "root": "y133-c1-right",
+        "jump": 7012,
+        "end": {
+          "frame": 7055,
+          "x": 995.1875,
+          "y": 214,
+          "camera": 852,
+          "separation": 143,
+          "speed": 5,
+          "y_speed": 4,
+          "force": 40,
+          "facing": 1,
+          "moving": 1,
+          "state": 2,
+          "engine": 8,
+          "timer": 9,
+          "collision": 255,
+          "scroll": 1,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "dry": false,
+        "first_lift": {
+          "frame": 7041,
+          "x": 977.6875,
+          "y": 187,
+          "camera": 834,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 12,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 2,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            6,
+            39,
+            0,
+            0
+          ]
+        }
+      },
+      "y133-c1-right-j7012-a7": {
+        "root": "y133-c1-right",
+        "jump": 7012,
+        "end": {
+          "frame": 7055,
+          "x": 995.1875,
+          "y": 232,
+          "camera": 852,
+          "separation": 143,
+          "speed": 5,
+          "y_speed": 4,
+          "force": 40,
+          "facing": 1,
+          "moving": 1,
+          "state": 1,
+          "engine": 8,
+          "timer": 9,
+          "collision": 255,
+          "scroll": 1,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "dry": false,
+        "first_lift": null
+      },
+      "y133-c1-right-j7013-a3": {
+        "root": "y133-c1-right",
+        "jump": 7013,
+        "end": {
+          "frame": 7055,
+          "x": 995.1875,
+          "y": 214,
+          "camera": 852,
+          "separation": 143,
+          "speed": 5,
+          "y_speed": 4,
+          "force": 40,
+          "facing": 1,
+          "moving": 1,
+          "state": 2,
+          "engine": 8,
+          "timer": 9,
+          "collision": 255,
+          "scroll": 1,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "dry": false,
+        "first_lift": {
+          "frame": 7038,
+          "x": 970.1875,
+          "y": 184,
+          "camera": 827,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 96,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            6,
+            39,
+            0,
+            0
+          ]
+        }
+      },
+      "y133-c1-right-j7013-a5": {
+        "root": "y133-c1-right",
+        "jump": 7013,
+        "end": {
+          "frame": 7055,
+          "x": 995.1875,
+          "y": 214,
+          "camera": 852,
+          "separation": 143,
+          "speed": 5,
+          "y_speed": 4,
+          "force": 40,
+          "facing": 1,
+          "moving": 1,
+          "state": 2,
+          "engine": 8,
+          "timer": 9,
+          "collision": 255,
+          "scroll": 1,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "dry": false,
+        "first_lift": {
+          "frame": 7042,
+          "x": 980.1875,
+          "y": 188,
+          "camera": 837,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 240,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            6,
+            39,
+            0,
+            0
+          ]
+        }
+      },
+      "y133-c1-right-j7013-a7": {
+        "root": "y133-c1-right",
+        "jump": 7013,
+        "end": {
+          "frame": 7055,
+          "x": 995.1875,
+          "y": 228,
+          "camera": 852,
+          "separation": 143,
+          "speed": 5,
+          "y_speed": 4,
+          "force": 40,
+          "facing": 1,
+          "moving": 1,
+          "state": 1,
+          "engine": 8,
+          "timer": 9,
+          "collision": 255,
+          "scroll": 1,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "dry": false,
+        "first_lift": null
+      },
+      "y133-c6-right-j7012-a3": {
+        "root": "y133-c6-right",
+        "jump": 7012,
+        "end": {
+          "frame": 7055,
+          "x": 994.9375,
+          "y": 214,
+          "camera": 852,
+          "separation": 142,
+          "speed": 5,
+          "y_speed": 4,
+          "force": 8,
+          "facing": 1,
+          "moving": 1,
+          "state": 2,
+          "engine": 8,
+          "timer": 9,
+          "collision": 255,
+          "scroll": 0,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "dry": false,
+        "first_lift": {
+          "frame": 7037,
+          "x": 967.5,
+          "y": 183,
+          "camera": 824,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 92,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 2,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            6,
+            39,
+            0,
+            0
+          ]
+        }
+      },
+      "y133-c6-right-j7012-a5": {
+        "root": "y133-c6-right",
+        "jump": 7012,
+        "end": {
+          "frame": 7055,
+          "x": 994.9375,
+          "y": 214,
+          "camera": 852,
+          "separation": 142,
+          "speed": 5,
+          "y_speed": 4,
+          "force": 8,
+          "facing": 1,
+          "moving": 1,
+          "state": 2,
+          "engine": 8,
+          "timer": 9,
+          "collision": 255,
+          "scroll": 0,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "dry": false,
+        "first_lift": {
+          "frame": 7041,
+          "x": 977.5,
+          "y": 187,
+          "camera": 834,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 236,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 2,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            6,
+            39,
+            0,
+            0
+          ]
+        }
+      },
+      "y133-c6-right-j7012-a7": {
+        "root": "y133-c6-right",
+        "jump": 7012,
+        "end": {
+          "frame": 7055,
+          "x": 994.9375,
+          "y": 232,
+          "camera": 852,
+          "separation": 142,
+          "speed": 5,
+          "y_speed": 4,
+          "force": 8,
+          "facing": 1,
+          "moving": 1,
+          "state": 1,
+          "engine": 8,
+          "timer": 9,
+          "collision": 255,
+          "scroll": 0,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "dry": false,
+        "first_lift": null
+      },
+      "y133-c6-right-j7013-a3": {
+        "root": "y133-c6-right",
+        "jump": 7013,
+        "end": {
+          "frame": 7055,
+          "x": 994.9375,
+          "y": 214,
+          "camera": 852,
+          "separation": 142,
+          "speed": 5,
+          "y_speed": 4,
+          "force": 8,
+          "facing": 1,
+          "moving": 1,
+          "state": 2,
+          "engine": 8,
+          "timer": 9,
+          "collision": 255,
+          "scroll": 0,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "dry": false,
+        "first_lift": {
+          "frame": 7038,
+          "x": 970.0,
+          "y": 184,
+          "camera": 827,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 64,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            6,
+            39,
+            0,
+            0
+          ]
+        }
+      },
+      "y133-c6-right-j7013-a5": {
+        "root": "y133-c6-right",
+        "jump": 7013,
+        "end": {
+          "frame": 7055,
+          "x": 994.9375,
+          "y": 214,
+          "camera": 852,
+          "separation": 142,
+          "speed": 5,
+          "y_speed": 4,
+          "force": 8,
+          "facing": 1,
+          "moving": 1,
+          "state": 2,
+          "engine": 8,
+          "timer": 9,
+          "collision": 255,
+          "scroll": 0,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "dry": false,
+        "first_lift": {
+          "frame": 7042,
+          "x": 980.0,
+          "y": 188,
+          "camera": 837,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 208,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            6,
+            39,
+            0,
+            0
+          ]
+        }
+      },
+      "y133-c6-right-j7013-a7": {
+        "root": "y133-c6-right",
+        "jump": 7013,
+        "end": {
+          "frame": 7055,
+          "x": 994.9375,
+          "y": 228,
+          "camera": 852,
+          "separation": 142,
+          "speed": 5,
+          "y_speed": 4,
+          "force": 8,
+          "facing": 1,
+          "moving": 1,
+          "state": 1,
+          "engine": 8,
+          "timer": 9,
+          "collision": 255,
+          "scroll": 0,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "dry": false,
+        "first_lift": null
+      }
+    }
+  },
+  "rehops": {
+    "receipt": {
+      "batch": "lift-rehops",
+      "trials": 18,
+      "advances": 10747,
+      "trace_sha256": "dfdbfb975bff523df81bd2615678e8a24382b8ea6f6d96725415b7f3a304ce7f"
+    },
+    "observed": {
+      "y133-c1-right-j7012-a3-rehop7038-a1": {
+        "launch": 7038,
+        "first_shore": {
+          "frame": 7056,
+          "x": 1015.1875,
+          "y": 176,
+          "camera": 872,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 104,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "end": {
+          "frame": 7080,
+          "x": 1075.1875,
+          "y": 176,
+          "camera": 932,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 200,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "dry": true,
+        "cap_preserved": true
+      },
+      "y133-c1-right-j7012-a3-rehop7038-a3": {
+        "launch": 7038,
+        "first_shore": {
+          "frame": 7059,
+          "x": 1022.6875,
+          "y": 176,
+          "camera": 879,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 20,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 2,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "end": {
+          "frame": 7080,
+          "x": 1075.1875,
+          "y": 176,
+          "camera": 932,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 200,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "dry": true,
+        "cap_preserved": true
+      },
+      "y133-c1-right-j7012-a3-rehop7038-a6": {
+        "launch": 7038,
+        "first_shore": {
+          "frame": 7064,
+          "x": 1035.1875,
+          "y": 176,
+          "camera": 892,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 136,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "end": {
+          "frame": 7080,
+          "x": 1075.1875,
+          "y": 176,
+          "camera": 932,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 200,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "dry": true,
+        "cap_preserved": true
+      },
+      "y133-c1-right-j7012-a3-rehop7040-a1": {
+        "launch": 7040,
+        "first_shore": {
+          "frame": 7058,
+          "x": 1020.1875,
+          "y": 176,
+          "camera": 877,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 48,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "end": {
+          "frame": 7080,
+          "x": 1075.1875,
+          "y": 176,
+          "camera": 932,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 200,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "dry": true,
+        "cap_preserved": true
+      },
+      "y133-c1-right-j7012-a3-rehop7040-a3": {
+        "launch": 7040,
+        "first_shore": {
+          "frame": 7061,
+          "x": 1027.6875,
+          "y": 176,
+          "camera": 884,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 220,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 2,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "end": {
+          "frame": 7080,
+          "x": 1075.1875,
+          "y": 176,
+          "camera": 932,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 200,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "dry": true,
+        "cap_preserved": true
+      },
+      "y133-c1-right-j7012-a3-rehop7040-a6": {
+        "launch": 7040,
+        "first_shore": {
+          "frame": 7066,
+          "x": 1040.1875,
+          "y": 176,
+          "camera": 897,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 80,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "end": {
+          "frame": 7080,
+          "x": 1075.1875,
+          "y": 176,
+          "camera": 932,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 200,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "dry": true,
+        "cap_preserved": true
+      },
+      "y133-c1-right-j7012-a3-rehop7043-a1": {
+        "launch": 7043,
+        "first_shore": {
+          "frame": 7060,
+          "x": 1025.1875,
+          "y": 176,
+          "camera": 882,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 248,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "end": {
+          "frame": 7080,
+          "x": 1075.1875,
+          "y": 176,
+          "camera": 932,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 200,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "dry": true,
+        "cap_preserved": true
+      },
+      "y133-c1-right-j7012-a3-rehop7043-a3": {
+        "launch": 7043,
+        "first_shore": {
+          "frame": 7063,
+          "x": 1032.6875,
+          "y": 176,
+          "camera": 889,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 164,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 2,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "end": {
+          "frame": 7080,
+          "x": 1075.1875,
+          "y": 176,
+          "camera": 932,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 200,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "dry": true,
+        "cap_preserved": true
+      },
+      "y133-c1-right-j7012-a3-rehop7043-a6": {
+        "launch": 7043,
+        "first_shore": {
+          "frame": 7068,
+          "x": 1045.1875,
+          "y": 176,
+          "camera": 902,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 24,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "end": {
+          "frame": 7080,
+          "x": 1075.1875,
+          "y": 176,
+          "camera": 932,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 200,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "dry": true,
+        "cap_preserved": true
+      },
+      "y133-c6-right-j7012-a3-rehop7038-a1": {
+        "launch": 7038,
+        "first_shore": {
+          "frame": 7056,
+          "x": 1015.0,
+          "y": 176,
+          "camera": 872,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 72,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "end": {
+          "frame": 7080,
+          "x": 1075.0,
+          "y": 176,
+          "camera": 932,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 168,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "dry": true,
+        "cap_preserved": true
+      },
+      "y133-c6-right-j7012-a3-rehop7038-a3": {
+        "launch": 7038,
+        "first_shore": {
+          "frame": 7059,
+          "x": 1022.5,
+          "y": 176,
+          "camera": 879,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 244,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 2,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "end": {
+          "frame": 7080,
+          "x": 1075.0,
+          "y": 176,
+          "camera": 932,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 168,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "dry": true,
+        "cap_preserved": true
+      },
+      "y133-c6-right-j7012-a3-rehop7038-a6": {
+        "launch": 7038,
+        "first_shore": {
+          "frame": 7064,
+          "x": 1035.0,
+          "y": 176,
+          "camera": 892,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 104,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "end": {
+          "frame": 7080,
+          "x": 1075.0,
+          "y": 176,
+          "camera": 932,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 168,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "dry": true,
+        "cap_preserved": true
+      },
+      "y133-c6-right-j7012-a3-rehop7040-a1": {
+        "launch": 7040,
+        "first_shore": {
+          "frame": 7058,
+          "x": 1020.0,
+          "y": 176,
+          "camera": 877,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 16,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "end": {
+          "frame": 7080,
+          "x": 1075.0,
+          "y": 176,
+          "camera": 932,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 168,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "dry": true,
+        "cap_preserved": true
+      },
+      "y133-c6-right-j7012-a3-rehop7040-a3": {
+        "launch": 7040,
+        "first_shore": {
+          "frame": 7061,
+          "x": 1027.5,
+          "y": 176,
+          "camera": 884,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 188,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 2,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "end": {
+          "frame": 7080,
+          "x": 1075.0,
+          "y": 176,
+          "camera": 932,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 168,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "dry": true,
+        "cap_preserved": true
+      },
+      "y133-c6-right-j7012-a3-rehop7040-a6": {
+        "launch": 7040,
+        "first_shore": {
+          "frame": 7066,
+          "x": 1040.0,
+          "y": 176,
+          "camera": 897,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 48,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "end": {
+          "frame": 7080,
+          "x": 1075.0,
+          "y": 176,
+          "camera": 932,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 168,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "dry": true,
+        "cap_preserved": true
+      },
+      "y133-c6-right-j7012-a3-rehop7043-a1": {
+        "launch": 7043,
+        "first_shore": {
+          "frame": 7060,
+          "x": 1025.0,
+          "y": 176,
+          "camera": 882,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 216,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "end": {
+          "frame": 7080,
+          "x": 1075.0,
+          "y": 176,
+          "camera": 932,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 168,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "dry": true,
+        "cap_preserved": true
+      },
+      "y133-c6-right-j7012-a3-rehop7043-a3": {
+        "launch": 7043,
+        "first_shore": {
+          "frame": 7063,
+          "x": 1032.5,
+          "y": 176,
+          "camera": 889,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 132,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 2,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            0,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "end": {
+          "frame": 7080,
+          "x": 1075.0,
+          "y": 176,
+          "camera": 932,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 168,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "dry": true,
+        "cap_preserved": true
+      },
+      "y133-c6-right-j7012-a3-rehop7043-a6": {
+        "launch": 7043,
+        "first_shore": {
+          "frame": 7068,
+          "x": 1045.0,
+          "y": 176,
+          "camera": 902,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 248,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "end": {
+          "frame": 7080,
+          "x": 1075.0,
+          "y": 176,
+          "camera": 932,
+          "separation": 143,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 168,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            0,
+            39,
+            0,
+            0
+          ]
+        },
+        "dry": true,
+        "cap_preserved": true
+      }
+    }
+  },
+  "pin": {
+    "name": "y133-c1-right-j7012-a3-rehop7038-a1",
+    "movie": "candidates/late-wide-shore.fm2",
+    "movie_sha256": "588888da5919317d4fcba1716f1c4a18dc7ac70e26dce08e75b7f7e6f66adfae",
+    "trace_sha256": "739c57dc4796747f9546a03b83dace545e517472248ee37b977e9428ad44815a",
+    "matches": 194,
+    "final": {
+      "frame": 7080,
+      "x": 1075.1875,
+      "y": 176,
+      "camera": 932,
+      "separation": 143,
+      "speed": 40,
+      "y_speed": 0,
+      "force": 200,
+      "facing": 1,
+      "moving": 1,
+      "state": 0,
+      "engine": 8,
+      "timer": 0,
+      "collision": 255,
+      "scroll": 3,
+      "destination": [
+        47,
+        0
+      ],
+      "slots": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "ids": [
+        13,
+        13,
+        0,
+        39,
+        0,
+        0
+      ]
+    }
+  }
+}
