@@ -46,3 +46,44 @@ Confirm the actual contact, not only the dry projection.
    by 7710, playable 8-1 by 7912, and calibrated earlier axe
    time establish the project goal. Preserve both ports,
    commands and opposing directions. Keep bulk work local.
+
+### Complete the remaining crest forces
+
+The first eight force leaders tie E551. Compare the other
+crest leaders with the same eight walking coast counts and
+exact launch evaluation. Allow up to 88 changed movies and
+13,000 native updates through 6944, plus three million more
+launch checks. Rank the two groups against the same pinned
+E551 bridge position. A lead may use the original shore and
+source replay allowance.
+
+## Results
+
+The early movement comparison matches 23 pinned E551 updates.
+The **67,324** checks yield 19 distinct crest forces in integer
+column X771. The farthest crest remains X771.9375 at raw 24.
+The native batches compare all 19 force leaders with the eight
+walking coast counts. All 152 movies match their projected crest
+and take **22,666** native advances including the restored controls.
+
+The two batches yield 48 and 72 distinct 6944 footings in the
+original hold geometry. The other 16 movies stay on a farther-west
+floor. The best of those is **X801.75/Y112** on 6944 with a side
+timer of five. Even granting four remaining full-cap updates
+without scroll, it reaches only X811.75, four sixteenths short of
+the X812 hold threshold in this geometry.
+
+The exact launch comparisons finish in **1,190,949** checks.
+Both tie E551's X849.8125/raw 40 on 6964 with gap 132. None
+earns a new shore or source replay. The result covers the
+farthest pre-crest prefix per force, the specified walking coasts
+and this exact 6933 recovery. The earlier 7167 source on this
+branch and the project-best 7161 entry remain unchanged.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+set -o pipefail
+experiment=experiments/E570-four-two-sparse-precrest
+python3 -B "$experiment/precrest.py" | diff -u "$experiment/evidence.json" -
+```
