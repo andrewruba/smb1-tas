@@ -90,3 +90,32 @@ any unfinished dates explicitly. The bound ends at the first
 ordinary Y128 right-pipe support or bypass. If a support qualifies,
 seek an exact matching departure with the original grounded
 movement and compare the actual World 8 latch at 7710.
+
+## Reachability follow-up for the granted fall roots
+
+The widened fall comparison projects 7710-mouth access only for
+fraction zero on 7630 and fraction 248 on 7630–7631. The leading
+hypothetical release is X957 with raw speed +12, force zero,
+facing 3, and the running speed flag. Simultaneous Left+Right
+can set facing 3 on a grounded update. It can also reset a very
+slow grounded skid or consume position during earlier braking.
+Test that constraint with the actual controller model.
+
+For these three date/fraction cohorts, walk the scored falling
+graph backward from the projected mouth qualifiers, retaining
+the exact release X and horizontal state (ignoring RunningTimer
+while airborne) and one verified fall path to support. Reuse exact
+states from the forward fall search. Permit 18 million additional
+forward and backward advances per cohort and up to 250,000
+states per fall layer. Then run the exact lock-ground movement
+toward only the qualifying release position/speed pairs and
+filter the first fall against its exact state, including force
+and facing. Test the latest free-steering branches first. Use
+a cap-preserving prefix through 7620, 7616 and 7612 in turn,
+then attempt fully independent steering from the lock if the
+earlier branches require it. Prefixes after the lock compare
+Right+B and B alone and keep raw 40. Test at most 25 million
+grounded advances and 220,000 states per layer per phase total.
+For a controller-reachable fall, first try the independent
+Down pulse and Left+B return from the reached support. A real
+7710 World 8 latch earns pinned playable 8-1 and full timing.
