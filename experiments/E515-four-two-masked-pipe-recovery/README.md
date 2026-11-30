@@ -38,4 +38,50 @@ and look for a first stop an update farther east.
    A passing position bound only earns targeted controller trials.
    Keep full output under ignored `local/experiments/E515/`.
 
-Results pending.
+### Observe the return past the deadline
+
+From the original-start 7148 foot, try 1–6 A updates on the
+immediate launch with each of the four horizontal pad masks from
+E512. Follow with Right+B until 7172. Allow 24 histories and 7,900
+advances. Record the earliest actual camera-safe Y128 support and
+the closest shallow foot, even when they fall after 7160. Independently
+replay an actual return so the distinction between the free-arc
+crossing and the terrain support is observable.
+
+## Results
+
+The E512 archive has 12 different first-stop dates and heights in this
+mask class. Every 7144 stop falls at least 23/16 pixel short by 7160.
+For both pinned 7145 stops, enforcing the first blocked update reduces
+the generous ceiling from X1348.0625 to **X1347.1875**, 13/16 pixel
+short. Later updates still get the favorable acceleration and correction
+allowance, without requiring a compatible vertical pose.
+
+The 288 launch and release histories take 40,104 native advances.
+Sixteen produce a camera-safe first stop, ten on 7144 and six on 7145.
+The best shallow foot ties the parent's X1339.0625/Y128 on 7147 at
+camera X1216. None of these regular tall launches first stops on
+7146 or later while the camera and intended room pointer are safe.
+
+From the Y144 foothold on 7148, the shortest free arcs take 17, 20
+and 17 updates to descend to Y128 or deeper across the three stock
+speed classes. The short original-start jump matches 15 vertical
+updates. A separate 24-history native comparison observes 20 actual
+shallow returns. The [earliest pinned return](candidates/late-shallow-return.fm2)
+uses a one-update A press with Left+Right+B on 7149 and lands at
+**X1338.3125/Y128 on 7165**, with camera X1211 and pointer 47/0.
+All 25 native samples match original-start FCEUX. The best
+camera-safe foot across the late trials is X1343.75 on 7171.
+The earliest terrain return is five updates after the source deadline.
+
+An earlier interior foothold or a different means of retaining the
+room pointer would reopen the recovery. These inputs admit no 7160
+source mouth or downstream timing replay.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+set -o pipefail
+experiment=experiments/E515-four-two-masked-pipe-recovery
+python3 -B "$experiment/recovery.py" | diff -u "$experiment/evidence.json" -
+```
