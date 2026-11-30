@@ -129,3 +129,57 @@ scorers and final timing requirements.
   rule. Use the initial arm limits again for the downstream checks
   and any exact witness recovery. Write a separate screen and compact
   receipt with any interrupted stage or remaining date range.
+
+## Tightened result
+
+The necessary raw-speed and position check completes in 3,542,283
+relation checks. The first-hop envelope completes all 38 launch dates
+7547–7584 in 18,414,171 movement checks. Its ordinary arm completes
+both E345 release dates in 3,733,632 phase operations with zero
+projected matches.
+
+The E360 post-lock cells cover the new screen's corresponding relaxed
+gate pairs. After checking 135 second-jump cohorts and 58,371 new
+downward states with exact motion and granted X, the 15-million-check
+limit stops during the descent for second launch 7592 and downward
+sample 7635. No processed cohort yields a favorable return. All second
+launches from 7593 through 7616 finish. Six cohorts on 7592 finish.
+The full relaxed table has 288 cohorts, leaving up to **153** to close.
+
+[Tightened evidence](tight-evidence.json)
+
+```sh
+python3 -B experiments/E374-four-two-earlier-first-hop-relands/early.py tight \
+  > local/experiments/E374/tight.json
+python3 -B experiments/E374-four-two-earlier-first-hop-relands/early.py tight-report \
+  | diff -u experiments/E374-four-two-earlier-first-hop-relands/tight-evidence.json -
+```
+
+## Third tranche for the unfinished second launches
+
+Keep both existing exact receipts. Reconstruct the tightened first-hop
+envelope using identical rules and limits and compare its completed
+launches, check counts and per-date horizontal-state counts with the
+retained result. Record a digest of the reconstructed reland maxima.
+Carry the same 8-million backward/relaxed and 30-million first-hop
+limits for reconstructing the decision states.
+
+Limit new descents to second launches on **7592 or earlier**. Skip the
+six completed 7592 cells only after verifying that each launch, held-A
+count and first downward date identifies one complete collision cell.
+Reuse the same necessary X and raw-speed gates and the actual takeoff
+class checks. Keep the exact horizontal tuple through the descent.
+
+Recheck E356's completed single-jump cells from its E310 starting
+state through 7584, and from its E197 starting state on 7585–7592.
+Remove an earlier reland state at the second launch when its exact
+motion and X maximum are already covered by that ground layer and
+every X/raw downward target in the cell was admitted by the earlier
+comparison. If only some target pairs were covered, remove dominance
+only at the checked exact-motion downward states. Use at most 12
+million relaxed and backward checks including reconstruction, with
+the previous relaxed layer bound. Allow up to 30 million new movement
+checks, 150,000 states per layer and 120 seconds for the remaining
+ground and descent comparison. Any direct qualifier requires a real
+controller path, actual warp activation and the same pinned timing
+checks as the earlier tranches. Keep the third output separate.

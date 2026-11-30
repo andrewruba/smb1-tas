@@ -63,10 +63,19 @@ def pace(early, date):
     return early.x + (date - FIRST) * CAP
 
 
-def upper_first(early, last, allowed_loss, budget, maxima, dates_done):
+def upper_first(early, last, allowed_loss, budget, maxima, dates_done, required=None):
     landing_ages = reland.landing_holds()
     ground = {early.motion: early.x}
-    for launch in range(FIRST + 1, END_LAUNCH + 1):
+    all_launches = range(FIRST + 1, END_LAUNCH + 1)
+    ground_by_launch = {}
+    if required is not None:
+        for launch in all_launches:
+            ground_by_launch[launch] = ground
+            ground = before_first(early, launch, ground, budget, allowed_loss, required)
+    launch_order = list(range(7567, END_LAUNCH + 1)) + list(range(FIRST + 1, 7567)) if required else all_launches
+    for launch in launch_order:
+        if required is not None:
+            ground = ground_by_launch[launch]
         budget.stage = "first_air"
         air = {}
         for motion, x in ground.items():
@@ -75,15 +84,16 @@ def upper_first(early, last, allowed_loss, budget, maxima, dates_done):
             for after in jump.launch_moves(motion):
                 budget.move()
                 moved = x + after[0]
-                if moved >= pace(early, launch) - allowed_loss and moved > air.get(after, 0):
+                minimum = required[launch].get(after[0], EDGE) if required else pace(early, launch) - allowed_loss
+                if moved >= minimum and moved > air.get(after, 0):
                     air[after] = moved
         for date in range(launch + 1, min(last + 1, launch + max(landing_ages))):
             following = {}
-            minimum = pace(early, date) - allowed_loss
             for motion, x in air.items():
                 for after in jump.sky_moves(motion):
                     budget.move()
                     moved = x + after[0]
+                    minimum = required[date].get(after[0], EDGE) if required else pace(early, date) - allowed_loss
                     if moved >= minimum and moved > following.get(after, 0):
                         following[after] = moved
             budget.layer(following)
@@ -97,19 +107,95 @@ def upper_first(early, last, allowed_loss, budget, maxima, dates_done):
                 for motion, x in air.items():
                     if x >= WEST:
                         at[motion] = max(at.get(motion, 0), min(x, EDGE - 1))
-        budget.stage = "before_first"
-        following = {}
-        for motion, x in ground.items():
-            for after in jump.ground_moves(motion):
-                budget.move()
-                moved = min(x + after[0], EDGE - 1)
-                if moved >= max(WEST, pace(early, launch) - allowed_loss) and moved > following.get(after, 0):
-                    following[after] = moved
-        budget.layer(following)
-        ground = following
+        if required is None:
+            ground = before_first(early, launch, ground, budget, allowed_loss, required)
         dates_done.append(launch)
         if launch % 5 == 0 or launch == END_LAUNCH:
             print(f"First launch {launch}: {budget.advances:,} checks", file=sys.stderr, flush=True)
+
+
+def before_first(early, date, ground, budget, allowed_loss, required):
+    budget.stage = "before_first"
+    following = {}
+    for motion, x in ground.items():
+        for after in jump.ground_moves(motion):
+            budget.move()
+            moved = min(x + after[0], EDGE - 1)
+            minimum = required[date].get(after[0], EDGE) if required else pace(early, date) - allowed_loss
+            if moved >= max(WEST, minimum) and moved > following.get(after, 0):
+                following[after] = moved
+    budget.layer(following)
+    return following
+
+
+def predecessors(choices):
+    parents = defaultdict(set)
+    for raw in range(-CAP, CAP + 1):
+        for after in choices(raw):
+            parents[after].add(raw)
+    return parents
+
+
+def new_minima(into, seeds):
+    for raw, x in seeds.items():
+        if x < into.get(raw, EDGE * 2):
+            into[raw] = x
+
+
+def inverse_minima(seeds, parents, budget):
+    previous = {}
+    for raw, x in seeds.items():
+        candidate = x - raw
+        for predecessor in parents[raw]:
+            budget.move()
+            if candidate < previous.get(predecessor, EDGE * 2):
+                previous[predecessor] = candidate
+    return previous
+
+
+def earlier_minima(seeds, parents, budget):
+    minima = defaultdict(dict)
+    for date in range(max(seeds), FIRST - 1, -1):
+        new_minima(minima[date], seeds.get(date, {}))
+        if minima[date] and date > FIRST:
+            minima[date - 1] = inverse_minima(minima[date], parents, budget)
+    return minima
+
+
+def requirements(targets, relaxed_count):
+    ground_parents = predecessors(jump.envelope.ground_choices)
+    air_parents = predecessors(jump.sky_options)
+    budget = Budget(8_000_000 - relaxed_count, 120_000, 120)
+    budget.stage = "ordinary_backward"
+    archive = Path(reland.turn.__file__).parent / "evidence.json"
+    checked = json.loads(archive.read_text())["phases"]
+    ordinary_points = defaultdict(dict)
+    for phase, dates in ORDINARY_DATES.items():
+        for date in dates:
+            row = checked[str(phase)]["exact_qualifying_release_states"][str(date)]
+            for x, raw in row["release_position_speed_pairs"]:
+                new_minima(ordinary_points[date], {raw: round(x * 16)})
+    ordinary_needed = earlier_minima(ordinary_points, ground_parents, budget)
+    budget.stage = "jump_backward"
+    direct_points = defaultdict(dict)
+    air_needed = {}
+    for (launch, low, high), groups in targets.items():
+        exact_ages = defaultdict(dict)
+        for (age, _), (_, _, _, gates) in groups.items():
+            minimum = {}
+            for x, raw in gates:
+                new_minima(minimum, {raw: x})
+            for remaining in range(age, 0, -1):
+                new_minima(exact_ages[remaining], minimum)
+                minimum = inverse_minima(minimum, air_parents, budget)
+            compatible = {raw: x for raw, x in minimum.items() if low <= abs(raw) <= high}
+            new_minima(direct_points[launch - 1], compatible)
+        air_needed[launch, low, high] = exact_ages
+    direct_needed = earlier_minima(direct_points, ground_parents, budget)
+    combined = defaultdict(dict, {date: row.copy() for date, row in ordinary_needed.items()})
+    for date, row in direct_needed.items():
+        new_minima(combined[date], row)
+    return combined, direct_needed, air_needed, budget.receipt()
 
 
 def add_maxima(early, current, maxima, positions, date):
@@ -220,7 +306,57 @@ def covered_second(stock, tiles, last, envelope_budget):
                                  controls=verified, relaxed_checks=summary["advances"])
 
 
-def direct(early, maxima, wider, baseline, covered, tiles):
+def bounded_add_relands(seeds, baseline, required, budget):
+    changed = {}
+    prev = {}
+    budget.stage = "added_ground"
+    for date, old in baseline.items():
+        minimum = required[date]
+        following = {motion: x for motion, x in seeds.get(date, {}).items()
+                     if x >= minimum.get(motion[0], EDGE) and x > old.get(motion, 0)}
+        for motion, x in prev.items():
+            for after in jump.ground_moves(motion):
+                budget.move()
+                moved = min(x + after[0], EDGE - 1)
+                if moved >= minimum.get(after[0], EDGE) and moved > max(old.get(after, 0), following.get(after, 0)):
+                    following[after] = moved
+        budget.layer(following)
+        changed[date] = following
+        prev = following
+    return changed
+
+
+def bounded_gate_maxima(ground, ages, low, high, budget, needed):
+    at = {}
+    frontier = {}
+    budget.stage = "launch"
+    for motion, x in ground.items():
+        if not low <= motion[2] <= high:
+            continue
+        for after in jump.launch_moves(motion):
+            budget.move()
+            moved = x + after[0]
+            if moved >= needed[1].get(after[0], jump.WALL) and moved > frontier.get(after, 0):
+                frontier[after] = moved
+    if 1 in ages:
+        at[1] = frontier
+    budget.stage = "ascent"
+    for age in range(2, max(ages) + 1):
+        following = {}
+        for motion, x in frontier.items():
+            for after in jump.sky_moves(motion):
+                budget.move()
+                moved = x + after[0]
+                if moved >= needed[age].get(after[0], jump.WALL) and moved > following.get(after, 0):
+                    following[after] = moved
+        budget.layer(following)
+        frontier = following
+        if age in ages:
+            at[age] = frontier
+    return at
+
+
+def direct(early, maxima, wider, baseline, covered, tiles, need=None, air_needed=None):
     budget = Budget(15_000_000, 150_000, 90)
     final = max(date for date, *_ in wider) - 1
     all_dates = {date: baseline.get(date, {}) for date in range(FIRST, final + 1)}
@@ -235,17 +371,35 @@ def direct(early, maxima, wider, baseline, covered, tiles):
     failed = None
     launch = gate = None
     changes = {}
+    broadened = []
+    if need is not None:
+        for key, groups in wider.items():
+            if key[0] <= prelock.LOCK:
+                continue
+            for cell, (_, _, _, pairs) in groups.items():
+                prior = covered.get(key, {}).get(cell)
+                if prior is None or not set(pairs) <= set(prior[3]):
+                    broadened.append((key[0], cell[0]))
     try:
-        changes = second.add_relands(seeds, all_dates, budget)
+        if need is None:
+            changes = second.add_relands(seeds, all_dates, budget)
+        else:
+            subtract = {date: {} for date in all_dates} if broadened else all_dates
+            changes = bounded_add_relands(seeds, subtract, need, budget)
         for (launch, low, high), groups in sorted(wider.items(), reverse=True):
             stage = changes[launch - 1]
             gate = None
             if not stage:
                 continue
             ages = {age for age, _ in groups}
-            delta = jump.exact_gate_maxima(stage, ages, low, high, budget)
             equivalent = covered.get((launch, low, high), {})
-            known = jump.exact_gate_maxima(all_dates[launch - 1], ages, low, high, budget) if equivalent else {}
+            if need is None:
+                delta = jump.exact_gate_maxima(stage, ages, low, high, budget)
+                known = jump.exact_gate_maxima(all_dates[launch - 1], ages, low, high, budget) if equivalent else {}
+            else:
+                needed = air_needed[launch, low, high]
+                delta = bounded_gate_maxima(stage, ages, low, high, budget, needed)
+                known = bounded_gate_maxima(all_dates[launch - 1], ages, low, high, budget, needed) if equivalent else {}
             for key, (hold, gravity, vertical, targets) in sorted(groups.items()):
                 age, signature = key
                 gate = launch + age - 1
@@ -264,11 +418,14 @@ def direct(early, maxima, wider, baseline, covered, tiles):
             print(f"Second launch {launch}: {len(reports)} cohorts, {budget.advances:,} checks", file=sys.stderr, flush=True)
     except prelock.direct.LimitReached as error:
         failed = dict(stage=budget.stage, launch=launch, gate=gate, reason=str(error))
-    return dict(reports=reports, changed_by_date={date: len(rows) for date, rows in changes.items() if rows},
-                interrupted=failed, **budget.receipt())
+    outcome = dict(reports=reports, changed_by_date={date: len(rows) for date, rows in changes.items() if rows},
+                   interrupted=failed, **budget.receipt())
+    if need is not None:
+        outcome["broadened_postlock_cells"] = broadened
+    return outcome
 
 
-def screen():
+def screen(tight=False):
     stock, tiles, controls = prelock.controls()
     early, source = first.support()
     absolute, window = second.absolute_window(stock)
@@ -286,9 +443,12 @@ def screen():
     budget = Budget(30_000_000, 150_000, 120)
     baseline = covered = stock_history = None
     dates = []
+    needed = direct_needed = air_needed = checked = None
     try:
         baseline, covered, stock_history = covered_second(stock, tiles, latest - 1, budget)
-        upper_first(early, max(7630, latest - 1), allowed_loss, budget, maxima, dates)
+        if tight:
+            needed, direct_needed, air_needed, checked = requirements(targets, relaxed["advances"] + stock_history["relaxed_checks"])
+        upper_first(early, max(7630, latest - 1), allowed_loss, budget, maxima, dates, needed)
         stopped = None
     except prelock.direct.LimitReached as error:
         stopped = dict(stage=budget.stage, reason=str(error))
@@ -297,10 +457,12 @@ def screen():
                   slow_first_gate_pairs=slow, first_launches_completed=dates, first_interruption=stopped,
                   first_movement=budget.receipt(), compared_prior=stock_history,
                   maximum_reland_states={phase: {f: len(rows) for f, rows in sorted(years.items())} for phase, years in maxima.items()})
+    if tight:
+        result["necessary_gates"] = checked
     if maxima[0] or maxima[248]:
         result["ordinary"] = ordinary(early, maxima, tiles)
         if baseline is not None:
-            result["second"] = direct(early, maxima, targets, baseline, covered, tiles)
+            result["second"] = direct(early, maxima, targets, baseline, covered, tiles, direct_needed, air_needed)
     return result
 
 
@@ -324,9 +486,13 @@ def report(path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("stage", choices=("screen", "report"))
+    parser.add_argument("stage", choices=("screen", "report", "tight", "tight-report"))
     stage = parser.parse_args().stage
-    print(json.dumps(screen() if stage == "screen" else report(OUT / "screen.json"), indent=2))
+    if stage in ("screen", "tight"):
+        result = screen(stage == "tight")
+    else:
+        result = report(OUT / ("tight.json" if stage == "tight-report" else "screen.json"))
+    print(json.dumps(result, indent=2))
 
 
 if __name__ == "__main__":
