@@ -72,3 +72,46 @@ These are pretrial projections.
    calibrated displayed-axe timing checks.
 
 Keep raw observations and unselected movies in `local/experiments/E378/`.
+
+## Observed scout and primary carry follow-up
+
+The scout confirms the X432/Y80 bump in all 46 changed histories.
+The observed block state is `0x01` because `BlockObjectsCore` masks
+the transient `0x11` state before the end-of-update observation.
+The block slot, original row, original column and metatile agree
+with the source, and the corrected check reuses the original native
+trace. Twenty histories produce a live early X480 deep foot. The
+primary reproduces X467.875/Y114 on 6784, X469.3125/Y118 at camera
+X358 on 6785, both subsequent east corrections and the projected
+X470.25/Y128 support on 6788.
+
+Three alternative exact carries finish without a pass. The primary
+reaches the 450,000-state limit during 6796 after 5,214,786 model
+advances. Repeat only this primary with its remaining **6,785,214**
+advance allowance and the same layer limit. Use the validated E363
+movement and collision model unchanged. Replace only the broad
+necessary pace and camera check with E375's favorable block bound
+from the intermediate position, raw speed, current timer and
+camera. Compare the two results separately.
+
+The tighter check grants maximum ordinary acceleration with initial
+force 255, cap 40 and support whenever favorable. A positive raw
+speed supplies its current head start. A zero raw speed starts from
+the full favorable remainder. A negative raw speed may start at
+zero. Airborne coasting keeps raw speed and cannot exceed this
+acceleration envelope. A normal ground skid zeros speed and force;
+the bound lets the same motion block keep its more favorable speed
+and phase. A later east correction gets a full pixel on its reset
+update, even if the real incoming value is negative. A west
+correction gets its favorable positive movement on that update
+before the one-pixel shove. Both get a fresh hold and raw zero.
+For the current timer, only the remaining held updates count before
+ordinary scrolling. Retain a branch whenever the relaxed end can
+still meet both the X and separation thresholds at raw cap.
+
+Check the allowances against the pinned primary and recorded
+E375 controls. Limit the arithmetic cache to 400,000 states and
+its reset combinations to six million. If either arithmetic limit
+is reached, retain the unchecked paths under the original E363
+predicate. No new changed native histories are needed unless the
+exact carry reaches the 6843 gate.
