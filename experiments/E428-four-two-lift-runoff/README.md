@@ -57,3 +57,48 @@ Check those prerequisites from the changed controller history.
    two replays. If a correct earlier latch survives, define the
    transfer to the World 8 pipe and calibrated finish before
    proceeding. Keep larger evidence under `local/experiments/E428/`.
+
+## Results
+
+The 19 changed schedules and replay control use 10,244 native
+updates. The [run-off movie](candidates/no-vine-runoff.fm2)
+releases A on 7012–7038 and lands at **X1023.5/Y176 on 7027**,
+27 updates before E311's far-shore landing. Raw speed stays 40
+and the integer camera gap is 132 at landing. Pinned original-start
+FCEUX through 7245 matches all 155 native RAM samples, and the
+FM2 comparison confirms only the intended controller 1 edits.
+
+The allocation difference is visible before the source pipe.
+
+| Event | E311 | No-jump run-off |
+| --- | ---: | ---: |
+| Vine parent and child enter | 7025 | Absent |
+| X1352 source plant enters | Suppressed | 7068 |
+| X1432 plant enters | 7097 | Suppressed |
+| X1160 plant erases | 7142 | 7142 |
+| Data offset 13 advances to 15 | 7143 | 7143 |
+
+The run-off leaves a slot for the X1352 plant when its pipe first
+renders. The first Buzzy fills the slot left by the lift, so the
+X1432 plant is suppressed. The old plant still erases before the
+47/0 mouth and the second Buzzy is skipped. The run-off enters
+the death routine on **7155** at **X1342/Y128**, with the source
+plant at Y136. It never reaches the 47/0 latch.
+
+The 17 schedules without the vine all die on 7155. The two A10
+routes bump the vine and keep the source plant suppressed. The
+earlier one jumps on 7011 and lands on 7052. Both reach
+X1348.0625 on 7160 with saved scroll +1 and enter 47/0 on 7161.
+No schedule supplies the slot-pressure or zero-scroll prerequisite
+for an earlier latch. The verified World 8 latch remains 7711.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+python3 -B experiments/E428-four-two-lift-runoff/runoff.py
+diff -u experiments/E428-four-two-lift-runoff/evidence.json \
+  local/experiments/E428/runoff-report.json
+```
+
+All 19 detailed native schedule summaries are in the ignored
+`local/experiments/E428/all-schedules.json`.
