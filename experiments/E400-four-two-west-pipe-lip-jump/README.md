@@ -70,3 +70,56 @@ updates and preserve the full-cap position on that date.
    playable 8-1 and the calibrated displayed axe in pinned
    FCEUX from the original start. Store unselected movies and
    bulk evidence under `local/experiments/E400/`.
+
+## First results
+
+All four floor launches replay from the original start in
+pinned FCEUX and match all 52 native RAM samples each. The
+7485 attempt first produced a zero-row startup timeout. An
+isolated retry supplied its complete pinned trace.
+
+| First A | First support | Position | Stored Y fraction |
+| --- | ---: | ---: | ---: |
+| 7484 | 7520 | X692.0625/Y96 | 32 |
+| 7485 | 7520 | X692.0625/Y96 | 224 |
+| 7486 | 7521 | X694.5625/Y96 | 224 |
+| 7487 | 7522 | X697.0625/Y96 | 224 |
+
+All four retain raw speed 40. The two earliest land two
+updates before the pinned E310 contact. The next launch pass
+tests 216 complete schedules in 4,372 updates. It finds nine
+Y32 states absent from the archived E397 observations. Two
+new phases reach X757.0625 on 7546 with raw speed 40 and
+horizontal force 140. Both are independently pinned and
+match their native traces. The zero-signature state is 11
+updates earlier than E397's earliest recorded state in that
+signature.
+
+| Roof movie | Second A | Stored Y fraction | Fall signature |
+| --- | ---: | ---: | ---: |
+| [248-signature](candidates/west-lip-248-roof.fm2) | 7534–7535 | 136 | 248 |
+| [Zero-signature](candidates/west-lip-zero-roof.fm2) | 7536–7537 | 56 | 0 |
+
+The zero-signature gate comparison completes 5,420,309
+represented updates and matches none of its 56 releases. The
+248-signature comparison exhausts the remaining part of the
+35-million combined allowance while forming 7620. Its receipt
+includes the first batch excluded by the movement check. It
+therefore reports 29,579,703 attempted represented moves against
+the remaining allowance of 29,579,691. No matched path has
+qualified. [First receipt](evidence-first.json)
+
+## Final 248-signature comparison
+
+Repeat only the exact pinned 248-signature root at X757.0625
+on 7546 with stored fraction 136, raw 40 and force 140. The
+first pass did not export its partial frontier, so reconstruct
+from the same root and authenticated 944 E345 release states.
+Keep the original ground masks, reverse position constraints,
+and original-start validation. Allow at most 45 million
+represented movement updates, 220,000 states per layer and
+120 seconds. Keep the first receipt and completed zero-signature
+outcome. The other seven modeled roof states stay outside this
+pin-and-match comparison. A match still earns the previously
+defined live warp, pipe and timing check within its original
+controller replay allowance.
