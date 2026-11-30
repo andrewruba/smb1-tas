@@ -54,3 +54,37 @@ turn sooner if it crosses the gap before the fall becomes too deep.
    timing comparison. Preserve all original commands and
    controller 2, and keep bulk evidence in ignored
    `local/experiments/E373/`.
+
+## Result
+
+The pinned E128 trace matches 21 ordinary movement updates from
+6775 through 6796. It shows the first departure on 6782, two
+falling updates before the Y112 east landing on 6784, and raw
+speed 40 at that landing. The loaded foot geometry gives the
+unsupported X461–467.9375 interval. For retained gravity 144,
+the first four falling movements can still give normal Y112
+support. The earliest qualifying deep height takes five.
+
+The relaxed comparison completes **1,769,406** represented
+movement checks through 6800, with at most 41,299 positions in one
+layer. It permits a first east landing on 6784 at raw 39–40. A
+slower landing first reaches raw 18 on 6786. Across every admitted
+landing and all subsequent ground movement, the earliest westward
+departure is on **6797**. A five-movement drop from there cannot
+produce a first X480 reset through 6800, even granting the earlier
+and wider side threshold.
+
+A later contact remains too slow. Starting in the gap at X467.9375,
+grant a cap-speed step and the normal one-pixel west correction.
+The reset leaves at most X469.4375. Even on 6801 the permissive
+E349 continuation reaches at most **X554.1875** on 6843. No exact
+search or native replay qualifies. The bound applies to this
+no-A return without an earlier speed reset or a second west-bank
+recovery.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+python3 -B experiments/E373-four-two-upper-gap-east-return/return.py \
+  | diff -u experiments/E373-four-two-upper-gap-east-return/evidence.json -
+```

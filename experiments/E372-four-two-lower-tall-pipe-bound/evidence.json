@@ -1,0 +1,132 @@
+{
+  "source_sha256": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+  "geometry_sha256": "e42b1b726618d522a50e724d04279eb98cfcc53687c40bbffad3d903ece4cbdc",
+  "controls": {
+    "clean": {
+      "movie_sha256": "e091d95f3a1f901aa9aedf1c96b8346ee1977656f43cca385c4797822516ac0e",
+      "trace_sha256": "1d21e5c02ce054987bc7242d2951e2e4659e2056ae4eff2b0dbbf800cb88cd58"
+    },
+    "lower": {
+      "movie_sha256": "fe532288519b7fbf1415ac50ec834bf26bc046b37ec1e4ff61449fbcc787f218",
+      "trace_sha256": "988bfcf6da03d307f82d80a428652edb08969dbfdd684591dbe200fbd2e2ed55",
+      "hooks_sha256": "84909367e4b3b0cab0b8e52ccc725121dd70e3c40c1fafdf2e317624463f9844",
+      "foot_checks": [
+        {
+          "frame": 7092,
+          "pre_x": 1237.4375,
+          "post_x": 1236.4375,
+          "pre_y": 86,
+          "post_y": 86,
+          "feet": [
+            0,
+            20
+          ]
+        },
+        {
+          "frame": 7093,
+          "pre_x": 1236.375,
+          "post_x": 1237.375,
+          "pre_y": 87,
+          "post_y": 87,
+          "feet": [
+            0,
+            20
+          ]
+        },
+        {
+          "frame": 7094,
+          "pre_x": 1237.375,
+          "post_x": 1238.375,
+          "pre_y": 90,
+          "post_y": 90,
+          "feet": [
+            0,
+            20
+          ]
+        },
+        {
+          "frame": 7095,
+          "pre_x": 1238.375,
+          "post_x": 1239.375,
+          "pre_y": 93,
+          "post_y": 93,
+          "feet": [
+            0,
+            20
+          ]
+        },
+        {
+          "frame": 7096,
+          "pre_x": 1239.375,
+          "post_x": 1238.375,
+          "pre_y": 97,
+          "post_y": 96,
+          "feet": [
+            0,
+            20
+          ]
+        }
+      ]
+    },
+    "upper": {
+      "movie_sha256": "71167e59b937229b1effa87ee8efa69a504f7165a5f6b5022e0fde17b9c0378f",
+      "trace_sha256": "9d2a1cf842f9353820cc3e42a0d64b4b707a80b69ed1bf21c74256d89b53dd26",
+      "foot_checks": [
+        {
+          "frame": 7100,
+          "pre_x": 1246.375,
+          "post_x": 1247.375,
+          "pre_y": 80,
+          "post_y": 80,
+          "feet": [
+            20,
+            20
+          ]
+        }
+      ]
+    },
+    "loaded_tiles": 25
+  },
+  "probe_offsets": {
+    "feet_x": [
+      3,
+      12
+    ],
+    "feet_y": [
+      32,
+      32
+    ],
+    "sides_x": [
+      2,
+      13
+    ],
+    "sides_y": [
+      24,
+      24
+    ]
+  },
+  "falling_force": 96,
+  "heights": [
+    85,
+    85,
+    85,
+    86,
+    87,
+    88,
+    90,
+    92,
+    95,
+    98
+  ],
+  "cap": 40,
+  "maximum_raw_acceleration": 2,
+  "deep_samples": 9,
+  "right_side": 1235,
+  "right_foot": 1236,
+  "inward_side": 1246,
+  "before_first_inward_x": 1236.4375,
+  "before_first_shallow_side_x": 1245.5625,
+  "withdrawal_x_bound": 1244.5625,
+  "first_reentry_at_landing_x_bound": 1238.4375,
+  "deficit_sixteenths": 7
+}
