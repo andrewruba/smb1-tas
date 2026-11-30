@@ -1,0 +1,1817 @@
+{
+  "control": {
+    "terrain_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "e400_stair_trace_sha256": "3a15a3adf536e3f34ffd0cea610df077bb63649fccdc19c049e80b432aba69da",
+    "e311_source_trace_sha256": "a3a4e19b8283b40b31cd1c37924ce74de6762621f87ddf471ede68fa8b267afb",
+    "e579_trace_sha256": "7063ca244504f44b903adff778016aa54db0c87d178f09f11516ec430327e3a4",
+    "baseline_support": {
+      "frame": 7660,
+      "x": 935.5625,
+      "y": 128,
+      "camera": 770,
+      "separation": 165,
+      "speed": -24,
+      "y_speed": 0,
+      "force": 8,
+      "facing": 3,
+      "moving": 2,
+      "state": 0,
+      "engine": 8,
+      "timer": 0,
+      "collision": 255,
+      "scroll": -2,
+      "destination": [
+        47,
+        0
+      ],
+      "slots": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ids": [
+        13,
+        13,
+        13,
+        0,
+        0,
+        0
+      ],
+      "cached_speed": 24,
+      "fall_force": 144,
+      "vertical_fraction": 184,
+      "warp_control": 6
+    },
+    "favorable_7710": 814.0625
+  },
+  "bound": {
+    "ordered_checks": 124471,
+    "forces": {
+      "96": {
+        "shortest_by_height": {
+          "32": 24,
+          "48": 20,
+          "64": 13,
+          "80": 17,
+          "96": 24
+        },
+        "fastest_hold_by_height": {
+          "32": 1,
+          "48": 1,
+          "64": 2,
+          "80": 9,
+          "96": 18
+        },
+        "vertical_checks": 10375,
+        "air_checks": 13862,
+        "ground_checks": 39438,
+        "earliest_ground_phase": 7632,
+        "distinct_ground_speeds": 81,
+        "cap_x_deficit": -13.0,
+        "departures": {
+          "7626": {
+            "pairs": 0,
+            "least_raw": null,
+            "west_x": null,
+            "east_x": null
+          },
+          "7627": {
+            "pairs": 0,
+            "least_raw": null,
+            "west_x": null,
+            "east_x": null
+          },
+          "7628": {
+            "pairs": 0,
+            "least_raw": null,
+            "west_x": null,
+            "east_x": null
+          },
+          "7629": {
+            "pairs": 0,
+            "least_raw": null,
+            "west_x": null,
+            "east_x": null
+          },
+          "7630": {
+            "pairs": 0,
+            "least_raw": null,
+            "west_x": null,
+            "east_x": null
+          },
+          "7631": {
+            "pairs": 0,
+            "least_raw": null,
+            "west_x": null,
+            "east_x": null
+          },
+          "7632": {
+            "pairs": 148,
+            "least_raw": 17,
+            "west_x": 15312,
+            "east_x": 15331
+          },
+          "7633": {
+            "pairs": 625,
+            "least_raw": 10,
+            "west_x": 15312,
+            "east_x": 15341
+          },
+          "7634": {
+            "pairs": 808,
+            "least_raw": 1,
+            "west_x": 15312,
+            "east_x": 15351
+          },
+          "7635": {
+            "pairs": 820,
+            "least_raw": 1,
+            "west_x": 15312,
+            "east_x": 15351
+          }
+        },
+        "favorable_first_release_without_wall": 815.0625,
+        "favorable_first_release_with_wall": 814.25,
+        "favorable_later_release_without_wall": 817.5625,
+        "closed": true
+      },
+      "112": {
+        "shortest_by_height": {
+          "32": 21,
+          "48": 17,
+          "64": 12,
+          "80": 17,
+          "96": 24
+        },
+        "fastest_hold_by_height": {
+          "32": 1,
+          "48": 1,
+          "64": 3,
+          "80": 10,
+          "96": 20
+        },
+        "vertical_checks": 8527,
+        "air_checks": 12684,
+        "ground_checks": 39585,
+        "earliest_ground_phase": 7632,
+        "distinct_ground_speeds": 81,
+        "cap_x_deficit": -13.0,
+        "departures": {
+          "7626": {
+            "pairs": 0,
+            "least_raw": null,
+            "west_x": null,
+            "east_x": null
+          },
+          "7627": {
+            "pairs": 0,
+            "least_raw": null,
+            "west_x": null,
+            "east_x": null
+          },
+          "7628": {
+            "pairs": 0,
+            "least_raw": null,
+            "west_x": null,
+            "east_x": null
+          },
+          "7629": {
+            "pairs": 0,
+            "least_raw": null,
+            "west_x": null,
+            "east_x": null
+          },
+          "7630": {
+            "pairs": 0,
+            "least_raw": null,
+            "west_x": null,
+            "east_x": null
+          },
+          "7631": {
+            "pairs": 0,
+            "least_raw": null,
+            "west_x": null,
+            "east_x": null
+          },
+          "7632": {
+            "pairs": 148,
+            "least_raw": 17,
+            "west_x": 15312,
+            "east_x": 15331
+          },
+          "7633": {
+            "pairs": 625,
+            "least_raw": 10,
+            "west_x": 15312,
+            "east_x": 15341
+          },
+          "7634": {
+            "pairs": 808,
+            "least_raw": 1,
+            "west_x": 15312,
+            "east_x": 15351
+          },
+          "7635": {
+            "pairs": 820,
+            "least_raw": 1,
+            "west_x": 15312,
+            "east_x": 15351
+          }
+        },
+        "favorable_first_release_without_wall": 813.0,
+        "favorable_first_release_with_wall": 813.0,
+        "favorable_later_release_without_wall": 815.5,
+        "closed": true
+      }
+    },
+    "force112_first_drop": {
+      "ordered_checks": 15150,
+      "release": 7632,
+      "profiles": {
+        "0": {
+          "fall_updates": 29,
+          "moves": 1625,
+          "widths": [
+            8,
+            9,
+            10,
+            13,
+            16,
+            21,
+            27,
+            33,
+            38,
+            2,
+            0
+          ],
+          "projected_supports_or_bypasses": []
+        },
+        "64": {
+          "fall_updates": 29,
+          "moves": 1625,
+          "widths": [
+            8,
+            9,
+            10,
+            13,
+            16,
+            21,
+            27,
+            33,
+            38,
+            2,
+            0
+          ],
+          "projected_supports_or_bypasses": []
+        },
+        "112": {
+          "fall_updates": 28,
+          "moves": 2975,
+          "widths": [
+            20,
+            26,
+            32,
+            38,
+            44,
+            50,
+            56,
+            62,
+            69,
+            42,
+            7,
+            1,
+            0
+          ],
+          "projected_supports_or_bypasses": []
+        },
+        "128": {
+          "fall_updates": 28,
+          "moves": 2975,
+          "widths": [
+            20,
+            26,
+            32,
+            38,
+            44,
+            50,
+            56,
+            62,
+            69,
+            42,
+            7,
+            1,
+            0
+          ],
+          "projected_supports_or_bypasses": []
+        },
+        "160": {
+          "fall_updates": 28,
+          "moves": 2975,
+          "widths": [
+            20,
+            26,
+            32,
+            38,
+            44,
+            50,
+            56,
+            62,
+            69,
+            42,
+            7,
+            1,
+            0
+          ],
+          "projected_supports_or_bypasses": []
+        },
+        "224": {
+          "fall_updates": 28,
+          "moves": 2975,
+          "widths": [
+            20,
+            26,
+            32,
+            38,
+            44,
+            50,
+            56,
+            62,
+            69,
+            42,
+            7,
+            1,
+            0
+          ],
+          "projected_supports_or_bypasses": []
+        }
+      },
+      "improving": 0
+    },
+    "archived_fall_sha256": {
+      "screen.json": "e97b2df0bd0792bbcba1e114f6bccf15255caf1a8fae2d3bf8bbcffa464c23ff",
+      "remaining.json": "52859e98b5187e784e9e83c1f802c7276bd4c1fde8d541b9003126e8df1010da"
+    },
+    "complete_fall_receipt_sha256": "36cbd44b6081f76cfcab02b4ceed6d96a71965f9ae2fb58acc4ca62224a62484"
+  },
+  "actual": {
+    "advances": 9230,
+    "native_trace_sha256": "48f7f0363fcb0cc7e050676f36af7085193c2d51f8670651f671af4f2e779bd0",
+    "native_force112_roof": 16,
+    "trials": {
+      "wait1-a1": {
+        "launch": {
+          "frame": 7548,
+          "x": 754.0625,
+          "y": 44,
+          "camera": 645,
+          "separation": 109,
+          "speed": 0,
+          "y_speed": -4,
+          "force": 140,
+          "facing": 1,
+          "moving": 1,
+          "state": 1,
+          "engine": 8,
+          "timer": 16,
+          "collision": 254,
+          "scroll": 0,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ],
+          "cached_speed": 0,
+          "fall_force": 112,
+          "vertical_fraction": 0,
+          "warp_control": 0
+        },
+        "first_roof": {
+          "frame": 7564,
+          "x": 760.1875,
+          "y": 32,
+          "camera": 646,
+          "separation": 114,
+          "speed": 12,
+          "y_speed": 0,
+          "force": 188,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 1,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ],
+          "cached_speed": 12,
+          "fall_force": 112,
+          "vertical_fraction": 128,
+          "warp_control": 0
+        },
+        "lock": null
+      },
+      "wait1-a2": {
+        "launch": {
+          "frame": 7548,
+          "x": 754.0625,
+          "y": 44,
+          "camera": 645,
+          "separation": 109,
+          "speed": 0,
+          "y_speed": -4,
+          "force": 140,
+          "facing": 1,
+          "moving": 1,
+          "state": 1,
+          "engine": 8,
+          "timer": 16,
+          "collision": 254,
+          "scroll": 0,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ],
+          "cached_speed": 0,
+          "fall_force": 112,
+          "vertical_fraction": 0,
+          "warp_control": 0
+        },
+        "first_roof": {
+          "frame": 7565,
+          "x": 761.0,
+          "y": 32,
+          "camera": 647,
+          "separation": 114,
+          "speed": 13,
+          "y_speed": 0,
+          "force": 140,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 1,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ],
+          "cached_speed": 13,
+          "fall_force": 112,
+          "vertical_fraction": 160,
+          "warp_control": 0
+        },
+        "lock": null
+      },
+      "wait1-a3": {
+        "launch": {
+          "frame": 7548,
+          "x": 754.0625,
+          "y": 44,
+          "camera": 645,
+          "separation": 109,
+          "speed": 0,
+          "y_speed": -4,
+          "force": 140,
+          "facing": 1,
+          "moving": 1,
+          "state": 1,
+          "engine": 8,
+          "timer": 16,
+          "collision": 254,
+          "scroll": 0,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ],
+          "cached_speed": 0,
+          "fall_force": 112,
+          "vertical_fraction": 0,
+          "warp_control": 0
+        },
+        "first_roof": {
+          "frame": 7567,
+          "x": 762.8125,
+          "y": 32,
+          "camera": 648,
+          "separation": 114,
+          "speed": 15,
+          "y_speed": 0,
+          "force": 44,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 1,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ],
+          "cached_speed": 15,
+          "fall_force": 112,
+          "vertical_fraction": 64,
+          "warp_control": 0
+        },
+        "lock": null
+      },
+      "wait1-a4": {
+        "launch": {
+          "frame": 7548,
+          "x": 754.0625,
+          "y": 44,
+          "camera": 645,
+          "separation": 109,
+          "speed": 0,
+          "y_speed": -4,
+          "force": 140,
+          "facing": 1,
+          "moving": 1,
+          "state": 1,
+          "engine": 8,
+          "timer": 16,
+          "collision": 254,
+          "scroll": 0,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ],
+          "cached_speed": 0,
+          "fall_force": 112,
+          "vertical_fraction": 0,
+          "warp_control": 0
+        },
+        "first_roof": {
+          "frame": 7568,
+          "x": 763.75,
+          "y": 32,
+          "camera": 649,
+          "separation": 114,
+          "speed": 15,
+          "y_speed": 0,
+          "force": 252,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 1,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ],
+          "cached_speed": 15,
+          "fall_force": 112,
+          "vertical_fraction": 192,
+          "warp_control": 0
+        },
+        "lock": null
+      },
+      "wait1-a5": {
+        "launch": {
+          "frame": 7548,
+          "x": 754.0625,
+          "y": 44,
+          "camera": 645,
+          "separation": 109,
+          "speed": 0,
+          "y_speed": -4,
+          "force": 140,
+          "facing": 1,
+          "moving": 1,
+          "state": 1,
+          "engine": 8,
+          "timer": 16,
+          "collision": 254,
+          "scroll": 0,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ],
+          "cached_speed": 0,
+          "fall_force": 112,
+          "vertical_fraction": 0,
+          "warp_control": 0
+        },
+        "first_roof": {
+          "frame": 7570,
+          "x": 765.8125,
+          "y": 32,
+          "camera": 651,
+          "separation": 114,
+          "speed": 17,
+          "y_speed": 0,
+          "force": 156,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 1,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ],
+          "cached_speed": 17,
+          "fall_force": 112,
+          "vertical_fraction": 112,
+          "warp_control": 0
+        },
+        "lock": null
+      },
+      "wait1-a6": {
+        "launch": {
+          "frame": 7548,
+          "x": 754.0625,
+          "y": 44,
+          "camera": 645,
+          "separation": 109,
+          "speed": 0,
+          "y_speed": -4,
+          "force": 140,
+          "facing": 1,
+          "moving": 1,
+          "state": 1,
+          "engine": 8,
+          "timer": 16,
+          "collision": 254,
+          "scroll": 0,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ],
+          "cached_speed": 0,
+          "fall_force": 112,
+          "vertical_fraction": 0,
+          "warp_control": 0
+        },
+        "first_roof": {
+          "frame": 7571,
+          "x": 766.9375,
+          "y": 32,
+          "camera": 652,
+          "separation": 114,
+          "speed": 18,
+          "y_speed": 0,
+          "force": 108,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 1,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ],
+          "cached_speed": 18,
+          "fall_force": 112,
+          "vertical_fraction": 80,
+          "warp_control": 0
+        },
+        "lock": null
+      },
+      "wait1-a7": {
+        "launch": {
+          "frame": 7548,
+          "x": 754.0625,
+          "y": 44,
+          "camera": 645,
+          "separation": 109,
+          "speed": 0,
+          "y_speed": -4,
+          "force": 140,
+          "facing": 1,
+          "moving": 1,
+          "state": 1,
+          "engine": 8,
+          "timer": 16,
+          "collision": 254,
+          "scroll": 0,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ],
+          "cached_speed": 0,
+          "fall_force": 112,
+          "vertical_fraction": 0,
+          "warp_control": 0
+        },
+        "first_roof": {
+          "frame": 7572,
+          "x": 768.125,
+          "y": 32,
+          "camera": 654,
+          "separation": 114,
+          "speed": 19,
+          "y_speed": 0,
+          "force": 60,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 2,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ],
+          "cached_speed": 19,
+          "fall_force": 112,
+          "vertical_fraction": 80,
+          "warp_control": 0
+        },
+        "lock": null
+      },
+      "wait1-a8": {
+        "launch": {
+          "frame": 7548,
+          "x": 754.0625,
+          "y": 44,
+          "camera": 645,
+          "separation": 109,
+          "speed": 0,
+          "y_speed": -4,
+          "force": 140,
+          "facing": 1,
+          "moving": 1,
+          "state": 1,
+          "engine": 8,
+          "timer": 16,
+          "collision": 254,
+          "scroll": 0,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ],
+          "cached_speed": 0,
+          "fall_force": 112,
+          "vertical_fraction": 0,
+          "warp_control": 0
+        },
+        "first_roof": {
+          "frame": 7573,
+          "x": 769.375,
+          "y": 32,
+          "camera": 655,
+          "separation": 114,
+          "speed": 20,
+          "y_speed": 0,
+          "force": 12,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 1,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ],
+          "cached_speed": 20,
+          "fall_force": 112,
+          "vertical_fraction": 112,
+          "warp_control": 0
+        },
+        "lock": null
+      },
+      "wait2-a1": {
+        "launch": {
+          "frame": 7549,
+          "x": 754.0625,
+          "y": 44,
+          "camera": 645,
+          "separation": 109,
+          "speed": 0,
+          "y_speed": -4,
+          "force": 0,
+          "facing": 1,
+          "moving": 1,
+          "state": 1,
+          "engine": 8,
+          "timer": 15,
+          "collision": 255,
+          "scroll": 0,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ],
+          "cached_speed": 0,
+          "fall_force": 112,
+          "vertical_fraction": 0,
+          "warp_control": 0
+        },
+        "first_roof": {
+          "frame": 7565,
+          "x": 760.5,
+          "y": 32,
+          "camera": 647,
+          "separation": 113,
+          "speed": 13,
+          "y_speed": 0,
+          "force": 0,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 1,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ],
+          "cached_speed": 13,
+          "fall_force": 112,
+          "vertical_fraction": 128,
+          "warp_control": 0
+        },
+        "lock": null
+      },
+      "wait2-a2": {
+        "launch": {
+          "frame": 7549,
+          "x": 754.0625,
+          "y": 44,
+          "camera": 645,
+          "separation": 109,
+          "speed": 0,
+          "y_speed": -4,
+          "force": 0,
+          "facing": 1,
+          "moving": 1,
+          "state": 1,
+          "engine": 8,
+          "timer": 15,
+          "collision": 255,
+          "scroll": 0,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ],
+          "cached_speed": 0,
+          "fall_force": 112,
+          "vertical_fraction": 0,
+          "warp_control": 0
+        },
+        "first_roof": {
+          "frame": 7566,
+          "x": 761.3125,
+          "y": 32,
+          "camera": 648,
+          "separation": 113,
+          "speed": 13,
+          "y_speed": 0,
+          "force": 208,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 1,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ],
+          "cached_speed": 13,
+          "fall_force": 112,
+          "vertical_fraction": 160,
+          "warp_control": 0
+        },
+        "lock": null
+      },
+      "wait2-a3": {
+        "launch": {
+          "frame": 7549,
+          "x": 754.0625,
+          "y": 44,
+          "camera": 645,
+          "separation": 109,
+          "speed": 0,
+          "y_speed": -4,
+          "force": 0,
+          "facing": 1,
+          "moving": 1,
+          "state": 1,
+          "engine": 8,
+          "timer": 15,
+          "collision": 255,
+          "scroll": 0,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ],
+          "cached_speed": 0,
+          "fall_force": 112,
+          "vertical_fraction": 0,
+          "warp_control": 0
+        },
+        "first_roof": {
+          "frame": 7568,
+          "x": 763.125,
+          "y": 32,
+          "camera": 650,
+          "separation": 113,
+          "speed": 15,
+          "y_speed": 0,
+          "force": 112,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 1,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ],
+          "cached_speed": 15,
+          "fall_force": 112,
+          "vertical_fraction": 64,
+          "warp_control": 0
+        },
+        "lock": null
+      },
+      "wait2-a4": {
+        "launch": {
+          "frame": 7549,
+          "x": 754.0625,
+          "y": 44,
+          "camera": 645,
+          "separation": 109,
+          "speed": 0,
+          "y_speed": -4,
+          "force": 0,
+          "facing": 1,
+          "moving": 1,
+          "state": 1,
+          "engine": 8,
+          "timer": 15,
+          "collision": 255,
+          "scroll": 0,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ],
+          "cached_speed": 0,
+          "fall_force": 112,
+          "vertical_fraction": 0,
+          "warp_control": 0
+        },
+        "first_roof": {
+          "frame": 7569,
+          "x": 764.125,
+          "y": 32,
+          "camera": 651,
+          "separation": 113,
+          "speed": 16,
+          "y_speed": 0,
+          "force": 64,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 1,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ],
+          "cached_speed": 16,
+          "fall_force": 112,
+          "vertical_fraction": 192,
+          "warp_control": 0
+        },
+        "lock": null
+      },
+      "wait2-a5": {
+        "launch": {
+          "frame": 7549,
+          "x": 754.0625,
+          "y": 44,
+          "camera": 645,
+          "separation": 109,
+          "speed": 0,
+          "y_speed": -4,
+          "force": 0,
+          "facing": 1,
+          "moving": 1,
+          "state": 1,
+          "engine": 8,
+          "timer": 15,
+          "collision": 255,
+          "scroll": 0,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ],
+          "cached_speed": 0,
+          "fall_force": 112,
+          "vertical_fraction": 0,
+          "warp_control": 0
+        },
+        "first_roof": {
+          "frame": 7571,
+          "x": 766.25,
+          "y": 32,
+          "camera": 653,
+          "separation": 113,
+          "speed": 17,
+          "y_speed": 0,
+          "force": 224,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 1,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ],
+          "cached_speed": 17,
+          "fall_force": 112,
+          "vertical_fraction": 112,
+          "warp_control": 0
+        },
+        "lock": null
+      },
+      "wait2-a6": {
+        "launch": {
+          "frame": 7549,
+          "x": 754.0625,
+          "y": 44,
+          "camera": 645,
+          "separation": 109,
+          "speed": 0,
+          "y_speed": -4,
+          "force": 0,
+          "facing": 1,
+          "moving": 1,
+          "state": 1,
+          "engine": 8,
+          "timer": 15,
+          "collision": 255,
+          "scroll": 0,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ],
+          "cached_speed": 0,
+          "fall_force": 112,
+          "vertical_fraction": 0,
+          "warp_control": 0
+        },
+        "first_roof": {
+          "frame": 7572,
+          "x": 767.375,
+          "y": 32,
+          "camera": 654,
+          "separation": 113,
+          "speed": 18,
+          "y_speed": 0,
+          "force": 176,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 1,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ],
+          "cached_speed": 18,
+          "fall_force": 112,
+          "vertical_fraction": 80,
+          "warp_control": 0
+        },
+        "lock": null
+      },
+      "wait2-a7": {
+        "launch": {
+          "frame": 7549,
+          "x": 754.0625,
+          "y": 44,
+          "camera": 645,
+          "separation": 109,
+          "speed": 0,
+          "y_speed": -4,
+          "force": 0,
+          "facing": 1,
+          "moving": 1,
+          "state": 1,
+          "engine": 8,
+          "timer": 15,
+          "collision": 255,
+          "scroll": 0,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ],
+          "cached_speed": 0,
+          "fall_force": 112,
+          "vertical_fraction": 0,
+          "warp_control": 0
+        },
+        "first_roof": {
+          "frame": 7573,
+          "x": 768.5625,
+          "y": 32,
+          "camera": 655,
+          "separation": 113,
+          "speed": 19,
+          "y_speed": 0,
+          "force": 128,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 1,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ],
+          "cached_speed": 19,
+          "fall_force": 112,
+          "vertical_fraction": 80,
+          "warp_control": 0
+        },
+        "lock": null
+      },
+      "wait2-a8": {
+        "launch": {
+          "frame": 7549,
+          "x": 754.0625,
+          "y": 44,
+          "camera": 645,
+          "separation": 109,
+          "speed": 0,
+          "y_speed": -4,
+          "force": 0,
+          "facing": 1,
+          "moving": 1,
+          "state": 1,
+          "engine": 8,
+          "timer": 15,
+          "collision": 255,
+          "scroll": 0,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ],
+          "cached_speed": 0,
+          "fall_force": 112,
+          "vertical_fraction": 0,
+          "warp_control": 0
+        },
+        "first_roof": {
+          "frame": 7574,
+          "x": 769.8125,
+          "y": 32,
+          "camera": 656,
+          "separation": 113,
+          "speed": 20,
+          "y_speed": 0,
+          "force": 80,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 1,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "ids": [
+            13,
+            13,
+            13,
+            0,
+            0,
+            0
+          ],
+          "cached_speed": 20,
+          "fall_force": 112,
+          "vertical_fraction": 112,
+          "warp_control": 0
+        },
+        "lock": null
+      }
+    },
+    "pinned": {
+      "case": "wait1-a1",
+      "movie": "standing-stair-roof.fm2",
+      "movie_sha256": "80ee759c8b9bebdcfe0be6942c0aa635752657a26d99d0e44b902534ce32a5db",
+      "trace_sha256": "a7768e4dd7617ebb1cba5cccb5f0685eb10d2af55e81318521b25258804705fd",
+      "matching_native_samples": 96,
+      "first_roof_gap_x": 41.875,
+      "lock_gap_x": 68.0625,
+      "first_roof": {
+        "frame": 7564,
+        "x": 760.1875,
+        "y": 32,
+        "camera": 646,
+        "separation": 114,
+        "speed": 12,
+        "y_speed": 0,
+        "force": 188,
+        "facing": 1,
+        "moving": 1,
+        "state": 0,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 1,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "ids": [
+          13,
+          13,
+          13,
+          0,
+          0,
+          0
+        ],
+        "cached_speed": 12,
+        "fall_force": 112,
+        "vertical_fraction": 128,
+        "warp_control": 0
+      },
+      "lock": {
+        "frame": 7624,
+        "x": 884.0,
+        "y": 32,
+        "camera": 770,
+        "separation": 114,
+        "speed": 40,
+        "y_speed": 0,
+        "force": 44,
+        "facing": 1,
+        "moving": 1,
+        "state": 0,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 3,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ids": [
+          13,
+          13,
+          13,
+          0,
+          0,
+          0
+        ],
+        "cached_speed": 40,
+        "fall_force": 112,
+        "vertical_fraction": 128,
+        "warp_control": 6
+      }
+    }
+  }
+}
