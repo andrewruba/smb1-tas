@@ -58,3 +58,36 @@ allow fresh jumps and any of the original movement classes through
 7152. This second arm has the same 12-million-move and 450,000-state
 ceilings. It asks whether the verified low route can keep the gap
 without needing an early jump through the plant's vertical band.
+
+## Result
+
+The two original-start controls share the same exact movement state
+on 7100, including X1247.375/Y80, raw speed zero, force 20 and the
+16-update hold at camera X1130. The model matches two updates of the
+early foothold replay and all 32 updates of the verified under-plant
+release through 7132. The active tiles distinguish the tall-pipe top
+from its body, and the item-related tiles are out of scope.
+
+The open jump comparison uses **5,476,495** movement checks. It
+hits the width cap on 7110, while many branches still admit the
+required pace. That comparison remains incomplete.
+
+The grounded east release comparison completes **3,804,000** movement
+checks. The largest active layer contains 34,429 states. By the end
+of 7116 every branch loses the necessary pace or camera potential,
+before any qualifying first east run-off. This conclusion already
+grants the plant clearance. There are no native or timing replays
+from this comparison. An earlier fresh jump before the first run-off
+remains outside the completed scope.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+mkdir -p local/experiments/E367
+for stage in screen ground; do
+  python3 -B experiments/E367-four-two-open-tall-pipe-release/release.py "$stage" \
+    > "local/experiments/E367/$stage.json"
+done
+python3 -B experiments/E367-four-two-open-tall-pipe-release/release.py report \
+  | diff -u experiments/E367-four-two-open-tall-pipe-release/evidence.json -
+```

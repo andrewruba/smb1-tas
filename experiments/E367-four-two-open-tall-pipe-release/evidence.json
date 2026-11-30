@@ -1,0 +1,166 @@
+{
+  "controls": {
+    "early-body": {
+      "movie": "experiments/E327-four-two-earlier-tall-pipe-body/candidates/early-body.fm2",
+      "movie_sha256": "71167e59b937229b1effa87ee8efa69a504f7165a5f6b5022e0fde17b9c0378f",
+      "trace_sha256": "9d2a1cf842f9353820cc3e42a0d64b4b707a80b69ed1bf21c74256d89b53dd26",
+      "matched_updates": 2,
+      "control_stop": null,
+      "root": {
+        "frame": 7100,
+        "x": 1247.375,
+        "y": 80,
+        "camera": 1130,
+        "separation": 117,
+        "speed": 0,
+        "y_speed": 0,
+        "force": 20,
+        "facing": 2,
+        "moving": 2,
+        "state": 0,
+        "engine": 8,
+        "timer": 16,
+        "collision": 253,
+        "scroll": 0,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          13,
+          13,
+          0,
+          2,
+          13,
+          0
+        ]
+      },
+      "unmodeled_tiles": [
+        {
+          "cell": [
+            1232,
+            144
+          ],
+          "tile": 93
+        },
+        {
+          "cell": [
+            1296,
+            144
+          ],
+          "tile": 92
+        }
+      ]
+    },
+    "under-plant": {
+      "movie": "experiments/E327-four-two-earlier-tall-pipe-body/candidates/under-plant.fm2",
+      "movie_sha256": "599688be96abe9f9886fd5fa17672533fd12fc0000c8270308da72cebcf0b31b",
+      "trace_sha256": "f786965140db24de9c91cdda2d2f18e4b7b59505faa006ae5a0769d40721f0fa",
+      "matched_updates": 32,
+      "control_stop": null,
+      "root": {
+        "frame": 7100,
+        "x": 1247.375,
+        "y": 80,
+        "camera": 1130,
+        "separation": 117,
+        "speed": 0,
+        "y_speed": 0,
+        "force": 20,
+        "facing": 2,
+        "moving": 2,
+        "state": 0,
+        "engine": 8,
+        "timer": 16,
+        "collision": 253,
+        "scroll": 0,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          13,
+          13,
+          0,
+          2,
+          13,
+          0
+        ]
+      },
+      "unmodeled_tiles": [
+        {
+          "cell": [
+            1232,
+            144
+          ],
+          "tile": 93
+        },
+        {
+          "cell": [
+            1296,
+            144
+          ],
+          "tile": 92
+        }
+      ]
+    }
+  },
+  "screen": {
+    "early-body": {
+      "root": "early-body",
+      "complete": false,
+      "interrupted": {
+        "frame": 7110,
+        "reason": "layer limit"
+      },
+      "advances": 5476495,
+      "outside_terrain": 0,
+      "mutable_head_contact": 0,
+      "pace_pruned": 687533,
+      "camera_pruned": 210598,
+      "endpoint_by_gap": [],
+      "qualifying": [],
+      "last_layer": {
+        "frame": 7110,
+        "expansions": 2760039,
+        "states": 450001
+      },
+      "peak": 450001
+    }
+  },
+  "ground": {
+    "early-body": {
+      "root": "early-body",
+      "interrupted": null,
+      "advances": 3804000,
+      "outside_terrain": 0,
+      "mutable_head_contact": 0,
+      "excluded_other_exit": 0,
+      "strongest_east_exit": null,
+      "qualifying_count": 0,
+      "qualifying": [],
+      "last_layer": {
+        "frame": 7116,
+        "states": 0,
+        "qualifying_east_exits": 0
+      },
+      "peak": 34429
+    }
+  }
+}
