@@ -55,3 +55,47 @@ erase a lead.
 Preserve FM2 commands, controller two and both
 opposing direction pairs. Keep full traces in ignored
 `local/experiments/E609/`.
+
+## Results
+
+The 55 distinct movies use 13,152 native advances.
+The [retained input movie](candidates/tall-lip-facing.fm2)
+changes only frame **7133** of E606's earlier
+clearance, from Right+B to Left+B. It spends
+1/16 pixel on the runoff and keeps raw/cache 25
+with force 112 and left facing. Airborne Right+B
+then reaches raw 40 on **7142**, six updates earlier
+than E606. By 7148 the route is **2.5 pixels ahead**,
+equal to one update of full-speed travel. It keeps
+the 117-pixel camera separation and retains the full
+local lead on 7154.
+
+| Checkpoint | E606 X | E609 X | E609 raw / camera |
+| --- | ---: | ---: | ---: |
+| Last supported row, 7132 | 1276.8125 | 1276.8125 | 26 / 1159 |
+| Runoff, 7133 | 1278.4375 | 1278.375 | 25 / 1161 |
+| Both at running cap, 7148 | 1309.875 | 1312.375 | 40 / 1195 |
+| Before the source side contact, 7154 | 1324.875 | 1327.375 | 40 / 1210 |
+| Source deadline, 7160 | 1330.375 | 1330.5625 | 2 / 1215 |
+
+The new line reaches the side on 7156, one update
+earlier, at X1331.375/Y138 after correction. The second
+side correction reduces the lead to 3/16 pixel by 7160.
+It keeps 47/0 at camera X1215, with Y155 and no source
+foot. All 108 samples match original-start FCEUX.
+
+The eleven inherited last-brick feet could reach at
+most X1330.5 on 7159 even with an immediate running
+cap. Twenty changed movies reach a true Y112 brick
+foot. Their strongest comparable ceiling is X1326.3125.
+No tested input produces a safe mouth by 7160 or a
+new frame-rule result.
+
+[Compact evidence](evidence.json) · [Comparison rows](results.csv)
+
+```sh
+set -o pipefail
+experiment=experiments/E609-four-two-tall-runoff-facing
+python3 -B "$experiment/runoff.py" --play | diff -u "$experiment/evidence.json" -
+python3 -B "$experiment/runoff.py" --csv | diff -u "$experiment/results.csv" -
+```

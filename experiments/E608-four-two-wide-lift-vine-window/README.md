@@ -11,3 +11,31 @@ At this running speed `InitJS` selects the same vertical table for either facing
 3. From at most two qualifying roots inherit E596's near/tall edges and E602's left-facing tall-foot turn. If an earlier genuine near foot allows it, include the single neighboring near/tall release dates from E604. Use at most six tapes and 11,000 native updates through 7153. Compare actual 7151 support, 7160 reach and the camera against E596/E602. For a strictly improved plant-free source state allow one existing exact 7160 brake comparison with at most 500,000 movement evaluations. Use one original-start pinned FCEUX replay for a useful new phase, through the intended 47/0 room if the earlier Down qualifies. Require World 8 by 7710, playable 8-1 by 7912 and the calibrated axe to score a frame rule.
 
 Preserve movie commands, port two and simultaneous directions. Keep bulk observations under ignored `local/experiments/E608/`.
+
+## Results
+
+The 55 controller tapes use 10,990 native updates. The neighboring E604 A9 and A10 controls match all their archived samples. The 7010 A10 control matches E596 through its dry shore. The earlier lift starts use physical support at the same capped X and gap 133 as the archived approach.
+
+| Fresh lift input | Vine | Dry shore | Camera gap at shore | Source plant |
+| --- | ---: | ---: | ---: | ---: |
+| 7001 A6 | | 7042 | 133 | 7068 |
+| 7001 A11 | | 7049 | 133 | 7068 |
+| 7001 A12 | | 7068 | 136 | |
+| 7010 A10, E596 | 7025 | 7053 | 133 | |
+| 7011 A14 | 7025 | 7054 | 133 | |
+| 7011 A16/A20/A24 | 7025 | 7055 | 133 | |
+
+Fresh 7001 A6 reaches dry shore at **X1060.5, camera X927, raw 40 on 7042**, six updates ahead of the earliest E604 shore. Its X, running speed, gap, and horizontal force tie E596 on 7053. The X1352 Piranha allocates on 7068, when the camera reaches X992. All 21 capped shores without a vine have the plant by that update.
+
+The 7001 A11 still clears the side at X1013/Y73 on 7023. By the first head column on 7025 it is at Y80 with signed vertical speed +4. A12 hits the west side at X1012/Y68 on 7023 and starts a speed-zero hold. A14 on 7010 clears the first side update and is stopped one update later at X1014.5/Y71. The four new capped vine starts all come from 7011 and trigger on 7025. They retain the same vine actor slot and plant-free allocation as the E596 control and reach dry shore one or two updates later.
+
+The source continuation gate accepted zero new roots. The reference E602 replay reaches **X1349.0, camera X1216, raw 17 on 7160** on its way to a zero-scroll 47/0 latch on 7161. E602's separate full-cap footing needs another **18/16 pixel** in the model for a zero-scroll latch on 7160. E608 leaves that deficit and the frame-rule result unchanged. The earlier shore is a native diagnostic.
+
+```sh
+set -o pipefail
+experiment=experiments/E608-four-two-wide-lift-vine-window
+python3 -B "$experiment/window.py" | diff -u "$experiment/evidence.json" -
+python3 -B "$experiment/window.py" --csv | diff -u "$experiment/results.csv" -
+```
+
+[Trace receipt and observed poses](evidence.json) · [Lift trial results](results.csv)

@@ -39,3 +39,41 @@ position, vertical phase and held gap before the dry brake.
 
 Keep movie commands, both controllers and opposing directions.
 Keep exhaustive native output under ignored `local/experiments/E611/`.
+
+## Results
+
+The 128 native tapes take **11,175** advances. Every first
+A starts a jump from the original edge. A leftward takeoff
+avoids the second correction in 64 tapes. It begins farther
+east but leaves the timer expiring on 7161 and builds speed
+later because the leftward velocity must turn. The strongest
+case without that second correction reaches X1339.4375 on
+7160, 21/16 behind the repeated-correction route, with held
+gap 130. The repeated correction still reaches X1340.75 on
+7160 and gap 133 on the last held update at 7161.
+
+| Second side correction | A updates | First Y128 support | Greatest X at first support | Greatest held gap |
+| --- | ---: | ---: | ---: | ---: |
+| No | 1 | 7162 | 1342.125 | 130 |
+| No | 2 | 7164 | 1345.125 | 130 |
+| Yes | 1 | 7162 | 1343.6875 | 133 |
+| Yes | 2 | 7164 | 1346.6875 | 133 |
+
+The 128 tapes reduce to **14** distinct dry jump states
+with the same terrain and actors clear. The recorder matches
+280 native movement steps after the two varied inputs. The
+dry comparison takes **310,357** moves. Four states admit a
+zero-scroll entry, all first on **7167**; two retain the X1215
+camera and two need X1216. The best matches E607's retained
+7167 position at X1348.9375 and camera X1215. No change
+improves the 7162 footing or earns a new original-start
+candidate. The earlier pipe and frame rule remain unsaved.
+
+[Compact evidence](evidence.json) · [Native results](results.csv)
+
+```sh
+set -o pipefail
+experiment=experiments/E611-four-two-source-edge-jump-phases
+python3 -B "$experiment/edge_jump.py" --play | diff -u "$experiment/evidence.json" -
+python3 -B "$experiment/edge_jump.py" --csv | diff -u "$experiment/results.csv" -
+```
