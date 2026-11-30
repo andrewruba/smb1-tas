@@ -1,0 +1,559 @@
+{
+  "sources": {
+    "e130_trace_sha256": "81f2128aba76ab06d01dddcae79cdd486e2689d303c6bd8ae9560e3546b0b173",
+    "e441_trace_sha256": "6bd67117e9f20d077b7c98d0772d160a48707ea4daf6362bf351bbc30186e1df",
+    "e441_movie_sha256": "ca5f9a8402edb1c6cfe6789ccda0732ada34bbccbb49fc83f0d8d0b62bdc84b3",
+    "model_checks": 19
+  },
+  "projection": {
+    "input_words": 262144,
+    "movement_updates": 84040,
+    "frontier_sizes": [
+      5,
+      20,
+      85,
+      359,
+      1429,
+      5296
+    ],
+    "leaders_by_jump_class": {
+      "1": {
+        "pads": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          66
+        ],
+        "launch": [
+          14138,
+          [
+            14,
+            204,
+            14,
+            2,
+            1,
+            true,
+            0
+          ]
+        ],
+        "bridge": [
+          14426,
+          [
+            24,
+            236,
+            24,
+            2,
+            1,
+            true,
+            0
+          ]
+        ],
+        "jump_class": 1,
+        "edit_count": 5
+      },
+      "2": {
+        "pads": [
+          65,
+          65,
+          65,
+          65,
+          65,
+          3
+        ],
+        "launch": [
+          14191,
+          [
+            24,
+            180,
+            24,
+            3,
+            1,
+            true,
+            9
+          ]
+        ],
+        "bridge": [
+          14503,
+          [
+            24,
+            212,
+            24,
+            3,
+            1,
+            true,
+            0
+          ]
+        ],
+        "jump_class": 2,
+        "edit_count": 1
+      },
+      "3": {
+        "pads": [
+          65,
+          65,
+          65,
+          0,
+          65,
+          66
+        ],
+        "launch": [
+          14191,
+          [
+            27,
+            208,
+            27,
+            2,
+            1,
+            true,
+            9
+          ]
+        ],
+        "bridge": [
+          14672,
+          [
+            40,
+            248,
+            40,
+            2,
+            1,
+            true,
+            0
+          ]
+        ],
+        "jump_class": 3,
+        "edit_count": 1
+      },
+      "4": {
+        "pads": [
+          65,
+          65,
+          65,
+          65,
+          65,
+          66
+        ],
+        "launch": [
+          14196,
+          [
+            29,
+            20,
+            29,
+            2,
+            1,
+            true,
+            9
+          ]
+        ],
+        "bridge": [
+          14684,
+          [
+            40,
+            60,
+            40,
+            2,
+            1,
+            true,
+            0
+          ]
+        ],
+        "jump_class": 4,
+        "edit_count": 0
+      }
+    },
+    "best": {
+      "pads": [
+        65,
+        65,
+        65,
+        65,
+        65,
+        66
+      ],
+      "launch": [
+        14196,
+        [
+          29,
+          20,
+          29,
+          2,
+          1,
+          true,
+          9
+        ]
+      ],
+      "bridge": [
+        14684,
+        [
+          40,
+          60,
+          40,
+          2,
+          1,
+          true,
+          0
+        ]
+      ],
+      "jump_class": 4,
+      "edit_count": 0
+    },
+    "above_control": 0,
+    "equal_control": 5
+  },
+  "native": {
+    "counters": {
+      "episodes": 37,
+      "control_replays": 1,
+      "emulated_frames": 10497,
+      "comparison_frames": 93
+    },
+    "trace_sha256": "727770b7d4507c586c4699dc6343fb9937db78398b0ff1948ee0fa59f711102a",
+    "movie_sha256": "ca5f9a8402edb1c6cfe6789ccda0732ada34bbccbb49fc83f0d8d0b62bdc84b3",
+    "config_sha256": "a2d0e6274fa4bf6977a08f7b951667e5440e50a2d6fd749bf8cfe323fb0ddbf5",
+    "checked_control_samples": 94,
+    "checked_cases": 36,
+    "live_shore_cases": 35,
+    "matched_bridge": 36,
+    "matched_movement_updates": 684,
+    "shore_ties": 4
+  },
+  "control": {
+    "bridge": {
+      "frame": 6982,
+      "x16": 14684,
+      "y": 131,
+      "yfrac": 184,
+      "camera": 786,
+      "gap": 131,
+      "raw": 40,
+      "cache": 40,
+      "vy": -1,
+      "force": 60,
+      "side_timer": 0,
+      "sides": 255,
+      "grounded": false,
+      "live": true,
+      "active": 3,
+      "lift_box": [
+        154,
+        163,
+        202,
+        176
+      ],
+      "lift_flag": 255,
+      "player_box": [
+        134,
+        151,
+        144,
+        163
+      ],
+      "pad": 65
+    },
+    "first_shore": {
+      "frame": 7019,
+      "x16": 16164,
+      "y": 176,
+      "yfrac": 120,
+      "camera": 879,
+      "gap": 131,
+      "raw": 40,
+      "cache": 40,
+      "vy": 0,
+      "force": 136,
+      "side_timer": 0,
+      "sides": 255,
+      "grounded": true,
+      "live": true,
+      "active": 3,
+      "lift_box": [
+        61,
+        198,
+        109,
+        211
+      ],
+      "lift_flag": 255,
+      "player_box": [
+        134,
+        197,
+        144,
+        209
+      ],
+      "pad": 65
+    },
+    "shore_checkpoint": {
+      "frame": 7044,
+      "x16": 17164,
+      "y": 176,
+      "yfrac": 120,
+      "camera": 941,
+      "gap": 131,
+      "raw": 40,
+      "cache": 40,
+      "vy": 0,
+      "force": 204,
+      "side_timer": 0,
+      "sides": 255,
+      "grounded": true,
+      "live": true,
+      "active": 3,
+      "lift_box": [
+        0,
+        221,
+        47,
+        234
+      ],
+      "lift_flag": 255,
+      "player_box": [
+        134,
+        196,
+        144,
+        208
+      ],
+      "pad": 65
+    },
+    "end": {
+      "frame": 7056,
+      "x16": 17644,
+      "y": 137,
+      "yfrac": 176,
+      "camera": 971,
+      "gap": 131,
+      "raw": 40,
+      "cache": 40,
+      "vy": 0,
+      "force": 124,
+      "side_timer": 0,
+      "sides": 255,
+      "grounded": false,
+      "live": true,
+      "active": 3,
+      "lift_box": [
+        0,
+        232,
+        17,
+        245
+      ],
+      "lift_flag": 255,
+      "player_box": [
+        134,
+        157,
+        144,
+        169
+      ],
+      "pad": 65
+    },
+    "top_range": [
+      6987,
+      7009
+    ]
+  },
+  "best_shore": {
+    "name": "floor-41-41-41-41-01-42",
+    "prediction": {
+      "pads": [
+        65,
+        65,
+        65,
+        65,
+        1,
+        66
+      ],
+      "launch": [
+        14196,
+        [
+          29,
+          20,
+          29,
+          2,
+          1,
+          true,
+          8
+        ]
+      ],
+      "bridge": [
+        14684,
+        [
+          40,
+          60,
+          40,
+          2,
+          1,
+          true,
+          0
+        ]
+      ],
+      "jump_class": 4,
+      "edit_count": 1
+    },
+    "observed": {
+      "start": {
+        "frame": 6963,
+        "x16": 14028,
+        "y": 176,
+        "yfrac": 216,
+        "camera": 745,
+        "gap": 131,
+        "raw": 24,
+        "cache": 24,
+        "vy": 0,
+        "force": 140,
+        "side_timer": 1,
+        "sides": 255,
+        "grounded": true,
+        "live": true,
+        "active": 3,
+        "lift_box": [
+          195,
+          145,
+          243,
+          158
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          134,
+          196,
+          144,
+          208
+        ],
+        "pad": 67
+      },
+      "end": {
+        "frame": 7056,
+        "x16": 17644,
+        "y": 137,
+        "yfrac": 176,
+        "camera": 971,
+        "gap": 131,
+        "raw": 40,
+        "cache": 40,
+        "vy": 0,
+        "force": 124,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": false,
+        "live": true,
+        "active": 3,
+        "lift_box": [
+          0,
+          232,
+          17,
+          245
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          134,
+          157,
+          144,
+          169
+        ],
+        "pad": 65
+      },
+      "side": [],
+      "first_shore": {
+        "frame": 7019,
+        "x16": 16164,
+        "y": 176,
+        "yfrac": 120,
+        "camera": 879,
+        "gap": 131,
+        "raw": 40,
+        "cache": 40,
+        "vy": 0,
+        "force": 136,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": true,
+        "live": true,
+        "active": 3,
+        "lift_box": [
+          61,
+          198,
+          109,
+          211
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          134,
+          197,
+          144,
+          209
+        ],
+        "pad": 65
+      },
+      "top_range": [
+        6987,
+        7009
+      ],
+      "peak_gap_after_side": null,
+      "cap_projection_x16": 21484,
+      "bridge": {
+        "frame": 6982,
+        "x16": 14684,
+        "y": 131,
+        "yfrac": 184,
+        "camera": 786,
+        "gap": 131,
+        "raw": 40,
+        "cache": 40,
+        "vy": -1,
+        "force": 60,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": false,
+        "live": true,
+        "active": 3,
+        "lift_box": [
+          154,
+          163,
+          202,
+          176
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          134,
+          151,
+          144,
+          163
+        ],
+        "pad": 65
+      },
+      "shore_checkpoint": {
+        "frame": 7044,
+        "x16": 17164,
+        "y": 176,
+        "yfrac": 120,
+        "camera": 941,
+        "gap": 131,
+        "raw": 40,
+        "cache": 40,
+        "vy": 0,
+        "force": 204,
+        "side_timer": 0,
+        "sides": 255,
+        "grounded": true,
+        "live": true,
+        "active": 3,
+        "lift_box": [
+          0,
+          221,
+          47,
+          234
+        ],
+        "lift_flag": 255,
+        "player_box": [
+          134,
+          196,
+          144,
+          208
+        ],
+        "pad": 65
+      },
+      "movement_differences": [],
+      "launch_matches_model": true,
+      "bridge_matches_model": true
+    }
+  },
+  "useful_gain": false,
+  "pinned": null
+}
