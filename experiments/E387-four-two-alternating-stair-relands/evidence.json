@@ -1,0 +1,126 @@
+{
+  "controls": {
+    "E310_trace_sha256": "a2aa5108840511bbe0c961871bc0f1bf8f959111a44501a74c197366d17967e7",
+    "E310_movie_sha256": "cd280dba13e0b5bed691d0ccfe343b17541176335d73831428b839831ae06ed4",
+    "start_x": 757.0625,
+    "start_fraction": 168,
+    "E252_foothold": {
+      "frame": 7560,
+      "x": 759.375,
+      "y": 48,
+      "raw": 0,
+      "checked_updates": 8,
+      "trace_sha256": "7dc163cff1db940115fe7b4530b34b15931de472eb1e6cb69e41a776ad50ddd0",
+      "terrain_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477"
+    },
+    "terrain_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477"
+  },
+  "E072_trace_sha256": "671550a0d7bd9b409eeb790237f09c9375295cf6efa99aa748d579f137ea247d",
+  "scalar": {
+    "fresh_Y48": {
+      "profiles": 99,
+      "max_deep": 3,
+      "best": {
+        "force": 144,
+        "hold": 1,
+        "deep": 3,
+        "last_Y48": [
+          21,
+          49,
+          4
+        ],
+        "first_Y64": [
+          25,
+          65,
+          4
+        ],
+        "pre_side": 743.5625,
+        "x": 743.4375
+      }
+    },
+    "fresh_Y64": {
+      "profiles": 99,
+      "max_deep": 3,
+      "best": {
+        "force": 144,
+        "hold": 1,
+        "deep": 3,
+        "last_Y48": [
+          17,
+          49,
+          4
+        ],
+        "first_Y64": [
+          21,
+          65,
+          4
+        ],
+        "pre_side": 743.5625,
+        "x": 743.4375
+      }
+    },
+    "ground_Y48": {
+      "profiles": 768,
+      "max_deep": 4,
+      "best": {
+        "force": 96,
+        "fraction": 0,
+        "deep": 4,
+        "last_Y48": [
+          5,
+          51,
+          1
+        ],
+        "first_Y64": [
+          10,
+          64,
+          3
+        ],
+        "pre_side": 742.8125,
+        "x": 742.6875
+      }
+    }
+  },
+  "scalar_checks": {
+    "vertical": 24322,
+    "scalar": 8007
+  },
+  "bounds": {
+    "48": 760.3125,
+    "64": 743.4375
+  },
+  "same_height_geometry_checks": 489,
+  "passes": [
+    {
+      "grants": {
+        "48": 760.3125,
+        "64": 743.4375
+      },
+      "groups": [
+        {
+          "height": 48,
+          "complete_profiles": 99,
+          "cut": null,
+          "head": null,
+          "inner": null,
+          "extended": {}
+        },
+        {
+          "height": 64,
+          "complete_profiles": 99,
+          "cut": null,
+          "head": null,
+          "inner": null,
+          "extended": {}
+        }
+      ]
+    }
+  ],
+  "outcome": "stationary",
+  "movement": {
+    "forward": 2216879,
+    "backward": 1174662,
+    "updates": 8520,
+    "width": 100955
+  }
+}

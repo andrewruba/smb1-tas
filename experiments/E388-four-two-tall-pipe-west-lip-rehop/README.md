@@ -79,3 +79,39 @@ remaining 36 updates falls short of the 7152 position gate.
    1 changes. Use no changed emulator histories if the model
    yields no exact route. Keep bulk evidence in
    `local/experiments/E388/`.
+
+## Result
+
+The E328 native archive contains 16 live first Y96 supports that
+reduce to eight exact movement states. All share the pinned position,
+camera, blocked side and plant state. The pinned E328 trace matches
+17 modeled updates from 7092 through 7108. The unchanged control
+then touches the coin brick at X1232/Y144 on 7109, outside the dry
+model's supported tile set. The two pinned plant traces agree over
+the 14 overlapping states from 7096 through 7109. E369's original
+checks supply the later validated plant box sequence.
+
+The explicit three-update hold produces a modeled west-lip support
+on 7108 at **X1237.75/Y64**, camera X1125, raw and cached speed 3
+and timer 4. The path loses its joint projection on 7099. At the
+modeled support, the relaxed forward bound alone is X1329.75 on
+7152, **6.875 pixels** below the pace threshold.
+
+The independent comparison completes 6,104 exact advances, plus
+12 for the explicit witness. The last frontier layer is empty on
+7100. The joint screen rejects 4,740 modeled updates. No branch
+is discarded for unsupported terrain, a mutable head contact or a
+plant collision in those layers. The favorable projection uses
+14,722 cache states and 238,888 reset checks, with no fallback or
+limit. None of the eight initial states can supply a qualifying
+first Y64 reland within this model and the stated first-launch
+family. No continuation, native controller replay or timing run
+was earned. A different first Y96 root or a release from the
+earlier west Y80 support remains outside the comparison.
+
+[Compact evidence](evidence.json)
+
+```sh
+python3 -B experiments/E388-four-two-tall-pipe-west-lip-rehop/rehop.py search \
+  | diff -u experiments/E388-four-two-tall-pipe-west-lip-rehop/evidence.json -
+```
