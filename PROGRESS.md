@@ -546,6 +546,7 @@ R000 is the published reference. Later entries are locally verified project best
 | [E539: Carry the faster first jump into the direct 4-2 return](experiments/E539-four-two-direct-return-air-steering/README.md) | no_gain | R000 | Across 1,564,359 ordered moves, independent early air steering and B-free takeoff tie E532 at X816.25 on 7710 with a direct World 8 mouth on 7712. No changed replay qualifies. |
 | [E540: Carry the earlier wide lift transfer through the vine](experiments/E540-four-two-wide-shore-vine-carry/README.md) | partial_gain | R000 | The new wide lift bumps the vine on 7024, suppresses the source Piranha, and carries raw 40 to X1347.0625 at camera X1216 on 7155 in pinned FCEUX. Its ordered dry source check stays 1/16 pixel short of the mouth. |
 | [E544: Reach the last safe source sixteenth on the early vine route](experiments/E544-four-two-early-vine-boundary-inputs/README.md) | planned | R000 | Find actual fractional brakes and the last first reset on the pinned plant-free 7146 approach. |
+| [E545: Check the new wide vine descents against the source mouth](experiments/E545-four-two-new-wide-descent-coverage/README.md) | planned | R000 | Compare measured wider final-brick release phases and the earlier lift carry against the ordered source foot deadline. |
 
 See [the workflow](docs/WORKFLOW.md) for experiment setup, promotion, and commit conventions.
 Regenerate with `python3 scripts/update_progress.py`; verify with `python3 scripts/update_progress.py --check`.
