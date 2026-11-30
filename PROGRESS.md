@@ -525,6 +525,7 @@ R000 is the published reference. Later entries are locally verified project best
 | [E518: Land on the first two high pipes in the 4-2 warp room](experiments/E518-four-two-early-high-pipe-chain/README.md) | partial_gain | R000 | Pinned high-pipe chain lands at cap on 7341 and 7380, then reaches Y80 on 7410, six updates early. A force-matched splice verifies World 8 on 7711 and playable 8-1 on 7933. No frame rule is saved. |
 | [E519: Carry the held second-strip sixteenth to the lift](experiments/E519-four-two-held-floor-hop/README.md) | partial_gain | R000 | Pinned the early running jump 2.5 pixels ahead at cap and gap 123 on 6971. None of the 225 short jumps reaches a pace-eligible floor reland, and all 224 longer jumps bump the low brick before the lift. No dry-shore gain. |
 | [E520: Try running jumps after the low second-strip brick](experiments/E520-four-two-later-running-floor-hop/README.md) | planned | R000 | Check whether the 6961–6969 grounded jump can clear the overhead brick and carry earlier horizontal acceleration to the shore. |
+| [E521: Prepare more running speed for the low-brick clearance](experiments/E521-four-two-low-brick-running-pace/README.md) | planned | R000 | Compare multi-update dry ground preparation before the four earliest candidate running launches east of the low brick. |
 
 See [the workflow](docs/WORKFLOW.md) for experiment setup, promotion, and commit conventions.
 Regenerate with `python3 scripts/update_progress.py`; verify with `python3 scripts/update_progress.py --check`.
