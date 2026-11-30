@@ -72,11 +72,32 @@ def screen():
     return dict(controls=controls, fall_gate=backward, pinned=pinned, additional_forces=expanded, E162_coasts=coasts)
 
 
+def report():
+    path = OUT / "screen.json"
+    full = json.loads(path.read_text())
+    controls = source()[-1]
+    assert json.loads(json.dumps(controls)) == full["controls"]
+    results = {}
+    for arm in ("pinned", "additional_forces"):
+        checked = full[arm]
+        if checked is None:
+            results[arm] = None
+            continue
+        results[arm] = {key: value for key, value in checked.items() if key not in ("layers", "paths")}
+        results[arm]["last_layer"] = checked["layers"][-1] if checked["layers"] else None
+    fall = full["fall_gate"]
+    return dict(screen_sha256=roof.digest(path), controls=controls,
+                gates=dict(gate_sha256=fall["gate_sha256"], envelope_evidence_sha256=fall["envelope_evidence_sha256"],
+                           qualifying=fall["cohort"]["qualifying"],
+                           required_position_speed_pairs=fall["cohort"]["release_position_speed_pairs"]),
+                E162_coasts=full["E162_coasts"], **results)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("stage", choices=("screen",))
-    parser.parse_args()
-    print(json.dumps(screen(), indent=2))
+    parser.add_argument("stage", choices=("screen", "report"))
+    stage = parser.parse_args().stage
+    print(json.dumps(screen() if stage == "screen" else report(), indent=2))
 
 
 if __name__ == "__main__":

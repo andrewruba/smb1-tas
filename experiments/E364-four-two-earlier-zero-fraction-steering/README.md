@@ -42,3 +42,31 @@ force and facing together before the ordinary roof release.
    latch by 7710 and the playable split in pinned original-start
    FCEUX, then replay the full run through the calibrated displayed
    axe. Store exhaustive evidence under ignored `local/experiments/E364/`.
+
+## Result
+
+The pinned 7558 reland has X787.0625/Y32, raw and cached speed 40,
+force 92, timer zero and camera X675. Its unchanged replay activates
+warp control 6 and camera X770 on 7596. The backward fall comparison
+reproduces 56 exact targets. They all require raw speed +12 at one
+of five positions from X957 to X957.25 on 7630.
+
+| Starting motion | Represented movement checks | Largest layer | Final layer | Matched releases |
+| --- | ---: | ---: | --- | ---: |
+| Pinned force 92 | 4,312,076 | 22,093 | Empty on 7627 | 0 |
+| Other 63 force residues granted at the same X | 5,987,074 | 22,093 | Empty on 7627 | 0 |
+
+Both comparisons exhausted every reachable state that could still
+match a return target. No controller path earned warp activation or
+timing replay. The grant arm extends the force comparison only at the
+pinned position and with the other pinned motion fields.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+mkdir -p local/experiments/E364
+python3 -B experiments/E364-four-two-earlier-zero-fraction-steering/zero.py screen \
+  > local/experiments/E364/screen.json
+python3 -B experiments/E364-four-two-earlier-zero-fraction-steering/zero.py report \
+  | diff -u experiments/E364-four-two-earlier-zero-fraction-steering/evidence.json -
+```
