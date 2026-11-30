@@ -64,3 +64,56 @@ or side probe renews the camera hold.
 Use the native bounded harness for the changed-input scout and
 a focused script for the source-guided placement and scoring.
 Keep bulk evidence under ignored `local/experiments/E399/`.
+
+## Results
+
+The geometric comparison checks 2,415 launch profiles and 51,030
+vertical samples. The full-speed position ceiling permits a head
+sample as early as 6940. The 675 changed native movies and restored
+control complete in 48,218 advances. The scout records 342 first
+underside bumps, on 6940–6952. Eighteen also reset the side timer
+on the head update. The `$C0` and `$C1` tiles use `BumpBlock` and
+write `$23` to the block buffer. `$23` remains a blocking player
+foot and side sample in the verified branch order.
+
+| Pinned witness | Head frame | X / Y | Raw X speed | Camera | Side timer |
+| --- | ---: | --- | ---: | ---: | ---: |
+| `j6930-h4-p0-none` | 6940 | 858.0625 / 138 | 40 | 746 | 0 |
+| [Head and west stop](candidates/head-and-west-stop.fm2) | 6940 | 857.0625 / 133 | 0 | 746 | 16 |
+
+Both original-start FCEUX replays match all 62 native full-RAM
+samples. The 27 checked post-bump descent updates also match
+the stock gravity and floor snap. The first minimal-Qt replay
+produced no trace and timed out. The identical input completed
+under offscreen Qt, as did the second witness.
+
+All 180 distinct observed head states finish the continuation
+screen. It checks 1,410 relaxed movements and 2,364 scalar
+vertical samples, finds 162 west resets and admits no eastward
+reset. After the current descent, the earliest fresh jump could
+return to the side band on 6963. A reset that late cannot recover
+raw 40 by 6982. The best projected recovery reaches **124.875
+pixels of camera separation**, with enough forward pace in
+isolation. The best running native bump history reaches
+X915.875 at camera X795, with 120 integer pixels. No observed
+bump leads to a bridge that qualifies for a pipe replay. The
+model bounds the recorded head states and their continuations.
+The earliest cap-position geometry does not by itself establish
+a playable head contact at Y126.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+mkdir -p local/experiments/E399
+python3 -B experiments/E399-four-two-second-strip-head/head.py geometry \
+  > local/experiments/E399/geometry.json
+python3 -B experiments/E399-four-two-second-strip-head/head.py scout
+for witness in j6930-h4-p0-none j6931-h8-p0-none; do
+  QT_QPA_PLATFORM=offscreen SDL_VIDEODRIVER=dummy \
+    python3 -B experiments/E105-eight-four-nearer-fish/verify.py \
+    --movie "local/experiments/E399/scout-001/candidates/$witness.fm2" \
+    --out "local/experiments/E399/replay-$witness" --start 6921 --end 6982
+done
+python3 -B experiments/E399-four-two-second-strip-head/recover.py \
+  | diff -u experiments/E399-four-two-second-strip-head/evidence.json -
+```
