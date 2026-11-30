@@ -1,0 +1,1222 @@
+{
+  "controls": {
+    "west_trace_sha256": "7912b2c5ba2b39a5274170d327a7f930a69eb31a3034bbcf77dfc7a59cc6f342",
+    "coast_trace_sha256": "47c5e59d3c458af54a413cae6ee8a318aa344fbcf8edf4620282b707e162b8b7",
+    "matching_movement_updates": 14,
+    "measured_roots": 64
+  },
+  "opening": {
+    "advances": 187264,
+    "widths": {
+      "6897": 244,
+      "6898": 590,
+      "6899": 1114,
+      "6900": 1637,
+      "6901": 1823,
+      "6902": 1876,
+      "6903": 1880,
+      "6904": 1886,
+      "6905": 1890,
+      "6906": 1892,
+      "6907": 1216,
+      "6908": 1216,
+      "6909": 1216,
+      "6910": 1216,
+      "6911": 1216,
+      "6912": 1216,
+      "6913": 1216,
+      "6914": 889
+    },
+    "contact_xs": {
+      "791.8125": 327,
+      "791.875": 306,
+      "791.9375": 256
+    }
+  },
+  "contact": {
+    "advances": 401312,
+    "layers": {
+      "6915": {
+        "distinct": 1636
+      },
+      "6916": {
+        "distinct": 2731
+      },
+      "6917": {
+        "distinct": 4287
+      },
+      "6918": {
+        "distinct": 6033
+      },
+      "6919": {
+        "distinct": 7923
+      },
+      "6920": {
+        "distinct": 10469
+      },
+      "6921": {
+        "distinct": 16196,
+        "probes": {
+          "air": 12992,
+          "right": 70440,
+          "left": 320
+        },
+        "accepted_east": 0
+      },
+      "6922": {
+        "distinct": 29007,
+        "probes": {
+          "air": 31446,
+          "right": 97802,
+          "left": 320
+        },
+        "accepted_east": 0,
+        "optimistic_last_held_x": 811.8125
+      }
+    }
+  },
+  "control": [
+    {
+      "frame": 6914,
+      "x": 791.875,
+      "y": 54,
+      "camera": 680,
+      "gap": 111,
+      "speed": 0,
+      "force": 208,
+      "side_timer": 16,
+      "facing": 1,
+      "moving": 1,
+      "collision": 254
+    },
+    {
+      "frame": 6920,
+      "x": 797.8125,
+      "y": 63,
+      "camera": 680,
+      "gap": 117,
+      "speed": 0,
+      "force": 236,
+      "side_timer": 16,
+      "facing": 1,
+      "moving": 2,
+      "collision": 253
+    },
+    {
+      "frame": 6921,
+      "x": 796.8125,
+      "y": 66,
+      "camera": 680,
+      "gap": 116,
+      "speed": 0,
+      "force": 236,
+      "side_timer": 16,
+      "facing": 1,
+      "moving": 2,
+      "collision": 254
+    },
+    {
+      "frame": 6922,
+      "x": 795.8125,
+      "y": 70,
+      "camera": 680,
+      "gap": 115,
+      "speed": 0,
+      "force": 236,
+      "side_timer": 16,
+      "facing": 1,
+      "moving": 2,
+      "collision": 254
+    },
+    {
+      "frame": 6937,
+      "x": 802.25,
+      "y": 112,
+      "camera": 680,
+      "gap": 122,
+      "speed": 13,
+      "force": 108,
+      "side_timer": 1,
+      "facing": 1,
+      "moving": 1,
+      "collision": 255
+    },
+    {
+      "frame": 6982,
+      "x": 865.1875,
+      "y": 176,
+      "camera": 743,
+      "gap": 122,
+      "speed": 24,
+      "force": 236,
+      "side_timer": 0,
+      "facing": 1,
+      "moving": 1,
+      "collision": 255
+    }
+  ],
+  "west-6921": {
+    "parent": "coast-00.fm2",
+    "pads": [
+      0,
+      128,
+      129,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "probe": {
+      "frame": 6921,
+      "prior_x": 797.875,
+      "x_before_probe": 798.0,
+      "x": 798.0,
+      "facing": 1,
+      "moving": 1,
+      "raw_before_probe": 2,
+      "raw_after": 2,
+      "force": 156,
+      "timer": 15,
+      "camera": 680,
+      "probe": "left",
+      "east_step": false
+    },
+    "movie_sha256": "3e64349d67de833c7e9ed84e8a2334cad98c3a356d08f4bb3f53c30c2b47adbf",
+    "pin": {
+      "trace_sha256": "b69de940cd0c7437cd32d9719a26f1653ba76887c3b0ddfa728635dd62f84644",
+      "state_updates": 25,
+      "points": [
+        {
+          "frame": 6914,
+          "x": 791.9375,
+          "y": 54,
+          "camera": 680,
+          "gap": 111,
+          "speed": 0,
+          "force": 224,
+          "side_timer": 16,
+          "facing": 1,
+          "moving": 1,
+          "collision": 254
+        },
+        {
+          "frame": 6920,
+          "x": 797.875,
+          "y": 63,
+          "camera": 680,
+          "gap": 117,
+          "speed": 0,
+          "force": 252,
+          "side_timer": 16,
+          "facing": 1,
+          "moving": 2,
+          "collision": 253
+        },
+        {
+          "frame": 6921,
+          "x": 798.0,
+          "y": 66,
+          "camera": 680,
+          "gap": 118,
+          "speed": 2,
+          "force": 156,
+          "side_timer": 15,
+          "facing": 1,
+          "moving": 1,
+          "collision": 253
+        },
+        {
+          "frame": 6922,
+          "x": 798.125,
+          "y": 70,
+          "camera": 680,
+          "gap": 118,
+          "speed": 2,
+          "force": 156,
+          "side_timer": 14,
+          "facing": 1,
+          "moving": 1,
+          "collision": 253
+        },
+        {
+          "frame": 6933,
+          "x": 802.9375,
+          "y": 112,
+          "camera": 680,
+          "gap": 122,
+          "speed": 11,
+          "force": 140,
+          "side_timer": 3,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        {
+          "frame": 6935,
+          "x": 804.5,
+          "y": 112,
+          "camera": 680,
+          "gap": 124,
+          "speed": 13,
+          "force": 84,
+          "side_timer": 1,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        {
+          "frame": 6982,
+          "x": 853.5,
+          "y": 176,
+          "camera": 727,
+          "gap": 126,
+          "speed": 8,
+          "force": 4,
+          "side_timer": 3,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        }
+      ]
+    }
+  },
+  "west-6922": {
+    "parent": "coast-00.fm2",
+    "pads": [
+      0,
+      128,
+      129,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "probe": {
+      "frame": 6922,
+      "prior_x": 798.0,
+      "x_before_probe": 798.1875,
+      "x": 798.1875,
+      "facing": 1,
+      "moving": 1,
+      "raw_before_probe": 3,
+      "raw_after": 3,
+      "force": 108,
+      "timer": 14,
+      "camera": 680,
+      "probe": "left",
+      "east_step": false
+    },
+    "movie_sha256": "8b2b0c7d12f4fdc49cb3065346ffff38ff388646d0a4f4ab6261b0bfe73bfd08",
+    "pin": {
+      "trace_sha256": "0604f5504275bfd50fb8cd00320ddbffa9e0cbb04abfe4cb4c4f4bff68bc0f5e",
+      "state_updates": 26,
+      "points": [
+        {
+          "frame": 6914,
+          "x": 791.9375,
+          "y": 54,
+          "camera": 680,
+          "gap": 111,
+          "speed": 0,
+          "force": 224,
+          "side_timer": 16,
+          "facing": 1,
+          "moving": 1,
+          "collision": 254
+        },
+        {
+          "frame": 6920,
+          "x": 797.875,
+          "y": 63,
+          "camera": 680,
+          "gap": 117,
+          "speed": 0,
+          "force": 252,
+          "side_timer": 16,
+          "facing": 1,
+          "moving": 2,
+          "collision": 253
+        },
+        {
+          "frame": 6921,
+          "x": 798.0,
+          "y": 66,
+          "camera": 680,
+          "gap": 118,
+          "speed": 2,
+          "force": 156,
+          "side_timer": 15,
+          "facing": 1,
+          "moving": 1,
+          "collision": 253
+        },
+        {
+          "frame": 6922,
+          "x": 798.1875,
+          "y": 70,
+          "camera": 680,
+          "gap": 118,
+          "speed": 3,
+          "force": 108,
+          "side_timer": 14,
+          "facing": 1,
+          "moving": 1,
+          "collision": 253
+        },
+        {
+          "frame": 6933,
+          "x": 803.5625,
+          "y": 112,
+          "camera": 680,
+          "gap": 123,
+          "speed": 12,
+          "force": 92,
+          "side_timer": 3,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        {
+          "frame": 6935,
+          "x": 805.25,
+          "y": 112,
+          "camera": 680,
+          "gap": 125,
+          "speed": 14,
+          "force": 36,
+          "side_timer": 1,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        {
+          "frame": 6982,
+          "x": 853.25,
+          "y": 176,
+          "camera": 727,
+          "gap": 126,
+          "speed": 7,
+          "force": 60,
+          "side_timer": 4,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        }
+      ]
+    }
+  },
+  "recovery": {
+    "receipt": {
+      "batch": "recovery",
+      "trials": 16,
+      "advances": 8444,
+      "trace_sha256": "9ebf16e3293cdea02a5789cbe4b457c487b2c426fbd866278a5376a9c8be79a9"
+    },
+    "control_matches": 28,
+    "best": "west-6922-turn-6934-6946",
+    "selected": {
+      "held": {
+        "frame": 6935,
+        "x": 805.25,
+        "y": 112,
+        "camera": 680,
+        "gap": 125,
+        "speed": 14,
+        "force": 204,
+        "side_timer": 1,
+        "facing": 3,
+        "moving": 1,
+        "collision": 255
+      },
+      "lower_support": {
+        "frame": 6933,
+        "x": 803.5625,
+        "y": 112,
+        "camera": 680,
+        "gap": 123,
+        "speed": 12,
+        "force": 92,
+        "side_timer": 3,
+        "facing": 1,
+        "moving": 1,
+        "collision": 255
+      },
+      "bridge": {
+        "frame": 6982,
+        "x": 904.1875,
+        "y": 112,
+        "camera": 779,
+        "gap": 125,
+        "speed": 40,
+        "force": 4,
+        "side_timer": 0,
+        "facing": 1,
+        "moving": 1,
+        "collision": 255
+      },
+      "live": true
+    },
+    "outcomes": {
+      "west-6921-plain-6944": {
+        "held": {
+          "frame": 6935,
+          "x": 804.5,
+          "y": 112,
+          "camera": 680,
+          "gap": 124,
+          "speed": 13,
+          "force": 84,
+          "side_timer": 1,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "lower_support": {
+          "frame": 6933,
+          "x": 802.9375,
+          "y": 112,
+          "camera": 680,
+          "gap": 122,
+          "speed": 11,
+          "force": 140,
+          "side_timer": 3,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "bridge": {
+          "frame": 6982,
+          "x": 853.5,
+          "y": 176,
+          "camera": 727,
+          "gap": 126,
+          "speed": 8,
+          "force": 4,
+          "side_timer": 3,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "live": true
+      },
+      "west-6921-plain-6946": {
+        "held": {
+          "frame": 6935,
+          "x": 804.5,
+          "y": 112,
+          "camera": 680,
+          "gap": 124,
+          "speed": 13,
+          "force": 84,
+          "side_timer": 1,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "lower_support": {
+          "frame": 6933,
+          "x": 802.9375,
+          "y": 112,
+          "camera": 680,
+          "gap": 122,
+          "speed": 11,
+          "force": 140,
+          "side_timer": 3,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "bridge": {
+          "frame": 6982,
+          "x": 850.9375,
+          "y": 167,
+          "camera": 728,
+          "gap": 122,
+          "speed": 4,
+          "force": 108,
+          "side_timer": 8,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "live": true
+      },
+      "west-6921-delay-6944": {
+        "held": {
+          "frame": 6935,
+          "x": 803.8125,
+          "y": 112,
+          "camera": 680,
+          "gap": 123,
+          "speed": 12,
+          "force": 132,
+          "side_timer": 1,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "lower_support": {
+          "frame": 6933,
+          "x": 802.375,
+          "y": 112,
+          "camera": 680,
+          "gap": 122,
+          "speed": 10,
+          "force": 188,
+          "side_timer": 3,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "bridge": {
+          "frame": 6982,
+          "x": 852.875,
+          "y": 176,
+          "camera": 728,
+          "gap": 124,
+          "speed": 7,
+          "force": 52,
+          "side_timer": 4,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "live": true
+      },
+      "west-6921-delay-6946": {
+        "held": {
+          "frame": 6935,
+          "x": 803.8125,
+          "y": 112,
+          "camera": 680,
+          "gap": 123,
+          "speed": 12,
+          "force": 132,
+          "side_timer": 1,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "lower_support": {
+          "frame": 6933,
+          "x": 802.375,
+          "y": 112,
+          "camera": 680,
+          "gap": 122,
+          "speed": 10,
+          "force": 188,
+          "side_timer": 3,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "bridge": {
+          "frame": 6982,
+          "x": 851.5625,
+          "y": 167,
+          "camera": 730,
+          "gap": 121,
+          "speed": 5,
+          "force": 156,
+          "side_timer": 7,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "live": true
+      },
+      "west-6921-turn-6933-6944": {
+        "held": {
+          "frame": 6935,
+          "x": 804.5,
+          "y": 112,
+          "camera": 680,
+          "gap": 124,
+          "speed": 13,
+          "force": 252,
+          "side_timer": 1,
+          "facing": 3,
+          "moving": 1,
+          "collision": 255
+        },
+        "lower_support": {
+          "frame": 6933,
+          "x": 802.9375,
+          "y": 112,
+          "camera": 680,
+          "gap": 122,
+          "speed": 11,
+          "force": 140,
+          "side_timer": 3,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "bridge": {
+          "frame": 6982,
+          "x": 853.0625,
+          "y": 176,
+          "camera": 728,
+          "gap": 125,
+          "speed": 6,
+          "force": 180,
+          "side_timer": 4,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "live": true
+      },
+      "west-6921-turn-6933-6946": {
+        "held": {
+          "frame": 6935,
+          "x": 804.5,
+          "y": 112,
+          "camera": 680,
+          "gap": 124,
+          "speed": 13,
+          "force": 252,
+          "side_timer": 1,
+          "facing": 3,
+          "moving": 1,
+          "collision": 255
+        },
+        "lower_support": {
+          "frame": 6933,
+          "x": 802.9375,
+          "y": 112,
+          "camera": 680,
+          "gap": 122,
+          "speed": 11,
+          "force": 140,
+          "side_timer": 3,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "bridge": {
+          "frame": 6982,
+          "x": 877.75,
+          "y": 112,
+          "camera": 753,
+          "gap": 124,
+          "speed": 36,
+          "force": 88,
+          "side_timer": 0,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "live": true
+      },
+      "west-6921-turn-6934-6944": {
+        "held": {
+          "frame": 6935,
+          "x": 804.5,
+          "y": 112,
+          "camera": 680,
+          "gap": 124,
+          "speed": 13,
+          "force": 252,
+          "side_timer": 1,
+          "facing": 3,
+          "moving": 1,
+          "collision": 255
+        },
+        "lower_support": {
+          "frame": 6933,
+          "x": 802.9375,
+          "y": 112,
+          "camera": 680,
+          "gap": 122,
+          "speed": 11,
+          "force": 140,
+          "side_timer": 3,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "bridge": {
+          "frame": 6982,
+          "x": 852.5625,
+          "y": 176,
+          "camera": 729,
+          "gap": 123,
+          "speed": 6,
+          "force": 216,
+          "side_timer": 5,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "live": true
+      },
+      "west-6921-turn-6934-6946": {
+        "held": {
+          "frame": 6935,
+          "x": 804.5,
+          "y": 112,
+          "camera": 680,
+          "gap": 124,
+          "speed": 13,
+          "force": 252,
+          "side_timer": 1,
+          "facing": 3,
+          "moving": 1,
+          "collision": 255
+        },
+        "lower_support": {
+          "frame": 6933,
+          "x": 802.9375,
+          "y": 112,
+          "camera": 680,
+          "gap": 122,
+          "speed": 11,
+          "force": 140,
+          "side_timer": 3,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "bridge": {
+          "frame": 6982,
+          "x": 902.125,
+          "y": 112,
+          "camera": 778,
+          "gap": 124,
+          "speed": 40,
+          "force": 52,
+          "side_timer": 0,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "live": true
+      },
+      "west-6922-plain-6944": {
+        "held": {
+          "frame": 6935,
+          "x": 805.25,
+          "y": 112,
+          "camera": 680,
+          "gap": 125,
+          "speed": 14,
+          "force": 36,
+          "side_timer": 1,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "lower_support": {
+          "frame": 6933,
+          "x": 803.5625,
+          "y": 112,
+          "camera": 680,
+          "gap": 123,
+          "speed": 12,
+          "force": 92,
+          "side_timer": 3,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "bridge": {
+          "frame": 6982,
+          "x": 853.25,
+          "y": 176,
+          "camera": 727,
+          "gap": 126,
+          "speed": 7,
+          "force": 60,
+          "side_timer": 4,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "live": true
+      },
+      "west-6922-plain-6946": {
+        "held": {
+          "frame": 6935,
+          "x": 805.25,
+          "y": 112,
+          "camera": 680,
+          "gap": 125,
+          "speed": 14,
+          "force": 36,
+          "side_timer": 1,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "lower_support": {
+          "frame": 6933,
+          "x": 803.5625,
+          "y": 112,
+          "camera": 680,
+          "gap": 123,
+          "speed": 12,
+          "force": 92,
+          "side_timer": 3,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "bridge": {
+          "frame": 6982,
+          "x": 877.1875,
+          "y": 112,
+          "camera": 752,
+          "gap": 125,
+          "speed": 35,
+          "force": 224,
+          "side_timer": 0,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "live": true
+      },
+      "west-6922-delay-6944": {
+        "held": {
+          "frame": 6935,
+          "x": 804.5625,
+          "y": 112,
+          "camera": 680,
+          "gap": 124,
+          "speed": 13,
+          "force": 84,
+          "side_timer": 1,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "lower_support": {
+          "frame": 6933,
+          "x": 803.0,
+          "y": 112,
+          "camera": 680,
+          "gap": 123,
+          "speed": 11,
+          "force": 140,
+          "side_timer": 3,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "bridge": {
+          "frame": 6982,
+          "x": 853.5625,
+          "y": 176,
+          "camera": 727,
+          "gap": 126,
+          "speed": 8,
+          "force": 4,
+          "side_timer": 3,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "live": true
+      },
+      "west-6922-delay-6946": {
+        "held": {
+          "frame": 6935,
+          "x": 804.5625,
+          "y": 112,
+          "camera": 680,
+          "gap": 124,
+          "speed": 13,
+          "force": 84,
+          "side_timer": 1,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "lower_support": {
+          "frame": 6933,
+          "x": 803.0,
+          "y": 112,
+          "camera": 680,
+          "gap": 123,
+          "speed": 11,
+          "force": 140,
+          "side_timer": 3,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "bridge": {
+          "frame": 6982,
+          "x": 851.4375,
+          "y": 167,
+          "camera": 729,
+          "gap": 122,
+          "speed": 5,
+          "force": 108,
+          "side_timer": 6,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "live": true
+      },
+      "west-6922-turn-6933-6944": {
+        "held": {
+          "frame": 6935,
+          "x": 805.25,
+          "y": 112,
+          "camera": 680,
+          "gap": 125,
+          "speed": 14,
+          "force": 204,
+          "side_timer": 1,
+          "facing": 3,
+          "moving": 1,
+          "collision": 255
+        },
+        "lower_support": {
+          "frame": 6933,
+          "x": 803.5625,
+          "y": 112,
+          "camera": 680,
+          "gap": 123,
+          "speed": 12,
+          "force": 92,
+          "side_timer": 3,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "bridge": {
+          "frame": 6982,
+          "x": 853.375,
+          "y": 176,
+          "camera": 727,
+          "gap": 126,
+          "speed": 7,
+          "force": 132,
+          "side_timer": 3,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "live": true
+      },
+      "west-6922-turn-6933-6946": {
+        "held": {
+          "frame": 6935,
+          "x": 805.25,
+          "y": 112,
+          "camera": 680,
+          "gap": 125,
+          "speed": 14,
+          "force": 204,
+          "side_timer": 1,
+          "facing": 3,
+          "moving": 1,
+          "collision": 255
+        },
+        "lower_support": {
+          "frame": 6933,
+          "x": 803.5625,
+          "y": 112,
+          "camera": 680,
+          "gap": 123,
+          "speed": 12,
+          "force": 92,
+          "side_timer": 3,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "bridge": {
+          "frame": 6982,
+          "x": 903.125,
+          "y": 112,
+          "camera": 778,
+          "gap": 125,
+          "speed": 40,
+          "force": 72,
+          "side_timer": 0,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "live": true
+      },
+      "west-6922-turn-6934-6944": {
+        "held": {
+          "frame": 6935,
+          "x": 805.25,
+          "y": 112,
+          "camera": 680,
+          "gap": 125,
+          "speed": 14,
+          "force": 204,
+          "side_timer": 1,
+          "facing": 3,
+          "moving": 1,
+          "collision": 255
+        },
+        "lower_support": {
+          "frame": 6933,
+          "x": 803.5625,
+          "y": 112,
+          "camera": 680,
+          "gap": 123,
+          "speed": 12,
+          "force": 92,
+          "side_timer": 3,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "bridge": {
+          "frame": 6982,
+          "x": 851.5625,
+          "y": 176,
+          "camera": 727,
+          "gap": 124,
+          "speed": 5,
+          "force": 168,
+          "side_timer": 6,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "live": true
+      },
+      "west-6922-turn-6934-6946": {
+        "held": {
+          "frame": 6935,
+          "x": 805.25,
+          "y": 112,
+          "camera": 680,
+          "gap": 125,
+          "speed": 14,
+          "force": 204,
+          "side_timer": 1,
+          "facing": 3,
+          "moving": 1,
+          "collision": 255
+        },
+        "lower_support": {
+          "frame": 6933,
+          "x": 803.5625,
+          "y": 112,
+          "camera": 680,
+          "gap": 123,
+          "speed": 12,
+          "force": 92,
+          "side_timer": 3,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "bridge": {
+          "frame": 6982,
+          "x": 904.1875,
+          "y": 112,
+          "camera": 779,
+          "gap": 125,
+          "speed": 40,
+          "force": 4,
+          "side_timer": 0,
+          "facing": 1,
+          "moving": 1,
+          "collision": 255
+        },
+        "live": true
+      }
+    },
+    "trace_sha256": "17e97f7c50c143badabcdf39c60e0cdc281be32e03a6704a838a2ca41589ab9c",
+    "matched_restart": {
+      "held": {
+        "frame": 6937,
+        "x": 799.5625,
+        "y": 112,
+        "camera": 680,
+        "gap": 119,
+        "speed": 1,
+        "force": 160,
+        "side_timer": 1,
+        "facing": 3,
+        "moving": 1,
+        "collision": 255
+      },
+      "lower_support": {
+        "frame": 6933,
+        "x": 799.375,
+        "y": 112,
+        "camera": 680,
+        "gap": 119,
+        "speed": 9,
+        "force": 220,
+        "side_timer": 5,
+        "facing": 1,
+        "moving": 1,
+        "collision": 255
+      },
+      "bridge": {
+        "frame": 6982,
+        "x": 852.3125,
+        "y": 140,
+        "camera": 733,
+        "gap": 119,
+        "speed": 36,
+        "force": 92,
+        "side_timer": 0,
+        "facing": 1,
+        "moving": 1,
+        "collision": 255
+      },
+      "live": true
+    },
+    "matched_receipt": {
+      "batch": "matched-restart",
+      "trials": 1,
+      "advances": 7154,
+      "trace_sha256": "cabb4bede402b02dfb4a8898a8813c58eea51db967ac4e23c8b5296554534e04"
+    },
+    "movie_sha256": "40396ac7f75ff979f724879083aa8066719f1534dd5caee99b8de2cb4b22993e",
+    "matching_samples": 28
+  }
+}
