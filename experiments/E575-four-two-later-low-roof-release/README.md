@@ -36,3 +36,36 @@ same clear side of the roof before the turn ends.
    begin playable 8-1 by 7912 and pass the calibrated full
    timing. Preserve both ports, opposing directions and
    commands. Keep bulk work in ignored E575.
+
+## Results
+
+Both 7627 roots have raw +18, force 48 and facing 3.
+The usual root is at X953.625 and the west root is at
+X953.5625. The comparison finishes all four cohorts in
+**11,482 ordered moves**. Only the west root on the 7632
+release reaches its target. Eight states tie X935.875 on
+7661, with force 16 through 240 in steps of 32. The stored
+force varies during the capped fall. The set includes the
+original-start E573 control, which enters the Y55 update
+at raw −5 and first reaches raw −24 on 7654.
+
+| 7627 root | Release | Support date | Target X | Supports at target |
+| --- | ---: | ---: | ---: | ---: |
+| Usual X | 7632 | 7661 | 935.875 | 0 |
+| Usual X | 7633 | 7662 | 933.3125 | 0 |
+| West X | 7632 | 7661 | 935.875 | 8 |
+| West X | 7633 | 7662 | 933.3125 | 0 |
+
+The strongest favorable 7710 position stays X816.875,
+2.1875 pixels east of E574's corresponding projection.
+No new movie qualifies for replay or another return trial.
+The result covers the two measured roots and the specified
+ordinary run-offs.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+set -o pipefail
+experiment=experiments/E575-four-two-later-low-roof-release
+python3 -B "$experiment/low_release.py" | diff -u "$experiment/evidence.json" -
+```

@@ -1,0 +1,1010 @@
+{
+  "control": {
+    "e311_trace": "a3a4e19b8283b40b31cd1c37924ce74de6762621f87ddf471ede68fa8b267afb",
+    "e559_trace": "7f5098a42022da2a9970e12c02152967ebcafcfb3f0f93f65fb9916b87f0d493",
+    "early_e559_trace": "8966388564054dcebb3987be7a582d34bbf8d6274430f8b6bd603def71e84569",
+    "first_lift": {
+      "frame": 6992,
+      "x": 936.0,
+      "y": 114,
+      "camera": 804,
+      "separation": 132,
+      "speed": 40,
+      "y_speed": 0,
+      "force": 36,
+      "facing": 1,
+      "moving": 1,
+      "state": 0,
+      "engine": 8,
+      "timer": 0,
+      "collision": 255,
+      "scroll": 3,
+      "destination": [
+        47,
+        0
+      ],
+      "slots": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "ids": [
+        13,
+        0,
+        6,
+        39,
+        0,
+        0
+      ],
+      "x16": 14976,
+      "actors": [
+        [
+          13,
+          1160,
+          159
+        ],
+        [
+          6,
+          731,
+          120
+        ],
+        [
+          39,
+          940,
+          146
+        ]
+      ],
+      "vine": false
+    },
+    "first_vine": {
+      "frame": 7025,
+      "x": 1018.5,
+      "y": 76,
+      "camera": 886,
+      "separation": 132,
+      "speed": 40,
+      "y_speed": 0,
+      "force": 136,
+      "facing": 1,
+      "moving": 1,
+      "state": 1,
+      "engine": 8,
+      "timer": 0,
+      "collision": 255,
+      "scroll": 2,
+      "destination": [
+        47,
+        0
+      ],
+      "slots": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "ids": [
+        13,
+        47,
+        0,
+        39,
+        0,
+        47
+      ],
+      "x16": 16296,
+      "actors": [
+        [
+          13,
+          1160,
+          143
+        ],
+        [
+          47,
+          13,
+          0
+        ],
+        [
+          39,
+          940,
+          177
+        ],
+        [
+          47,
+          1024,
+          79
+        ]
+      ],
+      "vine": true
+    },
+    "shore": {
+      "frame": 7054,
+      "x": 1091.0,
+      "y": 176,
+      "camera": 959,
+      "separation": 132,
+      "speed": 40,
+      "y_speed": 0,
+      "force": 92,
+      "facing": 1,
+      "moving": 1,
+      "state": 0,
+      "engine": 8,
+      "timer": 0,
+      "collision": 255,
+      "scroll": 3,
+      "destination": [
+        47,
+        0
+      ],
+      "slots": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "ids": [
+        13,
+        47,
+        13,
+        39,
+        0,
+        47
+      ],
+      "x16": 17456,
+      "actors": [
+        [
+          13,
+          1160,
+          136
+        ],
+        [
+          47,
+          13,
+          0
+        ],
+        [
+          13,
+          1256,
+          83
+        ],
+        [
+          39,
+          940,
+          204
+        ],
+        [
+          0,
+          1226,
+          184
+        ],
+        [
+          47,
+          1024,
+          64
+        ]
+      ],
+      "vine": true
+    }
+  },
+  "lift": {
+    "receipt": {
+      "batch": "lift-jumps",
+      "trials": 77,
+      "advances": 13481,
+      "trace_sha256": "7326a9bbf1aadc37607aa4a4229ff457765456919997ca3277b2355c1d332912"
+    },
+    "vine_contacts": 12,
+    "paced_plant_free_candidates": 2,
+    "earliest_cap_vine": 7024,
+    "by_contact": {
+      "7024": 12
+    },
+    "leading": {
+      "j7009-a10": {
+        "vine": 7024,
+        "shore": 7052,
+        "plant": null,
+        "cap_shore": true
+      },
+      "j7010-a10": {
+        "vine": 7024,
+        "shore": 7053,
+        "plant": null,
+        "cap_shore": true
+      }
+    }
+  },
+  "follow": {
+    "receipt": {
+      "batch": "source",
+      "trials": 5,
+      "advances": 8067,
+      "trace_sha256": "1af10216a6da59ec5a386453bcb17b67fdd9f2c97b05a5fd6b326c89fb5dea17"
+    },
+    "coast_first": 7010,
+    "cases": {
+      "j7009-a10": {
+        "first_vine": 7024,
+        "shore": 7052,
+        "source": {
+          "frame": 7151,
+          "x": 1333.4375,
+          "y": 128,
+          "camera": 1201,
+          "separation": 132,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 20,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "ids": [
+            0,
+            2,
+            13,
+            13,
+            0,
+            0
+          ],
+          "x16": 21335,
+          "actors": [
+            [
+              2,
+              1294,
+              184
+            ],
+            [
+              13,
+              1256,
+              78
+            ],
+            [
+              13,
+              1432,
+              136
+            ],
+            [
+              0,
+              1189,
+              184
+            ]
+          ],
+          "vine": false
+        },
+        "matching_actors_on_7155": true
+      },
+      "j7010-a10": {
+        "first_vine": 7024,
+        "shore": 7053,
+        "source": {
+          "frame": 7151,
+          "x": 1333.4375,
+          "y": 128,
+          "camera": 1201,
+          "separation": 132,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 20,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "ids": [
+            0,
+            2,
+            13,
+            13,
+            0,
+            0
+          ],
+          "x16": 21335,
+          "actors": [
+            [
+              2,
+              1294,
+              184
+            ],
+            [
+              13,
+              1256,
+              78
+            ],
+            [
+              13,
+              1432,
+              136
+            ],
+            [
+              0,
+              1189,
+              184
+            ]
+          ],
+          "vine": false
+        },
+        "matching_actors_on_7155": true
+      },
+      "j7009-a10-coast1": {
+        "first_vine": 7024,
+        "shore": 7052,
+        "source": {
+          "frame": 7151,
+          "x": 1333.4375,
+          "y": 128,
+          "camera": 1201,
+          "separation": 132,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 48,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "ids": [
+            0,
+            2,
+            13,
+            13,
+            0,
+            0
+          ],
+          "x16": 21335,
+          "actors": [
+            [
+              2,
+              1294,
+              184
+            ],
+            [
+              13,
+              1256,
+              78
+            ],
+            [
+              13,
+              1432,
+              136
+            ],
+            [
+              0,
+              1189,
+              184
+            ]
+          ],
+          "vine": false
+        },
+        "matching_actors_on_7155": true
+      },
+      "j7009-a10-coast2": {
+        "first_vine": 7024,
+        "shore": 7052,
+        "source": {
+          "frame": 7151,
+          "x": 1333.4375,
+          "y": 128,
+          "camera": 1201,
+          "separation": 132,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 76,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "ids": [
+            0,
+            2,
+            13,
+            13,
+            0,
+            0
+          ],
+          "x16": 21335,
+          "actors": [
+            [
+              2,
+              1294,
+              184
+            ],
+            [
+              13,
+              1256,
+              78
+            ],
+            [
+              13,
+              1432,
+              136
+            ],
+            [
+              0,
+              1189,
+              184
+            ]
+          ],
+          "vine": false
+        },
+        "matching_actors_on_7155": true
+      },
+      "j7009-a10-coast3": {
+        "first_vine": 7024,
+        "shore": 7052,
+        "source": {
+          "frame": 7151,
+          "x": 1333.4375,
+          "y": 128,
+          "camera": 1201,
+          "separation": 132,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 104,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "ids": [
+            0,
+            2,
+            13,
+            13,
+            0,
+            0
+          ],
+          "x16": 21335,
+          "actors": [
+            [
+              2,
+              1294,
+              184
+            ],
+            [
+              13,
+              1256,
+              78
+            ],
+            [
+              13,
+              1432,
+              136
+            ],
+            [
+              0,
+              1189,
+              184
+            ]
+          ],
+          "vine": false
+        },
+        "matching_actors_on_7155": true
+      }
+    }
+  },
+  "exact": {
+    "reference": [
+      -7161,
+      -7160,
+      21554,
+      -17,
+      21569,
+      -15,
+      21583,
+      -14
+    ],
+    "checks": 58446,
+    "distinct_floors": 4,
+    "outcomes": {
+      "j7009-a10": {
+        "7161": {
+          "date": 7161,
+          "first_mouth": 7160,
+          "x7159": 1347.125,
+          "raw7159": 17,
+          "x7160": 1348.0625,
+          "raw7160": 15,
+          "latch_x": 1348.9375,
+          "latch_raw": 14,
+          "latch_force": 76,
+          "inputs": [
+            "........",
+            ".L......",
+            "R.....B.",
+            "RL......",
+            "........",
+            "........",
+            "........",
+            "........",
+            "........",
+            "..D....."
+          ]
+        }
+      },
+      "j7009-a10-coast1": {
+        "7161": {
+          "date": 7161,
+          "first_mouth": 7160,
+          "x7159": 1347.125,
+          "raw7159": 17,
+          "x7160": 1348.0625,
+          "raw7160": 15,
+          "latch_x": 1348.9375,
+          "latch_raw": 14,
+          "latch_force": 84,
+          "inputs": [
+            "R.....B.",
+            "........",
+            ".L......",
+            "RL......",
+            "........",
+            "........",
+            "........",
+            "........",
+            "........",
+            "..D....."
+          ]
+        }
+      },
+      "j7009-a10-coast2": {
+        "7161": {
+          "date": 7161,
+          "first_mouth": 7160,
+          "x7159": 1347.0625,
+          "raw7159": 17,
+          "x7160": 1348.0625,
+          "raw7160": 16,
+          "latch_x": 1348.9375,
+          "latch_raw": 14,
+          "latch_force": 180,
+          "inputs": [
+            ".L......",
+            "........",
+            "R.....B.",
+            "RL......",
+            "........",
+            "........",
+            "........",
+            "........",
+            "........",
+            "..D....."
+          ]
+        }
+      },
+      "j7009-a10-coast3": {
+        "7161": {
+          "date": 7161,
+          "first_mouth": 7160,
+          "x7159": 1347.0625,
+          "raw7159": 18,
+          "x7160": 1348.0625,
+          "raw7160": 16,
+          "latch_x": 1348.9375,
+          "latch_raw": 14,
+          "latch_force": 216,
+          "inputs": [
+            "........",
+            "........",
+            ".L......",
+            "RL......",
+            "........",
+            "........",
+            "........",
+            "........",
+            "........",
+            "..D....."
+          ]
+        }
+      }
+    }
+  },
+  "pinned": {
+    "case": "j7009-a10-coast1",
+    "movie": "candidates/earlier-lift-source.fm2",
+    "trace_match": 149,
+    "vine": {
+      "frame": 7024,
+      "x": 1016.0,
+      "y": 73,
+      "camera": 884,
+      "separation": 132,
+      "speed": 40,
+      "y_speed": 0,
+      "force": 192,
+      "facing": 1,
+      "moving": 1,
+      "state": 1,
+      "engine": 8,
+      "timer": 0,
+      "collision": 255,
+      "scroll": 3,
+      "destination": [
+        47,
+        0
+      ],
+      "slots": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "ids": [
+        13,
+        47,
+        0,
+        39,
+        0,
+        47
+      ],
+      "x16": 16256,
+      "actors": [
+        [
+          13,
+          1160,
+          143
+        ],
+        [
+          47,
+          13,
+          0
+        ],
+        [
+          39,
+          940,
+          176
+        ],
+        [
+          47,
+          1024,
+          80
+        ]
+      ],
+      "vine": true
+    },
+    "first_shore": {
+      "frame": 7052,
+      "x": 1086.0,
+      "y": 176,
+      "camera": 954,
+      "separation": 132,
+      "speed": 40,
+      "y_speed": 0,
+      "force": 176,
+      "facing": 1,
+      "moving": 1,
+      "state": 0,
+      "engine": 8,
+      "timer": 0,
+      "collision": 255,
+      "scroll": 3,
+      "destination": [
+        47,
+        0
+      ],
+      "slots": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "ids": [
+        13,
+        47,
+        13,
+        39,
+        0,
+        47
+      ],
+      "x16": 17376,
+      "actors": [
+        [
+          13,
+          1160,
+          136
+        ],
+        [
+          47,
+          13,
+          0
+        ],
+        [
+          13,
+          1256,
+          84
+        ],
+        [
+          39,
+          940,
+          202
+        ],
+        [
+          0,
+          1227,
+          184
+        ],
+        [
+          47,
+          1024,
+          66
+        ]
+      ],
+      "vine": true
+    },
+    "matched_room": 7236,
+    "source": {
+      "frame": 7161,
+      "x": 1348.9375,
+      "y": 128,
+      "camera": 1216,
+      "separation": 132,
+      "speed": 14,
+      "y_speed": 0,
+      "force": 84,
+      "facing": 3,
+      "moving": 1,
+      "state": 0,
+      "engine": 3,
+      "timer": 0,
+      "collision": 255,
+      "scroll": 0,
+      "destination": [
+        47,
+        0
+      ],
+      "slots": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "ids": [
+        0,
+        2,
+        13,
+        13,
+        0,
+        0
+      ],
+      "x16": 21583,
+      "actors": [
+        [
+          2,
+          1289,
+          184
+        ],
+        [
+          13,
+          1256,
+          83
+        ],
+        [
+          13,
+          1432,
+          136
+        ],
+        [
+          0,
+          1194,
+          184
+        ]
+      ],
+      "vine": false
+    },
+    "archive": "fceux-earlier-lift-source-offscreen",
+    "movie_sha256": "cf42e4746d19d881aa88afdc049987e282fddc640389f101c087750262081b32",
+    "trace_sha256": "01e5b5763700a8c3403854c02451f08ef091a911917034b57cbccb372f1a294b",
+    "early_down": {
+      "latch": {
+        "frame": 7160,
+        "x": 1348.0625,
+        "y": 128,
+        "camera": 1216,
+        "separation": 132,
+        "speed": 15,
+        "y_speed": 0,
+        "force": 244,
+        "facing": 3,
+        "moving": 1,
+        "state": 0,
+        "engine": 3,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 1,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          2,
+          13,
+          13,
+          0,
+          0
+        ],
+        "x16": 21569,
+        "actors": [
+          [
+            2,
+            1289,
+            184
+          ],
+          [
+            13,
+            1256,
+            83
+          ],
+          [
+            13,
+            1432,
+            136
+          ],
+          [
+            0,
+            1194,
+            184
+          ]
+        ],
+        "vine": false
+      },
+      "first_wrong_destination": 7162,
+      "wrong": {
+        "frame": 7162,
+        "x": 1348.0625,
+        "y": 130,
+        "camera": 1218,
+        "separation": 130,
+        "speed": 15,
+        "y_speed": 0,
+        "force": 244,
+        "facing": 3,
+        "moving": 1,
+        "state": 0,
+        "engine": 3,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 1,
+        "destination": [
+          66,
+          8
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          2,
+          13,
+          13,
+          0,
+          0
+        ],
+        "x16": 21569,
+        "actors": [
+          [
+            2,
+            1288,
+            184
+          ],
+          [
+            13,
+            1256,
+            84
+          ],
+          [
+            13,
+            1432,
+            136
+          ],
+          [
+            0,
+            1195,
+            184
+          ]
+        ],
+        "vine": false
+      },
+      "archive": "fceux-earlier-lift-7160-down-offscreen",
+      "movie_sha256": "15649ff0215b7ee11a8fea1051caf1c20c3db017bb106893e28977b4878bd9a9",
+      "trace_sha256": "68ae92f8b98aaf1282c65f9bf92e5e444072f236baee4a60fae41aedbc859656"
+    }
+  }
+}
