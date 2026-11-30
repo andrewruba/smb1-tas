@@ -1,0 +1,598 @@
+{
+  "controls": {
+    "cap": {
+      "trace_sha256": "3915899d8d38a90262a1620277fa0525e080695268c7573dd55d505d8f2b59b0",
+      "movie_sha256": "a9d0a53682785fe47c2d49db3abe159aaab4ab00ddaf464372e9125b9acda507"
+    },
+    "rehop": {
+      "trace_sha256": "2dc7a1be180992463a490d254e366a151fe993e4f6364ae2a1f4ce82ad2eccb5",
+      "movie_sha256": "e3fe9194f199120f92c1e12972484817166468d48b1ce853ea75c7dbd4947662"
+    },
+    "game_source": {
+      "prg.asm": "01045d7224bf75aea8012047d2cc58505366c0e717b687fda1b1c1a84488a137",
+      "ram.asm": "c1a7eb70dc551df7a92c03daaad9f0177368a802e34823de39c0f1d3af0ca164"
+    },
+    "comparisons": {
+      "cap": {
+        "matched": 18,
+        "west": 0,
+        "east": 0
+      },
+      "rehop": {
+        "matched": 15,
+        "west": 1,
+        "east": 1
+      }
+    }
+  },
+  "archives": {
+    "duration": {
+      "native": 204,
+      "cap_at_first": 72,
+      "trace_sha256": "31e7e147fd60bae21ad48502e55f7f04bc3658f97a2c9188c930186f023b0490"
+    },
+    "rehop": {
+      "native": 56,
+      "cap_at_first": 15,
+      "trace_sha256": "118ed5eed21a05c9f6e983fae41da24148aeafba006657f05f6536ee04218956"
+    }
+  },
+  "distinct_origins": 47,
+  "initial_y_histogram": {
+    "82": 1,
+    "83": 1,
+    "85": 1,
+    "86": 1,
+    "87": 1,
+    "88": 1,
+    "89": 1,
+    "90": 1,
+    "91": 1,
+    "92": 2,
+    "93": 1,
+    "96": 2,
+    "100": 2,
+    "103": 1,
+    "104": 1,
+    "107": 1,
+    "108": 1,
+    "109": 1,
+    "110": 1,
+    "111": 1,
+    "112": 2,
+    "113": 1,
+    "115": 1,
+    "116": 1,
+    "117": 3,
+    "118": 1,
+    "120": 2,
+    "121": 1,
+    "124": 3,
+    "125": 1,
+    "129": 1,
+    "130": 1,
+    "133": 1,
+    "134": 2,
+    "138": 2,
+    "139": 1
+  },
+  "offset_x16": {
+    "0": {
+      "complete": true,
+      "advances": 1833732,
+      "layers": [
+        {
+          "frame": 7143,
+          "positions": 282,
+          "cumulative_advances": 282
+        },
+        {
+          "frame": 7144,
+          "positions": 1692,
+          "cumulative_advances": 1974
+        },
+        {
+          "frame": 7145,
+          "positions": 5402,
+          "cumulative_advances": 11891
+        },
+        {
+          "frame": 7146,
+          "positions": 12585,
+          "cumulative_advances": 50697
+        },
+        {
+          "frame": 7147,
+          "positions": 28025,
+          "cumulative_advances": 171221
+        },
+        {
+          "frame": 7148,
+          "positions": 42863,
+          "cumulative_advances": 442500
+        },
+        {
+          "frame": 7149,
+          "positions": 51686,
+          "cumulative_advances": 791555
+        },
+        {
+          "frame": 7150,
+          "positions": 52825,
+          "cumulative_advances": 1105360
+        },
+        {
+          "frame": 7151,
+          "positions": 48727,
+          "cumulative_advances": 1400831
+        },
+        {
+          "frame": 7152,
+          "positions": 36585,
+          "cumulative_advances": 1651015
+        },
+        {
+          "frame": 7153,
+          "positions": 18123,
+          "cumulative_advances": 1798720
+        },
+        {
+          "frame": 7154,
+          "positions": 4146,
+          "cumulative_advances": 1833732
+        },
+        {
+          "frame": 7155,
+          "positions": 0,
+          "cumulative_advances": 1833732
+        },
+        {
+          "frame": 7156,
+          "positions": 0,
+          "cumulative_advances": 1833732
+        },
+        {
+          "frame": 7157,
+          "positions": 0,
+          "cumulative_advances": 1833732
+        },
+        {
+          "frame": 7158,
+          "positions": 0,
+          "cumulative_advances": 1833732
+        },
+        {
+          "frame": 7159,
+          "positions": 0,
+          "cumulative_advances": 1833732
+        },
+        {
+          "frame": 7160,
+          "positions": 0,
+          "cumulative_advances": 1833732
+        }
+      ],
+      "closest_top_support": {
+        "frame": 7148,
+        "x_ticks": 21423,
+        "camera": 1216,
+        "y": 128,
+        "speed": 35,
+        "parent": "E495-cap"
+      },
+      "first_pushes": [
+        {
+          "frame": 7145,
+          "direction": -1,
+          "attempts": 1572
+        },
+        {
+          "frame": 7146,
+          "direction": -1,
+          "attempts": 5850
+        },
+        {
+          "frame": 7147,
+          "direction": -1,
+          "attempts": 3972
+        },
+        {
+          "frame": 7148,
+          "direction": -1,
+          "attempts": 665
+        }
+      ],
+      "terminal_mouth_poses": 0,
+      "first_mouth": null
+    },
+    "1": {
+      "complete": true,
+      "advances": 1814111,
+      "layers": [
+        {
+          "frame": 7143,
+          "positions": 282,
+          "cumulative_advances": 282
+        },
+        {
+          "frame": 7144,
+          "positions": 1684,
+          "cumulative_advances": 1974
+        },
+        {
+          "frame": 7145,
+          "positions": 5389,
+          "cumulative_advances": 11843
+        },
+        {
+          "frame": 7146,
+          "positions": 12545,
+          "cumulative_advances": 50689
+        },
+        {
+          "frame": 7147,
+          "positions": 28161,
+          "cumulative_advances": 171871
+        },
+        {
+          "frame": 7148,
+          "positions": 42653,
+          "cumulative_advances": 442522
+        },
+        {
+          "frame": 7149,
+          "positions": 51246,
+          "cumulative_advances": 789018
+        },
+        {
+          "frame": 7150,
+          "positions": 52209,
+          "cumulative_advances": 1098387
+        },
+        {
+          "frame": 7151,
+          "positions": 48191,
+          "cumulative_advances": 1389687
+        },
+        {
+          "frame": 7152,
+          "positions": 35901,
+          "cumulative_advances": 1636685
+        },
+        {
+          "frame": 7153,
+          "positions": 17630,
+          "cumulative_advances": 1780815
+        },
+        {
+          "frame": 7154,
+          "positions": 3936,
+          "cumulative_advances": 1814111
+        },
+        {
+          "frame": 7155,
+          "positions": 0,
+          "cumulative_advances": 1814111
+        },
+        {
+          "frame": 7156,
+          "positions": 0,
+          "cumulative_advances": 1814111
+        },
+        {
+          "frame": 7157,
+          "positions": 0,
+          "cumulative_advances": 1814111
+        },
+        {
+          "frame": 7158,
+          "positions": 0,
+          "cumulative_advances": 1814111
+        },
+        {
+          "frame": 7159,
+          "positions": 0,
+          "cumulative_advances": 1814111
+        },
+        {
+          "frame": 7160,
+          "positions": 0,
+          "cumulative_advances": 1814111
+        }
+      ],
+      "closest_top_support": {
+        "frame": 7148,
+        "x_ticks": 21423,
+        "camera": 1216,
+        "y": 128,
+        "speed": 34,
+        "parent": "E495-cap"
+      },
+      "first_pushes": [
+        {
+          "frame": 7144,
+          "direction": -1,
+          "attempts": 8
+        },
+        {
+          "frame": 7145,
+          "direction": -1,
+          "attempts": 1536
+        },
+        {
+          "frame": 7146,
+          "direction": -1,
+          "attempts": 5898
+        },
+        {
+          "frame": 7147,
+          "direction": -1,
+          "attempts": 3492
+        },
+        {
+          "frame": 7148,
+          "direction": -1,
+          "attempts": 525
+        }
+      ],
+      "terminal_mouth_poses": 0,
+      "first_mouth": null
+    },
+    "9": {
+      "complete": true,
+      "advances": 1643302,
+      "layers": [
+        {
+          "frame": 7143,
+          "positions": 282,
+          "cumulative_advances": 282
+        },
+        {
+          "frame": 7144,
+          "positions": 1596,
+          "cumulative_advances": 1974
+        },
+        {
+          "frame": 7145,
+          "positions": 5159,
+          "cumulative_advances": 11195
+        },
+        {
+          "frame": 7146,
+          "positions": 12436,
+          "cumulative_advances": 49369
+        },
+        {
+          "frame": 7147,
+          "positions": 29125,
+          "cumulative_advances": 175853
+        },
+        {
+          "frame": 7148,
+          "positions": 41228,
+          "cumulative_advances": 439777
+        },
+        {
+          "frame": 7149,
+          "positions": 47153,
+          "cumulative_advances": 757472
+        },
+        {
+          "frame": 7150,
+          "positions": 46674,
+          "cumulative_advances": 1028448
+        },
+        {
+          "frame": 7151,
+          "positions": 42577,
+          "cumulative_advances": 1283611
+        },
+        {
+          "frame": 7152,
+          "positions": 30425,
+          "cumulative_advances": 1500526
+        },
+        {
+          "frame": 7153,
+          "positions": 14356,
+          "cumulative_advances": 1619932
+        },
+        {
+          "frame": 7154,
+          "positions": 2632,
+          "cumulative_advances": 1643302
+        },
+        {
+          "frame": 7155,
+          "positions": 0,
+          "cumulative_advances": 1643302
+        },
+        {
+          "frame": 7156,
+          "positions": 0,
+          "cumulative_advances": 1643302
+        },
+        {
+          "frame": 7157,
+          "positions": 0,
+          "cumulative_advances": 1643302
+        },
+        {
+          "frame": 7158,
+          "positions": 0,
+          "cumulative_advances": 1643302
+        },
+        {
+          "frame": 7159,
+          "positions": 0,
+          "cumulative_advances": 1643302
+        },
+        {
+          "frame": 7160,
+          "positions": 0,
+          "cumulative_advances": 1643302
+        }
+      ],
+      "closest_top_support": {
+        "frame": 7147,
+        "x_ticks": 21423,
+        "camera": 1216,
+        "y": 128,
+        "speed": 40,
+        "parent": "E495-cap"
+      },
+      "first_pushes": [
+        {
+          "frame": 7144,
+          "direction": -1,
+          "attempts": 96
+        },
+        {
+          "frame": 7145,
+          "direction": -1,
+          "attempts": 1164
+        },
+        {
+          "frame": 7146,
+          "direction": -1,
+          "attempts": 4729
+        },
+        {
+          "frame": 7147,
+          "direction": -1,
+          "attempts": 1435
+        }
+      ],
+      "terminal_mouth_poses": 0,
+      "first_mouth": null
+    },
+    "17": {
+      "complete": true,
+      "advances": 1609940,
+      "layers": [
+        {
+          "frame": 7143,
+          "positions": 282,
+          "cumulative_advances": 282
+        },
+        {
+          "frame": 7144,
+          "positions": 1594,
+          "cumulative_advances": 1974
+        },
+        {
+          "frame": 7145,
+          "positions": 4852,
+          "cumulative_advances": 11311
+        },
+        {
+          "frame": 7146,
+          "positions": 12992,
+          "cumulative_advances": 50621
+        },
+        {
+          "frame": 7147,
+          "positions": 30427,
+          "cumulative_advances": 182925
+        },
+        {
+          "frame": 7148,
+          "positions": 43582,
+          "cumulative_advances": 455472
+        },
+        {
+          "frame": 7149,
+          "positions": 46785,
+          "cumulative_advances": 749020
+        },
+        {
+          "frame": 7150,
+          "positions": 47464,
+          "cumulative_advances": 1010040
+        },
+        {
+          "frame": 7151,
+          "positions": 43184,
+          "cumulative_advances": 1264414
+        },
+        {
+          "frame": 7152,
+          "positions": 29560,
+          "cumulative_advances": 1492265
+        },
+        {
+          "frame": 7153,
+          "positions": 12098,
+          "cumulative_advances": 1597039
+        },
+        {
+          "frame": 7154,
+          "positions": 1112,
+          "cumulative_advances": 1609940
+        },
+        {
+          "frame": 7155,
+          "positions": 0,
+          "cumulative_advances": 1609940
+        },
+        {
+          "frame": 7156,
+          "positions": 0,
+          "cumulative_advances": 1609940
+        },
+        {
+          "frame": 7157,
+          "positions": 0,
+          "cumulative_advances": 1609940
+        },
+        {
+          "frame": 7158,
+          "positions": 0,
+          "cumulative_advances": 1609940
+        },
+        {
+          "frame": 7159,
+          "positions": 0,
+          "cumulative_advances": 1609940
+        },
+        {
+          "frame": 7160,
+          "positions": 0,
+          "cumulative_advances": 1609940
+        }
+      ],
+      "closest_top_support": {
+        "frame": 7147,
+        "x_ticks": 21423,
+        "camera": 1216,
+        "y": 128,
+        "speed": 40,
+        "parent": "E495-cap"
+      },
+      "first_pushes": [
+        {
+          "frame": 7144,
+          "direction": -1,
+          "attempts": 105
+        },
+        {
+          "frame": 7145,
+          "direction": -1,
+          "attempts": 1688
+        },
+        {
+          "frame": 7146,
+          "direction": -1,
+          "attempts": 2478
+        },
+        {
+          "frame": 7147,
+          "direction": -1,
+          "attempts": 245
+        }
+      ],
+      "terminal_mouth_poses": 0,
+      "first_mouth": null
+    }
+  }
+}
