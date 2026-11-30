@@ -1,0 +1,63 @@
+# E345 · Compose the full 4-2 roof turn with shifted arrivals and both fall phases
+
+E122 and E311 enter the correct World 8 pipe on 7711. A correct
+7710 latch would catch the earlier timing boundary with the same
+loading path. The success metrics are actual playable 8-1 at 7912
+and an earlier calibrated displayed axe than R000's 17,868.
+
+E162 uses the zero vertical fraction on 912 selected releases after
+a cap-preserving 7620 checkpoint. E343 covers exact releases with
+shifted X from ten measured E278 ground setups, all at fraction 248.
+The E342 dry envelope admits additional releases with both measured
+fractions. Braking before the 7620 checkpoint could change launch X,
+speed, facing and force together. Test whether a controller can
+produce a qualifying fall from any of those combinations.
+
+## Roots and bounded comparison
+
+Use E122's pinned original-start movie and E162's pinned
+`zero-fraction-roof.fm2` through their locked Y32 roof states on
+7596. The parent position is X882.0625 at raw 40, camera X770
+and warp control 6. Validate the terrain, both stock roof phases,
+ordinary motion, and the two E145 corner collision paths against
+retained original-start traces. Compare left/right/friction in
+`X_Physics`, `OnGroundStateSub` and `ImposeFriction`, and the landing
+and side probes in `PlayerBGCollision`, against the validated model.
+
+1. Reuse E162's measured zero-fraction jump on 7542. Permit B-only
+   for the first 0–15 airborne updates after its first A update,
+   then use Right+B until the roof landing on 7558. As in E162,
+   compare Right+B or B-only on each subsequent grounded update
+   through 7596, keeping raw 40. Keep distinct horizontal setup
+   states with their input paths. Include the exact pinned 7596
+   states from the two parents.
+2. Use E342's fraction-specific, from-lock release gate on
+   7627–7632 and its relaxed reverse ground reachability to
+   eliminate positions and speeds that cannot enter a qualifying
+   release. Keep one path per exact X and horizontal state per
+   frame. Compare the E121 distinct grounded movement classes
+   including both directions and Up/Down filtering. No jump once
+   the camera has locked. Stop at 20 million exact updates or
+   130,000 states per ground layer per phase. Report any
+   interrupted cohort explicitly.
+3. Compare all four independent horizontal masks on each fall
+   update, including below Y56, through first support at Y128.
+   Use the E266 return projection for the correct pipe at
+   X812.9375 on 7710 and the separately bounded E342 wall route.
+   Allow 21 million exact advances and 200,000 states per
+   fall layer per phase. End on roof reland, right-pipe bypass,
+   or first support. The plan covers ordinary initial falls
+   with gravity 144 and no post-lock jump.
+4. A modeled qualifier earns up to eight controller replays
+   through the World 8 pipe and actual playable 8-1. Verify both
+   ports and all FM2 commands in the export, plus the exact
+   contact and destination against pinned FCEUX from power-on.
+   Use the E122 leftward return shape, including the late jump,
+   and an independent Down pulse on or before 7710. Verify the
+   displayed axe for any earlier split. Store full evidence
+   under ignored `local/experiments/E345/`.
+
+Use exact state search to compose input choices across windows.
+Explicit trials in the native harness remain the gameplay check if
+a model result qualifies. Retaining a mathematical projection alone
+does not establish an earlier pipe or 8-1 split.
