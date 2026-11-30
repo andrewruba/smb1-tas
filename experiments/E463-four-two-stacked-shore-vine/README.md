@@ -52,3 +52,66 @@ intended destination must stay 47/0 during the ensuing descent.
    Retain the selected tape if it supplies a distinct measured
    plant or source state. Keep bulk output under ignored
    `local/experiments/E463/`.
+
+## Results
+
+The eight date combinations and eight local length variants
+retain the full original-start controls in the harness. The
+7005 lift jump still bumps the vine on **7027**, now at
+**X1027.8125/Y77**. The translated 7006 jump bumps it on **7028**,
+at X1030.3125. The X1352 plant stays absent in all 16 tested
+movies through 7163.
+
+Near-pipe A29 on 7061 lands on 7099. With the 7062 launch it
+lands on 7100. A on 7100 launches from the first schedule, but
+Mario takes a stop at the source side. It is too early after
+the second near jump. A on **7101** works after both. The
+same-date A28 and A30 variations move the near support one
+update earlier and later respectively. The far A17 variants
+stop short, while A18 and A19 reach the same source-top date
+and running position.
+
+The [retained capped movie](candidates/stacked-shore-cap.fm2)
+uses A24 from 7005, A29 from 7061 and A18 from 7101. It lands on
+the source top on **7149** at X1332.8125/Y128, raw 40, force 92
+and camera X1201. At **7152** it reaches **X1340.3125/Y128**
+at raw 40 and a 131-pixel camera gap. Every compared sample
+from 7005 through 7153 is **1/16 pixel** farther east than
+E447 on the corresponding **one-update-earlier** frame.
+At equal frame 7152, E447 is still **39/16 pixels ahead**.
+This preserves a local phase and plant-free controller transfer.
+
+The 457,676 ordered ground checks examine two of three distinct
+measured source roots. Each modeled root offers 61 zero-scroll
+mouth poses and six are tried. All 12 in-game Down attempts
+match the projected latch date, X, camera and zero saved
+scroll. The earliest actual latch is **7159 at X1348.9375**,
+raw 15 and camera **X1217**. It has already picked up 66/8 on
+7158. Pinned original-start FCEUX verifies that the **66/8
+bonus room loads on 7233**. Every tested latch has 66/8 by 7163.
+The capped movie keeps the same missing camera pixel and no
+earlier correct 47/0 source or next-section timing is verified.
+
+The three batches take 26,418 NES advances. Each restored
+control matches all 52 available E461 observations. The
+pinned capped and Down replays each match all 160 overlapping
+native samples. Only the capped FM2 is retained. The exact
+Down schedule and original-start room observation are recorded
+in the compact evidence.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+In a fresh ignored local experiment directory, reproduce the
+controller schedules and their replays. With those receipts
+available, the last command regenerates the compact report.
+
+```sh
+set -o pipefail
+experiment=experiments/E463-four-two-stacked-shore-vine
+export QT_QPA_PLATFORM=minimal SDL_VIDEODRIVER=dummy
+python3 -B "$experiment/compose.py" initial
+python3 -B "$experiment/compose.py" lengths
+python3 -B "$experiment/compose.py" mouth
+python3 -B "$experiment/compose.py" pin
+python3 -B "$experiment/compose.py" report | diff -u "$experiment/evidence.json" -
+```
