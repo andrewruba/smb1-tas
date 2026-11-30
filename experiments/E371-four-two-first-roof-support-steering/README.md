@@ -45,3 +45,31 @@ position and motion while retaining the same ordinary no-jump fall.
    split in pinned FCEUX from the original start. Verify the full
    run through the calibrated displayed axe if the split advances.
    Store bulk evidence in ignored `local/experiments/E371/`.
+
+## Result
+
+The pinned E310 replay confirms the airborne update before the Y32
+support on 7546. The unchanged lead-in keeps fraction 168 through
+warp activation on 7596 at camera X770. Fraction 168 shares E206's
+complete foot and side collision signature with fraction 248,
+including the 28-update descent to first pipe height. The backward
+comparison reproduces all 944 targets for that profile.
+
+The lossless bitset reaches 7631 after **33,030,951 represented
+movement checks** across 85 updates. The largest layer contains
+146,919 exact position and motion combinations. It removes four
+exact E362 duplicates on 7560, one E358 duplicate on 7584 and all
+64 E345 duplicates on 7596. None of the remaining steering paths
+matches a favorable release. The scope is uninterrupted ground
+steering from this pinned earliest roof position. No controller
+path qualified for warp activation or timing replay.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+mkdir -p local/experiments/E371
+python3 -B experiments/E371-four-two-first-roof-support-steering/first.py screen \
+  > local/experiments/E371/screen.json
+python3 -B experiments/E371-four-two-first-roof-support-steering/first.py report \
+  | diff -u experiments/E371-four-two-first-roof-support-steering/evidence.json -
+```
