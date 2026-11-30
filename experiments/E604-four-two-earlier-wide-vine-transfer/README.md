@@ -89,3 +89,76 @@ Preserve both ports, commands and
 opposing directions. Keep bulk
 traces under ignored
 `local/experiments/E604/`.
+
+## Results
+
+The faster E576 donor is **8/16 pixel**
+farther east through the 7112
+footing at gap 132. On its measured
+7151 source foot that lead is
+7/16. The wider E596 line keeps
+gap 133 at the same checkpoints.
+
+The 23 lift comparison tapes use
+8,229 advances. Four reach dry
+shore at the running cap and gap
+133 on **7048–7051**, two to five
+updates earlier than E596. They
+miss the vine. Both A9 jumps are
+descending as the head moves into
+the X1024 column on 7025. Both
+A10 jumps take a west correction
+on 7023 at X1012/Y71 before the
+head gets that far. At this
+observed height the side sample
+has to stay west of X1024. From
+the cap line at X1013 on that
+update, avoiding the side alone
+costs at least 33/16 pixel.
+
+| Lift input | First dry shore | First vine | Gap at cap |
+| --- | ---: | ---: | ---: |
+| E596 A10 on 7010 | 7053 | 7025 | 133 |
+| A8 on 7005 | 7048 | | 133 |
+| A9 on 7005 | 7050 | | 133 |
+| A8 on 7006 | 7049 | | 133 |
+| A9 on 7006 | 7051 | | 133 |
+
+The eight donor-geometry tapes
+take 8,494 advances. A10 on
+7053 reaches the first near-pipe
+foot on 7074 at X1140.5, raw 40.
+The donor's 7075 A28 makes the
+next launch from real support,
+then hits the tall pipe west
+face on 7113 at **X1237/Y71,
+raw zero**. At full speed the
+wide route is X1235.5 on 7112,
+half a pixel west of the tall
+right-foot column the faster
+donor already reaches.
+
+Delaying the second jump to
+7076 restores the exact earlier
+7113 tall support. The 7114
+Left and 7115 rehop then give
+the same **X1333/raw40,
+left-facing, force-168** source
+motion on 7151 as E602.
+The X1352 source plant has
+been active since 7068 in all
+eight trials. This is no new
+source position or braking
+phase, and the plant-free
+E602 comparator still needs
+18/16 pixel on 7160. No new
+tape qualifies for a source
+attempt or original-start pin.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+set -o pipefail
+experiment=experiments/E604-four-two-earlier-wide-vine-transfer
+python3 -B "$experiment/transfer.py" | diff -u "$experiment/evidence.json" -
+```

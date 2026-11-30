@@ -66,3 +66,69 @@ pace and intended pipe destination survive together.
 Keep both ports, FM2 commands and simultaneous
 direction bits. Store bulk output in ignored
 `local/experiments/E606/`.
+
+### Check the 7109 returns against the first collision sample
+
+The first replay with clearance uses the later west
+foot on 7110. Its 7111 sample is clear horizontally
+and its 7113 sample is clear vertically. The 7109
+returns start rising one update earlier. A slower trim
+could keep the second rising pose west of X1246 on
+7111, while retaining the 117-pixel camera gap.
+From all 12 existing trimmed 7109 supports, begin A8
+on 7110 with Right+B, Left+B for one update, or
+Left+B for the first two updates. Keep Right+B for
+the rest. Allow 36 movies and 11,200 stock advances
+through 7160. Rank only actual plant passage with cap
+and destination 47/0. Pin up to one route if its
+surviving separation or pace improves the first
+second-hop replay.
+
+## Results
+
+All 12 prelanding trims keep genuine Y64 support on
+7109. Among the 65 initial continuations, 12 pass the
+plant and one regains the running cap. From the
+7110 foot at X1243.3125, the [first retained movie](candidates/second-tall-plant-clearance.fm2)
+uses Left+B+A on 7111 and Right+B with the remaining
+seven A updates. It passes X1267 on 7127 at separation
+115. At the 7111 collision check, Mario's right edge
+is 128 and the plant's left edge is 130. On the next
+check, the player's lower edge is 84 and the plant's
+upper edge is 87. The six follow-up jumps from the
+7133 support produce no better approach.
+
+The overlap-directed comparison gives 14 clearances
+in 36 movies. Eleven regain cap at separation 117.
+The [earlier clearance](candidates/earlier-tall-plant-clearance.fm2)
+uses Left+B on 7107–7108 and a fresh Right+B+A8 starting
+on 7110. It keeps the player's right edge one pixel
+west of the plant on 7111 and goes above it on 7113.
+
+| Checkpoint | Frame | X/Y | Raw | Camera |
+| --- | ---: | ---: | ---: | ---: |
+| Renewed tall foot | 7109 | 1243.75 / 64 | 14 | 1126 |
+| First collision sample | 7111 | 1245.8125 / 56 | 17 | 1128 |
+| Past the tall plant | 7126 | 1267.6875 / 45 | 24 | 1150 |
+| Running cap | 7148 | 1309.875 / 104 | 40 | 1192 |
+| Source side stop | 7157 | 1331.375 / 142 | 0 | 1215 |
+| Source deadline | 7160 | 1330.375 / 155 | 0 | 1215 |
+
+Original-start FCEUX matches all 108 native RAM
+samples for each retained movie. The faster clearance
+keeps the destination pair at 47/0 through 7160.
+Even an immediate running cap from its 7109 foot
+could reach only X1328.75 by 7143, short of the X1332
+lower-body approach in E601. At the actual deadline,
+it is still at the side of the source, with no
+dry mouth support. No tested tape reaches a 7160
+entry or saves the frame rule.
+
+[Compact evidence](evidence.json) · [Continuation rows](results.csv)
+
+```sh
+set -o pipefail
+experiment=experiments/E606-four-two-second-tall-hop
+python3 -B "$experiment/second_hop.py" --play | diff -u "$experiment/evidence.json" -
+python3 -B "$experiment/second_hop.py" --csv | diff -u "$experiment/results.csv" -
+```
