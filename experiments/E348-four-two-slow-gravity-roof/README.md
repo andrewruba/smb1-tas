@@ -50,3 +50,34 @@ changed moves in FCEUX. Any new earlier World 8 entry requires a
 full timing replay. Preserve both controller ports and all commands
 except the named controller 1 masks. Keep bulk output in ignored
 `local/experiments/E348/`.
+
+## Charge the slow jump needed to reach the roof
+
+The initial envelope finds relaxed World 8 returns with granted
+earlier release states. It reaches the movement limit with two
+fraction profiles outstanding. Give those two profiles a separate
+eight-million-check allowance and keep the same geometry and
+score.
+
+Before any controller scout, compare the position and speed that
+can actually fit a retained slow jump after warp-room opening.
+The room starts below Y32 and its static terrain cannot move Mario
+up to the roof without a later jump. The final jump before the
+Y32 support must use the slow class if it retains force 96 or 112.
+Its first update uses upward force 30 or 32. Even switching to
+fall acceleration on the very next update, −4 raw vertical speed
+requires at least 12 or 10 updates, respectively, before an
+ordinary landing. Those updates allow at most raw X speed 24.
+
+From the verified 7268 running-position ceiling, grant full cap
+before that final airborne interval. Grant every horizontal speed
+from −24 to +24 before its last 12 or 10 updates. Keep the largest
+position at each landing speed using at most two raw units of
+horizontal change per update. For the subsequent roof ground steps,
+use E342's generous speed transitions, including the grounded cap
+and skid. Admit every earlier position with the same speed and
+allow an extra one-pixel east correction whenever raw speed is
+nonpositive. The resulting maximum prior position at each speed
+bounds every proposed dry first departure. Only a relaxed fall root
+that also passes this position-and-speed check earns the previously
+defined controller scout.
