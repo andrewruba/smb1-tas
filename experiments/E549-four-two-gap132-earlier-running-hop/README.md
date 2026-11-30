@@ -42,4 +42,33 @@ prepare the backward facing earlier on the 132 branch.
    ports, commands and simultaneous directions.
    Keep bulk traces under ignored `local/experiments/E549/`.
 
-Results pending.
+## Results
+
+The three measured floors match all 60 control movement
+updates. Their horizontal comparison takes **103,627**
+moves. The strongest earlier route keeps cache 25
+after Left+B on 6949. Right+A on 6950 uses the running
+jump and returns to raw 40 with **5/16 pixel**
+more X than the matched 6951 takeoff on 6964.
+
+Across 36 native movies and 25,452 advances, 20 finish
+on dry ground with raw 40 and at least gap 132. The
+[retained replay](candidates/earlier-wide-running.fm2)
+uses one A update on 6950 and the inherited shore
+edge tap on 6987. Pinned FCEUX matches all 111 native
+observations. It reaches X894.75 on 6982 and lands on
+the shore on 7023 at **X997.25/Y176**. It keeps the
+5/16-pixel lead to X1074.75 on 7054 with gap 132.
+
+This gains a fraction through actual shore geometry.
+Its dry capped projection on 7160 is X1339.75, still
+**8.25 pixels** short of the mouth before braking.
+No earlier source timing qualifies.
+
+[Compact evidence](evidence.json)
+
+```sh
+set -o pipefail
+experiment=experiments/E549-four-two-gap132-earlier-running-hop
+python3 -B "$experiment/hop.py" | diff -u "$experiment/evidence.json" -
+```

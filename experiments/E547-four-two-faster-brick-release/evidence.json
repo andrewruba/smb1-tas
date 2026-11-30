@@ -1,0 +1,1738 @@
+{
+  "control": {
+    "movie_sha256": "77e3893840be162fdb218e2c198aeed2af52be108ec829b50d0474bb2a794109",
+    "trace_sha256": "6284a928cb3465aa132c6692541309ef51b17ad5d2dedb688b7459dc4cb5f9a3",
+    "source": {
+      "frame": 7146,
+      "x": 1325.1875,
+      "y": 120,
+      "camera": 1194,
+      "separation": 131,
+      "speed": 40,
+      "y_speed": 3,
+      "force": 208,
+      "facing": 1,
+      "moving": 1,
+      "state": 2,
+      "engine": 8,
+      "timer": 0,
+      "collision": 255,
+      "scroll": 3,
+      "destination": [
+        47,
+        0
+      ],
+      "slots": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "ids": [
+        0,
+        2,
+        13,
+        13,
+        0,
+        0
+      ],
+      "x16": 21203,
+      "y_fraction": 96,
+      "y_carry": 216,
+      "y_force": 144,
+      "down_force": 144
+    }
+  },
+  "batches": [
+    {
+      "batch": "direct",
+      "trials": 48,
+      "advances": 10737,
+      "trace_sha256": "5b21b6e22b2e599ce8be11d1793c481e7d11cfef2f583e8b7250d6ba7ef6cf13"
+    },
+    {
+      "batch": "brake",
+      "trials": 21,
+      "advances": 8766,
+      "trace_sha256": "98daa30d0c6bef558dc164bdbc465a253568dd6801690843e87ff7ea92676a77"
+    },
+    {
+      "batch": "rehop",
+      "trials": 18,
+      "advances": 8547,
+      "trace_sha256": "eed73ebe8f281268e33a51c60e57e923b80271af7798b4b98557c64348258f2c"
+    },
+    {
+      "batch": "phase",
+      "trials": 70,
+      "advances": 12343,
+      "trace_sha256": "e735679f0f7bdf0a0741b05cc1f50c0953f233d3210f33da8846b6dbb9ba7ca4"
+    }
+  ],
+  "chosen_brick_origins": [
+    "j7088-a30",
+    "j7088-a31",
+    "j7089-a29"
+  ],
+  "distinct_brick_origins": 3,
+  "model": {
+    "distinct": 54,
+    "admitted": {
+      "direct": 23,
+      "brake": 21,
+      "rehop": 18,
+      "phase": 70
+    },
+    "states": [
+      {
+        "case": "E541",
+        "data": [
+          21203,
+          1194,
+          40,
+          1,
+          0,
+          [
+            120,
+            3,
+            96,
+            216,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "direct/j7088-a28",
+        "data": [
+          21203,
+          1194,
+          40,
+          1,
+          0,
+          [
+            123,
+            4,
+            0,
+            224,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "direct/j7088-a29",
+        "data": [
+          21203,
+          1194,
+          40,
+          1,
+          0,
+          [
+            124,
+            4,
+            0,
+            56,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "direct/j7088-a31",
+        "data": [
+          21203,
+          1194,
+          40,
+          1,
+          0,
+          [
+            120,
+            3,
+            96,
+            240,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "direct/j7088-a32",
+        "data": [
+          21203,
+          1194,
+          40,
+          1,
+          0,
+          [
+            137,
+            4,
+            0,
+            64,
+            144,
+            144,
+            1
+          ]
+        ]
+      },
+      {
+        "case": "direct/j7089-a27",
+        "data": [
+          21203,
+          1194,
+          40,
+          1,
+          0,
+          [
+            124,
+            4,
+            0,
+            24,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "direct/j7089-a29",
+        "data": [
+          21203,
+          1194,
+          40,
+          1,
+          0,
+          [
+            120,
+            3,
+            96,
+            232,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "direct/j7089-a30",
+        "data": [
+          21203,
+          1194,
+          40,
+          1,
+          0,
+          [
+            139,
+            4,
+            0,
+            104,
+            144,
+            144,
+            1
+          ]
+        ]
+      },
+      {
+        "case": "direct/j7089-a31",
+        "data": [
+          21203,
+          1194,
+          40,
+          1,
+          0,
+          [
+            136,
+            4,
+            0,
+            128,
+            144,
+            144,
+            1
+          ]
+        ]
+      },
+      {
+        "case": "direct/j7089-a32",
+        "data": [
+          21203,
+          1194,
+          40,
+          1,
+          0,
+          [
+            133,
+            4,
+            0,
+            64,
+            144,
+            144,
+            1
+          ]
+        ]
+      },
+      {
+        "case": "brake/j7088-a30-left3",
+        "data": [
+          21198,
+          1193,
+          40,
+          1,
+          0,
+          [
+            120,
+            3,
+            96,
+            216,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "brake/j7088-a30-left4",
+        "data": [
+          21196,
+          1193,
+          40,
+          1,
+          0,
+          [
+            120,
+            3,
+            96,
+            216,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "brake/j7088-a30-left5",
+        "data": [
+          21184,
+          1193,
+          40,
+          1,
+          0,
+          [
+            120,
+            3,
+            96,
+            216,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "brake/j7088-a30-left6",
+        "data": [
+          21172,
+          1192,
+          40,
+          1,
+          0,
+          [
+            118,
+            2,
+            208,
+            8,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "brake/j7088-a30-left7",
+        "data": [
+          21161,
+          1191,
+          40,
+          1,
+          0,
+          [
+            118,
+            2,
+            208,
+            8,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "brake/j7088-a30-left8",
+        "data": [
+          21150,
+          1190,
+          39,
+          1,
+          0,
+          [
+            118,
+            2,
+            208,
+            8,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "brake/j7088-a30-both",
+        "data": [
+          21091,
+          1187,
+          24,
+          1,
+          0,
+          [
+            120,
+            3,
+            96,
+            216,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "brake/j7088-a31-left3",
+        "data": [
+          21198,
+          1193,
+          40,
+          1,
+          0,
+          [
+            120,
+            3,
+            96,
+            240,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "brake/j7088-a31-left4",
+        "data": [
+          21196,
+          1193,
+          40,
+          1,
+          0,
+          [
+            120,
+            3,
+            96,
+            240,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "brake/j7088-a31-left5",
+        "data": [
+          21184,
+          1193,
+          40,
+          1,
+          0,
+          [
+            120,
+            3,
+            96,
+            240,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "brake/j7088-a31-left6",
+        "data": [
+          21172,
+          1192,
+          40,
+          1,
+          0,
+          [
+            118,
+            2,
+            208,
+            32,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "brake/j7088-a31-left7",
+        "data": [
+          21161,
+          1191,
+          40,
+          1,
+          0,
+          [
+            118,
+            2,
+            208,
+            32,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "brake/j7088-a31-left8",
+        "data": [
+          21150,
+          1190,
+          39,
+          1,
+          0,
+          [
+            118,
+            2,
+            208,
+            32,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "brake/j7088-a31-both",
+        "data": [
+          21091,
+          1187,
+          24,
+          1,
+          0,
+          [
+            120,
+            3,
+            96,
+            240,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "brake/j7089-a29-left3",
+        "data": [
+          21198,
+          1193,
+          40,
+          1,
+          0,
+          [
+            120,
+            3,
+            96,
+            232,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "brake/j7089-a29-left4",
+        "data": [
+          21196,
+          1193,
+          40,
+          1,
+          0,
+          [
+            120,
+            3,
+            96,
+            232,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "brake/j7089-a29-left5",
+        "data": [
+          21184,
+          1193,
+          40,
+          1,
+          0,
+          [
+            120,
+            3,
+            96,
+            232,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "brake/j7089-a29-left6",
+        "data": [
+          21172,
+          1192,
+          40,
+          1,
+          0,
+          [
+            118,
+            2,
+            208,
+            24,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "brake/j7089-a29-left7",
+        "data": [
+          21161,
+          1191,
+          40,
+          1,
+          0,
+          [
+            118,
+            2,
+            208,
+            24,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "brake/j7089-a29-left8",
+        "data": [
+          21150,
+          1190,
+          39,
+          1,
+          0,
+          [
+            118,
+            2,
+            208,
+            24,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "brake/j7089-a29-both",
+        "data": [
+          21091,
+          1187,
+          24,
+          1,
+          0,
+          [
+            120,
+            3,
+            96,
+            232,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "rehop/j7088-a30-j7140-a1",
+        "data": [
+          21203,
+          1194,
+          40,
+          1,
+          0,
+          [
+            86,
+            -2,
+            136,
+            96,
+            144,
+            144,
+            1
+          ]
+        ]
+      },
+      {
+        "case": "rehop/j7088-a30-j7140-a2",
+        "data": [
+          21203,
+          1194,
+          40,
+          1,
+          0,
+          [
+            84,
+            -2,
+            32,
+            88,
+            144,
+            144,
+            1
+          ]
+        ]
+      },
+      {
+        "case": "rehop/j7088-a30-left6-j7140-a1",
+        "data": [
+          21178,
+          1192,
+          40,
+          1,
+          0,
+          [
+            86,
+            -2,
+            136,
+            96,
+            144,
+            144,
+            1
+          ]
+        ]
+      },
+      {
+        "case": "rehop/j7088-a30-left6-j7140-a2",
+        "data": [
+          21178,
+          1192,
+          40,
+          1,
+          0,
+          [
+            84,
+            -2,
+            32,
+            88,
+            144,
+            144,
+            1
+          ]
+        ]
+      },
+      {
+        "case": "rehop/j7088-a30-left6-j7141-a1",
+        "data": [
+          21176,
+          1192,
+          40,
+          1,
+          0,
+          [
+            88,
+            -3,
+            248,
+            104,
+            144,
+            144,
+            1
+          ]
+        ]
+      },
+      {
+        "case": "rehop/j7088-a30-left6-j7141-a2",
+        "data": [
+          21176,
+          1192,
+          40,
+          1,
+          0,
+          [
+            86,
+            -3,
+            144,
+            200,
+            144,
+            144,
+            1
+          ]
+        ]
+      },
+      {
+        "case": "phase/left6-f7141-p0",
+        "data": [
+          21164,
+          1191,
+          40,
+          1,
+          0,
+          [
+            118,
+            2,
+            208,
+            8,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "phase/left6-f7141-p1",
+        "data": [
+          21086,
+          1186,
+          24,
+          1,
+          0,
+          [
+            118,
+            2,
+            208,
+            8,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "phase/left6-f7142-p0",
+        "data": [
+          21168,
+          1192,
+          40,
+          1,
+          0,
+          [
+            118,
+            2,
+            208,
+            8,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "phase/left6-f7142-p2",
+        "data": [
+          21163,
+          1191,
+          39,
+          1,
+          0,
+          [
+            118,
+            2,
+            208,
+            8,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "phase/left6-f7143-p0",
+        "data": [
+          21169,
+          1192,
+          40,
+          1,
+          0,
+          [
+            118,
+            2,
+            208,
+            8,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "phase/left6-f7143-p2",
+        "data": [
+          21165,
+          1191,
+          39,
+          1,
+          0,
+          [
+            118,
+            2,
+            208,
+            8,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "phase/left7-f7135-p0",
+        "data": [
+          21171,
+          1192,
+          40,
+          1,
+          0,
+          [
+            118,
+            2,
+            208,
+            8,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "phase/left7-f7135-p1",
+        "data": [
+          21183,
+          1192,
+          40,
+          1,
+          0,
+          [
+            120,
+            3,
+            96,
+            216,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "phase/left7-f7136-p0",
+        "data": [
+          21170,
+          1192,
+          40,
+          1,
+          0,
+          [
+            118,
+            2,
+            208,
+            8,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "phase/left7-f7136-p1",
+        "data": [
+          21181,
+          1192,
+          40,
+          1,
+          0,
+          [
+            120,
+            3,
+            96,
+            216,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "phase/left7-f7137-p1",
+        "data": [
+          21177,
+          1192,
+          40,
+          1,
+          0,
+          [
+            118,
+            2,
+            208,
+            8,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "phase/left7-f7138-p1",
+        "data": [
+          21175,
+          1192,
+          40,
+          1,
+          0,
+          [
+            118,
+            2,
+            208,
+            8,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "phase/left7-f7139-p0",
+        "data": [
+          21167,
+          1191,
+          40,
+          1,
+          0,
+          [
+            118,
+            2,
+            208,
+            8,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "phase/left7-f7139-p1",
+        "data": [
+          21173,
+          1192,
+          40,
+          1,
+          0,
+          [
+            118,
+            2,
+            208,
+            8,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "phase/left7-f7140-p0",
+        "data": [
+          21155,
+          1191,
+          39,
+          1,
+          0,
+          [
+            118,
+            2,
+            208,
+            8,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "phase/left7-f7140-p1",
+        "data": [
+          21091,
+          1187,
+          30,
+          1,
+          0,
+          [
+            118,
+            2,
+            208,
+            8,
+            144,
+            144,
+            2
+          ]
+        ]
+      },
+      {
+        "case": "phase/left7-f7140-p3",
+        "data": [
+          21096,
+          1187,
+          30,
+          1,
+          0,
+          [
+            118,
+            2,
+            208,
+            8,
+            144,
+            144,
+            2
+          ]
+        ]
+      }
+    ],
+    "result": {
+      "complete": true,
+      "advances": 6092275,
+      "layers": [
+        {
+          "frame": 7147,
+          "positions": 323,
+          "cumulative_advances": 330
+        },
+        {
+          "frame": 7148,
+          "positions": 1553,
+          "cumulative_advances": 2293
+        },
+        {
+          "frame": 7149,
+          "positions": 4261,
+          "cumulative_advances": 11648
+        },
+        {
+          "frame": 7150,
+          "positions": 6622,
+          "cumulative_advances": 40669
+        },
+        {
+          "frame": 7151,
+          "positions": 9808,
+          "cumulative_advances": 100067
+        },
+        {
+          "frame": 7152,
+          "positions": 22603,
+          "cumulative_advances": 212326
+        },
+        {
+          "frame": 7153,
+          "positions": 48520,
+          "cumulative_advances": 470206
+        },
+        {
+          "frame": 7154,
+          "positions": 87528,
+          "cumulative_advances": 987551
+        },
+        {
+          "frame": 7155,
+          "positions": 143628,
+          "cumulative_advances": 1853431
+        },
+        {
+          "frame": 7156,
+          "positions": 191585,
+          "cumulative_advances": 3073318
+        },
+        {
+          "frame": 7157,
+          "positions": 191933,
+          "cumulative_advances": 4317460
+        },
+        {
+          "frame": 7158,
+          "positions": 160334,
+          "cumulative_advances": 5351073
+        },
+        {
+          "frame": 7159,
+          "positions": 97052,
+          "cumulative_advances": 6009703
+        },
+        {
+          "frame": 7160,
+          "positions": 0,
+          "cumulative_advances": 6092275
+        }
+      ],
+      "qualifying": [],
+      "closest_top_support": {
+        "frame": 7156,
+        "x_ticks": 21567,
+        "camera": 1216,
+        "y": 128,
+        "speed": 40,
+        "parent": "E541"
+      },
+      "first_pushes": [
+        {
+          "frame": 7149,
+          "direction": -1,
+          "attempts": 572
+        },
+        {
+          "frame": 7150,
+          "direction": -1,
+          "attempts": 6358
+        },
+        {
+          "frame": 7151,
+          "direction": -1,
+          "attempts": 13730
+        },
+        {
+          "frame": 7152,
+          "direction": -1,
+          "attempts": 5110
+        },
+        {
+          "frame": 7153,
+          "direction": -1,
+          "attempts": 3093
+        },
+        {
+          "frame": 7154,
+          "direction": -1,
+          "attempts": 144
+        }
+      ]
+    }
+  },
+  "pinned": {
+    "movie": "experiments/E547-four-two-faster-brick-release/candidates/left7-f7139-p4.fm2",
+    "movie_sha256": "33bbf1aea38c365a7f7422636bf26b90ec052d1eb16ff467fdaa9018b1c90e2a",
+    "fceux_trace_sha256": "c611e0c1921e1172736be1e410795f323684bbf1f12a735235261eee2eff0837",
+    "matching_rows": 74,
+    "brick": {
+      "frame": 7140,
+      "x": 1308.5625,
+      "y": 112,
+      "camera": 1177,
+      "separation": 131,
+      "speed": 34,
+      "y_speed": 0,
+      "force": 248,
+      "facing": 2,
+      "moving": 1,
+      "state": 0,
+      "engine": 8,
+      "timer": 0,
+      "collision": 255,
+      "scroll": 2,
+      "destination": [
+        47,
+        0
+      ],
+      "slots": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "ids": [
+        0,
+        2,
+        13,
+        13,
+        0,
+        0
+      ],
+      "x16": 20937,
+      "y_fraction": 0,
+      "y_carry": 104,
+      "y_force": 144,
+      "down_force": 144
+    },
+    "observation": {
+      "case": "left7-f7139-p4",
+      "tall": [],
+      "brick": [
+        7139,
+        7140
+      ],
+      "descent": {
+        "frame": 7146,
+        "x": 1322.9375,
+        "y": 118,
+        "camera": 1191,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 2,
+        "force": 52,
+        "facing": 1,
+        "moving": 1,
+        "state": 2,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          2,
+          13,
+          13,
+          0,
+          0
+        ],
+        "x16": 21167,
+        "y_fraction": 208,
+        "y_carry": 8,
+        "y_force": 144,
+        "down_force": 144
+      },
+      "first_contact": null,
+      "last_safe": {
+        "frame": 7156,
+        "x": 1347.9375,
+        "y": 128,
+        "camera": 1216,
+        "separation": 131,
+        "speed": 40,
+        "y_speed": 0,
+        "force": 28,
+        "facing": 1,
+        "moving": 1,
+        "state": 0,
+        "engine": 8,
+        "timer": 0,
+        "collision": 255,
+        "scroll": 2,
+        "destination": [
+          47,
+          0
+        ],
+        "slots": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "ids": [
+          0,
+          2,
+          13,
+          13,
+          0,
+          0
+        ],
+        "x16": 21567,
+        "y_fraction": 0,
+        "y_carry": 40,
+        "y_force": 144,
+        "down_force": 144
+      },
+      "max_gap": 131,
+      "first_wider": null,
+      "useful_wider": [],
+      "source_plant": null
+    }
+  },
+  "batch_results": {
+    "direct": {
+      "extra_brick": 0,
+      "pace": 23,
+      "first_stop_frames": [
+        [
+          7149,
+          20
+        ]
+      ],
+      "widest_gap": 131,
+      "pace_eligible_wider": 0,
+      "best_shallow": {
+        "case": "j7089-a29",
+        "tall": [],
+        "brick": [
+          7139
+        ],
+        "descent": {
+          "frame": 7146,
+          "x": 1325.1875,
+          "y": 120,
+          "camera": 1194,
+          "separation": 131,
+          "speed": 40,
+          "y_speed": 3,
+          "force": 208,
+          "facing": 1,
+          "moving": 1,
+          "state": 2,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 3,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "ids": [
+            0,
+            2,
+            13,
+            13,
+            0,
+            0
+          ],
+          "x16": 21203,
+          "y_fraction": 96,
+          "y_carry": 232,
+          "y_force": 144,
+          "down_force": 144
+        },
+        "first_contact": null,
+        "last_safe": {
+          "frame": 7155,
+          "x": 1347.6875,
+          "y": 128,
+          "camera": 1216,
+          "separation": 131,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 212,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 2,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "ids": [
+            0,
+            2,
+            13,
+            13,
+            0,
+            0
+          ],
+          "x16": 21563,
+          "y_fraction": 0,
+          "y_carry": 56,
+          "y_force": 144,
+          "down_force": 144
+        },
+        "max_gap": 131,
+        "first_wider": null,
+        "useful_wider": [],
+        "source_plant": null,
+        "batch": "direct"
+      }
+    },
+    "brake": {
+      "extra_brick": 9,
+      "pace": 0,
+      "first_stop_frames": [
+        [
+          7150,
+          3
+        ],
+        [
+          7151,
+          3
+        ],
+        [
+          7155,
+          3
+        ]
+      ],
+      "widest_gap": 131,
+      "pace_eligible_wider": 0,
+      "best_shallow": {
+        "case": "j7089-a29-left7",
+        "tall": [],
+        "brick": [
+          7139,
+          7140
+        ],
+        "descent": {
+          "frame": 7146,
+          "x": 1322.5625,
+          "y": 118,
+          "camera": 1191,
+          "separation": 131,
+          "speed": 40,
+          "y_speed": 2,
+          "force": 80,
+          "facing": 1,
+          "moving": 1,
+          "state": 2,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 2,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "ids": [
+            0,
+            2,
+            13,
+            13,
+            0,
+            0
+          ],
+          "x16": 21161,
+          "y_fraction": 208,
+          "y_carry": 24,
+          "y_force": 144,
+          "down_force": 144
+        },
+        "first_contact": null,
+        "last_safe": {
+          "frame": 7156,
+          "x": 1347.5625,
+          "y": 128,
+          "camera": 1216,
+          "separation": 131,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 56,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 2,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "ids": [
+            0,
+            2,
+            13,
+            13,
+            0,
+            0
+          ],
+          "x16": 21561,
+          "y_fraction": 0,
+          "y_carry": 56,
+          "y_force": 144,
+          "down_force": 144
+        },
+        "max_gap": 131,
+        "first_wider": null,
+        "useful_wider": [],
+        "source_plant": null,
+        "batch": "brake"
+      }
+    },
+    "rehop": {
+      "extra_brick": 6,
+      "pace": 6,
+      "first_stop_frames": [],
+      "widest_gap": 131,
+      "pace_eligible_wider": 0,
+      "best_shallow": null
+    },
+    "phase": {
+      "extra_brick": 62,
+      "pace": 0,
+      "first_stop_frames": [
+        [
+          7150,
+          8
+        ],
+        [
+          7152,
+          2
+        ],
+        [
+          7153,
+          1
+        ],
+        [
+          7155,
+          3
+        ]
+      ],
+      "widest_gap": 131,
+      "pace_eligible_wider": 0,
+      "best_shallow": {
+        "case": "left7-f7140-p5",
+        "tall": [],
+        "brick": [
+          7139,
+          7140
+        ],
+        "descent": {
+          "frame": 7146,
+          "x": 1322.9375,
+          "y": 118,
+          "camera": 1191,
+          "separation": 131,
+          "speed": 40,
+          "y_speed": 2,
+          "force": 32,
+          "facing": 1,
+          "moving": 1,
+          "state": 2,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 2,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "ids": [
+            0,
+            2,
+            13,
+            13,
+            0,
+            0
+          ],
+          "x16": 21167,
+          "y_fraction": 208,
+          "y_carry": 8,
+          "y_force": 144,
+          "down_force": 144
+        },
+        "first_contact": null,
+        "last_safe": {
+          "frame": 7156,
+          "x": 1347.9375,
+          "y": 128,
+          "camera": 1216,
+          "separation": 131,
+          "speed": 40,
+          "y_speed": 0,
+          "force": 8,
+          "facing": 1,
+          "moving": 1,
+          "state": 0,
+          "engine": 8,
+          "timer": 0,
+          "collision": 255,
+          "scroll": 2,
+          "destination": [
+            47,
+            0
+          ],
+          "slots": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "ids": [
+            0,
+            2,
+            13,
+            13,
+            0,
+            0
+          ],
+          "x16": 21567,
+          "y_fraction": 0,
+          "y_carry": 40,
+          "y_force": 144,
+          "down_force": 144
+        },
+        "max_gap": 131,
+        "first_wider": null,
+        "useful_wider": [],
+        "source_plant": null,
+        "batch": "phase"
+      }
+    }
+  }
+}

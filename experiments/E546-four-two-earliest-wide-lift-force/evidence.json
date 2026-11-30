@@ -1,0 +1,747 @@
+{
+  "archive": {
+    "trace_sha256": "6c8ad7569d30073cd22acd50e9cc6cd6236cd04450595f4d1a0accfa4fa0e3bd",
+    "admitted": {
+      "6963": 36,
+      "6961": 52,
+      "6962": 52
+    },
+    "unique": 116,
+    "matched": 404
+  },
+  "reference": {
+    "trace_sha256": "6bd67117e9f20d077b7c98d0772d160a48707ea4daf6362bf351bbc30186e1df",
+    "reproduced": 14,
+    "e541_reference": "6284a928cb3465aa132c6692541309ef51b17ad5d2dedb688b7459dc4cb5f9a3",
+    "shore": {
+      "frame": 7044,
+      "x": 1072.75,
+      "y": 176,
+      "camera": 941,
+      "separation": 131,
+      "speed": 40,
+      "y_speed": 0,
+      "force": 204,
+      "facing": 1,
+      "moving": 1,
+      "state": 0,
+      "engine": 8,
+      "timer": 0,
+      "collision": 255,
+      "scroll": 2,
+      "destination": [
+        47,
+        0
+      ],
+      "slots": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "ids": [
+        13,
+        13,
+        0,
+        39,
+        0,
+        0
+      ]
+    },
+    "bridge": {
+      "frame": 6982,
+      "x": 917.75,
+      "y": 131,
+      "camera": 786,
+      "separation": 131,
+      "speed": 40,
+      "y_speed": -1,
+      "force": 60,
+      "facing": 2,
+      "moving": 1,
+      "state": 1,
+      "engine": 8,
+      "timer": 0,
+      "collision": 255,
+      "scroll": 2,
+      "destination": [
+        47,
+        0
+      ],
+      "slots": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "ids": [
+        0,
+        0,
+        6,
+        39,
+        0,
+        0
+      ]
+    }
+  },
+  "model": {
+    "moves": 6667707,
+    "cohorts": {
+      "6961": {
+        "last_x16": 13973,
+        "held_states": 0,
+        "bridges": {}
+      },
+      "6962": {
+        "last_x16": 14011,
+        "held_states": 0,
+        "bridges": {}
+      },
+      "6963": {
+        "last_x16": 14028,
+        "held_states": 1975,
+        "bridges": {
+          "j6968-a4": {
+            "denied": {
+              "frame": 6976,
+              "x16": 14455,
+              "y": 140
+            }
+          },
+          "j6968-a5": {
+            "denied": {
+              "frame": 6975,
+              "x16": 14415,
+              "y": 141
+            }
+          },
+          "j6968-a6": {
+            "denied": {
+              "frame": 6975,
+              "x16": 14415,
+              "y": 140
+            }
+          },
+          "j6968-a7": {
+            "denied": {
+              "frame": 6975,
+              "x16": 14415,
+              "y": 140
+            }
+          },
+          "j6969-a4": {
+            "131": {
+              "gap": 131,
+              "x16": 14689,
+              "label": "baseline",
+              "pads": [
+                3,
+                3,
+                3,
+                3,
+                65,
+                65,
+                65,
+                65,
+                2,
+                65,
+                65,
+                65,
+                65,
+                65,
+                65,
+                65,
+                65,
+                65,
+                65,
+                65,
+                65,
+                65,
+                65
+              ],
+              "launch": 6969,
+              "hold": 4
+            }
+          },
+          "j6969-a5": {
+            "denied": {
+              "frame": 6976,
+              "x16": 14449,
+              "y": 141
+            }
+          },
+          "j6969-a6": {
+            "denied": {
+              "frame": 6976,
+              "x16": 14449,
+              "y": 140
+            }
+          },
+          "j6969-a7": {
+            "denied": {
+              "frame": 6976,
+              "x16": 14449,
+              "y": 140
+            }
+          },
+          "j6970-a4": {
+            "131": {
+              "gap": 131,
+              "x16": 14684,
+              "label": "baseline",
+              "pads": [
+                3,
+                3,
+                3,
+                3,
+                65,
+                65,
+                65,
+                65,
+                65,
+                2,
+                65,
+                65,
+                65,
+                65,
+                65,
+                65,
+                65,
+                0,
+                0,
+                65,
+                65,
+                65,
+                65
+              ],
+              "launch": 6970,
+              "hold": 4
+            }
+          },
+          "j6970-a5": {
+            "131": {
+              "gap": 131,
+              "x16": 14684,
+              "label": "baseline",
+              "pads": [
+                3,
+                3,
+                3,
+                3,
+                65,
+                65,
+                65,
+                65,
+                65,
+                2,
+                65,
+                65,
+                65,
+                65,
+                65,
+                65,
+                65,
+                0,
+                0,
+                65,
+                65,
+                65,
+                65
+              ],
+              "launch": 6970,
+              "hold": 5
+            }
+          },
+          "j6970-a6": {
+            "131": {
+              "gap": 131,
+              "x16": 14684,
+              "label": "baseline",
+              "pads": [
+                3,
+                3,
+                3,
+                3,
+                65,
+                65,
+                65,
+                65,
+                65,
+                2,
+                65,
+                65,
+                65,
+                65,
+                65,
+                65,
+                65,
+                0,
+                0,
+                65,
+                65,
+                65,
+                65
+              ],
+              "launch": 6970,
+              "hold": 6
+            }
+          },
+          "j6970-a7": {
+            "131": {
+              "gap": 131,
+              "x16": 14684,
+              "label": "baseline",
+              "pads": [
+                3,
+                3,
+                3,
+                3,
+                65,
+                65,
+                65,
+                65,
+                65,
+                2,
+                65,
+                65,
+                65,
+                65,
+                65,
+                65,
+                65,
+                0,
+                0,
+                65,
+                65,
+                65,
+                65
+              ],
+              "launch": 6970,
+              "hold": 7
+            }
+          },
+          "j6971-a4": {
+            "131": {
+              "gap": 131,
+              "x16": 14680,
+              "label": "baseline",
+              "pads": [
+                3,
+                3,
+                3,
+                3,
+                65,
+                65,
+                65,
+                65,
+                65,
+                65,
+                2,
+                65,
+                65,
+                65,
+                65,
+                65,
+                65,
+                0,
+                0,
+                0,
+                0,
+                65,
+                65
+              ],
+              "launch": 6971,
+              "hold": 4
+            }
+          },
+          "j6971-a5": {
+            "131": {
+              "gap": 131,
+              "x16": 14680,
+              "label": "baseline",
+              "pads": [
+                3,
+                3,
+                3,
+                3,
+                65,
+                65,
+                65,
+                65,
+                65,
+                65,
+                2,
+                65,
+                65,
+                65,
+                65,
+                65,
+                65,
+                0,
+                0,
+                0,
+                0,
+                65,
+                65
+              ],
+              "launch": 6971,
+              "hold": 5
+            }
+          },
+          "j6971-a6": {
+            "131": {
+              "gap": 131,
+              "x16": 14680,
+              "label": "baseline",
+              "pads": [
+                3,
+                3,
+                3,
+                3,
+                65,
+                65,
+                65,
+                65,
+                65,
+                65,
+                2,
+                65,
+                65,
+                65,
+                65,
+                65,
+                65,
+                0,
+                0,
+                0,
+                0,
+                65,
+                65
+              ],
+              "launch": 6971,
+              "hold": 6
+            }
+          },
+          "j6971-a7": {
+            "131": {
+              "gap": 131,
+              "x16": 14680,
+              "label": "baseline",
+              "pads": [
+                3,
+                3,
+                3,
+                3,
+                65,
+                65,
+                65,
+                65,
+                65,
+                65,
+                2,
+                65,
+                65,
+                65,
+                65,
+                65,
+                65,
+                0,
+                0,
+                0,
+                0,
+                65,
+                65
+              ],
+              "launch": 6971,
+              "hold": 7
+            }
+          }
+        }
+      }
+    },
+    "qualifying": 1
+  },
+  "native": {
+    "baseline": {
+      "receipt": {
+        "batch": "prep-0",
+        "trials": 2,
+        "advances": 7347,
+        "trace_sha256": "2446c2f4ca581995f710d1d586d42d63fab234033786c8d58f257e7902f251aa"
+      },
+      "paths": {
+        "p0-a4": {
+          "bridge": {
+            "frame": 6982,
+            "x": 918.0625,
+            "y": 138,
+            "camera": 787,
+            "separation": 131,
+            "speed": 40,
+            "y_speed": 1,
+            "force": 32,
+            "facing": 2,
+            "moving": 1,
+            "state": 1,
+            "engine": 8,
+            "timer": 0,
+            "collision": 255,
+            "scroll": 3,
+            "destination": [
+              47,
+              0
+            ],
+            "slots": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "ids": [
+              0,
+              0,
+              6,
+              39,
+              0,
+              0
+            ]
+          },
+          "shore": {
+            "frame": 7044,
+            "x": 999.5625,
+            "y": 122,
+            "camera": 815,
+            "separation": 184,
+            "speed": 24,
+            "y_speed": 4,
+            "force": 64,
+            "facing": 2,
+            "moving": 1,
+            "state": 1,
+            "engine": 8,
+            "timer": 0,
+            "collision": 255,
+            "scroll": 1,
+            "destination": [
+              47,
+              0
+            ],
+            "slots": [
+              1,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "ids": [
+              13,
+              0,
+              6,
+              39,
+              0,
+              0
+            ]
+          },
+          "support": null,
+          "head": {
+            "frame": 6976,
+            "x": 903.0625,
+            "y": 142,
+            "camera": 772,
+            "separation": 131,
+            "speed": 40,
+            "y_speed": -3,
+            "force": 112,
+            "facing": 2,
+            "moving": 1,
+            "state": 1,
+            "engine": 8,
+            "timer": 0,
+            "collision": 255,
+            "scroll": 3,
+            "destination": [
+              47,
+              0
+            ],
+            "slots": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "ids": [
+              0,
+              0,
+              6,
+              39,
+              0,
+              0
+            ]
+          },
+          "west_stop": {
+            "frame": 6986,
+            "x": 927.0625,
+            "y": 146,
+            "camera": 797,
+            "separation": 130,
+            "speed": 0,
+            "y_speed": 3,
+            "force": 64,
+            "facing": 2,
+            "moving": 1,
+            "state": 1,
+            "engine": 8,
+            "timer": 16,
+            "collision": 254,
+            "scroll": 3,
+            "destination": [
+              47,
+              0
+            ],
+            "slots": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "ids": [
+              0,
+              0,
+              6,
+              39,
+              0,
+              0
+            ]
+          }
+        },
+        "p0-a5": {
+          "bridge": {
+            "frame": 6982,
+            "x": 918.0625,
+            "y": 152,
+            "camera": 787,
+            "separation": 131,
+            "speed": 40,
+            "y_speed": 3,
+            "force": 32,
+            "facing": 2,
+            "moving": 1,
+            "state": 1,
+            "engine": 8,
+            "timer": 0,
+            "collision": 255,
+            "scroll": 3,
+            "destination": [
+              47,
+              0
+            ],
+            "slots": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "ids": [
+              0,
+              0,
+              6,
+              39,
+              0,
+              0
+            ]
+          },
+          "shore": {
+            "frame": 7044,
+            "x": 1073.0625,
+            "y": 145,
+            "camera": 852,
+            "separation": 221,
+            "speed": 40,
+            "y_speed": 4,
+            "force": 144,
+            "facing": 2,
+            "moving": 1,
+            "state": 1,
+            "engine": 8,
+            "timer": 0,
+            "collision": 255,
+            "scroll": 3,
+            "destination": [
+              47,
+              0
+            ],
+            "slots": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "ids": [
+              13,
+              0,
+              0,
+              39,
+              0,
+              0
+            ]
+          },
+          "support": null,
+          "head": {
+            "frame": 6976,
+            "x": 903.0625,
+            "y": 141,
+            "camera": 772,
+            "separation": 131,
+            "speed": 40,
+            "y_speed": 0,
+            "force": 112,
+            "facing": 2,
+            "moving": 1,
+            "state": 1,
+            "engine": 8,
+            "timer": 0,
+            "collision": 255,
+            "scroll": 3,
+            "destination": [
+              47,
+              0
+            ],
+            "slots": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "ids": [
+              0,
+              0,
+              6,
+              39,
+              0,
+              0
+            ]
+          },
+          "west_stop": null
+        }
+      }
+    }
+  },
+  "pinned": null
+}
