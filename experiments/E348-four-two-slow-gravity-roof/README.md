@@ -81,3 +81,47 @@ nonpositive. The resulting maximum prior position at each speed
 bounds every proposed dry first departure. Only a relaxed fall root
 that also passes this position-and-speed check earns the previously
 defined controller scout.
+
+## Result
+
+The force-144 control matches the original disassembly model for
+all 256 position fractions. The force-96 corner control matches
+six pinned movement updates. The loaded terrain has no material
+above Y64 on the way to the turn, apart from coins. A head bump
+cannot shorten the slow arc that actually establishes Y32 support.
+
+The two tranches complete all **11** distinct slow fall profiles in
+**33,789,332** movement checks across completed profiles. The first
+tranche reaches its limit with two force-112 profiles left, which
+complete in the second tranche. The relaxed turn finds 485
+force-96 and 1,066 force-112 combinations of release date, fall
+profile, position and raw speed that can project a 7710 return if
+given a free slow-jump setup.
+
+Charging the retained slow jump removes every combination. A
+force-96 first departure is possible no earlier than **7632** in
+the position model. A force-112 departure can occur on **7631**
+only at raw speed **+15 or higher**, while every compatible
+relaxed turn on that date needs a slower arrival. The remaining
+dates have no qualifying overlap. Starting on 7633, the original
+relaxed table already covers all 820 geometric first-departure
+pairs, so delaying the same dry fall leaves less time without
+adding another pair. The fixed east-wall bound is X814.25.
+
+The result covers a grounded no-jump run-off after the retained
+slow jump. Direct jumping or a different collision geometry at
+the roof edge remains outside the comparison. No new emulator
+movie qualifies for the World 8 latch or playable split test.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+mkdir -p local/experiments/E348
+python3 -B experiments/E348-four-two-slow-gravity-roof/slow.py \
+  > local/experiments/E348/screen.json
+python3 -B experiments/E348-four-two-slow-gravity-roof/slow.py --budget 8000000 \
+  --remaining local/experiments/E348/screen.json \
+  > local/experiments/E348/remaining.json
+python3 -B experiments/E348-four-two-slow-gravity-roof/slow.py --report \
+  | diff -u experiments/E348-four-two-slow-gravity-roof/evidence.json -
+```
