@@ -1,0 +1,663 @@
+{
+  "archive": {
+    "distinct_origins": {
+      "7142": 30,
+      "7143": 30,
+      "7144": 30,
+      "7145": 16,
+      "7146": 16,
+      "7147": 15
+    },
+    "e071": {
+      "measurement": "local native",
+      "source_movie": "experiments/E071-four-two-one-bump/candidates/first-pipe.fm2",
+      "source_sha256": "09c7f55f512f9530d891c1b57f3513d0c61d147d74efa322289683cb6bdb08f7",
+      "trace_sha256": "e0951a32cde1dc24a6df0a0047f16857094f2b7107cc6b22de382b8012a10aee"
+    },
+    "e071_controls": {
+      "j7095-h14-prep0": {
+        "-1 correction": 3,
+        "verified movement pairs": 10
+      },
+      "j7095-h21-prep0": {
+        "verified movement pairs": 10
+      },
+      "j7095-h24-prep0": {
+        "verified movement pairs": 10
+      },
+      "j7096-h16-prep0": {
+        "-1 correction": 3,
+        "verified movement pairs": 10
+      }
+    },
+    "e077": {
+      "body-001": {
+        "case": "j7147-both-both-h1-right",
+        "measurement": "local native",
+        "selected": [
+          {
+            "camera": 1211,
+            "frame": 7146,
+            "moving": 2,
+            "raw": -1,
+            "state": 0,
+            "timer": 15,
+            "x": 1332.375,
+            "y": 144,
+            "y_speed": 0
+          },
+          {
+            "camera": 1211,
+            "frame": 7159,
+            "moving": 1,
+            "raw": 17,
+            "state": 1,
+            "timer": 2,
+            "x": 1338.1875,
+            "y": 122,
+            "y_speed": 1
+          }
+        ],
+        "source_movie": "local/experiments/E071/tall-pipe-001/candidates/j7096-h16-prep0.fm2",
+        "source_sha256": "2c37fd7b28f6fe656518775c758714da279da88843ad01f5b146d35afc3fc44e",
+        "trace_sha256": "42fad43368024189e1bda166b8f8c75e201db3eba1c7d263dbb01586b87b3931",
+        "verified movement pairs": 14
+      },
+      "descending-001": {
+        "case": "j7147-left-left-h1-right",
+        "measurement": "local native",
+        "selected": [
+          {
+            "camera": 1211,
+            "frame": 7146,
+            "moving": 2,
+            "raw": -1,
+            "state": 0,
+            "timer": 15,
+            "x": 1332.375,
+            "y": 144,
+            "y_speed": 0
+          },
+          {
+            "camera": 1211,
+            "frame": 7159,
+            "moving": 1,
+            "raw": 9,
+            "state": 1,
+            "timer": 2,
+            "x": 1335.3125,
+            "y": 122,
+            "y_speed": 1
+          }
+        ],
+        "source_movie": "local/experiments/E071/tall-pipe-001/candidates/j7097-h16-prep0.fm2",
+        "source_sha256": "e7635a0d643f932f333b1a7970e545c02d9f69fd72bd849ef3a0e527b1ea9840",
+        "trace_sha256": "bfc1f94b077b4219c2853160aee4c0ef757fe584f210f2e7e0e00b48b02c4b6a",
+        "verified movement pairs": 14
+      },
+      "lower-001": {
+        "-1 correction": 4,
+        "case": "j7153-left-right-h7-right",
+        "measurement": "local native",
+        "selected": [
+          {
+            "camera": 1211,
+            "frame": 7146,
+            "moving": 2,
+            "raw": 0,
+            "state": 2,
+            "timer": 16,
+            "x": 1333.375,
+            "y": 140,
+            "y_speed": 4
+          },
+          {
+            "camera": 1211,
+            "frame": 7159,
+            "moving": 1,
+            "raw": 0,
+            "state": 2,
+            "timer": 14,
+            "x": 1330.0,
+            "y": 168,
+            "y_speed": 4
+          }
+        ],
+        "source_movie": "local/experiments/E071/tall-pipe-001/candidates/j7095-h14-prep0.fm2",
+        "source_sha256": "e2efedbef85251ef4c4f8543cf868b1d80ce445ef914b944f1f8cd6de12feddf",
+        "trace_sha256": "8eda5fbd75030c5f01c1017866ed79d695af55a7751769bf2810b0707becd3e8",
+        "verified movement pairs": 14
+      }
+    },
+    "earlier_lower_launches": [],
+    "ground_rejected_by_pace": {
+      "64": 3,
+      "112": 6,
+      "144": 8
+    },
+    "grounded": {
+      "64": 11,
+      "112": 6,
+      "128": 24,
+      "144": 8
+    },
+    "live_rows": 365,
+    "pinned_e260": {
+      "control": {
+        "end_of_descent": {
+          "camera": 1216,
+          "destination": [
+            47,
+            0
+          ],
+          "enemy_data_offset": 15,
+          "engine": 3,
+          "flags": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "force": 228,
+          "occupied": 4,
+          "raw": 14,
+          "saved_scroll": 0,
+          "timer": 0,
+          "x": 1348.9375,
+          "y": 176
+        },
+        "entry": 7161,
+        "latch": {
+          "camera": 1216,
+          "destination": [
+            47,
+            0
+          ],
+          "enemy_data_offset": 15,
+          "engine": 3,
+          "flags": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "force": 228,
+          "occupied": 4,
+          "raw": 14,
+          "saved_scroll": 0,
+          "timer": 0,
+          "x": 1348.9375,
+          "y": 128
+        },
+        "measurement": "pinned FCEUX",
+        "source_movie": "local/experiments/E236/remake.fm2",
+        "source_sha256": "5f437dd1c008536c4d2ca2a1d1a6589851c9621706de9cadd51736a8407e3f29",
+        "trace_sha256": "397f6f744f14be371e2d44913680029954300b9d93776c7717a819218db77f30"
+      },
+      "early": {
+        "end_of_descent": {
+          "camera": 1264,
+          "destination": [
+            66,
+            8
+          ],
+          "enemy_data_offset": 18,
+          "engine": 3,
+          "flags": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "force": 132,
+          "occupied": 4,
+          "raw": 16,
+          "saved_scroll": 1,
+          "timer": 0,
+          "x": 1348.0625,
+          "y": 176
+        },
+        "entry": 7160,
+        "latch": {
+          "camera": 1216,
+          "destination": [
+            47,
+            0
+          ],
+          "enemy_data_offset": 15,
+          "engine": 3,
+          "flags": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "force": 132,
+          "occupied": 4,
+          "raw": 16,
+          "saved_scroll": 1,
+          "timer": 0,
+          "x": 1348.0625,
+          "y": 128
+        },
+        "measurement": "pinned FCEUX",
+        "source_movie": "local/experiments/E260/remake-early.fm2",
+        "source_sha256": "d9988b877f5ae52524e8c98e1d13d3120f9aeb47a06436cbbb8b927e99a2fdea",
+        "trace_sha256": "7a335c5b8badef54ae8dc3246c5e28d4492179dcdc53ac47d8845107ed6a9ef7"
+      }
+    },
+    "pinned_e320": {
+      "earliest": {
+        "checked": 9,
+        "latch_checks": [
+          7158
+        ],
+        "movie_sha256": "80327f0940442e85fc92d04c6de7b4def1740c95ae21004a72e19e5dcb4ac693",
+        "trace_sha256": "76326edb260f5bc8a5581f21525e3d33e61271158c7d37b7f6092cd4a05197b1"
+      },
+      "entry-01": {
+        "checked": 1105,
+        "corrections": {
+          "-1": 1105
+        },
+        "trace_sha256": "aab0950dbce43ee0512b2cf00c17b3062e4dbe761f57c73969c362fa4eb37064"
+      },
+      "entry-02": {
+        "checked": 0,
+        "corrections": {},
+        "trace_sha256": "20d1ba3cf88f10497f5f10f9d6135a188ac4b8e635ca86c9e641fba8443df934"
+      },
+      "entry-03": {
+        "checked": 0,
+        "corrections": {},
+        "trace_sha256": "41ec0d44800f74213830acb062b938100a18292451979e64db70d18f463f7572"
+      },
+      "nearest": {
+        "checked": 12,
+        "latch_checks": [],
+        "movie_sha256": "27f2324255f17691f017256bab4f61ec49e2bb0bcad4a6cece14a18c8e8a37b4",
+        "trace_sha256": "98d3bd93074b17eba9ac3b1560b466d98c8a8fbb61f05f42079c52a412687aa5"
+      }
+    },
+    "reference": {
+      "j7095-h14-prep0": [
+        {
+          "camera": 1208,
+          "frame": 7144,
+          "moving": 1,
+          "raw": 40,
+          "state": 2,
+          "timer": 0,
+          "x": 1330.9375,
+          "y": 132,
+          "y_speed": 4
+        },
+        {
+          "camera": 1211,
+          "frame": 7145,
+          "moving": 1,
+          "raw": 0,
+          "state": 2,
+          "timer": 16,
+          "x": 1332.4375,
+          "y": 136,
+          "y_speed": 4
+        },
+        {
+          "camera": 1211,
+          "frame": 7146,
+          "moving": 1,
+          "raw": 0,
+          "state": 2,
+          "timer": 16,
+          "x": 1331.4375,
+          "y": 140,
+          "y_speed": 4
+        },
+        {
+          "camera": 1211,
+          "frame": 7147,
+          "moving": 1,
+          "raw": 0,
+          "state": 2,
+          "timer": 16,
+          "x": 1330.4375,
+          "y": 144,
+          "y_speed": 4
+        }
+      ],
+      "j7095-h21-prep0": [
+        {
+          "camera": 1208,
+          "frame": 7144,
+          "moving": 1,
+          "raw": 40,
+          "state": 1,
+          "timer": 0,
+          "x": 1330.9375,
+          "y": 125,
+          "y_speed": 4
+        },
+        {
+          "camera": 1211,
+          "frame": 7145,
+          "moving": 1,
+          "raw": 40,
+          "state": 0,
+          "timer": 0,
+          "x": 1333.4375,
+          "y": 128,
+          "y_speed": 0
+        },
+        {
+          "camera": 1213,
+          "frame": 7146,
+          "moving": 1,
+          "raw": 40,
+          "state": 0,
+          "timer": 0,
+          "x": 1335.9375,
+          "y": 128,
+          "y_speed": 0
+        },
+        {
+          "camera": 1216,
+          "frame": 7147,
+          "moving": 1,
+          "raw": 40,
+          "state": 0,
+          "timer": 0,
+          "x": 1338.4375,
+          "y": 128,
+          "y_speed": 0
+        }
+      ],
+      "j7095-h24-prep0": [
+        {
+          "camera": 1208,
+          "frame": 7144,
+          "moving": 1,
+          "raw": 40,
+          "state": 1,
+          "timer": 0,
+          "x": 1330.9375,
+          "y": 112,
+          "y_speed": 4
+        },
+        {
+          "camera": 1211,
+          "frame": 7145,
+          "moving": 1,
+          "raw": 40,
+          "state": 1,
+          "timer": 0,
+          "x": 1333.4375,
+          "y": 116,
+          "y_speed": 4
+        },
+        {
+          "camera": 1213,
+          "frame": 7146,
+          "moving": 1,
+          "raw": 40,
+          "state": 1,
+          "timer": 0,
+          "x": 1335.9375,
+          "y": 120,
+          "y_speed": 4
+        },
+        {
+          "camera": 1216,
+          "frame": 7147,
+          "moving": 1,
+          "raw": 40,
+          "state": 1,
+          "timer": 0,
+          "x": 1338.4375,
+          "y": 124,
+          "y_speed": 4
+        }
+      ],
+      "j7096-h16-prep0": [
+        {
+          "camera": 1208,
+          "frame": 7144,
+          "moving": 1,
+          "raw": 40,
+          "state": 1,
+          "timer": 0,
+          "x": 1330.9375,
+          "y": 142,
+          "y_speed": 4
+        },
+        {
+          "camera": 1211,
+          "frame": 7145,
+          "moving": 1,
+          "raw": 0,
+          "state": 0,
+          "timer": 16,
+          "x": 1332.4375,
+          "y": 144,
+          "y_speed": 0
+        },
+        {
+          "camera": 1211,
+          "frame": 7146,
+          "moving": 1,
+          "raw": 0,
+          "state": 0,
+          "timer": 16,
+          "x": 1331.4375,
+          "y": 144,
+          "y_speed": 0
+        },
+        {
+          "camera": 1211,
+          "frame": 7147,
+          "moving": 1,
+          "raw": 0,
+          "state": 2,
+          "timer": 16,
+          "x": 1330.4375,
+          "y": 144,
+          "y_speed": 0
+        }
+      ]
+    },
+    "unsupported": []
+  },
+  "first_contact": {
+    "deep_y": [
+      133,
+      143
+    ],
+    "first_east_side_x": 1342,
+    "first_foot_x": 1332,
+    "first_west_side_x": 1331,
+    "largest_next_y_after_air_miss": 132,
+    "reset_bounds": [
+      {
+        "frame": 7145,
+        "kind": "7145 cap line west reset",
+        "post_x": 1332.4375,
+        "pre_x": 1333.4375,
+        "terminal_bound": 1347.4375
+      },
+      {
+        "frame": 7146,
+        "kind": "previous right foot misses",
+        "post_x": 1333.4375,
+        "pre_x": 1334.4375,
+        "terminal_bound": 1347.4375
+      },
+      {
+        "frame": 7147,
+        "kind": "previous right foot misses",
+        "post_x": 1333.4375,
+        "pre_x": 1334.4375,
+        "terminal_bound": 1346.4375
+      },
+      {
+        "frame": 7146,
+        "kind": "previous rising side misses",
+        "post_x": 1332.4375,
+        "pre_x": 1333.4375,
+        "terminal_bound": 1346.4375
+      },
+      {
+        "frame": 7147,
+        "kind": "previous rising side misses",
+        "post_x": 1332.4375,
+        "pre_x": 1333.4375,
+        "terminal_bound": 1345.4375
+      }
+    ],
+    "shallow_y": [
+      128,
+      132
+    ]
+  },
+  "relaxed": {
+    "closest_top": {
+      "camera": 1216,
+      "frame": 7148,
+      "raw": 35,
+      "saved_scroll": 2,
+      "source": "local/experiments/E071/tall-pipe-001/candidates/j7095-h21-prep0.fm2",
+      "start": 7142,
+      "timer": 0,
+      "x": 1338.9375
+    },
+    "counts": {
+      "advances": 866105,
+      "below pace": 100270,
+      "camera": 451781
+    },
+    "example": null,
+    "interrupted": null,
+    "layers": [
+      {
+        "advances": 150,
+        "frame": 7143,
+        "states": 150
+      },
+      {
+        "advances": 1050,
+        "frame": 7144,
+        "states": 690
+      },
+      {
+        "advances": 5115,
+        "frame": 7145,
+        "states": 1686
+      },
+      {
+        "advances": 18384,
+        "frame": 7146,
+        "states": 3170
+      },
+      {
+        "advances": 52953,
+        "frame": 7147,
+        "states": 8656
+      },
+      {
+        "advances": 132866,
+        "frame": 7148,
+        "states": 18696
+      },
+      {
+        "advances": 279084,
+        "frame": 7149,
+        "states": 27425
+      },
+      {
+        "advances": 427878,
+        "frame": 7150,
+        "states": 32361
+      },
+      {
+        "advances": 584506,
+        "frame": 7151,
+        "states": 35463
+      },
+      {
+        "advances": 741119,
+        "frame": 7152,
+        "states": 29631
+      },
+      {
+        "advances": 839711,
+        "frame": 7153,
+        "states": 16059
+      },
+      {
+        "advances": 866105,
+        "frame": 7154,
+        "states": 3984
+      },
+      {
+        "advances": 866105,
+        "frame": 7155,
+        "states": 0
+      },
+      {
+        "advances": 866105,
+        "frame": 7156,
+        "states": 0
+      },
+      {
+        "advances": 866105,
+        "frame": 7157,
+        "states": 0
+      },
+      {
+        "advances": 866105,
+        "frame": 7158,
+        "states": 0
+      },
+      {
+        "advances": 866105,
+        "frame": 7159,
+        "states": 0
+      },
+      {
+        "advances": 866105,
+        "frame": 7160,
+        "states": 0
+      }
+    ],
+    "qualifying": 0,
+    "unheld_corrections": [
+      {
+        "count": 1167,
+        "direction": "west",
+        "frame": 7145
+      },
+      {
+        "count": 3666,
+        "direction": "west",
+        "frame": 7146
+      },
+      {
+        "count": 1599,
+        "direction": "west",
+        "frame": 7147
+      },
+      {
+        "count": 220,
+        "direction": "west",
+        "frame": 7148
+      }
+    ]
+  }
+}

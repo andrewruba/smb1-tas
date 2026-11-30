@@ -75,3 +75,56 @@ body supports in these E071 observations.
    generous contact allowance passes. Keep FM2 commands and both
    ports except the intended controller 1 masks, and keep bulk
    output in `local/experiments/E398/`.
+
+## Results
+
+The E071 archive contains 365 live 47/0 poses at camera X1216
+or earlier on 7135–7147. Its 49 grounded poses are on Y64,
+Y112, Y128 and Y144. No earlier lower footing appears on
+7135–7141. All eight grounded Y144 rows on 7142–7147 fail the
+horizontal pace bound before ordered collision exploration.
+The focused E071 and E077 controls match 82 ordered movement
+pairs. The two pinned E260 latch rows reproduce zero and
++1 saved scroll and their respective descent destinations.
+
+At X1333.4375 on 7145, the right foot already samples the
+pipe. A descending Y128–132 sample snaps to Y128, clearing
+the post-landing side probes. A descending Y133–143 sample
+stops immediately. From Y127 or above on the prior update, a dry
+fall of at most five pixels cannot skip the shallow band.
+Delaying the horizontal foot sample instead must leave its
+prior position west of X1332. A rising first side stop needs
+the earlier X1331 threshold and reaches even less X after
+its correction. These are necessary position bounds with
+favorable movement after the reset.
+
+| First reset | Latest pre-correction X | Post-correction X | Bound on 7160 |
+| --- | ---: | ---: | ---: |
+| 7145 cap line | 1333.4375 | 1332.4375 | 1347.4375 |
+| 7146, previously outside the right foot | 1334.4375 | 1333.4375 | 1347.4375 |
+| 7147, previously outside the right foot | 1334.4375 | 1333.4375 | 1346.4375 |
+| 7146, previously outside the rising side | 1333.4375 | 1332.4375 | 1346.4375 |
+
+The ordered comparison starts from 137 distinct achieved
+full movement states on 7142–7147. It grants horizontal
+acceleration and jump choices independently, checks actual
+feet before sides and keeps the real camera and timer.
+The comparison completes **866,105** ordered probe advances,
+with no cap reached. The peak layer has 35,463 states. All
+remaining states lose the camera condition by 7155. No
+unheld east correction appears. The farthest granted Y128
+landing is **X1338.9375** at camera X1216 on 7148, 9.0625
+pixels west of the mouth, with +2 saved scroll.
+
+No ordered branch can reach the mouth and preserve the
+destination through descent. No exact input continuation or
+new emulator replay is needed for these starting states. A
+different earlier approach that already holds more camera
+separation remains outside the comparison.
+
+[Compact evidence](evidence.json)
+
+```sh
+python3 -B experiments/E398-four-two-e071-late-source-stop/late_stop.py screen \
+  | diff -u experiments/E398-four-two-e071-late-source-stop/evidence.json -
+```
