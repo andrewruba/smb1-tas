@@ -76,3 +76,43 @@ qualifying movie independently from power-on in FCEUX. An actual
 6843 pass earns a separately bounded correct source and World 8 timing
 check. Store generated traces and unselected movies under
 `local/experiments/E370/`.
+
+## Result
+
+The shared-prefix comparison uses 10,177,369 exact moves and 45,063
+reverse position and speed pairs. It reproduces all 17,155 E366
+first contacts on 6787 and their leading X468.8125. It completes the
+departures on 6782–6784 and therefore closes the first-contact dates
+**6788 and 6789**. These dates have 90,152 and 213,018 distinct
+first contacts respectively. The best on either date is
+**X468.9375/Y117 at camera X357**. The farthest-west camera is X355
+with a westward side correction.
+
+The western prefix reaches the state limit on 6785, and the partial
+frame-6785 departure reaches its state limit on 6788. A separate
+search for each later contact date narrows the allowed earlier states.
+That completes the 6787-departure to 6792-contact partition with
+**140,396** first deep feet, best X468.8125/Y117 at camera X357.
+The other checked late-date partitions reach their width or advance
+limits. The 48 million exact-movement and 182,302 reverse checks
+include a repeat of the shared-prefix calculation after its summary
+failed to serialize. The saved evidence identifies the completed
+partitions and the exact limits of the partial ones.
+
+Six selected E363 carries complete **2,035,704** movement checks.
+All branches lose the joint pace and camera condition by 6798.
+No model candidate qualifies for controller playback or a timing
+replay. Contacts on 6790 or later from the unfinished departures
+remain open within the ordinary first-crossing scope.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+mkdir -p local/experiments/E370
+for stage in screen carry dates; do
+  python3 -B experiments/E370-four-two-upper-gap-contact-partitions/partition.py "$stage" \
+    > "local/experiments/E370/$stage.json"
+done
+python3 -B experiments/E370-four-two-upper-gap-contact-partitions/partition.py report \
+  | diff -u experiments/E370-four-two-upper-gap-contact-partitions/evidence.json -
+```
