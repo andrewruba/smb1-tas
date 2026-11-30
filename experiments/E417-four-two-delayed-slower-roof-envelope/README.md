@@ -110,3 +110,41 @@ controller inputs before it can earn a movie.
 The dated bound covers first ordinary Y32 support and continuous
 ground steering to its first fall. Earlier room entry, impulses,
 renewed roof jumps and later first arrivals are separate.
+
+## Completed audits and release comparison
+
+The independent displacement recurrence checks all 25 release X,
+speed and date pairs across all 23 landing dates. It reproduces
+the compulsory late braking costs and leaves at most 7 spare
+position units for the zero signature and 24 for 248. A separate
+reverse position pass agrees with E414's masks at every scanned
+date and speed. The independent displacement bound and E414's
+position masks also agree on the starting dates. The two audits
+use 1,142,778 signed-speed relaxations combined. The full per-pair
+displacements are saved locally with a hash in the evidence.
+
+The union keeps the broader one-update allowance for both
+signatures. It adds three X/speed pairs per date beyond the
+four-update bound in zero and 27 per date in 248. The resulting
+raw-speed ranges are 36–39 and 32–39, respectively. The motion
+fields and fall signatures match the pinned dry controls. Every
+new slower starting state is a grant. The counts below distinguish
+admitted slower grants from states they added beyond the ground
+paths already present at that frame.
+
+| Signature | Slower pairs per date | Admitted slower grants | Slower states added | Ground moves | Peak states | Completed through | Matches |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Zero | 19 | 55,936 | 15,544 | 7,493,883 | 24,235 | 7630 | 0 |
+| 248 | 130 | 382,720 | 86,424 | 42,990,447 | 146,919 | 7631 | 0 |
+
+Both comparisons complete within the arithmetic, root, movement,
+width and time caps. No unexplained mask discrepancy or earlier
+release remains inside the compared scope. The verified World 8
+latch remains on 7711, with playable 8-1 on 7933.
+
+[Evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+python3 -B experiments/E417-four-two-delayed-slower-roof-envelope/delayed_slower.py \
+  | diff -u experiments/E417-four-two-delayed-slower-roof-envelope/evidence.json -
+```

@@ -73,3 +73,32 @@ state in these three groups from the fixed E130 controller prefix.
 Work outside the one E130 jump timing or the three 6940 camera
 groups remains separate. Keep compact findings here and put bulk
 observations under ignored `local/experiments/E419/`.
+
+## Results
+
+The [exact comparison](evidence.json) matches all 19 precontact and
+23 held updates in the pinned control. It completes all three camera
+groups in 276,454 movement and bound checks. Peak width is 9,350.
+All 206 archived modeled states occur in the reachable opening.
+
+| Camera X | Exact first contacts | Archived overlap | Best held separation |
+| --- | ---: | ---: | ---: |
+| 744 | 6,498 | 4 | Below 131 |
+| 745 | 4,501 | 152 | 131.75 |
+| 746 | 102 | 50 | Below 131 |
+
+The camera-X745 leader ends its hold on 6963 at X876.75 and raw
+speed 24, tying the pinned thin-strip control. Its favorable 6982
+position bound is X920.5. The route still needs one quarter pixel
+to hold 132 integer camera pixels. No stronger hold or joint
+projection earns a new original-start replay. The best verified
+World 8 pipe entry remains 7711. [Result row](results.csv)
+
+Together with E416, this completes the exact carry for all nine
+geometric projections in the scoped first descending deep-foot
+family.
+
+```sh
+python3 -B experiments/E419-four-two-first-deep-strip-earlier-carry/earlier.py \
+  | diff -u experiments/E419-four-two-first-deep-strip-earlier-carry/evidence.json -
+```
