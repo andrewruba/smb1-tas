@@ -1,0 +1,901 @@
+{
+  "terrain_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+  "parents": {
+    "early": {
+      "movie_sha256": "2c81fbd428bd022fddb86d6e1730abf0da8581e1be973e4782464be8d6e80790",
+      "trace_sha256": "17f3af9d6bf9a8c530857c26dcc1a5cd401c4c09c5ec09e45661be70744b9a1f",
+      "actual_latch": 7712,
+      "matched_movement_updates": 55,
+      "support": {
+        "frame": 7657,
+        "x": 944.0625,
+        "y": 128,
+        "raw": -24,
+        "state": 0,
+        "y_speed": 0,
+        "sides": 3
+      },
+      "checkpoint": {
+        "frame": 7710,
+        "x": 816.6875,
+        "y": 125,
+        "raw": -40,
+        "state": 1,
+        "y_speed": 4,
+        "sides": 3
+      }
+    },
+    "middle": {
+      "movie_sha256": "f816bf543127b1fe45267f6de26a8db7ffa5a615d78f18aee2b0295be97a4b26",
+      "trace_sha256": "390c56756bd8f57ff90737f5352fe784869e6df8168bb3b8e58cb7a93fe715b8",
+      "actual_latch": 7712,
+      "matched_movement_updates": 54,
+      "support": {
+        "frame": 7658,
+        "x": 941.3125,
+        "y": 128,
+        "raw": -24,
+        "state": 0,
+        "y_speed": 0,
+        "sides": 3
+      },
+      "checkpoint": {
+        "frame": 7710,
+        "x": 816.3125,
+        "y": 128,
+        "raw": -40,
+        "state": 0,
+        "y_speed": 0,
+        "sides": 3
+      }
+    },
+    "fast": {
+      "movie_sha256": "f3e4c2246d84e1507024ed97f45279674d0309588402e1f5086a36627aefd66c",
+      "trace_sha256": "29bbc0439dbcb80b4608ca1351a88520835d00a570d9e3b60955827bcb7c77c5",
+      "actual_latch": 7711,
+      "matched_movement_updates": 52,
+      "support": {
+        "frame": 7659,
+        "x": 937.75,
+        "y": 128,
+        "raw": -24,
+        "state": 0,
+        "y_speed": 0,
+        "sides": 3
+      },
+      "checkpoint": {
+        "frame": 7710,
+        "x": 815.1875,
+        "y": 125,
+        "raw": -40,
+        "state": 1,
+        "y_speed": 4,
+        "sides": 3
+      }
+    }
+  },
+  "modeled": {
+    "early": {
+      "schedules": 351,
+      "advances": 17951,
+      "head_contacts": 213,
+      "middle_passes": 203,
+      "left_supports": 11,
+      "latches": {
+        "7710": 0,
+        "7711": 0,
+        "7712": 0,
+        "7713": 11,
+        "7714": 0
+      },
+      "leading": {
+        "j7670-a16": {
+          "launch": 7670,
+          "hold": 16,
+          "head": {
+            "frame": 7688,
+            "x": 874.5625,
+            "y": 60,
+            "raw": -40,
+            "state": 1,
+            "y_speed": 1,
+            "sides": 3
+          },
+          "middle_pass": {
+            "frame": 7698,
+            "x": 849.5625,
+            "y": 92,
+            "raw": -40,
+            "state": 1,
+            "y_speed": 4,
+            "sides": 3
+          },
+          "left_support": {
+            "frame": 7707,
+            "x": 827.0625,
+            "y": 128,
+            "raw": -40,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          },
+          "intervening_ground": null,
+          "latch": {
+            "frame": 7713,
+            "x": 812.0625,
+            "y": 128,
+            "raw": -40,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          },
+          "deadline": {
+            "frame": 7710,
+            "x": 819.5625,
+            "y": 128,
+            "raw": -40,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          },
+          "down_7712": {
+            "frame": 7712,
+            "x": 814.625,
+            "y": 128,
+            "raw": -39,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          },
+          "last_sample": {
+            "frame": 7712,
+            "x": 814.5625,
+            "y": 128,
+            "raw": -40,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          }
+        },
+        "j7669-a16": {
+          "launch": 7669,
+          "hold": 16,
+          "head": {
+            "frame": 7687,
+            "x": 877.0625,
+            "y": 60,
+            "raw": -40,
+            "state": 1,
+            "y_speed": 1,
+            "sides": 3
+          },
+          "middle_pass": {
+            "frame": 7698,
+            "x": 849.5625,
+            "y": 96,
+            "raw": -40,
+            "state": 1,
+            "y_speed": 4,
+            "sides": 3
+          },
+          "left_support": {
+            "frame": 7707,
+            "x": 827.0625,
+            "y": 128,
+            "raw": -40,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          },
+          "intervening_ground": null,
+          "latch": {
+            "frame": 7713,
+            "x": 812.0625,
+            "y": 128,
+            "raw": -40,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          },
+          "deadline": {
+            "frame": 7710,
+            "x": 819.5625,
+            "y": 128,
+            "raw": -40,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          },
+          "down_7712": {
+            "frame": 7712,
+            "x": 814.625,
+            "y": 128,
+            "raw": -39,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          },
+          "last_sample": {
+            "frame": 7712,
+            "x": 814.5625,
+            "y": 128,
+            "raw": -40,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          }
+        }
+      }
+    },
+    "middle": {
+      "schedules": 351,
+      "advances": 18344,
+      "head_contacts": 213,
+      "middle_passes": 268,
+      "left_supports": 32,
+      "latches": {
+        "7710": 0,
+        "7711": 0,
+        "7712": 0,
+        "7713": 32,
+        "7714": 0
+      },
+      "leading": {
+        "j7670-a16": {
+          "launch": 7670,
+          "hold": 16,
+          "head": {
+            "frame": 7688,
+            "x": 874.125,
+            "y": 60,
+            "raw": -40,
+            "state": 1,
+            "y_speed": 1,
+            "sides": 3
+          },
+          "middle_pass": {
+            "frame": 7697,
+            "x": 851.625,
+            "y": 88,
+            "raw": -40,
+            "state": 1,
+            "y_speed": 4,
+            "sides": 3
+          },
+          "left_support": {
+            "frame": 7707,
+            "x": 826.625,
+            "y": 128,
+            "raw": -40,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          },
+          "intervening_ground": null,
+          "latch": {
+            "frame": 7713,
+            "x": 811.6875,
+            "y": 128,
+            "raw": -39,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          },
+          "deadline": {
+            "frame": 7710,
+            "x": 819.125,
+            "y": 128,
+            "raw": -40,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          },
+          "down_7712": {
+            "frame": 7712,
+            "x": 814.1875,
+            "y": 128,
+            "raw": -39,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          },
+          "last_sample": {
+            "frame": 7712,
+            "x": 814.125,
+            "y": 128,
+            "raw": -40,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          }
+        },
+        "j7671-a17": {
+          "launch": 7671,
+          "hold": 17,
+          "head": {
+            "frame": 7688,
+            "x": 874.125,
+            "y": 61,
+            "raw": -40,
+            "state": 1,
+            "y_speed": 1,
+            "sides": 3
+          },
+          "middle_pass": {
+            "frame": 7697,
+            "x": 851.625,
+            "y": 89,
+            "raw": -40,
+            "state": 1,
+            "y_speed": 4,
+            "sides": 3
+          },
+          "left_support": {
+            "frame": 7707,
+            "x": 826.625,
+            "y": 128,
+            "raw": -40,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          },
+          "intervening_ground": null,
+          "latch": {
+            "frame": 7713,
+            "x": 811.6875,
+            "y": 128,
+            "raw": -39,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          },
+          "deadline": {
+            "frame": 7710,
+            "x": 819.125,
+            "y": 128,
+            "raw": -40,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          },
+          "down_7712": {
+            "frame": 7712,
+            "x": 814.1875,
+            "y": 128,
+            "raw": -39,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          },
+          "last_sample": {
+            "frame": 7712,
+            "x": 814.125,
+            "y": 128,
+            "raw": -40,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          }
+        }
+      }
+    },
+    "fast": {
+      "schedules": 351,
+      "advances": 16631,
+      "head_contacts": 196,
+      "middle_passes": 248,
+      "left_supports": 54,
+      "latches": {
+        "7710": 0,
+        "7711": 0,
+        "7712": 0,
+        "7713": 54,
+        "7714": 0
+      },
+      "leading": {
+        "j7671-a18": {
+          "launch": 7671,
+          "hold": 18,
+          "head": {
+            "frame": 7688,
+            "x": 873.0,
+            "y": 61,
+            "raw": -40,
+            "state": 1,
+            "y_speed": 1,
+            "sides": 3
+          },
+          "middle_pass": {
+            "frame": 7697,
+            "x": 850.5,
+            "y": 92,
+            "raw": -40,
+            "state": 1,
+            "y_speed": 4,
+            "sides": 3
+          },
+          "left_support": {
+            "frame": 7706,
+            "x": 828.0,
+            "y": 128,
+            "raw": -40,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          },
+          "intervening_ground": null,
+          "latch": {
+            "frame": 7713,
+            "x": 810.5625,
+            "y": 128,
+            "raw": -39,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          },
+          "deadline": {
+            "frame": 7710,
+            "x": 818.0,
+            "y": 128,
+            "raw": -40,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          },
+          "down_7712": {
+            "frame": 7712,
+            "x": 813.0625,
+            "y": 128,
+            "raw": -39,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          },
+          "last_sample": {
+            "frame": 7712,
+            "x": 813.0,
+            "y": 128,
+            "raw": -40,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          }
+        },
+        "j7671-a19": {
+          "launch": 7671,
+          "hold": 19,
+          "head": {
+            "frame": 7688,
+            "x": 873.0,
+            "y": 61,
+            "raw": -40,
+            "state": 1,
+            "y_speed": 1,
+            "sides": 3
+          },
+          "middle_pass": {
+            "frame": 7697,
+            "x": 850.5,
+            "y": 92,
+            "raw": -40,
+            "state": 1,
+            "y_speed": 4,
+            "sides": 3
+          },
+          "left_support": {
+            "frame": 7706,
+            "x": 828.0,
+            "y": 128,
+            "raw": -40,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          },
+          "intervening_ground": null,
+          "latch": {
+            "frame": 7713,
+            "x": 810.5625,
+            "y": 128,
+            "raw": -39,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          },
+          "deadline": {
+            "frame": 7710,
+            "x": 818.0,
+            "y": 128,
+            "raw": -40,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          },
+          "down_7712": {
+            "frame": 7712,
+            "x": 813.0625,
+            "y": 128,
+            "raw": -39,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          },
+          "last_sample": {
+            "frame": 7712,
+            "x": 813.0,
+            "y": 128,
+            "raw": -40,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          }
+        }
+      }
+    }
+  },
+  "native": {
+    "early": {
+      "advances": 7885,
+      "trace_sha256": "f2a1d9a523201da093d3572b58df9a85e61b47f4f752f9ee144bc536a3531475",
+      "observations": {
+        "j7670-a16": {
+          "movie_sha256": "27192fc13a7bb425c1d5ac83baa8e36f880d170c78e9220e01ccfee21e298d28",
+          "matched_moves": 56,
+          "latch": 7713,
+          "expected": {
+            "frame": 7713,
+            "x": 812.0625,
+            "y": 128,
+            "raw": -40,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          }
+        },
+        "j7669-a16": {
+          "movie_sha256": "a229c16d2ae37b7640e5eb5c89306b661173f6f7fd6365063a9da103e6487a92",
+          "matched_moves": 56,
+          "latch": 7713,
+          "expected": {
+            "frame": 7713,
+            "x": 812.0625,
+            "y": 128,
+            "raw": -40,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          }
+        }
+      }
+    },
+    "middle": {
+      "advances": 7882,
+      "trace_sha256": "c36778d4438ca0e3814146ff8eddcad7dd5bb8c01cabdb5dffc6e27dc98a1673",
+      "observations": {
+        "j7670-a16": {
+          "movie_sha256": "00fc9fd60846ade35507e5c4b92ae5308f113e798f0e5c4b7c62703475565312",
+          "matched_moves": 55,
+          "latch": 7713,
+          "expected": {
+            "frame": 7713,
+            "x": 811.6875,
+            "y": 128,
+            "raw": -39,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          }
+        },
+        "j7671-a17": {
+          "movie_sha256": "37685b96ad172c9ab187bc56a8e62cb4e171fdbc660dc44277364346c3432bf3",
+          "matched_moves": 55,
+          "latch": 7713,
+          "expected": {
+            "frame": 7713,
+            "x": 811.6875,
+            "y": 128,
+            "raw": -39,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          }
+        }
+      }
+    },
+    "fast": {
+      "advances": 7879,
+      "trace_sha256": "f90109374ccbf647cb25abbebe1ae204307d1a1df1c7b60dd453267a83b541bc",
+      "observations": {
+        "j7671-a18": {
+          "movie_sha256": "3e501bc3aa0fd0c6bfdb2a12adab50aad2374db1f71b94bc7eba0166027ee53c",
+          "matched_moves": 54,
+          "latch": 7713,
+          "expected": {
+            "frame": 7713,
+            "x": 810.5625,
+            "y": 128,
+            "raw": -39,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          }
+        },
+        "j7671-a19": {
+          "movie_sha256": "e9919058f038f50904809a6a1cd646dffc356dc833f25a5215730d1767150c56",
+          "matched_moves": 54,
+          "latch": 7713,
+          "expected": {
+            "frame": 7713,
+            "x": 810.5625,
+            "y": 128,
+            "raw": -39,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          }
+        }
+      }
+    }
+  },
+  "pinned": {
+    "parent": "fast",
+    "case": "j7671-a18",
+    "movie_sha256": "3e501bc3aa0fd0c6bfdb2a12adab50aad2374db1f71b94bc7eba0166027ee53c",
+    "trace_sha256": "3aafbc4c9c7cfaf2363ee3b82e28b9fae93c09fc3789493c2f4be26d5d55e1de",
+    "matched_samples": 56
+  },
+  "ground_tap": {
+    "schedules": 735,
+    "advances": 41823,
+    "latches": {
+      "7710": 0,
+      "7711": 0,
+      "7712": 60,
+      "7713": 539
+    },
+    "same_launch_control": {
+      "launch": 7670,
+      "hold": 16,
+      "head": {
+        "frame": 7688,
+        "x": 873.0,
+        "y": 60,
+        "raw": -40,
+        "state": 1,
+        "y_speed": 1,
+        "sides": 3
+      },
+      "middle_pass": {
+        "frame": 7697,
+        "x": 850.5,
+        "y": 88,
+        "raw": -40,
+        "state": 1,
+        "y_speed": 4,
+        "sides": 3
+      },
+      "left_support": {
+        "frame": 7707,
+        "x": 825.5,
+        "y": 128,
+        "raw": -40,
+        "state": 0,
+        "y_speed": 0,
+        "sides": 3
+      },
+      "intervening_ground": null,
+      "latch": {
+        "frame": 7713,
+        "x": 810.5625,
+        "y": 128,
+        "raw": -39,
+        "state": 0,
+        "y_speed": 0,
+        "sides": 3
+      },
+      "deadline": {
+        "frame": 7710,
+        "x": 818.0,
+        "y": 128,
+        "raw": -40,
+        "state": 0,
+        "y_speed": 0,
+        "sides": 3
+      },
+      "down_7712": {
+        "frame": 7712,
+        "x": 813.0625,
+        "y": 128,
+        "raw": -39,
+        "state": 0,
+        "y_speed": 0,
+        "sides": 3
+      },
+      "last_sample": {
+        "frame": 7712,
+        "x": 813.0,
+        "y": 128,
+        "raw": -40,
+        "state": 0,
+        "y_speed": 0,
+        "sides": 3
+      }
+    },
+    "leading": {
+      "7712": {
+        "launch": 7670,
+        "hold": 16,
+        "head": {
+          "frame": 7688,
+          "x": 872.25,
+          "y": 60,
+          "raw": -40,
+          "state": 1,
+          "y_speed": 1,
+          "sides": 3
+        },
+        "middle_pass": {
+          "frame": 7697,
+          "x": 849.75,
+          "y": 88,
+          "raw": -40,
+          "state": 1,
+          "y_speed": 4,
+          "sides": 3
+        },
+        "left_support": {
+          "frame": 7707,
+          "x": 824.75,
+          "y": 128,
+          "raw": -40,
+          "state": 0,
+          "y_speed": 0,
+          "sides": 3
+        },
+        "intervening_ground": null,
+        "latch": {
+          "frame": 7712,
+          "x": 812.3125,
+          "y": 128,
+          "raw": -39,
+          "state": 0,
+          "y_speed": 0,
+          "sides": 3
+        },
+        "deadline": {
+          "frame": 7710,
+          "x": 817.25,
+          "y": 128,
+          "raw": -40,
+          "state": 0,
+          "y_speed": 0,
+          "sides": 3
+        },
+        "down_7712": {
+          "frame": 7712,
+          "x": 812.3125,
+          "y": 128,
+          "raw": -39,
+          "state": 0,
+          "y_speed": 0,
+          "sides": 3
+        },
+        "last_sample": {
+          "frame": 7711,
+          "x": 814.75,
+          "y": 128,
+          "raw": -40,
+          "state": 0,
+          "y_speed": 0,
+          "sides": 3
+        },
+        "ground_tap": {
+          "frame": 7661,
+          "pad": ".L......"
+        }
+      },
+      "7713": {
+        "launch": 7670,
+        "hold": 16,
+        "head": {
+          "frame": 7688,
+          "x": 873.0,
+          "y": 60,
+          "raw": -40,
+          "state": 1,
+          "y_speed": 1,
+          "sides": 3
+        },
+        "middle_pass": {
+          "frame": 7697,
+          "x": 850.5,
+          "y": 88,
+          "raw": -40,
+          "state": 1,
+          "y_speed": 4,
+          "sides": 3
+        },
+        "left_support": {
+          "frame": 7707,
+          "x": 825.5,
+          "y": 128,
+          "raw": -40,
+          "state": 0,
+          "y_speed": 0,
+          "sides": 3
+        },
+        "intervening_ground": null,
+        "latch": {
+          "frame": 7713,
+          "x": 810.5625,
+          "y": 128,
+          "raw": -39,
+          "state": 0,
+          "y_speed": 0,
+          "sides": 3
+        },
+        "deadline": {
+          "frame": 7710,
+          "x": 818.0,
+          "y": 128,
+          "raw": -40,
+          "state": 0,
+          "y_speed": 0,
+          "sides": 3
+        },
+        "down_7712": {
+          "frame": 7712,
+          "x": 813.0625,
+          "y": 128,
+          "raw": -39,
+          "state": 0,
+          "y_speed": 0,
+          "sides": 3
+        },
+        "last_sample": {
+          "frame": 7712,
+          "x": 813.0,
+          "y": 128,
+          "raw": -40,
+          "state": 0,
+          "y_speed": 0,
+          "sides": 3
+        },
+        "ground_tap": {
+          "frame": 7661,
+          "pad": "RL......"
+        }
+      }
+    },
+    "native": {
+      "advances": 7824,
+      "trace_sha256": "5e4770cb2f01b1023b254893293b7f61d7f14ca81a7a3c0a6b7b14573432815f",
+      "observations": {
+        "j7670-a16-t7661-p2": {
+          "movie_sha256": "c42fecaf2e8e4ccfc059ae7fda52640aad236c338f73029daea87815ee1a2657",
+          "matched_moves": 53,
+          "latch": 7712,
+          "expected": {
+            "frame": 7712,
+            "x": 812.3125,
+            "y": 128,
+            "raw": -39,
+            "state": 0,
+            "y_speed": 0,
+            "sides": 3
+          }
+        }
+      }
+    },
+    "pinned": {
+      "parent": "fast",
+      "case": "j7670-a16-t7661-p2",
+      "movie_sha256": "c42fecaf2e8e4ccfc059ae7fda52640aad236c338f73029daea87815ee1a2657",
+      "trace_sha256": "18e9c3431a2be92faa543a9c465a4dbcdf99f668fdf2c4f74b55043be7bd8bb8",
+      "matched_samples": 56,
+      "trace_end": 7940,
+      "playable": 7933,
+      "latch": 7712,
+      "retained": "experiments/E530-four-two-direct-right-to-world-eight/candidates/direct-world-eight-7712.fm2"
+    }
+  }
+}
