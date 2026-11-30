@@ -61,3 +61,32 @@ Use exact state search to compose input choices across windows.
 Explicit trials in the native harness remain the gameplay check if
 a model result qualifies. Retaining a mathematical projection alone
 does not establish an earlier pipe or 8-1 split.
+
+## Alternate bound after the ground frontier reaches its limit
+
+If the complete lock search does not reach the lip within its
+state limit, test the fall before asking how to reach it. Use every
+E342 admitted from-lock release position and raw speed, separately
+by date and fall phase. The first departure from the roof has
+positive speed, equal cached speed, rightward movement, and no
+collision bits cleared. Grant every force byte divisible by four
+and facing value 1, 2, or 3, with either running speed flag. The
+verified dry friction adders preserve the force byte modulo four
+from the observed lock roots. RunningTimer counts down in air but
+cannot affect air cap, friction or collision, so initialize it to
+zero in this bound. These starting states include the exact
+reachable movement states, regardless of the grounded input prefix.
+Granting starting states does not claim controller reachability.
+
+Use the same four exact masks, collision step, return gate, and
+phase-specific dates. For positive motion in the open shaft, before
+the first reversal there is no obstacle to reset speed except the
+separately excluded east wall. Use E266's required braking distance
+in this band before the first possible support. Force variants with
+identical states can merge without discarding an input option.
+Allow 36 million updates and 250,000 distinct states per width for
+each phase. Test the earliest qualifying cohorts first and record
+any unfinished dates explicitly. The bound ends at the first
+ordinary Y128 right-pipe support or bypass. If a support qualifies,
+seek an exact matching departure with the original grounded
+movement and compare the actual World 8 latch at 7710.
