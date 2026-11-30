@@ -1,0 +1,268 @@
+{
+  "controls": {
+    "terrain_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477",
+    "early_room_trace": "def79bd2360e3f03c8af84ffdbe19600819af1035c67159ad5059e8915f312e1",
+    "e579": {
+      "favorable_x_7710": 814.0625,
+      "trace_sha256": "7063ca244504f44b903adff778016aa54db0c87d178f09f11516ec430327e3a4"
+    },
+    "e518": {
+      "favorable_x_7710": 813.75,
+      "trace_sha256": "29bbc0439dbcb80b4608ca1351a88520835d00a570d9e3b60955827bcb7c77c5"
+    },
+    "matched": {
+      "E330": {
+        "movie_sha256": "ffa4e1bba9e0a61a09494255a59e8ea7b26db3eaeffd06d29b9333baf3f643ea",
+        "trace_sha256": "f9a1d83cdbf46b566fe852c3ab3826902f27fcfa796c4644b4d6b23973033f26",
+        "initial": {
+          "frame": 7628,
+          "x": 952.4375,
+          "y": 8,
+          "speed": 18,
+          "force": 108,
+          "facing": 2,
+          "moving": 1,
+          "state": 1,
+          "vertical_speed": 3,
+          "fall_force": 144,
+          "vertical_fraction": 144,
+          "side_mask": 3
+        },
+        "clearance": {
+          "frame": 7640,
+          "x": 957.9375,
+          "y": 57,
+          "speed": -2,
+          "force": 236,
+          "facing": 2,
+          "moving": 2,
+          "state": 1,
+          "vertical_speed": 4,
+          "fall_force": 144,
+          "vertical_fraction": 248,
+          "side_mask": 3
+        },
+        "support": {
+          "frame": 7658,
+          "x": 947.5,
+          "y": 128,
+          "speed": -16,
+          "force": 76,
+          "facing": 2,
+          "moving": 2,
+          "state": 0,
+          "vertical_speed": 0,
+          "fall_force": 144,
+          "vertical_fraction": 248,
+          "side_mask": 3
+        },
+        "favorable_x_7710": 825.75,
+        "verified_ordered_moves": 35
+      },
+      "E338": {
+        "movie_sha256": "02bd04a0e142b1e97f31626e3bac2cdb3f7a99d3ec5d2607fd58ffaa90888421",
+        "trace_sha256": "78c873d1052a36eb655f61888bb8fdc0766bdf4ad0cf7cc5227b0ab3e721eb24",
+        "initial": {
+          "frame": 7635,
+          "x": 955.625,
+          "y": 18,
+          "speed": 12,
+          "force": 224,
+          "facing": 3,
+          "moving": 1,
+          "state": 1,
+          "vertical_speed": 3,
+          "fall_force": 96,
+          "vertical_fraction": 90,
+          "side_mask": 3
+        },
+        "clearance": {
+          "frame": 7645,
+          "x": 957.8125,
+          "y": 58,
+          "speed": -4,
+          "force": 160,
+          "facing": 3,
+          "moving": 2,
+          "state": 1,
+          "vertical_speed": 4,
+          "fall_force": 96,
+          "vertical_fraction": 178,
+          "side_mask": 3
+        },
+        "support": {
+          "frame": 7662,
+          "x": 939.5625,
+          "y": 128,
+          "speed": -24,
+          "force": 0,
+          "facing": 3,
+          "moving": 2,
+          "state": 0,
+          "vertical_speed": 0,
+          "fall_force": 96,
+          "vertical_fraction": 178,
+          "side_mask": 3
+        },
+        "favorable_x_7710": 823.0625,
+        "verified_ordered_moves": 28
+      }
+    }
+  },
+  "model": {
+    "E330": {
+      "moves": 55759,
+      "peak": 1980,
+      "widths": {
+        "7629": 3,
+        "7630": 9,
+        "7631": 23,
+        "7632": 53,
+        "7633": 111,
+        "7634": 206,
+        "7635": 345,
+        "7636": 527,
+        "7637": 766,
+        "7638": 1077,
+        "7639": 1476,
+        "7640": 1980
+      },
+      "capped": null,
+      "supports": 249,
+      "bypassed": 1731,
+      "best_clearance": {
+        "frame": 7640,
+        "x": 957.9375,
+        "y": 57,
+        "speed": -2,
+        "force": 236,
+        "facing": 2,
+        "moving": 2,
+        "state": 1,
+        "vertical_speed": 4,
+        "fall_force": 144,
+        "vertical_fraction": 248,
+        "side_mask": 3
+      },
+      "best_support": {
+        "frame": 7658,
+        "x": 947.5,
+        "y": 128,
+        "speed": -16,
+        "force": 76,
+        "facing": 2,
+        "moving": 2,
+        "state": 0,
+        "vertical_speed": 0,
+        "fall_force": 144,
+        "vertical_fraction": 248,
+        "side_mask": 3
+      },
+      "favorable_x_7710": 825.75,
+      "gain_sixteenths": 0,
+      "independent_later_air": {
+        "dates": [
+          7658
+        ],
+        "initial": 33,
+        "target": 825.6875,
+        "moves": 1044,
+        "widths": {
+          "7641": 37,
+          "7642": 40,
+          "7643": 16,
+          "7644": 19,
+          "7645": 22,
+          "7646": 25,
+          "7647": 15,
+          "7648": 8,
+          "7649": 9,
+          "7650": 10,
+          "7651": 11,
+          "7652": 12,
+          "7653": 1,
+          "7654": 1,
+          "7655": 1,
+          "7656": 1,
+          "7657": 0
+        },
+        "capped": null,
+        "qualifying": 0
+      }
+    },
+    "E338": {
+      "moves": 26442,
+      "peak": 1041,
+      "widths": {
+        "7636": 3,
+        "7637": 9,
+        "7638": 23,
+        "7639": 54,
+        "7640": 113,
+        "7641": 207,
+        "7642": 339,
+        "7643": 521,
+        "7644": 750,
+        "7645": 1041
+      },
+      "capped": null,
+      "supports": 376,
+      "bypassed": 665,
+      "best_clearance": {
+        "frame": 7645,
+        "x": 957.8125,
+        "y": 58,
+        "speed": -4,
+        "force": 160,
+        "facing": 3,
+        "moving": 2,
+        "state": 1,
+        "vertical_speed": 4,
+        "fall_force": 96,
+        "vertical_fraction": 178,
+        "side_mask": 3
+      },
+      "best_support": {
+        "frame": 7662,
+        "x": 939.5625,
+        "y": 128,
+        "speed": -24,
+        "force": 0,
+        "facing": 3,
+        "moving": 2,
+        "state": 0,
+        "vertical_speed": 0,
+        "fall_force": 96,
+        "vertical_fraction": 178,
+        "side_mask": 3
+      },
+      "favorable_x_7710": 823.0625,
+      "gain_sixteenths": 0,
+      "independent_later_air": {
+        "dates": [
+          7662
+        ],
+        "initial": 4,
+        "target": 823.0,
+        "moves": 80,
+        "widths": {
+          "7646": 5,
+          "7647": 1,
+          "7648": 1,
+          "7649": 2,
+          "7650": 1,
+          "7651": 1,
+          "7652": 1,
+          "7653": 1,
+          "7654": 1,
+          "7655": 1,
+          "7656": 1,
+          "7657": 0
+        },
+        "capped": null,
+        "qualifying": 0
+      }
+    }
+  },
+  "pin": null
+}

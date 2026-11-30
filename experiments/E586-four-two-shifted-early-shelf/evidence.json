@@ -1,0 +1,1688 @@
+{
+  "authenticated": {
+    "movie_sha256": "56c9af84113a272203e7fd8438b309ae228d8c7b85a45e749709146e7206c569",
+    "trace_sha256": "679305fcc1fbff3822decafc6c0763b78b4ed7112399b9d9102cb2ed54a359e9",
+    "aligned_fields": [
+      206,
+      29,
+      87,
+      1792,
+      1797,
+      51,
+      69,
+      1923,
+      1925,
+      1168,
+      159,
+      1075
+    ],
+    "aligned_samples": 111,
+    "prior": {
+      "e479_movie": "73ddb4793eb5ac1d49b64d075145ea64ec5a2619750ea48b768c06dab85ae3c9",
+      "e479_trace": "4c7e9ef931877c3d2056641b7198c6bb6c0a2a86956f1f39ec28e76dbe071bba",
+      "archives": {
+        "coasts": {
+          "trace_sha256": "cba358e9f27dee5be5d4ce6a93461c1f4e29754554efeb13e51063b3b005a0da",
+          "trials": 24
+        },
+        "coasts-remaining": {
+          "trace_sha256": "837a732ac216ebc3c167719052dfdce3973807629d57af20008b3823b2ec1f30",
+          "trials": 16
+        }
+      }
+    }
+  },
+  "model": {
+    "checks": 8033,
+    "layers": {
+      "6946": 6,
+      "6947": 26,
+      "6948": 100,
+      "6949": 130,
+      "6950": 383
+    },
+    "control_checks": 20
+  },
+  "running": [
+    {
+      "frame": 6950,
+      "jump_class": 25,
+      "pads": [
+        67,
+        67,
+        67,
+        65,
+        195
+      ],
+      "projected_x16": 13536,
+      "raw": 39,
+      "takeoff_x16": 13015,
+      "cached": 25
+    },
+    {
+      "frame": 6951,
+      "jump_class": 25,
+      "pads": [
+        67,
+        67,
+        67,
+        65,
+        65,
+        195
+      ],
+      "projected_x16": 13536,
+      "raw": 39,
+      "takeoff_x16": 13041,
+      "cached": 26
+    }
+  ],
+  "launches": {
+    "batch": "takeoffs",
+    "trials": 20,
+    "advances": 7803,
+    "trace_sha256": "9ee3891598c4ca24b89d344f61b868bd0695f3420de5b2913d9b610f2df6c02b"
+  },
+  "original": {
+    "first": null,
+    "second": 6972,
+    "points": {
+      "6949": {
+        "frame": 6949,
+        "x": 813.4375,
+        "y": 112,
+        "state": 0,
+        "camera": 680,
+        "separation": 133,
+        "speed": 25,
+        "force": 116,
+        "timer": 1,
+        "collision": 255,
+        "cache": 25
+      },
+      "6951": {
+        "frame": 6951,
+        "x": 816.625,
+        "y": 112,
+        "state": 0,
+        "camera": 683,
+        "separation": 133,
+        "speed": 25,
+        "force": 192,
+        "timer": 0,
+        "collision": 255,
+        "cache": 25
+      },
+      "6952": {
+        "frame": 6952,
+        "x": 818.3125,
+        "y": 107,
+        "state": 1,
+        "camera": 685,
+        "separation": 133,
+        "speed": 27,
+        "force": 136,
+        "timer": 0,
+        "collision": 255,
+        "cache": 27
+      },
+      "6965": {
+        "frame": 6965,
+        "x": 848.3125,
+        "y": 87,
+        "state": 1,
+        "camera": 715,
+        "separation": 133,
+        "speed": 40,
+        "force": 176,
+        "timer": 0,
+        "collision": 255,
+        "cache": 40
+      },
+      "6972": {
+        "frame": 6972,
+        "x": 865.8125,
+        "y": 112,
+        "state": 0,
+        "camera": 732,
+        "separation": 133,
+        "speed": 40,
+        "force": 40,
+        "timer": 0,
+        "collision": 255,
+        "cache": 40
+      },
+      "6984": {
+        "frame": 6984,
+        "x": 895.8125,
+        "y": 112,
+        "state": 0,
+        "camera": 762,
+        "separation": 133,
+        "speed": 40,
+        "force": 188,
+        "timer": 0,
+        "collision": 255,
+        "cache": 40
+      }
+    }
+  },
+  "observed": {
+    "walk-6946-a1": {
+      "first": null,
+      "second": null,
+      "points": {
+        "6945": {
+          "frame": 6945,
+          "x": 807.8125,
+          "y": 112,
+          "state": 0,
+          "camera": 680,
+          "separation": 127,
+          "speed": 18,
+          "force": 204,
+          "timer": 5,
+          "collision": 255,
+          "cache": 18
+        },
+        "6946": {
+          "frame": 6946,
+          "x": 809.0625,
+          "y": 108,
+          "state": 1,
+          "camera": 680,
+          "separation": 129,
+          "speed": 20,
+          "force": 108,
+          "timer": 4,
+          "collision": 255,
+          "cache": 20
+        },
+        "6949": {
+          "frame": 6949,
+          "x": 813.375,
+          "y": 97,
+          "state": 1,
+          "camera": 680,
+          "separation": 133,
+          "speed": 24,
+          "force": 76,
+          "timer": 1,
+          "collision": 255,
+          "cache": 24
+        },
+        "6965": {
+          "frame": 6965,
+          "x": 837.375,
+          "y": 98,
+          "state": 1,
+          "camera": 704,
+          "separation": 133,
+          "speed": 24,
+          "force": 76,
+          "timer": 0,
+          "collision": 255,
+          "cache": 24
+        },
+        "6984": {
+          "frame": 6984,
+          "x": 865.875,
+          "y": 176,
+          "state": 0,
+          "camera": 732,
+          "separation": 133,
+          "speed": 24,
+          "force": 44,
+          "timer": 0,
+          "collision": 255,
+          "cache": 24
+        }
+      }
+    },
+    "walk-6946-a2": {
+      "first": null,
+      "second": null,
+      "points": {
+        "6945": {
+          "frame": 6945,
+          "x": 807.8125,
+          "y": 112,
+          "state": 0,
+          "camera": 680,
+          "separation": 127,
+          "speed": 18,
+          "force": 204,
+          "timer": 5,
+          "collision": 255,
+          "cache": 18
+        },
+        "6946": {
+          "frame": 6946,
+          "x": 809.0625,
+          "y": 108,
+          "state": 1,
+          "camera": 680,
+          "separation": 129,
+          "speed": 20,
+          "force": 108,
+          "timer": 4,
+          "collision": 255,
+          "cache": 20
+        },
+        "6949": {
+          "frame": 6949,
+          "x": 813.375,
+          "y": 96,
+          "state": 1,
+          "camera": 680,
+          "separation": 133,
+          "speed": 24,
+          "force": 76,
+          "timer": 1,
+          "collision": 255,
+          "cache": 24
+        },
+        "6965": {
+          "frame": 6965,
+          "x": 837.375,
+          "y": 93,
+          "state": 1,
+          "camera": 704,
+          "separation": 133,
+          "speed": 24,
+          "force": 76,
+          "timer": 0,
+          "collision": 255,
+          "cache": 24
+        },
+        "6984": {
+          "frame": 6984,
+          "x": 855.0625,
+          "y": 171,
+          "state": 1,
+          "camera": 719,
+          "separation": 136,
+          "speed": 13,
+          "force": 140,
+          "timer": 7,
+          "collision": 255,
+          "cache": 13
+        }
+      }
+    },
+    "walk-6946-a3": {
+      "first": null,
+      "second": null,
+      "points": {
+        "6945": {
+          "frame": 6945,
+          "x": 807.8125,
+          "y": 112,
+          "state": 0,
+          "camera": 680,
+          "separation": 127,
+          "speed": 18,
+          "force": 204,
+          "timer": 5,
+          "collision": 255,
+          "cache": 18
+        },
+        "6946": {
+          "frame": 6946,
+          "x": 809.0625,
+          "y": 108,
+          "state": 1,
+          "camera": 680,
+          "separation": 129,
+          "speed": 20,
+          "force": 108,
+          "timer": 4,
+          "collision": 255,
+          "cache": 20
+        },
+        "6949": {
+          "frame": 6949,
+          "x": 813.375,
+          "y": 96,
+          "state": 1,
+          "camera": 680,
+          "separation": 133,
+          "speed": 24,
+          "force": 76,
+          "timer": 1,
+          "collision": 255,
+          "cache": 24
+        },
+        "6965": {
+          "frame": 6965,
+          "x": 837.375,
+          "y": 89,
+          "state": 1,
+          "camera": 704,
+          "separation": 133,
+          "speed": 24,
+          "force": 76,
+          "timer": 0,
+          "collision": 255,
+          "cache": 24
+        },
+        "6984": {
+          "frame": 6984,
+          "x": 853.25,
+          "y": 165,
+          "state": 1,
+          "camera": 719,
+          "separation": 134,
+          "speed": 11,
+          "force": 236,
+          "timer": 8,
+          "collision": 255,
+          "cache": 11
+        }
+      }
+    },
+    "walk-6946-a4": {
+      "first": null,
+      "second": null,
+      "points": {
+        "6945": {
+          "frame": 6945,
+          "x": 807.8125,
+          "y": 112,
+          "state": 0,
+          "camera": 680,
+          "separation": 127,
+          "speed": 18,
+          "force": 204,
+          "timer": 5,
+          "collision": 255,
+          "cache": 18
+        },
+        "6946": {
+          "frame": 6946,
+          "x": 809.0625,
+          "y": 108,
+          "state": 1,
+          "camera": 680,
+          "separation": 129,
+          "speed": 20,
+          "force": 108,
+          "timer": 4,
+          "collision": 255,
+          "cache": 20
+        },
+        "6949": {
+          "frame": 6949,
+          "x": 813.375,
+          "y": 96,
+          "state": 1,
+          "camera": 680,
+          "separation": 133,
+          "speed": 24,
+          "force": 76,
+          "timer": 1,
+          "collision": 255,
+          "cache": 24
+        },
+        "6965": {
+          "frame": 6965,
+          "x": 837.375,
+          "y": 85,
+          "state": 1,
+          "camera": 704,
+          "separation": 133,
+          "speed": 24,
+          "force": 76,
+          "timer": 0,
+          "collision": 255,
+          "cache": 24
+        },
+        "6984": {
+          "frame": 6984,
+          "x": 853.25,
+          "y": 159,
+          "state": 1,
+          "camera": 719,
+          "separation": 134,
+          "speed": 11,
+          "force": 236,
+          "timer": 8,
+          "collision": 255,
+          "cache": 11
+        }
+      }
+    },
+    "walk-6947-a1": {
+      "first": null,
+      "second": null,
+      "points": {
+        "6946": {
+          "frame": 6946,
+          "x": 809.0625,
+          "y": 112,
+          "state": 0,
+          "camera": 680,
+          "separation": 129,
+          "speed": 20,
+          "force": 108,
+          "timer": 4,
+          "collision": 255,
+          "cache": 20
+        },
+        "6947": {
+          "frame": 6947,
+          "x": 810.4375,
+          "y": 108,
+          "state": 1,
+          "camera": 680,
+          "separation": 130,
+          "speed": 22,
+          "force": 12,
+          "timer": 3,
+          "collision": 255,
+          "cache": 22
+        },
+        "6949": {
+          "frame": 6949,
+          "x": 813.375,
+          "y": 100,
+          "state": 1,
+          "camera": 680,
+          "separation": 133,
+          "speed": 24,
+          "force": 76,
+          "timer": 1,
+          "collision": 255,
+          "cache": 24
+        },
+        "6965": {
+          "frame": 6965,
+          "x": 837.375,
+          "y": 95,
+          "state": 1,
+          "camera": 704,
+          "separation": 133,
+          "speed": 24,
+          "force": 76,
+          "timer": 0,
+          "collision": 255,
+          "cache": 24
+        },
+        "6984": {
+          "frame": 6984,
+          "x": 855.0625,
+          "y": 172,
+          "state": 1,
+          "camera": 719,
+          "separation": 136,
+          "speed": 13,
+          "force": 140,
+          "timer": 7,
+          "collision": 255,
+          "cache": 13
+        }
+      }
+    },
+    "walk-6947-a2": {
+      "first": null,
+      "second": null,
+      "points": {
+        "6946": {
+          "frame": 6946,
+          "x": 809.0625,
+          "y": 112,
+          "state": 0,
+          "camera": 680,
+          "separation": 129,
+          "speed": 20,
+          "force": 108,
+          "timer": 4,
+          "collision": 255,
+          "cache": 20
+        },
+        "6947": {
+          "frame": 6947,
+          "x": 810.4375,
+          "y": 108,
+          "state": 1,
+          "camera": 680,
+          "separation": 130,
+          "speed": 22,
+          "force": 12,
+          "timer": 3,
+          "collision": 255,
+          "cache": 22
+        },
+        "6949": {
+          "frame": 6949,
+          "x": 813.375,
+          "y": 100,
+          "state": 1,
+          "camera": 680,
+          "separation": 133,
+          "speed": 24,
+          "force": 76,
+          "timer": 1,
+          "collision": 255,
+          "cache": 24
+        },
+        "6965": {
+          "frame": 6965,
+          "x": 837.375,
+          "y": 91,
+          "state": 1,
+          "camera": 704,
+          "separation": 133,
+          "speed": 24,
+          "force": 76,
+          "timer": 0,
+          "collision": 255,
+          "cache": 24
+        },
+        "6984": {
+          "frame": 6984,
+          "x": 853.25,
+          "y": 166,
+          "state": 1,
+          "camera": 719,
+          "separation": 134,
+          "speed": 11,
+          "force": 236,
+          "timer": 8,
+          "collision": 255,
+          "cache": 11
+        }
+      }
+    },
+    "walk-6947-a3": {
+      "first": null,
+      "second": null,
+      "points": {
+        "6946": {
+          "frame": 6946,
+          "x": 809.0625,
+          "y": 112,
+          "state": 0,
+          "camera": 680,
+          "separation": 129,
+          "speed": 20,
+          "force": 108,
+          "timer": 4,
+          "collision": 255,
+          "cache": 20
+        },
+        "6947": {
+          "frame": 6947,
+          "x": 810.4375,
+          "y": 108,
+          "state": 1,
+          "camera": 680,
+          "separation": 130,
+          "speed": 22,
+          "force": 12,
+          "timer": 3,
+          "collision": 255,
+          "cache": 22
+        },
+        "6949": {
+          "frame": 6949,
+          "x": 813.375,
+          "y": 100,
+          "state": 1,
+          "camera": 680,
+          "separation": 133,
+          "speed": 24,
+          "force": 76,
+          "timer": 1,
+          "collision": 255,
+          "cache": 24
+        },
+        "6965": {
+          "frame": 6965,
+          "x": 837.375,
+          "y": 86,
+          "state": 1,
+          "camera": 704,
+          "separation": 133,
+          "speed": 24,
+          "force": 76,
+          "timer": 0,
+          "collision": 255,
+          "cache": 24
+        },
+        "6984": {
+          "frame": 6984,
+          "x": 853.25,
+          "y": 160,
+          "state": 1,
+          "camera": 719,
+          "separation": 134,
+          "speed": 11,
+          "force": 236,
+          "timer": 8,
+          "collision": 255,
+          "cache": 11
+        }
+      }
+    },
+    "walk-6947-a4": {
+      "first": null,
+      "second": null,
+      "points": {
+        "6946": {
+          "frame": 6946,
+          "x": 809.0625,
+          "y": 112,
+          "state": 0,
+          "camera": 680,
+          "separation": 129,
+          "speed": 20,
+          "force": 108,
+          "timer": 4,
+          "collision": 255,
+          "cache": 20
+        },
+        "6947": {
+          "frame": 6947,
+          "x": 810.4375,
+          "y": 108,
+          "state": 1,
+          "camera": 680,
+          "separation": 130,
+          "speed": 22,
+          "force": 12,
+          "timer": 3,
+          "collision": 255,
+          "cache": 22
+        },
+        "6949": {
+          "frame": 6949,
+          "x": 813.375,
+          "y": 100,
+          "state": 1,
+          "camera": 680,
+          "separation": 133,
+          "speed": 24,
+          "force": 76,
+          "timer": 1,
+          "collision": 255,
+          "cache": 24
+        },
+        "6965": {
+          "frame": 6965,
+          "x": 837.375,
+          "y": 83,
+          "state": 1,
+          "camera": 704,
+          "separation": 133,
+          "speed": 24,
+          "force": 76,
+          "timer": 0,
+          "collision": 255,
+          "cache": 24
+        },
+        "6984": {
+          "frame": 6984,
+          "x": 853.25,
+          "y": 155,
+          "state": 1,
+          "camera": 719,
+          "separation": 134,
+          "speed": 11,
+          "force": 236,
+          "timer": 8,
+          "collision": 255,
+          "cache": 11
+        }
+      }
+    },
+    "walk-6948-a1": {
+      "first": null,
+      "second": null,
+      "points": {
+        "6947": {
+          "frame": 6947,
+          "x": 810.4375,
+          "y": 112,
+          "state": 0,
+          "camera": 680,
+          "separation": 130,
+          "speed": 22,
+          "force": 12,
+          "timer": 3,
+          "collision": 255,
+          "cache": 22
+        },
+        "6948": {
+          "frame": 6948,
+          "x": 811.875,
+          "y": 108,
+          "state": 1,
+          "camera": 680,
+          "separation": 131,
+          "speed": 23,
+          "force": 172,
+          "timer": 2,
+          "collision": 255,
+          "cache": 23
+        },
+        "6949": {
+          "frame": 6949,
+          "x": 813.375,
+          "y": 104,
+          "state": 1,
+          "camera": 680,
+          "separation": 133,
+          "speed": 24,
+          "force": 76,
+          "timer": 1,
+          "collision": 255,
+          "cache": 24
+        },
+        "6965": {
+          "frame": 6965,
+          "x": 837.375,
+          "y": 92,
+          "state": 1,
+          "camera": 704,
+          "separation": 133,
+          "speed": 24,
+          "force": 76,
+          "timer": 0,
+          "collision": 255,
+          "cache": 24
+        },
+        "6984": {
+          "frame": 6984,
+          "x": 853.25,
+          "y": 167,
+          "state": 1,
+          "camera": 719,
+          "separation": 134,
+          "speed": 11,
+          "force": 236,
+          "timer": 8,
+          "collision": 255,
+          "cache": 11
+        }
+      }
+    },
+    "walk-6948-a2": {
+      "first": null,
+      "second": null,
+      "points": {
+        "6947": {
+          "frame": 6947,
+          "x": 810.4375,
+          "y": 112,
+          "state": 0,
+          "camera": 680,
+          "separation": 130,
+          "speed": 22,
+          "force": 12,
+          "timer": 3,
+          "collision": 255,
+          "cache": 22
+        },
+        "6948": {
+          "frame": 6948,
+          "x": 811.875,
+          "y": 108,
+          "state": 1,
+          "camera": 680,
+          "separation": 131,
+          "speed": 23,
+          "force": 172,
+          "timer": 2,
+          "collision": 255,
+          "cache": 23
+        },
+        "6949": {
+          "frame": 6949,
+          "x": 813.375,
+          "y": 104,
+          "state": 1,
+          "camera": 680,
+          "separation": 133,
+          "speed": 24,
+          "force": 76,
+          "timer": 1,
+          "collision": 255,
+          "cache": 24
+        },
+        "6965": {
+          "frame": 6965,
+          "x": 837.375,
+          "y": 88,
+          "state": 1,
+          "camera": 704,
+          "separation": 133,
+          "speed": 24,
+          "force": 76,
+          "timer": 0,
+          "collision": 255,
+          "cache": 24
+        },
+        "6984": {
+          "frame": 6984,
+          "x": 853.25,
+          "y": 162,
+          "state": 1,
+          "camera": 719,
+          "separation": 134,
+          "speed": 11,
+          "force": 236,
+          "timer": 8,
+          "collision": 255,
+          "cache": 11
+        }
+      }
+    },
+    "walk-6948-a3": {
+      "first": null,
+      "second": null,
+      "points": {
+        "6947": {
+          "frame": 6947,
+          "x": 810.4375,
+          "y": 112,
+          "state": 0,
+          "camera": 680,
+          "separation": 130,
+          "speed": 22,
+          "force": 12,
+          "timer": 3,
+          "collision": 255,
+          "cache": 22
+        },
+        "6948": {
+          "frame": 6948,
+          "x": 811.875,
+          "y": 108,
+          "state": 1,
+          "camera": 680,
+          "separation": 131,
+          "speed": 23,
+          "force": 172,
+          "timer": 2,
+          "collision": 255,
+          "cache": 23
+        },
+        "6949": {
+          "frame": 6949,
+          "x": 813.375,
+          "y": 104,
+          "state": 1,
+          "camera": 680,
+          "separation": 133,
+          "speed": 24,
+          "force": 76,
+          "timer": 1,
+          "collision": 255,
+          "cache": 24
+        },
+        "6965": {
+          "frame": 6965,
+          "x": 837.375,
+          "y": 85,
+          "state": 1,
+          "camera": 704,
+          "separation": 133,
+          "speed": 24,
+          "force": 76,
+          "timer": 0,
+          "collision": 255,
+          "cache": 24
+        },
+        "6984": {
+          "frame": 6984,
+          "x": 853.25,
+          "y": 156,
+          "state": 1,
+          "camera": 719,
+          "separation": 134,
+          "speed": 11,
+          "force": 236,
+          "timer": 8,
+          "collision": 255,
+          "cache": 11
+        }
+      }
+    },
+    "walk-6948-a4": {
+      "first": null,
+      "second": 6975,
+      "points": {
+        "6947": {
+          "frame": 6947,
+          "x": 810.4375,
+          "y": 112,
+          "state": 0,
+          "camera": 680,
+          "separation": 130,
+          "speed": 22,
+          "force": 12,
+          "timer": 3,
+          "collision": 255,
+          "cache": 22
+        },
+        "6948": {
+          "frame": 6948,
+          "x": 811.875,
+          "y": 108,
+          "state": 1,
+          "camera": 680,
+          "separation": 131,
+          "speed": 23,
+          "force": 172,
+          "timer": 2,
+          "collision": 255,
+          "cache": 23
+        },
+        "6949": {
+          "frame": 6949,
+          "x": 813.375,
+          "y": 104,
+          "state": 1,
+          "camera": 680,
+          "separation": 133,
+          "speed": 24,
+          "force": 76,
+          "timer": 1,
+          "collision": 255,
+          "cache": 24
+        },
+        "6965": {
+          "frame": 6965,
+          "x": 837.375,
+          "y": 81,
+          "state": 1,
+          "camera": 704,
+          "separation": 133,
+          "speed": 24,
+          "force": 76,
+          "timer": 0,
+          "collision": 255,
+          "cache": 24
+        },
+        "6975": {
+          "frame": 6975,
+          "x": 852.375,
+          "y": 112,
+          "state": 0,
+          "camera": 719,
+          "separation": 133,
+          "speed": 24,
+          "force": 140,
+          "timer": 0,
+          "collision": 255,
+          "cache": 24
+        },
+        "6984": {
+          "frame": 6984,
+          "x": 868.9375,
+          "y": 112,
+          "state": 0,
+          "camera": 735,
+          "separation": 133,
+          "speed": 33,
+          "force": 116,
+          "timer": 0,
+          "collision": 255,
+          "cache": 33
+        }
+      }
+    },
+    "walk-6949-a1": {
+      "first": null,
+      "second": null,
+      "points": {
+        "6948": {
+          "frame": 6948,
+          "x": 811.875,
+          "y": 112,
+          "state": 0,
+          "camera": 680,
+          "separation": 131,
+          "speed": 23,
+          "force": 172,
+          "timer": 2,
+          "collision": 255,
+          "cache": 23
+        },
+        "6949": {
+          "frame": 6949,
+          "x": 813.375,
+          "y": 108,
+          "state": 1,
+          "camera": 680,
+          "separation": 133,
+          "speed": 24,
+          "force": 76,
+          "timer": 1,
+          "collision": 255,
+          "cache": 24
+        },
+        "6965": {
+          "frame": 6965,
+          "x": 837.375,
+          "y": 90,
+          "state": 1,
+          "camera": 704,
+          "separation": 133,
+          "speed": 24,
+          "force": 76,
+          "timer": 0,
+          "collision": 255,
+          "cache": 24
+        },
+        "6984": {
+          "frame": 6984,
+          "x": 853.25,
+          "y": 163,
+          "state": 1,
+          "camera": 719,
+          "separation": 134,
+          "speed": 11,
+          "force": 236,
+          "timer": 8,
+          "collision": 255,
+          "cache": 11
+        }
+      }
+    },
+    "walk-6949-a2": {
+      "first": null,
+      "second": null,
+      "points": {
+        "6948": {
+          "frame": 6948,
+          "x": 811.875,
+          "y": 112,
+          "state": 0,
+          "camera": 680,
+          "separation": 131,
+          "speed": 23,
+          "force": 172,
+          "timer": 2,
+          "collision": 255,
+          "cache": 23
+        },
+        "6949": {
+          "frame": 6949,
+          "x": 813.375,
+          "y": 108,
+          "state": 1,
+          "camera": 680,
+          "separation": 133,
+          "speed": 24,
+          "force": 76,
+          "timer": 1,
+          "collision": 255,
+          "cache": 24
+        },
+        "6965": {
+          "frame": 6965,
+          "x": 837.375,
+          "y": 87,
+          "state": 1,
+          "camera": 704,
+          "separation": 133,
+          "speed": 24,
+          "force": 76,
+          "timer": 0,
+          "collision": 255,
+          "cache": 24
+        },
+        "6984": {
+          "frame": 6984,
+          "x": 853.25,
+          "y": 158,
+          "state": 1,
+          "camera": 719,
+          "separation": 134,
+          "speed": 11,
+          "force": 236,
+          "timer": 8,
+          "collision": 255,
+          "cache": 11
+        }
+      }
+    },
+    "walk-6949-a3": {
+      "first": null,
+      "second": 6975,
+      "points": {
+        "6948": {
+          "frame": 6948,
+          "x": 811.875,
+          "y": 112,
+          "state": 0,
+          "camera": 680,
+          "separation": 131,
+          "speed": 23,
+          "force": 172,
+          "timer": 2,
+          "collision": 255,
+          "cache": 23
+        },
+        "6949": {
+          "frame": 6949,
+          "x": 813.375,
+          "y": 108,
+          "state": 1,
+          "camera": 680,
+          "separation": 133,
+          "speed": 24,
+          "force": 76,
+          "timer": 1,
+          "collision": 255,
+          "cache": 24
+        },
+        "6965": {
+          "frame": 6965,
+          "x": 837.375,
+          "y": 83,
+          "state": 1,
+          "camera": 704,
+          "separation": 133,
+          "speed": 24,
+          "force": 76,
+          "timer": 0,
+          "collision": 255,
+          "cache": 24
+        },
+        "6975": {
+          "frame": 6975,
+          "x": 852.375,
+          "y": 112,
+          "state": 0,
+          "camera": 719,
+          "separation": 133,
+          "speed": 24,
+          "force": 140,
+          "timer": 0,
+          "collision": 255,
+          "cache": 24
+        },
+        "6984": {
+          "frame": 6984,
+          "x": 868.9375,
+          "y": 112,
+          "state": 0,
+          "camera": 735,
+          "separation": 133,
+          "speed": 33,
+          "force": 116,
+          "timer": 0,
+          "collision": 255,
+          "cache": 33
+        }
+      }
+    },
+    "walk-6949-a4": {
+      "first": null,
+      "second": 6976,
+      "points": {
+        "6948": {
+          "frame": 6948,
+          "x": 811.875,
+          "y": 112,
+          "state": 0,
+          "camera": 680,
+          "separation": 131,
+          "speed": 23,
+          "force": 172,
+          "timer": 2,
+          "collision": 255,
+          "cache": 23
+        },
+        "6949": {
+          "frame": 6949,
+          "x": 813.375,
+          "y": 108,
+          "state": 1,
+          "camera": 680,
+          "separation": 133,
+          "speed": 24,
+          "force": 76,
+          "timer": 1,
+          "collision": 255,
+          "cache": 24
+        },
+        "6965": {
+          "frame": 6965,
+          "x": 837.375,
+          "y": 80,
+          "state": 1,
+          "camera": 704,
+          "separation": 133,
+          "speed": 24,
+          "force": 76,
+          "timer": 0,
+          "collision": 255,
+          "cache": 24
+        },
+        "6976": {
+          "frame": 6976,
+          "x": 853.875,
+          "y": 112,
+          "state": 0,
+          "camera": 720,
+          "separation": 133,
+          "speed": 24,
+          "force": 44,
+          "timer": 0,
+          "collision": 255,
+          "cache": 24
+        },
+        "6984": {
+          "frame": 6984,
+          "x": 868.125,
+          "y": 112,
+          "state": 0,
+          "camera": 735,
+          "separation": 133,
+          "speed": 32,
+          "force": 48,
+          "timer": 0,
+          "collision": 255,
+          "cache": 32
+        }
+      }
+    },
+    "run-6950-j25-a1": {
+      "first": null,
+      "second": 6970,
+      "points": {
+        "6949": {
+          "frame": 6949,
+          "x": 813.4375,
+          "y": 112,
+          "state": 0,
+          "camera": 680,
+          "separation": 133,
+          "speed": 25,
+          "force": 116,
+          "timer": 1,
+          "collision": 255,
+          "cache": 25
+        },
+        "6950": {
+          "frame": 6950,
+          "x": 815.0625,
+          "y": 107,
+          "state": 1,
+          "camera": 682,
+          "separation": 133,
+          "speed": 26,
+          "force": 88,
+          "timer": 0,
+          "collision": 255,
+          "cache": 26
+        },
+        "6965": {
+          "frame": 6965,
+          "x": 846.0,
+          "y": 93,
+          "state": 1,
+          "camera": 713,
+          "separation": 133,
+          "speed": 39,
+          "force": 180,
+          "timer": 0,
+          "collision": 255,
+          "cache": 39
+        },
+        "6970": {
+          "frame": 6970,
+          "x": 858.5,
+          "y": 112,
+          "state": 0,
+          "camera": 725,
+          "separation": 133,
+          "speed": 40,
+          "force": 40,
+          "timer": 0,
+          "collision": 255,
+          "cache": 40
+        },
+        "6984": {
+          "frame": 6984,
+          "x": 893.5,
+          "y": 112,
+          "state": 0,
+          "camera": 760,
+          "separation": 133,
+          "speed": 40,
+          "force": 160,
+          "timer": 0,
+          "collision": 255,
+          "cache": 40
+        }
+      }
+    },
+    "run-6950-j25-a3": {
+      "first": null,
+      "second": 6973,
+      "points": {
+        "6949": {
+          "frame": 6949,
+          "x": 813.4375,
+          "y": 112,
+          "state": 0,
+          "camera": 680,
+          "separation": 133,
+          "speed": 25,
+          "force": 116,
+          "timer": 1,
+          "collision": 255,
+          "cache": 25
+        },
+        "6950": {
+          "frame": 6950,
+          "x": 815.0625,
+          "y": 107,
+          "state": 1,
+          "camera": 682,
+          "separation": 133,
+          "speed": 26,
+          "force": 88,
+          "timer": 0,
+          "collision": 255,
+          "cache": 26
+        },
+        "6965": {
+          "frame": 6965,
+          "x": 846.0,
+          "y": 82,
+          "state": 1,
+          "camera": 713,
+          "separation": 133,
+          "speed": 39,
+          "force": 180,
+          "timer": 0,
+          "collision": 255,
+          "cache": 39
+        },
+        "6973": {
+          "frame": 6973,
+          "x": 866.0,
+          "y": 112,
+          "state": 0,
+          "camera": 733,
+          "separation": 133,
+          "speed": 40,
+          "force": 212,
+          "timer": 0,
+          "collision": 255,
+          "cache": 40
+        },
+        "6984": {
+          "frame": 6984,
+          "x": 893.5,
+          "y": 112,
+          "state": 0,
+          "camera": 760,
+          "separation": 133,
+          "speed": 40,
+          "force": 160,
+          "timer": 0,
+          "collision": 255,
+          "cache": 40
+        }
+      }
+    },
+    "run-6951-j25-a1": {
+      "first": null,
+      "second": 6971,
+      "points": {
+        "6949": {
+          "frame": 6949,
+          "x": 813.4375,
+          "y": 112,
+          "state": 0,
+          "camera": 680,
+          "separation": 133,
+          "speed": 25,
+          "force": 116,
+          "timer": 1,
+          "collision": 255,
+          "cache": 25
+        },
+        "6950": {
+          "frame": 6950,
+          "x": 815.0625,
+          "y": 112,
+          "state": 0,
+          "camera": 682,
+          "separation": 133,
+          "speed": 26,
+          "force": 88,
+          "timer": 0,
+          "collision": 255,
+          "cache": 26
+        },
+        "6951": {
+          "frame": 6951,
+          "x": 816.75,
+          "y": 107,
+          "state": 1,
+          "camera": 683,
+          "separation": 133,
+          "speed": 27,
+          "force": 60,
+          "timer": 0,
+          "collision": 255,
+          "cache": 27
+        },
+        "6965": {
+          "frame": 6965,
+          "x": 846.0,
+          "y": 90,
+          "state": 1,
+          "camera": 713,
+          "separation": 133,
+          "speed": 39,
+          "force": 180,
+          "timer": 0,
+          "collision": 255,
+          "cache": 39
+        },
+        "6971": {
+          "frame": 6971,
+          "x": 861.0,
+          "y": 112,
+          "state": 0,
+          "camera": 728,
+          "separation": 133,
+          "speed": 40,
+          "force": 12,
+          "timer": 0,
+          "collision": 255,
+          "cache": 40
+        },
+        "6984": {
+          "frame": 6984,
+          "x": 893.5,
+          "y": 112,
+          "state": 0,
+          "camera": 760,
+          "separation": 133,
+          "speed": 40,
+          "force": 160,
+          "timer": 0,
+          "collision": 255,
+          "cache": 40
+        }
+      }
+    },
+    "run-6951-j25-a3": {
+      "first": null,
+      "second": 6974,
+      "points": {
+        "6949": {
+          "frame": 6949,
+          "x": 813.4375,
+          "y": 112,
+          "state": 0,
+          "camera": 680,
+          "separation": 133,
+          "speed": 25,
+          "force": 116,
+          "timer": 1,
+          "collision": 255,
+          "cache": 25
+        },
+        "6950": {
+          "frame": 6950,
+          "x": 815.0625,
+          "y": 112,
+          "state": 0,
+          "camera": 682,
+          "separation": 133,
+          "speed": 26,
+          "force": 88,
+          "timer": 0,
+          "collision": 255,
+          "cache": 26
+        },
+        "6951": {
+          "frame": 6951,
+          "x": 816.75,
+          "y": 107,
+          "state": 1,
+          "camera": 683,
+          "separation": 133,
+          "speed": 27,
+          "force": 60,
+          "timer": 0,
+          "collision": 255,
+          "cache": 27
+        },
+        "6965": {
+          "frame": 6965,
+          "x": 846.0,
+          "y": 80,
+          "state": 1,
+          "camera": 713,
+          "separation": 133,
+          "speed": 39,
+          "force": 180,
+          "timer": 0,
+          "collision": 255,
+          "cache": 39
+        },
+        "6974": {
+          "frame": 6974,
+          "x": 868.5,
+          "y": 112,
+          "state": 0,
+          "camera": 735,
+          "separation": 133,
+          "speed": 40,
+          "force": 184,
+          "timer": 0,
+          "collision": 255,
+          "cache": 40
+        },
+        "6984": {
+          "frame": 6984,
+          "x": 893.5,
+          "y": 112,
+          "state": 0,
+          "camera": 760,
+          "separation": 133,
+          "speed": 40,
+          "force": 160,
+          "timer": 0,
+          "collision": 255,
+          "cache": 40
+        }
+      }
+    }
+  },
+  "returned": 0,
+  "rehops": null,
+  "shore": null,
+  "diagnostic": {
+    "name": "run-6950-j25-a1",
+    "movie": "local/experiments/E586/takeoffs/candidates/run-6950-j25-a1.fm2",
+    "movie_sha256": "776aeea2b408088a0f19b42fb6ff6095da5fa60ab49515648f851d8ee2dd9aa1",
+    "trace_sha256": "d6bede774d55d1a4083b2fc86349e9e2d44a1eb38b15f73c53c47fb0f91c410c",
+    "matches": 40,
+    "first_support": {
+      "frame": 6970,
+      "x": 858.5,
+      "y": 112,
+      "camera": 725,
+      "separation": 133,
+      "speed": 40,
+      "y_speed": 0,
+      "force": 40,
+      "facing": 1,
+      "moving": 1,
+      "state": 0,
+      "engine": 8,
+      "timer": 0,
+      "collision": 255,
+      "scroll": 2,
+      "destination": [
+        47,
+        0
+      ],
+      "slots": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "ids": [
+        0,
+        0,
+        6,
+        39,
+        0,
+        0
+      ]
+    },
+    "bridge": {
+      "frame": 6984,
+      "x": 893.5,
+      "y": 112,
+      "camera": 760,
+      "separation": 133,
+      "speed": 40,
+      "y_speed": 0,
+      "force": 160,
+      "facing": 1,
+      "moving": 1,
+      "state": 0,
+      "engine": 8,
+      "timer": 0,
+      "collision": 255,
+      "scroll": 2,
+      "destination": [
+        47,
+        0
+      ],
+      "slots": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "ids": [
+        0,
+        0,
+        6,
+        39,
+        0,
+        0
+      ]
+    }
+  }
+}

@@ -45,3 +45,65 @@ goal is a farther-west first right-pipe support on
    calibrated displayed axe. Preserve both ports, original
    commands and opposing directions. Keep bulk work under
    ignored local E587.
+
+### Check the return from all tied support phases
+
+The 7660 comparison ties E579's X935.5625 at raw −24
+in all 64 horizontal force phases. Use E486's complete
+ground, fresh-jump and air movement effects for the ten
+updates through 7670. Grant any mix of those effects,
+even when the required height or support is absent.
+Apply its favorable acceleration and running cap for the
+rest of the return. Keep the exact force and movement
+tuple at each early step and record each force's best
+X on 7710. Also apply E486's first-correction allowance
+after 7670 as a separate comparison. Allow up to two
+million distinct movement states and twelve million
+transitions. Replay one actual earlier-path force only
+if its position can beat E579 after the order and terrain
+checks. Verify any qualifying 7711 or 7710 entry in FCEUX.
+
+## Results
+
+The original-start transfer enters 47/0 on 7161, starts
+the warp room on 7236 and reaches X929.5625 on 7615 at
+raw 40, phase 228. Its inherited turn misses the usual
+7659 footing. On 7660 it stands at X944.75 at raw −17.
+All 64 controller preparations in the native batch still
+reach that same 7615 cap position with the intended
+different horizontal force bytes. The comparison takes
+**16,130 native advances**. The measured force-12 branch
+reproduces E564's 7659 control position and motion in the
+ordered model.
+
+| Run-off frame | First support | Represented ground moves | Ordered air moves | Best X | Force states at best X |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 7631 | 7659 | 66,232,515 | 1,697,716 | 937.75 | 56 |
+| 7632 | 7660 | 86,544,525 | 1,484,840 | 935.5625 | 64 |
+
+Both comparisons finish. No phase gains a sixteenth
+against the measured supports. All 7660 ties have the
+same cached speed, facing, movement and running state
+and cover every four-aligned horizontal force.
+
+The return calculation completes **5,052,960** exact
+early effects in 236,453 states. The geometry check
+covers all relaxed early positions through 7670 with
+unobstructed head and side probes. The best ordinary
+7710 X is **815.5**, matching the existing E579 replay.
+Forces 0, 4, 8, 12, 16 and 20 share that bound. With a
+first position correction after 7670, the favorable
+X is 816.5. The pipe mouth ends at X812.9375. This
+support would need an earlier or more westward arrival
+before the current return can challenge 7710. No new
+ordered return or original-start candidate qualifies.
+
+[Roof evidence](evidence.json) · [Return pace evidence](pace-evidence.json) ·
+[Result rows](results.csv)
+
+```sh
+set -o pipefail
+experiment=experiments/E587-four-two-all-cap-roof-turn-forces
+python3 -B "$experiment/cap_forces.py" --play | diff -u "$experiment/evidence.json" -
+python3 -B "$experiment/return_pace.py" | diff -u "$experiment/pace-evidence.json" -
+```
