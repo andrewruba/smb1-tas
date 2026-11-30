@@ -51,3 +51,40 @@ that date, provided its second launch falls inside the earlier screen.
    Replay qualifying movies from the original start in pinned FCEUX
    through the calibrated displayed axe. Store raw evidence under
    ignored `local/experiments/E360/`.
+
+## Result
+
+The original-start E310 trace places the frame-7610 reland at
+X917.0625/Y32 with raw and cached speed 40, horizontal force 124,
+rightward facing and movement, the running flag set, and timer zero.
+E355's grounded layer lacks that exact motion tuple on 7610.
+
+The earlier relaxed pace envelope still gives a last qualifying second
+launch on 7616. Its 100 qualifying launch and fall cohorts take
+1,155,037 movement checks. E357's pre-reversal bound still limits
+eastward travel to X956.5625 before a westward reversal by 7631.
+
+The first-hop comparison finishes in 7,060,302 movement checks.
+Across the reland dates 7605–7615 it compares 62,043 date and motion
+maxima. There are 22,801 with either a complete movement state
+missing from E355 or a position east of its bound. The pooled
+follow-up propagates these differences to the second launch and
+removes downward positions already checked for identical motion and
+fall geometry. It finishes 42 cohort comparisons in 9,845,622 checks.
+Only 17 new first-downward states survive across four cohorts. All
+17 fail the favorable return screen through first pipe height.
+
+No new gameplay movie qualified for verification. The result covers
+the known E310 reland and the bounded E356 running-class first hops
+from frame 7584, followed by one direct second jump. Other first-hop
+classes and earlier relands from E310 remain outside this comparison.
+
+[Compact evidence](evidence.json) · [Result row](results.csv)
+
+```sh
+mkdir -p local/experiments/E360
+python3 -B experiments/E360-four-two-prelock-reland-second-jump/second.py screen \
+  > local/experiments/E360/screen.json
+python3 -B experiments/E360-four-two-prelock-reland-second-jump/second.py report \
+  | diff -u experiments/E360-four-two-prelock-reland-second-jump/evidence.json -
+```

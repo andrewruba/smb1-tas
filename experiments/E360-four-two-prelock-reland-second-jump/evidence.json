@@ -1,0 +1,199 @@
+{
+  "screen_sha256": "56cc45a1446e0124ee01d47c12c56ba36062a5694f6e7c13cb8309c26bf4b7ed",
+  "measured": {
+    "frame": 7610,
+    "x": 917.0625,
+    "motion": [
+      40,
+      124,
+      40,
+      1,
+      1,
+      true,
+      0
+    ],
+    "movie_sha256": "4e89e963036a540247ff070fbb1cfe2e5823825395dcfb8d54bec972e8790b2e",
+    "trace_sha256": "ec0c1c6c74acb32a5e43eace594d87a37e70072ceea602a0a78f3357ef9003b5",
+    "old_x": null,
+    "covered": false
+  },
+  "prior_measured": {
+    "trace_sha256": "5642d485b558a8d92dc847059d905c379d80695b2a20199437190e36ff194f75",
+    "manifest_sha256": "0a600df964f2df23b434ccac33d5ae04e1352d33723e88338de903f9d4e25f79",
+    "measured_states": 64
+  },
+  "E355_evidence_sha256": "5fd246d146be9d2d73afb736a5b09c86a9aef437ecbd3fb942096debb66a43e4",
+  "controls": {
+    "E350": {
+      "parent": {
+        "parent_movie_sha256": "2410d4d8c12f2730db20185fd8515c009a3a54cf50688eaa1eb595ee221c5668",
+        "parent_trace_sha256": "def79bd2360e3f03c8af84ffdbe19600819af1035c67159ad5059e8915f312e1",
+        "terrain_sha256": "4309d466ed8784a2ca0293f1207937f4bf533fc9ac98ec90146a87bcc3a8b477"
+      },
+      "fresh_controls": {
+        "falling-lip": {
+          "trace_sha256": "87b7aa6f47256480d3ceee5b773122d8427397e5193046621452fea1b3f8c2b9",
+          "matched_updates": 70,
+          "launch": 7597,
+          "hold": 7,
+          "gate_frame": 7626,
+          "gate_x": 957.0,
+          "gate_y": 32,
+          "gate_airborne": true
+        },
+        "support": {
+          "trace_sha256": "52fa5385d5d4e806f748d95d55cdcdc37182f5546196688ead9e40dff4f54a4e",
+          "matched_updates": 70,
+          "launch": 7599,
+          "hold": 5,
+          "gate_frame": 7625,
+          "gate_x": 954.375,
+          "gate_y": 32,
+          "gate_airborne": false
+        }
+      },
+      "wall_projection": 814.25,
+      "first_gate": 7626,
+      "last_gate": 7652,
+      "pre_gate_x_floor": 849.5625,
+      "additional_holds_after_deadline": {
+        "96/33": 7653,
+        "96/34": 7653,
+        "96/35": 7654
+      }
+    },
+    "unchanged_trace_sha256": "def79bd2360e3f03c8af84ffdbe19600819af1035c67159ad5059e8915f312e1",
+    "changed_trace_sha256": "9306649499d4797aca0ac8f062bfce1be88bd1ab3d4811b39ed40810fdcefe80",
+    "prelock_updates_matched": 152,
+    "E197_support_x": 951.5
+  },
+  "deadline": {
+    "pre_reversal_x_ceiling": 956.5625,
+    "latest_absolute_second_launch": 7632,
+    "E357_evidence_sha256": "cdda8375d63217b3cf2ea198b1f2f7e8408a80936d6a3346c1234e40ab4ac489"
+  },
+  "latest_launch": 7616,
+  "new_dates": [],
+  "relaxed": {
+    "schedules": 99,
+    "profiles": 26,
+    "advances": 1155037,
+    "qualifying_cohorts": 100,
+    "interrupted": false
+  },
+  "overlap": {
+    "7605": {
+      "states": 242,
+      "not_covered": 242,
+      "missing_phase": 242,
+      "farthest_uncovered_x": 904.5625
+    },
+    "7606": {
+      "states": 891,
+      "not_covered": 359,
+      "missing_phase": 76,
+      "farthest_uncovered_x": 907.0625
+    },
+    "7607": {
+      "states": 1929,
+      "not_covered": 540,
+      "missing_phase": 179,
+      "farthest_uncovered_x": 909.5625
+    },
+    "7608": {
+      "states": 3061,
+      "not_covered": 887,
+      "missing_phase": 412,
+      "farthest_uncovered_x": 912.0625
+    },
+    "7609": {
+      "states": 4600,
+      "not_covered": 1468,
+      "missing_phase": 871,
+      "farthest_uncovered_x": 914.5625
+    },
+    "7610": {
+      "states": 6062,
+      "not_covered": 2057,
+      "missing_phase": 1415,
+      "farthest_uncovered_x": 917.0625
+    },
+    "7611": {
+      "states": 7474,
+      "not_covered": 2700,
+      "missing_phase": 2019,
+      "farthest_uncovered_x": 919.5625
+    },
+    "7612": {
+      "states": 8623,
+      "not_covered": 3261,
+      "missing_phase": 2476,
+      "farthest_uncovered_x": 922.0625
+    },
+    "7613": {
+      "states": 9380,
+      "not_covered": 3580,
+      "missing_phase": 2719,
+      "farthest_uncovered_x": 924.5625
+    },
+    "7614": {
+      "states": 9776,
+      "not_covered": 3798,
+      "missing_phase": 2830,
+      "farthest_uncovered_x": 927.0625
+    },
+    "7615": {
+      "states": 10005,
+      "not_covered": 3909,
+      "missing_phase": 2877,
+      "farthest_uncovered_x": 929.5625
+    }
+  },
+  "primary": {
+    "advances": 7060302,
+    "advances_by_stage": {
+      "ground": 3977649,
+      "first_jump": 3082653
+    },
+    "peak_by_stage": {
+      "ground": 78208,
+      "first_jump": 9563
+    }
+  },
+  "interrupted": null,
+  "followup": {
+    "changed_by_date": {
+      "7605": 242,
+      "7606": 402,
+      "7607": 847,
+      "7608": 1569,
+      "7609": 2702,
+      "7610": 3963,
+      "7611": 5247,
+      "7612": 6491,
+      "7613": 7506,
+      "7614": 8405,
+      "7615": 9130
+    },
+    "interrupted": null,
+    "advances": 9845622,
+    "advances_by_stage": {
+      "added_ground": 189131,
+      "launch": 910476,
+      "ascent": 8739051,
+      "descent": 6964
+    },
+    "peak_by_stage": {
+      "added_ground": 9130,
+      "launch": 3772,
+      "ascent": 7983,
+      "descent": 142
+    },
+    "cohorts": 42,
+    "populated_cohorts": 4,
+    "new_gates": 17,
+    "supports": 0,
+    "bypasses": 0,
+    "qualifying_cohorts": []
+  }
+}
