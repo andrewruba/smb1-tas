@@ -81,3 +81,46 @@ new path.
    calibrated axe replay. Preserve both ports and all original
    commands except the defined controller 1 mask changes. Keep
    bulk output under ignored `local/experiments/E369/`.
+
+## Result
+
+The collision predicate matches **32 original-start FCEUX box
+pairs** and **176 archived native updates** from E327's 48 east-side
+jump trials. It predicts the first fatal contact in all 48, on
+the same frame as playback. The player box uses X and Y before
+the terrain checks. The plant box uses its previous Y, including
+on 7112 when its recorded position descends one pixel after the
+box is set. It checks player contact on odd movie updates, when
+the internal frame counter is even. The plant's first descending
+move is independent of Mario's proximity because its previous
+vertical direction is upward.
+
+The grounded preparation reproduces E367's **3,804,000** checks
+and every retained layer. The 16 first-jump cohorts complete
+**5,436,864** movement checks. All reach an empty layer within
+three updates of launch. Neither a state nor a move cap
+interrupts the comparison. There are no unclassified box cases
+or unsupported terrain contacts in those updates.
+
+| First fresh A | Outcome within three updates |
+| --- | --- |
+| 7101–7108 | Every path still in the approach screen hits the plant on the first eligible overlap update. |
+| 7109–7114 | The plant, forward pace and camera conditions together exhaust these cohorts. |
+| 7115–7116 | Forward pace removes every remaining path before there is a useful plant comparison. |
+
+The plant predicate rejects 1,199,040 modeled moves across the
+complete comparison. No survivor earns continuation, and no new
+controller history is replayed. This covers the exact E327
+small-Mario foothold with ordinary dry movement and the checked
+Y80 preparation. A different position or plant phase at the
+foothold would need its own comparison.
+
+[Compact evidence](evidence.json) · [Result rows](results.csv)
+
+```sh
+mkdir -p local/experiments/E369
+python3 -B experiments/E369-four-two-first-tall-pipe-jump/plant.py search \
+  > local/experiments/E369/search.json
+python3 -B experiments/E369-four-two-first-tall-pipe-jump/plant.py report \
+  | diff -u experiments/E369-four-two-first-tall-pipe-jump/evidence.json -
+```
